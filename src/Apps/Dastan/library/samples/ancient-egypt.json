@@ -10601,7 +10601,8 @@
       "directionality": "directed",
       "label": "Member of the house",
       "sourceIds": [
-        "src-britannica-list-of-pharaohs"
+        "src-britannica-list-of-pharaohs",
+        "src-web-egypt-in-the-middle-kingdom-2030-1640-b-c"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
@@ -15332,7 +15333,8 @@
       "directionality": "directed",
       "label": "Member of the house",
       "sourceIds": [
-        "src-britannica-list-of-pharaohs"
+        "src-britannica-list-of-pharaohs",
+        "src-web-egypt-in-the-third-intermediate-period-1070-712-b-c"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
@@ -19387,6 +19389,22 @@
       "id": "src-livius-ptolemy-xiv",
       "title": "Ptolemy XIV – Livius",
       "url": "https://www.livius.org/articles/person/ptolemy-xiv/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-web-egypt-in-the-middle-kingdom-2030-1640-b-c",
+      "title": "Egypt in the Middle Kingdom (2030–1640 B.C.) – The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/essays/egypt-in-the-middle-kingdom-2030-1640-b-c",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-web-egypt-in-the-third-intermediate-period-1070-712-b-c",
+      "title": "Egypt in the Third Intermediate Period (1070–712 B.C.) – The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/essays/egypt-in-the-third-intermediate-period-1070-712-b-c",
       "kind": "scholarly_reference",
       "accessedAt": "2026-11-28",
       "spoilerLevel": 0
