@@ -1911,6 +1911,46 @@
       "kind": "scholarly_reference",
       "accessedAt": "2026-11-28",
       "spoilerLevel": 0
+    },
+    {
+      "id": "src-britannica-darius-i",
+      "title": "Darius I – Britannica",
+      "url": "https://www.britannica.com/biography/Darius-I",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-britannica-battle-of-cunaxa",
+      "title": "Battle of Cunaxa – Britannica",
+      "url": "https://www.britannica.com/event/Battle-of-Cunaxa",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-britannica-battle-of-carrhae",
+      "title": "Battle of Carrhae – Britannica",
+      "url": "https://www.britannica.com/event/Battle-of-Carrhae",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-britannica-battle-of-nahavand",
+      "title": "Battle of Nahavand – Britannica",
+      "url": "https://www.britannica.com/event/Battle-of-Nahavand",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-britannica-buyid-dynasty",
+      "title": "Buyid dynasty – Britannica",
+      "url": "https://www.britannica.com/topic/Buyid-dynasty",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
     }
   ],
   "entities": [
@@ -16881,7 +16921,8 @@
       "label": "During",
       "sourceIds": [
         "src-livius-person-darius-the-great",
-        "src-livius-darius-the-great-5-civil-war"
+        "src-livius-darius-the-great-5-civil-war",
+        "src-britannica-darius-i"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
@@ -17054,7 +17095,8 @@
       "label": "During",
       "sourceIds": [
         "src-livius-person-cyrus-the-younger",
-        "src-livius-dynasty-achaemenids"
+        "src-livius-dynasty-achaemenids",
+        "src-britannica-battle-of-cunaxa"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
@@ -17164,7 +17206,8 @@
       "label": "During",
       "sourceIds": [
         "src-livius-battle-issus",
-        "src-livius-person-darius-iii-codomannus"
+        "src-livius-person-darius-iii-codomannus",
+        "src-britannica-battle-of-issus-persian-history"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
@@ -20543,7 +20586,8 @@
       "label": "During",
       "sourceIds": [
         "src-livius-battle-carrhae-53-bce",
-        "src-livius-person-arsaces-xix-orodes-ii"
+        "src-livius-person-arsaces-xix-orodes-ii",
+        "src-britannica-battle-of-carrhae"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
@@ -25789,7 +25833,8 @@
       "label": "During",
       "sourceIds": [
         "src-livius-dynasty-sasanians",
-        "src-livius-person-yazdgard-iii"
+        "src-livius-person-yazdgard-iii",
+        "src-britannica-battle-of-nahavand"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
@@ -27476,7 +27521,8 @@
       "directionality": "directed",
       "label": "During",
       "sourceIds": [
-        "src-iranica-buyids"
+        "src-iranica-buyids",
+        "src-britannica-buyid-dynasty"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",

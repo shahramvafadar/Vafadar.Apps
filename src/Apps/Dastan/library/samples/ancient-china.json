@@ -671,6 +671,22 @@
       "kind": "scholarly_reference",
       "accessedAt": "2026-11-28",
       "spoilerLevel": 0
+    },
+    {
+      "id": "src-britannica-huang-chao",
+      "title": "Huang Chao – Britannica",
+      "url": "https://www.britannica.com/biography/Huang-Chao",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-britannica-an-lushan",
+      "title": "An Lushan – Britannica",
+      "url": "https://www.britannica.com/biography/An-Lushan",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
     }
   ],
   "entities": [
@@ -14550,7 +14566,8 @@
       "directionality": "directed",
       "label": "During",
       "sourceIds": [
-        "src-britannica-history-of-china-six-dynasties"
+        "src-britannica-history-of-china-six-dynasties",
+        "src-britannica-jin-dynasty"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
@@ -14724,7 +14741,8 @@
       "directionality": "directed",
       "label": "During",
       "sourceIds": [
-        "src-britannica-yangdi"
+        "src-britannica-yangdi",
+        "src-britannica-sui-dynasty"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
@@ -16513,7 +16531,8 @@
       "directionality": "directed",
       "label": "Took part in",
       "sourceIds": [
-        "src-britannica-history-of-china-tang"
+        "src-britannica-history-of-china-tang",
+        "src-britannica-an-lushan"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
@@ -16734,7 +16753,8 @@
       "directionality": "directed",
       "label": "During",
       "sourceIds": [
-        "src-britannica-history-of-china-tang"
+        "src-britannica-history-of-china-tang",
+        "src-britannica-huang-chao"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",

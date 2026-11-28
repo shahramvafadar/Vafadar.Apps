@@ -2718,7 +2718,8 @@
       "label": "During",
       "sourceIds": [
         "src-livius-battle-marathon-490-bce",
-        "src-livius-place-athens"
+        "src-livius-place-athens",
+        "src-britannica-battle-of-marathon"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
@@ -2790,7 +2791,8 @@
       "label": "During",
       "sourceIds": [
         "src-livius-battle-thermopylae-480-bce",
-        "src-livius-person-leonidas"
+        "src-livius-person-leonidas",
+        "src-britannica-battle-of-thermopylae-greek-history-480-bc"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
@@ -2929,7 +2931,8 @@
       "directionality": "directed",
       "label": "During",
       "sourceIds": [
-        "src-livius-place-athens"
+        "src-livius-place-athens",
+        "src-britannica-delian-league"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
@@ -3255,7 +3258,8 @@
       "label": "During",
       "sourceIds": [
         "src-livius-battle-pydna-168-bce",
-        "src-livius-dynasty-antigonids"
+        "src-livius-dynasty-antigonids",
+        "src-britannica-battle-of-pydna"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
@@ -3628,6 +3632,38 @@
       "id": "src-livius-person-xenophon",
       "title": "Xenophon – Livius",
       "url": "https://www.livius.org/articles/person/xenophon/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-britannica-battle-of-marathon",
+      "title": "Battle of Marathon – Britannica",
+      "url": "https://www.britannica.com/event/Battle-of-Marathon",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-britannica-battle-of-thermopylae-greek-history-480-bc",
+      "title": "Battle of Thermopylae Greek history 480 BC – Britannica",
+      "url": "https://www.britannica.com/event/Battle-of-Thermopylae-Greek-history-480-BC",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-britannica-delian-league",
+      "title": "Delian League – Britannica",
+      "url": "https://www.britannica.com/topic/Delian-League",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-britannica-battle-of-pydna",
+      "title": "Battle of Pydna – Britannica",
+      "url": "https://www.britannica.com/event/Battle-of-Pydna",
       "kind": "scholarly_reference",
       "accessedAt": "2026-11-28",
       "spoilerLevel": 0
