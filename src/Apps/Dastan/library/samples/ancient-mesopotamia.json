@@ -4006,7 +4006,8 @@
       "directionality": "directed",
       "label": "During",
       "sourceIds": [
-        "src-livius-person-assurbanipal"
+        "src-livius-person-assurbanipal",
+        "src-britannica-ashurbanipal"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
@@ -4075,7 +4076,8 @@
       "label": "Took part in",
       "sourceIds": [
         "src-livius-place-assyria",
-        "src-livius-place-babylonian-empire"
+        "src-livius-place-babylonian-empire",
+        "src-britannica-cyaxares"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
@@ -4093,7 +4095,8 @@
       "label": "Took place in",
       "sourceIds": [
         "src-livius-place-assyria",
-        "src-livius-place-babylonian-empire"
+        "src-livius-place-babylonian-empire",
+        "src-britannica-cyaxares"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
@@ -4111,7 +4114,8 @@
       "label": "During",
       "sourceIds": [
         "src-livius-place-assyria",
-        "src-livius-place-babylonian-empire"
+        "src-livius-place-babylonian-empire",
+        "src-britannica-cyaxares"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
@@ -4147,7 +4151,8 @@
       "label": "Took part in",
       "sourceIds": [
         "src-livius-place-assyria",
-        "src-livius-place-babylonian-empire"
+        "src-livius-place-babylonian-empire",
+        "src-britannica-cyaxares"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
@@ -4322,7 +4327,8 @@
       "label": "Took part in",
       "sourceIds": [
         "src-livius-place-babylon",
-        "src-livius-place-babylonian-empire"
+        "src-livius-place-babylonian-empire",
+        "src-britannica-nabonidus"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
@@ -4358,7 +4364,8 @@
       "label": "During",
       "sourceIds": [
         "src-livius-place-babylon",
-        "src-livius-place-babylonian-empire"
+        "src-livius-place-babylonian-empire",
+        "src-britannica-nabonidus"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
@@ -4551,6 +4558,30 @@
       "id": "src-britannica-code-of-hammurabi",
       "title": "Code of Hammurabi – Britannica",
       "url": "https://www.britannica.com/topic/Code-of-Hammurabi",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-britannica-ashurbanipal",
+      "title": "Ashurbanipal – Britannica",
+      "url": "https://www.britannica.com/biography/Ashurbanipal",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-britannica-cyaxares",
+      "title": "Cyaxares – Britannica",
+      "url": "https://www.britannica.com/biography/Cyaxares",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-britannica-nabonidus",
+      "title": "Nabonidus – Britannica",
+      "url": "https://www.britannica.com/biography/Nabonidus",
       "kind": "scholarly_reference",
       "accessedAt": "2026-11-28",
       "spoilerLevel": 0

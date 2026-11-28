@@ -2461,7 +2461,8 @@
       "directionality": "directed",
       "label": "During",
       "sourceIds": [
-        "src-livius-people-hittites"
+        "src-livius-people-hittites",
+        "src-britannica-battle-of-kadesh"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
@@ -2759,6 +2760,14 @@
       "id": "src-britannica-croesus",
       "title": "Croesus – Britannica",
       "url": "https://www.britannica.com/biography/Croesus",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-britannica-battle-of-kadesh",
+      "title": "Battle of Kadesh – Britannica",
+      "url": "https://www.britannica.com/event/Battle-of-Kadesh",
       "kind": "scholarly_reference",
       "accessedAt": "2026-11-28",
       "spoilerLevel": 0
