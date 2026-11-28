@@ -4,6 +4,8 @@ Changes a visitor or the owner can notice, newest first. Technical decisions are
 
 ## Unreleased
 
+- Five stories of the Sasanian court in the Shahnameh: Mazdak, Bozorgmehr, the game of chess, Kalila and Dimna, and
+  Khosrow and Shirin.
 - Twenty-six reigns of the Shahnameh say how long the king reigned, each in a verse of its own section.
 - Three more stories of the Shahnameh: the twelve combats, the seven labours of Esfandiar and Rostam and Shaghad.
 - Three more stories of the Shahnameh: Kay Kavus and the king of Hamavaran, Kamus of Kashan and the Khaqan of Chin,
