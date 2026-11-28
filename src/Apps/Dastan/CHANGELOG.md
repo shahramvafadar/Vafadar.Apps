@@ -4,6 +4,7 @@ Changes a visitor or the owner can notice, newest first. Technical decisions are
 
 ## Unreleased
 
+- Three new histories: Central Asia and the Silk Road, Armenia, and the Levant.
 - The reign of Bahram Gur told as tales of a king among his people.
 - The reigns of Ardashir and of Eskandar told as stories of the Shahnameh.
 - Five stories of the Sasanian court in the Shahnameh: Mazdak, Bozorgmehr, the game of chess, Kalila and Dimna, and
