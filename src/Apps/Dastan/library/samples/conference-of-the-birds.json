@@ -1,0 +1,2395 @@
+{
+  "schemaVersion": "dastan-pilot-0.2",
+  "datasetId": "conference-of-the-birds",
+  "worldId": "world-manteq-al-tayr",
+  "subjectId": "story-conference-of-the-birds",
+  "documentVersion": "0.1",
+  "preparedAt": "2026-11-28",
+  "status": "source_backed_editorial_sample_complete_arc",
+  "editionContext": {
+    "id": "edition-ganjoor-attar-mt-2026-11-28",
+    "workId": "work-manteq-al-tayr",
+    "baseText": "Ganjoor online transcription of Attar’s Manteq al-tayr, from the assembly of the birds to the thirty birds before the Simorgh.",
+    "baseUrl": "https://ganjoor.net/attar/manteghotteyr",
+    "criticalPrintEdition": "Not independently established for this online transcription.",
+    "scope": "The frame story of Attar’s Conference of the Birds as transcribed on Ganjoor – the assembly, the birds’ excuses, the hoopoe’s answers, the seven valleys and the thirty birds before the Simorgh; the many anecdotes woven into it are left out, and the opening praises too.",
+    "evidencePolicy": "Use actual verse for narrative assertions. Site-generated summaries are not the selected base text.",
+    "calendarMapping": null,
+    "summaryLanguage": "English",
+    "translationPolicy": "Original English paraphrases prepared for this collection; not a quoted modern translation.",
+    "editorialReview": "A specialist edition and verse-locator check remains pending before release."
+  },
+  "spoilerPolicy": {
+    "kind": "minimum_reader_progress_level",
+    "levels": [
+      {
+        "level": 0,
+        "label": "The assembly and the excuses"
+      },
+      {
+        "level": 1,
+        "label": "The seven valleys"
+      },
+      {
+        "level": 2,
+        "label": "Before the Simorgh"
+      }
+    ],
+    "defaultLevel": 0,
+    "rule": "Show a record only when spoilerLevel is at or below the selected boundary and all other publication/access checks pass. Recompute graph layout, labels, counts, media and recommendations after filtering."
+  },
+  "publication": {
+    "state": "editorial_sample",
+    "localDemoAllowed": true,
+    "publicReleaseApproved": false
+  },
+  "inputContract": {
+    "rawDatasetPubliclyServable": false,
+    "reviewerFilesPubliclyServable": false
+  },
+  "sources": [
+    {
+      "id": "src-ganjoor-attar-mt-index",
+      "title": "Ganjoor: Attar, the Conference of the Birds, its sections",
+      "url": "https://ganjoor.net/attar/manteghotteyr",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s01",
+      "title": "Ganjoor: آغازکتاب: مجمع مرغان",
+      "url": "https://ganjoor.net/attar/manteghotteyr/aghazm/sh1",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "آغازکتاب: مجمع مرغان"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s02",
+      "title": "Ganjoor: حکایت سیمرغ: حکایت سیمرغ",
+      "url": "https://ganjoor.net/attar/manteghotteyr/30morgh/sh1",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "حکایت سیمرغ: حکایت سیمرغ"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s03",
+      "title": "Ganjoor: حکایت بلبل: حکایت بلبل",
+      "url": "https://ganjoor.net/attar/manteghotteyr/bolbol/sh1",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "حکایت بلبل: حکایت بلبل"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s04",
+      "title": "Ganjoor: حکایت بلبل: حکایت درویشی که عاشق دختر پادشاه شد",
+      "url": "https://ganjoor.net/attar/manteghotteyr/bolbol/sh2",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "حکایت بلبل: حکایت درویشی که عاشق دختر پادشاه شد"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s05",
+      "title": "Ganjoor: حکایت طوطی: حکایت طوطی",
+      "url": "https://ganjoor.net/attar/manteghotteyr/2t/sh1",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "حکایت طوطی: حکایت طوطی"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s06",
+      "title": "Ganjoor: حکایت طوطی: گفتگوی خضر(ع) با دیوانه‌ای",
+      "url": "https://ganjoor.net/attar/manteghotteyr/2t/sh2",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "حکایت طوطی: گفتگوی خضر(ع) با دیوانه‌ای"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s07",
+      "title": "Ganjoor: حکایت طاووس: حکایت طاووس",
+      "url": "https://ganjoor.net/attar/manteghotteyr/tavoos/sh1",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "حکایت طاووس: حکایت طاووس"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s08",
+      "title": "Ganjoor: حکایت طاووس: قصه رانده شدن آدم از بهشت",
+      "url": "https://ganjoor.net/attar/manteghotteyr/tavoos/sh2",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "حکایت طاووس: قصه رانده شدن آدم از بهشت"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s09",
+      "title": "Ganjoor: حکایت بط: حکایت بط",
+      "url": "https://ganjoor.net/attar/manteghotteyr/bat/sh1",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "حکایت بط: حکایت بط"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s10",
+      "title": "Ganjoor: حکایت بط: عقیدهٔ دیوانه‌ای درباره دو عالم",
+      "url": "https://ganjoor.net/attar/manteghotteyr/bat/sh2",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "حکایت بط: عقیدهٔ دیوانه‌ای درباره دو عالم"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s11",
+      "title": "Ganjoor: داستان کبک: داستان کبک",
+      "url": "https://ganjoor.net/attar/manteghotteyr/kabk/sh1",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "داستان کبک: داستان کبک"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s12",
+      "title": "Ganjoor: داستان کبک: حکایت سلیمان و نگین انگشتری او",
+      "url": "https://ganjoor.net/attar/manteghotteyr/kabk/sh2",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "داستان کبک: حکایت سلیمان و نگین انگشتری او"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s13",
+      "title": "Ganjoor: داستان همای: داستان همای",
+      "url": "https://ganjoor.net/attar/manteghotteyr/homay/sh1",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "داستان همای: داستان همای"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s14",
+      "title": "Ganjoor: داستان همای: احوال سلطان محمود در آن جهان",
+      "url": "https://ganjoor.net/attar/manteghotteyr/homay/sh2",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "داستان همای: احوال سلطان محمود در آن جهان"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s15",
+      "title": "Ganjoor: حکایت باز: حکایت باز",
+      "url": "https://ganjoor.net/attar/manteghotteyr/baaz/sh1",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "حکایت باز: حکایت باز"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s16",
+      "title": "Ganjoor: حکایت باز: حکایت پادشاهی که سیب بر سر غلام خود می‌گذاشت و آن را نشانه می‌گرفت",
+      "url": "https://ganjoor.net/attar/manteghotteyr/baaz/sh2",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "حکایت باز: حکایت پادشاهی که سیب بر سر غلام خود می‌گذاشت و آن را نشانه می‌گرفت"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s17",
+      "title": "Ganjoor: حکایت بوتیمار: حکایت بوتیمار",
+      "url": "https://ganjoor.net/attar/manteghotteyr/bootimar/sh1",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "حکایت بوتیمار: حکایت بوتیمار"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s18",
+      "title": "Ganjoor: حکایت بوتیمار: گفتگوی مرد دیده‌ور با دریا",
+      "url": "https://ganjoor.net/attar/manteghotteyr/bootimar/sh2",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "حکایت بوتیمار: گفتگوی مرد دیده‌ور با دریا"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s19",
+      "title": "Ganjoor: حکایت کوف: حکایت کوف",
+      "url": "https://ganjoor.net/attar/manteghotteyr/koof/sh1",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "حکایت کوف: حکایت کوف"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s20",
+      "title": "Ganjoor: حکایت کوف: حکایت مردی که پس از مرگ حقه‌ای زر او بازمانده بود",
+      "url": "https://ganjoor.net/attar/manteghotteyr/koof/sh2",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "حکایت کوف: حکایت مردی که پس از مرگ حقه‌ای زر او بازمانده بود"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s21",
+      "title": "Ganjoor: حکایت صعوه: حکایت صعوه",
+      "url": "https://ganjoor.net/attar/manteghotteyr/saawe/sh1",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "حکایت صعوه: حکایت صعوه"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s22",
+      "title": "Ganjoor: حکایت صعوه: حکایت یعقوب و فراق یوسف",
+      "url": "https://ganjoor.net/attar/manteghotteyr/saawe/sh2",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "حکایت صعوه: حکایت یعقوب و فراق یوسف"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s23",
+      "title": "Ganjoor: پرسش مرغان: پرسش مرغان",
+      "url": "https://ganjoor.net/attar/manteghotteyr/porsesh/sh1",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "پرسش مرغان: پرسش مرغان"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s24",
+      "title": "Ganjoor: پرسش مرغان: حکایت پادشاهی که بسیار صاحب جمال بود",
+      "url": "https://ganjoor.net/attar/manteghotteyr/porsesh/sh2",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "پرسش مرغان: حکایت پادشاهی که بسیار صاحب جمال بود"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s25",
+      "title": "Ganjoor: پرسش مرغان: حکایت اسکندر که خود به رسولی می‌رفت",
+      "url": "https://ganjoor.net/attar/manteghotteyr/porsesh/sh3",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "پرسش مرغان: حکایت اسکندر که خود به رسولی می‌رفت"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s26",
+      "title": "Ganjoor: پرسش مرغان: حکایت محمود و ایاز",
+      "url": "https://ganjoor.net/attar/manteghotteyr/porsesh/sh4",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "پرسش مرغان: حکایت محمود و ایاز"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s27",
+      "title": "Ganjoor: جواب هدهد: جواب هدهد",
+      "url": "https://ganjoor.net/attar/manteghotteyr/hodhod/sh1",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "جواب هدهد: جواب هدهد"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s28",
+      "title": "Ganjoor: جواب هدهد: حکایت شیخ سمعان",
+      "url": "https://ganjoor.net/attar/manteghotteyr/hodhod/sh2",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "جواب هدهد: حکایت شیخ سمعان"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s29",
+      "title": "Ganjoor: عزم راه کردن مرغان: عزم راه کردن مرغان",
+      "url": "https://ganjoor.net/attar/manteghotteyr/azm-rah/sh1",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "عزم راه کردن مرغان: عزم راه کردن مرغان"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s30",
+      "title": "Ganjoor: عزم راه کردن مرغان: تحیر بایزید",
+      "url": "https://ganjoor.net/attar/manteghotteyr/azm-rah/sh2",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "عزم راه کردن مرغان: تحیر بایزید"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s31",
+      "title": "Ganjoor: عذر آوردن مرغان: حکایت مسعود و کودک ماهیگیر",
+      "url": "https://ganjoor.net/attar/manteghotteyr/ozr-morghan/sh1",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "عذر آوردن مرغان: حکایت مسعود و کودک ماهیگیر"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s32",
+      "title": "Ganjoor: عذر آوردن مرغان: حکایت خونیی که به بهشت رفت",
+      "url": "https://ganjoor.net/attar/manteghotteyr/ozr-morghan/sh2",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "عذر آوردن مرغان: حکایت خونیی که به بهشت رفت"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s33",
+      "title": "Ganjoor: عذر آوردن مرغان: حکایت سلطان محمود و خارکن",
+      "url": "https://ganjoor.net/attar/manteghotteyr/ozr-morghan/sh3",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "عذر آوردن مرغان: حکایت سلطان محمود و خارکن"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s34",
+      "title": "Ganjoor: عذر آوردن مرغان: حکایت شیخ نوقانی",
+      "url": "https://ganjoor.net/attar/manteghotteyr/ozr-morghan/sh4",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "عذر آوردن مرغان: حکایت شیخ نوقانی"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s35",
+      "title": "Ganjoor: عذر آوردن مرغان: حکایت دیوانه‌ای برهنه که جبه‌ای ژنده به او بخشیدند",
+      "url": "https://ganjoor.net/attar/manteghotteyr/ozr-morghan/sh5",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "عذر آوردن مرغان: حکایت دیوانه‌ای برهنه که جبه‌ای ژنده به او بخشیدند"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s36",
+      "title": "Ganjoor: عذر آوردن مرغان: به کعبه رفتن رابعه",
+      "url": "https://ganjoor.net/attar/manteghotteyr/ozr-morghan/sh6",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "عذر آوردن مرغان: به کعبه رفتن رابعه"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s37",
+      "title": "Ganjoor: عذر آوردن مرغان: حکایت دیوانه‌ای که از مگس و کیک در عذاب بود",
+      "url": "https://ganjoor.net/attar/manteghotteyr/ozr-morghan/sh7",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "عذر آوردن مرغان: حکایت دیوانه‌ای که از مگس و کیک در عذاب بود"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s38",
+      "title": "Ganjoor: عذر آوردن مرغان: حکایت مرد توبه شکن",
+      "url": "https://ganjoor.net/attar/manteghotteyr/ozr-morghan/sh8",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "عذر آوردن مرغان: حکایت مرد توبه شکن"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s39",
+      "title": "Ganjoor: عذر آوردن مرغان: حکایت مرد بت پرستی که بت را خطاب میکرد و خدا خطابش را لبیک گفت",
+      "url": "https://ganjoor.net/attar/manteghotteyr/ozr-morghan/sh9",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "عذر آوردن مرغان: حکایت مرد بت پرستی که بت را خطاب میکرد و خدا خطابش را لبیک گفت"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s40",
+      "title": "Ganjoor: عذر آوردن مرغان: حکایت صوفی و انگبین فروش",
+      "url": "https://ganjoor.net/attar/manteghotteyr/ozr-morghan/sh10",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "عذر آوردن مرغان: حکایت صوفی و انگبین فروش"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s41",
+      "title": "Ganjoor: عذر آوردن مرغان: حکایت موسی و قارون",
+      "url": "https://ganjoor.net/attar/manteghotteyr/ozr-morghan/sh11",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "عذر آوردن مرغان: حکایت موسی و قارون"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s42",
+      "title": "Ganjoor: عذر آوردن مرغان: حکایت زاهدی خودپسند که از مرده‌ای احتراز جست",
+      "url": "https://ganjoor.net/attar/manteghotteyr/ozr-morghan/sh12",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "عذر آوردن مرغان: حکایت زاهدی خودپسند که از مرده‌ای احتراز جست"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s43",
+      "title": "Ganjoor: عذر آوردن مرغان: گفتهٔ عباسه دربارهٔ روز رستخیز",
+      "url": "https://ganjoor.net/attar/manteghotteyr/ozr-morghan/sh13",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "عذر آوردن مرغان: گفتهٔ عباسه دربارهٔ روز رستخیز"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s44",
+      "title": "Ganjoor: عذر آوردن مرغان: گم‌شدن شبلی از بغداد",
+      "url": "https://ganjoor.net/attar/manteghotteyr/ozr-morghan/sh14",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "عذر آوردن مرغان: گم‌شدن شبلی از بغداد"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s45",
+      "title": "Ganjoor: عذر آوردن مرغان: خصومت دو مرقع پوش",
+      "url": "https://ganjoor.net/attar/manteghotteyr/ozr-morghan/sh15",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "عذر آوردن مرغان: خصومت دو مرقع پوش"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s46",
+      "title": "Ganjoor: عذر آوردن مرغان: حکایت مفلسی که عاشق شاه مصر شد",
+      "url": "https://ganjoor.net/attar/manteghotteyr/ozr-morghan/sh16",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "عذر آوردن مرغان: حکایت مفلسی که عاشق شاه مصر شد"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s47",
+      "title": "Ganjoor: عذر آوردن مرغان: حکایت گورکنی که عمر دراز یافت",
+      "url": "https://ganjoor.net/attar/manteghotteyr/ozr-morghan/sh17",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "عذر آوردن مرغان: حکایت گورکنی که عمر دراز یافت"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s48",
+      "title": "Ganjoor: عذر آوردن مرغان: گفتار عباسه دربارهٔ نفس",
+      "url": "https://ganjoor.net/attar/manteghotteyr/ozr-morghan/sh18",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "عذر آوردن مرغان: گفتار عباسه دربارهٔ نفس"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s49",
+      "title": "Ganjoor: عذر آوردن مرغان: گفتگوی سالک ژنده‌پوش با پادشاه",
+      "url": "https://ganjoor.net/attar/manteghotteyr/ozr-morghan/sh19",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "عذر آوردن مرغان: گفتگوی سالک ژنده‌پوش با پادشاه"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s50",
+      "title": "Ganjoor: عذر آوردن مرغان: حکایت دو روباه که شکار خسرو شدند",
+      "url": "https://ganjoor.net/attar/manteghotteyr/ozr-morghan/sh20",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "عذر آوردن مرغان: حکایت دو روباه که شکار خسرو شدند"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s51",
+      "title": "Ganjoor: عذر آوردن مرغان: حکایت غافلی که از ابلیس گله داشت",
+      "url": "https://ganjoor.net/attar/manteghotteyr/ozr-morghan/sh21",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "عذر آوردن مرغان: حکایت غافلی که از ابلیس گله داشت"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s52",
+      "title": "Ganjoor: عذر آوردن مرغان: احوال مالک دینار",
+      "url": "https://ganjoor.net/attar/manteghotteyr/ozr-morghan/sh22",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "عذر آوردن مرغان: احوال مالک دینار"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s53",
+      "title": "Ganjoor: عذر آوردن مرغان: پند دیوانه‌ای با خواجه‌ای ناسپاس",
+      "url": "https://ganjoor.net/attar/manteghotteyr/ozr-morghan/sh23",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "عذر آوردن مرغان: پند دیوانه‌ای با خواجه‌ای ناسپاس"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s54",
+      "title": "Ganjoor: عذر آوردن مرغان: گفتار مردی پاک‌دین",
+      "url": "https://ganjoor.net/attar/manteghotteyr/ozr-morghan/sh24",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "عذر آوردن مرغان: گفتار مردی پاک‌دین"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s55",
+      "title": "Ganjoor: عذر آوردن مرغان: حکایت نومریدی که زر از شیخ خود پنهان می‌داشت",
+      "url": "https://ganjoor.net/attar/manteghotteyr/ozr-morghan/sh25",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "عذر آوردن مرغان: حکایت نومریدی که زر از شیخ خود پنهان می‌داشت"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s56",
+      "title": "Ganjoor: عذر آوردن مرغان: نکته‌ای که شیخ بصره از رابعه پرسید",
+      "url": "https://ganjoor.net/attar/manteghotteyr/ozr-morghan/sh26",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "عذر آوردن مرغان: نکته‌ای که شیخ بصره از رابعه پرسید"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s57",
+      "title": "Ganjoor: عذر آوردن مرغان: عابدی که پس از سالها عبادت به نوای مرغی دل خوش کرده بود",
+      "url": "https://ganjoor.net/attar/manteghotteyr/ozr-morghan/sh27",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "عذر آوردن مرغان: عابدی که پس از سالها عبادت به نوای مرغی دل خوش کرده بود"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s58",
+      "title": "Ganjoor: عذر آوردن مرغان: حکایت شهریاری که قصری زرنگار کرد",
+      "url": "https://ganjoor.net/attar/manteghotteyr/ozr-morghan/sh28",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "عذر آوردن مرغان: حکایت شهریاری که قصری زرنگار کرد"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s59",
+      "title": "Ganjoor: عذر آوردن مرغان: حکایت بازاریی که سرای زرنگار کرد",
+      "url": "https://ganjoor.net/attar/manteghotteyr/ozr-morghan/sh29",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "عذر آوردن مرغان: حکایت بازاریی که سرای زرنگار کرد"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s60",
+      "title": "Ganjoor: عذر آوردن مرغان: حکایت عنکبوت و خانهٔ او",
+      "url": "https://ganjoor.net/attar/manteghotteyr/ozr-morghan/sh30",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "عذر آوردن مرغان: حکایت عنکبوت و خانهٔ او"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s61",
+      "title": "Ganjoor: عذر آوردن مرغان: حکایت مردی گران جان که در بیابان به درویشی رسید",
+      "url": "https://ganjoor.net/attar/manteghotteyr/ozr-morghan/sh31",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "عذر آوردن مرغان: حکایت مردی گران جان که در بیابان به درویشی رسید"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s62",
+      "title": "Ganjoor: عذر آوردن مرغان: سوگواری مردی که بی‌قرار و پند بیدلی به او",
+      "url": "https://ganjoor.net/attar/manteghotteyr/ozr-morghan/sh32",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "عذر آوردن مرغان: سوگواری مردی که بی‌قرار و پند بیدلی به او"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s63",
+      "title": "Ganjoor: عذر آوردن مرغان: حکایت غافلی که عود می‌سوخت",
+      "url": "https://ganjoor.net/attar/manteghotteyr/ozr-morghan/sh33",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "عذر آوردن مرغان: حکایت غافلی که عود می‌سوخت"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s64",
+      "title": "Ganjoor: عذر آوردن مرغان: حکایت دردمندی که از مرگ دوستش پیش شبلی گریه می‌کرد",
+      "url": "https://ganjoor.net/attar/manteghotteyr/ozr-morghan/sh34",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "عذر آوردن مرغان: حکایت دردمندی که از مرگ دوستش پیش شبلی گریه می‌کرد"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s65",
+      "title": "Ganjoor: عذر آوردن مرغان: حکایت تاجری که از فروختن کنیز خود پشیمان شد",
+      "url": "https://ganjoor.net/attar/manteghotteyr/ozr-morghan/sh35",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "عذر آوردن مرغان: حکایت تاجری که از فروختن کنیز خود پشیمان شد"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s66",
+      "title": "Ganjoor: عذر آوردن مرغان: حکایت خسروی که سگ تازی خود را رها کرد",
+      "url": "https://ganjoor.net/attar/manteghotteyr/ozr-morghan/sh36",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "عذر آوردن مرغان: حکایت خسروی که سگ تازی خود را رها کرد"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s67",
+      "title": "Ganjoor: عذر آوردن مرغان: حکایت حلاج که در دم مرگ روی خود را به خون خود سرخ کرد",
+      "url": "https://ganjoor.net/attar/manteghotteyr/ozr-morghan/sh37",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "عذر آوردن مرغان: حکایت حلاج که در دم مرگ روی خود را به خون خود سرخ کرد"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s68",
+      "title": "Ganjoor: عذر آوردن مرغان: حکایت جنید که سر پسرش را بریدند",
+      "url": "https://ganjoor.net/attar/manteghotteyr/ozr-morghan/sh38",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "عذر آوردن مرغان: حکایت جنید که سر پسرش را بریدند"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s69",
+      "title": "Ganjoor: عذر آوردن مرغان: حکایت مرگ ققنس",
+      "url": "https://ganjoor.net/attar/manteghotteyr/ozr-morghan/sh39",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "عذر آوردن مرغان: حکایت مرگ ققنس"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s70",
+      "title": "Ganjoor: عذر آوردن مرغان: سوگواری پسری که در مرگ پدر",
+      "url": "https://ganjoor.net/attar/manteghotteyr/ozr-morghan/sh40",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "عذر آوردن مرغان: سوگواری پسری که در مرگ پدر"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s71",
+      "title": "Ganjoor: عذر آوردن مرغان: گفتار نایبی در دم مرگ",
+      "url": "https://ganjoor.net/attar/manteghotteyr/ozr-morghan/sh41",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "عذر آوردن مرغان: گفتار نایبی در دم مرگ"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s72",
+      "title": "Ganjoor: عذر آوردن مرغان: گفتگوی عیسی با خم آب",
+      "url": "https://ganjoor.net/attar/manteghotteyr/ozr-morghan/sh42",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "عذر آوردن مرغان: گفتگوی عیسی با خم آب"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s73",
+      "title": "Ganjoor: عذر آوردن مرغان: گفتگوی سقراط با شاگردش در دم مرگ",
+      "url": "https://ganjoor.net/attar/manteghotteyr/ozr-morghan/sh43",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "عذر آوردن مرغان: گفتگوی سقراط با شاگردش در دم مرگ"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s74",
+      "title": "Ganjoor: عذر آوردن مرغان: راه‌بینی که از دست کسی شربت نمی‌خورد",
+      "url": "https://ganjoor.net/attar/manteghotteyr/ozr-morghan/sh44",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "عذر آوردن مرغان: راه‌بینی که از دست کسی شربت نمی‌خورد"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s75",
+      "title": "Ganjoor: عذر آوردن مرغان: حکایت چاکری که از دست شاه میوهٔ تلخی را با رغبت خورد",
+      "url": "https://ganjoor.net/attar/manteghotteyr/ozr-morghan/sh45",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "عذر آوردن مرغان: حکایت چاکری که از دست شاه میوهٔ تلخی را با رغبت خورد"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s76",
+      "title": "Ganjoor: عذر آوردن مرغان: گفتار مردی صوفی از روزگار خود",
+      "url": "https://ganjoor.net/attar/manteghotteyr/ozr-morghan/sh46",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "عذر آوردن مرغان: گفتار مردی صوفی از روزگار خود"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s77",
+      "title": "Ganjoor: عذر آوردن مرغان: حکایت پیرزنی که از شیخ مهنه دعای خوشدلی خواست",
+      "url": "https://ganjoor.net/attar/manteghotteyr/ozr-morghan/sh47",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "عذر آوردن مرغان: حکایت پیرزنی که از شیخ مهنه دعای خوشدلی خواست"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s78",
+      "title": "Ganjoor: عذر آوردن مرغان: گفتار جنید دربارهٔ خوشدلی",
+      "url": "https://ganjoor.net/attar/manteghotteyr/ozr-morghan/sh48",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "عذر آوردن مرغان: گفتار جنید دربارهٔ خوشدلی"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s79",
+      "title": "Ganjoor: عذر آوردن مرغان: حکایت خفاشی که به طلب خورشید پرواز می‌کرد",
+      "url": "https://ganjoor.net/attar/manteghotteyr/ozr-morghan/sh49",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "عذر آوردن مرغان: حکایت خفاشی که به طلب خورشید پرواز می‌کرد"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s80",
+      "title": "Ganjoor: عذر آوردن مرغان: حکایت خسروی که به استقبالش شهر را آراسته بودند و او فقط به آرایش زندانیان توجه کرد",
+      "url": "https://ganjoor.net/attar/manteghotteyr/ozr-morghan/sh50",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "عذر آوردن مرغان: حکایت خسروی که به استقبالش شهر را آراسته بودند و او فقط به آرایش زندانیان توجه کرد"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s81",
+      "title": "Ganjoor: عذر آوردن مرغان: حکایت خواجه‌ای که بایزید و ترمذی را در خواب دید",
+      "url": "https://ganjoor.net/attar/manteghotteyr/ozr-morghan/sh51",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "عذر آوردن مرغان: حکایت خواجه‌ای که بایزید و ترمذی را در خواب دید"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s82",
+      "title": "Ganjoor: عذر آوردن مرغان: گفتار شیخ خرقان در دم آخر",
+      "url": "https://ganjoor.net/attar/manteghotteyr/ozr-morghan/sh52",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "عذر آوردن مرغان: گفتار شیخ خرقان در دم آخر"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s83",
+      "title": "Ganjoor: عذر آوردن مرغان: حکایت بنده‌ای که با خلعت شاه گرد راه از خود پاک کرد و بردارش کردند",
+      "url": "https://ganjoor.net/attar/manteghotteyr/ozr-morghan/sh53",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "عذر آوردن مرغان: حکایت بنده‌ای که با خلعت شاه گرد راه از خود پاک کرد و بردارش کردند"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s84",
+      "title": "Ganjoor: عذر آوردن مرغان: دو چیزی که پیر ترکستان دوست میداشت",
+      "url": "https://ganjoor.net/attar/manteghotteyr/ozr-morghan/sh54",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "عذر آوردن مرغان: دو چیزی که پیر ترکستان دوست میداشت"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s85",
+      "title": "Ganjoor: عذر آوردن مرغان: حکایت بادنجان خوردن شیخ خرقانی",
+      "url": "https://ganjoor.net/attar/manteghotteyr/ozr-morghan/sh55",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "عذر آوردن مرغان: حکایت بادنجان خوردن شیخ خرقانی"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s86",
+      "title": "Ganjoor: عذر آوردن مرغان: حکایت ذالنون که چهل مرقع پوش را که جان داده بودند دید",
+      "url": "https://ganjoor.net/attar/manteghotteyr/ozr-morghan/sh56",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "عذر آوردن مرغان: حکایت ذالنون که چهل مرقع پوش را که جان داده بودند دید"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s87",
+      "title": "Ganjoor: عذر آوردن مرغان: دولتی که سحرهٔ فرعون یافتند",
+      "url": "https://ganjoor.net/attar/manteghotteyr/ozr-morghan/sh57",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "عذر آوردن مرغان: دولتی که سحرهٔ فرعون یافتند"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s88",
+      "title": "Ganjoor: عذر آوردن مرغان: حکایت پیرزنی که به ده کلاوه ریسمان خریدار یوسف شد",
+      "url": "https://ganjoor.net/attar/manteghotteyr/ozr-morghan/sh58",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "عذر آوردن مرغان: حکایت پیرزنی که به ده کلاوه ریسمان خریدار یوسف شد"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s89",
+      "title": "Ganjoor: عذر آوردن مرغان: گفتگوی مردی درویش با ابراهیم ادهم دربارهٔ فقر",
+      "url": "https://ganjoor.net/attar/manteghotteyr/ozr-morghan/sh59",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "عذر آوردن مرغان: گفتگوی مردی درویش با ابراهیم ادهم دربارهٔ فقر"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s90",
+      "title": "Ganjoor: عذر آوردن مرغان: گفتگوی شیخ غوری با سنجر",
+      "url": "https://ganjoor.net/attar/manteghotteyr/ozr-morghan/sh60",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "عذر آوردن مرغان: گفتگوی شیخ غوری با سنجر"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s91",
+      "title": "Ganjoor: عذر آوردن مرغان: سخن دیوانه‌ای دربارهٔ عالم",
+      "url": "https://ganjoor.net/attar/manteghotteyr/ozr-morghan/sh61",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "عذر آوردن مرغان: سخن دیوانه‌ای دربارهٔ عالم"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s92",
+      "title": "Ganjoor: عذر آوردن مرغان: حکایت احمد حنبل که پیش بشر حافی می‌رفت",
+      "url": "https://ganjoor.net/attar/manteghotteyr/ozr-morghan/sh62",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "عذر آوردن مرغان: حکایت احمد حنبل که پیش بشر حافی می‌رفت"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s93",
+      "title": "Ganjoor: عذر آوردن مرغان: حکایت پادشاه هندوان که اسیر محمود گشت و مسلمان شد",
+      "url": "https://ganjoor.net/attar/manteghotteyr/ozr-morghan/sh63",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "عذر آوردن مرغان: حکایت پادشاه هندوان که اسیر محمود گشت و مسلمان شد"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s94",
+      "title": "Ganjoor: عذر آوردن مرغان: حکایت مردی غازی و مردی کافر که مهلت نماز به یکدیگر دادند",
+      "url": "https://ganjoor.net/attar/manteghotteyr/ozr-morghan/sh64",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "عذر آوردن مرغان: حکایت مردی غازی و مردی کافر که مهلت نماز به یکدیگر دادند"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s95",
+      "title": "Ganjoor: عذر آوردن مرغان: حکایت یوسف و ده برادرش که در قحطی به چاره جویی پیش او آمدند و گفتگوی آنها",
+      "url": "https://ganjoor.net/attar/manteghotteyr/ozr-morghan/sh65",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "عذر آوردن مرغان: حکایت یوسف و ده برادرش که در قحطی به چاره جویی پیش او آمدند و گفتگوی آنها"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s96",
+      "title": "Ganjoor: عذر آوردن مرغان: حکایت غلامان عمید خراسان و دیوانهٔ ژنده‌پوش",
+      "url": "https://ganjoor.net/attar/manteghotteyr/ozr-morghan/sh66",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "عذر آوردن مرغان: حکایت غلامان عمید خراسان و دیوانهٔ ژنده‌پوش"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s97",
+      "title": "Ganjoor: عذر آوردن مرغان: حکایت دیوانه‌ای که از سرما به ویرانه‌ای پناه برد و خشتی بر سرش خورد",
+      "url": "https://ganjoor.net/attar/manteghotteyr/ozr-morghan/sh67",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "عذر آوردن مرغان: حکایت دیوانه‌ای که از سرما به ویرانه‌ای پناه برد و خشتی بر سرش خورد"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s98",
+      "title": "Ganjoor: عذر آوردن مرغان: حکایت مردی که خری به عاریت گرفت و آنرا گرگ درید",
+      "url": "https://ganjoor.net/attar/manteghotteyr/ozr-morghan/sh68",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "عذر آوردن مرغان: حکایت مردی که خری به عاریت گرفت و آنرا گرگ درید"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s99",
+      "title": "Ganjoor: عذر آوردن مرغان: قحطی مصر و مردن مردم و گفتهٔ مرد دیوانه",
+      "url": "https://ganjoor.net/attar/manteghotteyr/ozr-morghan/sh69",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "عذر آوردن مرغان: قحطی مصر و مردن مردم و گفتهٔ مرد دیوانه"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s100",
+      "title": "Ganjoor: عذر آوردن مرغان: حکایت دیوانه‌ای که تگرگی بر سرش خورد و گمان برد کودکان بر سر او سنگ می‌زنند",
+      "url": "https://ganjoor.net/attar/manteghotteyr/ozr-morghan/sh70",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "عذر آوردن مرغان: حکایت دیوانه‌ای که تگرگی بر سرش خورد و گمان برد کودکان بر سر او سنگ می‌زنند"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s101",
+      "title": "Ganjoor: عذر آوردن مرغان: گفتهٔ واسطی که گذارش بر گور جهودان افتاد",
+      "url": "https://ganjoor.net/attar/manteghotteyr/ozr-morghan/sh71",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "عذر آوردن مرغان: گفتهٔ واسطی که گذارش بر گور جهودان افتاد"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s102",
+      "title": "Ganjoor: عذر آوردن مرغان: پاسخ بایزید به نکیر و منکر",
+      "url": "https://ganjoor.net/attar/manteghotteyr/ozr-morghan/sh72",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "عذر آوردن مرغان: پاسخ بایزید به نکیر و منکر"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s103",
+      "title": "Ganjoor: عذر آوردن مرغان: حکایت درویش حق‌جو و راز و نیاز او",
+      "url": "https://ganjoor.net/attar/manteghotteyr/ozr-morghan/sh73",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "عذر آوردن مرغان: حکایت درویش حق‌جو و راز و نیاز او"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s104",
+      "title": "Ganjoor: عذر آوردن مرغان: حکایت محمود که مهمان گلخن تاب شد",
+      "url": "https://ganjoor.net/attar/manteghotteyr/ozr-morghan/sh74",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "عذر آوردن مرغان: حکایت محمود که مهمان گلخن تاب شد"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s105",
+      "title": "Ganjoor: عذر آوردن مرغان: سقایی که از سقای دیگر آب خواست",
+      "url": "https://ganjoor.net/attar/manteghotteyr/ozr-morghan/sh75",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "عذر آوردن مرغان: سقایی که از سقای دیگر آب خواست"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s106",
+      "title": "Ganjoor: عذر آوردن مرغان: حکایت شیخ بوبکر نشابوری که خرش بر لاف زدن او بادی رها کرد",
+      "url": "https://ganjoor.net/attar/manteghotteyr/ozr-morghan/sh76",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "عذر آوردن مرغان: حکایت شیخ بوبکر نشابوری که خرش بر لاف زدن او بادی رها کرد"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s107",
+      "title": "Ganjoor: عذر آوردن مرغان: حکایت رازجویی موسی از ابلیس",
+      "url": "https://ganjoor.net/attar/manteghotteyr/ozr-morghan/sh77",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "عذر آوردن مرغان: حکایت رازجویی موسی از ابلیس"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s108",
+      "title": "Ganjoor: عذر آوردن مرغان: عقیدهٔ مردی پاک‌دین دربارهٔ مبتدی",
+      "url": "https://ganjoor.net/attar/manteghotteyr/ozr-morghan/sh78",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "عذر آوردن مرغان: عقیدهٔ مردی پاک‌دین دربارهٔ مبتدی"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s109",
+      "title": "Ganjoor: عذر آوردن مرغان: شیخی که از سگی پلید دامن در نچید",
+      "url": "https://ganjoor.net/attar/manteghotteyr/ozr-morghan/sh79",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "عذر آوردن مرغان: شیخی که از سگی پلید دامن در نچید"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s110",
+      "title": "Ganjoor: عذر آوردن مرغان: حکایت عابدی که در زمان موسی مشغول ریش خود بود",
+      "url": "https://ganjoor.net/attar/manteghotteyr/ozr-morghan/sh80",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "عذر آوردن مرغان: حکایت عابدی که در زمان موسی مشغول ریش خود بود"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s111",
+      "title": "Ganjoor: عذر آوردن مرغان: حکایت ابلهی که در آب افتاد و ریش بزرگش وبال او بود",
+      "url": "https://ganjoor.net/attar/manteghotteyr/ozr-morghan/sh81",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "عذر آوردن مرغان: حکایت ابلهی که در آب افتاد و ریش بزرگش وبال او بود"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s112",
+      "title": "Ganjoor: عذر آوردن مرغان: حکایت صوفیی که هرگاه جامه می‌شست باران می‌آمد",
+      "url": "https://ganjoor.net/attar/manteghotteyr/ozr-morghan/sh82",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "عذر آوردن مرغان: حکایت صوفیی که هرگاه جامه می‌شست باران می‌آمد"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s113",
+      "title": "Ganjoor: عذر آوردن مرغان: حکایت دیوانه‌ای که در کوهسار با پلنگان انس کرده بود",
+      "url": "https://ganjoor.net/attar/manteghotteyr/ozr-morghan/sh83",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "عذر آوردن مرغان: حکایت دیوانه‌ای که در کوهسار با پلنگان انس کرده بود"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s114",
+      "title": "Ganjoor: عذر آوردن مرغان: حکایت عزیزی که از داشتن خداوند شادی میکرد",
+      "url": "https://ganjoor.net/attar/manteghotteyr/ozr-morghan/sh84",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "عذر آوردن مرغان: حکایت عزیزی که از داشتن خداوند شادی میکرد"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s115",
+      "title": "Ganjoor: عذر آوردن مرغان: حکایت مستی که مست دیگر را بر مستی ملامت میکرد",
+      "url": "https://ganjoor.net/attar/manteghotteyr/ozr-morghan/sh85",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "عذر آوردن مرغان: حکایت مستی که مست دیگر را بر مستی ملامت میکرد"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s116",
+      "title": "Ganjoor: عذر آوردن مرغان: حکایت عاشقی که عیب چشم یار را پس از نقصان عشق دید",
+      "url": "https://ganjoor.net/attar/manteghotteyr/ozr-morghan/sh86",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "عذر آوردن مرغان: حکایت عاشقی که عیب چشم یار را پس از نقصان عشق دید"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s117",
+      "title": "Ganjoor: عذر آوردن مرغان: حکایت محتسبی که مستی را میزد و گفتار آن مست",
+      "url": "https://ganjoor.net/attar/manteghotteyr/ozr-morghan/sh87",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "عذر آوردن مرغان: حکایت محتسبی که مستی را میزد و گفتار آن مست"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s118",
+      "title": "Ganjoor: عذر آوردن مرغان: گفتهٔ بوعلی رودبار در وقت مرگ",
+      "url": "https://ganjoor.net/attar/manteghotteyr/ozr-morghan/sh88",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "عذر آوردن مرغان: گفتهٔ بوعلی رودبار در وقت مرگ"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s119",
+      "title": "Ganjoor: عذر آوردن مرغان: پیام خداوند به بندگان توسط داود",
+      "url": "https://ganjoor.net/attar/manteghotteyr/ozr-morghan/sh89",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "عذر آوردن مرغان: پیام خداوند به بندگان توسط داود"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s120",
+      "title": "Ganjoor: عذر آوردن مرغان: نارضا بودن ایاز از اینکه محمود سلطنت را به او داد",
+      "url": "https://ganjoor.net/attar/manteghotteyr/ozr-morghan/sh90",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "عذر آوردن مرغان: نارضا بودن ایاز از اینکه محمود سلطنت را به او داد"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s121",
+      "title": "Ganjoor: عذر آوردن مرغان: مناجات رابعه با خداوند",
+      "url": "https://ganjoor.net/attar/manteghotteyr/ozr-morghan/sh91",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "عذر آوردن مرغان: مناجات رابعه با خداوند"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s122",
+      "title": "Ganjoor: عذر آوردن مرغان: خطاب خالق با داود",
+      "url": "https://ganjoor.net/attar/manteghotteyr/ozr-morghan/sh92",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "عذر آوردن مرغان: خطاب خالق با داود"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s123",
+      "title": "Ganjoor: عذر آوردن مرغان: حکایت محمود که لات را به هندوان نفروخت و آنرا سوزاند",
+      "url": "https://ganjoor.net/attar/manteghotteyr/ozr-morghan/sh93",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "عذر آوردن مرغان: حکایت محمود که لات را به هندوان نفروخت و آنرا سوزاند"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s124",
+      "title": "Ganjoor: عذر آوردن مرغان: حکایت محمود که برای فتح غزنین نذر کرد غنایم را به درویشان بدهد",
+      "url": "https://ganjoor.net/attar/manteghotteyr/ozr-morghan/sh94",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "عذر آوردن مرغان: حکایت محمود که برای فتح غزنین نذر کرد غنایم را به درویشان بدهد"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s125",
+      "title": "Ganjoor: عذر آوردن مرغان: حکایت چوب خوردن یوسف به دستور زلیخا",
+      "url": "https://ganjoor.net/attar/manteghotteyr/ozr-morghan/sh95",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "عذر آوردن مرغان: حکایت چوب خوردن یوسف به دستور زلیخا"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s126",
+      "title": "Ganjoor: عذر آوردن مرغان: حکایت خواجه‌ای که از غلامش خواست او را برای نماز بیدار کند",
+      "url": "https://ganjoor.net/attar/manteghotteyr/ozr-morghan/sh96",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "عذر آوردن مرغان: حکایت خواجه‌ای که از غلامش خواست او را برای نماز بیدار کند"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s127",
+      "title": "Ganjoor: عذر آوردن مرغان: گفتار بوعلی طوسی دربارهٔ اهل جنت و اهل دوزخ",
+      "url": "https://ganjoor.net/attar/manteghotteyr/ozr-morghan/sh97",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "عذر آوردن مرغان: گفتار بوعلی طوسی دربارهٔ اهل جنت و اهل دوزخ"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s128",
+      "title": "Ganjoor: عذر آوردن مرغان: حکایت مردی که از نبی اجازهٔ نماز بر مصلایی گرفت",
+      "url": "https://ganjoor.net/attar/manteghotteyr/ozr-morghan/sh98",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "عذر آوردن مرغان: حکایت مردی که از نبی اجازهٔ نماز بر مصلایی گرفت"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s129",
+      "title": "Ganjoor: بیان وادی طلب: بیان وادی طلب",
+      "url": "https://ganjoor.net/attar/manteghotteyr/vadi-talab/sh1",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بیان وادی طلب: بیان وادی طلب"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s130",
+      "title": "Ganjoor: بیان وادی طلب: حکایت سجده نکردن ابلیس بر آدم",
+      "url": "https://ganjoor.net/attar/manteghotteyr/vadi-talab/sh2",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بیان وادی طلب: حکایت سجده نکردن ابلیس بر آدم"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s131",
+      "title": "Ganjoor: بیان وادی طلب: حکایت شبلی که گاه مردن زنار بسته بود",
+      "url": "https://ganjoor.net/attar/manteghotteyr/vadi-talab/sh3",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بیان وادی طلب: حکایت شبلی که گاه مردن زنار بسته بود"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s132",
+      "title": "Ganjoor: بیان وادی طلب: حکایت مجنون که خاک می‌بیخت تا لیلی را بیابد",
+      "url": "https://ganjoor.net/attar/manteghotteyr/vadi-talab/sh4",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بیان وادی طلب: حکایت مجنون که خاک می‌بیخت تا لیلی را بیابد"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s133",
+      "title": "Ganjoor: بیان وادی طلب: گفتار یوسف همدان دربارهٔ صبر",
+      "url": "https://ganjoor.net/attar/manteghotteyr/vadi-talab/sh5",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بیان وادی طلب: گفتار یوسف همدان دربارهٔ صبر"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s134",
+      "title": "Ganjoor: بیان وادی طلب: گفتگوی شیخ ابوسعید مهنه با پیری روشن‌ضمیر دربارهٔ صبر",
+      "url": "https://ganjoor.net/attar/manteghotteyr/vadi-talab/sh6",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بیان وادی طلب: گفتگوی شیخ ابوسعید مهنه با پیری روشن‌ضمیر دربارهٔ صبر"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s135",
+      "title": "Ganjoor: بیان وادی طلب: حکایت محمود و مردی خاک‌بیز",
+      "url": "https://ganjoor.net/attar/manteghotteyr/vadi-talab/sh7",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بیان وادی طلب: حکایت محمود و مردی خاک‌بیز"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s136",
+      "title": "Ganjoor: بیان وادی طلب: حکایت مردی که گشایش میخواست و جواب رابعه به او",
+      "url": "https://ganjoor.net/attar/manteghotteyr/vadi-talab/sh8",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بیان وادی طلب: حکایت مردی که گشایش میخواست و جواب رابعه به او"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s137",
+      "title": "Ganjoor: بیان وادی عشق: بیان وادی عشق",
+      "url": "https://ganjoor.net/attar/manteghotteyr/vadi-eshgh/sh1",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بیان وادی عشق: بیان وادی عشق"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s138",
+      "title": "Ganjoor: بیان وادی عشق: حکایت خواجه‌ای که عاشق کودکی فقاع فروش شد",
+      "url": "https://ganjoor.net/attar/manteghotteyr/vadi-eshgh/sh2",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بیان وادی عشق: حکایت خواجه‌ای که عاشق کودکی فقاع فروش شد"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s139",
+      "title": "Ganjoor: بیان وادی عشق: حکایت مجنون که پوست پوشید و با گوسفندان به کوی لیلی رفت",
+      "url": "https://ganjoor.net/attar/manteghotteyr/vadi-eshgh/sh3",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بیان وادی عشق: حکایت مجنون که پوست پوشید و با گوسفندان به کوی لیلی رفت"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s140",
+      "title": "Ganjoor: بیان وادی عشق: حکایت مفلسی که عاشق ایاز شد و گفتگوی او با محمود",
+      "url": "https://ganjoor.net/attar/manteghotteyr/vadi-eshgh/sh4",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بیان وادی عشق: حکایت مفلسی که عاشق ایاز شد و گفتگوی او با محمود"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s141",
+      "title": "Ganjoor: بیان وادی عشق: حکایت عربی که در عجم افتاد و سر گذشت او با قلندران",
+      "url": "https://ganjoor.net/attar/manteghotteyr/vadi-eshgh/sh5",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بیان وادی عشق: حکایت عربی که در عجم افتاد و سر گذشت او با قلندران"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s142",
+      "title": "Ganjoor: بیان وادی عشق: حکایت عاشقی که قصد کشتن معشوق بیمار را کرد",
+      "url": "https://ganjoor.net/attar/manteghotteyr/vadi-eshgh/sh6",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بیان وادی عشق: حکایت عاشقی که قصد کشتن معشوق بیمار را کرد"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s143",
+      "title": "Ganjoor: بیان وادی عشق: حکایت خلیل‌الله که جان به عزرائیل نمی‌داد",
+      "url": "https://ganjoor.net/attar/manteghotteyr/vadi-eshgh/sh7",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بیان وادی عشق: حکایت خلیل‌الله که جان به عزرائیل نمی‌داد"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s144",
+      "title": "Ganjoor: بیان وادی معرفت: بیان وادی معرفت",
+      "url": "https://ganjoor.net/attar/manteghotteyr/vadi-marefat/sh1",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بیان وادی معرفت: بیان وادی معرفت"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s145",
+      "title": "Ganjoor: بیان وادی معرفت: حکایت مردی که در کوه چین سنگ شد",
+      "url": "https://ganjoor.net/attar/manteghotteyr/vadi-marefat/sh2",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بیان وادی معرفت: حکایت مردی که در کوه چین سنگ شد"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s146",
+      "title": "Ganjoor: بیان وادی معرفت: حکایت عاشقی که خفته بود و معشوق بر او عیب گرفت",
+      "url": "https://ganjoor.net/attar/manteghotteyr/vadi-marefat/sh3",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بیان وادی معرفت: حکایت عاشقی که خفته بود و معشوق بر او عیب گرفت"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s147",
+      "title": "Ganjoor: بیان وادی معرفت: حکایت پاسبانی عاشق که هیچ نمی‌خفت",
+      "url": "https://ganjoor.net/attar/manteghotteyr/vadi-marefat/sh4",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بیان وادی معرفت: حکایت پاسبانی عاشق که هیچ نمی‌خفت"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s148",
+      "title": "Ganjoor: بیان وادی معرفت: گفتار عباسه دربارهٔ عشق و معرفت",
+      "url": "https://ganjoor.net/attar/manteghotteyr/vadi-marefat/sh5",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بیان وادی معرفت: گفتار عباسه دربارهٔ عشق و معرفت"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s149",
+      "title": "Ganjoor: بیان وادی معرفت: حکایت محمود و دیوانهٔ ویرانه‌نشین",
+      "url": "https://ganjoor.net/attar/manteghotteyr/vadi-marefat/sh6",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بیان وادی معرفت: حکایت محمود و دیوانهٔ ویرانه‌نشین"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s150",
+      "title": "Ganjoor: بیان وادی استغنا: بیان وادی استغنا",
+      "url": "https://ganjoor.net/attar/manteghotteyr/vadi-esteghna/sh1",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بیان وادی استغنا: بیان وادی استغنا"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s151",
+      "title": "Ganjoor: بیان وادی استغنا: حکایت مردی که پسر جوانش به چاه افتاد",
+      "url": "https://ganjoor.net/attar/manteghotteyr/vadi-esteghna/sh2",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بیان وادی استغنا: حکایت مردی که پسر جوانش به چاه افتاد"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s152",
+      "title": "Ganjoor: بیان وادی استغنا: گفتار یوسف همدان دربارهٔ عالم وجود",
+      "url": "https://ganjoor.net/attar/manteghotteyr/vadi-esteghna/sh3",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بیان وادی استغنا: گفتار یوسف همدان دربارهٔ عالم وجود"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s153",
+      "title": "Ganjoor: بیان وادی استغنا: حکایت مردی که صورت افلاک بر تختهٔ خاک میکشید",
+      "url": "https://ganjoor.net/attar/manteghotteyr/vadi-esteghna/sh4",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بیان وادی استغنا: حکایت مردی که صورت افلاک بر تختهٔ خاک میکشید"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s154",
+      "title": "Ganjoor: بیان وادی استغنا: گفتار پیری مستغنی",
+      "url": "https://ganjoor.net/attar/manteghotteyr/vadi-esteghna/sh5",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بیان وادی استغنا: گفتار پیری مستغنی"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s155",
+      "title": "Ganjoor: بیان وادی استغنا: حکایت مگسی که به کندو رفت و دست و پایش در عسل ماند",
+      "url": "https://ganjoor.net/attar/manteghotteyr/vadi-esteghna/sh6",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بیان وادی استغنا: حکایت مگسی که به کندو رفت و دست و پایش در عسل ماند"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s156",
+      "title": "Ganjoor: بیان وادی استغنا: حکایت شیخی خرقه‌پوش که عاشق دختر سگبان شد",
+      "url": "https://ganjoor.net/attar/manteghotteyr/vadi-esteghna/sh7",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بیان وادی استغنا: حکایت شیخی خرقه‌پوش که عاشق دختر سگبان شد"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s157",
+      "title": "Ganjoor: بیان وادی استغنا: حکایت مریدی که از شیخ خواست تا نکته‌ای بگوید",
+      "url": "https://ganjoor.net/attar/manteghotteyr/vadi-esteghna/sh8",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بیان وادی استغنا: حکایت مریدی که از شیخ خواست تا نکته‌ای بگوید"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s158",
+      "title": "Ganjoor: بیان وادی توحید: بیان وادی توحید",
+      "url": "https://ganjoor.net/attar/manteghotteyr/vad-towhid/sh1",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بیان وادی توحید: بیان وادی توحید"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s159",
+      "title": "Ganjoor: بیان وادی توحید: عقیدهٔ دیوانه‌ای دربارهٔ عالم",
+      "url": "https://ganjoor.net/attar/manteghotteyr/vad-towhid/sh2",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بیان وادی توحید: عقیدهٔ دیوانه‌ای دربارهٔ عالم"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s160",
+      "title": "Ganjoor: بیان وادی توحید: حکایت پیرزنی که کاغذ زری به بوعلی داد",
+      "url": "https://ganjoor.net/attar/manteghotteyr/vad-towhid/sh3",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بیان وادی توحید: حکایت پیرزنی که کاغذ زری به بوعلی داد"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s161",
+      "title": "Ganjoor: بیان وادی توحید: راز و نیاز لقمان سرخسی با پروردگار",
+      "url": "https://ganjoor.net/attar/manteghotteyr/vad-towhid/sh4",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بیان وادی توحید: راز و نیاز لقمان سرخسی با پروردگار"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s162",
+      "title": "Ganjoor: بیان وادی توحید: حکایت عاشقی که در پی معشوق خود را در آب افکند",
+      "url": "https://ganjoor.net/attar/manteghotteyr/vad-towhid/sh5",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بیان وادی توحید: حکایت عاشقی که در پی معشوق خود را در آب افکند"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s163",
+      "title": "Ganjoor: بیان وادی توحید: حکایت محمود و ایاز و حسن در روز عرض سپاه",
+      "url": "https://ganjoor.net/attar/manteghotteyr/vad-towhid/sh6",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بیان وادی توحید: حکایت محمود و ایاز و حسن در روز عرض سپاه"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s164",
+      "title": "Ganjoor: بیان وادی حیرت: بیان وادی حیرت",
+      "url": "https://ganjoor.net/attar/manteghotteyr/vadi-heyrat/sh1",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بیان وادی حیرت: بیان وادی حیرت"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s165",
+      "title": "Ganjoor: بیان وادی حیرت: حکایت دختر پادشاه که بر غلامی شیفته شد و تحیر غلام پس از وصل در عالم بی‌خبری",
+      "url": "https://ganjoor.net/attar/manteghotteyr/vadi-heyrat/sh2",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بیان وادی حیرت: حکایت دختر پادشاه که بر غلامی شیفته شد و تحیر غلام پس از وصل در عالم بی‌خبری"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s166",
+      "title": "Ganjoor: بیان وادی حیرت: مادری که بر خاک دختر می‌گریست",
+      "url": "https://ganjoor.net/attar/manteghotteyr/vadi-heyrat/sh3",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بیان وادی حیرت: مادری که بر خاک دختر می‌گریست"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s167",
+      "title": "Ganjoor: بیان وادی حیرت: گفتار یک صوفی با مردی که کلیدش را گم کرده بود",
+      "url": "https://ganjoor.net/attar/manteghotteyr/vadi-heyrat/sh4",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بیان وادی حیرت: گفتار یک صوفی با مردی که کلیدش را گم کرده بود"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s168",
+      "title": "Ganjoor: بیان وادی حیرت: حکایت شیخ نصر آباد که پس از چهل حج طواف آتشگاه گبران می‌کرد",
+      "url": "https://ganjoor.net/attar/manteghotteyr/vadi-heyrat/sh5",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بیان وادی حیرت: حکایت شیخ نصر آباد که پس از چهل حج طواف آتشگاه گبران می‌کرد"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s169",
+      "title": "Ganjoor: بیان وادی حیرت: نومریدی که پیر خود را به خواب دید",
+      "url": "https://ganjoor.net/attar/manteghotteyr/vadi-heyrat/sh6",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بیان وادی حیرت: نومریدی که پیر خود را به خواب دید"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s170",
+      "title": "Ganjoor: بیان وادی فقر: بیان وادی فقر",
+      "url": "https://ganjoor.net/attar/manteghotteyr/vadi-faghr/sh1",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بیان وادی فقر: بیان وادی فقر"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s171",
+      "title": "Ganjoor: بیان وادی فقر: گفتار معشوق طوسی (محمد) با مریدش",
+      "url": "https://ganjoor.net/attar/manteghotteyr/vadi-faghr/sh2",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بیان وادی فقر: گفتار معشوق طوسی (محمد) با مریدش"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s172",
+      "title": "Ganjoor: بیان وادی فقر: گفتار عاشقی که از بیم قیامت می‌گریست",
+      "url": "https://ganjoor.net/attar/manteghotteyr/vadi-faghr/sh3",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بیان وادی فقر: گفتار عاشقی که از بیم قیامت می‌گریست"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s173",
+      "title": "Ganjoor: بیان وادی فقر: حکایت پروانگان که از مطلوب خود خبر می‌خواستند",
+      "url": "https://ganjoor.net/attar/manteghotteyr/vadi-faghr/sh4",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بیان وادی فقر: حکایت پروانگان که از مطلوب خود خبر می‌خواستند"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s174",
+      "title": "Ganjoor: بیان وادی فقر: گفتار مردی صوفی با کسی که او را قفا زد",
+      "url": "https://ganjoor.net/attar/manteghotteyr/vadi-faghr/sh5",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بیان وادی فقر: گفتار مردی صوفی با کسی که او را قفا زد"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s175",
+      "title": "Ganjoor: بیان وادی فقر: حکایت مفلسی که عاشق پسر پادشاه شد و بدین گناه او را محکوم به مرگ کردند",
+      "url": "https://ganjoor.net/attar/manteghotteyr/vadi-faghr/sh6",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بیان وادی فقر: حکایت مفلسی که عاشق پسر پادشاه شد و بدین گناه او را محکوم به مرگ کردند"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s176",
+      "title": "Ganjoor: بیان وادی فقر: سؤال پاک‌دینی از نوری دربارهٔ راه وصال",
+      "url": "https://ganjoor.net/attar/manteghotteyr/vadi-faghr/sh7",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بیان وادی فقر: سؤال پاک‌دینی از نوری دربارهٔ راه وصال"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s177",
+      "title": "Ganjoor: سی‌مرغ در پیشگاه سیمرغ: سی‌مرغ در پیشگاه سیمرغ",
+      "url": "https://ganjoor.net/attar/manteghotteyr/30-morgh/sh1",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "سی‌مرغ در پیشگاه سیمرغ: سی‌مرغ در پیشگاه سیمرغ"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s178",
+      "title": "Ganjoor: سی‌مرغ در پیشگاه سیمرغ: گفتهٔ مجنون که دشنام لیلی را بر آفرین همهٔ عالم ترجیح میداد",
+      "url": "https://ganjoor.net/attar/manteghotteyr/30-morgh/sh2",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "سی‌مرغ در پیشگاه سیمرغ: گفتهٔ مجنون که دشنام لیلی را بر آفرین همهٔ عالم ترجیح میداد"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s179",
+      "title": "Ganjoor: سی‌مرغ در پیشگاه سیمرغ: پاسخ پروانه به پرندگان که او را از سوختن منع می‌کردند",
+      "url": "https://ganjoor.net/attar/manteghotteyr/30-morgh/sh3",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "سی‌مرغ در پیشگاه سیمرغ: پاسخ پروانه به پرندگان که او را از سوختن منع می‌کردند"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s180",
+      "title": "Ganjoor: سی‌مرغ در پیشگاه سیمرغ: حکایت خطی که برادران یوسف هنگام فروش او دادند",
+      "url": "https://ganjoor.net/attar/manteghotteyr/30-morgh/sh4",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "سی‌مرغ در پیشگاه سیمرغ: حکایت خطی که برادران یوسف هنگام فروش او دادند"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s181",
+      "title": "Ganjoor: سی‌مرغ در پیشگاه سیمرغ: سخن عاشقی که بر خاکستر حلاج نشست",
+      "url": "https://ganjoor.net/attar/manteghotteyr/30-morgh/sh5",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "سی‌مرغ در پیشگاه سیمرغ: سخن عاشقی که بر خاکستر حلاج نشست"
+    },
+    {
+      "id": "src-ganjoor-attar-mt-s182",
+      "title": "Ganjoor: سی‌مرغ در پیشگاه سیمرغ: ...",
+      "url": "https://ganjoor.net/attar/manteghotteyr/30-morgh/sh6",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "سی‌مرغ در پیشگاه سیمرغ: ..."
+    },
+    {
+      "id": "src-iranica-attar",
+      "title": "ʿAṭṭār, Farīd-al-Dīn – Encyclopaedia Iranica",
+      "url": "https://www.iranicaonline.org/articles/attar-farid-al-din-poet/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    }
+  ],
+  "entities": [
+    {
+      "id": "work-manteq-al-tayr",
+      "type": "Work",
+      "kinds": [
+        "poem"
+      ],
+      "label": "The Conference of the Birds",
+      "summary": "Attar’s mystical allegory in verse, Manteq al-tayr: the birds set out to find the Simorgh, their king, and only thirty reach him. Attar names 1177 as the year he finished it, a verse not found in all manuscripts.",
+      "sourceIds": [
+        "src-ganjoor-attar-mt-index",
+        "src-iranica-attar"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "Manteq al-tayr",
+          "language": "en",
+          "kind": "alternative"
+        }
+      ],
+      "facts": [
+        {
+          "fact": "creator",
+          "entityId": "person-attar"
+        },
+        {
+          "fact": "created",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1177
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "person-attar",
+      "type": "Person",
+      "kinds": [
+        "poet"
+      ],
+      "label": "Attar of Nishapur",
+      "summary": "Farid al-Din Attar, Persian poet, Sufi and hagiographer, born about 1145 in Nishapur and died there in 1221; by profession a pharmacist.",
+      "sourceIds": [
+        "src-iranica-attar"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "Farid al-Din Attar",
+          "language": "en",
+          "kind": "alternative"
+        }
+      ],
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1145,
+              "approximate": true
+            }
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1221
+            }
+          }
+        },
+        {
+          "fact": "knownFor",
+          "text": "The poet of the Conference of the Birds."
+        }
+      ]
+    },
+    {
+      "id": "story-conference-of-the-birds",
+      "type": "NarrativeArc",
+      "kinds": [
+        "allegory"
+      ],
+      "label": "The journey of the birds",
+      "summary": "The frame of Attar’s poem: the birds of the world gather, for they have no king; the hoopoe tells them of the Simorgh, each bird makes its excuse, and led by the hoopoe they cross the seven valleys – quest, love, knowledge, detachment, unity, bewilderment and poverty. Only thirty birds arrive, and in the Simorgh they see themselves.",
+      "sourceIds": [
+        "src-ganjoor-attar-mt-index",
+        "src-iranica-attar"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "partOf",
+          "entityId": "work-manteq-al-tayr"
+        }
+      ]
+    },
+    {
+      "id": "character-hoopoe",
+      "type": "AnimalCharacter",
+      "kinds": [
+        "creature"
+      ],
+      "label": "The hoopoe",
+      "summary": "The guide of the birds, once Solomon’s messenger, who tells them of the Simorgh and leads them on the way.",
+      "sourceIds": [
+        "src-ganjoor-attar-mt-s01"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Guide of the birds"
+        }
+      ]
+    },
+    {
+      "id": "character-simorgh-of-attar",
+      "type": "AnimalCharacter",
+      "kinds": [
+        "creature"
+      ],
+      "label": "The Simorgh",
+      "summary": "The king of the birds, near to them while they are far from him, whose feather once fell in China.",
+      "sourceIds": [
+        "src-ganjoor-attar-mt-s01"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "King of the birds"
+        }
+      ]
+    },
+    {
+      "id": "character-nightingale-of-attar",
+      "type": "AnimalCharacter",
+      "kinds": [
+        "creature"
+      ],
+      "label": "The nightingale",
+      "summary": "Drunk with love of the rose, he will not leave it for the journey.",
+      "sourceIds": [
+        "src-ganjoor-attar-mt-s03"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Bird who excuses himself"
+        }
+      ]
+    },
+    {
+      "id": "character-parrot-of-attar",
+      "type": "AnimalCharacter",
+      "kinds": [
+        "creature"
+      ],
+      "label": "The parrot",
+      "summary": "In green with a golden collar, he seeks the water of life, not the Simorgh.",
+      "sourceIds": [
+        "src-ganjoor-attar-mt-s05"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Bird who excuses himself"
+        }
+      ]
+    },
+    {
+      "id": "character-peacock-of-attar",
+      "type": "AnimalCharacter",
+      "kinds": [
+        "creature"
+      ],
+      "label": "The peacock",
+      "summary": "Adorned in a hundred thousand colours, he longs for paradise rather than for the king.",
+      "sourceIds": [
+        "src-ganjoor-attar-mt-s07"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Bird who excuses himself"
+        }
+      ]
+    },
+    {
+      "id": "character-thirty-birds",
+      "type": "AnimalCharacter",
+      "kinds": [
+        "creature"
+      ],
+      "label": "The thirty birds",
+      "summary": "The few who survive the way and reach the Simorgh, worn out, without wings or feathers.",
+      "sourceIds": [
+        "src-ganjoor-attar-mt-s177"
+      ],
+      "spoilerLevel": 2,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Those who arrive"
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "id": "relation-01",
+      "from": "character-hoopoe",
+      "to": "character-thirty-birds",
+      "type": "supportsExpeditionOf",
+      "label": "Guides the journey of",
+      "sourceIds": [
+        "src-ganjoor-attar-mt-s29"
+      ],
+      "spoilerLevel": 2,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-conference-of-the-birds",
+        "eventIds": [
+          "event-08"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "directed"
+    }
+  ],
+  "events": [
+    {
+      "id": "event-01",
+      "label": "The birds gather",
+      "summary": "The birds of the world, seen and hidden, gather: no land can be without a king, so let them help one another and seek one.",
+      "order": 1,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-attar-mt-s01"
+      ],
+      "spoilerLevel": 0,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-hoopoe",
+          "role": "bird of the assembly",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-02",
+      "label": "The hoopoe names the Simorgh",
+      "summary": "The hoopoe tells them they have a king: his name is the Simorgh, sultan of the birds, near to them while they are far from him.",
+      "order": 2,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-attar-mt-s01"
+      ],
+      "spoilerLevel": 0,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-hoopoe",
+          "role": "speaker",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-simorgh-of-attar",
+          "role": "king spoken of",
+          "presence": "mentioned_only"
+        }
+      ]
+    },
+    {
+      "id": "event-03",
+      "label": "A feather in China",
+      "summary": "At the beginning the Simorgh passed over China at midnight and a feather fell from him there, and every land was stirred by it.",
+      "order": 3,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-attar-mt-s02"
+      ],
+      "spoilerLevel": 0,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-simorgh-of-attar",
+          "role": "king who passes",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-04",
+      "label": "The nightingale’s excuse",
+      "summary": "The nightingale comes drunk with love, a secret in every song; he cannot leave the rose.",
+      "order": 4,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-attar-mt-s03"
+      ],
+      "spoilerLevel": 0,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-nightingale-of-attar",
+          "role": "bird who excuses himself",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-hoopoe",
+          "role": "answerer",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-05",
+      "label": "The parrot’s excuse",
+      "summary": "The parrot comes with a mouth full of sugar, in green with a golden collar; he wants the water of life.",
+      "order": 5,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-attar-mt-s05"
+      ],
+      "spoilerLevel": 0,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-parrot-of-attar",
+          "role": "bird who excuses himself",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-hoopoe",
+          "role": "answerer",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-06",
+      "label": "The peacock’s excuse",
+      "summary": "The peacock comes in gold, each feather a display like a bride’s; he longs for the paradise he lost.",
+      "order": 6,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-attar-mt-s07"
+      ],
+      "spoilerLevel": 0,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-peacock-of-attar",
+          "role": "bird who excuses himself",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-hoopoe",
+          "role": "answerer",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-07",
+      "label": "The other birds’ excuses",
+      "summary": "The other birds make their excuses one by one, each from ignorance; the hoopoe answers that a lover does not think of his life.",
+      "order": 7,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-attar-mt-s23",
+        "src-ganjoor-attar-mt-s27"
+      ],
+      "spoilerLevel": 0,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-hoopoe",
+          "role": "answerer",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-08",
+      "label": "The hoopoe chosen",
+      "summary": "The birds resolve to set out and cast lots for a guide; the lot falls rightly on the hoopoe in love, and they crown him.",
+      "order": 8,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-attar-mt-s29"
+      ],
+      "spoilerLevel": 0,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-hoopoe",
+          "role": "guide chosen",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-09",
+      "label": "The valley of quest",
+      "summary": "In the valley of quest a hundred hardships come at every moment. So the hoopoe describes the way.",
+      "order": 9,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-attar-mt-s129"
+      ],
+      "spoilerLevel": 1,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-hoopoe",
+          "role": "guide",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-10",
+      "label": "The valley of love",
+      "summary": "Then comes the valley of love: whoever reaches it drowns in fire. So the hoopoe describes the way.",
+      "order": 10,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-attar-mt-s137"
+      ],
+      "spoilerLevel": 1,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-hoopoe",
+          "role": "guide",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-11",
+      "label": "The valley of knowledge",
+      "summary": "Then the valley of knowledge, without beginning or end, where the ways are many. So the hoopoe describes the way.",
+      "order": 11,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-attar-mt-s144"
+      ],
+      "spoilerLevel": 1,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-hoopoe",
+          "role": "guide",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-12",
+      "label": "The valley of detachment",
+      "summary": "Then the valley of detachment, where there is neither claim nor meaning, and a wind of self-sufficiency overturns a country in a breath. So the hoopoe describes the way.",
+      "order": 12,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-attar-mt-s150"
+      ],
+      "spoilerLevel": 1,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-hoopoe",
+          "role": "guide",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-13",
+      "label": "The valley of unity",
+      "summary": "Then the valley of unity, the station of solitude and detachment, where all heads rise from one collar. So the hoopoe describes the way.",
+      "order": 13,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-attar-mt-s158"
+      ],
+      "spoilerLevel": 1,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-hoopoe",
+          "role": "guide",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-14",
+      "label": "The valley of bewilderment",
+      "summary": "Then the valley of bewilderment, all pain and regret, every breath a sword. So the hoopoe describes the way.",
+      "order": 14,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-attar-mt-s164"
+      ],
+      "spoilerLevel": 1,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-hoopoe",
+          "role": "guide",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-15",
+      "label": "The valley of poverty",
+      "summary": "Last the valley of poverty and annihilation, where speech is not fitting: forgetfulness itself. So the hoopoe describes the way.",
+      "order": 15,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-attar-mt-s170"
+      ],
+      "spoilerLevel": 1,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-hoopoe",
+          "role": "guide",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-16",
+      "label": "Thirty birds arrive",
+      "summary": "Of the hundreds of thousands who set out, only thirty birds arrive, worn out, without wings or feathers; they say they have come so that the Simorgh may be their king.",
+      "order": 16,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-attar-mt-s177"
+      ],
+      "spoilerLevel": 2,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-thirty-birds",
+          "role": "birds who arrive",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-simorgh-of-attar",
+          "role": "king sought",
+          "presence": "mentioned_only"
+        }
+      ]
+    },
+    {
+      "id": "event-17",
+      "label": "The thirty birds see the Simorgh",
+      "summary": "When the thirty birds look, they see themselves as the whole Simorgh: the Simorgh was the thirty birds, ever.",
+      "order": 17,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-attar-mt-s180"
+      ],
+      "spoilerLevel": 2,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-thirty-birds",
+          "role": "birds who see",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-simorgh-of-attar",
+          "role": "king seen",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    }
+  ],
+  "media": []
+}

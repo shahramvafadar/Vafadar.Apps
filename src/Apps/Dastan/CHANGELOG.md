@@ -4,6 +4,8 @@ Changes a visitor or the owner can notice, newest first. Technical decisions are
 
 ## Unreleased
 
+- Two more works told scene by scene: the lion and the ox from Kalila and Dimna of Nasrollah Monshi, and Attar’s
+  journey of the birds through the seven valleys.
 - Nezami’s Khamsa as a work, and two of its stories told scene by scene with a verse each: Khosrow and Shirin, and
   Layla and Majnun.
 - The Persian names of the library gathered in one glossary again, and a few spellings made the same in every story.
