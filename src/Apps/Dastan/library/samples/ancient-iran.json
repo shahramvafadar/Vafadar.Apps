@@ -2015,6 +2015,22 @@
       "kind": "scholarly_reference",
       "accessedAt": "2026-11-28",
       "spoilerLevel": 0
+    },
+    {
+      "id": "src-iranica-abd-al-malek-b-nuh-b-mansur-samanid-ruler-in-khorasan-and-transoxania-r-999",
+      "title": "ʿAbd-al-Malek b. Nūḥ – Encyclopaedia Iranica",
+      "url": "https://www.iranicaonline.org/articles/abd-al-malek-b-nuh-b-mansur-samanid-ruler-in-khorasan-and-transoxania-r-999/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-iranica-mansur-b-nuh",
+      "title": "Manṣūr b. Nūḥ – Encyclopaedia Iranica",
+      "url": "https://www.iranicaonline.org/articles/mansur-b-nuh/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
     }
   ],
   "entities": [
@@ -29449,7 +29465,8 @@
       "directionality": "directed",
       "label": "Member of the house",
       "sourceIds": [
-        "src-iranica-khorasan-vi"
+        "src-iranica-khorasan-vi",
+        "src-iranica-abd-al-malek-b-nuh-b-mansur-samanid-ruler-in-khorasan-and-transoxania-r-999"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
@@ -29537,7 +29554,8 @@
       "directionality": "directed",
       "label": "Member of the house",
       "sourceIds": [
-        "src-iranica-khorasan-vi"
+        "src-iranica-khorasan-vi",
+        "src-iranica-mansur-b-nuh"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",

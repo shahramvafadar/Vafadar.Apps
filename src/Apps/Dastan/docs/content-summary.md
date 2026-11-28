@@ -22,8 +22,8 @@ a draft too.
 | Relations | 3,193 |
 | Statements about a record with a time or a quantity (facts and dated statements) | 4,275 |
 | Steps of the stories | 617 |
-| Sources named | 2,212 |
-| Quotes compared with their sources by the content tool | 3,928 – kept by the writer outside the repository (`.local/`), all standing |
+| Sources named | 2,216 |
+| Quotes compared with their sources by the content tool | 3,932 – kept by the writer outside the repository (`.local/`), all standing |
 | Pictures | 148 media items: 121 references to paintings of Shahnameh manuscripts at the Metropolitan Museum, 7 folios at the Aga Khan Museum (rights not established), drawn by the project 5 family diagrams, a map of the places of each of the 11 histories and a diagram of the 50 reigns of the Shahnameh, and the pilot's own 3 |
 | Languages | English and Persian for every record, relation, step, picture and comparison item |
 | Kinds | every record names its kinds (ADR 0029) |
@@ -36,10 +36,10 @@ Every dated statement rests on a quoted sentence of a page that gives the year.
 
 | Collection | Reaches | Records | Relations | Relations with a quote |
 |---|---|---|---|---|
-| Iran (`ancient-iran`) | the first settlement at Susa, about 5000 BCE – the Ghaznavids, 1030 CE | 359 | 728 | 569 |
+| Iran (`ancient-iran`) | the first settlement at Susa, about 5000 BCE – the Ghaznavids, 1030 CE | 359 | 728 | 571 |
 | Rome (`ancient-rome`) | the Villanovan culture – the death of Basil II, 1025 CE | 349 | 643 | 488 |
 | China (`ancient-china`) | the first pottery – the Northern Song to 1025 CE | 259 | 372 | 228 |
-| Egypt (`ancient-egypt`) | the first dynasty, about 2900 BCE – the Arab conquest, 641 CE | 261 | 415 | 296 |
+| Egypt (`ancient-egypt`) | the first dynasty, about 2900 BCE – the Arab conquest, 641 CE | 261 | 415 | 298 |
 | Mesopotamia (`ancient-mesopotamia`) | about 2200 BCE – the Seleucid epilogue | 69 | 96 | 72 |
 | Anatolia (`ancient-anatolia`) | the Hittite Old Kingdom – the fall of Sardis | 42 | 60 | 54 |
 | Greece (`ancient-greece`) | the Archaic poleis – the Roman conquest, 146 BCE; Pythagoras and Xenophon added | 62 | 70 | 47 |
@@ -107,21 +107,22 @@ gives, are drawn by the project.
 ## What was checked
 
 The content tool's `check` reads every file as the site does (57 files, all in order); `quotes` finds every stored
-quote in its source (3,928); a script compares every Persian label and summary with the English, and five short
+quote in its source (3,932); a script compares every Persian label and summary with the English, and five short
 names of a story keep following their English; the Data and Web tests pass. The goal's review is
 [the goal review](reviews/2026-11-28-goal-review.md).
 
 ## What is not there
 
-* **647 relations of the histories without a quote**: their sources give them only as a list, a table or a heading,
+* **643 relations of the histories without a quote**: their sources give them only as a list, a table or a heading,
   or in two sentences – most of them during relations (an event within a period, which no sentence names as such),
   memberOf of rulers without a page of their own and successorOf. On 2026-11-28 the Britannica and Iranica pages
   they cite were read in a browser (20 more quotes, with the Shahnameh), and then the own Britannica page of a ruler
   or event was looked up for every remaining ruler, family, founder, office, battle and event within a period: 134
   more relations rest on a sentence of such a page, which is added as a further source; the person pages of Livius
-  gave 40 more and the Byzantine emperors' own Britannica pages 6 and the Livius pages of pharaohs and Ptolemies 18 and its battle pages 3 (the Seleucid and late Sasanian kings, and eight successions in the structured line "Succeeded by"
+  gave 40 more and the Byzantine emperors' own Britannica pages 6 and the Livius pages of pharaohs and Ptolemies 18 and its battle pages 3, the Met's Heilbrunn Timeline and two individual Iranica articles 4 (the Seleucid and late Sasanian kings, and eight successions in the structured line "Succeeded by"
   of the predecessor's page, which an editor may want to look at again). The three open chapters at Taylor & Francis offer
-  only a PDF download, which could not be fetched here; their relations wait for another source.
+  only a PDF download, which could not be fetched here; their relations wait for another source. The Oxford Classical Dictionary, also named in the work order, answers
+  only behind a bot check and could not be read.
 * **The Cambridge Shahnama Project**: its site no longer exists, so its pages cannot be referenced.
 * **Gaps no free source read closes**: listed in the progress table of [the plan of the next goal](plan-next-goal.md).
 * **The owner's**: the review and release of every collection (D1), the rights of pictures (D2), the Persian read by
