@@ -10,19 +10,19 @@ released.
 
 ### Statements without a quote
 
-Counted by the content tool's `quotes` on 2026-11-29 – relations, events and statements with a date that have
+Counted by the content tool's `quotes` on 2026-11-29, after the World History Encyclopedia was taken in (35 more relations) – relations, events and statements with a date that have
 neither a quote of their own nor, for a relation "during", the quoted dates of both ends:
 
 | Collection | Without a quote | "During" shown by dates |
 |---|---|---|
-| China (`ancient-china`) | 108 | 32 |
-| Egypt (`ancient-egypt`) | 103 | 13 |
-| Rome (`ancient-rome`) | 88 | 65 |
-| Iran (`ancient-iran`) | 81 | 52 |
-| Mesopotamia (`ancient-mesopotamia`) | 16 | 5 |
+| China (`ancient-china`) | 98 | 32 |
+| Egypt (`ancient-egypt`) | 93 | 13 |
+| Rome (`ancient-rome`) | 81 | 65 |
+| Iran (`ancient-iran`) | 78 | 52 |
+| Mesopotamia (`ancient-mesopotamia`) | 13 | 5 |
 | Greece (`ancient-greece`) | 15 | 6 |
-| India (`ancient-india`) | 7 | 1 |
-| Anatolia, Central Asia, Armenia | 3, 4, 4 | 3, 0, 0 |
+| India (`ancient-india`) | 6 | 1 |
+| Anatolia, Central Asia, Armenia | 2, 4, 4 | 3, 0, 0 |
 | The Levant | 0 | 0 |
 | The Shahnameh as a work (`shahnameh`) | 286 | – |
 | The stories, the other works and myths | 1–35 each | – |
@@ -82,9 +82,8 @@ neither a quote of their own nor, for a relation "during", the quoted dates of b
 | Encyclopaedia Iranica | Answers slowly (about a minute for 50 articles) and moves many articles to new addresses | – |
 | The Met collection API | Limited the reading after 70 objects; read again slowly | – |
 
-A candidate not yet used: the World History Encyclopedia (worldhistory.org) is open and has articles on many
-pharaohs and emperors, but it is not in the table of sources of [the work order](../content-work-order.md), its
-authors vary and part of the site is generated summaries; taking it in is the owner's decision.
+The World History Encyclopedia (worldhistory.org) was taken in by the owner on 2026-11-29 as the last source of
+[the work order](../content-work-order.md), articles with a named author only: 35 more relations rest on it.
 
 To go on with them: the owner may allow the download from `api.taylorfrancis.com`, or put the three PDFs, or
 texts the owner can read (the Book of Han, the Oxford Classical Dictionary), into a folder of the project.

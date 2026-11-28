@@ -2127,6 +2127,30 @@
       "kind": "scholarly_reference",
       "accessedAt": "2026-11-28",
       "spoilerLevel": 0
+    },
+    {
+      "id": "src-web-darius-i",
+      "title": "Darius I – World History Encyclopedia",
+      "url": "https://www.worldhistory.org/Darius_I/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-web-artaxerxes-i",
+      "title": "Artaxerxes I – World History Encyclopedia",
+      "url": "https://www.worldhistory.org/Artaxerxes_I/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-web-shapur-ii",
+      "title": "Shapur II – World History Encyclopedia",
+      "url": "https://www.worldhistory.org/Shapur_II/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
     }
   ],
   "entities": [
@@ -16442,7 +16466,8 @@
       "directionality": "directed",
       "label": "Member of the house",
       "sourceIds": [
-        "src-livius-achaemenids-achaemenid-kings"
+        "src-livius-achaemenids-achaemenid-kings",
+        "src-web-darius-i"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
@@ -16477,7 +16502,8 @@
       "directionality": "directed",
       "label": "Member of the house",
       "sourceIds": [
-        "src-livius-achaemenids-achaemenid-kings"
+        "src-livius-achaemenids-achaemenid-kings",
+        "src-web-artaxerxes-i"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
@@ -23828,7 +23854,8 @@
       "directionality": "directed",
       "label": "Father of",
       "sourceIds": [
-        "src-livius-person-shapur-iii"
+        "src-livius-person-shapur-iii",
+        "src-web-shapur-ii"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",

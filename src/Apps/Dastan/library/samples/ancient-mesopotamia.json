@@ -2176,7 +2176,8 @@
       "directionality": "directed",
       "label": "Member of the house",
       "sourceIds": [
-        "src-livius-place-ur"
+        "src-livius-place-ur",
+        "src-web-ur-nammu"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
@@ -2389,7 +2390,8 @@
       "directionality": "directed",
       "label": "Founder of",
       "sourceIds": [
-        "src-livius-place-ur"
+        "src-livius-place-ur",
+        "src-web-ur-nammu"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
@@ -2762,7 +2764,8 @@
       "label": "Member of the house",
       "sourceIds": [
         "src-livius-person-nebuchadnezzar-ii",
-        "src-livius-place-babylonian-empire"
+        "src-livius-place-babylonian-empire",
+        "src-web-nebuchadnezzar-ii"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
@@ -4591,6 +4594,22 @@
       "id": "src-livius-neriglissar",
       "title": "Neriglissar – Livius",
       "url": "https://www.livius.org/articles/person/neriglissar/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-web-ur-nammu",
+      "title": "Ur-Nammu – World History Encyclopedia",
+      "url": "https://www.worldhistory.org/Ur-Nammu/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-web-nebuchadnezzar-ii",
+      "title": "Nebuchadnezzar II – World History Encyclopedia",
+      "url": "https://www.worldhistory.org/Nebuchadnezzar_II/",
       "kind": "scholarly_reference",
       "accessedAt": "2026-11-28",
       "spoilerLevel": 0

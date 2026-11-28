@@ -7676,7 +7676,8 @@
       "directionality": "directed",
       "label": "Member of the house",
       "sourceIds": [
-        "src-britannica-list-of-pharaohs"
+        "src-britannica-list-of-pharaohs",
+        "src-web-early-dynastic-period-in-egypt"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
@@ -7726,7 +7727,8 @@
       "directionality": "directed",
       "label": "Member of the house",
       "sourceIds": [
-        "src-britannica-list-of-pharaohs"
+        "src-britannica-list-of-pharaohs",
+        "src-web-narmer"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
@@ -8165,7 +8167,8 @@
       "directionality": "directed",
       "label": "Member of the house",
       "sourceIds": [
-        "src-britannica-list-of-pharaohs"
+        "src-britannica-list-of-pharaohs",
+        "src-web-old-kingdom-of-egypt"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
@@ -10156,7 +10159,8 @@
       "directionality": "directed",
       "label": "Member of the house",
       "sourceIds": [
-        "src-britannica-list-of-pharaohs"
+        "src-britannica-list-of-pharaohs",
+        "src-web-first-intermediate-period-of-egypt"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
@@ -10206,7 +10210,8 @@
       "directionality": "directed",
       "label": "Member of the house",
       "sourceIds": [
-        "src-britannica-list-of-pharaohs"
+        "src-britannica-list-of-pharaohs",
+        "src-web-first-intermediate-period-of-egypt"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
@@ -12390,7 +12395,8 @@
       "directionality": "directed",
       "label": "Member of the house",
       "sourceIds": [
-        "src-britannica-list-of-pharaohs"
+        "src-britannica-list-of-pharaohs",
+        "src-web-amenhotep-iii"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
@@ -12446,7 +12452,8 @@
       "directionality": "directed",
       "label": "Member of the house",
       "sourceIds": [
-        "src-britannica-list-of-pharaohs"
+        "src-britannica-list-of-pharaohs",
+        "src-web-akhenaten"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
@@ -12728,7 +12735,8 @@
       "directionality": "directed",
       "label": "Member of the house",
       "sourceIds": [
-        "src-britannica-list-of-pharaohs"
+        "src-britannica-list-of-pharaohs",
+        "src-web-horemheb"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
@@ -13238,7 +13246,8 @@
       "directionality": "directed",
       "label": "Member of the house",
       "sourceIds": [
-        "src-britannica-list-of-pharaohs"
+        "src-britannica-list-of-pharaohs",
+        "src-web-new-kingdom-of-egypt"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
@@ -13863,7 +13872,8 @@
       "directionality": "directed",
       "label": "Member of the house",
       "sourceIds": [
-        "src-britannica-list-of-pharaohs"
+        "src-britannica-list-of-pharaohs",
+        "src-web-third-intermediate-period-of-egypt"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
@@ -19414,6 +19424,78 @@
       "id": "src-livius-ptolemy-i-soter",
       "title": "Ptolemy I Soter – Livius",
       "url": "https://www.livius.org/articles/person/ptolemy-i-soter/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-web-early-dynastic-period-in-egypt",
+      "title": "Early Dynastic Period In Egypt – World History Encyclopedia",
+      "url": "https://www.worldhistory.org/Early_Dynastic_Period_In_Egypt/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-web-narmer",
+      "title": "Narmer – World History Encyclopedia",
+      "url": "https://www.worldhistory.org/Narmer/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-web-old-kingdom-of-egypt",
+      "title": "Old Kingdom of Egypt – World History Encyclopedia",
+      "url": "https://www.worldhistory.org/Old_Kingdom_of_Egypt/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-web-first-intermediate-period-of-egypt",
+      "title": "First Intermediate Period of Egypt – World History Encyclopedia",
+      "url": "https://www.worldhistory.org/First_Intermediate_Period_of_Egypt/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-web-amenhotep-iii",
+      "title": "Amenhotep III – World History Encyclopedia",
+      "url": "https://www.worldhistory.org/Amenhotep_III/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-web-akhenaten",
+      "title": "Akhenaten – World History Encyclopedia",
+      "url": "https://www.worldhistory.org/Akhenaten/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-web-horemheb",
+      "title": "Horemheb – World History Encyclopedia",
+      "url": "https://www.worldhistory.org/Horemheb/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-web-new-kingdom-of-egypt",
+      "title": "New Kingdom of Egypt – World History Encyclopedia",
+      "url": "https://www.worldhistory.org/New_Kingdom_of_Egypt/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-web-third-intermediate-period-of-egypt",
+      "title": "Third Intermediate Period of Egypt – World History Encyclopedia",
+      "url": "https://www.worldhistory.org/Third_Intermediate_Period_of_Egypt/",
       "kind": "scholarly_reference",
       "accessedAt": "2026-11-28",
       "spoilerLevel": 0

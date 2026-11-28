@@ -1617,7 +1617,8 @@
       "directionality": "directed",
       "label": "Member of the house",
       "sourceIds": [
-        "src-britannica-gupta-dynasty"
+        "src-britannica-gupta-dynasty",
+        "src-web-gupta-empire"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
@@ -1896,6 +1897,14 @@
       "id": "src-britannica-bindusara",
       "title": "Bindusara – Britannica",
       "url": "https://www.britannica.com/biography/Bindusara",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-web-gupta-empire",
+      "title": "Gupta Empire – World History Encyclopedia",
+      "url": "https://www.worldhistory.org/Gupta_Empire/",
       "kind": "scholarly_reference",
       "accessedAt": "2026-11-28",
       "spoilerLevel": 0

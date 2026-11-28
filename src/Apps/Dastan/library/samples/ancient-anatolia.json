@@ -2480,7 +2480,8 @@
       "directionality": "directed",
       "label": "Took part in",
       "sourceIds": [
-        "src-livius-people-hittites"
+        "src-livius-people-hittites",
+        "src-web-ramesses-ii"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
@@ -2777,6 +2778,14 @@
       "id": "src-livius-ardys",
       "title": "Ardys – Livius",
       "url": "https://www.livius.org/articles/person/ardys/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-web-ramesses-ii",
+      "title": "Ramesses II – World History Encyclopedia",
+      "url": "https://www.worldhistory.org/Ramesses_II/",
       "kind": "scholarly_reference",
       "accessedAt": "2026-11-28",
       "spoilerLevel": 0

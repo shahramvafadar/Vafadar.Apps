@@ -1879,6 +1879,54 @@
       "kind": "scholarly_reference",
       "accessedAt": "2026-11-28",
       "spoilerLevel": 0
+    },
+    {
+      "id": "src-web-battle-of-cannae",
+      "title": "Battle of Cannae – World History Encyclopedia",
+      "url": "https://www.worldhistory.org/Battle_of_Cannae/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-web-cleopatra-vii",
+      "title": "Cleopatra VII – World History Encyclopedia",
+      "url": "https://www.worldhistory.org/Cleopatra_VII/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-web-domitian",
+      "title": "Domitian – World History Encyclopedia",
+      "url": "https://www.worldhistory.org/domitian/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-web-odoacer",
+      "title": "Odoacer – World History Encyclopedia",
+      "url": "https://www.worldhistory.org/Odoacer/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-web-justinian-ii",
+      "title": "Justinian II – World History Encyclopedia",
+      "url": "https://www.worldhistory.org/Justinian_II/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-web-byzantine-empire",
+      "title": "Byzantine Empire – World History Encyclopedia",
+      "url": "https://www.worldhistory.org/Byzantine_Empire/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
     }
   ],
   "entities": [
@@ -15051,7 +15099,8 @@
       "directionality": "directed",
       "label": "Took part in",
       "sourceIds": [
-        "src-livius-person-hannibal-3-barca"
+        "src-livius-person-hannibal-3-barca",
+        "src-web-battle-of-cannae"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
@@ -15086,7 +15135,8 @@
       "directionality": "directed",
       "label": "Took part in",
       "sourceIds": [
-        "src-livius-person-hannibal-3-barca"
+        "src-livius-person-hannibal-3-barca",
+        "src-web-battle-of-cannae"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
@@ -16313,7 +16363,8 @@
       "label": "Took part in",
       "sourceIds": [
         "src-livius-battle-actium-31-bce",
-        "src-livius-caesar-caesar-09"
+        "src-livius-caesar-caesar-09",
+        "src-web-cleopatra-vii"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
@@ -17225,7 +17276,8 @@
       "directionality": "directed",
       "label": "Member of the house",
       "sourceIds": [
-        "src-livius-person-vespasian"
+        "src-livius-person-vespasian",
+        "src-web-domitian"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
@@ -24248,7 +24300,8 @@
       "directionality": "directed",
       "label": "Successor of",
       "sourceIds": [
-        "src-britannica-theodoric-king-of-italy"
+        "src-britannica-theodoric-king-of-italy",
+        "src-web-odoacer"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
@@ -24913,7 +24966,8 @@
       "directionality": "directed",
       "label": "Successor of",
       "sourceIds": [
-        "src-britannica-byzantine-emperors"
+        "src-britannica-byzantine-emperors",
+        "src-web-justinian-ii"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
@@ -25344,7 +25398,8 @@
       "directionality": "directed",
       "label": "Successor of",
       "sourceIds": [
-        "src-britannica-byzantine-emperors"
+        "src-britannica-byzantine-emperors",
+        "src-web-byzantine-empire"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
