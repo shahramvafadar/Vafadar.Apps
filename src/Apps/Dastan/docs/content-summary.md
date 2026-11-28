@@ -122,7 +122,8 @@ names of a story keep following their English; the Data and Web tests pass. The 
   gave 40 more and the Byzantine emperors' own Britannica pages 6 and the Livius pages of pharaohs and Ptolemies 18 and its battle pages 3, the Met's Heilbrunn Timeline and two individual Iranica articles 4 (the Seleucid and late Sasanian kings, and eight successions in the structured line "Succeeded by"
   of the predecessor's page, which an editor may want to look at again). The three open chapters at Taylor & Francis offer
   only a PDF download, which could not be fetched here; their relations wait for another source. The Oxford Classical Dictionary, also named in the work order, answers
-  only behind a bot check and could not be read.
+  only behind a bot check and could not be read; the Chinese Text Project, named for China, forbids automated
+  reading of its pages, so the annals of the Han emperors in the Book of Han were not read here either.
 * **The Cambridge Shahnama Project**: its site no longer exists, so its pages cannot be referenced.
 * **Gaps no free source read closes**: listed in the progress table of [the plan of the next goal](plan-next-goal.md).
 * **The owner's**: the review and release of every collection (D1), the rights of pictures (D2), the Persian read by
