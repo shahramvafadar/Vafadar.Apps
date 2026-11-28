@@ -1086,7 +1086,8 @@
       "type": "authorOf",
       "label": "Poet",
       "sourceIds": [
-        "src-ganjoor-jamshid-index"
+        "src-ganjoor-jamshid-index",
+        "src-iranica-ferdowsi-i"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",

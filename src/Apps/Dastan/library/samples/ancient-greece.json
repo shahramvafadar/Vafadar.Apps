@@ -3119,7 +3119,8 @@
       "directionality": "directed",
       "label": "Took part in",
       "sourceIds": [
-        "src-livius-battle-gaugamela-331-bce"
+        "src-livius-battle-gaugamela-331-bce",
+        "src-britannica-battle-of-gaugamela"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
@@ -3136,7 +3137,8 @@
       "directionality": "directed",
       "label": "Took part in",
       "sourceIds": [
-        "src-livius-battle-gaugamela-331-bce"
+        "src-livius-battle-gaugamela-331-bce",
+        "src-britannica-battle-of-gaugamela"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
@@ -3664,6 +3666,14 @@
       "id": "src-britannica-battle-of-pydna",
       "title": "Battle of Pydna – Britannica",
       "url": "https://www.britannica.com/event/Battle-of-Pydna",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-britannica-battle-of-gaugamela",
+      "title": "Battle of Gaugamela – Britannica",
+      "url": "https://www.britannica.com/event/Battle-of-Gaugamela",
       "kind": "scholarly_reference",
       "accessedAt": "2026-11-28",
       "spoilerLevel": 0

@@ -1078,7 +1078,8 @@
       "type": "authorOf",
       "label": "Poet",
       "sourceIds": [
-        "src-ganjoor-manoochehr-index"
+        "src-ganjoor-manoochehr-index",
+        "src-iranica-ferdowsi-i"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
