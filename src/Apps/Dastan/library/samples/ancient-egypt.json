@@ -17431,7 +17431,8 @@
       "directionality": "directed",
       "label": "Ruler in",
       "sourceIds": [
-        "src-britannica-list-of-pharaohs"
+        "src-britannica-list-of-pharaohs",
+        "src-livius-berenice-iii"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
@@ -19216,6 +19217,14 @@
       "id": "src-britannica-cambyses-ii",
       "title": "Cambyses II – Britannica",
       "url": "https://www.britannica.com/biography/Cambyses-II",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-livius-berenice-iii",
+      "title": "Berenice III – Livius",
+      "url": "https://www.livius.org/articles/person/berenice-iii/",
       "kind": "scholarly_reference",
       "accessedAt": "2026-11-28",
       "spoilerLevel": 0

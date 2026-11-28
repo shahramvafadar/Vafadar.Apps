@@ -1951,6 +1951,70 @@
       "kind": "scholarly_reference",
       "accessedAt": "2026-11-28",
       "spoilerLevel": 0
+    },
+    {
+      "id": "src-livius-seleucus-iii-keraunos",
+      "title": "Seleucus III Keraunos – Livius",
+      "url": "https://www.livius.org/articles/person/seleucus-iii-keraunos/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-livius-hormizd-iii",
+      "title": "Hormizd III – Livius",
+      "url": "https://www.livius.org/articles/person/hormizd-iii/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-livius-hormizd-v",
+      "title": "Hormizd V – Livius",
+      "url": "https://www.livius.org/articles/person/hormizd-v/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-livius-hormizd-vi",
+      "title": "Hormizd VI – Livius",
+      "url": "https://www.livius.org/articles/person/hormizd-vi/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-livius-azarmedukht",
+      "title": "Azarmedukht – Livius",
+      "url": "https://www.livius.org/articles/person/azarmedukht/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-livius-peroz-ii",
+      "title": "Peroz II – Livius",
+      "url": "https://www.livius.org/articles/person/peroz-ii/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-livius-khusrau-iii",
+      "title": "Khusrau III – Livius",
+      "url": "https://www.livius.org/articles/person/khusrau-iii/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-livius-khusrau-iv",
+      "title": "Khusrau IV – Livius",
+      "url": "https://www.livius.org/articles/person/khusrau-iv/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
     }
   ],
   "entities": [
@@ -16246,7 +16310,8 @@
       "directionality": "directed",
       "label": "Member of the house",
       "sourceIds": [
-        "src-livius-achaemenids-achaemenid-kings"
+        "src-livius-achaemenids-achaemenid-kings",
+        "src-livius-person-cambyses-ii"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
@@ -16280,7 +16345,8 @@
       "directionality": "directed",
       "label": "Member of the house",
       "sourceIds": [
-        "src-livius-achaemenids-achaemenid-kings"
+        "src-livius-achaemenids-achaemenid-kings",
+        "src-livius-person-xerxes-i"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
@@ -17619,7 +17685,8 @@
       "directionality": "directed",
       "label": "Member of the house",
       "sourceIds": [
-        "src-livius-seleucids-seleucid-kings"
+        "src-livius-seleucids-seleucid-kings",
+        "src-livius-person-seleucus-i-nicator"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
@@ -17673,7 +17740,8 @@
       "directionality": "directed",
       "label": "Member of the house",
       "sourceIds": [
-        "src-livius-seleucids-seleucid-kings"
+        "src-livius-seleucids-seleucid-kings",
+        "src-livius-person-antiochus-i-soter"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
@@ -17727,7 +17795,8 @@
       "directionality": "directed",
       "label": "Member of the house",
       "sourceIds": [
-        "src-livius-seleucids-seleucid-kings"
+        "src-livius-seleucids-seleucid-kings",
+        "src-livius-person-antiochus-ii-theos"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
@@ -17781,7 +17850,8 @@
       "directionality": "directed",
       "label": "Member of the house",
       "sourceIds": [
-        "src-livius-seleucids-seleucid-kings"
+        "src-livius-seleucids-seleucid-kings",
+        "src-livius-person-seleucus-ii-callinicus"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
@@ -17835,7 +17905,8 @@
       "directionality": "directed",
       "label": "Member of the house",
       "sourceIds": [
-        "src-livius-seleucids-seleucid-kings"
+        "src-livius-seleucids-seleucid-kings",
+        "src-livius-seleucus-iii-keraunos"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
@@ -17889,7 +17960,8 @@
       "directionality": "directed",
       "label": "Member of the house",
       "sourceIds": [
-        "src-livius-seleucids-seleucid-kings"
+        "src-livius-seleucids-seleucid-kings",
+        "src-livius-person-antiochus-iii-the-great"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
@@ -17943,7 +18015,8 @@
       "directionality": "directed",
       "label": "Member of the house",
       "sourceIds": [
-        "src-livius-seleucids-seleucid-kings"
+        "src-livius-seleucids-seleucid-kings",
+        "src-livius-person-antiochus-iv-epiphanes"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
@@ -17998,7 +18071,8 @@
       "directionality": "directed",
       "label": "Member of the house",
       "sourceIds": [
-        "src-livius-seleucids-seleucid-kings"
+        "src-livius-seleucids-seleucid-kings",
+        "src-livius-person-demetrius-ii-nicator"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
@@ -18052,7 +18126,8 @@
       "directionality": "directed",
       "label": "Member of the house",
       "sourceIds": [
-        "src-livius-seleucids-seleucid-kings"
+        "src-livius-seleucids-seleucid-kings",
+        "src-livius-person-antiochus-vii-sidetes"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
@@ -21725,7 +21800,8 @@
       "directionality": "directed",
       "label": "Member of the house",
       "sourceIds": [
-        "src-livius-sasanians-sasanian-kings"
+        "src-livius-sasanians-sasanian-kings",
+        "src-livius-person-bahram-i"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
@@ -21836,7 +21912,8 @@
       "directionality": "directed",
       "label": "Member of the house",
       "sourceIds": [
-        "src-livius-sasanians-sasanian-kings"
+        "src-livius-sasanians-sasanian-kings",
+        "src-livius-person-bahram-iii"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
@@ -22057,7 +22134,8 @@
       "directionality": "directed",
       "label": "Member of the house",
       "sourceIds": [
-        "src-livius-sasanians-sasanian-kings"
+        "src-livius-sasanians-sasanian-kings",
+        "src-livius-person-ardasir-iii"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
@@ -22112,7 +22190,8 @@
       "directionality": "directed",
       "label": "Member of the house",
       "sourceIds": [
-        "src-livius-sasanians-sasanian-kings"
+        "src-livius-sasanians-sasanian-kings",
+        "src-livius-person-shapur-iii"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
@@ -22277,7 +22356,8 @@
       "directionality": "directed",
       "label": "Member of the house",
       "sourceIds": [
-        "src-livius-sasanians-sasanian-kings"
+        "src-livius-sasanians-sasanian-kings",
+        "src-livius-person-bahram-v"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
@@ -22387,7 +22467,8 @@
       "directionality": "directed",
       "label": "Member of the house",
       "sourceIds": [
-        "src-livius-sasanians-sasanian-kings"
+        "src-livius-sasanians-sasanian-kings",
+        "src-livius-hormizd-iii"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
@@ -22442,7 +22523,8 @@
       "directionality": "directed",
       "label": "Member of the house",
       "sourceIds": [
-        "src-livius-sasanians-sasanian-kings"
+        "src-livius-sasanians-sasanian-kings",
+        "src-livius-person-peroz-i"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
@@ -22497,7 +22579,8 @@
       "directionality": "directed",
       "label": "Member of the house",
       "sourceIds": [
-        "src-livius-sasanians-sasanian-kings"
+        "src-livius-sasanians-sasanian-kings",
+        "src-livius-person-valkas"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
@@ -22656,7 +22739,8 @@
       "directionality": "directed",
       "label": "Member of the house",
       "sourceIds": [
-        "src-livius-sasanians-sasanian-kings"
+        "src-livius-sasanians-sasanian-kings",
+        "src-livius-person-zamasp"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
@@ -22957,7 +23041,8 @@
       "directionality": "directed",
       "label": "Member of the house",
       "sourceIds": [
-        "src-livius-sasanians-sasanian-kings"
+        "src-livius-sasanians-sasanian-kings",
+        "src-livius-hormizd-v"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
@@ -23017,7 +23102,8 @@
       "directionality": "directed",
       "label": "Member of the house",
       "sourceIds": [
-        "src-livius-sasanians-sasanian-kings"
+        "src-livius-sasanians-sasanian-kings",
+        "src-livius-person-kavad-ii"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
@@ -23072,7 +23158,8 @@
       "directionality": "directed",
       "label": "Member of the house",
       "sourceIds": [
-        "src-livius-sasanians-sasanian-kings"
+        "src-livius-sasanians-sasanian-kings",
+        "src-livius-person-ardasir-iv"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
@@ -23167,7 +23254,8 @@
       "directionality": "directed",
       "label": "Member of the house",
       "sourceIds": [
-        "src-livius-sasanians-sasanian-kings"
+        "src-livius-sasanians-sasanian-kings",
+        "src-livius-person-buran"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
@@ -23221,7 +23309,8 @@
       "directionality": "directed",
       "label": "Member of the house",
       "sourceIds": [
-        "src-livius-sasanians-sasanian-kings"
+        "src-livius-sasanians-sasanian-kings",
+        "src-livius-hormizd-vi"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
@@ -23275,7 +23364,8 @@
       "directionality": "directed",
       "label": "Member of the house",
       "sourceIds": [
-        "src-livius-sasanians-sasanian-kings"
+        "src-livius-sasanians-sasanian-kings",
+        "src-livius-azarmedukht"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
@@ -23331,7 +23421,8 @@
       "directionality": "directed",
       "label": "Member of the house",
       "sourceIds": [
-        "src-livius-sasanians-sasanian-kings"
+        "src-livius-sasanians-sasanian-kings",
+        "src-livius-peroz-ii"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
@@ -23387,7 +23478,8 @@
       "directionality": "directed",
       "label": "Member of the house",
       "sourceIds": [
-        "src-livius-sasanians-sasanian-kings"
+        "src-livius-sasanians-sasanian-kings",
+        "src-livius-khusrau-iii"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
@@ -23441,7 +23533,8 @@
       "directionality": "directed",
       "label": "Member of the house",
       "sourceIds": [
-        "src-livius-sasanians-sasanian-kings"
+        "src-livius-sasanians-sasanian-kings",
+        "src-livius-khusrau-iv"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
@@ -23953,7 +24046,8 @@
       "directionality": "directed",
       "label": "Successor of",
       "sourceIds": [
-        "src-livius-sasanians-sasanian-kings"
+        "src-livius-sasanians-sasanian-kings",
+        "src-livius-person-bahram-iii"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
@@ -24025,7 +24119,8 @@
       "label": "Successor of",
       "sourceIds": [
         "src-livius-person-shapur-iii",
-        "src-livius-sasanians-sasanian-kings"
+        "src-livius-sasanians-sasanian-kings",
+        "src-livius-person-ardasir-iii"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
@@ -24060,7 +24155,8 @@
       "directionality": "directed",
       "label": "Successor of",
       "sourceIds": [
-        "src-livius-sasanians-sasanian-kings"
+        "src-livius-sasanians-sasanian-kings",
+        "src-livius-person-bahram-iv"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
@@ -24150,7 +24246,8 @@
       "label": "Successor of",
       "sourceIds": [
         "src-livius-person-kavad-i",
-        "src-livius-sasanians-sasanian-kings"
+        "src-livius-sasanians-sasanian-kings",
+        "src-livius-person-valkas"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
@@ -24185,7 +24282,8 @@
       "directionality": "directed",
       "label": "Successor of",
       "sourceIds": [
-        "src-livius-sasanians-sasanian-kings"
+        "src-livius-sasanians-sasanian-kings",
+        "src-livius-person-kavad-i"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
