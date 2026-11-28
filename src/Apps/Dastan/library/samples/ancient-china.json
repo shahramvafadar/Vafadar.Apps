@@ -703,6 +703,46 @@
       "kind": "scholarly_reference",
       "accessedAt": "2026-11-28",
       "spoilerLevel": 0
+    },
+    {
+      "id": "src-web-zhou-dynasty",
+      "title": "Zhou Dynasty – World History Encyclopedia",
+      "url": "https://www.worldhistory.org/Zhou_Dynasty/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-web-qin-dynasty",
+      "title": "Qin Dynasty – World History Encyclopedia",
+      "url": "https://www.worldhistory.org/Qin_Dynasty/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-web-han-dynasty",
+      "title": "Han Dynasty – World History Encyclopedia",
+      "url": "https://www.worldhistory.org/Han_Dynasty/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-web-sima-qian",
+      "title": "Sima Qian – World History Encyclopedia",
+      "url": "https://www.worldhistory.org/Sima_Qian/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-web-tang-dynasty",
+      "title": "Tang Dynasty – World History Encyclopedia",
+      "url": "https://www.worldhistory.org/Tang_Dynasty/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
     }
   ],
   "entities": [
@@ -9825,7 +9865,8 @@
       "directionality": "directed",
       "label": "Held the office of",
       "sourceIds": [
-        "src-eno-western-zhou"
+        "src-eno-western-zhou",
+        "src-web-zhou-dynasty"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
@@ -9969,7 +10010,8 @@
       "directionality": "directed",
       "label": "Member of the house",
       "sourceIds": [
-        "src-eno-western-zhou"
+        "src-eno-western-zhou",
+        "src-web-zhou-dynasty"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
@@ -10350,7 +10392,8 @@
       "directionality": "directed",
       "label": "First Emperor",
       "sourceIds": [
-        "src-major-cook-9"
+        "src-major-cook-9",
+        "src-web-qin-dynasty"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
@@ -10387,7 +10430,8 @@
       "directionality": "directed",
       "label": "Second Emperor, for about two years",
       "sourceIds": [
-        "src-major-cook-9"
+        "src-major-cook-9",
+        "src-web-han-dynasty"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
@@ -10460,7 +10504,8 @@
       "directionality": "directed",
       "label": "Father of",
       "sourceIds": [
-        "src-major-cook-9"
+        "src-major-cook-9",
+        "src-web-han-dynasty"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
@@ -10477,7 +10522,8 @@
       "directionality": "directed",
       "label": "Founder of",
       "sourceIds": [
-        "src-major-cook-9"
+        "src-major-cook-9",
+        "src-web-qin-dynasty"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
@@ -10545,7 +10591,8 @@
       "directionality": "directed",
       "label": "Member of the house",
       "sourceIds": [
-        "src-eno-qin"
+        "src-eno-qin",
+        "src-web-qin-dynasty"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
@@ -10807,7 +10854,8 @@
       "directionality": "directed",
       "label": "Successor of",
       "sourceIds": [
-        "src-major-cook-10"
+        "src-major-cook-10",
+        "src-web-han-dynasty"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
@@ -11750,7 +11798,8 @@
       "directionality": "directed",
       "label": "Wrote",
       "sourceIds": [
-        "src-major-cook-10"
+        "src-major-cook-10",
+        "src-web-sima-qian"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
@@ -13223,7 +13272,8 @@
       "label": "Founder of",
       "sourceIds": [
         "src-britannica-tang-dynasty",
-        "src-si-tang"
+        "src-si-tang",
+        "src-web-tang-dynasty"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
