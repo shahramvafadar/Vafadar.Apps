@@ -4,6 +4,8 @@ Changes a visitor or the owner can notice, newest first. Technical decisions are
 
 ## Unreleased
 
+- A relation “during” whose event lies inside the quoted years of its period now counts as shown by those dates; 177
+  relations of the histories stand so. Every open problem of the content and the system is written down for later.
 - 255 more relations rest on a quoted sentence of the own Britannica, Livius, Met or Iranica page of a ruler or an event –
   among them 58 pharaohs with their dynasty and the Sasanian kings.
 - Every history now has a map of its places, and the Shahnameh a diagram of its fifty reigns in order, by house and

@@ -116,6 +116,12 @@ dotnet run --project $content -- quotes src/Apps/Dastan/library/samples/my-story
 * The answer: each quote that is not in its source, each source of which there is no copy (its quotes were
   not compared), and how many relations, events and statements with a date have no quote. Exit code `0` when
   every quote was compared and found, `1` otherwise. The command changes nothing and records no review.
+* **A relation "during" can stand on dates** (owner's decision, 2026-11-29): an event lies in a period, and no
+  sentence of a source may say so. When such a relation has no quote of its own, it counts as shown when the record
+  of each end has a quote that stands in its source and the time of the event (`happened`, else `began`) lies
+  wholly inside the time of the period (from the latest year its `began` can mean to the earliest its `ended` can
+  mean). The command says how many stand so and leaves them out of the statements without a quote. Only years of
+  the calendar count; a story has none.
 
 ## How to work
 

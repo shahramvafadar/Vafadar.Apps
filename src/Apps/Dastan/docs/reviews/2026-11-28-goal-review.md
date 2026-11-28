@@ -34,7 +34,7 @@ plan.
 
 ## Findings to look at
 
-1. **Relations without a quote (606)**: they are not wrong; their sources say them as a list, a table, a heading or
+1. **Relations without a quote (606, of which 177 "during" now stand on the quoted dates; see [the open problems](2026-11-29-open-problems.md))**: they are not wrong; their sources say them as a list, a table, a heading or
    across two sentences. The agents that quoted them were told never to stretch a sentence; their judgement calls –
    a pronoun for one end ("he" on a person's own page), a "b." of a list for "son of", a structured line such as
    "Successor of: Leo I" – are kept in the working notes and are worth an editor's second look.

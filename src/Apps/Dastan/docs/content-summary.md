@@ -113,7 +113,11 @@ names of a story keep following their English; the Data and Web tests pass. The 
 
 ## What is not there
 
-* **606 relations of the histories without a quote**: their sources give them only as a list, a table or a heading,
+* **Every open problem** of the content and the system is listed in [the open problems](reviews/2026-11-29-open-problems.md).
+* **Relations "during" stand on dates** (owner's decision, 2026-11-29): 177 relations that no sentence states
+  count as shown because the quoted dates of the event lie inside the quoted dates of the period; the content
+  tool says so. 429 statements of the histories remain without a quote.
+* **606 relations of the histories without a quote** before that rule: their sources give them only as a list, a table or a heading,
   or in two sentences – most of them during relations (an event within a period, which no sentence names as such),
   memberOf of rulers without a page of their own and successorOf. On 2026-11-28 the Britannica and Iranica pages
   they cite were read in a browser (20 more quotes, with the Shahnameh), and then the own Britannica page of a ruler

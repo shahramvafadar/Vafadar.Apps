@@ -12,7 +12,12 @@ namespace Vafadar.Dastan.Data;
 /// <param name="Problems">What is wrong, one line each: a quote that is not in its source, a record or a source that does not exist, a record that does not cite the source.</param>
 /// <param name="WithoutCopy">The sources a quote names of which the folder holds no copy; their quotes were not compared.</param>
 /// <param name="WithoutQuote">How many statements of the collection – relations, events and statements with a date – have no quote in the file.</param>
-public sealed record QuoteReport(int Compared, int Found, ImmutableArray<string> Problems, ImmutableArray<string> WithoutCopy, int WithoutQuote)
+/// <param name="ShownByDates">
+/// How many relations "during" have no quote of their own but stand on the quoted dates of both ends: the time of
+/// the event lies inside the time of the period, and the record of each end has a quote that stands in its source.
+/// They are not counted in <paramref name="WithoutQuote"/>.
+/// </param>
+public sealed record QuoteReport(int Compared, int Found, ImmutableArray<string> Problems, ImmutableArray<string> WithoutCopy, int WithoutQuote, int ShownByDates = 0)
 {
     /// <summary>Gets a value indicating whether every quote was compared and found.</summary>
     public bool InOrder => Problems.IsEmpty && WithoutCopy.IsEmpty;
@@ -89,6 +94,7 @@ public static class QuoteCheck
         var copies = new Dictionary<string, string?>(StringComparer.Ordinal);
         var withoutCopy = new SortedSet<string>(StringComparer.Ordinal);
         var quoted = new HashSet<string>(StringComparer.Ordinal);
+        var standing = new HashSet<string>(StringComparer.Ordinal);
         int compared = 0, found = 0, line = 0;
         foreach (var entry in stated["quotes"] as JsonArray ?? [])
         {
@@ -138,6 +144,7 @@ public static class QuoteCheck
             if (copy.Contains(Plain(words), StringComparison.Ordinal))
             {
                 found++;
+                standing.Add(record);
             }
             else
             {
@@ -145,7 +152,71 @@ public static class QuoteCheck
             }
         }
 
-        return new(compared, found, problems.ToImmutable(), [.. withoutCopy], statements.Count(statement => !quoted.Contains(statement)));
+        // A relation "during" says that an event lies in a period. Where no sentence says so, the quoted dates of
+        // both ends show it: the event's time lies wholly inside the period's (owner's decision, 2026-11-29).
+        var byDates = new HashSet<string>(StringComparer.Ordinal);
+        var records = (written["entities"] as JsonArray ?? []).Concat(written["events"] as JsonArray ?? [])
+            .Where(record => Text(record?["id"]) is not null)
+            .GroupBy(record => Text(record!["id"])!, StringComparer.Ordinal)
+            .ToDictionary(group => group.Key, group => group.First()!, StringComparer.Ordinal);
+        foreach (var relation in written["relations"] as JsonArray ?? [])
+        {
+            if (Text(relation?["type"]) != "during" || Text(relation?["id"]) is not { } id || quoted.Contains(id)
+                || Text(relation!["from"]) is not { } from || Text(relation["to"]) is not { } to
+                || !standing.Contains(from) || !standing.Contains(to)
+                || !records.TryGetValue(from, out var happening) || !records.TryGetValue(to, out var period))
+            {
+                continue;
+            }
+
+            if ((Span(happening, "happened") ?? Span(happening, "began")) is { } when
+                && Span(period, "began") is { } began && Span(period, "ended") is { } ended
+                && when.Earliest >= began.Latest && when.Latest <= ended.Earliest)
+            {
+                byDates.Add(id);
+            }
+        }
+
+        return new(compared, found, problems.ToImmutable(), [.. withoutCopy], statements.Count(statement => !quoted.Contains(statement) && !byDates.Contains(statement)), byDates.Count);
+    }
+
+    /// <summary>
+    /// The earliest and the latest year a fact of a record can mean, as a number that orders the years: a year
+    /// before the common era is negative. Only years of the calendar count; a placement in a story has none.
+    /// </summary>
+    private static (int Earliest, int Latest)? Span(JsonNode record, string fact)
+    {
+        foreach (var said in record["facts"] as JsonArray ?? [])
+        {
+            if (Text(said?["fact"]) != fact || said!["time"] is not JsonObject time)
+            {
+                continue;
+            }
+
+            var (earliest, latest) = Text(time["kind"]) switch
+            {
+                "occurrence" => (Year(time["at"]), Year(time["at"])),
+                "occurrenceWindow" => (Year(time["earliest"]), Year(time["latest"])),
+                "period" => (Year(time["start"]?["at"]), Year(time["end"]?["at"])),
+                _ => (null, null),
+            };
+            if (earliest is { } first && latest is { } last)
+            {
+                return (Math.Min(first, last), Math.Max(first, last));
+            }
+        }
+
+        return null;
+    }
+
+    private static int? Year(JsonNode? at)
+    {
+        if (at is not JsonObject point || Text(point["frame"]) != "calendar" || point["year"] is not JsonValue value || !value.TryGetValue<int>(out var year))
+        {
+            return null;
+        }
+
+        return Text(point["era"]) == "beforeCommonEra" ? -year : year;
     }
 
     /// <summary>
