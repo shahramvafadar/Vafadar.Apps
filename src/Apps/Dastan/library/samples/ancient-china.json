@@ -615,6 +615,14 @@
       "kind": "scholarly_reference",
       "accessedAt": "2026-11-28",
       "spoilerLevel": 0
+    },
+    {
+      "id": "src-britannica-terra-cotta-army",
+      "title": "Terra-cotta army – Britannica",
+      "url": "https://www.britannica.com/topic/terra-cotta-army",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
     }
   ],
   "entities": [
@@ -9624,6 +9632,34 @@
           }
         }
       ]
+    },
+    {
+      "id": "place-tomb-of-qin-shi-huang",
+      "type": "Place",
+      "kinds": [
+        "monument"
+      ],
+      "label": "The tomb of the first Qin emperor",
+      "summary": "The tomb complex of Qin Shi Huang near Xi’an in Shaanxi, a UNESCO World Heritage site since 1987.",
+      "sourceIds": [
+        "src-britannica-terra-cotta-army"
+      ],
+      "spoilerLevel": 0,
+      "facts": []
+    },
+    {
+      "id": "object-terracotta-army",
+      "type": "Object",
+      "kinds": [
+        "monument"
+      ],
+      "label": "The terracotta army",
+      "summary": "Some 8,000 life-size terracotta soldiers and horses buried facing east to guard the tomb of the first Qin emperor; found by farmers drilling a well in March 1974.",
+      "sourceIds": [
+        "src-britannica-terra-cotta-army"
+      ],
+      "spoilerLevel": 0,
+      "facts": []
     }
   ],
   "relations": [
@@ -17505,6 +17541,23 @@
       "label": "Capital of",
       "sourceIds": [
         "src-britannica-song-dynasty"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-object-terracotta-army-kept-at-tomb-of-qin-shi-huang",
+      "from": "object-terracotta-army",
+      "to": "place-tomb-of-qin-shi-huang",
+      "type": "keptAt",
+      "directionality": "directed",
+      "label": "Guards",
+      "sourceIds": [
+        "src-britannica-terra-cotta-army"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
