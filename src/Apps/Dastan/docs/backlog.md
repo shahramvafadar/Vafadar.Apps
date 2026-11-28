@@ -51,7 +51,7 @@ it is written and when it is finished. Nothing here is reviewed or released by w
 
 The passes after this first one – the further stories of the Shahnameh, the histories into late antiquity, the
 neighbours, other works, pictures and comparisons – are planned in [the content roadmap](content-roadmap.md). By
-2026-11-28 the library holds 21 collections and 4 comparisons; what each holds is in [the summary of the
+2026-11-28 the library holds 45 collections and 7 comparisons; what each holds is in [the summary of the
 content](content-summary.md), and what comes next in [the plan of the next goal](plan-next-goal.md). "Not yet looked
 at in a browser" in the rows above is of their day: the new content was looked at on 2026-11-28 on the owner's word
 ([the review of the new histories](reviews/2026-11-28-new-histories-review.md)).

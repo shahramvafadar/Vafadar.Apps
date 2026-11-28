@@ -4,6 +4,7 @@ Changes a visitor or the owner can notice, newest first. Technical decisions are
 
 ## Unreleased
 
+- The summary of the content, the Persian glossary and the roadmap describe the library as it now is.
 - Five family trees drawn by the project: Sam to Rostam, Fereydun and his sons, the Kayanians, the Achaemenid and
   the Sasanian kings.
 - Paintings of Shahnameh manuscripts at the Metropolitan Museum are named on the stages of eleven stories, as

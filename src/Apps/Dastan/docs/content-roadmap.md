@@ -54,7 +54,7 @@ characters with the identifiers the work and the other stories give them.
 | 1.9 | Rostam and Shaghad | shqad | |
 | 1.10 | Bahram Gur; Khosrow and Shirin; Bozorgmehr and chess | bahgoor, parviz, anooshirvan | the historical part, where it meets pass 2 |
 
-Done: 1.1 on 2026-11-27 (`library/samples/jamshid-zahhak-fereydun.json`, 35 steps in six reading stages, from Jamshid taking the throne to the crowning of Fereydun, with its Persian; not yet looked at in a browser). Done: 1.2 on 2026-11-27 (`library/samples/salm-tur-iraj.json`, 31 steps in six reading stages, from the birth of the three sons to the death of Fereydun, with its Persian; not yet looked at in a browser). Done: 1.3 on 2026-11-27 (`library/samples/zal-and-rudabeh.json`, 34 steps in six reading stages, from the birth of Zal to Sam's visit to the young Rostam, with its Persian; not yet looked at in a browser). Done: 1.4 on 2026-11-27 (`library/samples/haft-khan-rostam.json`, 27 steps in six reading stages; it takes in the whole war of Mazandaran, sections 1 to 17, since the seven labours make sense only with the king's capture before them and his victory after; with its Persian; not yet looked at in a browser). Done: 1.5 on 2026-11-27 (`library/samples/forud.json`, 32 steps in six reading stages, from the army given to Tus to Piran’s return to Khotan; it shares its people with the Siavash collection, and keeps the two warriors named Rivniz apart; with its Persian; not yet looked at in a browser). Done: 1.6 to 1.8 on 2026-11-28 by [the next content plan](content-plan-next.md), batch G5 – Bizhan and Manizheh (15 scenes), Akvan the demon (9, a story the list above did not name), the great war of Kay Khosrow (23, drawn from groups of its 47 sections) and Rostam and Esfandiar (24), each with a verse of its section as the quote of every scene. Left: 1.9 Rostam and Shaghad and 1.10 Bahram Gur, Khosrow and Shirin, Bozorgmehr and chess – planned in [the plan of the next goal](plan-next-goal.md).
+Done: 1.1 on 2026-11-27 (`library/samples/jamshid-zahhak-fereydun.json`, 35 steps in six reading stages, from Jamshid taking the throne to the crowning of Fereydun, with its Persian; not yet looked at in a browser). Done: 1.2 on 2026-11-27 (`library/samples/salm-tur-iraj.json`, 31 steps in six reading stages, from the birth of the three sons to the death of Fereydun, with its Persian; not yet looked at in a browser). Done: 1.3 on 2026-11-27 (`library/samples/zal-and-rudabeh.json`, 34 steps in six reading stages, from the birth of Zal to Sam's visit to the young Rostam, with its Persian; not yet looked at in a browser). Done: 1.4 on 2026-11-27 (`library/samples/haft-khan-rostam.json`, 27 steps in six reading stages; it takes in the whole war of Mazandaran, sections 1 to 17, since the seven labours make sense only with the king's capture before them and his victory after; with its Persian; not yet looked at in a browser). Done: 1.5 on 2026-11-27 (`library/samples/forud.json`, 32 steps in six reading stages, from the army given to Tus to Piran’s return to Khotan; it shares its people with the Siavash collection, and keeps the two warriors named Rivniz apart; with its Persian; not yet looked at in a browser). Done: 1.6 to 1.8 on 2026-11-28 by [the next content plan](content-plan-next.md), batch G5 – Bizhan and Manizheh (15 scenes), Akvan the demon (9, a story the list above did not name), the great war of Kay Khosrow (23, drawn from groups of its 47 sections) and Rostam and Esfandiar (24), each with a verse of its section as the quote of every scene. Done on 2026-11-28 by [the plan of the next goal](plan-next-goal.md), part S: 1.9 and 1.10 and the stories between – 14 more, every step of all 25 stories with a verse of its section.
 
 Alongside each: `spoilerPolicy.correspondences` between stories where a reader of one has certainly read a stage
 of another (Siavash before Forud; Rostam and Sohrab before Rostam and Esfandiar), and the same Persian review as
@@ -96,8 +96,8 @@ About 5 collections of 60–120 records.
 
 Done on 2026-11-28 by [the next content plan](content-plan-next.md), part N: Greece (3.1, carried to the Roman
 conquest), Egypt (3.2, from the beginning to the Arab conquest of 641), India (3.3, in part), and two that were not
-in this list, Mesopotamia and Anatolia. Left: 3.4 Central Asia and the Silk Road and 3.5 Armenia – planned in
-[the plan of the next goal](plan-next-goal.md).
+in this list, Mesopotamia and Anatolia. Done on 2026-11-28 by [the plan of the next goal](plan-next-goal.md), part H: 3.4 Central Asia, 3.5 Armenia and the
+Levant.
 
 ## Pass 4 – other works
 
@@ -112,6 +112,10 @@ or two of it:
 
 Each needs its own base text that can be read and cited (Ganjoor for the Persian works).
 
+Done on 2026-11-28 by [the plan of the next goal](plan-next-goal.md), parts W and M: Nezami's Khamsa with Khosrow and
+Shirin and Layla and Majnun, Kalila and Dimna of Nasrollah Monshi, Attar's Conference of the Birds, Gilgamesh and
+Huwawa and the Iliad. Left: the Thousand and One Nights, the Odyssey, the Ramayana, the standard Babylonian Gilgamesh.
+
 ## Pass 5 – pictures
 
 * **References** to the paintings of the Shahnameh manuscripts that their holders publish – the Shah Tahmasp
@@ -119,6 +123,10 @@ Each needs its own base text that can be read and cited (Ganjoor for the Persian
   stage of what it shows (work order, part 6). The rights stay the owner's (D2).
 * **The project's own pictures**: maps of the reigns of the poem and of the empires, family trees of the houses,
   timelines – made as diagrams of today, like the pilot's two items.
+
+Done on 2026-11-28 by [the plan of the next goal](plan-next-goal.md), part I: 27 paintings at the Metropolitan Museum
+as references, five family diagrams, and the objects of the histories with their holders. Left: the Aga Khan Museum
+and Cambridge pages, maps.
 
 ## Pass 6 – comparisons
 
@@ -130,8 +138,8 @@ Each needs its own base text that can be read and cited (Ganjoor for the Persian
 * The Silk Road: who reached whom, from Zhang Qian to Gan Ying and beyond.
 
 Done on 2026-11-28: three regional comparisons beside `iran-china-rome` – `near-east`, `mediterranean` and
-`asia` ([the review of the new histories](reviews/2026-11-28-new-histories-review.md)). The others are planned in
-[the plan of the next goal](plan-next-goal.md). What the library holds now is summed up in
+`asia` ([the review of the new histories](reviews/2026-11-28-new-histories-review.md)). The others – Iran and Rome at war, the Silk Road and the
+thinkers – were done by [the plan of the next goal](plan-next-goal.md), part C. What the library holds now is summed up in
 [the summary of the content](content-summary.md).
 
 ## Development the content needs
@@ -146,6 +154,7 @@ Each is a row for the development backlog when the owner wants it.
 | A check that reads every source of a collection and compares a stored quote with it, kept with the collection – built on 2026-11-26: the command `quotes` ([content guide](content-guide.md)); the quotes and the copies of the sources are kept by the writer, outside the repository | done by hand for this pass; worth a command of the content tool |
 | Quantities of a work as dated statements in the generator of the writer (verses, volumes) – the format has it; written by hand on 2026-11-26 | the length of the Shahnameh (50,000 or 60,000 couplets) |
 | A relation of a person to the land they come from, in a story ("Sudabeh of Hamavaran") – built on 2026-11-26: the type `nativeOf` | Siavash |
+| A chart of a history that leaves out the pictures made today: a family diagram of 2026 stretches the lane of images, and the axis, to the present | the chart of Iran with the diagrams of the Achaemenid and Sasanian kings ([the goal review](reviews/2026-11-28-goal-review.md)) |
 
 ## How long
 
