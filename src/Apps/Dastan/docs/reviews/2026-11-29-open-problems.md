@@ -82,6 +82,10 @@ neither a quote of their own nor, for a relation "during", the quoted dates of b
 | Encyclopaedia Iranica | Answers slowly (about a minute for 50 articles) and moves many articles to new addresses | – |
 | The Met collection API | Limited the reading after 70 objects; read again slowly | – |
 
+A candidate not yet used: the World History Encyclopedia (worldhistory.org) is open and has articles on many
+pharaohs and emperors, but it is not in the table of sources of [the work order](../content-work-order.md), its
+authors vary and part of the site is generated summaries; taking it in is the owner's decision.
+
 To go on with them: the owner may allow the download from `api.taylorfrancis.com`, or put the three PDFs, or
 texts the owner can read (the Book of Han, the Oxford Classical Dictionary), into a folder of the project.
 
