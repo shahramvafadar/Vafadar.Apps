@@ -5764,6 +5764,10 @@
         "kind": "background_lineage",
         "storyId": "story-reign-kayumars",
         "eventIds": []
+      },
+      "length": {
+        "value": 30,
+        "unit": "years"
       }
     },
     {
@@ -5820,6 +5824,10 @@
         "kind": "background_lineage",
         "storyId": "story-reign-hushang",
         "eventIds": []
+      },
+      "length": {
+        "value": 40,
+        "unit": "years"
       }
     },
     {
@@ -6045,6 +6053,10 @@
         "kind": "background_lineage",
         "storyId": "story-reign-zahhak",
         "eventIds": []
+      },
+      "length": {
+        "value": 1000,
+        "unit": "years"
       }
     },
     {
@@ -6101,6 +6113,10 @@
         "kind": "background_lineage",
         "storyId": "story-reign-fereydun",
         "eventIds": []
+      },
+      "length": {
+        "value": 500,
+        "unit": "years"
       }
     },
     {
@@ -6176,7 +6192,12 @@
         "kind": "background_lineage",
         "storyId": "story-reign-manuchehr",
         "eventIds": []
-      }
+      },
+      "length": {
+        "value": 120,
+        "unit": "years"
+      },
+      "note": "The poem says twice sixty years."
     },
     {
       "id": "relation-manuchehr-successor-of-fereydun",
@@ -6326,6 +6347,10 @@
         "kind": "background_lineage",
         "storyId": "story-reign-zav",
         "eventIds": []
+      },
+      "length": {
+        "value": 5,
+        "unit": "years"
       }
     },
     {
@@ -6476,6 +6501,10 @@
         "kind": "background_lineage",
         "storyId": "story-reign-kay-qobad",
         "eventIds": []
+      },
+      "length": {
+        "value": 100,
+        "unit": "years"
       }
     },
     {
@@ -6926,6 +6955,10 @@
         "kind": "background_lineage",
         "storyId": "story-reign-homay",
         "eventIds": []
+      },
+      "length": {
+        "value": 32,
+        "unit": "years"
       }
     },
     {
@@ -7001,6 +7034,10 @@
         "kind": "background_lineage",
         "storyId": "story-reign-darab",
         "eventIds": []
+      },
+      "length": {
+        "value": 12,
+        "unit": "years"
       }
     },
     {
@@ -7226,7 +7263,12 @@
         "kind": "background_lineage",
         "storyId": "story-reign-ardashir-i",
         "eventIds": []
-      }
+      },
+      "length": {
+        "value": 40,
+        "unit": "years"
+      },
+      "note": "Forty years and two months, in the king’s own words."
     },
     {
       "id": "relation-ardashir-i-successor-of-eskandar",
@@ -7301,7 +7343,12 @@
         "kind": "background_lineage",
         "storyId": "story-reign-shapur-i",
         "eventIds": []
-      }
+      },
+      "length": {
+        "value": 30,
+        "unit": "years"
+      },
+      "note": "Thirty years and two months."
     },
     {
       "id": "relation-shapur-i-successor-of-ardashir-i",
@@ -7451,7 +7498,12 @@
         "kind": "background_lineage",
         "storyId": "story-reign-bahram-i",
         "eventIds": []
-      }
+      },
+      "length": {
+        "value": 3,
+        "unit": "years"
+      },
+      "note": "Three years, three months and three days."
     },
     {
       "id": "relation-bahram-i-successor-of-ormazd-i",
@@ -7526,7 +7578,12 @@
         "kind": "background_lineage",
         "storyId": "story-reign-bahram-ii",
         "eventIds": []
-      }
+      },
+      "length": {
+        "value": 19,
+        "unit": "years"
+      },
+      "note": "The poem says twenty years less one."
     },
     {
       "id": "relation-bahram-ii-successor-of-bahram-i",
@@ -7601,6 +7658,10 @@
         "kind": "background_lineage",
         "storyId": "story-reign-bahram-iii",
         "eventIds": []
+      },
+      "length": {
+        "value": 4,
+        "unit": "months"
       }
     },
     {
@@ -7676,6 +7737,10 @@
         "kind": "background_lineage",
         "storyId": "story-reign-narsi",
         "eventIds": []
+      },
+      "length": {
+        "value": 9,
+        "unit": "years"
       }
     },
     {
@@ -7751,6 +7816,10 @@
         "kind": "background_lineage",
         "storyId": "story-reign-ormazd-ii",
         "eventIds": []
+      },
+      "length": {
+        "value": 9,
+        "unit": "years"
       }
     },
     {
@@ -7901,6 +7970,10 @@
         "kind": "background_lineage",
         "storyId": "story-reign-ardashir-ii",
         "eventIds": []
+      },
+      "length": {
+        "value": 10,
+        "unit": "years"
       }
     },
     {
@@ -7976,7 +8049,12 @@
         "kind": "background_lineage",
         "storyId": "story-reign-shapur-iii",
         "eventIds": []
-      }
+      },
+      "length": {
+        "value": 5,
+        "unit": "years"
+      },
+      "note": "Five years and four months."
     },
     {
       "id": "relation-shapur-iii-successor-of-ardashir-ii",
@@ -8051,7 +8129,12 @@
         "kind": "background_lineage",
         "storyId": "story-reign-bahram-iv",
         "eventIds": []
-      }
+      },
+      "length": {
+        "value": 14,
+        "unit": "years"
+      },
+      "note": "The poem says twice seven years."
     },
     {
       "id": "relation-bahram-iv-successor-of-shapur-iii",
@@ -8201,6 +8284,10 @@
         "kind": "background_lineage",
         "storyId": "story-reign-bahram-v",
         "eventIds": []
+      },
+      "length": {
+        "value": 63,
+        "unit": "years"
       }
     },
     {
@@ -8276,6 +8363,10 @@
         "kind": "background_lineage",
         "storyId": "story-reign-yazdegerd-ii",
         "eventIds": []
+      },
+      "length": {
+        "value": 18,
+        "unit": "years"
       }
     },
     {
@@ -8801,6 +8892,10 @@
         "kind": "background_lineage",
         "storyId": "story-reign-khosrow-parviz",
         "eventIds": []
+      },
+      "length": {
+        "value": 38,
+        "unit": "years"
       }
     },
     {
@@ -9101,6 +9196,10 @@
         "kind": "background_lineage",
         "storyId": "story-reign-puran",
         "eventIds": []
+      },
+      "length": {
+        "value": 6,
+        "unit": "months"
       }
     },
     {
@@ -9176,6 +9275,10 @@
         "kind": "background_lineage",
         "storyId": "story-reign-azarmdokht",
         "eventIds": []
+      },
+      "length": {
+        "value": 4,
+        "unit": "months"
       }
     },
     {
@@ -9251,6 +9354,10 @@
         "kind": "background_lineage",
         "storyId": "story-reign-farrokhzad",
         "eventIds": []
+      },
+      "length": {
+        "value": 1,
+        "unit": "months"
       }
     },
     {
@@ -9326,7 +9433,12 @@
         "kind": "background_lineage",
         "storyId": "story-reign-yazdegerd-iii",
         "eventIds": []
-      }
+      },
+      "length": {
+        "value": 16,
+        "unit": "years"
+      },
+      "note": "The poem says twice eight years."
     },
     {
       "id": "relation-yazdegerd-iii-successor-of-farrokhzad",
