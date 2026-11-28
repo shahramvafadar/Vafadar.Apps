@@ -2595,6 +2595,16 @@ main:has(> .stage) > :not(.stage) {
   outline-offset: -3px;
 }
 
+/* A hypothetical placement in time (ADR 0028) is drawn hatched and faint, so that it is never read as a date. */
+.tl-bar.tl-hypothetical,
+.tl-callout.tl-hypothetical,
+.tlv-hypothetical {
+  opacity: 0.75;
+  background-image: repeating-linear-gradient(135deg, transparent 0 0.3em, color-mix(in srgb, currentColor 18%, transparent) 0.3em 0.45em);
+  outline: 2px dotted currentColor;
+  outline-offset: -3px;
+}
+
 .statement .reason {
   flex: 0 0 100%;
   font-size: var(--step--1);

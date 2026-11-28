@@ -39,6 +39,11 @@ A lane has a `key`, a `label`, `periods` and `events`. A period and an event hav
 | `sourceIds` | The sources that support the statement and its time. May be empty; the page then says that no source is recorded |
 | `reviewStatus` | `proposed`, `sourcedReviewPending`, `reviewed`, `disputed` or `withdrawn` |
 | `kinds` | Optional: the kinds of the item, keys of the list of kinds of the content root (`kinds.json`, [ADR 0029](adr/0029-kinds.md)). A period counts as a `period`, an event as an `event`: a kind not given to it is refused. The page of the comparison offers a choice of the kinds it has |
+| `placement` | Optional: a hypothetical placement in time ([ADR 0028](adr/0028-hypothetical-placement.md)) – `basis` (`narrative`, `synchronism` or `editorialHypothesis`), `confidence` (`veryLow`, `low` or `medium`) and an optional `explanation`. The time is then where the item is placed, not a date of history |
+
+A lane either holds only placements or none: a placement never stands among dated statements. A lane of
+placements is drawn hatched and dotted in the charts, says so in its caption, and every row of its table names the
+basis, the confidence and the explanation of its placement.
 
 ## Time
 
@@ -73,7 +78,7 @@ Time is written as it is stated and never made more exact than that:
 | `note` | Optional remark of the translator |
 | `title`, `summary` | Optional |
 | `lanes` | Lane key → name |
-| `items` | Key of a period or an event → `label` and optional `summary` |
+| `items` | Key of a period or an event → `label`, optional `summary` and, for a placement, optional `placement` (the translated explanation) |
 
 A translation may leave texts out – they are shown in the language of the comparison and marked as such – but it
 may not name a lane or an item the comparison does not have.
@@ -83,6 +88,7 @@ may not name a lane or an item the comparison does not have.
 A field it does not know, a required field that is missing, another format version, a name it has no meaning for
 (frame, status, review state, kind of a source), a time it cannot read, a period whose time is not a period, a
 source without an https address or without a day, a key that is used twice, a cited source that is not listed, a
-stretch of time that cannot be placed on the axis or ends before it begins, and a translation for another
+stretch of time that cannot be placed on the axis or ends before it begins, a lane that mixes placements with
+dated statements, a placement with a basis or a confidence it does not know, and a translation for another
 comparison. Every problem is reported with the name of the file; the app does not start with a comparison it cannot
 read.

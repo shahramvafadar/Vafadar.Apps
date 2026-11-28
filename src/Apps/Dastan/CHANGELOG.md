@@ -4,6 +4,8 @@ Changes a visitor or the owner can notice, newest first. Technical decisions are
 
 ## Unreleased
 
+- Comparisons can show figures of legend in a hatched lane of their own, placed in time but never dated – first the
+  birth of Rostam beside the Near East.
 - Four comparisons: Iran and Rome at war, the Silk Road, thinkers and writers side by side, and Armenia and the
   Levant in the Near East and the Mediterranean.
 - Three new histories: Central Asia and the Silk Road, Armenia, and the Levant.

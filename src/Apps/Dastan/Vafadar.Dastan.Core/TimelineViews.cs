@@ -75,6 +75,9 @@ public sealed record TimeMark(string Key, LocalizedText Label, TimeShape Shape, 
     /// <summary>Gets a value indicating whether the statement is disputed.</summary>
     public bool IsDisputed { get; init; }
 
+    /// <summary>Gets a value indicating whether the mark is a hypothetical placement in time (ADR 0028), drawn apart from what is dated.</summary>
+    public bool IsHypothetical { get; init; }
+
     /// <summary>
     /// Gets what a step of a telling says about the name being there, for a mark of the order of a telling: who
     /// acts and who is only mentioned are different things, and a drawing may not make them one.
@@ -130,12 +133,12 @@ public static class TimelineViews
         {
             foreach (var period in lane.Periods)
             {
-                Add(lane, period.Key, period.Label, period.Time, period.Review);
+                Add(lane, period.Key, period.Label, period.Time, period.Review, period.Placement is not null);
             }
 
             foreach (var single in lane.Events)
             {
-                Add(lane, single.Key, single.Label, single.Time, single.Review);
+                Add(lane, single.Key, single.Label, single.Time, single.Review, single.Placement is not null);
             }
         }
 
@@ -165,11 +168,11 @@ public static class TimelineViews
 
         return new(views.ToImmutable(), unplaced.ToImmutable());
 
-        void Add(ComparisonLane lane, string key, LocalizedText label, TemporalExpression time, ReviewStatus review)
+        void Add(ComparisonLane lane, string key, LocalizedText label, TemporalExpression time, ReviewStatus review, bool hypothetical)
         {
             if (Mark(key, label, time, present) is { } found)
             {
-                placed.Add((found.Axis, found.Sequence, found.InWorld, lane, found.Mark with { IsDisputed = review == ReviewStatus.Disputed }));
+                placed.Add((found.Axis, found.Sequence, found.InWorld, lane, found.Mark with { IsDisputed = review == ReviewStatus.Disputed, IsHypothetical = hypothetical }));
             }
             else
             {

@@ -59,6 +59,17 @@ lane of placements of their own can be added later without changing what is writ
 * A collection whose summary placed a figure in time in words can now write the placement and take the year
   out of the summary.
 
+## Addendum: a lane of placements in a comparison (2026-11-28)
+
+The lane foreseen above now exists in comparisons. An item of a comparison may carry a `placement`; a lane holds
+either only placements or none, so no lane mixes a placement with a date of history. Such a lane is drawn with a
+style of its own – hatched and outlined with dots – in the still charts, the vertical chart and the script; its
+caption and the legend say that it holds placements, the tooltip of every mark says so, and every row of its table
+names the basis, the confidence and the explanation. The charts of time of a collection and of a name still leave
+placements out. The first lane is that of the Shahnameh in the comparison of the Near East: the placed birth of
+Rostam. Tests: `ComparisonSampleTests` (reading, the lane of its own and the refusals) and the page of the
+comparison in the web tests.
+
 ## Tests
 
 `DatedStatementReaderTests` (reading a placement, its translation, the vocabulary, the refusals and the rule of a

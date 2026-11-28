@@ -2,7 +2,7 @@
   "formatVersion": "dastan-comparison-0.1",
   "id": "near-east",
   "status": "draft",
-  "note": "Built from the collections of the library: every period and event of a collection that has years is here, says those years with their uncertainty, and cites the sources the collection gives for the same record. An event two collections share stands in both lanes. Every one of them is proposed, none is reviewed, and the comparison is not approved for the public. Left out: what has no year, and a period that begins and ends in the same year.",
+  "note": "Built from the collections of the library: every period and event of a collection that has years is here, says those years with their uncertainty, and cites the sources the collection gives for the same record. An event two collections share stands in both lanes. Every one of them is proposed, none is reviewed, and the comparison is not approved for the public. Left out: what has no year, and a period that begins and ends in the same year. The lane of the Shahnameh is no history: it holds what Dastan places in time from the poem, a hypothesis with its basis and its confidence (ADR 0028), never a date.",
   "frame": "commonEraYears",
   "title": "The ancient Near East side by side",
   "summary": "Iran, Egypt, Mesopotamia, Anatolia, Armenia and the Levant from the first cities of the fourth millennium BCE: the dynasties of Egypt beside Ur, Babylon and Assyria, the Hittites and Lydia, the Phoenician cities, the Elamites, Medes and Persians, Armenia between Rome and Persia, to the Arab conquest of Egypt in 642 and Iran to 1030 – every dated period and event of the six collections.",
@@ -4540,6 +4540,44 @@
           "reviewStatus": "proposed"
         }
       ]
+    },
+    {
+      "key": "shahnameh",
+      "label": "The Shahnameh, placed",
+      "periods": [],
+      "events": [
+        {
+          "key": "shahnameh-rostam-born",
+          "kinds": [
+            "birth"
+          ],
+          "label": "Rostam is born",
+          "summary": "The great hero of the poem, son of Zal and Rudabeh and grandson of Sam, of Zabulistan in Sistan, also called Tahamtan. The poem has him born in the reign of Manuchehr and fighting on until the reign of Goshtasp, when he meets Esfandiar. He is a figure of legend with no date in history: he and Zal are absent from the Avesta, and scholars trace his legend to the Sakas of Sistan.",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 1500
+            },
+            "latest": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 1100
+            }
+          },
+          "placement": {
+            "basis": "editorialHypothesis",
+            "confidence": "veryLow",
+            "explanation": "About 1300 BCE, within 1500–1100 BCE. An editorial working hypothesis of Dastan based on Iranian mythological chronology, not a scholarly estimate."
+          },
+          "sourceIds": [
+            "src-iranica-esfandiar",
+            "src-ganjoor-manoochehr"
+          ],
+          "reviewStatus": "proposed"
+        }
+      ]
     }
   ],
   "sources": [
@@ -5389,6 +5427,20 @@
       "url": "https://www.livius.org/articles/place/jerusalem/",
       "kind": "scholarlyReference",
       "accessedAt": "2026-11-28"
+    },
+    {
+      "id": "src-iranica-esfandiar",
+      "title": "Esfandīār (Kayanian prince) – Encyclopaedia Iranica",
+      "url": "https://www.iranicaonline.org/articles/esfandiar-1-son-gostasp/",
+      "kind": "scholarlyReference",
+      "accessedAt": "2026-11-28"
+    },
+    {
+      "id": "src-ganjoor-manoochehr",
+      "title": "Ganjoor, Ferdowsi’s Shahnameh: manoochehr",
+      "url": "https://ganjoor.net/ferdousi/shahname/manoochehr",
+      "kind": "primaryText",
+      "accessedAt": "2026-11-23"
     }
   ]
 }

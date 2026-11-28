@@ -14,6 +14,9 @@ public sealed record TimelineBand(string Key, string Label, decimal From, decima
 {
     /// <summary>Gets whether the sources disagree about the statement; the chart says so.</summary>
     public bool IsDisputed { get; init; }
+
+    /// <summary>Gets whether the item is a hypothetical placement in time (ADR 0028), not a date of history; the chart draws it apart.</summary>
+    public bool IsHypothetical { get; init; }
 }
 
 /// <summary>A single event as a timeline draws it: a name at one place of the axis of years.</summary>
@@ -25,6 +28,9 @@ public sealed record TimelineMark(string Key, string Label, decimal At, bool IsA
 {
     /// <summary>Gets whether the sources disagree about the statement; the chart says so.</summary>
     public bool IsDisputed { get; init; }
+
+    /// <summary>Gets whether the item is a hypothetical placement in time (ADR 0028), not a date of history; the chart draws it apart.</summary>
+    public bool IsHypothetical { get; init; }
 
     /// <summary>Gets where the window begins in which the event happened once, when only a window is stated; the chart draws the window, not a point nobody stated.</summary>
     public decimal? WindowFrom { get; init; }
