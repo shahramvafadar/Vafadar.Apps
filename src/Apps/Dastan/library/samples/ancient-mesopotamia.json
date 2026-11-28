@@ -2471,7 +2471,8 @@
       "directionality": "directed",
       "label": "Member of the house",
       "sourceIds": [
-        "src-livius-place-babylonian-empire"
+        "src-livius-place-babylonian-empire",
+        "src-britannica-code-of-hammurabi"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
@@ -4542,6 +4543,14 @@
       "id": "src-uci-mega-drought",
       "title": "Did a mega drought topple empires 4,200 years ago? – UC Irvine Earth System Science",
       "url": "https://ess.uci.edu/news/782",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-britannica-code-of-hammurabi",
+      "title": "Code of Hammurabi – Britannica",
+      "url": "https://www.britannica.com/topic/Code-of-Hammurabi",
       "kind": "scholarly_reference",
       "accessedAt": "2026-11-28",
       "spoilerLevel": 0

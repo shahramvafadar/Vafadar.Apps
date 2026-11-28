@@ -34,7 +34,7 @@ plan.
 
 ## Findings to look at
 
-1. **Relations without a quote (848)**: they are not wrong; their sources say them as a list, a table, a heading or
+1. **Relations without a quote (741)**: they are not wrong; their sources say them as a list, a table, a heading or
    across two sentences. The agents that quoted them were told never to stretch a sentence; their judgement calls –
    a pronoun for one end ("he" on a person's own page), a "b." of a list for "son of", a structured line such as
    "Successor of: Leo I" – are kept in the working notes and are worth an editor's second look.
@@ -46,7 +46,9 @@ plan.
 4. **Pages without a local copy** were fetched again (59 Livius, Indiana University and Washington pages) and gave 40
    more quotes. The Britannica and Iranica pages were then read in the built-in browser: 20 more relations have a
    sentence that states them; the rest of those pages say them across sentences or not at all. The three open chapters
-   at Taylor & Francis could not be fetched here and stay unquoted.
+   at Taylor & Francis could not be fetched here. Looking up the own Britannica page of every remaining ruler,
+   founder, office and battle gave 107 more quoted relations; sentences that only imply a relation (a son of the
+   founder, a king of Egypt without the house) were left out.
 5. **The Met collection API** limited the reading after 70 objects; read again slowly, all 251 objects of its
    Shahnama search are read, and 92 more paintings stand on the stages of the stories. The Aga Khan Museum publishes
    its folios under CC BY-NC 4.0, which is not an established permission: its seven references wait for D2. The

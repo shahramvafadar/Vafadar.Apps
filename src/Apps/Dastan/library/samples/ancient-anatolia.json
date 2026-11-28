@@ -2358,7 +2358,8 @@
       "directionality": "directed",
       "label": "Successor of",
       "sourceIds": [
-        "src-livius-person-croesus"
+        "src-livius-person-croesus",
+        "src-britannica-croesus"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
@@ -2750,6 +2751,14 @@
       "id": "src-pleiades-550867",
       "title": "Pleiades: Sardis/Hyde?",
       "url": "https://pleiades.stoa.org/places/550867",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-britannica-croesus",
+      "title": "Croesus – Britannica",
+      "url": "https://www.britannica.com/biography/Croesus",
       "kind": "scholarly_reference",
       "accessedAt": "2026-11-28",
       "spoilerLevel": 0
