@@ -1,0 +1,1204 @@
+{
+  "schemaVersion": "dastan-pilot-0.2",
+  "datasetId": "central-asia",
+  "worldId": "world-central-asia",
+  "subjectId": "subject-central-asia",
+  "language": "en",
+  "spoilerPolicy": {
+    "kind": "minimum_reader_progress_level",
+    "levels": [
+      {
+        "level": 0,
+        "label": "Everything"
+      }
+    ],
+    "defaultLevel": 0
+  },
+  "publication": {
+    "state": "editorial_sample",
+    "localDemoAllowed": true,
+    "publicReleaseApproved": false
+  },
+  "inputContract": {
+    "rawDatasetPubliclyServable": false,
+    "reviewerFilesPubliclyServable": false
+  },
+  "entities": [
+    {
+      "id": "subject-central-asia",
+      "type": "Region",
+      "kinds": [
+        "land"
+      ],
+      "label": "Central Asia",
+      "summary": "The lands between the Hindu Kush and the steppe along the Oxus and Jaxartes – Bactria, Sogdia, Chorasmia and Margiana – from the Bronze Age oasis culture through the Persians, Alexander, the Greek kings of Bactria and the nomads to the Kushans, crossed by the Silk Road.",
+      "sourceIds": [
+        "src-livius-place-bactria",
+        "src-livius-people-sogdians"
+      ],
+      "spoilerLevel": 0,
+      "facts": []
+    },
+    {
+      "id": "region-bactria",
+      "type": "Region",
+      "kinds": [
+        "land"
+      ],
+      "label": "Bactria",
+      "summary": "A country in northern Afghanistan between the Hindu Kush and the Oxus, famous for its fierce warriors and for Zarathustra.",
+      "sourceIds": [
+        "src-livius-place-bactria"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "partOf",
+          "entityId": "subject-central-asia"
+        }
+      ]
+    },
+    {
+      "id": "region-sogdia",
+      "type": "Region",
+      "kinds": [
+        "land"
+      ],
+      "label": "Sogdia",
+      "summary": "The land of the Sogdians north of the Oxus, with Maracanda as its chief city.",
+      "sourceIds": [
+        "src-livius-people-sogdians",
+        "src-livius-place-maracanda"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "partOf",
+          "entityId": "subject-central-asia"
+        }
+      ]
+    },
+    {
+      "id": "region-chorasmia",
+      "type": "Region",
+      "kinds": [
+        "land"
+      ],
+      "label": "Chorasmia",
+      "summary": "The land of the lower Oxus, whose chronographers counted an era from 1292 BCE; an independent kingdom again by Alexander’s time.",
+      "sourceIds": [
+        "src-livius-people-chorasmia"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "partOf",
+          "entityId": "subject-central-asia"
+        }
+      ]
+    },
+    {
+      "id": "region-margiana",
+      "type": "Region",
+      "kinds": [
+        "land"
+      ],
+      "label": "Margiana",
+      "summary": "The fertile delta of the Murghab, farmed already about 2200–1700 BCE; later the site of Antiochia.",
+      "sourceIds": [
+        "src-livius-place-margiana"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "partOf",
+          "entityId": "subject-central-asia"
+        }
+      ]
+    },
+    {
+      "id": "place-oxus",
+      "type": "Place",
+      "kinds": [
+        "river"
+      ],
+      "label": "The Oxus",
+      "summary": "The great river of Central Asia, the Amudar’ya, between Bactria and Sogdia.",
+      "sourceIds": [
+        "src-livius-place-bactria"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "partOf",
+          "entityId": "subject-central-asia"
+        }
+      ]
+    },
+    {
+      "id": "place-maracanda",
+      "type": "Place",
+      "kinds": [
+        "city"
+      ],
+      "label": "Maracanda",
+      "summary": "The chief city of Sogdia, modern Samarkand, perhaps the capital of the satrapy under Darius; one of the most important stations of the Silk Road under the Tang.",
+      "sourceIds": [
+        "src-livius-place-maracanda"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "partOf",
+          "entityId": "subject-central-asia"
+        }
+      ]
+    },
+    {
+      "id": "place-ai-khanum",
+      "type": "Place",
+      "kinds": [
+        "city"
+      ],
+      "label": "Ai Khanum",
+      "summary": "A Greek city at the confluence of the Oxus and the Kokcha, probably Alexandria on the Oxus, renamed Eucratidia by Eucratides I and sacked by nomads about 135 BCE.",
+      "sourceIds": [
+        "src-livius-place-ai-khanum"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "partOf",
+          "entityId": "subject-central-asia"
+        }
+      ]
+    },
+    {
+      "id": "route-silk-road",
+      "type": "Place",
+      "kinds": [
+        "landscape"
+      ],
+      "label": "The Silk Road",
+      "summary": "The long-distance trade route between China and the West, opened under the Han emperor Wu Di and revived under the Tang; the name was coined in 1877 by Ferdinand von Richthofen.",
+      "sourceIds": [
+        "src-livius-place-silk-road"
+      ],
+      "spoilerLevel": 0,
+      "facts": []
+    },
+    {
+      "id": "period-bmac",
+      "type": "Period",
+      "kinds": [
+        "culture"
+      ],
+      "label": "The Bactria–Margiana Archaeological Complex",
+      "summary": "The Bronze Age farming culture of the oases of Bactria and Margiana, about 2200 to 1700 BCE, sometimes associated with the arrival of the Indo-Iranians.",
+      "sourceIds": [
+        "src-livius-place-bactria",
+        "src-livius-place-margiana"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "began",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 2200,
+              "approximate": true
+            }
+          }
+        },
+        {
+          "fact": "ended",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 1700,
+              "approximate": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "period-greco-bactrian-kingdom",
+      "type": "Period",
+      "kinds": [
+        "reign"
+      ],
+      "label": "The Graeco-Bactrian kingdom",
+      "summary": "The independent kingdom of the Greeks and Macedonians of Bactria, led first by Diodotus, which withstood Antiochus III in 206 BCE and seized Gandara and the Punjab in 184, until the Sacae and the Yuezhi overran it.",
+      "sourceIds": [
+        "src-livius-place-bactria",
+        "src-livius-people-chorasmia",
+        "src-livius-place-ai-khanum"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "began",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 240,
+              "approximate": true
+            }
+          }
+        },
+        {
+          "fact": "ended",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 135,
+              "approximate": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "person-spitamenes",
+      "type": "Person",
+      "kinds": [
+        "general"
+      ],
+      "label": "Spitamenes",
+      "summary": "A Bactrian nobleman who handed Bessus to Alexander, then led the Sogdians and Bactrians in a guerrilla war against the Macedonians in 329/328 BCE.",
+      "sourceIds": [
+        "src-livius-place-margiana",
+        "src-livius-place-bactria"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "unknown"
+          }
+        }
+      ]
+    },
+    {
+      "id": "person-diodotus-i",
+      "type": "Person",
+      "kinds": [
+        "ruler"
+      ],
+      "label": "Diodotus I",
+      "summary": "Leader of the Greeks of Bactria when they became an independent kingdom.",
+      "sourceIds": [
+        "src-livius-place-bactria"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "unknown"
+          }
+        }
+      ]
+    },
+    {
+      "id": "person-euthydemus-i",
+      "type": "Person",
+      "kinds": [
+        "ruler"
+      ],
+      "label": "Euthydemus I",
+      "summary": "A powerful Graeco-Bactrian king, who kept Bactria independent against Antiochus III in 206 BCE.",
+      "sourceIds": [
+        "src-livius-place-bactria"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "unknown"
+          }
+        }
+      ]
+    },
+    {
+      "id": "person-demetrius-i-of-bactria",
+      "type": "Person",
+      "kinds": [
+        "ruler"
+      ],
+      "label": "Demetrius I of Bactria",
+      "summary": "Son of Euthydemus, who invaded Gandara and the Punjab in 184 BCE and created an Indo-Greek kingdom reaching into the Ganges valley; he ruled until about 170.",
+      "sourceIds": [
+        "src-livius-place-gandara"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "unknown"
+          }
+        }
+      ]
+    },
+    {
+      "id": "person-eucratides-i",
+      "type": "Person",
+      "kinds": [
+        "ruler"
+      ],
+      "label": "Eucratides I",
+      "summary": "A Graeco-Bactrian king, about 170 to 145 BCE, who named Ai Khanum Eucratidia after himself.",
+      "sourceIds": [
+        "src-livius-place-ai-khanum"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "unknown"
+          }
+        }
+      ]
+    },
+    {
+      "id": "person-pharasmanes-of-chorasmia",
+      "type": "Person",
+      "kinds": [
+        "ruler"
+      ],
+      "label": "Pharasmanes",
+      "summary": "King of Chorasmia, who made a treaty of peace with Alexander in the winter of 328/327 BCE.",
+      "sourceIds": [
+        "src-livius-people-chorasmia"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "unknown"
+          }
+        }
+      ]
+    },
+    {
+      "id": "dynasty-kushan",
+      "type": "Dynasty",
+      "kinds": [
+        "rulingHouse"
+      ],
+      "label": "The Kushans",
+      "summary": "A ruling line descended from the Yuezhi, which ruled most of the northern Indian subcontinent, Afghanistan and parts of Central Asia in the first three centuries CE.",
+      "sourceIds": [
+        "src-britannica-kushan-dynasty"
+      ],
+      "spoilerLevel": 0,
+      "facts": []
+    },
+    {
+      "id": "event-chorasmian-era",
+      "type": "Event",
+      "kinds": [
+        "writing"
+      ],
+      "label": "The Chorasmian era",
+      "summary": "Ancient chronographers knew of a Chorasmian era that counted from 1292 BCE.",
+      "sourceIds": [
+        "src-livius-people-chorasmia"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "happened",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 1292
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "event-cyrus-dies-against-the-massagetes",
+      "type": "Event",
+      "kinds": [
+        "death"
+      ],
+      "label": "Cyrus killed against the Massagetes",
+      "summary": "Cyrus the Great was killed in 530 BCE in a campaign against the Massagetes, beyond Bactria.",
+      "sourceIds": [
+        "src-livius-people-massagetes",
+        "src-livius-place-bactria"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "happened",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 530
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "event-dadarshi-in-margiana",
+      "type": "Event",
+      "kinds": [
+        "battle"
+      ],
+      "label": "Dadarshi defeats the rebels of Margiana",
+      "summary": "After the coup of Gaumata the satrap of Bactria, Dadarshi, marched through the Karakum and defeated the rebels of Margiana on 28 December 521 BCE.",
+      "sourceIds": [
+        "src-livius-place-margiana"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "happened",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 521
+            }
+          }
+        },
+        {
+          "fact": "where",
+          "entityId": "region-margiana"
+        }
+      ]
+    },
+    {
+      "id": "event-alexander-in-bactria",
+      "type": "Event",
+      "kinds": [
+        "conquest"
+      ],
+      "label": "Alexander in Bactria and Sogdia",
+      "summary": "Alexander crossed the Hindu Kush into Bactria in 329 BCE and needed until 327 to subdue Bactria and Sogdia; in the spring of 327 he married the Bactrian princess Roxane.",
+      "sourceIds": [
+        "src-livius-people-sogdians",
+        "src-livius-place-bactria"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "happened",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 329
+            },
+            "latest": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 327
+            }
+          }
+        },
+        {
+          "fact": "where",
+          "entityId": "region-bactria"
+        }
+      ]
+    },
+    {
+      "id": "event-revolt-of-spitamenes",
+      "type": "Event",
+      "kinds": [
+        "revolt"
+      ],
+      "label": "The revolt of Spitamenes",
+      "summary": "Spitamenes led the Sogdians and Bactrians in a guerrilla war against the Macedonians in 329/328 BCE.",
+      "sourceIds": [
+        "src-livius-place-margiana"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "happened",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 329
+            },
+            "latest": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 328
+            }
+          }
+        },
+        {
+          "fact": "participant",
+          "entityId": "person-spitamenes"
+        }
+      ]
+    },
+    {
+      "id": "event-chorasmian-treaty",
+      "type": "Event",
+      "kinds": [
+        "treaty"
+      ],
+      "label": "The treaty of Pharasmanes and Alexander",
+      "summary": "Pharasmanes, king of Chorasmia, made peace with Alexander in the winter of 328/327 BCE.",
+      "sourceIds": [
+        "src-livius-people-chorasmia"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "happened",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 328
+            },
+            "latest": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 327
+            }
+          }
+        },
+        {
+          "fact": "where",
+          "entityId": "region-chorasmia"
+        },
+        {
+          "fact": "participant",
+          "entityId": "person-pharasmanes-of-chorasmia"
+        }
+      ]
+    },
+    {
+      "id": "event-revolt-of-the-greek-settlers",
+      "type": "Event",
+      "kinds": [
+        "revolt"
+      ],
+      "label": "The revolt of the Greek settlers",
+      "summary": "When Alexander was almost mortally wounded early in 325 BCE, the Greek settlers of Sogdia and Bactria revolted and set out for home; a new rising in 323 was never really put down.",
+      "sourceIds": [
+        "src-livius-place-bactria"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "happened",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 325
+            },
+            "latest": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 323
+            }
+          }
+        },
+        {
+          "fact": "where",
+          "entityId": "region-bactria"
+        }
+      ]
+    },
+    {
+      "id": "event-antiochus-iii-in-bactria",
+      "type": "Event",
+      "kinds": [
+        "war"
+      ],
+      "label": "Antiochus III invades Bactria",
+      "summary": "The Seleucid Antiochus III invaded Parthia and Bactria in 206 BCE, but the Bactrians kept their independence.",
+      "sourceIds": [
+        "src-livius-place-bactria"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "happened",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 206
+            }
+          }
+        },
+        {
+          "fact": "participant",
+          "entityId": "person-euthydemus-i"
+        }
+      ]
+    },
+    {
+      "id": "event-greeks-take-the-punjab",
+      "type": "Event",
+      "kinds": [
+        "conquest"
+      ],
+      "label": "The Graeco-Bactrians take Gandara and the Punjab",
+      "summary": "In 184 BCE the Graeco-Bactrian kingdom seized Gandara and the Punjab, where the Mauryas were in decline.",
+      "sourceIds": [
+        "src-livius-place-bactria"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "happened",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 184
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "event-sack-of-ai-khanum",
+      "type": "Event",
+      "kinds": [
+        "fall"
+      ],
+      "label": "The sack of Ai Khanum",
+      "summary": "The wealth of Ai Khanum attracted enemies: it was sacked by Sacae nomads about 135 BCE, and later by the Yuezhi.",
+      "sourceIds": [
+        "src-livius-place-ai-khanum"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "happened",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 135,
+              "approximate": true
+            }
+          }
+        },
+        {
+          "fact": "where",
+          "entityId": "place-ai-khanum"
+        }
+      ]
+    },
+    {
+      "id": "event-zhang-qian-mission",
+      "type": "Event",
+      "kinds": [
+        "journey"
+      ],
+      "label": "Zhang Qian travels to the west",
+      "summary": "Zhang Qian set out for the west in 138 BCE (139 according to Eno, about 130 according to Livius) and returned to Chang’an in 125 BCE.",
+      "sourceIds": [
+        "src-major-cook-10",
+        "src-eno-wudi",
+        "src-livius-place-silk-road"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "happened",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 139
+            },
+            "latest": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 125
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "event-roman-captives-in-margiana",
+      "type": "Event",
+      "kinds": [
+        "journey"
+      ],
+      "label": "Roman captives settled in Margiana",
+      "summary": "In 53 BCE Antiochia in Margiana received ten thousand Roman soldiers taken captive by the Parthians at Carrhae.",
+      "sourceIds": [
+        "src-livius-place-margiana"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "happened",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 53
+            }
+          }
+        },
+        {
+          "fact": "where",
+          "entityId": "region-margiana"
+        }
+      ]
+    },
+    {
+      "id": "event-chinese-take-xinjiang",
+      "type": "Event",
+      "kinds": [
+        "conquest"
+      ],
+      "label": "China takes Xinjiang",
+      "summary": "Trade on the Silk Road became easier when the Chinese acquired Xinjiang in 104–102 BCE.",
+      "sourceIds": [
+        "src-livius-place-silk-road"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "happened",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 104
+            },
+            "latest": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 102
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "event-nestorians-reach-china",
+      "type": "Event",
+      "kinds": [
+        "religiousEvent"
+      ],
+      "label": "Nestorian missionaries reach China",
+      "summary": "In 635 Nestorian missionaries from Ctesiphon reached China along the Silk Road.",
+      "sourceIds": [
+        "src-livius-place-silk-road"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "happened",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 635
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "event-arabs-take-sogdia",
+      "type": "Event",
+      "kinds": [
+        "conquest"
+      ],
+      "label": "The Arabs take Sogdia",
+      "summary": "In 711 the Islamic Arabs seized control of Sogdia.",
+      "sourceIds": [
+        "src-livius-people-sogdians"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "happened",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 711
+            }
+          }
+        },
+        {
+          "fact": "where",
+          "entityId": "region-sogdia"
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "id": "relation-euthydemus-i-parent-of-demetrius-i-of-bactria",
+      "from": "person-euthydemus-i",
+      "to": "person-demetrius-i-of-bactria",
+      "type": "parentOf",
+      "directionality": "directed",
+      "label": "Father of",
+      "sourceIds": [
+        "src-livius-place-bactria"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-dadarshi-in-margiana-took-place-in-margiana",
+      "from": "event-dadarshi-in-margiana",
+      "to": "region-margiana",
+      "type": "tookPlaceIn",
+      "directionality": "directed",
+      "label": "Took place in",
+      "sourceIds": [
+        "src-livius-place-margiana"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-alexander-in-bactria-took-place-in-bactria",
+      "from": "event-alexander-in-bactria",
+      "to": "region-bactria",
+      "type": "tookPlaceIn",
+      "directionality": "directed",
+      "label": "Took place in",
+      "sourceIds": [
+        "src-livius-people-sogdians",
+        "src-livius-place-bactria"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-spitamenes-participant-in-revolt-of-spitamenes",
+      "from": "person-spitamenes",
+      "to": "event-revolt-of-spitamenes",
+      "type": "participantIn",
+      "directionality": "directed",
+      "label": "Took part in",
+      "sourceIds": [
+        "src-livius-place-margiana"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-pharasmanes-of-chorasmia-participant-in-chorasmian-treaty",
+      "from": "person-pharasmanes-of-chorasmia",
+      "to": "event-chorasmian-treaty",
+      "type": "participantIn",
+      "directionality": "directed",
+      "label": "Took part in",
+      "sourceIds": [
+        "src-livius-people-chorasmia"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-chorasmian-treaty-took-place-in-chorasmia",
+      "from": "event-chorasmian-treaty",
+      "to": "region-chorasmia",
+      "type": "tookPlaceIn",
+      "directionality": "directed",
+      "label": "Took place in",
+      "sourceIds": [
+        "src-livius-people-chorasmia"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-revolt-of-the-greek-settlers-took-place-in-bactria",
+      "from": "event-revolt-of-the-greek-settlers",
+      "to": "region-bactria",
+      "type": "tookPlaceIn",
+      "directionality": "directed",
+      "label": "Took place in",
+      "sourceIds": [
+        "src-livius-place-bactria"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-euthydemus-i-participant-in-antiochus-iii-in-bactria",
+      "from": "person-euthydemus-i",
+      "to": "event-antiochus-iii-in-bactria",
+      "type": "participantIn",
+      "directionality": "directed",
+      "label": "Took part in",
+      "sourceIds": [
+        "src-livius-place-bactria"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-sack-of-ai-khanum-took-place-in-ai-khanum",
+      "from": "event-sack-of-ai-khanum",
+      "to": "place-ai-khanum",
+      "type": "tookPlaceIn",
+      "directionality": "directed",
+      "label": "Took place in",
+      "sourceIds": [
+        "src-livius-place-ai-khanum"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-roman-captives-in-margiana-took-place-in-margiana",
+      "from": "event-roman-captives-in-margiana",
+      "to": "region-margiana",
+      "type": "tookPlaceIn",
+      "directionality": "directed",
+      "label": "Took place in",
+      "sourceIds": [
+        "src-livius-place-margiana"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-arabs-take-sogdia-took-place-in-sogdia",
+      "from": "event-arabs-take-sogdia",
+      "to": "region-sogdia",
+      "type": "tookPlaceIn",
+      "directionality": "directed",
+      "label": "Took place in",
+      "sourceIds": [
+        "src-livius-people-sogdians"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-livius-place-bactria",
+      "title": "Bactria – Livius",
+      "url": "https://www.livius.org/articles/place/bactria/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-livius-people-sogdians",
+      "title": "Sogdians – Livius",
+      "url": "https://www.livius.org/articles/people/sogdians/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-livius-people-massagetes",
+      "title": "Massagetes – Livius",
+      "url": "https://www.livius.org/articles/people/massagetes/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-livius-place-maracanda",
+      "title": "Maracanda – Livius",
+      "url": "https://www.livius.org/articles/place/maracanda/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-livius-people-chorasmia",
+      "title": "Chorasmia – Livius",
+      "url": "https://www.livius.org/articles/people/chorasmia/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-livius-place-margiana",
+      "title": "Margiana – Livius",
+      "url": "https://www.livius.org/articles/place/margiana/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-livius-place-silk-road",
+      "title": "Silk Road – Livius",
+      "url": "https://www.livius.org/articles/place/silk-road/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-livius-place-ai-khanum",
+      "title": "Ai Khanum – Livius",
+      "url": "https://www.livius.org/articles/place/ai-khanum/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-livius-place-gandara",
+      "title": "Gandara – Livius",
+      "url": "https://www.livius.org/articles/place/gandara/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-britannica-kushan-dynasty",
+      "title": "Kushan dynasty – Britannica",
+      "url": "https://www.britannica.com/topic/Kushan-dynasty",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-major-cook-10",
+      "title": "J. S. Major & C. A. Cook, Ancient China (Routledge, open access), ch. 10: The Western Han and Emperor Wu",
+      "url": "https://api.taylorfrancis.com/content/chapters/oa-mono/download?identifierName=doi&identifierValue=10.4324/9781315715322-10&type=chapterpdf",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-eno-wudi",
+      "title": "R. Eno, The Reign of Wu-di, 141–87 (Indiana University, PDF)",
+      "url": "https://scholarworks.iu.edu/iuswrrest/api/core/bitstreams/2693ed09-d574-45f5-9dae-61ed31559874/content",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    }
+  ],
+  "events": [],
+  "media": []
+}
