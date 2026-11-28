@@ -1447,7 +1447,7 @@
         "poet"
       ],
       "label": "Ferdowsi",
-      "summary": "Abu’l-Qasem Ferdowsi, born in 940 in the village of Baz near Tus in Khorasan, who began the Shahnameh after the death of Daqiqi, finished it in 1010 and died in Tus in 1020 or, more probably, 1025.",
+      "summary": "Abu’l-Qasem Ferdowsi, born in 939 or 940 in the village of Baz near Tus in Khorasan, who began the Shahnameh after the death of Daqiqi, finished it in 1010 and died in Tus in 1020 or, more probably, 1025.",
       "sourceIds": [
         "src-iranica-ferdowsi-i",
         "src-golha-ferdowsi",
@@ -1465,8 +1465,13 @@
         {
           "fact": "born",
           "time": {
-            "kind": "occurrence",
-            "at": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 939
+            },
+            "latest": {
               "frame": "calendar",
               "era": "commonEra",
               "year": 940
@@ -1712,7 +1717,7 @@
       ]
     },
     {
-      "id": "dynasty-sasanian",
+      "id": "dynasty-sasaniyan",
       "type": "Dynasty",
       "kinds": [
         "rulingHouse"
@@ -7245,7 +7250,7 @@
     {
       "id": "relation-ardashir-i-member-of-sasanian",
       "from": "character-ardashir-i",
-      "to": "dynasty-sasanian",
+      "to": "dynasty-sasaniyan",
       "type": "memberOf",
       "directionality": "directed",
       "label": "Of the house",
@@ -7320,7 +7325,7 @@
     {
       "id": "relation-shapur-i-member-of-sasanian",
       "from": "character-shapur-i",
-      "to": "dynasty-sasanian",
+      "to": "dynasty-sasaniyan",
       "type": "memberOf",
       "directionality": "directed",
       "label": "Of the house",
@@ -7395,7 +7400,7 @@
     {
       "id": "relation-ormazd-i-member-of-sasanian",
       "from": "character-ormazd-i",
-      "to": "dynasty-sasanian",
+      "to": "dynasty-sasaniyan",
       "type": "memberOf",
       "directionality": "directed",
       "label": "Of the house",
@@ -7470,7 +7475,7 @@
     {
       "id": "relation-bahram-i-member-of-sasanian",
       "from": "character-bahram-i",
-      "to": "dynasty-sasanian",
+      "to": "dynasty-sasaniyan",
       "type": "memberOf",
       "directionality": "directed",
       "label": "Of the house",
@@ -7545,7 +7550,7 @@
     {
       "id": "relation-bahram-ii-member-of-sasanian",
       "from": "character-bahram-ii",
-      "to": "dynasty-sasanian",
+      "to": "dynasty-sasaniyan",
       "type": "memberOf",
       "directionality": "directed",
       "label": "Of the house",
@@ -7620,7 +7625,7 @@
     {
       "id": "relation-bahram-iii-member-of-sasanian",
       "from": "character-bahram-iii",
-      "to": "dynasty-sasanian",
+      "to": "dynasty-sasaniyan",
       "type": "memberOf",
       "directionality": "directed",
       "label": "Of the house",
@@ -7695,7 +7700,7 @@
     {
       "id": "relation-narsi-member-of-sasanian",
       "from": "character-narsi",
-      "to": "dynasty-sasanian",
+      "to": "dynasty-sasaniyan",
       "type": "memberOf",
       "directionality": "directed",
       "label": "Of the house",
@@ -7770,7 +7775,7 @@
     {
       "id": "relation-ormazd-ii-member-of-sasanian",
       "from": "character-ormazd-ii",
-      "to": "dynasty-sasanian",
+      "to": "dynasty-sasaniyan",
       "type": "memberOf",
       "directionality": "directed",
       "label": "Of the house",
@@ -7845,7 +7850,7 @@
     {
       "id": "relation-shapur-ii-member-of-sasanian",
       "from": "character-shapur-ii",
-      "to": "dynasty-sasanian",
+      "to": "dynasty-sasaniyan",
       "type": "memberOf",
       "directionality": "directed",
       "label": "Of the house",
@@ -7920,7 +7925,7 @@
     {
       "id": "relation-ardashir-ii-member-of-sasanian",
       "from": "character-ardashir-ii",
-      "to": "dynasty-sasanian",
+      "to": "dynasty-sasaniyan",
       "type": "memberOf",
       "directionality": "directed",
       "label": "Of the house",
@@ -7995,7 +8000,7 @@
     {
       "id": "relation-shapur-iii-member-of-sasanian",
       "from": "character-shapur-iii",
-      "to": "dynasty-sasanian",
+      "to": "dynasty-sasaniyan",
       "type": "memberOf",
       "directionality": "directed",
       "label": "Of the house",
@@ -8070,7 +8075,7 @@
     {
       "id": "relation-bahram-iv-member-of-sasanian",
       "from": "character-bahram-iv",
-      "to": "dynasty-sasanian",
+      "to": "dynasty-sasaniyan",
       "type": "memberOf",
       "directionality": "directed",
       "label": "Of the house",
@@ -8145,7 +8150,7 @@
     {
       "id": "relation-yazdegerd-i-member-of-sasanian",
       "from": "character-yazdegerd-i",
-      "to": "dynasty-sasanian",
+      "to": "dynasty-sasaniyan",
       "type": "memberOf",
       "directionality": "directed",
       "label": "Of the house",
@@ -8220,7 +8225,7 @@
     {
       "id": "relation-bahram-v-member-of-sasanian",
       "from": "character-bahram-v",
-      "to": "dynasty-sasanian",
+      "to": "dynasty-sasaniyan",
       "type": "memberOf",
       "directionality": "directed",
       "label": "Of the house",
@@ -8295,7 +8300,7 @@
     {
       "id": "relation-yazdegerd-ii-member-of-sasanian",
       "from": "character-yazdegerd-ii",
-      "to": "dynasty-sasanian",
+      "to": "dynasty-sasaniyan",
       "type": "memberOf",
       "directionality": "directed",
       "label": "Of the house",
@@ -8370,7 +8375,7 @@
     {
       "id": "relation-hormoz-iii-member-of-sasanian",
       "from": "character-hormoz-iii",
-      "to": "dynasty-sasanian",
+      "to": "dynasty-sasaniyan",
       "type": "memberOf",
       "directionality": "directed",
       "label": "Of the house",
@@ -8445,7 +8450,7 @@
     {
       "id": "relation-piruz-member-of-sasanian",
       "from": "character-piruz",
-      "to": "dynasty-sasanian",
+      "to": "dynasty-sasaniyan",
       "type": "memberOf",
       "directionality": "directed",
       "label": "Of the house",
@@ -8520,7 +8525,7 @@
     {
       "id": "relation-balash-member-of-sasanian",
       "from": "character-balash",
-      "to": "dynasty-sasanian",
+      "to": "dynasty-sasaniyan",
       "type": "memberOf",
       "directionality": "directed",
       "label": "Of the house",
@@ -8595,7 +8600,7 @@
     {
       "id": "relation-qobad-member-of-sasanian",
       "from": "character-qobad",
-      "to": "dynasty-sasanian",
+      "to": "dynasty-sasaniyan",
       "type": "memberOf",
       "directionality": "directed",
       "label": "Of the house",
@@ -8670,7 +8675,7 @@
     {
       "id": "relation-kesra-anushirvan-member-of-sasanian",
       "from": "character-kesra-anushirvan",
-      "to": "dynasty-sasanian",
+      "to": "dynasty-sasaniyan",
       "type": "memberOf",
       "directionality": "directed",
       "label": "Of the house",
@@ -8745,7 +8750,7 @@
     {
       "id": "relation-hormozd-iv-member-of-sasanian",
       "from": "character-hormozd-iv",
-      "to": "dynasty-sasanian",
+      "to": "dynasty-sasaniyan",
       "type": "memberOf",
       "directionality": "directed",
       "label": "Of the house",
@@ -8820,7 +8825,7 @@
     {
       "id": "relation-khosrow-parviz-member-of-sasanian",
       "from": "character-khosrow-parviz",
-      "to": "dynasty-sasanian",
+      "to": "dynasty-sasaniyan",
       "type": "memberOf",
       "directionality": "directed",
       "label": "Of the house",
@@ -8895,7 +8900,7 @@
     {
       "id": "relation-shiruy-member-of-sasanian",
       "from": "character-shiruy",
-      "to": "dynasty-sasanian",
+      "to": "dynasty-sasaniyan",
       "type": "memberOf",
       "directionality": "directed",
       "label": "Of the house",
@@ -8970,7 +8975,7 @@
     {
       "id": "relation-ardashir-iii-member-of-sasanian",
       "from": "character-ardashir-iii",
-      "to": "dynasty-sasanian",
+      "to": "dynasty-sasaniyan",
       "type": "memberOf",
       "directionality": "directed",
       "label": "Of the house",
@@ -9045,7 +9050,7 @@
     {
       "id": "relation-farayin-member-of-sasanian",
       "from": "character-farayin",
-      "to": "dynasty-sasanian",
+      "to": "dynasty-sasaniyan",
       "type": "memberOf",
       "directionality": "directed",
       "label": "Of the house",
@@ -9120,7 +9125,7 @@
     {
       "id": "relation-puran-member-of-sasanian",
       "from": "character-puran",
-      "to": "dynasty-sasanian",
+      "to": "dynasty-sasaniyan",
       "type": "memberOf",
       "directionality": "directed",
       "label": "Of the house",
@@ -9195,7 +9200,7 @@
     {
       "id": "relation-azarmdokht-member-of-sasanian",
       "from": "character-azarmdokht",
-      "to": "dynasty-sasanian",
+      "to": "dynasty-sasaniyan",
       "type": "memberOf",
       "directionality": "directed",
       "label": "Of the house",
@@ -9270,7 +9275,7 @@
     {
       "id": "relation-farrokhzad-member-of-sasanian",
       "from": "character-farrokhzad",
-      "to": "dynasty-sasanian",
+      "to": "dynasty-sasaniyan",
       "type": "memberOf",
       "directionality": "directed",
       "label": "Of the house",
@@ -9345,7 +9350,7 @@
     {
       "id": "relation-yazdegerd-iii-member-of-sasanian",
       "from": "character-yazdegerd-iii",
-      "to": "dynasty-sasanian",
+      "to": "dynasty-sasaniyan",
       "type": "memberOf",
       "directionality": "directed",
       "label": "Of the house",

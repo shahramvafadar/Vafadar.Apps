@@ -281,8 +281,13 @@
         {
           "fact": "born",
           "time": {
-            "kind": "occurrence",
-            "at": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 939
+            },
+            "latest": {
               "frame": "calendar",
               "era": "commonEra",
               "year": 940
@@ -556,12 +561,12 @@
     },
     {
       "id": "place-khotan",
-      "type": "NarrativePlace",
+      "type": "NarrativeRegion",
       "kinds": [
-        "city"
+        "land"
       ],
       "label": "Khotan",
-      "summary": "The city of Turan where Rostam comes as a merchant.",
+      "summary": "The land of Piran in Turan, to which Rostam comes as a merchant.",
       "sourceIds": [
         "src-ganjoor-bizhan-s09"
       ],

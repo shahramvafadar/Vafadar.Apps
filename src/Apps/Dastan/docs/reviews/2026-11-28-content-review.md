@@ -125,3 +125,7 @@ Not done: the site is not started without the owner's word (decision E5).
 4. **Early mentions in the stories** (D4 above): keep the passing names, or rewrite those summaries?
 5. **The books**: Major and Cook and Eno could be quoted if a readable copy is at hand.
 6. **The look**: D5, when the site may be started.
+
+Answered by batches P2 and P3 of [the plan of the next goal](../plan-next-goal.md) on its recommendations: the
+poem's own identifiers; 509 kept with 510 and 507–505 named; Ferdowsi born 939 or 940; the passing early names
+rewritten. The books wait for a copy.

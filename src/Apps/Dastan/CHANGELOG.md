@@ -4,6 +4,9 @@ Changes a visitor or the owner can notice, newest first. Technical decisions are
 
 ## Unreleased
 
+- The Sasanians and Baghdad of the Shahnameh are records of the poem, apart from the house and the city of history;
+  Ferdowsi is born in 939 or 940; a few names that came before their stage in three stories are no longer given
+  early.
 - A summary of what the library holds now (docs/content-summary.md) and the plan of the next goal (docs/plan-next-goal.md):
   the rest of the Shahnameh, Central Asia, Armenia and the Levant, other works, myths, comparisons and pictures,
   with the decisions the owner is asked first.

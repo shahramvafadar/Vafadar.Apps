@@ -321,8 +321,13 @@
         {
           "fact": "born",
           "time": {
-            "kind": "occurrence",
-            "at": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 939
+            },
+            "latest": {
               "frame": "calendar",
               "era": "commonEra",
               "year": 940
@@ -1523,7 +1528,7 @@
     {
       "id": "event-07",
       "label": "Rostam is sent",
-      "summary": "Kavus sends a rider to Zal, confessing that he ignored his counsel. Zal tells Rostam to saddle Rakhsh: of the two roads, he should take the short one of seven stages, full of demons and lions. Rostam swears to free the king, and Rudabeh weeps as he leaves.",
+      "summary": "Kavus sends a rider to Zal, confessing that he ignored his counsel. Zal tells Rostam to saddle his horse: of the two roads, he should take the short one of seven stages, full of demons and lions. Rostam swears to free the king, and Rudabeh weeps as he leaves.",
       "order": 7,
       "orderBasis": "narrative",
       "sourceIds": [

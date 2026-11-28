@@ -170,3 +170,6 @@ visitors (C4, C5); the owner's photographs (C6); reading the Persian drafts and 
 
 | Batch | Done | Note |
 |---|---|---|
+| P1 | 2026-11-28 | Found done: the page of a story collection shows no span since the owner's rule of 2026-11-28 ("the author's time is not the characters' time"), with its test; a history keeps its span. |
+| P2 | 2026-11-28 | The Sasanians of the poem are `dynasty-sasaniyan` (beside `dynasty-ashkanian`), the poem's Baghdad is `place-baghdad-of-the-poem` (a city, no capital); Khotan of Bizhan and Manizheh is the land of Piran as in Forud and Siavash. A test of the library refuses an identifier with two types. No `portrayalOf` for the house: no sentence read says so. |
+| P3 | 2026-11-28 | Ferdowsi born 939 or 940 in all twelve collections that name him (Iranica: he finished the poem "in his seventy-first year" on 8 March 1010, quoted); the Roman monarchy ends in 509 and its summaries name 510 and 507–505; the passing early names rewritten (Kabul and Sistan in Zal and Rudabeh, Rakhsh in the seven labours, Afrasiab in the first stage of Siavash). Major and Cook and Eno: no copy at hand. |

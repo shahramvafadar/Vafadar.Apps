@@ -393,8 +393,13 @@
         {
           "fact": "born",
           "time": {
-            "kind": "occurrence",
-            "at": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 939
+            },
+            "latest": {
               "frame": "calendar",
               "era": "commonEra",
               "year": 940

@@ -321,8 +321,13 @@
         {
           "fact": "born",
           "time": {
-            "kind": "occurrence",
-            "at": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 939
+            },
+            "latest": {
               "frame": "calendar",
               "era": "commonEra",
               "year": 940
@@ -891,10 +896,10 @@
       ]
     },
     {
-      "id": "place-baghdad",
+      "id": "place-baghdad-of-the-poem",
       "type": "NarrativePlace",
       "kinds": [
-        "capital"
+        "city"
       ],
       "label": "Baghdad",
       "summary": "A city on the bank of the Dejleh where the army of Fereydun halts.",
@@ -2581,7 +2586,7 @@
           "presence": "setting"
         },
         {
-          "entityId": "place-baghdad",
+          "entityId": "place-baghdad-of-the-poem",
           "role": "city by the camp",
           "presence": "setting"
         }
