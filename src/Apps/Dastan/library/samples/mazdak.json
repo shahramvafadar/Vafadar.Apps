@@ -1,0 +1,563 @@
+{
+  "schemaVersion": "dastan-pilot-0.2",
+  "datasetId": "mazdak",
+  "worldId": "world-shahnameh",
+  "subjectId": "story-mazdak",
+  "documentVersion": "0.1",
+  "preparedAt": "2026-11-28",
+  "status": "source_backed_editorial_sample_complete_arc",
+  "editionContext": {
+    "id": "edition-ganjoor-qobad-2026-11-28",
+    "workId": "work-shahnameh",
+    "baseText": "Ganjoor online transcription of Ferdowsi’s Shahnameh: the reign of Qobad, its two sections.",
+    "baseUrl": "https://ganjoor.net/ferdousi/shahname/qobad",
+    "criticalPrintEdition": "Not independently established for this online transcription.",
+    "scope": "The story of Mazdak as the poem tells it in the second section of the reign of Qobad, from his first counsel to his death.",
+    "evidencePolicy": "Use actual verse for narrative assertions. Site-generated summaries are not the selected base text.",
+    "calendarMapping": null,
+    "summaryLanguage": "English",
+    "translationPolicy": "Original English paraphrases prepared for this collection; not a quoted modern translation.",
+    "editorialReview": "A specialist edition and verse-locator check remains pending before release."
+  },
+  "spoilerPolicy": {
+    "kind": "minimum_reader_progress_level",
+    "levels": [
+      {
+        "level": 0,
+        "label": "The famine"
+      },
+      {
+        "level": 1,
+        "label": "The new faith"
+      },
+      {
+        "level": 2,
+        "label": "Kesra’s answer"
+      }
+    ],
+    "defaultLevel": 0,
+    "rule": "Show a record only when spoilerLevel is at or below the selected boundary and all other publication/access checks pass. Recompute graph layout, labels, counts, media and recommendations after filtering."
+  },
+  "publication": {
+    "state": "editorial_sample",
+    "localDemoAllowed": true,
+    "publicReleaseApproved": false
+  },
+  "inputContract": {
+    "rawDatasetPubliclyServable": false,
+    "reviewerFilesPubliclyServable": false
+  },
+  "sources": [
+    {
+      "id": "src-ganjoor-qobad-index",
+      "title": "Ganjoor: the reign of Qobad, its sections",
+      "url": "https://ganjoor.net/ferdousi/shahname/qobad",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-ganjoor-qobad-s01",
+      "title": "Ganjoor: بخش ۱ - پادشاهی قباد چهل و سه سال بود",
+      "url": "https://ganjoor.net/ferdousi/shahname/qobad/sh1",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۱ - پادشاهی قباد چهل و سه سال بود"
+    },
+    {
+      "id": "src-ganjoor-qobad-s02",
+      "title": "Ganjoor: بخش ۲ - داستان مزدک با قباد",
+      "url": "https://ganjoor.net/ferdousi/shahname/qobad/sh2",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۲ - داستان مزدک با قباد"
+    },
+    {
+      "id": "src-iranica-ferdowsi-i",
+      "title": "Ferdowsi, Abu’l-Qasem i. Life – Encyclopaedia Iranica",
+      "url": "https://www.iranicaonline.org/articles/ferdowsi-i/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-23",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-golha-ferdowsi",
+      "title": "Firdawsi – Golha project, people/587",
+      "url": "https://www.golha.co.uk/en/people/587",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-23",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-agakhan-firdausi-court-poets",
+      "title": "Firdausi and the Three Poets of Ghazna, AKM156 – Aga Khan Museum",
+      "url": "https://collections.agakhanmuseum.org/collection/artifact/firdausi-and-the-three-poets-of-ghazna-akm156",
+      "kind": "museum_object_record",
+      "accessedAt": "2026-11-23",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-ganjoor-index",
+      "title": "Ganjoor, Ferdowsi’s Shahnameh: the table of contents",
+      "url": "https://ganjoor.net/ferdousi/shahname",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-23",
+      "spoilerLevel": 0
+    }
+  ],
+  "entities": [
+    {
+      "id": "work-shahnameh",
+      "type": "Work",
+      "kinds": [
+        "poem"
+      ],
+      "label": "The Shahnameh",
+      "summary": "The literary work in which the story of Mazdak is told.",
+      "sourceIds": [
+        "src-ganjoor-qobad-index",
+        "src-iranica-ferdowsi-i",
+        "src-agakhan-firdausi-court-poets",
+        "src-golha-ferdowsi",
+        "src-ganjoor-index"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "creator",
+          "entityId": "person-ferdowsi"
+        },
+        {
+          "fact": "created",
+          "time": {
+            "kind": "period",
+            "start": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "commonEra",
+                "year": 977,
+                "approximate": true
+              }
+            },
+            "end": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "commonEra",
+                "year": 1010
+              }
+            },
+            "continuity": "notAsserted"
+          }
+        }
+      ]
+    },
+    {
+      "id": "person-ferdowsi",
+      "type": "Person",
+      "kinds": [
+        "poet"
+      ],
+      "label": "Ferdowsi",
+      "summary": "The poet of the Shahnameh.",
+      "sourceIds": [
+        "src-ganjoor-qobad-index",
+        "src-iranica-ferdowsi-i",
+        "src-golha-ferdowsi",
+        "src-agakhan-firdausi-court-poets"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 939
+            },
+            "latest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 940
+            }
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1020
+            },
+            "latest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1025
+            }
+          }
+        },
+        {
+          "fact": "knownFor",
+          "text": "The poet of the Shahnameh."
+        }
+      ]
+    },
+    {
+      "id": "story-mazdak",
+      "type": "NarrativeArc",
+      "kinds": [
+        "courtTale"
+      ],
+      "label": "Mazdak",
+      "summary": "The story of Mazdak at the court of Qobad: in a famine he persuades the king that the granaries belong to the hungry, wins him to a faith that holds wives and wealth in common, and is defeated in debate by the king’s son Kesra, who has him and his followers put to death.",
+      "sourceIds": [
+        "src-ganjoor-qobad-index"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "partOf",
+          "entityId": "work-shahnameh"
+        }
+      ]
+    },
+    {
+      "id": "character-qobad",
+      "type": "Character",
+      "kinds": [
+        "king"
+      ],
+      "label": "Qobad",
+      "summary": "The king of Iran, who makes Mazdak his minister and keeper of the treasury, takes up his faith and at last gives him up to Kesra.",
+      "sourceIds": [
+        "src-ganjoor-qobad-s02"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "King of Iran"
+        }
+      ]
+    },
+    {
+      "id": "character-mazdak",
+      "type": "Character",
+      "kinds": [
+        "sage"
+      ],
+      "label": "Mazdak",
+      "summary": "An eloquent man of learning, who teaches that wives, houses and goods should be shared, so that the poor are equal to the rich.",
+      "sourceIds": [
+        "src-ganjoor-qobad-s02"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Teacher of a new faith"
+        }
+      ]
+    },
+    {
+      "id": "character-kesra-anushirvan",
+      "type": "Character",
+      "kinds": [
+        "royal"
+      ],
+      "label": "Kesra",
+      "summary": "Qobad’s son, who refuses the new faith, asks five months to answer it and defeats Mazdak before the priests.",
+      "sourceIds": [
+        "src-ganjoor-qobad-s02"
+      ],
+      "spoilerLevel": 1,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Son of Qobad"
+        }
+      ]
+    },
+    {
+      "id": "place-iran",
+      "type": "NarrativeRegion",
+      "kinds": [
+        "land",
+        "state"
+      ],
+      "label": "Iran",
+      "summary": "The kingdom of Qobad.",
+      "sourceIds": [
+        "src-ganjoor-qobad-s02"
+      ],
+      "spoilerLevel": 0
+    }
+  ],
+  "relations": [
+    {
+      "id": "relation-01",
+      "from": "character-qobad",
+      "to": "place-iran",
+      "type": "leaderOf",
+      "label": "King of",
+      "sourceIds": [
+        "src-ganjoor-qobad-s02"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-mazdak",
+        "eventIds": [
+          "event-01"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "directed"
+    },
+    {
+      "id": "relation-02",
+      "from": "character-qobad",
+      "to": "character-kesra-anushirvan",
+      "type": "parentOf",
+      "label": "Father of",
+      "sourceIds": [
+        "src-ganjoor-qobad-s02"
+      ],
+      "spoilerLevel": 1,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-mazdak",
+        "eventIds": [
+          "event-04"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "directed"
+    },
+    {
+      "id": "relation-03",
+      "from": "character-kesra-anushirvan",
+      "to": "character-mazdak",
+      "type": "opponentOf",
+      "label": "Opponents",
+      "sourceIds": [
+        "src-ganjoor-qobad-s02"
+      ],
+      "spoilerLevel": 2,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-mazdak",
+        "eventIds": [
+          "event-05"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "symmetric"
+    }
+  ],
+  "events": [
+    {
+      "id": "event-01",
+      "label": "Mazdak at court",
+      "summary": "A learned and eloquent man named Mazdak comes to Qobad and becomes his minister and keeper of the treasury. In a famine he asks the king whether a man who withholds the antidote from one bitten by a snake deserves death.",
+      "order": 1,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-qobad-s02"
+      ],
+      "spoilerLevel": 0,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-mazdak",
+          "role": "counsellor",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-qobad",
+          "role": "king",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "place-iran",
+          "role": "kingdom in famine",
+          "presence": "setting"
+        }
+      ]
+    },
+    {
+      "id": "event-02",
+      "label": "The granaries opened",
+      "summary": "At Mazdak’s word the hungry plunder the granaries of the city and of the king. Called to account, Mazdak answers that a just king would not keep grain in store while men die of hunger.",
+      "order": 2,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-qobad-s02"
+      ],
+      "spoilerLevel": 0,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-mazdak",
+          "role": "counsellor",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-qobad",
+          "role": "king who questions",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-03",
+      "label": "The new faith",
+      "summary": "Mazdak teaches that wives, houses and goods are to be shared and the poor made equal to the rich, and curses whoever holds another faith. Qobad accepts it and seats him at his right hand; the faith spreads and no one dares oppose it.",
+      "order": 3,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-qobad-s02"
+      ],
+      "spoilerLevel": 1,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-mazdak",
+          "role": "teacher",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-qobad",
+          "role": "king who converts",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-04",
+      "label": "Kesra refuses",
+      "summary": "Mazdak shows the king a hundred thousand followers on the plain and says Kesra is not of their faith. Kesra pulls his hand away in anger and asks for five months; in the sixth he will answer before the king.",
+      "order": 4,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-qobad-s02"
+      ],
+      "spoilerLevel": 1,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-mazdak",
+          "role": "accuser",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-kesra-anushirvan",
+          "role": "prince who refuses",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-qobad",
+          "role": "king",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-05",
+      "label": "The debate",
+      "summary": "Kesra gathers the learned and before the court asks Mazdak: if all are masters, who will work; if all have treasure, who will keep it? The assembly cries out against Mazdak, and Qobad, ashamed of his faith, gives Mazdak and his followers to Kesra.",
+      "order": 5,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-qobad-s02"
+      ],
+      "spoilerLevel": 2,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-kesra-anushirvan",
+          "role": "debater",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-mazdak",
+          "role": "defeated teacher",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-qobad",
+          "role": "king who gives him up",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-06",
+      "label": "The garden",
+      "summary": "In a walled garden by his court Kesra has the followers of Mazdak planted like trees, feet up and heads in the earth; he sends Mazdak to see the garden, then hangs him alive head down and kills him with arrows. The nobles are safe in their wives and wealth again.",
+      "order": 6,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-qobad-s02"
+      ],
+      "spoilerLevel": 2,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-kesra-anushirvan",
+          "role": "executioner",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-mazdak",
+          "role": "teacher put to death",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    }
+  ],
+  "media": []
+}

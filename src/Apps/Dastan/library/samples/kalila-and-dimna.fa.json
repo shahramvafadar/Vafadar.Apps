@@ -1,0 +1,89 @@
+{
+  "formatVersion": "dastan-translation-0.1",
+  "datasetId": "kalila-and-dimna",
+  "language": "fa",
+  "review": "draft",
+  "note": "Persian text of the collection of Kalila and Dimna, drafted from its English summaries; nobody has reviewed it yet. It translates the editors’ summaries, not the poem.",
+  "readingStages": {
+    "0": "گیاه هند",
+    "1": "نامه"
+  },
+  "entities": {
+    "work-shahnameh": {
+      "label": "شاهنامه",
+      "summary": "اثری ادبی که داستان کلیله و دمنه در آن آمده است."
+    },
+    "person-ferdowsi": {
+      "label": "فردوسی",
+      "summary": "سرایندهٔ شاهنامه.",
+      "facts": {
+        "knownFor": "سرایندهٔ شاهنامه."
+      }
+    },
+    "story-kalila-dimna": {
+      "label": "کلیله و دمنه",
+      "summary": "پزشک برزوی در هند گیاهی را می‌جوید که گفته‌اند مرده را زنده می‌کند؛ چون آزمون بی‌بر می‌ماند، دانایی پیر می‌گوید گیاه سخن است و کوه دانش، و کتاب کلیله نزد کسری آورده و به دست بزرگمهر به پهلوی نوشته می‌شود."
+    },
+    "character-borzuy": {
+      "label": "برزوی",
+      "summary": "پزشکی سخنگوی در درگاه کسری که گیاه زندگی را در هند می‌جوید و کتاب کلیله را بازمی‌آورد.",
+      "facts": {
+        "role": "پزشک"
+      }
+    },
+    "character-kesra-anushirvan": {
+      "label": "کسری انوشیروان",
+      "summary": "شاه ایران که برزوی را به هند می‌فرستد و کتاب را در گنج خود نگه می‌دارد.",
+      "facts": {
+        "role": "شاه ایران"
+      }
+    },
+    "character-old-sage-of-india": {
+      "label": "دانای پیر هند",
+      "summary": "پیری دانا که راز گیاه را بازمی‌گشاید.",
+      "facts": {
+        "role": "دانا"
+      }
+    },
+    "character-bozorgmehr": {
+      "label": "بزرگمهر",
+      "summary": "دانای درگاه کسری که کتاب را به پهلوی می‌نویسد.",
+      "facts": {
+        "role": "دانای درگاه"
+      }
+    },
+    "place-india": {
+      "label": "هند",
+      "summary": "جایی که برزوی گیاه را می‌جوید."
+    }
+  },
+  "relations": {},
+  "events": {
+    "event-01": {
+      "label": "گیاهی که مرده را زنده می‌کند",
+      "summary": "برزوی به کسری می‌گوید در دفتری هندی خوانده است که بر کوهی گیاهی می‌روید که اگر درست آمیخته شود مرده را زنده می‌کند. به هند می‌رود، همهٔ گیاهان را گرد می‌آورد و بر مردگان می‌پراکند، ولی هیچ مرده‌ای زنده نمی‌شود.",
+      "roles": {
+        "character-borzuy": "جوینده",
+        "character-kesra-anushirvan": "شاه فرستنده",
+        "place-india": "سرزمین گیاه"
+      }
+    },
+    "event-02": {
+      "label": "گشودن راز",
+      "summary": "دانایی پیر به برزوی می‌گوید گیاه مرد سخن‌دان است و کوه دانش، و مرده مرد بی‌دانش: آنچه مقصود است کتابی هندی است به نام کلیله.",
+      "roles": {
+        "character-old-sage-of-india": "دانای گشاینده",
+        "character-borzuy": "جوینده"
+      }
+    },
+    "event-03": {
+      "label": "کتاب به پهلوی",
+      "summary": "برزوی کتاب را از رای می‌گیرد و نزد کسری می‌آورد؛ به خواست برزوی، بزرگمهر آن را به پهلوی می‌نویسد و دری دربارهٔ برزوی بر سر آن می‌نهد. سپس به تازی گردانده می‌شود و چنین هنوز خوانده می‌شود.",
+      "roles": {
+        "character-borzuy": "آورندهٔ کتاب",
+        "character-bozorgmehr": "نویسنده",
+        "character-kesra-anushirvan": "شاه"
+      }
+    }
+  }
+}

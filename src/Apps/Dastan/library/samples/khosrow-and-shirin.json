@@ -1,0 +1,632 @@
+{
+  "schemaVersion": "dastan-pilot-0.2",
+  "datasetId": "khosrow-and-shirin",
+  "worldId": "world-shahnameh",
+  "subjectId": "story-khosrow-shirin",
+  "documentVersion": "0.1",
+  "preparedAt": "2026-11-28",
+  "status": "source_backed_editorial_sample_complete_arc",
+  "editionContext": {
+    "id": "edition-ganjoor-parviz-2026-11-28",
+    "workId": "work-shahnameh",
+    "baseText": "Ganjoor online transcription of Ferdowsi’s Shahnameh: the reign of Khosrow Parviz, sections 65 to 68.",
+    "baseUrl": "https://ganjoor.net/ferdousi/shahname/parviz",
+    "criticalPrintEdition": "Not independently established for this online transcription.",
+    "scope": "The story of Khosrow and Shirin as the poem tells it within the reign of Khosrow Parviz, sections 65 to 68.",
+    "evidencePolicy": "Use actual verse for narrative assertions. Site-generated summaries are not the selected base text.",
+    "calendarMapping": null,
+    "summaryLanguage": "English",
+    "translationPolicy": "Original English paraphrases prepared for this collection; not a quoted modern translation.",
+    "editorialReview": "A specialist edition and verse-locator check remains pending before release."
+  },
+  "spoilerPolicy": {
+    "kind": "minimum_reader_progress_level",
+    "levels": [
+      {
+        "level": 0,
+        "label": "Shirin on the roof"
+      },
+      {
+        "level": 1,
+        "label": "The bowl of blood"
+      },
+      {
+        "level": 2,
+        "label": "Maryam and Shiruy"
+      }
+    ],
+    "defaultLevel": 0,
+    "rule": "Show a record only when spoilerLevel is at or below the selected boundary and all other publication/access checks pass. Recompute graph layout, labels, counts, media and recommendations after filtering."
+  },
+  "publication": {
+    "state": "editorial_sample",
+    "localDemoAllowed": true,
+    "publicReleaseApproved": false
+  },
+  "inputContract": {
+    "rawDatasetPubliclyServable": false,
+    "reviewerFilesPubliclyServable": false
+  },
+  "sources": [
+    {
+      "id": "src-ganjoor-parviz-index",
+      "title": "Ganjoor: the reign of Khosrow Parviz, the story of Khosrow and Shirin, its sections",
+      "url": "https://ganjoor.net/ferdousi/shahname/parviz",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-ganjoor-parviz-s65",
+      "title": "Ganjoor: بخش ۶۵ - گفتار اندر داستان خسرو و شیرین",
+      "url": "https://ganjoor.net/ferdousi/shahname/parviz/sh65",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۶۵ - گفتار اندر داستان خسرو و شیرین"
+    },
+    {
+      "id": "src-ganjoor-parviz-s66",
+      "title": "Ganjoor: بخش ۶۶ - آرایش نخچیر پرویز، زاری شیرین بر بام ایوان و پیوند به آیین پیشین",
+      "url": "https://ganjoor.net/ferdousi/shahname/parviz/sh66",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۶۶ - آرایش نخچیر پرویز، زاری شیرین بر بام ایوان و پیوند به آیین پیشین"
+    },
+    {
+      "id": "src-ganjoor-parviz-s67",
+      "title": "Ganjoor: بخش ۶۷ - اعتراض بزرگان بر آمدن شیرین به مشکوی خسرو و تمثیل موبد با تشت خون و می",
+      "url": "https://ganjoor.net/ferdousi/shahname/parviz/sh67",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۶۷ - اعتراض بزرگان بر آمدن شیرین به مشکوی خسرو و تمثیل موبد با تشت خون و می"
+    },
+    {
+      "id": "src-ganjoor-parviz-s68",
+      "title": "Ganjoor: بخش ۶۸ - زهر دادن شیرین به مریم، فال شوم شیرویه و زندانی کردنش به دست خسرو",
+      "url": "https://ganjoor.net/ferdousi/shahname/parviz/sh68",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۶۸ - زهر دادن شیرین به مریم، فال شوم شیرویه و زندانی کردنش به دست خسرو"
+    },
+    {
+      "id": "src-iranica-ferdowsi-i",
+      "title": "Ferdowsi, Abu’l-Qasem i. Life – Encyclopaedia Iranica",
+      "url": "https://www.iranicaonline.org/articles/ferdowsi-i/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-23",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-golha-ferdowsi",
+      "title": "Firdawsi – Golha project, people/587",
+      "url": "https://www.golha.co.uk/en/people/587",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-23",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-agakhan-firdausi-court-poets",
+      "title": "Firdausi and the Three Poets of Ghazna, AKM156 – Aga Khan Museum",
+      "url": "https://collections.agakhanmuseum.org/collection/artifact/firdausi-and-the-three-poets-of-ghazna-akm156",
+      "kind": "museum_object_record",
+      "accessedAt": "2026-11-23",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-ganjoor-index",
+      "title": "Ganjoor, Ferdowsi’s Shahnameh: the table of contents",
+      "url": "https://ganjoor.net/ferdousi/shahname",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-23",
+      "spoilerLevel": 0
+    }
+  ],
+  "entities": [
+    {
+      "id": "work-shahnameh",
+      "type": "Work",
+      "kinds": [
+        "poem"
+      ],
+      "label": "The Shahnameh",
+      "summary": "The literary work in which the story of Khosrow and Shirin is told.",
+      "sourceIds": [
+        "src-ganjoor-parviz-index",
+        "src-iranica-ferdowsi-i",
+        "src-agakhan-firdausi-court-poets",
+        "src-golha-ferdowsi",
+        "src-ganjoor-index"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "creator",
+          "entityId": "person-ferdowsi"
+        },
+        {
+          "fact": "created",
+          "time": {
+            "kind": "period",
+            "start": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "commonEra",
+                "year": 977,
+                "approximate": true
+              }
+            },
+            "end": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "commonEra",
+                "year": 1010
+              }
+            },
+            "continuity": "notAsserted"
+          }
+        }
+      ]
+    },
+    {
+      "id": "person-ferdowsi",
+      "type": "Person",
+      "kinds": [
+        "poet"
+      ],
+      "label": "Ferdowsi",
+      "summary": "The poet of the Shahnameh.",
+      "sourceIds": [
+        "src-ganjoor-parviz-index",
+        "src-iranica-ferdowsi-i",
+        "src-golha-ferdowsi",
+        "src-agakhan-firdausi-court-poets"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 939
+            },
+            "latest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 940
+            }
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1020
+            },
+            "latest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1025
+            }
+          }
+        },
+        {
+          "fact": "knownFor",
+          "text": "The poet of the Shahnameh."
+        }
+      ]
+    },
+    {
+      "id": "story-khosrow-shirin",
+      "type": "NarrativeArc",
+      "kinds": [
+        "loveStory"
+      ],
+      "label": "Khosrow and Shirin",
+      "summary": "The story of Khosrow Parviz and Shirin as the Shahnameh tells it: Shirin, his love before he was king, calls to him from a roof as he rides to the hunt; he takes her into his palace against the priests’ objection, answered with a bowl of blood washed clean; Shirin poisons Maryam, and Shiruy, the son born under an evil star, is imprisoned.",
+      "sourceIds": [
+        "src-ganjoor-parviz-index"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "partOf",
+          "entityId": "work-shahnameh"
+        }
+      ]
+    },
+    {
+      "id": "character-khosrow-parviz",
+      "type": "Character",
+      "kinds": [
+        "king"
+      ],
+      "label": "Khosrow Parviz",
+      "summary": "The king of Iran, who loved Shirin in his youth, takes her into his palace and answers the priests with a parable.",
+      "sourceIds": [
+        "src-ganjoor-parviz-s65"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "King of Iran"
+        }
+      ]
+    },
+    {
+      "id": "character-shirin",
+      "type": "Character",
+      "kinds": [
+        "royal"
+      ],
+      "label": "Shirin",
+      "summary": "Khosrow’s beloved of his youth, who calls to him from a roof, enters his palace, poisons Maryam and takes charge of the golden women’s quarters.",
+      "sourceIds": [
+        "src-ganjoor-parviz-s65"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Beloved of Khosrow"
+        }
+      ]
+    },
+    {
+      "id": "character-chief-priest-of-khosrow",
+      "type": "Character",
+      "kinds": [
+        "sage"
+      ],
+      "label": "The chief priest",
+      "summary": "The priest who objects to Shirin’s coming, is answered with the bowl of blood, and later watches over Shiruy.",
+      "sourceIds": [
+        "src-ganjoor-parviz-s66"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Chief priest"
+        }
+      ]
+    },
+    {
+      "id": "character-maryam",
+      "type": "Character",
+      "kinds": [
+        "royal"
+      ],
+      "label": "Maryam",
+      "summary": "The daughter of the Caesar and Khosrow’s wife, whom Shirin poisons out of jealousy.",
+      "sourceIds": [
+        "src-ganjoor-parviz-s68"
+      ],
+      "spoilerLevel": 2,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Wife of Khosrow, daughter of the Caesar"
+        }
+      ]
+    },
+    {
+      "id": "character-shiruy",
+      "type": "Character",
+      "kinds": [
+        "royal"
+      ],
+      "label": "Shiruy",
+      "summary": "Khosrow’s son by Maryam, idle and wayward at sixteen, whom his father imprisons with his companions.",
+      "sourceIds": [
+        "src-ganjoor-parviz-s68"
+      ],
+      "spoilerLevel": 2,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Son of Khosrow and Maryam"
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "id": "relation-01",
+      "from": "character-khosrow-parviz",
+      "to": "character-shirin",
+      "type": "spouseOf",
+      "label": "Husband and wife",
+      "sourceIds": [
+        "src-ganjoor-parviz-s66"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-khosrow-shirin",
+        "eventIds": [
+          "event-02"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "symmetric"
+    },
+    {
+      "id": "relation-02",
+      "from": "character-khosrow-parviz",
+      "to": "character-maryam",
+      "type": "spouseOf",
+      "label": "Husband and wife",
+      "sourceIds": [
+        "src-ganjoor-parviz-s68"
+      ],
+      "spoilerLevel": 2,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-khosrow-shirin",
+        "eventIds": [
+          "event-05"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "symmetric"
+    },
+    {
+      "id": "relation-03",
+      "from": "character-khosrow-parviz",
+      "to": "character-shiruy",
+      "type": "parentOf",
+      "label": "Father of",
+      "sourceIds": [
+        "src-ganjoor-parviz-s68"
+      ],
+      "spoilerLevel": 2,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-khosrow-shirin",
+        "eventIds": [
+          "event-06"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "directed"
+    },
+    {
+      "id": "relation-04",
+      "from": "character-maryam",
+      "to": "character-shiruy",
+      "type": "parentOf",
+      "label": "Mother of",
+      "sourceIds": [
+        "src-ganjoor-parviz-s68"
+      ],
+      "spoilerLevel": 2,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-khosrow-shirin",
+        "eventIds": [
+          "event-06"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "directed"
+    }
+  ],
+  "events": [
+    {
+      "id": "event-01",
+      "label": "Shirin, the king’s first love",
+      "summary": "Shirin had been Khosrow’s love on earth, as dear to him as the light of his eyes, and that he had been apart from her for a time since he became king.",
+      "order": 1,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-parviz-s65"
+      ],
+      "spoilerLevel": 0,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-shirin",
+          "role": "beloved",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-khosrow-parviz",
+          "role": "king",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-02",
+      "label": "Shirin on the roof",
+      "summary": "Khosrow rides out to hunt. Shirin hears the army, goes up on the roof of her palace and, with tears, reminds him of their old love; he sends her to his golden women’s quarters, and on his return marries her by custom before the priest.",
+      "order": 2,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-parviz-s66"
+      ],
+      "spoilerLevel": 0,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-shirin",
+          "role": "woman who calls",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-khosrow-parviz",
+          "role": "king who hears",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-chief-priest-of-khosrow",
+          "role": "priest of the wedding",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-03",
+      "label": "The priests object",
+      "summary": "The court is troubled that Shirin has entered the king’s palace; the chief priest says before all that the king’s house has been darkened by her. Khosrow gives no answer, and the priests agree to come back the next morning.",
+      "order": 3,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-parviz-s67"
+      ],
+      "spoilerLevel": 1,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-chief-priest-of-khosrow",
+          "role": "objector",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-khosrow-parviz",
+          "role": "silent king",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-shirin",
+          "role": "woman objected to",
+          "presence": "mentioned_only"
+        }
+      ]
+    },
+    {
+      "id": "event-04",
+      "label": "The bowl of blood",
+      "summary": "A man brings a bowl full of warm blood before the assembly, and all turn away. The priest calls it foul; the king has it washed with water and earth and filled with wine, musk and rosewater, and asks whether the bowl is not changed: so Shirin, the priest answers, has become good.",
+      "order": 4,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-parviz-s67"
+      ],
+      "spoilerLevel": 1,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-khosrow-parviz",
+          "role": "king who answers",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-chief-priest-of-khosrow",
+          "role": "priest answered",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-05",
+      "label": "Maryam poisoned",
+      "summary": "Shirin grieves with jealousy of Maryam, the Caesar’s daughter, and at last poisons her; a year after Maryam’s death the king gives Shirin the golden women’s quarters.",
+      "order": 5,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-parviz-s68"
+      ],
+      "spoilerLevel": 2,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-shirin",
+          "role": "poisoner",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-maryam",
+          "role": "wife poisoned",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-khosrow-parviz",
+          "role": "king",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-06",
+      "label": "Shiruy imprisoned",
+      "summary": "At sixteen Shiruy, Maryam’s son, cares only for play; the priest who keeps him tells the king, who remembers the star-readers’ evil omen and makes his son’s palace his prison, with his companions bound.",
+      "order": 6,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-parviz-s68"
+      ],
+      "spoilerLevel": 2,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-shiruy",
+          "role": "imprisoned son",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-chief-priest-of-khosrow",
+          "role": "keeper",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-khosrow-parviz",
+          "role": "father",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    }
+  ],
+  "media": []
+}

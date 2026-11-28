@@ -1,0 +1,806 @@
+{
+  "schemaVersion": "dastan-pilot-0.2",
+  "datasetId": "bozorgmehr",
+  "worldId": "world-shahnameh",
+  "subjectId": "story-bozorgmehr",
+  "documentVersion": "0.1",
+  "preparedAt": "2026-11-28",
+  "status": "source_backed_editorial_sample_complete_arc",
+  "editionContext": {
+    "id": "edition-ganjoor-anooshirvan-2026-11-28",
+    "workId": "work-shahnameh",
+    "baseText": "Ganjoor online transcription of Ferdowsi’s Shahnameh: the reign of Kesra Anushirvan, sections 29 to 43 and 73 to 79.",
+    "baseUrl": "https://ganjoor.net/ferdousi/shahname/anooshirvan",
+    "criticalPrintEdition": "Not independently established for this online transcription.",
+    "scope": "The story of Bozorgmehr as the poem tells it in the reign of Kesra Anushirvan: sections 29 to 43 (the dream and the assemblies) and 73 to 79 (the armlet and the casket).",
+    "evidencePolicy": "Use actual verse for narrative assertions. Site-generated summaries are not the selected base text.",
+    "calendarMapping": null,
+    "summaryLanguage": "English",
+    "translationPolicy": "Original English paraphrases prepared for this collection; not a quoted modern translation.",
+    "editorialReview": "A specialist edition and verse-locator check remains pending before release."
+  },
+  "spoilerPolicy": {
+    "kind": "minimum_reader_progress_level",
+    "levels": [
+      {
+        "level": 0,
+        "label": "The king’s dream"
+      },
+      {
+        "level": 1,
+        "label": "The sage of the court"
+      },
+      {
+        "level": 2,
+        "label": "The armlet"
+      },
+      {
+        "level": 3,
+        "label": "The Caesar’s casket"
+      }
+    ],
+    "defaultLevel": 0,
+    "rule": "Show a record only when spoilerLevel is at or below the selected boundary and all other publication/access checks pass. Recompute graph layout, labels, counts, media and recommendations after filtering."
+  },
+  "publication": {
+    "state": "editorial_sample",
+    "localDemoAllowed": true,
+    "publicReleaseApproved": false
+  },
+  "inputContract": {
+    "rawDatasetPubliclyServable": false,
+    "reviewerFilesPubliclyServable": false
+  },
+  "sources": [
+    {
+      "id": "src-ganjoor-anooshirvan-index",
+      "title": "Ganjoor: the reign of Kesra Anushirvan, the story of Bozorgmehr, its sections",
+      "url": "https://ganjoor.net/ferdousi/shahname/anooshirvan",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-ganjoor-anooshirvan-s29",
+      "title": "Ganjoor: بخش ۲۹ - داستان بوزرجمهر",
+      "url": "https://ganjoor.net/ferdousi/shahname/anooshirvan/sh29",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۲۹ - داستان بوزرجمهر"
+    },
+    {
+      "id": "src-ganjoor-anooshirvan-s30",
+      "title": "Ganjoor: بخش ۳۰ - خواب انوشیروان (درخت و گراز)",
+      "url": "https://ganjoor.net/ferdousi/shahname/anooshirvan/sh30",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۳۰ - خواب انوشیروان (درخت و گراز)"
+    },
+    {
+      "id": "src-ganjoor-anooshirvan-s31",
+      "title": "Ganjoor: بخش ۳۱ - جستجو برای تعبیرکننده خواب",
+      "url": "https://ganjoor.net/ferdousi/shahname/anooshirvan/sh31",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۳۱ - جستجو برای تعبیرکننده خواب"
+    },
+    {
+      "id": "src-ganjoor-anooshirvan-s32",
+      "title": "Ganjoor: بخش ۳۲ - یافتن بزرجمهر در مرو",
+      "url": "https://ganjoor.net/ferdousi/shahname/anooshirvan/sh32",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۳۲ - یافتن بزرجمهر در مرو"
+    },
+    {
+      "id": "src-ganjoor-anooshirvan-s33",
+      "title": "Ganjoor: بخش ۳۳ - ماجرای مار و خواب بزرجمهر در راه",
+      "url": "https://ganjoor.net/ferdousi/shahname/anooshirvan/sh33",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۳۳ - ماجرای مار و خواب بزرجمهر در راه"
+    },
+    {
+      "id": "src-ganjoor-anooshirvan-s34",
+      "title": "Ganjoor: بخش ۳۴ - تعبیر خواب و کشف غلام در شبستان",
+      "url": "https://ganjoor.net/ferdousi/shahname/anooshirvan/sh34",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۳۴ - تعبیر خواب و کشف غلام در شبستان"
+    },
+    {
+      "id": "src-ganjoor-anooshirvan-s35",
+      "title": "Ganjoor: بخش ۳۵ - مجازات گناهکاران و پاداش بزرجمهر",
+      "url": "https://ganjoor.net/ferdousi/shahname/anooshirvan/sh35",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۳۵ - مجازات گناهکاران و پاداش بزرجمهر"
+    },
+    {
+      "id": "src-ganjoor-anooshirvan-s36",
+      "title": "Ganjoor: بخش ۳۶ - برآمدن نام بزرجمهر و نخستین انجمن دانش",
+      "url": "https://ganjoor.net/ferdousi/shahname/anooshirvan/sh36",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۳۶ - برآمدن نام بزرجمهر و نخستین انجمن دانش"
+    },
+    {
+      "id": "src-ganjoor-anooshirvan-s37",
+      "title": "Ganjoor: بخش ۳۷ - پندهای نخستین بزرجمهر در انجمن",
+      "url": "https://ganjoor.net/ferdousi/shahname/anooshirvan/sh37",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۳۷ - پندهای نخستین بزرجمهر در انجمن"
+    },
+    {
+      "id": "src-ganjoor-anooshirvan-s38",
+      "title": "Ganjoor: بخش ۳۸ - نشست دوم: پرسش‌ها درباره قضا و قدر و اخلاق",
+      "url": "https://ganjoor.net/ferdousi/shahname/anooshirvan/sh38",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۳۸ - نشست دوم: پرسش‌ها درباره قضا و قدر و اخلاق"
+    },
+    {
+      "id": "src-ganjoor-anooshirvan-s39",
+      "title": "Ganjoor: بخش ۳۹ - نشست سوم: پرسش‌های بیشتر درباره فضایل و شاهی",
+      "url": "https://ganjoor.net/ferdousi/shahname/anooshirvan/sh39",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۳۹ - نشست سوم: پرسش‌های بیشتر درباره فضایل و شاهی"
+    },
+    {
+      "id": "src-ganjoor-anooshirvan-s40",
+      "title": "Ganjoor: بخش ۴۰ - نشست چهارم: اندرزهای شاهی و دادگری",
+      "url": "https://ganjoor.net/ferdousi/shahname/anooshirvan/sh40",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۴۰ - نشست چهارم: اندرزهای شاهی و دادگری"
+    },
+    {
+      "id": "src-ganjoor-anooshirvan-s41",
+      "title": "Ganjoor: بخش ۴۱ - نشست پنجم: گفتگو درباره دانش، دبیری و آداب",
+      "url": "https://ganjoor.net/ferdousi/shahname/anooshirvan/sh41",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۴۱ - نشست پنجم: گفتگو درباره دانش، دبیری و آداب"
+    },
+    {
+      "id": "src-ganjoor-anooshirvan-s42",
+      "title": "Ganjoor: بخش ۴۲ - نشست ششم: پرستش شاه و آداب درباری",
+      "url": "https://ganjoor.net/ferdousi/shahname/anooshirvan/sh42",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۴۲ - نشست ششم: پرستش شاه و آداب درباری"
+    },
+    {
+      "id": "src-ganjoor-anooshirvan-s43",
+      "title": "Ganjoor: بخش ۴۳ - پایان گفتگوها و اشاره به داستان مهبود",
+      "url": "https://ganjoor.net/ferdousi/shahname/anooshirvan/sh43",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۴۳ - پایان گفتگوها و اشاره به داستان مهبود"
+    },
+    {
+      "id": "src-ganjoor-anooshirvan-s73",
+      "title": "Ganjoor: بخش ۷۳ - داستان کسری با بوزرجمهر: شکار کسری، خواب او و دزدیدن گوهرها توسط مرغ سیاه",
+      "url": "https://ganjoor.net/ferdousi/shahname/anooshirvan/sh73",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۷۳ - داستان کسری با بوزرجمهر: شکار کسری، خواب او و دزدیدن گوهرها توسط مرغ سیاه"
+    },
+    {
+      "id": "src-ganjoor-anooshirvan-s74",
+      "title": "Ganjoor: بخش ۷۴ - خشم کسری از خاموشی بزرجمهر و زندانی کردن او ",
+      "url": "https://ganjoor.net/ferdousi/shahname/anooshirvan/sh74",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۷۴ - خشم کسری از خاموشی بزرجمهر و زندانی کردن او "
+    },
+    {
+      "id": "src-ganjoor-anooshirvan-s75",
+      "title": "Ganjoor: بخش ۷۵ - آزمایش‌های پیاپی و پاسخ‌های فلسفی بزرجمهر",
+      "url": "https://ganjoor.net/ferdousi/shahname/anooshirvan/sh75",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۷۵ - آزمایش‌های پیاپی و پاسخ‌های فلسفی بزرجمهر"
+    },
+    {
+      "id": "src-ganjoor-anooshirvan-s76",
+      "title": "Ganjoor: بخش ۷۶ - آمدن فرستادهٔ قیصر با درج قفل‌شده و ناتوانی موبدان",
+      "url": "https://ganjoor.net/ferdousi/shahname/anooshirvan/sh76",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۷۶ - آمدن فرستادهٔ قیصر با درج قفل‌شده و ناتوانی موبدان"
+    },
+    {
+      "id": "src-ganjoor-anooshirvan-s77",
+      "title": "Ganjoor: بخش ۷۷ - آزادی بزرجمهر و حل رمز درج",
+      "url": "https://ganjoor.net/ferdousi/shahname/anooshirvan/sh77",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۷۷ - آزادی بزرجمهر و حل رمز درج"
+    },
+    {
+      "id": "src-ganjoor-anooshirvan-s78",
+      "title": "Ganjoor: بخش ۷۸ - توضیح بزرجمهر درباره مرغ سیاه و خواب شاه",
+      "url": "https://ganjoor.net/ferdousi/shahname/anooshirvan/sh78",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۷۸ - توضیح بزرجمهر درباره مرغ سیاه و خواب شاه"
+    },
+    {
+      "id": "src-ganjoor-anooshirvan-s79",
+      "title": "Ganjoor: بخش ۷۹ - پوزش شاه و بازگشت بزرجمهر به مقام",
+      "url": "https://ganjoor.net/ferdousi/shahname/anooshirvan/sh79",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۷۹ - پوزش شاه و بازگشت بزرجمهر به مقام"
+    },
+    {
+      "id": "src-iranica-ferdowsi-i",
+      "title": "Ferdowsi, Abu’l-Qasem i. Life – Encyclopaedia Iranica",
+      "url": "https://www.iranicaonline.org/articles/ferdowsi-i/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-23",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-golha-ferdowsi",
+      "title": "Firdawsi – Golha project, people/587",
+      "url": "https://www.golha.co.uk/en/people/587",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-23",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-agakhan-firdausi-court-poets",
+      "title": "Firdausi and the Three Poets of Ghazna, AKM156 – Aga Khan Museum",
+      "url": "https://collections.agakhanmuseum.org/collection/artifact/firdausi-and-the-three-poets-of-ghazna-akm156",
+      "kind": "museum_object_record",
+      "accessedAt": "2026-11-23",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-ganjoor-index",
+      "title": "Ganjoor, Ferdowsi’s Shahnameh: the table of contents",
+      "url": "https://ganjoor.net/ferdousi/shahname",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-23",
+      "spoilerLevel": 0
+    }
+  ],
+  "entities": [
+    {
+      "id": "work-shahnameh",
+      "type": "Work",
+      "kinds": [
+        "poem"
+      ],
+      "label": "The Shahnameh",
+      "summary": "The literary work in which the story of Bozorgmehr is told.",
+      "sourceIds": [
+        "src-ganjoor-anooshirvan-index",
+        "src-iranica-ferdowsi-i",
+        "src-agakhan-firdausi-court-poets",
+        "src-golha-ferdowsi",
+        "src-ganjoor-index"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "creator",
+          "entityId": "person-ferdowsi"
+        },
+        {
+          "fact": "created",
+          "time": {
+            "kind": "period",
+            "start": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "commonEra",
+                "year": 977,
+                "approximate": true
+              }
+            },
+            "end": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "commonEra",
+                "year": 1010
+              }
+            },
+            "continuity": "notAsserted"
+          }
+        }
+      ]
+    },
+    {
+      "id": "person-ferdowsi",
+      "type": "Person",
+      "kinds": [
+        "poet"
+      ],
+      "label": "Ferdowsi",
+      "summary": "The poet of the Shahnameh.",
+      "sourceIds": [
+        "src-ganjoor-anooshirvan-index",
+        "src-iranica-ferdowsi-i",
+        "src-golha-ferdowsi",
+        "src-agakhan-firdausi-court-poets"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 939
+            },
+            "latest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 940
+            }
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1020
+            },
+            "latest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1025
+            }
+          }
+        },
+        {
+          "fact": "knownFor",
+          "text": "The poet of the Shahnameh."
+        }
+      ]
+    },
+    {
+      "id": "story-bozorgmehr",
+      "type": "NarrativeArc",
+      "kinds": [
+        "courtTale"
+      ],
+      "label": "Bozorgmehr",
+      "summary": "The rise and trial of Bozorgmehr: a boy of Marv reads Kesra’s dream of the boar at his cup, becomes his wisest counsellor, falls into disgrace when a bird takes the king’s armlet while he sleeps, and is freed, blind, to open the Caesar’s locked casket without touching it.",
+      "sourceIds": [
+        "src-ganjoor-anooshirvan-index"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "partOf",
+          "entityId": "work-shahnameh"
+        }
+      ]
+    },
+    {
+      "id": "character-kesra-anushirvan",
+      "type": "Character",
+      "kinds": [
+        "king"
+      ],
+      "label": "Kesra Anushirvan",
+      "summary": "The king of Iran, who dreams of a boar drinking from his cup, raises Bozorgmehr, imprisons him in anger and frees him to answer the Caesar.",
+      "sourceIds": [
+        "src-ganjoor-anooshirvan-s30"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "King of Iran"
+        }
+      ]
+    },
+    {
+      "id": "character-azadsarv",
+      "type": "Character",
+      "kinds": [
+        "noble"
+      ],
+      "label": "Azadsarv",
+      "summary": "A lord of the court sent to Marv to find an interpreter of dreams.",
+      "sourceIds": [
+        "src-ganjoor-anooshirvan-s32"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Envoy of the king"
+        }
+      ]
+    },
+    {
+      "id": "character-bozorgmehr",
+      "type": "Character",
+      "kinds": [
+        "sage"
+      ],
+      "label": "Bozorgmehr",
+      "summary": "A boy of Marv learning the Zand, who reads the king’s dream and becomes the wisest of his counsellors.",
+      "sourceIds": [
+        "src-ganjoor-anooshirvan-s32"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Sage of the court"
+        }
+      ]
+    },
+    {
+      "id": "character-snake-of-marv",
+      "type": "AnimalCharacter",
+      "kinds": [
+        "creature"
+      ],
+      "label": "The snake",
+      "summary": "A snake that smells the sleeping boy from head to foot and goes away without harming him.",
+      "sourceIds": [
+        "src-ganjoor-anooshirvan-s32"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Omen"
+        }
+      ]
+    },
+    {
+      "id": "character-caesar-of-kesra",
+      "type": "Character",
+      "kinds": [
+        "king"
+      ],
+      "label": "The Caesar",
+      "summary": "The ruler of Rum, who sends a locked casket whose contents Kesra’s sages must name.",
+      "sourceIds": [
+        "src-ganjoor-anooshirvan-s76"
+      ],
+      "spoilerLevel": 3,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Ruler of Rum"
+        }
+      ]
+    },
+    {
+      "id": "place-marv",
+      "type": "NarrativePlace",
+      "kinds": [
+        "city"
+      ],
+      "label": "Marv",
+      "summary": "Where Azadsarv finds Bozorgmehr.",
+      "sourceIds": [
+        "src-ganjoor-anooshirvan-s32"
+      ],
+      "spoilerLevel": 0
+    }
+  ],
+  "relations": [
+    {
+      "id": "relation-01",
+      "from": "character-bozorgmehr",
+      "to": "place-marv",
+      "type": "livedIn",
+      "label": "Lived in",
+      "sourceIds": [
+        "src-ganjoor-anooshirvan-s32"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-bozorgmehr",
+        "eventIds": [
+          "event-02"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "directed"
+    }
+  ],
+  "events": [
+    {
+      "id": "event-01",
+      "label": "The dream of the boar",
+      "summary": "Kesra dreams that a royal tree grows before his throne and a sharp-tusked boar sits by him and drinks from his cup. None of the interpreters can read it.",
+      "order": 1,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-anooshirvan-s30",
+        "src-ganjoor-anooshirvan-s31"
+      ],
+      "spoilerLevel": 0,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-kesra-anushirvan",
+          "role": "dreamer",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-02",
+      "label": "The boy of Marv",
+      "summary": "Azadsarv goes to Marv and finds a priest teaching boys the Zand; the eldest boy says he can read the dream. On the way to court, as he sleeps under a tree, a snake smells him from head to foot and goes away unharmed – a sign of his greatness.",
+      "order": 2,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-anooshirvan-s32",
+        "src-ganjoor-anooshirvan-s33"
+      ],
+      "spoilerLevel": 0,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-azadsarv",
+          "role": "envoy",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-bozorgmehr",
+          "role": "boy",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-snake-of-marv",
+          "role": "omen",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "place-marv",
+          "role": "city",
+          "presence": "setting"
+        }
+      ]
+    },
+    {
+      "id": "event-03",
+      "label": "The dream read",
+      "summary": "The boy tells the king that among the women of his palace is a young man dressed as a woman. The seventy maids are made to pass before the king, the young man is found with one of them, and both are hanged; the boy is rewarded.",
+      "order": 3,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-anooshirvan-s34",
+        "src-ganjoor-anooshirvan-s35"
+      ],
+      "spoilerLevel": 0,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-bozorgmehr",
+          "role": "interpreter",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-kesra-anushirvan",
+          "role": "king",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-04",
+      "label": "The assemblies of wisdom",
+      "summary": "Bozorgmehr’s name grows; the king keeps seventy learned men at court, and in seven assemblies Bozorgmehr answers their questions on fate, virtue, kingship, knowledge and the service of the king, and all wonder that a young man has such greatness.",
+      "order": 4,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-anooshirvan-s36",
+        "src-ganjoor-anooshirvan-s37",
+        "src-ganjoor-anooshirvan-s38",
+        "src-ganjoor-anooshirvan-s39",
+        "src-ganjoor-anooshirvan-s40",
+        "src-ganjoor-anooshirvan-s41",
+        "src-ganjoor-anooshirvan-s42",
+        "src-ganjoor-anooshirvan-s43"
+      ],
+      "spoilerLevel": 1,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-bozorgmehr",
+          "role": "sage",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-kesra-anushirvan",
+          "role": "king",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-05",
+      "label": "The armlet and the black bird",
+      "summary": "On a hunt Kesra sleeps in a meadow with his head in Bozorgmehr’s lap; a black bird comes down, swallows the jewels of his armlet and flies off. Bozorgmehr bites his lip in silence, and the king, thinking he knew of it, has him shut in a prison of his palace.",
+      "order": 5,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-anooshirvan-s73",
+        "src-ganjoor-anooshirvan-s74"
+      ],
+      "spoilerLevel": 2,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-kesra-anushirvan",
+          "role": "sleeping king",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-bozorgmehr",
+          "role": "silent counsellor",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-06",
+      "label": "Trials in prison",
+      "summary": "In prison Bozorgmehr answers every question the king sends with the same calm, and grows blind.",
+      "order": 6,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-anooshirvan-s75"
+      ],
+      "spoilerLevel": 2,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-bozorgmehr",
+          "role": "prisoner",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-kesra-anushirvan",
+          "role": "king",
+          "presence": "mentioned_only"
+        }
+      ]
+    },
+    {
+      "id": "event-07",
+      "label": "The Caesar’s casket",
+      "summary": "An envoy of the Caesar brings a locked casket: unless Kesra’s sages can tell what is in it without opening it, Iran will pay tribute. No priest can, and the king sends to the blind sage in prison.",
+      "order": 7,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-anooshirvan-s76",
+        "src-ganjoor-anooshirvan-s77"
+      ],
+      "spoilerLevel": 3,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-caesar-of-kesra",
+          "role": "sender",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-kesra-anushirvan",
+          "role": "troubled king",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-bozorgmehr",
+          "role": "blind sage",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-08",
+      "label": "Three pearls",
+      "summary": "Before the assembly Bozorgmehr says without touching the casket that it holds three pearls, one pierced, one half-pierced and one untouched – and so it is. He explains the black bird and the king’s dream, and the king asks his pardon and restores him.",
+      "order": 8,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-anooshirvan-s78",
+        "src-ganjoor-anooshirvan-s79"
+      ],
+      "spoilerLevel": 3,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-bozorgmehr",
+          "role": "sage who answers",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-kesra-anushirvan",
+          "role": "king who repents",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    }
+  ],
+  "media": []
+}
