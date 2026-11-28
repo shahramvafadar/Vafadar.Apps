@@ -1,0 +1,2155 @@
+{
+  "schemaVersion": "dastan-pilot-0.2",
+  "datasetId": "kavus-in-hamavaran",
+  "worldId": "world-shahnameh",
+  "subjectId": "story-kavus-hamavaran",
+  "documentVersion": "0.1",
+  "preparedAt": "2026-11-28",
+  "status": "source_backed_editorial_sample_complete_arc",
+  "editionContext": {
+    "id": "edition-ganjoor-hamavaran-2026-11-28",
+    "workId": "work-shahnameh",
+    "baseText": "Ganjoor online transcription of Ferdowsi’s Shahnameh: the war of Kavus with the king of Hamavaran, its twelve sections.",
+    "baseUrl": "https://ganjoor.net/ferdousi/shahname/hamavaran",
+    "criticalPrintEdition": "Not independently established for this online transcription.",
+    "scope": "The war of Kay Kavus with the king of Hamavaran as the poem tells it, from his march to the west to the return of the seven champions from Afrasiab’s hunting ground.",
+    "evidencePolicy": "Use actual verse for narrative assertions. Site-generated summaries are not the selected base text.",
+    "calendarMapping": null,
+    "summaryLanguage": "English",
+    "translationPolicy": "Original English paraphrases prepared for this collection; not a quoted modern translation.",
+    "editorialReview": "A specialist edition and verse-locator check remains pending before release."
+  },
+  "spoilerPolicy": {
+    "kind": "minimum_reader_progress_level",
+    "levels": [
+      {
+        "level": 0,
+        "label": "The march to the west"
+      },
+      {
+        "level": 1,
+        "label": "Sudabeh"
+      },
+      {
+        "level": 2,
+        "label": "The trap of Hamavaran"
+      },
+      {
+        "level": 3,
+        "label": "Rostam and the three kings"
+      },
+      {
+        "level": 4,
+        "label": "The throne in the sky"
+      },
+      {
+        "level": 5,
+        "label": "The hunt of the seven champions"
+      }
+    ],
+    "defaultLevel": 0,
+    "rule": "Show a record only when spoilerLevel is at or below the selected boundary and all other publication/access checks pass. Recompute graph layout, labels, counts, media and recommendations after filtering."
+  },
+  "publication": {
+    "state": "editorial_sample",
+    "localDemoAllowed": true,
+    "publicReleaseApproved": false
+  },
+  "inputContract": {
+    "rawDatasetPubliclyServable": false,
+    "reviewerFilesPubliclyServable": false
+  },
+  "sources": [
+    {
+      "id": "src-ganjoor-hamavaran-index",
+      "title": "Ganjoor: the war of Kavus with the king of Hamavaran, its sections",
+      "url": "https://ganjoor.net/ferdousi/shahname/hamavaran",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-ganjoor-hamavaran-s01",
+      "title": "Ganjoor: بخش ۱ - لشکرکشی کاووس به باختر، نبرد در بربرستان و آغاز جنگ هاماوران",
+      "url": "https://ganjoor.net/ferdousi/shahname/hamavaran/sh1",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۱ - لشکرکشی کاووس به باختر، نبرد در بربرستان و آغاز جنگ هاماوران"
+    },
+    {
+      "id": "src-ganjoor-hamavaran-s02",
+      "title": "Ganjoor: بخش ۲ - خواستگاری کاووس از سودابه دختر شاه هاماوران و ازدواج با او",
+      "url": "https://ganjoor.net/ferdousi/shahname/hamavaran/sh2",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۲ - خواستگاری کاووس از سودابه دختر شاه هاماوران و ازدواج با او"
+    },
+    {
+      "id": "src-ganjoor-hamavaran-s03",
+      "title": "Ganjoor: بخش ۳ - خیانت شاه هاماوران، اسارت کاووس و سودابه و آشفتگی ایران",
+      "url": "https://ganjoor.net/ferdousi/shahname/hamavaran/sh3",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۳ - خیانت شاه هاماوران، اسارت کاووس و سودابه و آشفتگی ایران"
+    },
+    {
+      "id": "src-ganjoor-hamavaran-s04",
+      "title": "Ganjoor: بخش ۴ - نامهٔ رستم به شاه هاماوران، حملهٔ دریایی و آماده‌سازی برای نبرد بزرگ",
+      "url": "https://ganjoor.net/ferdousi/shahname/hamavaran/sh4",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۴ - نامهٔ رستم به شاه هاماوران، حملهٔ دریایی و آماده‌سازی برای نبرد بزرگ"
+    },
+    {
+      "id": "src-ganjoor-hamavaran-s05",
+      "title": "Ganjoor: بخش ۵ - نبرد رستم با سپاه سه کشور، اسارت شاهان و آزادی کاووس",
+      "url": "https://ganjoor.net/ferdousi/shahname/hamavaran/sh5",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۵ - نبرد رستم با سپاه سه کشور، اسارت شاهان و آزادی کاووس"
+    },
+    {
+      "id": "src-ganjoor-hamavaran-s06",
+      "title": "Ganjoor: بخش ۶ - نامهٔ کاووس به افراسیاب، نبرد با تورانیان و شکست افراسیاب",
+      "url": "https://ganjoor.net/ferdousi/shahname/hamavaran/sh6",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۶ - نامهٔ کاووس به افراسیاب، نبرد با تورانیان و شکست افراسیاب"
+    },
+    {
+      "id": "src-ganjoor-hamavaran-s07",
+      "title": "Ganjoor: بخش ۷ - بازگشت کاووس به پارس، برقراری داد و ساخت کاخ البرز",
+      "url": "https://ganjoor.net/ferdousi/shahname/hamavaran/sh7",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۷ - بازگشت کاووس به پارس، برقراری داد و ساخت کاخ البرز"
+    },
+    {
+      "id": "src-ganjoor-hamavaran-s08",
+      "title": "Ganjoor: بخش ۸ - پرواز کاووس به آسمان با عقاب‌ها و سقوط او",
+      "url": "https://ganjoor.net/ferdousi/shahname/hamavaran/sh8",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۸ - پرواز کاووس به آسمان با عقاب‌ها و سقوط او"
+    },
+    {
+      "id": "src-ganjoor-hamavaran-s09",
+      "title": "Ganjoor: بخش ۹ - نجات کاووس از سقوط، سرزنش گودرز و توبهٔ چهل‌روزهٔ شاه",
+      "url": "https://ganjoor.net/ferdousi/shahname/hamavaran/sh9",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۹ - نجات کاووس از سقوط، سرزنش گودرز و توبهٔ چهل‌روزهٔ شاه"
+    },
+    {
+      "id": "src-ganjoor-hamavaran-s10",
+      "title": "Ganjoor: بخش ۱۰ - سور رستم در نوند، شکار هفت یل در دشت توران و آماده‌سازی افراسیاب برای حملهٔ ناگهانی",
+      "url": "https://ganjoor.net/ferdousi/shahname/hamavaran/sh10",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۱۰ - سور رستم در نوند، شکار هفت یل در دشت توران و آماده‌سازی افراسیاب برای حملهٔ ناگهانی"
+    },
+    {
+      "id": "src-ganjoor-hamavaran-s11",
+      "title": "Ganjoor: بخش ۱۱ - نبرد هفت یل با افراسیاب، کشتن الکوس توسط رستم و شکست تورانیان",
+      "url": "https://ganjoor.net/ferdousi/shahname/hamavaran/sh11",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۱۱ - نبرد هفت یل با افراسیاب، کشتن الکوس توسط رستم و شکست تورانیان"
+    },
+    {
+      "id": "src-ganjoor-hamavaran-s12",
+      "title": "Ganjoor: بخش ۱۲ - گریختن افراسیاب از کمند رستم، پیروزی هفت یل و بازگشت به دربار کاووس",
+      "url": "https://ganjoor.net/ferdousi/shahname/hamavaran/sh12",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۱۲ - گریختن افراسیاب از کمند رستم، پیروزی هفت یل و بازگشت به دربار کاووس"
+    },
+    {
+      "id": "src-iranica-ferdowsi-i",
+      "title": "Ferdowsi, Abu’l-Qasem i. Life – Encyclopaedia Iranica",
+      "url": "https://www.iranicaonline.org/articles/ferdowsi-i/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-23",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-golha-ferdowsi",
+      "title": "Firdawsi – Golha project, people/587",
+      "url": "https://www.golha.co.uk/en/people/587",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-23",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-agakhan-firdausi-court-poets",
+      "title": "Firdausi and the Three Poets of Ghazna, AKM156 – Aga Khan Museum",
+      "url": "https://collections.agakhanmuseum.org/collection/artifact/firdausi-and-the-three-poets-of-ghazna-akm156",
+      "kind": "museum_object_record",
+      "accessedAt": "2026-11-23",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-ganjoor-index",
+      "title": "Ganjoor, Ferdowsi’s Shahnameh: the table of contents",
+      "url": "https://ganjoor.net/ferdousi/shahname",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-23",
+      "spoilerLevel": 0
+    }
+  ],
+  "entities": [
+    {
+      "id": "work-shahnameh",
+      "type": "Work",
+      "kinds": [
+        "poem"
+      ],
+      "label": "The Shahnameh",
+      "summary": "The literary work in which the story of Kay Kavus and the king of Hamavaran is told.",
+      "sourceIds": [
+        "src-ganjoor-hamavaran-index",
+        "src-iranica-ferdowsi-i",
+        "src-agakhan-firdausi-court-poets",
+        "src-golha-ferdowsi",
+        "src-ganjoor-index"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "creator",
+          "entityId": "person-ferdowsi"
+        },
+        {
+          "fact": "created",
+          "time": {
+            "kind": "period",
+            "start": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "commonEra",
+                "year": 977,
+                "approximate": true
+              }
+            },
+            "end": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "commonEra",
+                "year": 1010
+              }
+            },
+            "continuity": "notAsserted"
+          }
+        }
+      ]
+    },
+    {
+      "id": "person-ferdowsi",
+      "type": "Person",
+      "kinds": [
+        "poet"
+      ],
+      "label": "Ferdowsi",
+      "summary": "The poet of the Shahnameh.",
+      "sourceIds": [
+        "src-ganjoor-hamavaran-index",
+        "src-iranica-ferdowsi-i",
+        "src-golha-ferdowsi",
+        "src-agakhan-firdausi-court-poets"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 939
+            },
+            "latest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 940
+            }
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1020
+            },
+            "latest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1025
+            }
+          }
+        },
+        {
+          "fact": "knownFor",
+          "text": "The poet of the Shahnameh."
+        }
+      ]
+    },
+    {
+      "id": "story-kavus-hamavaran",
+      "type": "NarrativeArc",
+      "kinds": [
+        "heroicTale"
+      ],
+      "label": "Kay Kavus and the king of Hamavaran",
+      "summary": "The story of Kay Kavus’ march to the west, his marriage to Sudabeh, his capture by her father the king of Hamavaran and his rescue by Rostam; then his flight to the sky on a throne carried by eagles, and the hunt of the seven champions in Afrasiab’s grounds.",
+      "sourceIds": [
+        "src-ganjoor-hamavaran-index"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "partOf",
+          "entityId": "work-shahnameh"
+        }
+      ]
+    },
+    {
+      "id": "character-kay-kavus",
+      "type": "Character",
+      "kinds": [
+        "king"
+      ],
+      "label": "Kay Kavus",
+      "summary": "The king of Iran, who marches west, marries Sudabeh, is held in a fortress by her father and, freed, tries to fly to the sky.",
+      "sourceIds": [
+        "src-ganjoor-hamavaran-s01"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "King of Iran"
+        }
+      ]
+    },
+    {
+      "id": "character-gudarz",
+      "type": "Character",
+      "kinds": [
+        "hero"
+      ],
+      "label": "Gudarz",
+      "summary": "The old Iranian noble, who breaks the army of Barbarestan and later rebukes the king for his flight.",
+      "sourceIds": [
+        "src-ganjoor-hamavaran-s01"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Iranian noble"
+        }
+      ]
+    },
+    {
+      "id": "character-giv",
+      "type": "Character",
+      "kinds": [
+        "hero"
+      ],
+      "label": "Giv",
+      "summary": "Iranian champion, son of Gudarz; held with the king, and at the hunt he holds the bridge against Afrasiab.",
+      "sourceIds": [
+        "src-ganjoor-hamavaran-s01"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Iranian champion"
+        }
+      ]
+    },
+    {
+      "id": "character-tus",
+      "type": "Character",
+      "kinds": [
+        "hero"
+      ],
+      "label": "Tus",
+      "summary": "Iranian commander, held with the king and one of the seven champions of the hunt.",
+      "sourceIds": [
+        "src-ganjoor-hamavaran-s01"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Iranian commander"
+        }
+      ]
+    },
+    {
+      "id": "character-king-of-barbarestan",
+      "type": "Character",
+      "kinds": [
+        "king"
+      ],
+      "label": "The king of Barbarestan",
+      "summary": "A king of the west who fights Kavus, submits, then joins the king of Hamavaran against him and is taken by Gorazeh.",
+      "sourceIds": [
+        "src-ganjoor-hamavaran-s01"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "King of Barbarestan"
+        }
+      ]
+    },
+    {
+      "id": "character-king-of-hamavaran",
+      "type": "Character",
+      "kinds": [
+        "king"
+      ],
+      "label": "The king of Hamavaran",
+      "summary": "Sudabeh’s father, who gives his daughter to Kavus against his will and then takes him captive at a feast.",
+      "sourceIds": [
+        "src-ganjoor-hamavaran-s01"
+      ],
+      "spoilerLevel": 1,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "King of Hamavaran, father of Sudabeh"
+        }
+      ]
+    },
+    {
+      "id": "character-sudabeh",
+      "type": "Character",
+      "kinds": [
+        "royal"
+      ],
+      "label": "Sudabeh",
+      "summary": "Daughter of the king of Hamavaran, who accepts Kavus, warns him of her father’s plan and shares his prison.",
+      "sourceIds": [
+        "src-ganjoor-hamavaran-s01"
+      ],
+      "spoilerLevel": 1,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Wife of Kay Kavus, from Hamavaran"
+        }
+      ]
+    },
+    {
+      "id": "character-rostam",
+      "type": "Character",
+      "kinds": [
+        "hero"
+      ],
+      "label": "Rostam",
+      "summary": "The champion, who hosts the king in Zabulistan, frees him from Hamavaran and leads the seven champions in Afrasiab’s hunting ground.",
+      "sourceIds": [
+        "src-ganjoor-hamavaran-s01"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Champion"
+        }
+      ]
+    },
+    {
+      "id": "character-rakhsh",
+      "type": "AnimalCharacter",
+      "kinds": [
+        "steed"
+      ],
+      "label": "Rakhsh",
+      "summary": "Rostam’s horse.",
+      "sourceIds": [
+        "src-ganjoor-hamavaran-s04"
+      ],
+      "spoilerLevel": 3,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Horse of Rostam"
+        }
+      ]
+    },
+    {
+      "id": "character-afrasiab",
+      "type": "Character",
+      "kinds": [
+        "king"
+      ],
+      "label": "Afrasiab",
+      "summary": "The king of Turan, who invades Iran while Kavus is captive, is beaten back, and later escapes Rostam’s lasso.",
+      "sourceIds": [
+        "src-ganjoor-hamavaran-s03"
+      ],
+      "spoilerLevel": 2,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "King of Turan"
+        }
+      ]
+    },
+    {
+      "id": "character-king-of-sham",
+      "type": "Character",
+      "kinds": [
+        "king"
+      ],
+      "label": "The king of Sham",
+      "summary": "One of the three kings against Rostam, taken by Rostam’s lasso.",
+      "sourceIds": [
+        "src-ganjoor-hamavaran-s05"
+      ],
+      "spoilerLevel": 3,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "King of Sham"
+        }
+      ]
+    },
+    {
+      "id": "character-farhad",
+      "type": "Character",
+      "kinds": [
+        "hero"
+      ],
+      "label": "Farhad",
+      "summary": "Iranian champion, who binds the captured king of Sham.",
+      "sourceIds": [
+        "src-ganjoor-hamavaran-s05"
+      ],
+      "spoilerLevel": 3,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Iranian champion"
+        }
+      ]
+    },
+    {
+      "id": "character-gorazeh",
+      "type": "Character",
+      "kinds": [
+        "hero"
+      ],
+      "label": "Gorazeh",
+      "summary": "Iranian champion, who takes the king of Barbarestan and keeps watch at the hunt.",
+      "sourceIds": [
+        "src-ganjoor-hamavaran-s05"
+      ],
+      "spoilerLevel": 3,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Iranian champion"
+        }
+      ]
+    },
+    {
+      "id": "character-eblis",
+      "type": "Character",
+      "kinds": [
+        "demon"
+      ],
+      "label": "Eblis",
+      "summary": "The devil, who gathers the demons to turn the king from God.",
+      "sourceIds": [
+        "src-ganjoor-hamavaran-s08"
+      ],
+      "spoilerLevel": 4,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "The devil"
+        }
+      ]
+    },
+    {
+      "id": "character-demon-servant",
+      "type": "Character",
+      "kinds": [
+        "demon"
+      ],
+      "label": "The demon in a servant’s shape",
+      "summary": "A demon who takes the shape of a servant and asks the king why he does not know the secrets of the sky.",
+      "sourceIds": [
+        "src-ganjoor-hamavaran-s08"
+      ],
+      "spoilerLevel": 4,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Tempter"
+        }
+      ]
+    },
+    {
+      "id": "character-eagles",
+      "type": "AnimalCharacter",
+      "kinds": [
+        "creature"
+      ],
+      "label": "The eagles of the throne",
+      "summary": "Four eagles raised on meat and tied to the king’s throne, which lift it toward the sky until their strength fails.",
+      "sourceIds": [
+        "src-ganjoor-hamavaran-s08"
+      ],
+      "spoilerLevel": 4,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Bearers of the throne"
+        }
+      ]
+    },
+    {
+      "id": "character-zavareh",
+      "type": "Character",
+      "kinds": [
+        "hero"
+      ],
+      "label": "Zavareh",
+      "summary": "Rostam’s brother, who is thrown from his horse by Alkus and saved by Rostam.",
+      "sourceIds": [
+        "src-ganjoor-hamavaran-s10"
+      ],
+      "spoilerLevel": 5,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Brother of Rostam"
+        }
+      ]
+    },
+    {
+      "id": "character-piran",
+      "type": "Character",
+      "kinds": [
+        "hero"
+      ],
+      "label": "Piran",
+      "summary": "Afrasiab’s commander, sent against Rostam with ten thousand men.",
+      "sourceIds": [
+        "src-ganjoor-hamavaran-s11"
+      ],
+      "spoilerLevel": 5,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Commander of Turan"
+        }
+      ]
+    },
+    {
+      "id": "character-alkus",
+      "type": "Character",
+      "kinds": [
+        "hero"
+      ],
+      "label": "Alkus",
+      "summary": "A Turanian champion who takes Zavareh for Rostam, unhorses him and is killed by Rostam’s spear.",
+      "sourceIds": [
+        "src-ganjoor-hamavaran-s11"
+      ],
+      "spoilerLevel": 5,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Champion of Turan"
+        }
+      ]
+    },
+    {
+      "id": "place-iran",
+      "type": "NarrativeRegion",
+      "kinds": [
+        "land",
+        "state"
+      ],
+      "label": "Iran",
+      "summary": "The kingdom of Kay Kavus.",
+      "sourceIds": [
+        "src-ganjoor-hamavaran-s01"
+      ],
+      "spoilerLevel": 0
+    },
+    {
+      "id": "place-barbarestan",
+      "type": "NarrativeRegion",
+      "kinds": [
+        "land",
+        "state"
+      ],
+      "label": "Barbarestan",
+      "summary": "A land of the west whose army fights Kavus.",
+      "sourceIds": [
+        "src-ganjoor-hamavaran-s01"
+      ],
+      "spoilerLevel": 0
+    },
+    {
+      "id": "place-zabulistan",
+      "type": "NarrativeRegion",
+      "kinds": [
+        "land"
+      ],
+      "label": "Zabulistan",
+      "summary": "Rostam’s land, where Kavus is his guest.",
+      "sourceIds": [
+        "src-ganjoor-hamavaran-s01"
+      ],
+      "spoilerLevel": 0
+    },
+    {
+      "id": "place-hamavaran",
+      "type": "NarrativeRegion",
+      "kinds": [
+        "land",
+        "state"
+      ],
+      "label": "Hamavaran",
+      "summary": "The land of Sudabeh’s father, between Egypt and Barbar.",
+      "sourceIds": [
+        "src-ganjoor-hamavaran-s01"
+      ],
+      "spoilerLevel": 0
+    },
+    {
+      "id": "place-shaheh",
+      "type": "NarrativePlace",
+      "kinds": [
+        "city"
+      ],
+      "label": "Shaheh",
+      "summary": "The city of the king of Hamavaran where Kavus is feasted for a week.",
+      "sourceIds": [
+        "src-ganjoor-hamavaran-s03"
+      ],
+      "spoilerLevel": 2
+    },
+    {
+      "id": "place-hamavaran-fortress",
+      "type": "NarrativePlace",
+      "kinds": [
+        "fortress",
+        "prison"
+      ],
+      "label": "The fortress on the mountain",
+      "summary": "A fortress on a mountain whose top is in the clouds, where Kavus and his nobles are held.",
+      "sourceIds": [
+        "src-ganjoor-hamavaran-s03"
+      ],
+      "spoilerLevel": 2
+    },
+    {
+      "id": "place-turan",
+      "type": "NarrativeRegion",
+      "kinds": [
+        "land",
+        "state"
+      ],
+      "label": "Turan",
+      "summary": "The kingdom of Afrasiab.",
+      "sourceIds": [
+        "src-ganjoor-hamavaran-s03"
+      ],
+      "spoilerLevel": 2
+    },
+    {
+      "id": "place-pars",
+      "type": "NarrativeRegion",
+      "kinds": [
+        "land"
+      ],
+      "label": "Pars",
+      "summary": "Where Kavus returns and sets up his throne.",
+      "sourceIds": [
+        "src-ganjoor-hamavaran-s07"
+      ],
+      "spoilerLevel": 4
+    },
+    {
+      "id": "place-alborz",
+      "type": "NarrativePlace",
+      "kinds": [
+        "mountain"
+      ],
+      "label": "Mount Alborz",
+      "summary": "Where Kavus builds his houses of stone, crystal, silver and gold.",
+      "sourceIds": [
+        "src-ganjoor-hamavaran-s07"
+      ],
+      "spoilerLevel": 4
+    },
+    {
+      "id": "place-amol",
+      "type": "NarrativePlace",
+      "kinds": [
+        "city"
+      ],
+      "label": "Amol",
+      "summary": "Where the throne comes down in a forest.",
+      "sourceIds": [
+        "src-ganjoor-hamavaran-s08"
+      ],
+      "spoilerLevel": 4
+    },
+    {
+      "id": "place-navand",
+      "type": "NarrativePlace",
+      "kinds": [
+        "city"
+      ],
+      "label": "Navand",
+      "summary": "Where Rostam holds his feast, the seat of the fire Barzin.",
+      "sourceIds": [
+        "src-ganjoor-hamavaran-s10"
+      ],
+      "spoilerLevel": 5
+    },
+    {
+      "id": "place-hunting-ground-of-afrasiab",
+      "type": "NarrativePlace",
+      "kinds": [
+        "landscape"
+      ],
+      "label": "The hunting ground of Afrasiab",
+      "summary": "A plain of Turan by Sarakhs, with sand on one side and water on the other.",
+      "sourceIds": [
+        "src-ganjoor-hamavaran-s10"
+      ],
+      "spoilerLevel": 5
+    }
+  ],
+  "relations": [
+    {
+      "id": "relation-01",
+      "from": "character-kay-kavus",
+      "to": "place-iran",
+      "type": "leaderOf",
+      "label": "King of",
+      "sourceIds": [
+        "src-ganjoor-hamavaran-s01"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-kavus-hamavaran",
+        "eventIds": [
+          "event-01"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "directed"
+    },
+    {
+      "id": "relation-02",
+      "from": "character-king-of-hamavaran",
+      "to": "place-hamavaran",
+      "type": "leaderOf",
+      "label": "King of",
+      "sourceIds": [
+        "src-ganjoor-hamavaran-s01"
+      ],
+      "spoilerLevel": 1,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-kavus-hamavaran",
+        "eventIds": [
+          "event-04"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "directed"
+    },
+    {
+      "id": "relation-03",
+      "from": "character-king-of-barbarestan",
+      "to": "place-barbarestan",
+      "type": "leaderOf",
+      "label": "King of",
+      "sourceIds": [
+        "src-ganjoor-hamavaran-s01"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-kavus-hamavaran",
+        "eventIds": [
+          "event-01"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "directed"
+    },
+    {
+      "id": "relation-04",
+      "from": "character-king-of-hamavaran",
+      "to": "character-sudabeh",
+      "type": "parentOf",
+      "label": "Father of",
+      "sourceIds": [
+        "src-ganjoor-hamavaran-s02"
+      ],
+      "spoilerLevel": 1,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-kavus-hamavaran",
+        "eventIds": [
+          "event-05"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "directed"
+    },
+    {
+      "id": "relation-05",
+      "from": "character-kay-kavus",
+      "to": "character-sudabeh",
+      "type": "spouseOf",
+      "label": "Husband and wife",
+      "sourceIds": [
+        "src-ganjoor-hamavaran-s02"
+      ],
+      "spoilerLevel": 1,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-kavus-hamavaran",
+        "eventIds": [
+          "event-06"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "symmetric"
+    },
+    {
+      "id": "relation-06",
+      "from": "character-sudabeh",
+      "to": "place-hamavaran",
+      "type": "nativeOf",
+      "label": "Of",
+      "sourceIds": [
+        "src-ganjoor-hamavaran-s02"
+      ],
+      "spoilerLevel": 1,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-kavus-hamavaran",
+        "eventIds": [
+          "event-05"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "directed"
+    },
+    {
+      "id": "relation-07",
+      "from": "character-afrasiab",
+      "to": "place-turan",
+      "type": "leaderOf",
+      "label": "King of",
+      "sourceIds": [
+        "src-ganjoor-hamavaran-s03"
+      ],
+      "spoilerLevel": 2,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-kavus-hamavaran",
+        "eventIds": [
+          "event-10"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "directed"
+    },
+    {
+      "id": "relation-08",
+      "from": "character-rostam",
+      "to": "character-rakhsh",
+      "type": "rides",
+      "label": "Rides",
+      "sourceIds": [
+        "src-ganjoor-hamavaran-s04"
+      ],
+      "spoilerLevel": 3,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-kavus-hamavaran",
+        "eventIds": [
+          "event-12"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "directed"
+    },
+    {
+      "id": "relation-09",
+      "from": "character-zavareh",
+      "to": "character-rostam",
+      "type": "siblingOf",
+      "label": "Brothers",
+      "sourceIds": [
+        "src-ganjoor-hamavaran-s11"
+      ],
+      "spoilerLevel": 5,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-kavus-hamavaran",
+        "eventIds": [
+          "event-26"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "symmetric"
+    },
+    {
+      "id": "relation-10",
+      "from": "character-alkus",
+      "to": "character-zavareh",
+      "type": "opponentOf",
+      "label": "Opponents",
+      "sourceIds": [
+        "src-ganjoor-hamavaran-s11"
+      ],
+      "spoilerLevel": 5,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-kavus-hamavaran",
+        "eventIds": [
+          "event-26"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "symmetric"
+    },
+    {
+      "id": "relation-11",
+      "from": "character-rostam",
+      "to": "character-alkus",
+      "type": "opponentOf",
+      "label": "Opponents",
+      "sourceIds": [
+        "src-ganjoor-hamavaran-s11"
+      ],
+      "spoilerLevel": 5,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-kavus-hamavaran",
+        "eventIds": [
+          "event-26"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "symmetric"
+    },
+    {
+      "id": "relation-12",
+      "from": "character-kay-kavus",
+      "to": "place-hamavaran-fortress",
+      "type": "livedIn",
+      "label": "Held in",
+      "sourceIds": [
+        "src-ganjoor-hamavaran-s03"
+      ],
+      "spoilerLevel": 2,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-kavus-hamavaran",
+        "eventIds": [
+          "event-08"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "directed"
+    }
+  ],
+  "events": [
+    {
+      "id": "event-01",
+      "label": "The march to the west",
+      "summary": "Kay Kavus sets out from Iran through Turan, China and Makran to Zereh; every lord pays him tribute. The king of Barbarestan fights him, and Gudarz breaks his army; the elders of the city come asking for pardon, and Kavus spares them.",
+      "order": 1,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-hamavaran-s01"
+      ],
+      "spoilerLevel": 0,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-kay-kavus",
+          "role": "king",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-gudarz",
+          "role": "commander who breaks the line",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-king-of-barbarestan",
+          "role": "enemy king",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "place-iran",
+          "role": "kingdom left",
+          "presence": "setting"
+        },
+        {
+          "entityId": "place-barbarestan",
+          "role": "battlefield",
+          "presence": "setting"
+        }
+      ]
+    },
+    {
+      "id": "event-02",
+      "label": "A guest in Zabulistan",
+      "summary": "Kavus turns to the mountain of Qaf and the west, where the lords meet him with tribute, then goes as the guest of Rostam in Nimruz for a month of music, wine and hunting. A lord of the Arabs raises his banner from Egypt and Sham and refuses him.",
+      "order": 2,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-hamavaran-s01"
+      ],
+      "spoilerLevel": 0,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-kay-kavus",
+          "role": "guest",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-rostam",
+          "role": "host",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "place-zabulistan",
+          "role": "land of the host",
+          "presence": "setting"
+        }
+      ]
+    },
+    {
+      "id": "event-03",
+      "label": "Across the sea to three cities",
+      "summary": "Kavus takes his army from the plain to the sea in countless ships and lands between three cities: Egypt on the left, Barbar on the right and Hamavaran before him. Their kings join their armies in Barbarestan, and the Iranians break all three.",
+      "order": 3,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-hamavaran-s01"
+      ],
+      "spoilerLevel": 0,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-kay-kavus",
+          "role": "king",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-tus",
+          "role": "commander",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-giv",
+          "role": "champion",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-gudarz",
+          "role": "commander",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "place-hamavaran",
+          "role": "land ahead",
+          "presence": "setting"
+        }
+      ]
+    },
+    {
+      "id": "event-04",
+      "label": "The king of Hamavaran asks for terms",
+      "summary": "The commander of Hamavaran throws down his sword and asks for quarter, promising tribute of horses, arms and crowns. Kavus takes all three lands under his protection, and a messenger tells him the king has a hidden daughter fit only to be the wife of a king.",
+      "order": 4,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-hamavaran-s01",
+        "src-ganjoor-hamavaran-s02"
+      ],
+      "spoilerLevel": 1,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-king-of-hamavaran",
+          "role": "defeated king",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-kay-kavus",
+          "role": "victor",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-sudabeh",
+          "role": "the hidden daughter",
+          "presence": "mentioned_only"
+        }
+      ]
+    },
+    {
+      "id": "event-05",
+      "label": "The suit for Sudabeh",
+      "summary": "Kavus sends a wise envoy to ask for the daughter. The king of Hamavaran grieves, for she is dearer to him than his life, but having no strength for war he calls Sudabeh, and she answers that no better husband is to be had than the king of the world.",
+      "order": 5,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-hamavaran-s02"
+      ],
+      "spoilerLevel": 1,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-king-of-hamavaran",
+          "role": "unwilling father",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-sudabeh",
+          "role": "bride who consents",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-06",
+      "label": "The wedding",
+      "summary": "After a week the king sends his daughter with three hundred maids, forty litters, a thousand mules and camels laden with brocade and gold. Kavus is struck by her beauty, calls the wise and the priests, and takes Sudabeh as his wife by custom and faith.",
+      "order": 6,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-hamavaran-s02"
+      ],
+      "spoilerLevel": 1,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-kay-kavus",
+          "role": "groom",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-sudabeh",
+          "role": "bride",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-07",
+      "label": "The invitation and the warning",
+      "summary": "A week later the king of Hamavaran, who means to keep his daughter and his land, invites Kavus to his palace. Sudabeh sees through her father and warns that the feast is a trap, but Kavus does not believe her and goes with his champions to the city of Shaheh.",
+      "order": 7,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-hamavaran-s03"
+      ],
+      "spoilerLevel": 2,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-king-of-hamavaran",
+          "role": "host with a plot",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-sudabeh",
+          "role": "warner",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-kay-kavus",
+          "role": "guest",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "place-shaheh",
+          "role": "city of the feast",
+          "presence": "setting"
+        }
+      ]
+    },
+    {
+      "id": "event-08",
+      "label": "Taken at the feast",
+      "summary": "After a week of feasting, when the Iranians feel safe, the trumpets sound at night: with the help of Barbarestan the king seizes Kavus, Gudarz, Giv and Tus and sends them to a fortress on a mountain whose head is in the clouds, guarded by a thousand men.",
+      "order": 8,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-hamavaran-s03"
+      ],
+      "spoilerLevel": 2,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-king-of-hamavaran",
+          "role": "captor",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-king-of-barbarestan",
+          "role": "ally of the captor",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-kay-kavus",
+          "role": "captive",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-gudarz",
+          "role": "captive",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-giv",
+          "role": "captive",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-tus",
+          "role": "captive",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "place-hamavaran-fortress",
+          "role": "prison",
+          "presence": "setting"
+        }
+      ]
+    },
+    {
+      "id": "event-09",
+      "label": "Sudabeh shares the prison",
+      "summary": "Veiled women come to bring Sudabeh home, but she tears her royal dress and her face and calls the captors dogs: she will not part from Kavus even in the grave. Her father sends her to the fortress, where she serves and comforts her husband.",
+      "order": 9,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-hamavaran-s03"
+      ],
+      "spoilerLevel": 2,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-sudabeh",
+          "role": "faithful wife",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-king-of-hamavaran",
+          "role": "angry father",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-kay-kavus",
+          "role": "captive husband",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-10",
+      "label": "Iran without a king",
+      "summary": "With the throne empty, armies come from every side. Afrasiab fights the Arabs for three months, breaks them and overruns Iran; men, women and children are enslaved, and many Iranians flee to Rostam in Zabulistan to ask for his help.",
+      "order": 10,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-hamavaran-s03"
+      ],
+      "spoilerLevel": 2,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-afrasiab",
+          "role": "invader",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-rostam",
+          "role": "champion asked for help",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "place-iran",
+          "role": "overrun land",
+          "presence": "setting"
+        },
+        {
+          "entityId": "place-turan",
+          "role": "land of the invader",
+          "presence": "setting"
+        }
+      ]
+    },
+    {
+      "id": "event-11",
+      "label": "Rostam’s letter",
+      "summary": "Rostam weeps, gathers his army from Kabul, sends a man to Kavus and writes to the king of Hamavaran that a trap at a feast is no manliness: let Kavus go, or prepare for war. The king answers that Kavus will never walk free, and his prison waits for Rostam too.",
+      "order": 11,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-hamavaran-s03",
+        "src-ganjoor-hamavaran-s04"
+      ],
+      "spoilerLevel": 3,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-rostam",
+          "role": "avenger",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-king-of-hamavaran",
+          "role": "defiant king",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-12",
+      "label": "Rostam by sea",
+      "summary": "Rostam comes by sea, the land road being slow, and plunders the border of Hamavaran. The king comes out with his army, but at the sight of Rostam with his mace on Rakhsh his men scatter, and he flees back to his city and writes to Egypt and Barbar for help.",
+      "order": 12,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-hamavaran-s04"
+      ],
+      "spoilerLevel": 3,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-rostam",
+          "role": "invading champion",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-rakhsh",
+          "role": "horse",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-king-of-hamavaran",
+          "role": "fleeing king",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "place-hamavaran",
+          "role": "invaded land",
+          "presence": "setting"
+        }
+      ]
+    },
+    {
+      "id": "event-13",
+      "label": "The king’s answer from prison",
+      "summary": "Seeing three kings and three lands against him, Rostam secretly asks Kavus whether to fight, fearing harm to the captive king. Kavus answers that the world was not spread for him alone, that God is his fortress, and that Rostam should leave none of them alive.",
+      "order": 13,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-hamavaran-s04"
+      ],
+      "spoilerLevel": 3,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-rostam",
+          "role": "champion who asks",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-kay-kavus",
+          "role": "captive who answers",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-14",
+      "label": "Three kings taken",
+      "summary": "With a hundred elephants on the other side, Rostam tells his men that numbers do not count. He lassoes the king of Sham from his saddle and Farhad binds him; Gorazeh takes the king of Barbarestan with forty warriors, and the king of Hamavaran, beaten, agrees to give up Kavus.",
+      "order": 14,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-hamavaran-s05"
+      ],
+      "spoilerLevel": 3,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-rostam",
+          "role": "victor",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-king-of-sham",
+          "role": "king lassoed",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-farhad",
+          "role": "who binds the king",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-gorazeh",
+          "role": "who takes the king of Barbarestan",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-king-of-barbarestan",
+          "role": "captive king",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-king-of-hamavaran",
+          "role": "king who yields",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-15",
+      "label": "Kavus set free",
+      "summary": "Kavus, Giv, Gudarz and Tus are freed with the arms, treasures, tents and crowns of the three kings. Kavus has Sudabeh brought in a golden litter, and the armies of Barbar, Egypt and Hamavaran join him, three hundred thousand strong; he sends to the Caesar of Rum for men.",
+      "order": 15,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-hamavaran-s05"
+      ],
+      "spoilerLevel": 3,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-kay-kavus",
+          "role": "freed king",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-sudabeh",
+          "role": "queen",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-giv",
+          "role": "freed champion",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-gudarz",
+          "role": "freed noble",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-tus",
+          "role": "freed commander",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-16",
+      "label": "Afrasiab beaten",
+      "summary": "Kavus writes to Afrasiab to leave Iran and keep to Turan; Afrasiab answers that Iran is his by right, as a descendant of Fereydun’s son. In battle two thirds of his army fall; he promises his daughter to whoever unhorses Rostam, but at last flees to Turan.",
+      "order": 16,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-hamavaran-s06"
+      ],
+      "spoilerLevel": 4,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-kay-kavus",
+          "role": "king",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-afrasiab",
+          "role": "beaten king",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-rostam",
+          "role": "champion feared",
+          "presence": "mentioned_only"
+        },
+        {
+          "entityId": "place-turan",
+          "role": "land fled to",
+          "presence": "setting"
+        }
+      ]
+    },
+    {
+      "id": "event-17",
+      "label": "Justice and the palace on Alborz",
+      "summary": "Kavus comes to Pars, sends champions to Marv, Nishapur, Balkh and Herat, fills the world with justice and makes Rostam champion of the world. On Mount Alborz the demons build him houses of stone, crystal and silver and a golden palace where it is always spring.",
+      "order": 17,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-hamavaran-s07"
+      ],
+      "spoilerLevel": 4,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-kay-kavus",
+          "role": "just king",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-rostam",
+          "role": "champion of the world",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "place-pars",
+          "role": "seat of the king",
+          "presence": "setting"
+        },
+        {
+          "entityId": "place-alborz",
+          "role": "site of the palace",
+          "presence": "setting"
+        }
+      ]
+    },
+    {
+      "id": "event-18",
+      "label": "The tempter",
+      "summary": "Eblis gathers the demons: one of them must turn the king from God. A demon takes the shape of a fine servant, gives the king a bunch of flowers on the hunt and asks why the sun keeps its secrets from him, how the moon and night are made and who rules the turning sky.",
+      "order": 18,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-hamavaran-s08"
+      ],
+      "spoilerLevel": 4,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-eblis",
+          "role": "instigator",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-demon-servant",
+          "role": "tempter",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-kay-kavus",
+          "role": "tempted king",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-19",
+      "label": "The throne carried by eagles",
+      "summary": "Kavus asks the star-readers how far it is to the moon, has eaglets raised on lamb and fowl, and builds a throne of aloe wood with spears at its corners hung with meat. Four eagles tied to it fly at the meat and lift the throne from the ground into the clouds.",
+      "order": 19,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-hamavaran-s08"
+      ],
+      "spoilerLevel": 4,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-kay-kavus",
+          "role": "king who flies",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-eagles",
+          "role": "bearers",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-20",
+      "label": "The fall near Amol",
+      "summary": "The eagles fly until their strength gives out and fall from the black cloud, dragging the throne down into a forest near Amol. The king is not killed, for Siavash is yet to be born of him; alone and wretched, he prays for forgiveness.",
+      "order": 20,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-hamavaran-s08"
+      ],
+      "spoilerLevel": 4,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-kay-kavus",
+          "role": "fallen king",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-eagles",
+          "role": "exhausted birds",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "place-amol",
+          "role": "place of the fall",
+          "presence": "setting"
+        }
+      ]
+    },
+    {
+      "id": "event-21",
+      "label": "Gudarz’s rebuke and the king’s penance",
+      "summary": "Rostam, Giv and Tus find him. Gudarz tells the king he belongs in a madhouse: three times he has brought disaster – Mazandaran, Hamavaran and now the sky. Ashamed, Kavus stays forty days in prayer before God, gives away treasure, and is forgiven; justice returns.",
+      "order": 21,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-hamavaran-s09"
+      ],
+      "spoilerLevel": 4,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-gudarz",
+          "role": "rebuker",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-kay-kavus",
+          "role": "repentant king",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-rostam",
+          "role": "searcher",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-giv",
+          "role": "searcher",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-tus",
+          "role": "searcher",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-22",
+      "label": "The feast at Navand",
+      "summary": "Rostam holds a feast at Navand, where the fire Barzin burns, with Tus, Gudarz, Giv, Bahram, Gorgin, Zangeh, Gostahm, Kharrad, Barzin and Gorazeh. Drunk, Giv proposes a hunt in Afrasiab’s own grounds, and Rostam agrees.",
+      "order": 22,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-hamavaran-s10"
+      ],
+      "spoilerLevel": 5,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-rostam",
+          "role": "host",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-giv",
+          "role": "who proposes the hunt",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-tus",
+          "role": "guest",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-gudarz",
+          "role": "guest",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-gorazeh",
+          "role": "guest",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "place-navand",
+          "role": "place of the feast",
+          "presence": "setting"
+        }
+      ]
+    },
+    {
+      "id": "event-23",
+      "label": "The hunt and the watch",
+      "summary": "For a week they hunt and drink on the plain by Sarakhs. On the eighth day Rostam foresees that Afrasiab will hear of them and sets Gorazeh to watch the road. Afrasiab chooses thirty thousand swordsmen to fall on the seven champions by surprise.",
+      "order": 23,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-hamavaran-s10"
+      ],
+      "spoilerLevel": 5,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-rostam",
+          "role": "leader",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-gorazeh",
+          "role": "watchman",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-afrasiab",
+          "role": "king who plans a raid",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "place-hunting-ground-of-afrasiab",
+          "role": "hunting ground",
+          "presence": "setting"
+        }
+      ]
+    },
+    {
+      "id": "event-24",
+      "label": "Wine before battle",
+      "summary": "Gorazeh brings word of Afrasiab’s banner. Rostam laughs: one of them is worth a thousand Turks. He drinks to Kavus and to Tus, gives a cup to Zavareh, and Giv rides ahead to hold the bridge while the champions arm.",
+      "order": 24,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-hamavaran-s10"
+      ],
+      "spoilerLevel": 5,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-rostam",
+          "role": "leader",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-gorazeh",
+          "role": "messenger",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-zavareh",
+          "role": "brother",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-giv",
+          "role": "who holds the bridge",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-25",
+      "label": "Piran sent against Rostam",
+      "summary": "Giv breaks the Turanian front with his mace; Afrasiab, afraid of Rostam, sends Piran with ten thousand men, and Rostam kills two thirds of them. Afrasiab asks where Alkus is, who used to boast of fighting Rostam.",
+      "order": 25,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-hamavaran-s11"
+      ],
+      "spoilerLevel": 5,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-giv",
+          "role": "champion",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-afrasiab",
+          "role": "king",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-piran",
+          "role": "commander sent",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-rostam",
+          "role": "champion",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-26",
+      "label": "Alkus and Zavareh",
+      "summary": "Alkus takes Zavareh for Rostam, breaks his spear and fells him with his mace, and dismounts to cut off his head. Rostam cries out, saves his brother, lifts Alkus from the saddle on his spear and throws him to the ground; the seven champions rout the Turks.",
+      "order": 26,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-hamavaran-s11"
+      ],
+      "spoilerLevel": 5,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-alkus",
+          "role": "Turanian champion",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-zavareh",
+          "role": "fallen brother",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-rostam",
+          "role": "rescuer",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-27",
+      "label": "Afrasiab escapes the lasso",
+      "summary": "Rostam spurs Rakhsh after Afrasiab and throws his lasso; it catches only his helmet, and the king slips free on his swift horse. Two thirds of the Turks do not return; the champions take horses, arms and gold, write to Kavus that none of them was killed, and return to his court.",
+      "order": 27,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-hamavaran-s12"
+      ],
+      "spoilerLevel": 5,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-rostam",
+          "role": "pursuer",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-rakhsh",
+          "role": "horse",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-afrasiab",
+          "role": "escaping king",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-kay-kavus",
+          "role": "king written to",
+          "presence": "mentioned_only"
+        }
+      ]
+    }
+  ],
+  "media": []
+}

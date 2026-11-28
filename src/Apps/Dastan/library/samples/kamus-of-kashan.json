@@ -1,0 +1,1555 @@
+{
+  "schemaVersion": "dastan-pilot-0.2",
+  "datasetId": "kamus-of-kashan",
+  "worldId": "world-shahnameh",
+  "subjectId": "story-kamus",
+  "documentVersion": "0.1",
+  "preparedAt": "2026-11-28",
+  "status": "source_backed_editorial_sample_complete_arc",
+  "editionContext": {
+    "id": "edition-ganjoor-kamoos-2026-11-28",
+    "workId": "work-shahnameh",
+    "baseText": "Ganjoor online transcription of Ferdowsi’s Shahnameh: the story of Kamus of Kashan, its sixteen sections.",
+    "baseUrl": "https://ganjoor.net/ferdousi/shahname/kamoos",
+    "criticalPrintEdition": "Not independently established for this online transcription.",
+    "scope": "The story of Kamus of Kashan as the poem tells it, from the army’s shame after the death of Forud to the death of Kamus at Mount Hamavan.",
+    "evidencePolicy": "Use actual verse for narrative assertions. Site-generated summaries are not the selected base text.",
+    "calendarMapping": null,
+    "summaryLanguage": "English",
+    "translationPolicy": "Original English paraphrases prepared for this collection; not a quoted modern translation.",
+    "editorialReview": "A specialist edition and verse-locator check remains pending before release."
+  },
+  "spoilerPolicy": {
+    "kind": "minimum_reader_progress_level",
+    "levels": [
+      {
+        "level": 0,
+        "label": "The king’s anger"
+      },
+      {
+        "level": 1,
+        "label": "War at the river Shahd"
+      },
+      {
+        "level": 2,
+        "label": "The snow of the sorcerer"
+      },
+      {
+        "level": 3,
+        "label": "Besieged on Hamavan"
+      },
+      {
+        "level": 4,
+        "label": "The allies of Turan"
+      },
+      {
+        "level": 5,
+        "label": "Rostam on foot"
+      },
+      {
+        "level": 6,
+        "label": "The lasso"
+      }
+    ],
+    "defaultLevel": 0,
+    "rule": "Show a record only when spoilerLevel is at or below the selected boundary and all other publication/access checks pass. Recompute graph layout, labels, counts, media and recommendations after filtering."
+  },
+  "publication": {
+    "state": "editorial_sample",
+    "localDemoAllowed": true,
+    "publicReleaseApproved": false
+  },
+  "inputContract": {
+    "rawDatasetPubliclyServable": false,
+    "reviewerFilesPubliclyServable": false
+  },
+  "sources": [
+    {
+      "id": "src-ganjoor-kamoos-index",
+      "title": "Ganjoor: the story of Kamus of Kashan, its sections",
+      "url": "https://ganjoor.net/ferdousi/shahname/kamoos",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-ganjoor-kamoos-s01",
+      "title": "Ganjoor: بخش ۱ - دیباچهٔ رزم کاموس: ستایش یزدان، شگفتی رستم و آغاز گفتار",
+      "url": "https://ganjoor.net/ferdousi/shahname/kamoos/sh1",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۱ - دیباچهٔ رزم کاموس: ستایش یزدان، شگفتی رستم و آغاز گفتار"
+    },
+    {
+      "id": "src-ganjoor-kamoos-s02",
+      "title": "Ganjoor: بخش ۲ - شرمساری لشکر از کشتن فرود، خشم کیخسرو و پوزش طوس به خواهش رستم",
+      "url": "https://ganjoor.net/ferdousi/shahname/kamoos/sh2",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۲ - شرمساری لشکر از کشتن فرود، خشم کیخسرو و پوزش طوس به خواهش رستم"
+    },
+    {
+      "id": "src-ganjoor-kamoos-s03",
+      "title": "Ganjoor: بخش ۳ - سپاه‌کشی طوس با درفش کاویانی به رود شهد، پیمان‌شکنی پیران و کشتن ارژنگ",
+      "url": "https://ganjoor.net/ferdousi/shahname/kamoos/sh3",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۳ - سپاه‌کشی طوس با درفش کاویانی به رود شهد، پیمان‌شکنی پیران و کشتن ارژنگ"
+    },
+    {
+      "id": "src-ganjoor-kamoos-s04",
+      "title": "Ganjoor: بخش ۴ - رزم طوس و هومان: گفت‌وگوی پند و کین، نبرد سهمگین تا شب و آرایش سپاه بامداد",
+      "url": "https://ganjoor.net/ferdousi/shahname/kamoos/sh4",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۴ - رزم طوس و هومان: گفت‌وگوی پند و کین، نبرد سهمگین تا شب و آرایش سپاه بامداد"
+    },
+    {
+      "id": "src-ganjoor-kamoos-s05",
+      "title": "Ganjoor: بخش ۵ - تیرگی آوردگاه و بیم طوس از پیشگویی، گزیدن پهلوانان و صف پیادگان پیش از نبرد سران",
+      "url": "https://ganjoor.net/ferdousi/shahname/kamoos/sh5",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۵ - تیرگی آوردگاه و بیم طوس از پیشگویی، گزیدن پهلوانان و صف پیادگان پیش از نبرد سران"
+    },
+    {
+      "id": "src-ganjoor-kamoos-s06",
+      "title": "Ganjoor: بخش ۶ - جادوی برف و سرمای بازور به فرمان پیران، کشتن جادوگر به دست رهام و شکست خونین ایرانیان",
+      "url": "https://ganjoor.net/ferdousi/shahname/kamoos/sh6",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۶ - جادوی برف و سرمای بازور به فرمان پیران، کشتن جادوگر به دست رهام و شکست خونین ایرانیان"
+    },
+    {
+      "id": "src-ganjoor-kamoos-s07",
+      "title": "Ganjoor: بخش ۷ - پناه طوس و گودرز بر کوه هماون، پذیرفتن رای هومان و تاختن او با سی‌هزار سوار",
+      "url": "https://ganjoor.net/ferdousi/shahname/kamoos/sh7",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۷ - پناه طوس و گودرز بر کوه هماون، پذیرفتن رای هومان و تاختن او با سی‌هزار سوار"
+    },
+    {
+      "id": "src-ganjoor-kamoos-s08",
+      "title": "Ganjoor: بخش ۸ - رسیدن پیران به کوه هماون، ستیزه با طوس، بستن راه علف و رای شبخون ایرانیان",
+      "url": "https://ganjoor.net/ferdousi/shahname/kamoos/sh8",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۸ - رسیدن پیران به کوه هماون، ستیزه با طوس، بستن راه علف و رای شبخون ایرانیان"
+    },
+    {
+      "id": "src-ganjoor-kamoos-s09",
+      "title": "Ganjoor: بخش ۹ - شب نبرد طوس و گیو با هومان، رسیدن یاران تا سپیده‌دم و نامه خواستن رستم از کیخسرو",
+      "url": "https://ganjoor.net/ferdousi/shahname/kamoos/sh9",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۹ - شب نبرد طوس و گیو با هومان، رسیدن یاران تا سپیده‌دم و نامه خواستن رستم از کیخسرو"
+    },
+    {
+      "id": "src-ganjoor-kamoos-s10",
+      "title": "Ganjoor: بخش ۱۰ - خبر پیروزی پیران و گریز ایرانیان به هماون، خواهش کیخسرو از رستم و تاختن تهمتن به یاری طوس",
+      "url": "https://ganjoor.net/ferdousi/shahname/kamoos/sh10",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۱۰ - خبر پیروزی پیران و گریز ایرانیان به هماون، خواهش کیخسرو از رستم و تاختن تهمتن به یاری طوس"
+    },
+    {
+      "id": "src-ganjoor-kamoos-s11",
+      "title": "Ganjoor: بخش ۱۱ - محاصره سپاه طوس در کوه هماون و رسیدن لشکر کمکی توران به فرماندهی خاقان چین و کاموس",
+      "url": "https://ganjoor.net/ferdousi/shahname/kamoos/sh11",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۱۱ - محاصره سپاه طوس در کوه هماون و رسیدن لشکر کمکی توران به فرماندهی خاقان چین و کاموس"
+    },
+    {
+      "id": "src-ganjoor-kamoos-s12",
+      "title": "Ganjoor: بخش ۱۲ - شب مژدهٔ رسیدن سپاه ایران به طوس، رد درنگ پیران و پذیرش رأی ویرانگر کاموس",
+      "url": "https://ganjoor.net/ferdousi/shahname/kamoos/sh12",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۱۲ - شب مژدهٔ رسیدن سپاه ایران به طوس، رد درنگ پیران و پذیرش رأی ویرانگر کاموس"
+    },
+    {
+      "id": "src-ganjoor-kamoos-s13",
+      "title": "Ganjoor: بخش ۱۳ - دیدار گودرز و فریبرز، سوگ کشتگان و مژدهٔ آمدن رستم و لاف کاموس",
+      "url": "https://ganjoor.net/ferdousi/shahname/kamoos/sh13",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۱۳ - دیدار گودرز و فریبرز، سوگ کشتگان و مژدهٔ آمدن رستم و لاف کاموس"
+    },
+    {
+      "id": "src-ganjoor-kamoos-s14",
+      "title": "Ganjoor: بخش ۱۴ - جنگ کاموس با گیو و طوس تا شب، رسیدن رستم به هماون و آرایش دو سپاه",
+      "url": "https://ganjoor.net/ferdousi/shahname/kamoos/sh14",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۱۴ - جنگ کاموس با گیو و طوس تا شب، رسیدن رستم به هماون و آرایش دو سپاه"
+    },
+    {
+      "id": "src-ganjoor-kamoos-s15",
+      "title": "Ganjoor: بخش ۱۵ - نبرد پیادهٔ رستم با اشکبوس: کشتن او، سوگند کاموس و بامداد کارزار",
+      "url": "https://ganjoor.net/ferdousi/shahname/kamoos/sh15",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۱۵ - نبرد پیادهٔ رستم با اشکبوس: کشتن او، سوگند کاموس و بامداد کارزار"
+    },
+    {
+      "id": "src-ganjoor-kamoos-s16",
+      "title": "Ganjoor: بخش ۱۶ - کشته شدن الوای به دست کاموس، گرفتار شدن کاموس در کمند رستم و کشته شدنش به دست ایرانیان",
+      "url": "https://ganjoor.net/ferdousi/shahname/kamoos/sh16",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۱۶ - کشته شدن الوای به دست کاموس، گرفتار شدن کاموس در کمند رستم و کشته شدنش به دست ایرانیان"
+    },
+    {
+      "id": "src-iranica-ferdowsi-i",
+      "title": "Ferdowsi, Abu’l-Qasem i. Life – Encyclopaedia Iranica",
+      "url": "https://www.iranicaonline.org/articles/ferdowsi-i/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-23",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-golha-ferdowsi",
+      "title": "Firdawsi – Golha project, people/587",
+      "url": "https://www.golha.co.uk/en/people/587",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-23",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-agakhan-firdausi-court-poets",
+      "title": "Firdausi and the Three Poets of Ghazna, AKM156 – Aga Khan Museum",
+      "url": "https://collections.agakhanmuseum.org/collection/artifact/firdausi-and-the-three-poets-of-ghazna-akm156",
+      "kind": "museum_object_record",
+      "accessedAt": "2026-11-23",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-ganjoor-index",
+      "title": "Ganjoor, Ferdowsi’s Shahnameh: the table of contents",
+      "url": "https://ganjoor.net/ferdousi/shahname",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-23",
+      "spoilerLevel": 0
+    }
+  ],
+  "entities": [
+    {
+      "id": "work-shahnameh",
+      "type": "Work",
+      "kinds": [
+        "poem"
+      ],
+      "label": "The Shahnameh",
+      "summary": "The literary work in which the story of Kamus of Kashan is told.",
+      "sourceIds": [
+        "src-ganjoor-kamoos-index",
+        "src-iranica-ferdowsi-i",
+        "src-agakhan-firdausi-court-poets",
+        "src-golha-ferdowsi",
+        "src-ganjoor-index"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "creator",
+          "entityId": "person-ferdowsi"
+        },
+        {
+          "fact": "created",
+          "time": {
+            "kind": "period",
+            "start": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "commonEra",
+                "year": 977,
+                "approximate": true
+              }
+            },
+            "end": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "commonEra",
+                "year": 1010
+              }
+            },
+            "continuity": "notAsserted"
+          }
+        }
+      ]
+    },
+    {
+      "id": "person-ferdowsi",
+      "type": "Person",
+      "kinds": [
+        "poet"
+      ],
+      "label": "Ferdowsi",
+      "summary": "The poet of the Shahnameh.",
+      "sourceIds": [
+        "src-ganjoor-kamoos-index",
+        "src-iranica-ferdowsi-i",
+        "src-golha-ferdowsi",
+        "src-agakhan-firdausi-court-poets"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 939
+            },
+            "latest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 940
+            }
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1020
+            },
+            "latest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1025
+            }
+          }
+        },
+        {
+          "fact": "knownFor",
+          "text": "The poet of the Shahnameh."
+        }
+      ]
+    },
+    {
+      "id": "story-kamus",
+      "type": "NarrativeArc",
+      "kinds": [
+        "warStory"
+      ],
+      "label": "Kamus of Kashan",
+      "summary": "The war after Forud: Tus leads Iran again, the Iranians are beaten by sorcery and besieged on Mount Hamavan, the Khaqan of Chin and Kamus of Kashan come to Turan’s help, and Rostam arrives to kill Ashkbus and take Kamus with his lasso.",
+      "sourceIds": [
+        "src-ganjoor-kamoos-index"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "partOf",
+          "entityId": "work-shahnameh"
+        }
+      ]
+    },
+    {
+      "id": "character-kay-khosrow",
+      "type": "Character",
+      "kinds": [
+        "king"
+      ],
+      "label": "Kay Khosrow",
+      "summary": "The king of Iran, angry at Tus for the death of his brother Forud, who forgives him at Rostam’s plea and later sends Rostam to save the army.",
+      "sourceIds": [
+        "src-ganjoor-kamoos-s02"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "King of Iran"
+        }
+      ]
+    },
+    {
+      "id": "character-tus",
+      "type": "Character",
+      "kinds": [
+        "hero"
+      ],
+      "label": "Tus",
+      "summary": "The commander of Iran, forgiven for the death of Forud, who leads the army again, kills Arzhang and is besieged on Mount Hamavan.",
+      "sourceIds": [
+        "src-ganjoor-kamoos-s02"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Commander of Iran"
+        }
+      ]
+    },
+    {
+      "id": "character-rostam",
+      "type": "Character",
+      "kinds": [
+        "hero"
+      ],
+      "label": "Rostam",
+      "summary": "The champion, who pleads for Tus, comes to Mount Hamavan, kills Ashkbus on foot with an arrow and takes Kamus with his lasso.",
+      "sourceIds": [
+        "src-ganjoor-kamoos-s02"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Champion"
+        }
+      ]
+    },
+    {
+      "id": "character-gudarz",
+      "type": "Character",
+      "kinds": [
+        "hero"
+      ],
+      "label": "Gudarz",
+      "summary": "The old commander of the house of Gudarz, who leads the right wing and shares the siege.",
+      "sourceIds": [
+        "src-ganjoor-kamoos-s06"
+      ],
+      "spoilerLevel": 2,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Iranian noble"
+        }
+      ]
+    },
+    {
+      "id": "character-giv",
+      "type": "Character",
+      "kinds": [
+        "hero"
+      ],
+      "label": "Giv",
+      "summary": "Iranian champion, given a say over the army by the king, who fights Kamus with arrows.",
+      "sourceIds": [
+        "src-ganjoor-kamoos-s02"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Iranian champion"
+        }
+      ]
+    },
+    {
+      "id": "character-piran",
+      "type": "Character",
+      "kinds": [
+        "hero"
+      ],
+      "label": "Piran",
+      "summary": "Afrasiab’s commander, who answers Tus with words of peace while sending for an army, and besieges the Iranians on Hamavan.",
+      "sourceIds": [
+        "src-ganjoor-kamoos-s03"
+      ],
+      "spoilerLevel": 1,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Commander of Turan"
+        }
+      ]
+    },
+    {
+      "id": "character-afrasiab",
+      "type": "Character",
+      "kinds": [
+        "king"
+      ],
+      "label": "Afrasiab",
+      "summary": "The king of Turan, who sends Piran an army.",
+      "sourceIds": [
+        "src-ganjoor-kamoos-s03"
+      ],
+      "spoilerLevel": 1,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "King of Turan"
+        }
+      ]
+    },
+    {
+      "id": "character-arzhang",
+      "type": "Character",
+      "kinds": [
+        "hero"
+      ],
+      "label": "Arzhang",
+      "summary": "A Turanian champion, son of Zereh, killed by Tus at the river.",
+      "sourceIds": [
+        "src-ganjoor-kamoos-s03"
+      ],
+      "spoilerLevel": 1,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Champion of Turan"
+        }
+      ]
+    },
+    {
+      "id": "character-human",
+      "type": "Character",
+      "kinds": [
+        "hero"
+      ],
+      "label": "Human",
+      "summary": "Piran’s brother and champion, who fights Tus until night and leads thirty thousand riders after the Iranians.",
+      "sourceIds": [
+        "src-ganjoor-kamoos-s03"
+      ],
+      "spoilerLevel": 1,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Champion of Turan"
+        }
+      ]
+    },
+    {
+      "id": "character-bazur",
+      "type": "Character",
+      "kinds": [
+        "sorcerer"
+      ],
+      "label": "Bazur",
+      "summary": "A Turanian sorcerer, who brings snow and cold upon the Iranians from a mountain top until Rohham cuts off his hand.",
+      "sourceIds": [
+        "src-ganjoor-kamoos-s05"
+      ],
+      "spoilerLevel": 2,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Sorcerer"
+        }
+      ]
+    },
+    {
+      "id": "character-rohham",
+      "type": "Character",
+      "kinds": [
+        "hero"
+      ],
+      "label": "Rohham",
+      "summary": "Iranian champion, son of Gudarz, who climbs the mountain and cuts off the sorcerer’s hand, and later fights Ashkbus.",
+      "sourceIds": [
+        "src-ganjoor-kamoos-s05"
+      ],
+      "spoilerLevel": 2,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Iranian champion"
+        }
+      ]
+    },
+    {
+      "id": "character-fariborz",
+      "type": "Character",
+      "kinds": [
+        "royal"
+      ],
+      "label": "Fariborz",
+      "summary": "Son of Kay Kavus, who leads the vanguard of Rostam’s army to Hamavan.",
+      "sourceIds": [
+        "src-ganjoor-kamoos-s10"
+      ],
+      "spoilerLevel": 3,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Son of Kay Kavus"
+        }
+      ]
+    },
+    {
+      "id": "character-khaqan-of-chin",
+      "type": "Character",
+      "kinds": [
+        "king"
+      ],
+      "label": "The Khaqan of Chin",
+      "summary": "The ruler of Chin, who comes with a great army to help Turan.",
+      "sourceIds": [
+        "src-ganjoor-kamoos-s11"
+      ],
+      "spoilerLevel": 4,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Ruler of Chin"
+        }
+      ]
+    },
+    {
+      "id": "character-kamus",
+      "type": "Character",
+      "kinds": [
+        "hero"
+      ],
+      "label": "Kamus of Kashan",
+      "summary": "A champion of Kashan who never knew defeat, who scorns waiting, fights Giv and Tus, kills Alvay and is taken in Rostam’s lasso and killed.",
+      "sourceIds": [
+        "src-ganjoor-kamoos-s11"
+      ],
+      "spoilerLevel": 4,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Champion of Kashan"
+        }
+      ]
+    },
+    {
+      "id": "character-ashkbus",
+      "type": "Character",
+      "kinds": [
+        "hero"
+      ],
+      "label": "Ashkbus",
+      "summary": "A champion of Kashan, who drives off Rohham and is killed by an arrow of Rostam on foot.",
+      "sourceIds": [
+        "src-ganjoor-kamoos-s15"
+      ],
+      "spoilerLevel": 5,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Champion of Kashan"
+        }
+      ]
+    },
+    {
+      "id": "character-alvay",
+      "type": "Character",
+      "kinds": [
+        "hero"
+      ],
+      "label": "Alvay",
+      "summary": "A warrior of Zabul who carries Rostam’s spear, rides against Kamus and is killed.",
+      "sourceIds": [
+        "src-ganjoor-kamoos-s16"
+      ],
+      "spoilerLevel": 6,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Spear-bearer of Rostam"
+        }
+      ]
+    },
+    {
+      "id": "character-rakhsh",
+      "type": "AnimalCharacter",
+      "kinds": [
+        "steed"
+      ],
+      "label": "Rakhsh",
+      "summary": "Rostam’s horse.",
+      "sourceIds": [
+        "src-ganjoor-kamoos-s16"
+      ],
+      "spoilerLevel": 6,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Horse of Rostam"
+        }
+      ]
+    },
+    {
+      "id": "place-iran",
+      "type": "NarrativeRegion",
+      "kinds": [
+        "land",
+        "state"
+      ],
+      "label": "Iran",
+      "summary": "The kingdom of Kay Khosrow.",
+      "sourceIds": [
+        "src-ganjoor-kamoos-s02"
+      ],
+      "spoilerLevel": 0
+    },
+    {
+      "id": "place-shahd-river",
+      "type": "NarrativePlace",
+      "kinds": [
+        "river"
+      ],
+      "label": "The river Shahd",
+      "summary": "The river where the two armies meet.",
+      "sourceIds": [
+        "src-ganjoor-kamoos-s03"
+      ],
+      "spoilerLevel": 1
+    },
+    {
+      "id": "place-mount-hamavan",
+      "type": "NarrativePlace",
+      "kinds": [
+        "mountain",
+        "battlefield"
+      ],
+      "label": "Mount Hamavan",
+      "summary": "The mountain where the beaten Iranians take refuge and are besieged.",
+      "sourceIds": [
+        "src-ganjoor-kamoos-s06"
+      ],
+      "spoilerLevel": 2
+    }
+  ],
+  "relations": [
+    {
+      "id": "relation-01",
+      "from": "character-kay-khosrow",
+      "to": "place-iran",
+      "type": "leaderOf",
+      "label": "King of",
+      "sourceIds": [
+        "src-ganjoor-kamoos-s02"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-kamus",
+        "eventIds": [
+          "event-01"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "directed"
+    },
+    {
+      "id": "relation-02",
+      "from": "character-gudarz",
+      "to": "character-rohham",
+      "type": "parentOf",
+      "label": "Father of",
+      "sourceIds": [
+        "src-ganjoor-kamoos-s05"
+      ],
+      "spoilerLevel": 2,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-kamus",
+        "eventIds": [
+          "event-06"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "directed"
+    },
+    {
+      "id": "relation-03",
+      "from": "character-tus",
+      "to": "character-arzhang",
+      "type": "opponentOf",
+      "label": "Opponents",
+      "sourceIds": [
+        "src-ganjoor-kamoos-s03"
+      ],
+      "spoilerLevel": 1,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-kamus",
+        "eventIds": [
+          "event-04"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "symmetric"
+    },
+    {
+      "id": "relation-04",
+      "from": "character-tus",
+      "to": "character-human",
+      "type": "opponentOf",
+      "label": "Opponents",
+      "sourceIds": [
+        "src-ganjoor-kamoos-s04"
+      ],
+      "spoilerLevel": 1,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-kamus",
+        "eventIds": [
+          "event-05"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "symmetric"
+    },
+    {
+      "id": "relation-05",
+      "from": "character-rohham",
+      "to": "character-bazur",
+      "type": "opponentOf",
+      "label": "Opponents",
+      "sourceIds": [
+        "src-ganjoor-kamoos-s05"
+      ],
+      "spoilerLevel": 2,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-kamus",
+        "eventIds": [
+          "event-06"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "symmetric"
+    },
+    {
+      "id": "relation-06",
+      "from": "character-rostam",
+      "to": "character-ashkbus",
+      "type": "opponentOf",
+      "label": "Opponents",
+      "sourceIds": [
+        "src-ganjoor-kamoos-s15"
+      ],
+      "spoilerLevel": 5,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-kamus",
+        "eventIds": [
+          "event-14"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "symmetric"
+    },
+    {
+      "id": "relation-07",
+      "from": "character-kamus",
+      "to": "character-alvay",
+      "type": "opponentOf",
+      "label": "Opponents",
+      "sourceIds": [
+        "src-ganjoor-kamoos-s16"
+      ],
+      "spoilerLevel": 6,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-kamus",
+        "eventIds": [
+          "event-15"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "symmetric"
+    },
+    {
+      "id": "relation-08",
+      "from": "character-rostam",
+      "to": "character-kamus",
+      "type": "opponentOf",
+      "label": "Opponents",
+      "sourceIds": [
+        "src-ganjoor-kamoos-s16"
+      ],
+      "spoilerLevel": 6,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-kamus",
+        "eventIds": [
+          "event-16"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "symmetric"
+    },
+    {
+      "id": "relation-09",
+      "from": "character-kamus",
+      "to": "character-khaqan-of-chin",
+      "type": "alliedWith",
+      "label": "Allies",
+      "sourceIds": [
+        "src-ganjoor-kamoos-s11"
+      ],
+      "spoilerLevel": 4,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-kamus",
+        "eventIds": [
+          "event-11"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "symmetric"
+    },
+    {
+      "id": "relation-10",
+      "from": "character-rostam",
+      "to": "character-rakhsh",
+      "type": "rides",
+      "label": "Rides",
+      "sourceIds": [
+        "src-ganjoor-kamoos-s16"
+      ],
+      "spoilerLevel": 6,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-kamus",
+        "eventIds": [
+          "event-16"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "directed"
+    }
+  ],
+  "events": [
+    {
+      "id": "event-01",
+      "label": "The shame of the army",
+      "summary": "Back from the fortress of Forud, the army comes ashamed before Kay Khosrow. The king grieves for his brother, killed without guilt like his father, says Tus deserves the gallows, and shuts his door to them.",
+      "order": 1,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-kamoos-s02"
+      ],
+      "spoilerLevel": 0,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-kay-khosrow",
+          "role": "angry king",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-tus",
+          "role": "commander blamed",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "place-iran",
+          "role": "court",
+          "presence": "setting"
+        }
+      ]
+    },
+    {
+      "id": "event-02",
+      "label": "Rostam pleads for Tus",
+      "summary": "The nobles go to Rostam, who asks the king to forgive: no one dies without a cause, and Tus himself lost a son and a son-in-law. Tus comes to beg pardon and vows to take revenge for the shame; the king forgives him and tells him to act only with Giv’s counsel.",
+      "order": 2,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-kamoos-s02"
+      ],
+      "spoilerLevel": 0,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-rostam",
+          "role": "who pleads",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-tus",
+          "role": "penitent commander",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-kay-khosrow",
+          "role": "king who forgives",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-giv",
+          "role": "counsellor set over the army",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-03",
+      "label": "Piran’s words of peace",
+      "summary": "Tus marches with the banner of Kaveh to the river Shahd. Piran sends to remind him of the kindness he showed Farangis and the king and grieves for Siavash; Tus invites him to come over to Iran, Piran promises – and secretly sends for an army from Afrasiab.",
+      "order": 3,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-kamoos-s03"
+      ],
+      "spoilerLevel": 1,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-tus",
+          "role": "commander",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-piran",
+          "role": "deceiver",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-afrasiab",
+          "role": "king who sends an army",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "place-shahd-river",
+          "role": "border",
+          "presence": "setting"
+        }
+      ]
+    },
+    {
+      "id": "event-04",
+      "label": "Tus kills Arzhang",
+      "summary": "Piran breaks his word and comes to the river with Afrasiab’s army. Arzhang son of Zereh challenges the Iranians; Tus asks his name and strikes off his head, and Human tells the Turanians to wait for the general attack.",
+      "order": 4,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-kamoos-s03"
+      ],
+      "spoilerLevel": 1,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-tus",
+          "role": "slayer",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-arzhang",
+          "role": "challenger killed",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-human",
+          "role": "Turanian champion",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-05",
+      "label": "Tus and Human",
+      "summary": "Human comes out and he and Tus trade words of counsel and hatred, then fight with maces until a cloud of dust darkens the day; Human escapes when his belt breaks and his horse is shot, and night parts the armies.",
+      "order": 5,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-kamoos-s04"
+      ],
+      "spoilerLevel": 1,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-tus",
+          "role": "fighter",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-human",
+          "role": "fighter",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-06",
+      "label": "The snow of Bazur",
+      "summary": "At Piran’s bidding the sorcerer Bazur goes up a mountain and brings snow, wind and cold in midsummer; the Iranians’ hands freeze on their spears, and Human charges. A wise man shows Rohham the peak, and Rohham cuts off the sorcerer’s hand; the sky clears.",
+      "order": 6,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-kamoos-s05",
+        "src-ganjoor-kamoos-s06"
+      ],
+      "spoilerLevel": 2,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-piran",
+          "role": "who orders the sorcery",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-bazur",
+          "role": "sorcerer",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-rohham",
+          "role": "who cuts off his hand",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-human",
+          "role": "attacker",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-07",
+      "label": "The bloody defeat",
+      "summary": "The field is full of dead Iranians, headless bodies and bodiless heads, and many of the house of Gudarz fall; Gudarz grieves for his sons, and the army takes its baggage toward Mount Hamavan.",
+      "order": 7,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-kamoos-s06"
+      ],
+      "spoilerLevel": 2,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-gudarz",
+          "role": "grieving father",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-tus",
+          "role": "beaten commander",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "place-mount-hamavan",
+          "role": "refuge",
+          "presence": "setting"
+        }
+      ]
+    },
+    {
+      "id": "event-08",
+      "label": "Besieged on Hamavan",
+      "summary": "The Iranians hold the mountain; Human chases them with thirty thousand riders, and Piran surrounds Hamavan with armies from every side and cuts off their fodder.",
+      "order": 8,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-kamoos-s07",
+        "src-ganjoor-kamoos-s08"
+      ],
+      "spoilerLevel": 3,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-human",
+          "role": "pursuer",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-piran",
+          "role": "besieger",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-tus",
+          "role": "besieged commander",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "place-mount-hamavan",
+          "role": "besieged mountain",
+          "presence": "setting"
+        }
+      ]
+    },
+    {
+      "id": "event-09",
+      "label": "The night attack and the letter",
+      "summary": "Tus, Giv and Gudarz fall on Piran’s centre by night and break his banner; at dawn they remember Rostam, and a letter is sent to the king for help.",
+      "order": 9,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-kamoos-s09"
+      ],
+      "spoilerLevel": 3,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-tus",
+          "role": "attacker",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-giv",
+          "role": "attacker",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-gudarz",
+          "role": "attacker",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-piran",
+          "role": "attacked commander",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-rostam",
+          "role": "champion remembered",
+          "presence": "mentioned_only"
+        }
+      ]
+    },
+    {
+      "id": "event-10",
+      "label": "Rostam sent",
+      "summary": "Kay Khosrow weeps over the letter and calls Rostam, who answers that he is ready. Fariborz son of Kavus leads the vanguard, and Rostam marches two stages in one, resting neither day nor night.",
+      "order": 10,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-kamoos-s10"
+      ],
+      "spoilerLevel": 3,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-kay-khosrow",
+          "role": "king",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-rostam",
+          "role": "champion sent",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-fariborz",
+          "role": "leader of the vanguard",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-11",
+      "label": "The Khaqan and Kamus come",
+      "summary": "Word reaches Piran that a countless army is on the way: first the Khaqan of Chin, whose throne the earth can hardly bear, then Manshur, then Kamus, whose eye has never seen defeat; Piran, who was as if dead, comes to life.",
+      "order": 11,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-kamoos-s11"
+      ],
+      "spoilerLevel": 4,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-piran",
+          "role": "commander",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-khaqan-of-chin",
+          "role": "ally of Turan",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-kamus",
+          "role": "ally of Turan",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-12",
+      "label": "The counsel of Kamus",
+      "summary": "The allies view the Iranians on Hamavan. Piran advises caution, but Kamus scorns delay, and the Khaqan takes his counsel of open battle. Fariborz reaches Gudarz with news that Rostam is coming; Kamus boasts that he will destroy Rostam first.",
+      "order": 12,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-kamoos-s12",
+        "src-ganjoor-kamoos-s13"
+      ],
+      "spoilerLevel": 4,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-kamus",
+          "role": "boaster",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-khaqan-of-chin",
+          "role": "ruler",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-piran",
+          "role": "cautious commander",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-fariborz",
+          "role": "messenger of help",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-gudarz",
+          "role": "besieged noble",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-13",
+      "label": "Kamus against Giv and Tus",
+      "summary": "Kamus rides out; Giv showers him with arrows, but Kamus hides beneath his shield. Tus comes to Giv’s aid; his horse falls and he fights on foot until night parts them. That night Rostam’s banner reaches Hamavan.",
+      "order": 13,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-kamoos-s14"
+      ],
+      "spoilerLevel": 4,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-kamus",
+          "role": "attacker",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-giv",
+          "role": "archer",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-tus",
+          "role": "helper",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-rostam",
+          "role": "arriving champion",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-14",
+      "label": "Rostam and Ashkbus",
+      "summary": "Ashkbus drives Rohham back. Rostam goes on foot, mocks the rider who would teach him war, shoots his horse and, with a single arrow, kills Ashkbus; the Khaqan looks at the arrow and his young heart grows old.",
+      "order": 14,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-kamoos-s15"
+      ],
+      "spoilerLevel": 5,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-ashkbus",
+          "role": "champion killed",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-rohham",
+          "role": "driven back",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-rostam",
+          "role": "archer on foot",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-khaqan-of-chin",
+          "role": "onlooker",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-15",
+      "label": "The death of Alvay",
+      "summary": "At dawn the armies form. Kamus asks for the warrior on foot. Alvay of Zabul, who carries Rostam’s spear and has learned from him, rides against Kamus; Kamus lifts him from the saddle with his spear and tramples him under his horse.",
+      "order": 15,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-kamoos-s16"
+      ],
+      "spoilerLevel": 6,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-kamus",
+          "role": "slayer",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-alvay",
+          "role": "warrior killed",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-rostam",
+          "role": "master of Alvay",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-16",
+      "label": "Kamus in the lasso",
+      "summary": "Grieved for Alvay, Rostam rides out with his lasso; Kamus calls it a mere rope. Rostam throws it over him, pulls him from his horse and binds his hands behind him, brings him to the Iranians, and the champions cut him to pieces.",
+      "order": 16,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-kamoos-s16"
+      ],
+      "spoilerLevel": 6,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-rostam",
+          "role": "captor",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-rakhsh",
+          "role": "horse",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-kamus",
+          "role": "champion taken and killed",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    }
+  ],
+  "media": []
+}
