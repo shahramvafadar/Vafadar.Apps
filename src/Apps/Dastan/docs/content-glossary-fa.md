@@ -1,8 +1,12 @@
 # Persian names of the collections
 
-The forms in which the Persian translations of the histories of Iran, Rome, China, Egypt, Mesopotamia, Anatolia, Greece and India and of the Shahnameh write
-names, gathered from the collections themselves (review D3 of `content-plan-histories.md`, 2026-11-28). A new
-translation takes its names from here; where a name is not yet here, it follows the rules below and is added.
+The forms in which the Persian translations of the histories of Iran, Rome, China, Egypt, Mesopotamia, Anatolia,
+Greece, India, Central Asia, Armenia and the Levant, of the places of the library and of every collection of the
+Shahnameh write names, gathered from the collections themselves (review D3 of `content-plan-histories.md`,
+regenerated for Q4 of `plan-next-goal.md`, 2026-11-28). One identifier has one Persian name in every collection,
+except where its English name is shorter in a story (Shapur, Yazdegerd, Kesra, Chin, Mazdak) and the Persian
+follows it. A new translation takes its names from here; where a name is not yet here, it follows the rules below
+and is added.
 
 ## Rules
 
@@ -1056,9 +1060,11 @@ translation takes its names from here; where a name is not yet here, it follows 
 | Philip II of Macedon | فیلیپ دوم مقدونی |
 | Philip V | فیلیپ پنجم |
 | Pisistratus | پیسیستراتوس |
+| Pythagoras | فیثاغورس |
 | Socrates | سقراط |
 | Solon | سولون |
 | Themistocles | تمیستوکلس |
+| Xenophon | گزنفون |
 | Xerxes I | خشایارشا یکم |
 
 ### Places and regions
@@ -1118,6 +1124,109 @@ translation takes its names from here; where a name is not yet here, it follows 
 | Pataliputra | پاتلیپوترا |
 | Taxila | تکسیلا |
 
+## Central Asia
+
+### Houses and dynasties
+
+| English | Persian |
+|---|---|
+| The Kushans | کوشانیان |
+
+### People
+
+| English | Persian |
+|---|---|
+| Demetrius I of Bactria | دمتریوس یکم باختری |
+| Diodotus I | دیودوتوس یکم |
+| Eucratides I | اوکراتیدس یکم |
+| Euthydemus I | اوتیدموس یکم |
+| Pharasmanes | فرسمان |
+| Spitamenes | سپیتمن |
+
+### Places and regions
+
+| English | Persian |
+|---|---|
+| Ai Khanum | آی‌خانم |
+| Bactria | بلخ |
+| Central Asia | آسیای میانه |
+| Chorasmia | خوارزم |
+| Maracanda | مرکنده (سمرقند) |
+| Margiana | مرو |
+| Sogdia | سغد |
+| The Oxus | آمودریا |
+| The Silk Road | جادهٔ ابریشم |
+
+## Armenia
+
+### Houses and dynasties
+
+| English | Persian |
+|---|---|
+| The Artaxiads | آرتاشسیان |
+| The Orontids | اروندیان |
+
+### People
+
+| English | Persian |
+|---|---|
+| Arsames | آرسامس |
+| Artavasdes I | آرتاوازد یکم |
+| Artavasdes II | آرتاوازد دوم |
+| Artaxias I | آرتاشس یکم |
+| Artaxias II | آرتاشس دوم |
+| Orontes II | اروند دوم |
+| Orontes III | اروند سوم |
+| Orontes IV | اروند چهارم |
+| Samus | سامس |
+| Tigranes I | تیگران یکم |
+| Tigranes II the Great | تیگران دوم بزرگ |
+| Tigranes III | تیگران سوم |
+| Tiridates I | تیرداد یکم |
+| Tiridates III | تیرداد سوم |
+
+### Places and regions
+
+| English | Persian |
+|---|---|
+| Armenia | ارمنستان |
+| Artaxata | آرتاشات |
+| Tigranocerta | تیگرانوکرت |
+
+## The Levant
+
+### Places and regions
+
+| English | Persian |
+|---|---|
+| Byblos | جبیل |
+| Carthage | کارتاژ |
+| Damascus | دمشق |
+| Jerusalem | اورشلیم |
+| Kition | کیتیون |
+| Phoenicia | فنیقیه |
+| Sidon | صیدا |
+| The Levant | شام |
+| Tyre | صور |
+| Ugarit | اوگاریت |
+
+## Places of the library
+
+### Places and regions
+
+| English | Persian |
+|---|---|
+| Bologna | بولونیا |
+| Cambridge | کمبریج |
+| Geneva | ژنو |
+| Heidelberg | هایدلبرگ |
+| Munich | مونیخ |
+| Oxford | آکسفورد |
+| Paris | پاریس |
+| Tehran | تهران |
+| Tokyo | توکیو |
+| Toronto | تورنتو |
+
 ## The Shahnameh
 
 ### Houses and dynasties
@@ -1137,35 +1246,55 @@ translation takes its names from here; where a name is not yet here, it follows 
 | Abu Mansur Mohammad ibn Abd al-Razzaq | ابومنصور محمد بن عبدالرزاق |
 | Afrasiab | افراسیاب |
 | Aghriras | اغریرث |
+| Akhast | اخواست |
 | Akvan | اکوان |
+| Alkus | الکوس |
+| Alvay | الوای |
+| Andariman | اندریمان |
+| Andariman of the twelve combats | اندریمان دوازده رخ |
 | Ardashir | اردشیر |
 | Ardashir son of Shiruy | اردشیر شیروی |
 | Ardashir the Good | اردشیر نکوکار |
 | Ardašir I | اردشیر یکم |
+| Ardašir IV | اردشیر چهارم |
+| Aristotle | ارسطو |
+| Arjasp | ارجاسپ |
 | Armayel | ارمایل |
 | Arnavaz | ارنواز |
 | Arzhang | ارژنگ |
+| Ashkbus | اشکبوس |
 | Aurvand | اورند |
+| Azadsarv | آزادسرو |
 | Azarm-dokht | آزرم‌دخت |
+| Azarmedukht | آزرمیدخت |
 | Bahman | بهمن |
 | Bahram Bahramian | بهرام بهرامیان |
 | Bahram Gur | بهرام گور |
+| Bahram IV | بهرام چهارم |
 | Bahram son of Gudarz | بهرام گودرز |
 | Bahram son of Ormazd | بهرام اورمزد |
 | Bahram son of Shapur | بهرام شاپور |
 | Bahram V | بهرام پنجم |
 | Bahram, who reigned nineteen years | بهرام (نوزده سال) |
 | Balash | بلاش |
+| Barahom the Jew | براهام جهود |
 | Barman | بارمان |
 | Barmayeh | برمایه |
+| Bazur | بازور |
+| Behafarid | به‌آفرید |
 | Behzad | بهزاد |
 | Bizhan | بیژن |
+| Borteh | برته |
+| Borzuy | برزوی |
+| Bozorgmehr | بزرگمهر |
+| Changesh | چنگش |
 | Damur | دمور |
 | Daqiqi | دقیقی |
 | Dara | دارا |
 | Darab | داراب |
 | Djalal Khaleghi-Motlagh | جلال خالقی مطلق |
 | E. E. Bertels | ای. ای. برتلس |
+| Eblis | ابلیس |
 | Esfandiar | اسفندیار |
 | Eskandar | اسکندر |
 | Espanuy | اسپنوی |
@@ -1180,87 +1309,117 @@ translation takes its names from here; where a name is not yet here, it follows 
 | Ferdowsi | فردوسی |
 | Fereydun | فریدون |
 | Forud | فرود |
+| Foruhel | فروهل |
+| Fur of India | فور هندی |
+| Gahar of Gahan | گهار گهانی |
 | Garmayel | گرمایل |
 | Garshasp | گرشاسپ |
 | Garshasp | گرشاسپ |
 | Garsivaz | گرسیوز |
 | Garuy-ye Zereh | گروی زره |
+| Gav | گو |
 | Gazhdaham | گژدهم |
 | Giv | گیو |
 | Golshahr | گلشهر |
 | Gorazeh | گراز |
 | Gordafarid | گردآفرید |
 | Gorgin | گرگین |
+| Gorgsar | گرگسار |
+| Gorui son of Zereh | گروی زره |
 | Goshtasp | گشتاسپ |
 | Gostaham | گستهم |
 | Gudarz | گودرز |
+| Hajir | هجیر |
 | Hirbad | هیربد |
 | Hojir | هجیر |
 | Hom | هوم |
 | Homay | همای |
+| Hormizd III | هرمز سوم |
+| Hormizd IV | هرمز چهارم |
 | Hormoz | هرمز |
 | Hormozd | هرمزد |
 | Houman | هومان |
+| Human | هومان |
 | Hushang | هوشنگ |
 | Iblis | ابلیس |
 | Iraj | ایرج |
 | Jahn | جهن |
 | Jamasp | جاماسپ |
+| Jamhur | جمهور |
 | Jamshid | جمشید |
 | Jandal | جندل |
 | Jarira | جریره |
 | Juyan | جویان |
 | Kabudeh | کبوده |
+| Kafur | کافور |
 | Kakuy | کاکوی |
 | Kalahur | کلاهور |
+| Kalbad | کلباد |
+| Kamus of Kashan | کاموس کشانی |
 | Katayun | کتایون |
 | Kaveh | کاوه |
 | Kay Kavus | کی‌کاووس |
 | Kay Kavus | کی‌کاووس |
 | Kay Khosrow | کیخسرو |
 | Kay Qobad | کیقباد |
+| Kayd of India | کید هندی |
+| Kayd of India | کید هندی |
 | Kayumars | کیومرث |
+| Kebrui | کبروی |
 | Keshvad | کشواد |
-| Kesra Anushirvan | کسری نوشین‌روان |
+| Kesra Anushirvan | کسری انوشیروان |
+| Khezr | خضر |
 | Khosrow Parviz | خسرو پرویز |
 | Khusrau I | خسرو یکم |
 | Khusrau II | خسرو دوم |
 | Kianush | کیانوش |
 | King of Samangan | شاه سمنگان |
+| Kohram | کهرم |
 | Kondrow | کندرو |
 | Lahhak | لهاک |
+| Lanbak the water-carrier | لنبک آبکش |
 | Lohrasp | لهراسپ |
 | Mah-Afarid | ماه‌آفرید |
 | Mahmud of Ghazni | محمود غزنوی |
 | Manizheh | منیژه |
 | Manuchehr | منوچهر |
 | Mardas | مرداس |
+| Maryam | مریم |
+| May | مای |
+| Mazdak | مزدک |
 | Mehrab | مهراب |
 | Mehrnush | مهرنوش |
 | Milad | میلاد |
 | Nariman | نریمان |
 | Narsi | نرسی |
+| Nastihan | نستیهن |
 | Nowzar | نوذر |
 | Nush-Azar | نوش‌آذر |
+| Nushazar | نوش‌آذر |
 | Olad | اولاد |
 | Ormazd | اورمزد |
 | Ormazd son of Narsi | اورمزد نرسی |
 | Palashan | پلاشان |
 | Pashang | پشنگ |
 | Pashang | پشنگ |
+| Pashutan | پشوتن |
+| Peroz I | پیروز یکم |
 | Peshotan | پشوتن |
 | Pilsam | پیلسم |
 | Piran | پیران |
 | Piruz | پیروز |
+| Puladvand | پولادوند |
 | Puran-dokht | پوران‌دخت |
 | Purmayeh | پرمایه |
 | Qaren | قارن |
+| Qaydafeh | قیدافه |
 | Qobad | قباد |
 | Qobad | قباد |
 | Rakhsh | رخش |
 | Rivniz | ریونیز |
 | Rivniz, prince of the house of Kavus | ریونیز، شاهزادهٔ خاندان کاووس |
 | Rohham | رهام |
+| Roshanak | روشنک |
 | Rostam | رستم |
 | Rudabeh | رودابه |
 | Ruyin | رویین |
@@ -1269,18 +1428,26 @@ translation takes its names from here; where a name is not yet here, it follows 
 | Sanjeh | سنجه |
 | Sarv | سرو |
 | Sasan | ساسان |
+| Saveh | ساوه |
 | Sepahram | سپهرم |
+| Sepinud | سپینود |
+| Shaghad | شغاد |
 | Shahriyar | شهریار |
 | Shahrnaz | شهرناز |
+| Shangal | شنگل |
+| Shangal of India | شنگل هندی |
 | Shapur | شاپور |
+| Shapur | شاپور |
+| Shapur I | شاپور یکم |
 | Shapur II | شاپور دوم |
-| Shapur son of Ardashir | شاپور پسر اردشیر |
 | Shapur the Third | شاپور سوم |
 | Shapur Zu’l-Aktaf | شاپور ذوالاکتاف |
 | Shideh | شیده |
+| Shirin | شیرین |
 | Shiruy | شیرویه |
 | Shiruy | شیروی |
 | Siamak | سیامک |
+| Siamak of Turan | سیامک تورانی |
 | Siavash | سیاوش |
 | Simorgh | سیمرغ |
 | Sindokht | سیندخت |
@@ -1290,11 +1457,20 @@ translation takes its names from here; where a name is not yet here, it follows 
 | Tahmasp | طهماسپ |
 | Tahmineh | تهمینه |
 | Tahmuras | تهمورث |
+| Talkhand | طلخند |
+| Tarkhan | طرخان |
 | Tazhav | تژاو |
+| The Caesar | قیصر |
+| The chief priest | موبد موبدان |
+| The daughter of Ardavan | دختر اردوان |
 | The daughter of Iraj | دختر ایرج |
+| The daughter of Mehrak | دختر مهرک |
 | The daughters of Sarv | دختران سرو |
+| The demon in a servant’s shape | دیو در جامهٔ غلام |
 | The demon minstrel | دیو رامشگر |
 | The dragon | اژدها |
+| The dragon | اژدها |
+| The eagles of the throne | عقاب‌های تخت |
 | The envoy seeking pardon | فرستادهٔ پوزش‌خواه |
 | The Faghfur of Chin | فغفور چین |
 | The field-keeper | دشتبان |
@@ -1302,27 +1478,45 @@ translation takes its names from here; where a name is not yet here, it follows 
 | The holy man of Alborz | مرد دینی البرز |
 | The keeper of the fortress | دژبان |
 | The keeper of the meadow | نگهبان مرغزار |
+| The Khaqan of Chin | خاقان چین |
+| The Khaqan of Chin in Bahram Gur’s time | خاقان چین در روزگار بهرام گور |
+| The king of Barbarestan | شاه بربرستان |
+| The king of Hamavaran | شاه هاماوران |
+| The king of Kabul | شاه کابل |
 | The king of Makran | شاه مکران |
 | The king of Mazandaran | شاه مازندران |
+| The king of Sham | شاه شام |
 | The maids of Rudabeh | پرستندگان رودابه |
+| The miller’s daughters | دختران آسیابان |
 | The mobad sent by Salm and Tur | موبد فرستادهٔ سلم و تور |
+| The mother of Gav and Talkhand | مادر گو و طلخند |
 | The mother of Siavash | مادر سیاوش |
 | The mother of Zal | مادر زال |
 | The nurse | دایه |
+| The old sage of India | دانای پیر هند |
+| The priest and minister | موبد و دستور |
+| The Rai of India | رای هند |
 | The ram | میش |
+| The Simorgh of the fifth stage | سیمرغ خوان پنجم |
+| The snake | مار |
 | The son of Kaveh | پسر کاوه |
 | The sorceress | زن جادو |
+| The speaking tree | درخت گویا |
 | The White Demon | دیو سپید |
 | The witch | زن جادو |
+| The witch | زن جادو |
+| The young shoemaker | کفشگر جوان |
 | Tokhar | تخوار |
 | Tur | تور |
 | Tus | طوس |
 | Viseh | ویسه |
+| Yazdegerd | یزدگرد |
 | Yazdegerd the Sinner | یزدگرد بزه‌گر |
 | Yazdegerd, the last king | یزدگرد، واپسین شاه |
-| Yazdegerd, who reigned eighteen years | یزدگرد (هجده سال) |
+| Yazdgard I | یزدگرد یکم |
 | Zahhak | ضحاک |
 | Zal | زال |
+| Zangaleh | زنگله |
 | Zangeh-ye Shavaran | زنگهٔ شاوران |
 | Zarasp | زرسپ |
 | Zav | زو |
@@ -1337,10 +1531,13 @@ translation takes its names from here; where a name is not yet here, it follows 
 | Amol | آمل |
 | Arman | ارمان |
 | Azargoshasb | آذرگشسب |
+| Babylon | بابل |
 | Baghdad | بغداد |
 | Balkh | بلخ |
+| Barbarestan | بربرستان |
+| Bidad | بیداد |
 | Charam | چرم |
-| Chin | چین |
+| Chin and Machin | چین و ماچین |
 | Florence | فلورانس |
 | Gang | گنگ |
 | Gang-dezh | گنگ‌دژ |
@@ -1350,39 +1547,52 @@ translation takes its names from here; where a name is not yet here, it follows 
 | Hari | هری |
 | Herat | هرات |
 | Hindustan | هندوستان |
+| India | هند |
 | Iran | ایران |
 | Jeyhun | جیحون |
 | Kabul | کابل |
 | Kalat | کلات |
+| Kanabad | کنابد |
 | Kang-dezh-hukht | کنگ دژهوخت |
 | Kaseh Rud | کاسه‌رود |
 | Khotan | ختن |
 | Kohestan | کهستان |
 | Makran | مکران |
+| Marv | مرو |
 | Mazandaran | مازندران |
 | Mount Alborz | کوه البرز |
 | Mount Asparuz | کوه اسپروز |
 | Mount Damavand | کوه دماوند |
+| Mount Hamavan | کوه هماون |
+| Navand | نوند |
+| Pars | پارس |
 | Rum and the West | روم و خاور |
 | Samangan | سمنگان |
 | Sari | ساری |
+| Shaheh | شاهه |
 | Shirkhan | شیرخوان |
 | Siavashgerd | سیاوش‌گرد |
 | Sistan | سیستان |
 | Sogd | سغد |
+| Sughd | سغد |
 | Tamisha | تمیشه |
 | Tehran | تهران |
 | Termez | ترمذ |
 | The Arvand Rud | اروندرود |
+| The Brazen Fortress | رویین‌دژ |
 | The camp of Iran | لشکرگاه ایران |
 | The field of combat | آوردگاه |
 | The fortress of Alanan | دژ الانان |
+| The fortress on the mountain | دژ کوه |
 | The Hirmand | هیرمند |
 | The hunting ground | نخچیرگه |
+| The hunting ground of Afrasiab | نخچیرگاه افراسیاب |
+| The hunting ground of Kabul | نخچیرگاه کابل |
 | The Jayhun | جیحون |
 | The Kashaf river | رود کشف |
 | The lake of Chichast | دریای چیچست |
 | The land of the Arabs | سرزمین تازیان |
+| The river Shahd | رود شهد |
 | The sea of Chin | دریای چین |
 | The tomb | دخمه |
 | The White Castle | دژ سپید |

@@ -4,6 +4,7 @@ Changes a visitor or the owner can notice, newest first. Technical decisions are
 
 ## Unreleased
 
+- The Persian names of the library gathered in one glossary again, and a few spellings made the same in every story.
 - Comparisons can show figures of legend in a hatched lane of their own, placed in time but never dated – first the
   birth of Rostam beside the Near East.
 - Four comparisons: Iran and Rome at war, the Silk Road, thinkers and writers side by side, and Armenia and the
