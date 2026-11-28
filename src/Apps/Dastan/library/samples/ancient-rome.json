@@ -16762,7 +16762,8 @@
       "directionality": "directed",
       "label": "Successor of",
       "sourceIds": [
-        "src-livius-person-vitellius"
+        "src-livius-person-vitellius",
+        "src-livius-person-otho"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
@@ -21888,7 +21889,8 @@
       "directionality": "directed",
       "label": "Successor of",
       "sourceIds": [
-        "src-livius-person-pertinax"
+        "src-livius-person-pertinax",
+        "src-livius-person-commodus"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
@@ -21939,7 +21941,8 @@
       "directionality": "directed",
       "label": "Successor of",
       "sourceIds": [
-        "src-livius-person-macrinus"
+        "src-livius-person-macrinus",
+        "src-livius-person-caracalla"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
