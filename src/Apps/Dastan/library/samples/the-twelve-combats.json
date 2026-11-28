@@ -445,6 +445,85 @@
       "kind": "primary_literary_text_transcription",
       "accessedAt": "2026-11-23",
       "spoilerLevel": 0
+    },
+    {
+      "id": "src-met-open-access",
+      "title": "The Met Open Access policy",
+      "url": "https://www.metmuseum.org/hubs/open-access",
+      "kind": "institutional_rights_policy",
+      "accessedAt": "2026-11-28",
+      "passageLocator": "CC0 availability for eligible images and basic data.",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-met-452152",
+      "title": "Met object 452152",
+      "url": "https://www.metmuseum.org/art/collection/search/452152",
+      "kind": "museum_object_record",
+      "accessedAt": "2026-11-28",
+      "passageLocator": "Object metadata and Public Domain marker. Do not use the catalog narrative as the base text.",
+      "spoilerLevel": 6,
+      "reuseNote": "Reference and original paraphrase only; no complete page, modern translation, or AI-generated summary copied."
+    },
+    {
+      "id": "src-met-452153",
+      "title": "Met object 452153",
+      "url": "https://www.metmuseum.org/art/collection/search/452153",
+      "kind": "museum_object_record",
+      "accessedAt": "2026-11-28",
+      "passageLocator": "Object metadata and Public Domain marker. Do not use the catalog narrative as the base text.",
+      "spoilerLevel": 6,
+      "reuseNote": "Reference and original paraphrase only; no complete page, modern translation, or AI-generated summary copied."
+    },
+    {
+      "id": "src-met-452154",
+      "title": "Met object 452154",
+      "url": "https://www.metmuseum.org/art/collection/search/452154",
+      "kind": "museum_object_record",
+      "accessedAt": "2026-11-28",
+      "passageLocator": "Object metadata and Public Domain marker. Do not use the catalog narrative as the base text.",
+      "spoilerLevel": 6,
+      "reuseNote": "Reference and original paraphrase only; no complete page, modern translation, or AI-generated summary copied."
+    },
+    {
+      "id": "src-met-452155",
+      "title": "Met object 452155",
+      "url": "https://www.metmuseum.org/art/collection/search/452155",
+      "kind": "museum_object_record",
+      "accessedAt": "2026-11-28",
+      "passageLocator": "Object metadata and Public Domain marker. Do not use the catalog narrative as the base text.",
+      "spoilerLevel": 6,
+      "reuseNote": "Reference and original paraphrase only; no complete page, modern translation, or AI-generated summary copied."
+    },
+    {
+      "id": "src-met-452644",
+      "title": "Met object 452644",
+      "url": "https://www.metmuseum.org/art/collection/search/452644",
+      "kind": "museum_object_record",
+      "accessedAt": "2026-11-28",
+      "passageLocator": "Object metadata and Public Domain marker. Do not use the catalog narrative as the base text.",
+      "spoilerLevel": 6,
+      "reuseNote": "Reference and original paraphrase only; no complete page, modern translation, or AI-generated summary copied."
+    },
+    {
+      "id": "src-met-452156",
+      "title": "Met object 452156",
+      "url": "https://www.metmuseum.org/art/collection/search/452156",
+      "kind": "museum_object_record",
+      "accessedAt": "2026-11-28",
+      "passageLocator": "Object metadata and Public Domain marker. Do not use the catalog narrative as the base text.",
+      "spoilerLevel": 6,
+      "reuseNote": "Reference and original paraphrase only; no complete page, modern translation, or AI-generated summary copied."
+    },
+    {
+      "id": "src-agakhan-akm497",
+      "title": "Aga Khan Museum, AKM497",
+      "url": "https://collections.agakhanmuseum.org/collection/artifact/the-first-joust-of-the-rooks-fariburz-versus-kalbad-akm497",
+      "kind": "museum_object_record",
+      "accessedAt": "2026-11-28",
+      "passageLocator": "Object record and its copyright statement. Do not use the catalogue text as the base text.",
+      "spoilerLevel": 6,
+      "reuseNote": "Reference and original paraphrase only."
     }
   ],
   "entities": [
@@ -2297,5 +2376,410 @@
       ]
     }
   ],
-  "media": []
+  "media": [
+    {
+      "id": "media-met-452152",
+      "type": "image",
+      "label": "The fifth combat: Rohham against Barman",
+      "url": "https://images.metmuseum.org/CRDImages/is/original/DP107158.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/452152",
+      "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
+      "rights": {
+        "status": "verified_open_access_metadata",
+        "license": "CC0-1.0",
+        "statement": "The Met collection API marks the object Public Domain; the Met Open Access policy applies CC0 to eligible images and basic data. This does not license all prose on the website.",
+        "sourceUrl": "https://www.metmuseum.org/hubs/open-access",
+        "checkedAt": "2026-11-28"
+      },
+      "depictedEntityIds": [
+        "character-rohham",
+        "character-barman"
+      ],
+      "depictedEventIds": [],
+      "depictedContext": {
+        "kind": "later_artwork_of_literary_narrative",
+        "worldId": "world-shahnameh",
+        "scope": "A later manuscript painting of a scene of this story, catalogued by the museum as “The Fifth Joust of the Rooks: Ruhham Versus Barman”.",
+        "calendarDate": null
+      },
+      "creationDate": {
+        "label": "1525–30",
+        "year": 1500,
+        "calendar": null,
+        "precision": "year",
+        "approximate": true,
+        "refersTo": "artwork_creation",
+        "uncertaintyBounds": null,
+        "era": "CE",
+        "calendarStatus": "not_specified_in_catalogue_metadata"
+      },
+      "spoilerLevel": 6,
+      "status": "external_reference_metadata_verified",
+      "sourceIds": [
+        "src-met-452152",
+        "src-met-open-access"
+      ],
+      "catalogTitle": "\"The Fifth Joust of the Rooks: Ruhham Versus Barman\", Folio 342v from the Shahnama (Book of Kings) of Shah Tahmasp",
+      "accessionNumber": "1970.301.43",
+      "creditLine": "Gift of Arthur A. Houghton Jr., 1970",
+      "caption": "A manuscript painting of the fifth combat: Rohham against Barman, 1525–30.",
+      "altText": "Manuscript painting catalogued as \"The Fifth Joust of the Rooks: Ruhham Versus Barman\"; detailed visual description pending image review.",
+      "altTextStatus": "draft_pending_visual_review",
+      "deliveryStatus": "external_reference_only_not_bundled",
+      "digitalCaptureDate": null,
+      "uploadDate": null,
+      "publicationDate": null,
+      "sharedAt": null,
+      "demoRenderEligibility": {
+        "allowed": false,
+        "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      }
+    },
+    {
+      "id": "media-met-452153",
+      "type": "image",
+      "label": "The sixth combat: Bizhan against Ruyin",
+      "url": "https://images.metmuseum.org/CRDImages/is/original/DP245148.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/452153",
+      "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
+      "rights": {
+        "status": "verified_open_access_metadata",
+        "license": "CC0-1.0",
+        "statement": "The Met collection API marks the object Public Domain; the Met Open Access policy applies CC0 to eligible images and basic data. This does not license all prose on the website.",
+        "sourceUrl": "https://www.metmuseum.org/hubs/open-access",
+        "checkedAt": "2026-11-28"
+      },
+      "depictedEntityIds": [
+        "character-bizhan",
+        "character-ruyin"
+      ],
+      "depictedEventIds": [],
+      "depictedContext": {
+        "kind": "later_artwork_of_literary_narrative",
+        "worldId": "world-shahnameh",
+        "scope": "A later manuscript painting of a scene of this story, catalogued by the museum as “The Sixth Joust of the Rooks: Bizhan Versus Ruyyin”.",
+        "calendarDate": null
+      },
+      "creationDate": {
+        "label": "ca. 1525–30",
+        "year": 1500,
+        "calendar": null,
+        "precision": "year",
+        "approximate": true,
+        "refersTo": "artwork_creation",
+        "uncertaintyBounds": null,
+        "era": "CE",
+        "calendarStatus": "not_specified_in_catalogue_metadata"
+      },
+      "spoilerLevel": 6,
+      "status": "external_reference_metadata_verified",
+      "sourceIds": [
+        "src-met-452153",
+        "src-met-open-access"
+      ],
+      "catalogTitle": "\"The Sixth Joust of the Rooks: Bizhan Versus Ruyyin\", Folio 343r from the Shahnama (Book of Kings) of Shah Tahmasp",
+      "accessionNumber": "1970.301.44",
+      "creditLine": "Gift of Arthur A. Houghton Jr., 1970",
+      "caption": "A manuscript painting of the sixth combat: Bizhan against Ruyin, ca. 1525–30.",
+      "altText": "Manuscript painting catalogued as \"The Sixth Joust of the Rooks: Bizhan Versus Ruyyin\"; detailed visual description pending image review.",
+      "altTextStatus": "draft_pending_visual_review",
+      "deliveryStatus": "external_reference_only_not_bundled",
+      "digitalCaptureDate": null,
+      "uploadDate": null,
+      "publicationDate": null,
+      "sharedAt": null,
+      "demoRenderEligibility": {
+        "allowed": false,
+        "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      }
+    },
+    {
+      "id": "media-met-452154",
+      "type": "image",
+      "label": "The tenth combat: Borteh against Kohram",
+      "url": "https://images.metmuseum.org/CRDImages/is/original/DP107160.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/452154",
+      "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
+      "rights": {
+        "status": "verified_open_access_metadata",
+        "license": "CC0-1.0",
+        "statement": "The Met collection API marks the object Public Domain; the Met Open Access policy applies CC0 to eligible images and basic data. This does not license all prose on the website.",
+        "sourceUrl": "https://www.metmuseum.org/hubs/open-access",
+        "checkedAt": "2026-11-28"
+      },
+      "depictedEntityIds": [
+        "character-borteh",
+        "character-kohram"
+      ],
+      "depictedEventIds": [],
+      "depictedContext": {
+        "kind": "later_artwork_of_literary_narrative",
+        "worldId": "world-shahnameh",
+        "scope": "A later manuscript painting of a scene of this story, catalogued by the museum as “The Tenth Joust of the Rooks: Barta versus Kuhram”.",
+        "calendarDate": null
+      },
+      "creationDate": {
+        "label": "ca. 1525–30",
+        "year": 1500,
+        "calendar": null,
+        "precision": "year",
+        "approximate": true,
+        "refersTo": "artwork_creation",
+        "uncertaintyBounds": null,
+        "era": "CE",
+        "calendarStatus": "not_specified_in_catalogue_metadata"
+      },
+      "spoilerLevel": 6,
+      "status": "external_reference_metadata_verified",
+      "sourceIds": [
+        "src-met-452154",
+        "src-met-open-access"
+      ],
+      "catalogTitle": "\"The Tenth Joust of the Rooks: Barta versus Kuhram,\" Folio 345r from the Shahnama (Book of Kings) of Shah Tahmasp",
+      "accessionNumber": "1970.301.45",
+      "creditLine": "Gift of Arthur A. Houghton Jr., 1970",
+      "caption": "A manuscript painting of the tenth combat: Borteh against Kohram, ca. 1525–30.",
+      "altText": "Manuscript painting catalogued as \"The Tenth Joust of the Rooks: Barta versus Kuhram,\" Folio 345r from the Shahnama (Book of Kings) of Shah Tahmasp; detailed visual description pending image review.",
+      "altTextStatus": "draft_pending_visual_review",
+      "deliveryStatus": "external_reference_only_not_bundled",
+      "digitalCaptureDate": null,
+      "uploadDate": null,
+      "publicationDate": null,
+      "sharedAt": null,
+      "demoRenderEligibility": {
+        "allowed": false,
+        "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      }
+    },
+    {
+      "id": "media-met-452155",
+      "type": "image",
+      "label": "The last combat: Gudarz against Piran",
+      "url": "https://images.metmuseum.org/CRDImages/is/original/DP107161.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/452155",
+      "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
+      "rights": {
+        "status": "verified_open_access_metadata",
+        "license": "CC0-1.0",
+        "statement": "The Met collection API marks the object Public Domain; the Met Open Access policy applies CC0 to eligible images and basic data. This does not license all prose on the website.",
+        "sourceUrl": "https://www.metmuseum.org/hubs/open-access",
+        "checkedAt": "2026-11-28"
+      },
+      "depictedEntityIds": [
+        "character-gudarz",
+        "character-piran"
+      ],
+      "depictedEventIds": [],
+      "depictedContext": {
+        "kind": "later_artwork_of_literary_narrative",
+        "worldId": "world-shahnameh",
+        "scope": "A later manuscript painting of a scene of this story, catalogued by the museum as “The Final Joust of the Rooks: Gudarz Versus Piran”.",
+        "calendarDate": null
+      },
+      "creationDate": {
+        "label": "ca. 1525–30",
+        "year": 1500,
+        "calendar": null,
+        "precision": "year",
+        "approximate": true,
+        "refersTo": "artwork_creation",
+        "uncertaintyBounds": null,
+        "era": "CE",
+        "calendarStatus": "not_specified_in_catalogue_metadata"
+      },
+      "spoilerLevel": 6,
+      "status": "external_reference_metadata_verified",
+      "sourceIds": [
+        "src-met-452155",
+        "src-met-open-access"
+      ],
+      "catalogTitle": "\"The Final Joust of the Rooks: Gudarz Versus Piran\", Folio 346r from the Shahnama (Book of Kings) of Shah Tahmasp",
+      "accessionNumber": "1970.301.46",
+      "creditLine": "Gift of Arthur A. Houghton Jr., 1970",
+      "caption": "A manuscript painting of the last combat: Gudarz against Piran, ca. 1525–30.",
+      "altText": "Manuscript painting catalogued as \"The Final Joust of the Rooks: Gudarz Versus Piran\"; detailed visual description pending image review.",
+      "altTextStatus": "draft_pending_visual_review",
+      "deliveryStatus": "external_reference_only_not_bundled",
+      "digitalCaptureDate": null,
+      "uploadDate": null,
+      "publicationDate": null,
+      "sharedAt": null,
+      "demoRenderEligibility": {
+        "allowed": false,
+        "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      }
+    },
+    {
+      "id": "media-met-452644",
+      "type": "image",
+      "label": "Gostaham slays Lahhak and Farshidvard",
+      "url": "https://images.metmuseum.org/CRDImages/is/original/DP108568.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/452644",
+      "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
+      "rights": {
+        "status": "verified_open_access_metadata",
+        "license": "CC0-1.0",
+        "statement": "The Met collection API marks the object Public Domain; the Met Open Access policy applies CC0 to eligible images and basic data. This does not license all prose on the website.",
+        "sourceUrl": "https://www.metmuseum.org/hubs/open-access",
+        "checkedAt": "2026-11-28"
+      },
+      "depictedEntityIds": [
+        "character-gostaham",
+        "character-lahhak",
+        "character-farshidvard"
+      ],
+      "depictedEventIds": [],
+      "depictedContext": {
+        "kind": "later_artwork_of_literary_narrative",
+        "worldId": "world-shahnameh",
+        "scope": "A later manuscript painting of a scene of this story, catalogued by the museum as “Gustaham Slays Lahhak and Farshidvard”.",
+        "calendarDate": null
+      },
+      "creationDate": {
+        "label": "ca. 1330–40",
+        "year": 1305,
+        "calendar": null,
+        "precision": "year",
+        "approximate": true,
+        "refersTo": "artwork_creation",
+        "uncertaintyBounds": null,
+        "era": "CE",
+        "calendarStatus": "not_specified_in_catalogue_metadata"
+      },
+      "spoilerLevel": 6,
+      "status": "external_reference_metadata_verified",
+      "sourceIds": [
+        "src-met-452644",
+        "src-met-open-access"
+      ],
+      "catalogTitle": "\"Gustaham Slays Lahhak and Farshidvard\", Folio from a Shahnama (Book of Kings)",
+      "accessionNumber": "1974.290.19",
+      "creditLine": "Bequest of Monroe C. Gutman, 1974",
+      "caption": "A manuscript painting of gostaham slays Lahhak and Farshidvard, ca. 1330–40.",
+      "altText": "Manuscript painting catalogued as \"Gustaham Slays Lahhak and Farshidvard\"; detailed visual description pending image review.",
+      "altTextStatus": "draft_pending_visual_review",
+      "deliveryStatus": "external_reference_only_not_bundled",
+      "digitalCaptureDate": null,
+      "uploadDate": null,
+      "publicationDate": null,
+      "sharedAt": null,
+      "demoRenderEligibility": {
+        "allowed": false,
+        "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      }
+    },
+    {
+      "id": "media-met-452156",
+      "type": "image",
+      "label": "Gostaham slays Lahhak and Farshidvard",
+      "url": "https://images.metmuseum.org/CRDImages/is/original/DP107162.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/452156",
+      "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
+      "rights": {
+        "status": "verified_open_access_metadata",
+        "license": "CC0-1.0",
+        "statement": "The Met collection API marks the object Public Domain; the Met Open Access policy applies CC0 to eligible images and basic data. This does not license all prose on the website.",
+        "sourceUrl": "https://www.metmuseum.org/hubs/open-access",
+        "checkedAt": "2026-11-28"
+      },
+      "depictedEntityIds": [
+        "character-gostaham",
+        "character-lahhak",
+        "character-farshidvard"
+      ],
+      "depictedEventIds": [],
+      "depictedContext": {
+        "kind": "later_artwork_of_literary_narrative",
+        "worldId": "world-shahnameh",
+        "scope": "A later manuscript painting of a scene of this story, catalogued by the museum as “Gustaham Slays Lahhak and Farshidvard”.",
+        "calendarDate": null
+      },
+      "creationDate": {
+        "label": "ca. 1525–30",
+        "year": 1500,
+        "calendar": null,
+        "precision": "year",
+        "approximate": true,
+        "refersTo": "artwork_creation",
+        "uncertaintyBounds": null,
+        "era": "CE",
+        "calendarStatus": "not_specified_in_catalogue_metadata"
+      },
+      "spoilerLevel": 6,
+      "status": "external_reference_metadata_verified",
+      "sourceIds": [
+        "src-met-452156",
+        "src-met-open-access"
+      ],
+      "catalogTitle": "\"Gustaham Slays Lahhak and Farshidvard\", Folio 349v from the Shahnama (Book of Kings) of Shah Tahmasp",
+      "accessionNumber": "1970.301.47",
+      "creditLine": "Gift of Arthur A. Houghton Jr., 1970",
+      "caption": "A manuscript painting of gostaham slays Lahhak and Farshidvard, ca. 1525–30.",
+      "altText": "Manuscript painting catalogued as \"Gustaham Slays Lahhak and Farshidvard\"; detailed visual description pending image review.",
+      "altTextStatus": "draft_pending_visual_review",
+      "deliveryStatus": "external_reference_only_not_bundled",
+      "digitalCaptureDate": null,
+      "uploadDate": null,
+      "publicationDate": null,
+      "sharedAt": null,
+      "demoRenderEligibility": {
+        "allowed": false,
+        "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      }
+    },
+    {
+      "id": "media-agakhan-akm497",
+      "type": "image",
+      "label": "The first combat: Fariborz against Kalbad",
+      "sourceUrl": "https://collections.agakhanmuseum.org/collection/artifact/the-first-joust-of-the-rooks-fariburz-versus-kalbad-akm497",
+      "creator": "Painter of the Shahnameh of Shah Tahmasp, as the museum catalogues it; Ferdowsi is credited as author of the underlying literary work.",
+      "rights": {
+        "status": "permission_not_verified",
+        "license": null,
+        "statement": "The museum page states Creative Commons CC BY-NC 4.0; a non-commercial licence is not an established permission for this project. The owner decides (D2).",
+        "sourceUrl": "https://collections.agakhanmuseum.org/collection/artifact/the-first-joust-of-the-rooks-fariburz-versus-kalbad-akm497",
+        "checkedAt": "2026-11-28"
+      },
+      "depictedEntityIds": [
+        "character-fariborz",
+        "character-kalbad"
+      ],
+      "depictedEventIds": [],
+      "depictedContext": {
+        "kind": "later_artwork_of_literary_narrative",
+        "worldId": "world-shahnameh",
+        "scope": "A folio of the Shahnameh of Shah Tahmasp showing a scene of this story.",
+        "calendarDate": null
+      },
+      "creationDate": {
+        "label": "ca. 1540",
+        "year": 1540,
+        "precision": "year",
+        "approximate": true,
+        "refersTo": "artwork_creation",
+        "era": "CE",
+        "calendarStatus": "not_specified_in_catalogue_metadata"
+      },
+      "spoilerLevel": 6,
+      "status": "external_reference_metadata_verified",
+      "sourceIds": [
+        "src-agakhan-akm497"
+      ],
+      "catalogTitle": "The first combat: Fariborz against Kalbad",
+      "accessionNumber": "AKM497",
+      "creditLine": "The Aga Khan Museum, Toronto.",
+      "caption": "A folio of the Shahnameh of Shah Tahmasp: the first combat: Fariborz against Kalbad, ca. 1540.",
+      "altText": "Manuscript painting catalogued by the Aga Khan Museum; not described until its rights are settled.",
+      "altTextStatus": "not_prepared_image_not_cleared",
+      "deliveryStatus": "external_reference_only_not_bundled",
+      "digitalCaptureDate": null,
+      "uploadDate": null,
+      "publicationDate": null,
+      "sharedAt": null,
+      "demoRenderEligibility": {
+        "allowed": false,
+        "reason": "Non-commercial licence; the rights decision is the owner’s (D2)."
+      }
+    }
+  ]
 }

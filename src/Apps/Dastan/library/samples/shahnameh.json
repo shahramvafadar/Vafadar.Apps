@@ -1360,6 +1360,16 @@
       "kind": "scholarly_reference",
       "accessedAt": "2026-11-28",
       "spoilerLevel": 0
+    },
+    {
+      "id": "src-agakhan-akm156",
+      "title": "Aga Khan Museum, AKM156",
+      "url": "https://collections.agakhanmuseum.org/collection/artifact/firdausi-and-the-three-poets-of-ghazna-akm156",
+      "kind": "museum_object_record",
+      "accessedAt": "2026-11-28",
+      "passageLocator": "Object record and its copyright statement. Do not use the catalogue text as the base text.",
+      "spoilerLevel": 0,
+      "reuseNote": "Reference and original paraphrase only."
     }
   ],
   "entities": [
@@ -11795,5 +11805,59 @@
     }
   ],
   "events": [],
-  "media": []
+  "media": [
+    {
+      "id": "media-agakhan-akm156",
+      "type": "image",
+      "label": "Ferdowsi and the three poets of Ghazna",
+      "sourceUrl": "https://collections.agakhanmuseum.org/collection/artifact/firdausi-and-the-three-poets-of-ghazna-akm156",
+      "creator": "Painter of the Shahnameh of Shah Tahmasp, as the museum catalogues it; Ferdowsi is credited as author of the underlying literary work.",
+      "rights": {
+        "status": "permission_not_verified",
+        "license": null,
+        "statement": "The museum page states Creative Commons CC BY-NC 4.0; a non-commercial licence is not an established permission for this project. The owner decides (D2).",
+        "sourceUrl": "https://collections.agakhanmuseum.org/collection/artifact/firdausi-and-the-three-poets-of-ghazna-akm156",
+        "checkedAt": "2026-11-28"
+      },
+      "depictedEntityIds": [
+        "person-ferdowsi"
+      ],
+      "depictedEventIds": [],
+      "depictedContext": {
+        "kind": "later_artwork_of_literary_narrative",
+        "worldId": "world-shahnameh",
+        "scope": "A folio of the Shahnameh of Shah Tahmasp showing a scene of this story.",
+        "calendarDate": null
+      },
+      "creationDate": {
+        "label": "ca. 1532",
+        "year": 1532,
+        "precision": "year",
+        "approximate": true,
+        "refersTo": "artwork_creation",
+        "era": "CE",
+        "calendarStatus": "not_specified_in_catalogue_metadata"
+      },
+      "spoilerLevel": 0,
+      "status": "external_reference_metadata_verified",
+      "sourceIds": [
+        "src-agakhan-akm156"
+      ],
+      "catalogTitle": "Ferdowsi and the three poets of Ghazna",
+      "accessionNumber": "AKM156",
+      "creditLine": "The Aga Khan Museum, Toronto.",
+      "caption": "A folio of the Shahnameh of Shah Tahmasp: ferdowsi and the three poets of Ghazna, ca. 1532.",
+      "altText": "Manuscript painting catalogued by the Aga Khan Museum; not described until its rights are settled.",
+      "altTextStatus": "not_prepared_image_not_cleared",
+      "deliveryStatus": "external_reference_only_not_bundled",
+      "digitalCaptureDate": null,
+      "uploadDate": null,
+      "publicationDate": null,
+      "sharedAt": null,
+      "demoRenderEligibility": {
+        "allowed": false,
+        "reason": "Non-commercial licence; the rights decision is the owner’s (D2)."
+      }
+    }
+  ]
 }

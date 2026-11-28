@@ -207,6 +207,36 @@
       "passageLocator": "Object metadata and Public Domain marker. Do not use the catalog narrative as the base text.",
       "spoilerLevel": 2,
       "reuseNote": "Reference and original paraphrase only; no complete page, modern translation, or AI-generated summary copied."
+    },
+    {
+      "id": "src-met-452180",
+      "title": "Met object 452180",
+      "url": "https://www.metmuseum.org/art/collection/search/452180",
+      "kind": "museum_object_record",
+      "accessedAt": "2026-11-28",
+      "passageLocator": "Object metadata and Public Domain marker. Do not use the catalog narrative as the base text.",
+      "spoilerLevel": 2,
+      "reuseNote": "Reference and original paraphrase only; no complete page, modern translation, or AI-generated summary copied."
+    },
+    {
+      "id": "src-met-449001",
+      "title": "Met object 449001",
+      "url": "https://www.metmuseum.org/art/collection/search/449001",
+      "kind": "museum_object_record",
+      "accessedAt": "2026-11-28",
+      "passageLocator": "Object metadata and Public Domain marker. Do not use the catalog narrative as the base text.",
+      "spoilerLevel": 2,
+      "reuseNote": "Reference and original paraphrase only; no complete page, modern translation, or AI-generated summary copied."
+    },
+    {
+      "id": "src-met-452665",
+      "title": "Met object 452665",
+      "url": "https://www.metmuseum.org/art/collection/search/452665",
+      "kind": "museum_object_record",
+      "accessedAt": "2026-11-28",
+      "passageLocator": "Object metadata and Public Domain marker. Do not use the catalog narrative as the base text.",
+      "spoilerLevel": 2,
+      "reuseNote": "Reference and original paraphrase only; no complete page, modern translation, or AI-generated summary copied."
     }
   ],
   "entities": [
@@ -1026,6 +1056,178 @@
       "creditLine": "The Grinnell Collection, Bequest of William Milne Grinnell, 1920",
       "caption": "A manuscript painting of gav and Talkhand in battle, ca. 1430–40.",
       "altText": "Manuscript painting catalogued as \"Gav and Talhand in Battle\"; detailed visual description pending image review.",
+      "altTextStatus": "draft_pending_visual_review",
+      "deliveryStatus": "external_reference_only_not_bundled",
+      "digitalCaptureDate": null,
+      "uploadDate": null,
+      "publicationDate": null,
+      "sharedAt": null,
+      "demoRenderEligibility": {
+        "allowed": false,
+        "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      }
+    },
+    {
+      "id": "media-met-452180",
+      "type": "image",
+      "label": "Bozorgmehr masters the Indian game of chess",
+      "url": "https://images.metmuseum.org/CRDImages/is/original/DP245149.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/452180",
+      "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
+      "rights": {
+        "status": "verified_open_access_metadata",
+        "license": "CC0-1.0",
+        "statement": "The Met collection API marks the object Public Domain; the Met Open Access policy applies CC0 to eligible images and basic data. This does not license all prose on the website.",
+        "sourceUrl": "https://www.metmuseum.org/hubs/open-access",
+        "checkedAt": "2026-11-28"
+      },
+      "depictedEntityIds": [
+        "character-bozorgmehr"
+      ],
+      "depictedEventIds": [],
+      "depictedContext": {
+        "kind": "later_artwork_of_literary_narrative",
+        "worldId": "world-shahnameh",
+        "scope": "A later manuscript painting of a scene of this story, catalogued by the museum as “Buzurjmihr Masters the Hindu Game of Chess”.",
+        "calendarDate": null
+      },
+      "creationDate": {
+        "label": "ca. 1530–35",
+        "year": 1505,
+        "calendar": null,
+        "precision": "year",
+        "approximate": true,
+        "refersTo": "artwork_creation",
+        "uncertaintyBounds": null,
+        "era": "CE",
+        "calendarStatus": "not_specified_in_catalogue_metadata"
+      },
+      "spoilerLevel": 2,
+      "status": "external_reference_metadata_verified",
+      "sourceIds": [
+        "src-met-452180",
+        "src-met-open-access"
+      ],
+      "catalogTitle": "\"Buzurjmihr Masters the Hindu Game of Chess\", Folio 639v from the Shahnama (Book of Kings) of Shah Tahmasp",
+      "accessionNumber": "1970.301.71",
+      "creditLine": "Gift of Arthur A. Houghton Jr., 1970",
+      "caption": "A manuscript painting of bozorgmehr masters the Indian game of chess, ca. 1530–35.",
+      "altText": "Manuscript painting catalogued as \"Buzurjmihr Masters the Hindu Game of Chess\"; detailed visual description pending image review.",
+      "altTextStatus": "draft_pending_visual_review",
+      "deliveryStatus": "external_reference_only_not_bundled",
+      "digitalCaptureDate": null,
+      "uploadDate": null,
+      "publicationDate": null,
+      "sharedAt": null,
+      "demoRenderEligibility": {
+        "allowed": false,
+        "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      }
+    },
+    {
+      "id": "media-met-449001",
+      "type": "image",
+      "label": "Bozorgmehr explains backgammon to the Raja of India",
+      "url": "https://images.metmuseum.org/CRDImages/is/original/DP215664.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/449001",
+      "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
+      "rights": {
+        "status": "verified_open_access_metadata",
+        "license": "CC0-1.0",
+        "statement": "The Met collection API marks the object Public Domain; the Met Open Access policy applies CC0 to eligible images and basic data. This does not license all prose on the website.",
+        "sourceUrl": "https://www.metmuseum.org/hubs/open-access",
+        "checkedAt": "2026-11-28"
+      },
+      "depictedEntityIds": [
+        "character-bozorgmehr"
+      ],
+      "depictedEventIds": [],
+      "depictedContext": {
+        "kind": "later_artwork_of_literary_narrative",
+        "worldId": "world-shahnameh",
+        "scope": "A later manuscript painting of a scene of this story, catalogued by the museum as “Buzurjmihr Explains the Game of Backgammon (Nard) to the Raja of Hind”.",
+        "calendarDate": null
+      },
+      "creationDate": {
+        "label": "ca. 1300–30",
+        "year": 1275,
+        "calendar": null,
+        "precision": "year",
+        "approximate": true,
+        "refersTo": "artwork_creation",
+        "uncertaintyBounds": null,
+        "era": "CE",
+        "calendarStatus": "not_specified_in_catalogue_metadata"
+      },
+      "spoilerLevel": 2,
+      "status": "external_reference_metadata_verified",
+      "sourceIds": [
+        "src-met-449001",
+        "src-met-open-access"
+      ],
+      "catalogTitle": "\"Buzurjmihr Explains the Game of Backgammon (Nard) to the Raja of Hind\", Folio from the First Small Shahnama (Book of Kings)",
+      "accessionNumber": "34.24.2",
+      "creditLine": "Purchase, Joseph Pulitzer Bequest, 1934",
+      "caption": "A manuscript painting of bozorgmehr explains backgammon to the Raja of India, ca. 1300–30.",
+      "altText": "Manuscript painting catalogued as \"Buzurjmihr Explains the Game of Backgammon (Nard) to the Raja of Hind\"; detailed visual description pending image review.",
+      "altTextStatus": "draft_pending_visual_review",
+      "deliveryStatus": "external_reference_only_not_bundled",
+      "digitalCaptureDate": null,
+      "uploadDate": null,
+      "publicationDate": null,
+      "sharedAt": null,
+      "demoRenderEligibility": {
+        "allowed": false,
+        "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      }
+    },
+    {
+      "id": "media-met-452665",
+      "type": "image",
+      "label": "The first combat of Gav and Talkhand",
+      "url": "https://images.metmuseum.org/CRDImages/is/original/DP108587.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/452665",
+      "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
+      "rights": {
+        "status": "verified_open_access_metadata",
+        "license": "CC0-1.0",
+        "statement": "The Met collection API marks the object Public Domain; the Met Open Access policy applies CC0 to eligible images and basic data. This does not license all prose on the website.",
+        "sourceUrl": "https://www.metmuseum.org/hubs/open-access",
+        "checkedAt": "2026-11-28"
+      },
+      "depictedEntityIds": [
+        "character-gav",
+        "character-talkhand"
+      ],
+      "depictedEventIds": [],
+      "depictedContext": {
+        "kind": "later_artwork_of_literary_narrative",
+        "worldId": "world-shahnameh",
+        "scope": "A later manuscript painting of a scene of this story, catalogued by the museum as “The First Combat of Gav and Talhand”.",
+        "calendarDate": null
+      },
+      "creationDate": {
+        "label": "ca. 1330–40",
+        "year": 1305,
+        "calendar": null,
+        "precision": "year",
+        "approximate": true,
+        "refersTo": "artwork_creation",
+        "uncertaintyBounds": null,
+        "era": "CE",
+        "calendarStatus": "not_specified_in_catalogue_metadata"
+      },
+      "spoilerLevel": 2,
+      "status": "external_reference_metadata_verified",
+      "sourceIds": [
+        "src-met-452665",
+        "src-met-open-access"
+      ],
+      "catalogTitle": "\"The First Combat of Gav and Talhand\", Folio from a Shahnama (Book of Kings)",
+      "accessionNumber": "1974.290.40",
+      "creditLine": "Bequest of Monroe C. Gutman, 1974",
+      "caption": "A manuscript painting of the first combat of Gav and Talkhand, ca. 1330–40.",
+      "altText": "Manuscript painting catalogued as \"The First Combat of Gav and Talhand\"; detailed visual description pending image review.",
       "altTextStatus": "draft_pending_visual_review",
       "deliveryStatus": "external_reference_only_not_bundled",
       "digitalCaptureDate": null,

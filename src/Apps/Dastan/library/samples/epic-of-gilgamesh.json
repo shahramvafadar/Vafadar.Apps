@@ -1,0 +1,912 @@
+{
+  "schemaVersion": "dastan-pilot-0.2",
+  "datasetId": "epic-of-gilgamesh",
+  "worldId": "world-gilgamesh",
+  "subjectId": "story-epic-of-gilgamesh",
+  "documentVersion": "0.1",
+  "preparedAt": "2026-11-28",
+  "status": "source_backed_editorial_sample_complete_arc",
+  "editionContext": {
+    "id": "edition-archive-gilgamish-2026-11-28",
+    "workId": "work-epic-of-gilgamesh",
+    "baseText": "E. A. Wallis Budge, The Babylonian story of the Deluge and the Epic of Gilgamish, British Museum, 1920 (Internet Archive babylonianstoryo00brituoft).",
+    "baseUrl": "https://archive.org/details/babylonianstoryo00brituoft",
+    "criticalPrintEdition": "Not independently established for this online transcription.",
+    "scope": "The twelve tablets of the Babylonian Epic of Gilgamesh as E. A. Wallis Budge describes them for the British Museum (1920); the story of the Deluge itself is told only as far as Uta-Napishtim tells it to Gilgamesh.",
+    "evidencePolicy": "Use the words of Budge’s description of the twelve tablets (1920, public domain); every scene quotes a sentence of it.",
+    "calendarMapping": null,
+    "summaryLanguage": "English",
+    "translationPolicy": "Original English paraphrases prepared for this collection; not a quoted modern translation.",
+    "editorialReview": "A specialist edition and verse-locator check remains pending before release."
+  },
+  "spoilerPolicy": {
+    "kind": "minimum_reader_progress_level",
+    "levels": [
+      {
+        "level": 0,
+        "label": "Gilgamesh and Enkidu"
+      },
+      {
+        "level": 1,
+        "label": "Khumbaba and the bull of heaven"
+      },
+      {
+        "level": 2,
+        "label": "The death of Enkidu"
+      },
+      {
+        "level": 3,
+        "label": "Uta-Napishtim and the plant"
+      }
+    ],
+    "defaultLevel": 0,
+    "rule": "Show a record only when spoilerLevel is at or below the selected boundary and all other publication/access checks pass. Recompute graph layout, labels, counts, media and recommendations after filtering."
+  },
+  "publication": {
+    "state": "editorial_sample",
+    "localDemoAllowed": true,
+    "publicReleaseApproved": false
+  },
+  "inputContract": {
+    "rawDatasetPubliclyServable": false,
+    "reviewerFilesPubliclyServable": false
+  },
+  "sources": [
+    {
+      "id": "src-archive-gilgamish-index",
+      "title": "Internet Archive: Budge, the Epic of Gilgamish (1920), its sections",
+      "url": "https://archive.org/details/babylonianstoryo00brituoft",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-archive-gilgamish-s01",
+      "title": "Internet Archive: E. A. Wallis Budge, The Babylonian story of the Deluge and the Epic of Gilgamish (British Museum, 1920): the Twelve Tablets",
+      "url": "https://archive.org/details/babylonianstoryo00brituoft",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "E. A. Wallis Budge, The Babylonian story of the Deluge and the Epic of Gilgamish (British Museum, 1920): the Twelve Tablets"
+    },
+    {
+      "id": "src-livius-place-uruk",
+      "title": "Uruk – Livius",
+      "url": "https://www.livius.org/articles/place/uruk/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    }
+  ],
+  "entities": [
+    {
+      "id": "work-epic-of-gilgamesh",
+      "type": "Work",
+      "kinds": [
+        "poem"
+      ],
+      "label": "The Epic of Gilgamesh",
+      "summary": "The Babylonian epic of Gilgamesh in twelve tablets, known from the fragments of the libraries of Nebo and of Ashurbanipal at Nineveh, now in the British Museum.",
+      "sourceIds": [
+        "src-archive-gilgamish-index",
+        "src-archive-gilgamish-s01"
+      ],
+      "spoilerLevel": 0,
+      "facts": []
+    },
+    {
+      "id": "person-wallis-budge",
+      "type": "Person",
+      "kinds": [
+        "historian"
+      ],
+      "label": "E. A. Wallis Budge",
+      "summary": "Keeper of Egyptian and Assyrian antiquities at the British Museum, who described the twelve tablets in 1920; the poets of the epic are not known.",
+      "sourceIds": [
+        "src-archive-gilgamish-index",
+        "src-archive-gilgamish-s01"
+      ],
+      "spoilerLevel": 0,
+      "facts": []
+    },
+    {
+      "id": "story-epic-of-gilgamesh",
+      "type": "NarrativeArc",
+      "kinds": [
+        "heroicTale"
+      ],
+      "label": "The Epic of Gilgamesh",
+      "summary": "Gilgamesh, king of Erech, two-thirds god, oppresses his people; the gods make Enkidu, who becomes his friend. Together they overcome Khumbaba and kill the bull of heaven; Enkidu dies, and Gilgamesh, afraid of death, goes to his ancestor Uta-Napishtim, who tells him of the Deluge; the plant of youth he finds is stolen by a serpent, and he returns to Erech.",
+      "sourceIds": [
+        "src-archive-gilgamish-index"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "partOf",
+          "entityId": "work-epic-of-gilgamesh"
+        }
+      ]
+    },
+    {
+      "id": "character-gilgamesh-of-the-epic",
+      "type": "Character",
+      "kinds": [
+        "king"
+      ],
+      "label": "Gilgamesh",
+      "summary": "King of Erech in the epic, two-thirds god and one-third man, who builds its wall and seeks a life without death.",
+      "sourceIds": [
+        "src-archive-gilgamish-s01"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "King of Erech"
+        }
+      ]
+    },
+    {
+      "id": "character-enkidu-of-the-epic",
+      "type": "Character",
+      "kinds": [
+        "hero"
+      ],
+      "label": "Enkidu",
+      "summary": "The wild man the goddess Aruru makes of clay, who becomes Gilgamesh’s friend and dies after they kill the bull of heaven.",
+      "sourceIds": [
+        "src-archive-gilgamish-s01"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Friend of Gilgamesh"
+        }
+      ]
+    },
+    {
+      "id": "character-hunter-of-the-epic",
+      "type": "Character",
+      "kinds": [
+        "commoner"
+      ],
+      "label": "The hunter",
+      "summary": "He finds Enkidu freeing the beasts from his traps and brings the woman who draws him away.",
+      "sourceIds": [
+        "src-archive-gilgamish-s01"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Hunter"
+        }
+      ]
+    },
+    {
+      "id": "character-khumbaba",
+      "type": "Character",
+      "kinds": [
+        "creature"
+      ],
+      "label": "Khumbaba",
+      "summary": "The guardian of the cedar forest, whose voice is like the roar of a storm, overcome by Gilgamesh and Enkidu.",
+      "sourceIds": [
+        "src-archive-gilgamish-s01"
+      ],
+      "spoilerLevel": 1,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Guardian of the cedars"
+        }
+      ]
+    },
+    {
+      "id": "character-ishtar-of-the-epic",
+      "type": "Character",
+      "kinds": [
+        "divineBeing"
+      ],
+      "label": "Ishtar",
+      "summary": "The goddess who asks Gilgamesh to be her lover and, refused, has the bull of heaven made against him.",
+      "sourceIds": [
+        "src-archive-gilgamish-s01"
+      ],
+      "spoilerLevel": 1,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Goddess"
+        }
+      ]
+    },
+    {
+      "id": "character-bull-of-heaven",
+      "type": "Character",
+      "kinds": [
+        "creature"
+      ],
+      "label": "The bull of heaven",
+      "summary": "The bull Anu makes at Ishtar’s demand, killed by Gilgamesh and Enkidu.",
+      "sourceIds": [
+        "src-archive-gilgamish-s01"
+      ],
+      "spoilerLevel": 1,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Bull of the gods"
+        }
+      ]
+    },
+    {
+      "id": "character-siduri",
+      "type": "Character",
+      "kinds": [
+        "divineBeing"
+      ],
+      "label": "Siduri",
+      "summary": "The goddess in her palace by the sea, who questions the travel-stained Gilgamesh.",
+      "sourceIds": [
+        "src-archive-gilgamish-s01"
+      ],
+      "spoilerLevel": 2,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Goddess by the sea"
+        }
+      ]
+    },
+    {
+      "id": "character-ur-shanabi",
+      "type": "Character",
+      "kinds": [
+        "commoner"
+      ],
+      "label": "Ur-Shanabi",
+      "summary": "The boatman of Uta-Napishtim, who takes Gilgamesh across the waters of death.",
+      "sourceIds": [
+        "src-archive-gilgamish-s01"
+      ],
+      "spoilerLevel": 3,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Boatman"
+        }
+      ]
+    },
+    {
+      "id": "character-uta-napishtim",
+      "type": "Character",
+      "kinds": [
+        "sage"
+      ],
+      "label": "Uta-Napishtim",
+      "summary": "Gilgamesh’s ancestor, made immortal by the gods after the Deluge, who tells him its story.",
+      "sourceIds": [
+        "src-archive-gilgamish-s01"
+      ],
+      "spoilerLevel": 2,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Survivor of the Deluge"
+        }
+      ]
+    },
+    {
+      "id": "character-serpent-of-the-epic",
+      "type": "Character",
+      "kinds": [
+        "creature"
+      ],
+      "label": "The serpent",
+      "summary": "It smells the plant of youth and swallows it while Gilgamesh bathes.",
+      "sourceIds": [
+        "src-archive-gilgamish-s01"
+      ],
+      "spoilerLevel": 3,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Thief of the plant"
+        }
+      ]
+    },
+    {
+      "id": "place-erech-of-the-epic",
+      "type": "NarrativePlace",
+      "kinds": [
+        "city"
+      ],
+      "label": "Erech of the epic",
+      "summary": "The city of Gilgamesh, whose wall he built.",
+      "sourceIds": [
+        "src-archive-gilgamish-s01"
+      ],
+      "spoilerLevel": 0
+    },
+    {
+      "id": "place-cedar-forest",
+      "type": "NarrativePlace",
+      "kinds": [
+        "landscape"
+      ],
+      "label": "The cedar forest",
+      "summary": "The forest of cedars under the protection of Khumbaba.",
+      "sourceIds": [
+        "src-archive-gilgamish-s01"
+      ],
+      "spoilerLevel": 1
+    },
+    {
+      "id": "place-uruk",
+      "type": "Place",
+      "kinds": [
+        "city"
+      ],
+      "label": "Uruk",
+      "summary": "A city already important in the fourth millennium BCE, which about 3200 BCE covered some 250 hectares.",
+      "sourceIds": [
+        "src-livius-place-uruk"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "Erech",
+          "language": "en",
+          "kind": "alternative"
+        }
+      ],
+      "facts": [],
+      "position": {
+        "latitude": 31.32338,
+        "longitude": 45.63905,
+        "precision": "approximate"
+      }
+    }
+  ],
+  "relations": [
+    {
+      "id": "relation-01",
+      "from": "character-gilgamesh-of-the-epic",
+      "to": "character-enkidu-of-the-epic",
+      "type": "alliedWith",
+      "label": "Friends",
+      "sourceIds": [
+        "src-archive-gilgamish-s01"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-epic-of-gilgamesh",
+        "eventIds": [
+          "event-04"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "symmetric"
+    },
+    {
+      "id": "relation-place-erech-of-the-epic-possibly-same-as-place-uruk",
+      "from": "place-erech-of-the-epic",
+      "to": "place-uruk",
+      "type": "possiblySameAs",
+      "directionality": "symmetric",
+      "label": "Taken for the same city",
+      "sourceIds": [
+        "src-livius-place-uruk"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    }
+  ],
+  "events": [
+    {
+      "id": "event-01",
+      "label": "The king of Erech",
+      "summary": "Gilgamesh, who knew everything and travelled far, built the wall of Erech and the temple of E-Anna; two-thirds of him were god. He drove his people so hard that they cried to the gods.",
+      "order": 1,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-archive-gilgamish-s01"
+      ],
+      "spoilerLevel": 0,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-gilgamesh-of-the-epic",
+          "role": "king",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "place-erech-of-the-epic",
+          "role": "city",
+          "presence": "setting"
+        }
+      ]
+    },
+    {
+      "id": "event-02",
+      "label": "Enkidu is made",
+      "summary": "At the gods’ command the goddess Aruru makes a rival of clay: Enkidu, covered with hair, who eats herbs with the gazelles and drinks with the wild cattle.",
+      "order": 2,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-archive-gilgamish-s01"
+      ],
+      "spoilerLevel": 0,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-enkidu-of-the-epic",
+          "role": "wild man",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-03",
+      "label": "The hunter and the woman",
+      "summary": "A hunter finds Enkidu freeing the beasts from his traps; on Gilgamesh’s advice he brings a woman to the watering place, and Enkidu leaves the beasts for her.",
+      "order": 3,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-archive-gilgamish-s01"
+      ],
+      "spoilerLevel": 0,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-hunter-of-the-epic",
+          "role": "hunter",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-enkidu-of-the-epic",
+          "role": "wild man",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-gilgamesh-of-the-epic",
+          "role": "king who advises",
+          "presence": "mentioned_only"
+        }
+      ]
+    },
+    {
+      "id": "event-04",
+      "label": "Friends",
+      "summary": "Enkidu comes to Erech; Gilgamesh has dreamed of him, and the two mighty heroes become great friends.",
+      "order": 4,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-archive-gilgamish-s01"
+      ],
+      "spoilerLevel": 0,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-gilgamesh-of-the-epic",
+          "role": "friend",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-enkidu-of-the-epic",
+          "role": "friend",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-05",
+      "label": "Khumbaba overcome",
+      "summary": "The two heroes march against Khumbaba, guardian of the cedar forest; in spite of Enkidu’s dreams they overcome him and return in triumph to Erech.",
+      "order": 5,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-archive-gilgamish-s01"
+      ],
+      "spoilerLevel": 1,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-gilgamesh-of-the-epic",
+          "role": "hero",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-enkidu-of-the-epic",
+          "role": "hero",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-khumbaba",
+          "role": "guardian overcome",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "place-cedar-forest",
+          "role": "forest",
+          "presence": "setting"
+        }
+      ]
+    },
+    {
+      "id": "event-06",
+      "label": "Ishtar refused",
+      "summary": "Ishtar asks Gilgamesh to be her lover; he answers with a long speech of her lovers’ fates.",
+      "order": 6,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-archive-gilgamish-s01"
+      ],
+      "spoilerLevel": 1,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-ishtar-of-the-epic",
+          "role": "goddess refused",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-gilgamesh-of-the-epic",
+          "role": "king who refuses",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-07",
+      "label": "The bull of heaven",
+      "summary": "At Ishtar’s demand Anu creates the bull of heaven, which kills the people; Enkidu seizes it by the tail and together they kill it.",
+      "order": 7,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-archive-gilgamish-s01"
+      ],
+      "spoilerLevel": 1,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-enkidu-of-the-epic",
+          "role": "hero",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-gilgamesh-of-the-epic",
+          "role": "hero",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-bull-of-heaven",
+          "role": "bull killed",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-ishtar-of-the-epic",
+          "role": "goddess",
+          "presence": "mentioned_only"
+        }
+      ]
+    },
+    {
+      "id": "event-08",
+      "label": "The death of Enkidu",
+      "summary": "After a dream of disaster Enkidu takes to his bed for ten days and dies; Gilgamesh cannot believe it.",
+      "order": 8,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-archive-gilgamish-s01"
+      ],
+      "spoilerLevel": 2,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-enkidu-of-the-epic",
+          "role": "friend who dies",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-gilgamesh-of-the-epic",
+          "role": "mourner",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-09",
+      "label": "Gilgamesh wanders",
+      "summary": "In bitter grief and afraid of death, Gilgamesh wanders over the country and sets out to find his ancestor Uta-Napishtim.",
+      "order": 9,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-archive-gilgamish-s01"
+      ],
+      "spoilerLevel": 2,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-gilgamesh-of-the-epic",
+          "role": "wanderer",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-uta-napishtim",
+          "role": "ancestor sought",
+          "presence": "mentioned_only"
+        }
+      ]
+    },
+    {
+      "id": "event-10",
+      "label": "Siduri",
+      "summary": "Through the dark mountain and a garden of jewelled trees he comes to the palace of the goddess Siduri by the sea, who shuts her door against the ragged traveller and then asks why he grieves.",
+      "order": 10,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-archive-gilgamish-s01"
+      ],
+      "spoilerLevel": 2,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-gilgamesh-of-the-epic",
+          "role": "traveller",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-siduri",
+          "role": "goddess",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-11",
+      "label": "Across the waters of death",
+      "summary": "Siduri sends him to Ur-Shanabi, the boatman of Uta-Napishtim; they sail for a month and fifteen days and cross the waters of death.",
+      "order": 11,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-archive-gilgamish-s01"
+      ],
+      "spoilerLevel": 3,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-gilgamesh-of-the-epic",
+          "role": "traveller",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-ur-shanabi",
+          "role": "boatman",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-12",
+      "label": "The story of the Deluge",
+      "summary": "Uta-Napishtim tells Gilgamesh the story of the Deluge and how the gods made him immortal.",
+      "order": 12,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-archive-gilgamish-s01"
+      ],
+      "spoilerLevel": 3,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-uta-napishtim",
+          "role": "teller",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-gilgamesh-of-the-epic",
+          "role": "listener",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-13",
+      "label": "The sleep",
+      "summary": "Gilgamesh is to stay awake, but sleep overpowers him at once; Uta-Napishtim touches him and he wakes.",
+      "order": 13,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-archive-gilgamish-s01"
+      ],
+      "spoilerLevel": 3,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-gilgamesh-of-the-epic",
+          "role": "sleeper",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-uta-napishtim",
+          "role": "tester",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-14",
+      "label": "The plant and the serpent",
+      "summary": "Uta-Napishtim tells him of a plant at the bottom of the sea; Gilgamesh brings it up, but on the way home a serpent smells it while he bathes and swallows it.",
+      "order": 14,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-archive-gilgamish-s01"
+      ],
+      "spoilerLevel": 3,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-gilgamesh-of-the-epic",
+          "role": "seeker",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-serpent-of-the-epic",
+          "role": "thief",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-ur-shanabi",
+          "role": "companion",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-15",
+      "label": "Back at the walls of Erech",
+      "summary": "Gilgamesh and Ur-Shanabi arrive at the fortified city of Erech, and he bids the boatman go up on its wall.",
+      "order": 15,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-archive-gilgamish-s01"
+      ],
+      "spoilerLevel": 3,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-gilgamesh-of-the-epic",
+          "role": "king who returns",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-ur-shanabi",
+          "role": "companion",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "place-erech-of-the-epic",
+          "role": "city",
+          "presence": "setting"
+        }
+      ]
+    },
+    {
+      "id": "event-16",
+      "label": "The spirit of Enkidu",
+      "summary": "Seeking the secret of immortality among the dead, Gilgamesh asks the gods to raise Enkidu; Ea has Nergal open a hole in the ground, and the spirit rises like a breath of wind.",
+      "order": 16,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-archive-gilgamish-s01"
+      ],
+      "spoilerLevel": 3,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-gilgamesh-of-the-epic",
+          "role": "seeker",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-enkidu-of-the-epic",
+          "role": "spirit raised",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    }
+  ],
+  "media": []
+}

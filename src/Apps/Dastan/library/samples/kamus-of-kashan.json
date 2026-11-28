@@ -276,6 +276,36 @@
       "passageLocator": "Object metadata and Public Domain marker. Do not use the catalog narrative as the base text.",
       "spoilerLevel": 6,
       "reuseNote": "Reference and original paraphrase only; no complete page, modern translation, or AI-generated summary copied."
+    },
+    {
+      "id": "src-met-452637",
+      "title": "Met object 452637",
+      "url": "https://www.metmuseum.org/art/collection/search/452637",
+      "kind": "museum_object_record",
+      "accessedAt": "2026-11-28",
+      "passageLocator": "Object metadata and Public Domain marker. Do not use the catalog narrative as the base text.",
+      "spoilerLevel": 6,
+      "reuseNote": "Reference and original paraphrase only; no complete page, modern translation, or AI-generated summary copied."
+    },
+    {
+      "id": "src-met-452149",
+      "title": "Met object 452149",
+      "url": "https://www.metmuseum.org/art/collection/search/452149",
+      "kind": "museum_object_record",
+      "accessedAt": "2026-11-28",
+      "passageLocator": "Object metadata and Public Domain marker. Do not use the catalog narrative as the base text.",
+      "spoilerLevel": 6,
+      "reuseNote": "Reference and original paraphrase only; no complete page, modern translation, or AI-generated summary copied."
+    },
+    {
+      "id": "src-met-452636",
+      "title": "Met object 452636",
+      "url": "https://www.metmuseum.org/art/collection/search/452636",
+      "kind": "museum_object_record",
+      "accessedAt": "2026-11-28",
+      "passageLocator": "Object metadata and Public Domain marker. Do not use the catalog narrative as the base text.",
+      "spoilerLevel": 6,
+      "reuseNote": "Reference and original paraphrase only; no complete page, modern translation, or AI-generated summary copied."
     }
   ],
   "entities": [
@@ -1685,6 +1715,180 @@
       "creditLine": "The Grinnell Collection, Bequest of William Milne Grinnell, 1920",
       "caption": "A manuscript painting of bazur the sorcerer raises darkness and a storm, ca. 1430–40.",
       "altText": "Manuscript painting catalogued as \"Bazur, the Magician, Raises up Darkness and a Storm\"; detailed visual description pending image review.",
+      "altTextStatus": "draft_pending_visual_review",
+      "deliveryStatus": "external_reference_only_not_bundled",
+      "digitalCaptureDate": null,
+      "uploadDate": null,
+      "publicationDate": null,
+      "sharedAt": null,
+      "demoRenderEligibility": {
+        "allowed": false,
+        "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      }
+    },
+    {
+      "id": "media-met-452637",
+      "type": "image",
+      "label": "The combat of Rostam and Ashkbus",
+      "url": "https://images.metmuseum.org/CRDImages/is/original/DP108561.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/452637",
+      "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
+      "rights": {
+        "status": "verified_open_access_metadata",
+        "license": "CC0-1.0",
+        "statement": "The Met collection API marks the object Public Domain; the Met Open Access policy applies CC0 to eligible images and basic data. This does not license all prose on the website.",
+        "sourceUrl": "https://www.metmuseum.org/hubs/open-access",
+        "checkedAt": "2026-11-28"
+      },
+      "depictedEntityIds": [
+        "character-rostam",
+        "character-ashkbus"
+      ],
+      "depictedEventIds": [],
+      "depictedContext": {
+        "kind": "later_artwork_of_literary_narrative",
+        "worldId": "world-shahnameh",
+        "scope": "A later manuscript painting of a scene of this story, catalogued by the museum as “The Combat of Rustam and Ashkabus”.",
+        "calendarDate": null
+      },
+      "creationDate": {
+        "label": "ca. 1330–40",
+        "year": 1305,
+        "calendar": null,
+        "precision": "year",
+        "approximate": true,
+        "refersTo": "artwork_creation",
+        "uncertaintyBounds": null,
+        "era": "CE",
+        "calendarStatus": "not_specified_in_catalogue_metadata"
+      },
+      "spoilerLevel": 6,
+      "status": "external_reference_metadata_verified",
+      "sourceIds": [
+        "src-met-452637",
+        "src-met-open-access"
+      ],
+      "catalogTitle": "\"The Combat of Rustam and Ashkabus\", Folio from a Shahnama (Book of Kings)",
+      "accessionNumber": "1974.290.12",
+      "creditLine": "Bequest of Monroe C. Gutman, 1974",
+      "caption": "A manuscript painting of the combat of Rostam and Ashkbus, ca. 1330–40.",
+      "altText": "Manuscript painting catalogued as \"The Combat of Rustam and Ashkabus\"; detailed visual description pending image review.",
+      "altTextStatus": "draft_pending_visual_review",
+      "deliveryStatus": "external_reference_only_not_bundled",
+      "digitalCaptureDate": null,
+      "uploadDate": null,
+      "publicationDate": null,
+      "sharedAt": null,
+      "demoRenderEligibility": {
+        "allowed": false,
+        "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      }
+    },
+    {
+      "id": "media-met-452149",
+      "type": "image",
+      "label": "The combat of Rostam and Ashkbus",
+      "url": "https://images.metmuseum.org/CRDImages/is/original/DP107155.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/452149",
+      "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
+      "rights": {
+        "status": "verified_open_access_metadata",
+        "license": "CC0-1.0",
+        "statement": "The Met collection API marks the object Public Domain; the Met Open Access policy applies CC0 to eligible images and basic data. This does not license all prose on the website.",
+        "sourceUrl": "https://www.metmuseum.org/hubs/open-access",
+        "checkedAt": "2026-11-28"
+      },
+      "depictedEntityIds": [
+        "character-rostam",
+        "character-ashkbus"
+      ],
+      "depictedEventIds": [],
+      "depictedContext": {
+        "kind": "later_artwork_of_literary_narrative",
+        "worldId": "world-shahnameh",
+        "scope": "A later manuscript painting of a scene of this story, catalogued by the museum as “The Combat of Rustam and Ashkabus”.",
+        "calendarDate": null
+      },
+      "creationDate": {
+        "label": "ca. 1525–30",
+        "year": 1500,
+        "calendar": null,
+        "precision": "year",
+        "approximate": true,
+        "refersTo": "artwork_creation",
+        "uncertaintyBounds": null,
+        "era": "CE",
+        "calendarStatus": "not_specified_in_catalogue_metadata"
+      },
+      "spoilerLevel": 6,
+      "status": "external_reference_metadata_verified",
+      "sourceIds": [
+        "src-met-452149",
+        "src-met-open-access"
+      ],
+      "catalogTitle": "\"The Combat of Rustam and Ashkabus\", Folio 268v from the Shahnama (Book of Kings) of Shah Tahmasp",
+      "accessionNumber": "1970.301.40",
+      "creditLine": "Gift of Arthur A. Houghton Jr., 1970",
+      "caption": "A manuscript painting of the combat of Rostam and Ashkbus, ca. 1525–30.",
+      "altText": "Manuscript painting catalogued as \"The Combat of Rustam and Ashkabus\"; detailed visual description pending image review.",
+      "altTextStatus": "draft_pending_visual_review",
+      "deliveryStatus": "external_reference_only_not_bundled",
+      "digitalCaptureDate": null,
+      "uploadDate": null,
+      "publicationDate": null,
+      "sharedAt": null,
+      "demoRenderEligibility": {
+        "allowed": false,
+        "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      }
+    },
+    {
+      "id": "media-met-452636",
+      "type": "image",
+      "label": "The combat of Tus and Human",
+      "url": "https://images.metmuseum.org/CRDImages/is/original/DP108560.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/452636",
+      "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
+      "rights": {
+        "status": "verified_open_access_metadata",
+        "license": "CC0-1.0",
+        "statement": "The Met collection API marks the object Public Domain; the Met Open Access policy applies CC0 to eligible images and basic data. This does not license all prose on the website.",
+        "sourceUrl": "https://www.metmuseum.org/hubs/open-access",
+        "checkedAt": "2026-11-28"
+      },
+      "depictedEntityIds": [
+        "character-tus",
+        "character-human"
+      ],
+      "depictedEventIds": [],
+      "depictedContext": {
+        "kind": "later_artwork_of_literary_narrative",
+        "worldId": "world-shahnameh",
+        "scope": "A later manuscript painting of a scene of this story, catalogued by the museum as “The Combat of Tus and Human”.",
+        "calendarDate": null
+      },
+      "creationDate": {
+        "label": "ca. 1330–40",
+        "year": 1305,
+        "calendar": null,
+        "precision": "year",
+        "approximate": true,
+        "refersTo": "artwork_creation",
+        "uncertaintyBounds": null,
+        "era": "CE",
+        "calendarStatus": "not_specified_in_catalogue_metadata"
+      },
+      "spoilerLevel": 6,
+      "status": "external_reference_metadata_verified",
+      "sourceIds": [
+        "src-met-452636",
+        "src-met-open-access"
+      ],
+      "catalogTitle": "\"The Combat of Tus and Human,\" Folio from a Shahnama (Book of Kings)",
+      "accessionNumber": "1974.290.11",
+      "creditLine": "Bequest of Monroe C. Gutman, 1974",
+      "caption": "A manuscript painting of the combat of Tus and Human, ca. 1330–40.",
+      "altText": "Manuscript painting catalogued as \"The Combat of Tus and Human,\" Folio from a Shahnama (Book of Kings); detailed visual description pending image review.",
       "altTextStatus": "draft_pending_visual_review",
       "deliveryStatus": "external_reference_only_not_bundled",
       "digitalCaptureDate": null,
