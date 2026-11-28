@@ -34,7 +34,7 @@ plan.
 
 ## Findings to look at
 
-1. **Relations without a quote (674)**: they are not wrong; their sources say them as a list, a table, a heading or
+1. **Relations without a quote (668)**: they are not wrong; their sources say them as a list, a table, a heading or
    across two sentences. The agents that quoted them were told never to stretch a sentence; their judgement calls –
    a pronoun for one end ("he" on a person's own page), a "b." of a list for "son of", a structured line such as
    "Successor of: Leo I" – are kept in the working notes and are worth an editor's second look.
@@ -48,7 +48,7 @@ plan.
    sentence that states them; the rest of those pages say them across sentences or not at all. The three open chapters
    at Taylor & Francis could not be fetched here. Looking up the own Britannica page of every remaining ruler,
    founder, office, battle and event within a period gave 134 more quoted relations, and the person pages
-   of Livius 40 more (eight of them from a "Succeeded by" line); sentences that only imply a relation (a son of the
+   of Livius 40 more (eight of them from a "Succeeded by" line), the Byzantine emperors' pages 6; sentences that only imply a relation (a son of the
    founder, a king of Egypt without the house) were left out.
 5. **The Met collection API** limited the reading after 70 objects; read again slowly, all 251 objects of its
    Shahnama search are read, and 92 more paintings stand on the stages of the stories. The Aga Khan Museum publishes
