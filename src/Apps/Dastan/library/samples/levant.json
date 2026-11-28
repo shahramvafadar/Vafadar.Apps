@@ -1044,7 +1044,8 @@
       "directionality": "directed",
       "label": "Took place in",
       "sourceIds": [
-        "src-livius-place-jerusalem"
+        "src-livius-place-jerusalem",
+        "src-britannica-aelia-capitolina"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
@@ -1243,6 +1244,14 @@
       "id": "src-pleiades-678106",
       "title": "Pleiades: Damascus",
       "url": "https://pleiades.stoa.org/places/678106",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-britannica-aelia-capitolina",
+      "title": "Aelia Capitolina – Britannica",
+      "url": "https://www.britannica.com/place/Aelia-Capitolina",
       "kind": "scholarly_reference",
       "accessedAt": "2026-11-28",
       "spoilerLevel": 0

@@ -4,6 +4,8 @@ Changes a visitor or the owner can notice, newest first. Technical decisions are
 
 ## Unreleased
 
+- 107 more relations of the histories rest on a quoted sentence of the own Britannica page of a ruler or an event –
+  among them 58 pharaohs with their dynasty and the Sasanian kings.
 - Every history now has a map of its places, and the Shahnameh a diagram of its fifty reigns in order, by house and
   with the lengths the poem gives; 20 more relations rest on a quoted sentence of Britannica or the Encyclopaedia
   Iranica.

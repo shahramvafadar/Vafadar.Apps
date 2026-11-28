@@ -623,6 +623,54 @@
       "kind": "scholarly_reference",
       "accessedAt": "2026-11-28",
       "spoilerLevel": 0
+    },
+    {
+      "id": "src-britannica-xianyang",
+      "title": "Xianyang – Britannica",
+      "url": "https://www.britannica.com/place/Xianyang",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-britannica-yuandi",
+      "title": "Yuandi – Britannica",
+      "url": "https://www.britannica.com/biography/Yuandi",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-britannica-wang-mang",
+      "title": "Wang Mang – Britannica",
+      "url": "https://www.britannica.com/biography/Wang-Mang",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-britannica-xuandi",
+      "title": "Xuandi – Britannica",
+      "url": "https://www.britannica.com/biography/Xuandi",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-britannica-pingdi",
+      "title": "Pingdi – Britannica",
+      "url": "https://www.britannica.com/biography/Pingdi",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-britannica-zhangdi",
+      "title": "Zhangdi – Britannica",
+      "url": "https://www.britannica.com/biography/Zhangdi",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
     }
   ],
   "entities": [
@@ -9819,7 +9867,8 @@
       "directionality": "directed",
       "label": "Held the office of",
       "sourceIds": [
-        "src-eno-western-zhou"
+        "src-eno-western-zhou",
+        "src-britannica-wuwang"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
@@ -9853,7 +9902,8 @@
       "directionality": "directed",
       "label": "Member of the house",
       "sourceIds": [
-        "src-eno-western-zhou"
+        "src-eno-western-zhou",
+        "src-britannica-wuwang"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
@@ -9955,7 +10005,8 @@
       "directionality": "directed",
       "label": "Founder of",
       "sourceIds": [
-        "src-eno-western-zhou"
+        "src-eno-western-zhou",
+        "src-britannica-wuwang"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
@@ -10479,7 +10530,8 @@
       "directionality": "directed",
       "label": "Capital of",
       "sourceIds": [
-        "src-major-cook-9"
+        "src-major-cook-9",
+        "src-britannica-xianyang"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
@@ -11029,7 +11081,8 @@
       "directionality": "directed",
       "label": "Emperor",
       "sourceIds": [
-        "src-major-cook-11"
+        "src-major-cook-11",
+        "src-britannica-xuandi"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
@@ -11066,7 +11119,8 @@
       "directionality": "directed",
       "label": "Member of the house",
       "sourceIds": [
-        "src-major-cook-11"
+        "src-major-cook-11",
+        "src-britannica-xuandi"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
@@ -11225,7 +11279,8 @@
       "directionality": "directed",
       "label": "Successor of",
       "sourceIds": [
-        "src-major-cook-11"
+        "src-major-cook-11",
+        "src-britannica-yuandi"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
@@ -11313,7 +11368,8 @@
       "directionality": "directed",
       "label": "Emperor",
       "sourceIds": [
-        "src-major-cook-11"
+        "src-major-cook-11",
+        "src-britannica-pingdi"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
@@ -11350,7 +11406,8 @@
       "directionality": "directed",
       "label": "Member of the house",
       "sourceIds": [
-        "src-major-cook-11"
+        "src-major-cook-11",
+        "src-britannica-pingdi"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
@@ -11543,7 +11600,8 @@
       "directionality": "directed",
       "label": "Father of",
       "sourceIds": [
-        "src-major-cook-11"
+        "src-major-cook-11",
+        "src-britannica-yuandi"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
@@ -11731,7 +11789,8 @@
       "directionality": "directed",
       "label": "Founder of",
       "sourceIds": [
-        "src-major-cook-11"
+        "src-major-cook-11",
+        "src-britannica-wang-mang"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
@@ -11945,7 +12004,8 @@
       "directionality": "directed",
       "label": "Member of the house",
       "sourceIds": [
-        "src-decrespigny-later-han"
+        "src-decrespigny-later-han",
+        "src-britannica-zhangdi"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
@@ -12172,7 +12232,8 @@
       "directionality": "directed",
       "label": "Protector-General of the Western Regions",
       "sourceIds": [
-        "src-decrespigny-later-han"
+        "src-decrespigny-later-han",
+        "src-britannica-ban-chao"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
