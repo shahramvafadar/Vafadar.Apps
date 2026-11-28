@@ -4,6 +4,8 @@ Changes a visitor or the owner can notice, newest first. Technical decisions are
 
 ## Unreleased
 
+- Three more stories of the Shahnameh: Kay Kavus and the king of Hamavaran, Kamus of Kashan and the Khaqan of Chin,
+  each scene with a verse of its section.
 - The Sasanians and Baghdad of the Shahnameh are records of the poem, apart from the house and the city of history;
   Ferdowsi is born in 939 or 940; a few names that came before their stage in three stories are no longer given
   early.
