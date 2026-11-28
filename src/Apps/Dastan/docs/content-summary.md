@@ -16,15 +16,15 @@ a draft too.
 
 | | |
 |---|---|
-| Collections | 45: 11 histories, the Shahnameh as a work and 25 of its stories, Nezami's Khamsa as a work and two of its stories, Kalila and Dimna of Nasrollah Monshi, Attar's Conference of the Birds, Gilgamesh and Huwawa, the Iliad, and 1 of places people were at |
+| Collections | 49: 11 histories, the Shahnameh as a work and 25 of its stories, Nezami's Khamsa as a work and two of its stories, Kalila and Dimna of Nasrollah Monshi, Attar's Conference of the Birds, two poems of Gilgamesh, the Iliad and the Odyssey, the Thousand and One Nights, the Ramayana, and 1 of places people were at |
 | Comparisons | 7: `iran-china-rome`, `near-east`, `mediterranean`, `asia`, `iran-and-rome`, `silk-road`, `thinkers` |
-| Records (entities) | 2,412 |
-| Relations | 3,178 |
-| Statements about a record with a time or a quantity (facts and dated statements) | 4,222 |
-| Steps of the stories | 552 |
-| Sources named | 1,908 |
-| Quotes compared with their sources by the content tool | 3,597 – kept by the writer outside the repository (`.local/`), all standing |
-| Pictures | 37 media items: 27 references to paintings of Shahnameh manuscripts at the Metropolitan Museum, 5 family diagrams of the project and the five items of the pilot |
+| Records (entities) | 2,475 |
+| Relations | 3,193 |
+| Statements about a record with a time or a quantity (facts and dated statements) | 4,275 |
+| Steps of the stories | 617 |
+| Sources named | 2,057 |
+| Quotes compared with their sources by the content tool | 3,707 – kept by the writer outside the repository (`.local/`), all standing |
+| Pictures | 137 media items: 121 references to paintings of Shahnameh manuscripts at the Metropolitan Museum, 7 folios at the Aga Khan Museum (rights not established), 5 family diagrams and a map of the places of Iran drawn by the project, and the pilot's own 3 |
 | Languages | English and Persian for every record, relation, step, picture and comparison item |
 | Kinds | every record names its kinds (ADR 0029) |
 
@@ -36,9 +36,9 @@ Every dated statement rests on a quoted sentence of a page that gives the year.
 
 | Collection | Reaches | Records | Relations | Relations with a quote |
 |---|---|---|---|---|
-| Iran (`ancient-iran`) | the first settlement at Susa, about 5000 BCE – the Ghaznavids, 1030 CE | 359 | 728 | 481 |
-| Rome (`ancient-rome`) | the Villanovan culture – the death of Basil II, 1025 CE | 349 | 643 | 463 |
-| China (`ancient-china`) | the first pottery – the Northern Song to 1025 CE | 259 | 372 | 186 |
+| Iran (`ancient-iran`) | the first settlement at Susa, about 5000 BCE – the Ghaznavids, 1030 CE | 359 | 728 | 497 |
+| Rome (`ancient-rome`) | the Villanovan culture – the death of Basil II, 1025 CE | 349 | 643 | 468 |
+| China (`ancient-china`) | the first pottery – the Northern Song to 1025 CE | 259 | 372 | 205 |
 | Egypt (`ancient-egypt`) | the first dynasty, about 2900 BCE – the Arab conquest, 641 CE | 261 | 415 | 217 |
 | Mesopotamia (`ancient-mesopotamia`) | about 2200 BCE – the Seleucid epilogue | 69 | 96 | 64 |
 | Anatolia (`ancient-anatolia`) | the Hittite Old Kingdom – the fall of Sardis | 42 | 60 | 51 |
@@ -74,8 +74,9 @@ content tool:
   chess, Kalila and Dimna, Khosrow and Shirin.
 
 The poem's own records keep identifiers of their own (the Sasanians of the poem, its Baghdad and Babylon); a test
-refuses one identifier used for two things. 27 paintings of manuscripts at the Metropolitan Museum stand on the
-stages of eleven stories as references, and three family diagrams of the poem's houses are drawn by the project.
+refuses one identifier used for two things. 121 paintings of manuscripts at the Metropolitan Museum and 7 folios of
+the Shahnameh of Shah Tahmasp at the Aga Khan Museum stand on the stages of 22 stories as references, and three
+family diagrams of the poem's houses are drawn by the project.
 
 ## Other works and myths
 
@@ -84,9 +85,14 @@ stages of eleven stories as references, and three family diagrams of the poem's 
 * **Kalila and Dimna of Nasrollah Monshi** – the lion and the ox and the inquiry into Dimna (12 scenes of prose).
 * **Attar** – the Conference of the Birds: the assembly, the excuses, the hoopoe, the seven valleys and the thirty
   birds (17 scenes).
-* **Gilgamesh and Huwawa** – the Sumerian poem in the translation of the ETCSL (12 scenes); Gilgamesh lived in Uruk.
-* **The Iliad** – the twenty-four books in Samuel Butler's public-domain translation (24 scenes); the Troy of the poem
-  is possibly the Troy (Hisarlik) of history.
+* **Gilgamesh** – the Sumerian poem Gilgamesh and Huwawa in the translation of the ETCSL (12 scenes), and the
+  Babylonian epic of the twelve tablets in Budge's description for the British Museum, 1920 (16 scenes); Erech is
+  taken for Uruk.
+* **Homer** – the Iliad and the Odyssey, 24 scenes each, in Samuel Butler's translation as Perseus publishes it; the
+  Troy of the poem is possibly the Troy (Hisarlik) of history.
+* **The Thousand and One Nights** – the frame story of Shahryar and Shahrazad in Burton's translation (9 scenes), with
+  its Persian forerunner, Hazar afsan, after Iranica.
+* **The Ramayana** – the six books in Griffith's verse translation (16 scenes).
 
 ## Places and comparisons
 
@@ -98,17 +104,17 @@ stages of eleven stories as references, and three family diagrams of the poem's 
 
 ## What was checked
 
-The content tool's `check` reads every file as the site does (53 files, all in order); `quotes` finds every stored
-quote in its source (3,597); a script compares every Persian label and summary with the English, and five short
+The content tool's `check` reads every file as the site does (57 files, all in order); `quotes` finds every stored
+quote in its source (3,707); a script compares every Persian label and summary with the English, and five short
 names of a story keep following their English; the Data and Web tests pass. The goal's review is
 [the goal review](reviews/2026-11-28-goal-review.md).
 
 ## What is not there
 
-* **902 relations of the histories without a quote**: their sources give them only as a list, a table or a heading,
-  or in two sentences – most memberOf, successorOf and during relations – and about 100 cite pages of which no
-  local copy was kept.
-* **The standard Babylonian epic of Gilgamesh**: no open translation could be read (Gutenberg was unavailable).
+* **862 relations of the histories without a quote**: their sources give them only as a list, a table or a heading,
+  or in two sentences – most memberOf, successorOf and during relations – and some cite pages that refuse a plain
+  reading (Britannica, Iranica, Taylor & Francis).
+* **The Cambridge Shahnama Project**: its site no longer exists, so its pages cannot be referenced.
 * **Gaps no free source read closes**: listed in the progress table of [the plan of the next goal](plan-next-goal.md).
 * **The owner's**: the review and release of every collection (D1), the rights of pictures (D2), the Persian read by
   the owner, the family tree (B9), and a look at the new content in a browser.

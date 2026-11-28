@@ -1,0 +1,351 @@
+{
+  "formatVersion": "dastan-translation-0.1",
+  "datasetId": "odyssey",
+  "language": "fa",
+  "review": "draft",
+  "note": "Persian text of the collection of The return of Odysseus, drafted from its English summaries; nobody has reviewed it yet. It translates the editors’ summaries, not the poem.",
+  "readingStages": {
+    "0": "تلماخوس و کالیپسو",
+    "1": "سرگردانی‌ها",
+    "2": "ایتاکا",
+    "3": "بازگشت"
+  },
+  "entities": {
+    "work-odyssey": {
+      "label": "ادیسه",
+      "summary": "حماسهٔ هومر دربارهٔ بازگشت اودوسئوس از تروا به ایتاکا، ده سال پس از جنگ."
+    },
+    "person-homer": {
+      "label": "هومر",
+      "summary": "شاعری که ایلیاد و ادیسه را به او نسبت می‌دهند؛ از زندگی‌اش چیزی به یقین دانسته نیست.",
+      "facts": {
+        "knownFor": "سرایندهٔ ایلیاد."
+      }
+    },
+    "story-odyssey": {
+      "label": "بازگشت اودوسئوس",
+      "summary": "اودوسئوس که پری کالیپسو او را نگاه داشته، آزاد می‌شود و به فائاکیان می‌رسد و سرگردانی‌هایش را برایشان می‌گوید – کوکلوپس، کیرکه، مردگان، سیرن‌ها و گاوان خورشید. چون به ایتاکا برده می‌شود، چون گدایی به خانه‌اش می‌آید، دایهٔ پیرش او را می‌شناسد، کمانش را زه می‌کند، خواستگاران پنلوپه را می‌کشد و پنلوپه و پدرش او را بازمی‌شناسند."
+    },
+    "character-odysseus-of-the-odyssey": {
+      "label": "اودوسئوس",
+      "summary": "شاه ایتاکا که ده سال در راه بازگشت از تروا است.",
+      "facts": {
+        "role": "شاه ایتاکا"
+      }
+    },
+    "character-telemachus": {
+      "label": "تلماخوس",
+      "summary": "پسر اودوسئوس که انجمن را فرا می‌خواند و به جست‌وجوی خبر پدرش می‌رود.",
+      "facts": {
+        "role": "پسر اودوسئوس"
+      }
+    },
+    "character-penelope": {
+      "label": "پنلوپه",
+      "summary": "همسر اودوسئوس که خواستگاران او را در میان گرفته‌اند و آزمون کمان را پیش می‌نهد.",
+      "facts": {
+        "role": "همسر اودوسئوس"
+      }
+    },
+    "character-calypso": {
+      "label": "کالیپسو",
+      "summary": "پری‌ای که اودوسئوس را در جزیره‌اش نگاه می‌دارد.",
+      "facts": {
+        "role": "پری"
+      }
+    },
+    "character-nestor": {
+      "label": "نستور",
+      "summary": "شاه پیر پولوس که تلماخوس به دیدارش می‌رود.",
+      "facts": {
+        "role": "شاه پولوس"
+      }
+    },
+    "character-menelaos-of-the-odyssey": {
+      "label": "منلائوس",
+      "summary": "شاه لاکدایمون که با هلن بازگشته است و تلماخوس به دیدارش می‌رود.",
+      "facts": {
+        "role": "شاه لاکدایمون"
+      }
+    },
+    "character-nausicaa": {
+      "label": "نائوسیکا",
+      "summary": "دختر شاه آلکینوئوس که اودوسئوس را بر کرانه می‌یابد.",
+      "facts": {
+        "role": "شاهزاده‌بانوی فائاکیان"
+      }
+    },
+    "character-alcinous": {
+      "label": "آلکینوئوس",
+      "summary": "شاه فائاکیان که داستان اودوسئوس را می‌شنود و او را به خانه می‌فرستد.",
+      "facts": {
+        "role": "شاه فائاکیان"
+      }
+    },
+    "character-demodocus": {
+      "label": "دمودوکوس",
+      "summary": "خنیاگر نابینای فائاکیان که آوازهایش از تروا اودوسئوس را می‌گریاند.",
+      "facts": {
+        "role": "خنیاگر"
+      }
+    },
+    "character-polyphemus": {
+      "label": "کوکلوپس",
+      "summary": "غول یک‌چشم که یاران اودوسئوس را می‌خورد و اودوسئوس کورش می‌کند.",
+      "facts": {
+        "role": "کوکلوپس"
+      }
+    },
+    "character-circe": {
+      "label": "کیرکه",
+      "summary": "ایزدبانوی آیایا که یاران اودوسئوس را خوک می‌کند.",
+      "facts": {
+        "role": "جادوگر"
+      }
+    },
+    "character-teiresias": {
+      "label": "تیرسیاس",
+      "summary": "پیشگوی میان مردگان که اودوسئوس از او می‌پرسد.",
+      "facts": {
+        "role": "پیشگو"
+      }
+    },
+    "character-eumaeus": {
+      "label": "ائومائوس",
+      "summary": "خوک‌بان وفادار اودوسئوس که شاه ناشناس را می‌پذیرد.",
+      "facts": {
+        "role": "خوک‌بان"
+      }
+    },
+    "character-eurycleia": {
+      "label": "ائوروکلئا",
+      "summary": "دایهٔ پیر اودوسئوس که او را از جای زخمش می‌شناسد.",
+      "facts": {
+        "role": "دایه"
+      }
+    },
+    "character-laertes": {
+      "label": "لائرتس",
+      "summary": "پدر پیر اودوسئوس در کشتزارش.",
+      "facts": {
+        "role": "پدر اودوسئوس"
+      }
+    },
+    "character-argos": {
+      "label": "آرگوس",
+      "summary": "سگی که اودوسئوس پیش از رفتن به تروا پرورده بود.",
+      "facts": {
+        "role": "سگ اودوسئوس"
+      }
+    },
+    "place-ithaca": {
+      "label": "ایتاکا",
+      "summary": "جزیرهٔ پادشاهی اودوسئوس."
+    }
+  },
+  "relations": {
+    "relation-01": {
+      "label": "زن و شوی"
+    },
+    "relation-02": {
+      "label": "پدرِ"
+    },
+    "relation-03": {
+      "label": "پدرِ"
+    },
+    "relation-04": {
+      "label": "پدرِ"
+    }
+  },
+  "events": {
+    "event-01": {
+      "label": "اودوسئوس در بند کالیپسو",
+      "summary": "همهٔ دیگران از تروا بازگشته‌اند؛ اودوسئوس، دلتنگ همسر و میهن، در بند ایزدبانو کالیپسو است.",
+      "roles": {
+        "character-odysseus-of-the-odyssey": "پهلوان دربند",
+        "character-calypso": "پری"
+      }
+    },
+    "event-02": {
+      "label": "انجمن ایتاکا",
+      "summary": "تلماخوس مردم ایتاکا را در برابر خواستگارانی که خانهٔ پدرش را می‌خورند به انجمن فرا می‌خواند.",
+      "roles": {
+        "character-telemachus": "پسر",
+        "place-ithaca": "جزیره"
+      }
+    },
+    "event-03": {
+      "label": "تلماخوس و نستور",
+      "summary": "تلماخوس به پولوس می‌رود تا از نستور پیر خبر پدرش را بپرسد.",
+      "roles": {
+        "character-telemachus": "جوینده",
+        "character-nestor": "شاه پیر"
+      }
+    },
+    "event-04": {
+      "label": "در کاخ منلائوس",
+      "summary": "تلماخوس به لاکدایمون، به کاخ منلائوس و هلن، می‌راند.",
+      "roles": {
+        "character-telemachus": "میهمان",
+        "character-menelaos-of-the-odyssey": "میزبان"
+      }
+    },
+    "event-05": {
+      "label": "کلک",
+      "summary": "به فرمان خدایان، کالیپسو اودوسئوس را رها می‌کند؛ او کلکی می‌سازد و بر دریا راه می‌افتد.",
+      "roles": {
+        "character-odysseus-of-the-odyssey": "دریانورد",
+        "character-calypso": "پری"
+      }
+    },
+    "event-06": {
+      "label": "نائوسیکا",
+      "summary": "اودوسئوس که کشتی‌اش در شخریا شکسته است، به دست نائوسیکا، دختر شاه آلکینوئوس، یافته می‌شود.",
+      "roles": {
+        "character-nausicaa": "شاهزاده‌بانو",
+        "character-odysseus-of-the-odyssey": "کشتی‌شکسته"
+      }
+    },
+    "event-07": {
+      "label": "کاخ آلکینوئوس",
+      "summary": "اودوسئوس به کاخ آلکینوئوس، شاه فائاکیان، می‌رسد.",
+      "roles": {
+        "character-odysseus-of-the-odyssey": "میهمان",
+        "character-alcinous": "شاه"
+      }
+    },
+    "event-08": {
+      "label": "آواز دمودوکوس",
+      "summary": "چون خنیاگر نابینا دمودوکوس از تروا می‌خواند، اودوسئوس ردایش را بر سر می‌کشد و می‌گرید.",
+      "roles": {
+        "character-demodocus": "خنیاگر",
+        "character-odysseus-of-the-odyssey": "شنوندهٔ گریان"
+      }
+    },
+    "event-09": {
+      "label": "کوکلوپس",
+      "summary": "اودوسئوس می‌گوید که کوکلوپس یارانش را در غار خود بست و خورد؛ او خود را «هیچ‌کس» می‌نامد، غول را با تیرکی سوزان کور می‌کند و می‌گریزد.",
+      "roles": {
+        "character-odysseus-of-the-odyssey": "گوینده",
+        "character-polyphemus": "غول کورشده"
+      }
+    },
+    "event-10": {
+      "label": "کیرکه",
+      "summary": "در آیایا، ایزدبانو کیرکه یاران او را خوک می‌کند؛ اودوسئوس به یاری خدایان آنان را بازمی‌گرداند.",
+      "roles": {
+        "character-circe": "جادوگر",
+        "character-odysseus-of-the-odyssey": "پهلوان"
+      }
+    },
+    "event-11": {
+      "label": "میان مردگان",
+      "summary": "اودوسئوس مردگان را فرا می‌خواند تا از پیشگو تیرسیاس بپرسد، و روان مادرش را می‌بیند.",
+      "roles": {
+        "character-odysseus-of-the-odyssey": "دیدارکنندهٔ مردگان",
+        "character-teiresias": "پیشگو"
+      }
+    },
+    "event-12": {
+      "label": "سیرن‌ها و گاوان خورشید",
+      "summary": "از سیرن‌ها و اسکولا می‌گذرد؛ یارانش گاوان خورشید را می‌کشند و همه جز او نابود می‌شوند.",
+      "roles": {
+        "character-odysseus-of-the-odyssey": "بازمانده"
+      }
+    },
+    "event-13": {
+      "label": "بازگشت به ایتاکا",
+      "summary": "فائاکیان اودوسئوس را خفته به خانه می‌برند و در ایتاکا فرو می‌نهند.",
+      "roles": {
+        "character-odysseus-of-the-odyssey": "خفته",
+        "place-ithaca": "جزیره"
+      }
+    },
+    "event-14": {
+      "label": "خوک‌بان",
+      "summary": "اودوسئوس به کلبهٔ خوک‌بان وفادارش می‌رود که بیگانه را می‌پذیرد.",
+      "roles": {
+        "character-odysseus-of-the-odyssey": "گدا",
+        "character-eumaeus": "خوک‌بان"
+      }
+    },
+    "event-15": {
+      "label": "بازگشت تلماخوس",
+      "summary": "تلماخوس همراهش را برمی‌انگیزد تا از لاکدایمون به خانه بازگردند.",
+      "roles": {
+        "character-telemachus": "پسر"
+      }
+    },
+    "event-16": {
+      "label": "پدر و پسر",
+      "summary": "اودوسئوس در کلبهٔ خوک‌بان خود را به تلماخوس می‌شناساند و او را می‌بوسد.",
+      "roles": {
+        "character-odysseus-of-the-odyssey": "پدر",
+        "character-telemachus": "پسر"
+      }
+    },
+    "event-17": {
+      "label": "سگ آرگوس",
+      "summary": "بر در خانه‌اش آرگوس خفته است، سگی که پیش از رفتن به تروا پرورده بود.",
+      "roles": {
+        "character-argos": "سگ پیر",
+        "character-odysseus-of-the-odyssey": "خداوند"
+      }
+    },
+    "event-18": {
+      "label": "گدای ایروس",
+      "summary": "گدای ایروس با اودوسئوس ناشناس درمی‌افتد و او ایروس را بر زمین می‌زند.",
+      "roles": {
+        "character-odysseus-of-the-odyssey": "گدا"
+      }
+    },
+    "event-19": {
+      "label": "جای زخم",
+      "summary": "دایهٔ پیر هنگام شستن پاهایش او را از جای زخم پایش می‌شناسد.",
+      "roles": {
+        "character-eurycleia": "دایه",
+        "character-odysseus-of-the-odyssey": "خداوند شناخته"
+      }
+    },
+    "event-20": {
+      "label": "واپسین شب",
+      "summary": "اودوسئوس در خانهٔ خود بر پوست گاوی می‌خوابد، میان پوست گوسفندانی که خواستگاران خورده‌اند.",
+      "roles": {
+        "character-odysseus-of-the-odyssey": "خفته"
+      }
+    },
+    "event-21": {
+      "label": "آزمون کمان",
+      "summary": "پنلوپه آزمون کمان و تبرها را پیش خواستگاران می‌نهد؛ هیچ‌یک نمی‌تواند آن را زه کند.",
+      "roles": {
+        "character-penelope": "ملکه",
+        "character-odysseus-of-the-odyssey": "گدا"
+      }
+    },
+    "event-22": {
+      "label": "کشتن خواستگاران",
+      "summary": "اودوسئوس ژنده‌هایش را می‌افکند، با کمانش بر آستانه می‌جهد و خواستگاران را می‌کشد.",
+      "roles": {
+        "character-odysseus-of-the-odyssey": "کین‌خواه",
+        "character-telemachus": "پسر"
+      }
+    },
+    "event-23": {
+      "label": "پنلوپه",
+      "summary": "دایه پنلوپه را با این خبر بیدار می‌کند؛ پنلوپه او را با راز تختی که خود ساخته بود می‌آزماید و می‌شناسد.",
+      "roles": {
+        "character-penelope": "همسر",
+        "character-odysseus-of-the-odyssey": "شوی",
+        "character-eurycleia": "دایه"
+      }
+    },
+    "event-24": {
+      "label": "لائرتس",
+      "summary": "اودوسئوس به کشتزار پدر پیرش لائرتس می‌رود.",
+      "roles": {
+        "character-odysseus-of-the-odyssey": "پسر",
+        "character-laertes": "پدر"
+      }
+    }
+  }
+}

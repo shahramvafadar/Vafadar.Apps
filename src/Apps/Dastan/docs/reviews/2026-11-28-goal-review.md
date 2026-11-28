@@ -9,8 +9,8 @@ plan.
 
 | Check | Result |
 |---|---|
-| `check` of the content tool on the whole library | 53 files (45 collections, 7 comparisons, the kinds), all "In order" |
-| `quotes` on every collection with a quotes file | 3,597 quotes, all standing in their source; every quote's record cites its source |
+| `check` of the content tool on the whole library | 57 files (49 collections, 7 comparisons, the kinds), all "In order" |
+| `quotes` on every collection with a quotes file | 3,707 quotes, all standing in their source; every quote's record cites its source |
 | One identifier, one thing | the Data test that refuses one identifier of two types across the library passes |
 | Persian beside English | every record of every collection has a Persian name and, where it has one, a summary, except the pilot, which writes them inline; the glossary is regenerated from all collections |
 | Names before their stage | `check` refuses a relation or a picture that would give a later stage away; none is left |
@@ -34,7 +34,7 @@ plan.
 
 ## Findings to look at
 
-1. **Relations without a quote (902)**: they are not wrong; their sources say them as a list, a table, a heading or
+1. **Relations without a quote (862)**: they are not wrong; their sources say them as a list, a table, a heading or
    across two sentences. The agents that quoted them were told never to stretch a sentence; their judgement calls –
    a pronoun for one end ("he" on a person's own page), a "b." of a list for "son of", a structured line such as
    "Successor of: Leo I" – are kept in the working notes and are worth an editor's second look.
@@ -43,12 +43,16 @@ plan.
 3. **A diagram is made today**: the family diagrams of the Achaemenid and Sasanian kings stand in the lane of images
    of the chart of Iran, which therefore reaches to 2026. Whether the chart of a history should leave out the
    pictures made today is a question for the owner (proposed for the backlog below).
-4. **Pages without a local copy**: about 100 relations cite pages of which no copy was kept (some Livius pages of
-   Iran and Rome, several of China); fetching them again would let them be quoted or refused.
-5. **The Met collection API** limited the reading after 70 objects; the other 180 Shahnameh objects of its search
-   remain to be read on another day.
-6. **Gilgamesh**: only the Sumerian poem could be written; the standard Babylonian epic waits for an open
-   translation that can be read.
+4. **Pages without a local copy** were fetched again (59 Livius, Indiana University and Washington pages) and gave 40
+   more quotes; Britannica, Iranica and three Taylor & Francis papers refuse a plain reading and stay unquoted.
+5. **The Met collection API** limited the reading after 70 objects; read again slowly, all 251 objects of its
+   Shahnama search are read, and 92 more paintings stand on the stages of the stories. The Aga Khan Museum publishes
+   its folios under CC BY-NC 4.0, which is not an established permission: its seven references wait for D2. The
+   Cambridge Shahnama Project no longer exists online.
+6. **Translations**: the Babylonian Gilgamesh follows Budge's description of 1920 (a summary with quoted lines,
+   not a full translation); Homer follows Butler as revised at Perseus by Power and Nagy, which Perseus publishes
+   openly; the Nights and the Ramayana follow Burton (1885) and Griffith (1870–74). The frame story of the Nights is
+   paraphrased without its explicit passages.
 
 ## For the backlog and the owner
 
