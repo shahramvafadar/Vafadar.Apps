@@ -29487,5 +29487,171 @@
     }
   ],
   "events": [],
-  "media": []
+  "media": [
+    {
+      "id": "media-dastan-family-achaemenids",
+      "type": "image",
+      "label": "Fathers and sons of the Achaemenid kings",
+      "url": "../media/dastan-family-achaemenids.svg",
+      "sourceUrl": null,
+      "creator": "Original Dastan project diagram using geometric shapes and text",
+      "rights": {
+        "status": "original_project_content",
+        "license": null,
+        "statement": "Original explanatory family diagram prepared for this project from the relations of the collection. No third-party artwork or photographic image is included; cited source publications retain their own terms.",
+        "checkedAt": "2026-11-28"
+      },
+      "depictedEntityIds": [
+        "person-cyrus-ii",
+        "person-cambyses-ii",
+        "person-darius-i",
+        "person-xerxes-i",
+        "person-artaxerxes-i",
+        "person-darius-ii",
+        "person-artaxerxes-ii",
+        "person-artaxerxes-iii",
+        "person-artaxerxes-iv"
+      ],
+      "depictedEventIds": [],
+      "depictedContext": {
+        "kind": "present_day_explanatory_diagram",
+        "worldId": "world-ancient-iran",
+        "scope": "Parentage among the Achaemenid kings as the collection states it; not a complete family tree.",
+        "calendarDate": null
+      },
+      "creationDate": {
+        "label": "2026-11-28",
+        "date": "2026-11-28",
+        "calendar": "Gregorian",
+        "precision": "day",
+        "approximate": false,
+        "refersTo": "diagram_creation",
+        "era": "CE"
+      },
+      "spoilerLevel": 0,
+      "status": "local_content_sample_created",
+      "sourceIds": [
+        "src-livius-person-cambyses-ii",
+        "src-livius-person-xerxes-i",
+        "src-livius-person-artaxerxes-i-makrocheir",
+        "src-livius-person-darius-ii-nothus",
+        "src-livius-person-artaxerxes-ii-mnemon",
+        "src-livius-person-artaxerxes-iii-ochus"
+      ],
+      "relatedRelationIds": [
+        "relation-cyrus-ii-parent-of-cambyses-ii",
+        "relation-darius-i-parent-of-xerxes-i",
+        "relation-xerxes-i-parent-of-artaxerxes-i",
+        "relation-artaxerxes-i-parent-of-darius-ii",
+        "relation-darius-ii-parent-of-artaxerxes-ii",
+        "relation-artaxerxes-ii-parent-of-artaxerxes-iii",
+        "relation-artaxerxes-iii-parent-of-artaxerxes-iv"
+      ],
+      "caption": "A present-day diagram of fathers and sons of the Achaemenid kings, drawn from the parentage relations of the collection.",
+      "altText": "Family diagram: Cyrus II the Great – father of – Cambyses II; Darius I the Great – father of – Xerxes I; Xerxes I – father of – Artaxerxes I; Artaxerxes I – father of – Darius II; Darius II – father of – Artaxerxes II; Artaxerxes II – father of – Artaxerxes III; Artaxerxes III – father of – Artaxerxes IV.",
+      "altTextStatus": "project_authored_for_exact_diagram",
+      "deliveryStatus": "bundled_local_image_not_product_delivery_or_access_control",
+      "digitalCaptureDate": null,
+      "uploadDate": null,
+      "publicationDate": null,
+      "sharedAt": null,
+      "demoRenderEligibility": {
+        "allowed": true,
+        "reason": "Original local explanatory diagram; still requires the reader boundary."
+      }
+    },
+    {
+      "id": "media-dastan-family-sasanians",
+      "type": "image",
+      "label": "Parents and children of the Sasanian kings",
+      "url": "../media/dastan-family-sasanians.svg",
+      "sourceUrl": null,
+      "creator": "Original Dastan project diagram using geometric shapes and text",
+      "rights": {
+        "status": "original_project_content",
+        "license": null,
+        "statement": "Original explanatory family diagram prepared for this project from the relations of the collection. No third-party artwork or photographic image is included; cited source publications retain their own terms.",
+        "checkedAt": "2026-11-28"
+      },
+      "depictedEntityIds": [
+        "person-sasan",
+        "person-papak",
+        "person-ardashir-i",
+        "person-shapur-i",
+        "person-bahram-ii",
+        "person-bahram-iii",
+        "person-narseh",
+        "person-hormizd-ii",
+        "person-shapur-ii",
+        "person-shapur-iii",
+        "person-bahram-iv",
+        "person-yazdgard-i",
+        "person-bahram-v",
+        "person-yazdgard-ii",
+        "person-hormizd-iii",
+        "person-peroz-i",
+        "person-hormizd-iv",
+        "person-khusrau-ii",
+        "person-kavad-ii",
+        "person-ardashir-iv",
+        "person-buran"
+      ],
+      "depictedEventIds": [],
+      "depictedContext": {
+        "kind": "present_day_explanatory_diagram",
+        "worldId": "world-ancient-iran",
+        "scope": "Parentage among the Sasanian kings as the collection states it; not a complete family tree.",
+        "calendarDate": null
+      },
+      "creationDate": {
+        "label": "2026-11-28",
+        "date": "2026-11-28",
+        "calendar": "Gregorian",
+        "precision": "day",
+        "approximate": false,
+        "refersTo": "diagram_creation",
+        "era": "CE"
+      },
+      "spoilerLevel": 0,
+      "status": "local_content_sample_created",
+      "sourceIds": [
+        "src-livius-dynasty-sasanians",
+        "src-livius-place-istakhr",
+        "src-livius-person-bahram-iii",
+        "src-livius-person-hormizd-ii",
+        "src-livius-person-shapur-iii",
+        "src-livius-person-bahram-iv"
+      ],
+      "relatedRelationIds": [
+        "relation-sasan-parent-of-papak",
+        "relation-papak-parent-of-ardashir-i",
+        "relation-ardashir-i-parent-of-shapur-i",
+        "relation-bahram-ii-parent-of-bahram-iii",
+        "relation-narseh-parent-of-hormizd-ii",
+        "relation-hormizd-ii-parent-of-shapur-ii",
+        "relation-shapur-ii-parent-of-shapur-iii",
+        "relation-shapur-iii-parent-of-bahram-iv",
+        "relation-yazdgard-i-parent-of-bahram-v",
+        "relation-bahram-v-parent-of-yazdgard-ii",
+        "relation-yazdgard-ii-parent-of-hormizd-iii",
+        "relation-yazdgard-ii-parent-of-peroz-i",
+        "relation-hormizd-iv-parent-of-khusrau-ii",
+        "relation-khusrau-ii-parent-of-kavad-ii",
+        "relation-kavad-ii-parent-of-ardashir-iv",
+        "relation-khusrau-ii-parent-of-buran"
+      ],
+      "caption": "A present-day diagram of parents and children of the Sasanian kings, drawn from the parentage relations of the collection.",
+      "altText": "Family diagram: Sasan – father of – Pâpak; Pâpak – father of – Ardašir I; Ardašir I – father of – Shapur I; Bahram II – father of – Bahram III; Narseh – father of – Hormizd II; Hormizd II – father of – Shapur II; Shapur II – father of – Shapur III; Shapur III – father of – Bahram IV; Yazdgard I – father of – Bahram V; Bahram V – father of – Yazdgard II; Yazdgard II – father of – Hormizd III; Yazdgard II – father of – Peroz I; Hormizd IV – father of – Khusrau II; Khusrau II – father of – Kavad II; Kavad II – father of – Ardašir IV; Khusrau II – father of – Buran.",
+      "altTextStatus": "project_authored_for_exact_diagram",
+      "deliveryStatus": "bundled_local_image_not_product_delivery_or_access_control",
+      "digitalCaptureDate": null,
+      "uploadDate": null,
+      "publicationDate": null,
+      "sharedAt": null,
+      "demoRenderEligibility": {
+        "allowed": true,
+        "reason": "Original local explanatory diagram; still requires the reader boundary."
+      }
+    }
+  ]
 }

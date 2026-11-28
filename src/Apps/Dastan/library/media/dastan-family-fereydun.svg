@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1130" height="626" viewBox="0 0 1130 626" role="img" aria-label="Fereydun and his sons">
+<rect width="1130" height="626" fill="#ffffff"/>
+<text x="565" y="34" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="20" fill="#173344">Fereydun and his sons</text>
+<text x="565" y="58" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#5A6870">Original explanatory diagram · Each line is a parentage stated in the collection</text>
+<path d="M125,144 C125,179 235,179 235,214" fill="none" stroke="#53736D" stroke-width="2"/>
+<path d="M125,144 C125,179 455,179 455,214" fill="none" stroke="#53736D" stroke-width="2"/>
+<path d="M125,144 C125,179 675,179 675,214" fill="none" stroke="#53736D" stroke-width="2"/>
+<path d="M345,144 C345,179 235,179 235,214" fill="none" stroke="#53736D" stroke-width="2"/>
+<path d="M345,144 C345,179 455,179 455,214" fill="none" stroke="#53736D" stroke-width="2"/>
+<path d="M565,144 C565,179 675,179 675,214" fill="none" stroke="#53736D" stroke-width="2"/>
+<path d="M675,278 C675,313 730,313 730,348" fill="none" stroke="#53736D" stroke-width="2"/>
+<path d="M785,144 C785,179 730,313 730,348" fill="none" stroke="#53736D" stroke-width="2"/>
+<path d="M730,412 C730,447 867.5,447 867.5,482" fill="none" stroke="#53736D" stroke-width="2"/>
+<path d="M1005,144 C1005,179 867.5,447 867.5,482" fill="none" stroke="#53736D" stroke-width="2"/>
+<rect x="30" y="80" width="190" height="64" rx="8" fill="#F0F6F5" stroke="#37756B" stroke-width="1.5"/>
+<text x="125" y="118" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#173344">Fereydun</text>
+<rect x="140" y="214" width="190" height="64" rx="8" fill="#F0F6F5" stroke="#37756B" stroke-width="1.5"/>
+<text x="235" y="252" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#173344">Salm</text>
+<rect x="360" y="214" width="190" height="64" rx="8" fill="#F0F6F5" stroke="#37756B" stroke-width="1.5"/>
+<text x="455" y="252" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#173344">Tur</text>
+<rect x="580" y="214" width="190" height="64" rx="8" fill="#F0F6F5" stroke="#37756B" stroke-width="1.5"/>
+<text x="675" y="252" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#173344">Iraj</text>
+<rect x="250" y="80" width="190" height="64" rx="8" fill="#F0F6F5" stroke="#37756B" stroke-width="1.5"/>
+<text x="345" y="118" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#173344">Shahrnaz</text>
+<rect x="470" y="80" width="190" height="64" rx="8" fill="#F0F6F5" stroke="#37756B" stroke-width="1.5"/>
+<text x="565" y="118" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#173344">Arnavaz</text>
+<rect x="635" y="348" width="190" height="64" rx="8" fill="#F0F6F5" stroke="#37756B" stroke-width="1.5"/>
+<text x="730" y="386" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#173344">The daughter of Iraj</text>
+<rect x="690" y="80" width="190" height="64" rx="8" fill="#F0F6F5" stroke="#37756B" stroke-width="1.5"/>
+<text x="785" y="118" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#173344">Mah-Afarid</text>
+<rect x="772.5" y="482" width="190" height="64" rx="8" fill="#F0F6F5" stroke="#37756B" stroke-width="1.5"/>
+<text x="867.5" y="520" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#173344">Manuchehr</text>
+<rect x="910" y="80" width="190" height="64" rx="8" fill="#F0F6F5" stroke="#37756B" stroke-width="1.5"/>
+<text x="1005" y="118" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#173344">Pashang</text>
+</svg>

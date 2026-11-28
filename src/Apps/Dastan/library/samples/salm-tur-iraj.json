@@ -2949,5 +2949,78 @@
       ]
     }
   ],
-  "media": []
+  "media": [
+    {
+      "id": "media-dastan-family-fereydun",
+      "type": "image",
+      "label": "Fereydun and his sons",
+      "url": "../media/dastan-family-fereydun.svg",
+      "sourceUrl": null,
+      "creator": "Original Dastan project diagram using geometric shapes and text",
+      "rights": {
+        "status": "original_project_content",
+        "license": null,
+        "statement": "Original explanatory family diagram prepared for this project from the relations of the collection. No third-party artwork or photographic image is included; cited source publications retain their own terms.",
+        "checkedAt": "2026-11-28"
+      },
+      "depictedEntityIds": [
+        "character-fereydun",
+        "character-salm",
+        "character-tur",
+        "character-iraj",
+        "character-shahrnaz",
+        "character-arnavaz",
+        "character-daughter-of-iraj",
+        "character-mah-afarid",
+        "character-manuchehr",
+        "character-pashang-of-iran"
+      ],
+      "depictedEventIds": [],
+      "depictedContext": {
+        "kind": "present_day_explanatory_diagram",
+        "worldId": "world-shahnameh",
+        "scope": "Parentage in the story of Salm, Tur and Iraj, down to Manuchehr; no historical dates.",
+        "calendarDate": null
+      },
+      "creationDate": {
+        "label": "2026-11-28",
+        "date": "2026-11-28",
+        "calendar": "Gregorian",
+        "precision": "day",
+        "approximate": false,
+        "refersTo": "diagram_creation",
+        "era": "CE"
+      },
+      "spoilerLevel": 3,
+      "status": "local_content_sample_created",
+      "sourceIds": [
+        "src-ganjoor-fereydoon-s02",
+        "src-ganjoor-fereydoon-s12"
+      ],
+      "relatedRelationIds": [
+        "relation-03",
+        "relation-04",
+        "relation-05",
+        "relation-06",
+        "relation-07",
+        "relation-08",
+        "relation-23",
+        "relation-24",
+        "relation-26",
+        "relation-27"
+      ],
+      "caption": "A present-day diagram of fereydun and his sons, drawn from the parentage relations of the collection.",
+      "altText": "Family diagram: Fereydun – father of – Salm; Fereydun – father of – Tur; Fereydun – father of – Iraj; Shahrnaz – mother of – Salm; Shahrnaz – mother of – Tur; Arnavaz – mother of – Iraj; Iraj – father of – The daughter of Iraj; Mah-Afarid – mother of – The daughter of Iraj; The daughter of Iraj – mother of – Manuchehr; Pashang – father of – Manuchehr.",
+      "altTextStatus": "project_authored_for_exact_diagram",
+      "deliveryStatus": "bundled_local_image_not_product_delivery_or_access_control",
+      "digitalCaptureDate": null,
+      "uploadDate": null,
+      "publicationDate": null,
+      "sharedAt": null,
+      "demoRenderEligibility": {
+        "allowed": true,
+        "reason": "Original local explanatory diagram; still requires the reader boundary."
+      }
+    }
+  ]
 }

@@ -413,7 +413,9 @@ public sealed class LibrarySiteTests
 
             many++;
             Assert.Contains("id=\"kinds\"", page, StringComparison.Ordinal);
-            int LanesOf(string html) => System.Text.RegularExpressions.Regex.Matches(html, "<table class=\"chart-table\">").Count;
+            // The lanes of names; the lane of the collection's images and videos, by the years they were made, is apart.
+            int LanesOf(string html) => html.Split("<table class=\"chart-table\">").Skip(1)
+                .Count(table => !System.Net.WebUtility.HtmlDecode(table.Split("</caption>")[0]).Contains(language == "fa" ? "تصویرها و ویدئوها" : "Images and videos", StringComparison.Ordinal));
 
             // One kind is in the chart to begin with – far fewer lanes than names – and every name is one link away.
             Assert.Equal(1, LanesOf(page));

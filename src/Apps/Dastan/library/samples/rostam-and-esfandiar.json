@@ -2234,6 +2234,71 @@
         "allowed": false,
         "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
       }
+    },
+    {
+      "id": "media-dastan-family-goshtasp",
+      "type": "image",
+      "label": "The Kayanians from Goshtasp",
+      "url": "../media/dastan-family-goshtasp.svg",
+      "sourceUrl": null,
+      "creator": "Original Dastan project diagram using geometric shapes and text",
+      "rights": {
+        "status": "original_project_content",
+        "license": null,
+        "statement": "Original explanatory family diagram prepared for this project from the relations of the collection. No third-party artwork or photographic image is included; cited source publications retain their own terms.",
+        "checkedAt": "2026-11-28"
+      },
+      "depictedEntityIds": [
+        "character-goshtasp",
+        "character-esfandiar",
+        "character-katayun",
+        "character-bahman",
+        "character-nush-azar",
+        "character-mehrnush"
+      ],
+      "depictedEventIds": [],
+      "depictedContext": {
+        "kind": "present_day_explanatory_diagram",
+        "worldId": "world-shahnameh",
+        "scope": "Parentage in the story of Rostam and Esfandiar; no historical dates.",
+        "calendarDate": null
+      },
+      "creationDate": {
+        "label": "2026-11-28",
+        "date": "2026-11-28",
+        "calendar": "Gregorian",
+        "precision": "day",
+        "approximate": false,
+        "refersTo": "diagram_creation",
+        "era": "CE"
+      },
+      "spoilerLevel": 4,
+      "status": "local_content_sample_created",
+      "sourceIds": [
+        "src-ganjoor-esfandyar-s04",
+        "src-ganjoor-esfandyar-s02",
+        "src-ganjoor-esfandyar-s07",
+        "src-ganjoor-esfandyar-s23"
+      ],
+      "relatedRelationIds": [
+        "relation-04",
+        "relation-05",
+        "relation-06",
+        "relation-07",
+        "relation-08"
+      ],
+      "caption": "A present-day diagram of the Kayanians from Goshtasp, drawn from the parentage relations of the collection.",
+      "altText": "Family diagram: Goshtasp – father of – Esfandiar; Katayun – mother of – Esfandiar; Esfandiar – father of – Bahman; Esfandiar – father of – Nush-Azar; Esfandiar – father of – Mehrnush.",
+      "altTextStatus": "project_authored_for_exact_diagram",
+      "deliveryStatus": "bundled_local_image_not_product_delivery_or_access_control",
+      "digitalCaptureDate": null,
+      "uploadDate": null,
+      "publicationDate": null,
+      "sharedAt": null,
+      "demoRenderEligibility": {
+        "allowed": true,
+        "reason": "Original local explanatory diagram; still requires the reader boundary."
+      }
     }
   ]
 }
