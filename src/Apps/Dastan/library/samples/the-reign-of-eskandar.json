@@ -551,6 +551,46 @@
       "passageLocator": "Object metadata and Public Domain marker. Do not use the catalog narrative as the base text.",
       "spoilerLevel": 3,
       "reuseNote": "Reference and original paraphrase only; no complete page, modern translation, or AI-generated summary copied."
+    },
+    {
+      "id": "src-met-454876",
+      "title": "Met object 454876",
+      "url": "https://www.metmuseum.org/art/collection/search/454876",
+      "kind": "museum_object_record",
+      "accessedAt": "2026-11-28",
+      "passageLocator": "Object metadata and Public Domain marker. Do not use the catalog narrative as the base text.",
+      "spoilerLevel": 5,
+      "reuseNote": "Reference and original paraphrase only; no complete page, modern translation, or AI-generated summary copied."
+    },
+    {
+      "id": "src-met-452045",
+      "title": "Met object 452045",
+      "url": "https://www.metmuseum.org/art/collection/search/452045",
+      "kind": "museum_object_record",
+      "accessedAt": "2026-11-28",
+      "passageLocator": "Object metadata and Public Domain marker. Do not use the catalog narrative as the base text.",
+      "spoilerLevel": 5,
+      "reuseNote": "Reference and original paraphrase only; no complete page, modern translation, or AI-generated summary copied."
+    },
+    {
+      "id": "src-met-452657",
+      "title": "Met object 452657",
+      "url": "https://www.metmuseum.org/art/collection/search/452657",
+      "kind": "museum_object_record",
+      "accessedAt": "2026-11-28",
+      "passageLocator": "Object metadata and Public Domain marker. Do not use the catalog narrative as the base text.",
+      "spoilerLevel": 5,
+      "reuseNote": "Reference and original paraphrase only; no complete page, modern translation, or AI-generated summary copied."
+    },
+    {
+      "id": "src-met-452658",
+      "title": "Met object 452658",
+      "url": "https://www.metmuseum.org/art/collection/search/452658",
+      "kind": "museum_object_record",
+      "accessedAt": "2026-11-28",
+      "passageLocator": "Object metadata and Public Domain marker. Do not use the catalog narrative as the base text.",
+      "spoilerLevel": 5,
+      "reuseNote": "Reference and original paraphrase only; no complete page, modern translation, or AI-generated summary copied."
     }
   ],
   "entities": [
@@ -1426,6 +1466,234 @@
       "creditLine": "Cora Timken Burnett Collection of Persian Miniatures and Other Persian Art Objects, Bequest of Cora Timken Burnett, 1956",
       "caption": "A manuscript painting of elias and Khezr at the fountain of life, late 15th century.",
       "altText": "Manuscript painting catalogued as \"Elias and Khizr at the Fountain of Life'; detailed visual description pending image review.",
+      "altTextStatus": "draft_pending_visual_review",
+      "deliveryStatus": "external_reference_only_not_bundled",
+      "digitalCaptureDate": null,
+      "uploadDate": null,
+      "publicationDate": null,
+      "sharedAt": null,
+      "demoRenderEligibility": {
+        "allowed": false,
+        "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      }
+    },
+    {
+      "id": "media-met-454876",
+      "type": "image",
+      "label": "Eskandar slays the monster of Habash",
+      "url": "https://images.metmuseum.org/CRDImages/is/original/DP215912.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/454876",
+      "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
+      "rights": {
+        "status": "verified_open_access_metadata",
+        "license": "CC0-1.0",
+        "statement": "The Met collection API marks the object Public Domain; the Met Open Access policy applies CC0 to eligible images and basic data. This does not license all prose on the website.",
+        "sourceUrl": "https://www.metmuseum.org/hubs/open-access",
+        "checkedAt": "2026-11-28"
+      },
+      "depictedEntityIds": [
+        "character-eskandar"
+      ],
+      "depictedEventIds": [],
+      "depictedContext": {
+        "kind": "later_artwork_of_literary_narrative",
+        "worldId": "world-shahnameh",
+        "scope": "A later manuscript painting of a scene of this story, catalogued by the museum as “Iskandar Slays the Habash Monster”.",
+        "calendarDate": null
+      },
+      "creationDate": {
+        "label": "ca. 1330–40",
+        "year": 1305,
+        "calendar": null,
+        "precision": "year",
+        "approximate": true,
+        "refersTo": "artwork_creation",
+        "uncertaintyBounds": null,
+        "era": "CE",
+        "calendarStatus": "not_specified_in_catalogue_metadata"
+      },
+      "spoilerLevel": 5,
+      "status": "external_reference_metadata_verified",
+      "sourceIds": [
+        "src-met-454876",
+        "src-met-open-access"
+      ],
+      "catalogTitle": "\"Iskandar Slays the Habash Monster\", Folio from a Shahnama (Book of Kings)",
+      "accessionNumber": "2003.330.3",
+      "creditLine": "Purchase, Gifts in memory of Richard S. Perkins, and funds from various donors, 2003",
+      "caption": "A manuscript painting of eskandar slays the monster of Habash, ca. 1330–40.",
+      "altText": "Manuscript painting catalogued as \"Iskandar Slays the Habash Monster\"; detailed visual description pending image review.",
+      "altTextStatus": "draft_pending_visual_review",
+      "deliveryStatus": "external_reference_only_not_bundled",
+      "digitalCaptureDate": null,
+      "uploadDate": null,
+      "publicationDate": null,
+      "sharedAt": null,
+      "demoRenderEligibility": {
+        "allowed": false,
+        "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      }
+    },
+    {
+      "id": "media-met-452045",
+      "type": "image",
+      "label": "Eskandar kills the monster of Habash",
+      "url": "https://images.metmuseum.org/CRDImages/is/original/DP215673.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/452045",
+      "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
+      "rights": {
+        "status": "verified_open_access_metadata",
+        "license": "CC0-1.0",
+        "statement": "The Met collection API marks the object Public Domain; the Met Open Access policy applies CC0 to eligible images and basic data. This does not license all prose on the website.",
+        "sourceUrl": "https://www.metmuseum.org/hubs/open-access",
+        "checkedAt": "2026-11-28"
+      },
+      "depictedEntityIds": [
+        "character-eskandar"
+      ],
+      "depictedEventIds": [],
+      "depictedContext": {
+        "kind": "later_artwork_of_literary_narrative",
+        "worldId": "world-shahnameh",
+        "scope": "A later manuscript painting of a scene of this story, catalogued by the museum as “Iskandar Kills the Habash Monster”.",
+        "calendarDate": null
+      },
+      "creationDate": {
+        "label": "ca. 1300–1330",
+        "year": 1275,
+        "calendar": null,
+        "precision": "year",
+        "approximate": true,
+        "refersTo": "artwork_creation",
+        "uncertaintyBounds": null,
+        "era": "CE",
+        "calendarStatus": "not_specified_in_catalogue_metadata"
+      },
+      "spoilerLevel": 5,
+      "status": "external_reference_metadata_verified",
+      "sourceIds": [
+        "src-met-452045",
+        "src-met-open-access"
+      ],
+      "catalogTitle": "\"Iskandar Kills the Habash Monster\", Folio from a Shahnama (Book of Kings) of Firdausi",
+      "accessionNumber": "69.74.5",
+      "creditLine": "Rogers Fund, 1969",
+      "caption": "A manuscript painting of eskandar kills the monster of Habash, ca. 1300–1330.",
+      "altText": "Manuscript painting catalogued as \"Iskandar Kills the Habash Monster\"; detailed visual description pending image review.",
+      "altTextStatus": "draft_pending_visual_review",
+      "deliveryStatus": "external_reference_only_not_bundled",
+      "digitalCaptureDate": null,
+      "uploadDate": null,
+      "publicationDate": null,
+      "sharedAt": null,
+      "demoRenderEligibility": {
+        "allowed": false,
+        "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      }
+    },
+    {
+      "id": "media-met-452657",
+      "type": "image",
+      "label": "Eskandar before the Brahmins",
+      "url": "https://images.metmuseum.org/CRDImages/is/original/DP108579.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/452657",
+      "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
+      "rights": {
+        "status": "verified_open_access_metadata",
+        "license": "CC0-1.0",
+        "statement": "The Met collection API marks the object Public Domain; the Met Open Access policy applies CC0 to eligible images and basic data. This does not license all prose on the website.",
+        "sourceUrl": "https://www.metmuseum.org/hubs/open-access",
+        "checkedAt": "2026-11-28"
+      },
+      "depictedEntityIds": [
+        "character-eskandar"
+      ],
+      "depictedEventIds": [],
+      "depictedContext": {
+        "kind": "later_artwork_of_literary_narrative",
+        "worldId": "world-shahnameh",
+        "scope": "A later manuscript painting of a scene of this story, catalogued by the museum as “Iskandar in the Presence of the Brahmins”.",
+        "calendarDate": null
+      },
+      "creationDate": {
+        "label": "ca. 1330–40",
+        "year": 1305,
+        "calendar": null,
+        "precision": "year",
+        "approximate": true,
+        "refersTo": "artwork_creation",
+        "uncertaintyBounds": null,
+        "era": "CE",
+        "calendarStatus": "not_specified_in_catalogue_metadata"
+      },
+      "spoilerLevel": 5,
+      "status": "external_reference_metadata_verified",
+      "sourceIds": [
+        "src-met-452657",
+        "src-met-open-access"
+      ],
+      "catalogTitle": "\"Iskandar in the Presence of the Brahmins\", Folio from a Shahnama (Book of Kings) of Firdausi",
+      "accessionNumber": "1974.290.32",
+      "creditLine": "Bequest of Monroe C. Gutman, 1974",
+      "caption": "A manuscript painting of eskandar before the Brahmins, ca. 1330–40.",
+      "altText": "Manuscript painting catalogued as \"Iskandar in the Presence of the Brahmins\"; detailed visual description pending image review.",
+      "altTextStatus": "draft_pending_visual_review",
+      "deliveryStatus": "external_reference_only_not_bundled",
+      "digitalCaptureDate": null,
+      "uploadDate": null,
+      "publicationDate": null,
+      "sharedAt": null,
+      "demoRenderEligibility": {
+        "allowed": false,
+        "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      }
+    },
+    {
+      "id": "media-met-452658",
+      "type": "image",
+      "label": "Eskandar speaks with the bird on the mountain",
+      "url": "https://images.metmuseum.org/CRDImages/is/original/DP108580.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/452658",
+      "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
+      "rights": {
+        "status": "verified_open_access_metadata",
+        "license": "CC0-1.0",
+        "statement": "The Met collection API marks the object Public Domain; the Met Open Access policy applies CC0 to eligible images and basic data. This does not license all prose on the website.",
+        "sourceUrl": "https://www.metmuseum.org/hubs/open-access",
+        "checkedAt": "2026-11-28"
+      },
+      "depictedEntityIds": [
+        "character-eskandar"
+      ],
+      "depictedEventIds": [],
+      "depictedContext": {
+        "kind": "later_artwork_of_literary_narrative",
+        "worldId": "world-shahnameh",
+        "scope": "A later manuscript painting of a scene of this story, catalogued by the museum as “Iskandar Speaks with the Bird on the Mountain”.",
+        "calendarDate": null
+      },
+      "creationDate": {
+        "label": "ca. 1330–40",
+        "year": 1305,
+        "calendar": null,
+        "precision": "year",
+        "approximate": true,
+        "refersTo": "artwork_creation",
+        "uncertaintyBounds": null,
+        "era": "CE",
+        "calendarStatus": "not_specified_in_catalogue_metadata"
+      },
+      "spoilerLevel": 5,
+      "status": "external_reference_metadata_verified",
+      "sourceIds": [
+        "src-met-452658",
+        "src-met-open-access"
+      ],
+      "catalogTitle": "\"Iskandar Speaks with the Bird on the Mountain\", Folio from a Shahnama (Book of Kings) of Firdausi",
+      "accessionNumber": "1974.290.33",
+      "creditLine": "Bequest of Monroe C. Gutman, 1974",
+      "caption": "A manuscript painting of eskandar speaks with the bird on the mountain, ca. 1330–40.",
+      "altText": "Manuscript painting catalogued as \"Iskandar Speaks with the Bird on the Mountain\"; detailed visual description pending image review.",
       "altTextStatus": "draft_pending_visual_review",
       "deliveryStatus": "external_reference_only_not_bundled",
       "digitalCaptureDate": null,

@@ -270,6 +270,55 @@
       "kind": "primary_literary_text_transcription",
       "accessedAt": "2026-11-23",
       "spoilerLevel": 0
+    },
+    {
+      "id": "src-met-open-access",
+      "title": "The Met Open Access policy",
+      "url": "https://www.metmuseum.org/hubs/open-access",
+      "kind": "institutional_rights_policy",
+      "accessedAt": "2026-11-28",
+      "passageLocator": "CC0 availability for eligible images and basic data.",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-met-698562",
+      "title": "Met object 698562",
+      "url": "https://www.metmuseum.org/art/collection/search/698562",
+      "kind": "museum_object_record",
+      "accessedAt": "2026-11-28",
+      "passageLocator": "Object metadata and Public Domain marker. Do not use the catalog narrative as the base text.",
+      "spoilerLevel": 5,
+      "reuseNote": "Reference and original paraphrase only; no complete page, modern translation, or AI-generated summary copied."
+    },
+    {
+      "id": "src-met-452114",
+      "title": "Met object 452114",
+      "url": "https://www.metmuseum.org/art/collection/search/452114",
+      "kind": "museum_object_record",
+      "accessedAt": "2026-11-28",
+      "passageLocator": "Object metadata and Public Domain marker. Do not use the catalog narrative as the base text.",
+      "spoilerLevel": 5,
+      "reuseNote": "Reference and original paraphrase only; no complete page, modern translation, or AI-generated summary copied."
+    },
+    {
+      "id": "src-agakhan-akm495",
+      "title": "Aga Khan Museum, AKM495",
+      "url": "https://collections.agakhanmuseum.org/collection/artifact/salm-and-tur-receive-the-reply-of-faridun-and-manuchihr-akm495",
+      "kind": "museum_object_record",
+      "accessedAt": "2026-11-28",
+      "passageLocator": "Object record and its copyright statement. Do not use the catalogue text as the base text.",
+      "spoilerLevel": 5,
+      "reuseNote": "Reference and original paraphrase only."
+    },
+    {
+      "id": "src-agakhan-akm903",
+      "title": "Aga Khan Museum, AKM903",
+      "url": "https://collections.agakhanmuseum.org/collection/artifact/faridun-tests-his-sons-akm903",
+      "kind": "museum_object_record",
+      "accessedAt": "2026-11-28",
+      "passageLocator": "Object record and its copyright statement. Do not use the catalogue text as the base text.",
+      "spoilerLevel": 0,
+      "reuseNote": "Reference and original paraphrase only."
     }
   ],
   "entities": [
@@ -3020,6 +3069,235 @@
       "demoRenderEligibility": {
         "allowed": true,
         "reason": "Original local explanatory diagram; still requires the reader boundary."
+      }
+    },
+    {
+      "id": "media-met-698562",
+      "type": "image",
+      "label": "The murder of Iraj",
+      "url": "https://images.metmuseum.org/CRDImages/is/original/DP-13133-012.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/698562",
+      "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
+      "rights": {
+        "status": "verified_open_access_metadata",
+        "license": "CC0-1.0",
+        "statement": "The Met collection API marks the object Public Domain; the Met Open Access policy applies CC0 to eligible images and basic data. This does not license all prose on the website.",
+        "sourceUrl": "https://www.metmuseum.org/hubs/open-access",
+        "checkedAt": "2026-11-28"
+      },
+      "depictedEntityIds": [
+        "character-iraj",
+        "character-salm",
+        "character-tur"
+      ],
+      "depictedEventIds": [],
+      "depictedContext": {
+        "kind": "later_artwork_of_literary_narrative",
+        "worldId": "world-shahnameh",
+        "scope": "A later manuscript painting of a scene of this story, catalogued by the museum as “The Murder of Iraj”.",
+        "calendarDate": null
+      },
+      "creationDate": {
+        "label": "late 15th century",
+        "year": 1475,
+        "calendar": null,
+        "precision": "year",
+        "approximate": true,
+        "refersTo": "artwork_creation",
+        "uncertaintyBounds": null,
+        "era": "CE",
+        "calendarStatus": "not_specified_in_catalogue_metadata"
+      },
+      "spoilerLevel": 5,
+      "status": "external_reference_metadata_verified",
+      "sourceIds": [
+        "src-met-698562",
+        "src-met-open-access"
+      ],
+      "catalogTitle": "\"The Murder of Iraj,\" Folio from a Shahnama (Book of Kings) of Firdausi",
+      "accessionNumber": "2015.796.48",
+      "creditLine": "Bequest of Carolyn Kane, 2015",
+      "caption": "A manuscript painting of the murder of Iraj, late 15th century.",
+      "altText": "Manuscript painting catalogued as \"The Murder of Iraj,\" Folio from a Shahnama (Book of Kings) of Firdausi; detailed visual description pending image review.",
+      "altTextStatus": "draft_pending_visual_review",
+      "deliveryStatus": "external_reference_only_not_bundled",
+      "digitalCaptureDate": null,
+      "uploadDate": null,
+      "publicationDate": null,
+      "sharedAt": null,
+      "demoRenderEligibility": {
+        "allowed": false,
+        "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      }
+    },
+    {
+      "id": "media-met-452114",
+      "type": "image",
+      "label": "Fereydun embraces Manuchehr",
+      "url": "https://images.metmuseum.org/CRDImages/is/original/DP107121.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/452114",
+      "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
+      "rights": {
+        "status": "verified_open_access_metadata",
+        "license": "CC0-1.0",
+        "statement": "The Met collection API marks the object Public Domain; the Met Open Access policy applies CC0 to eligible images and basic data. This does not license all prose on the website.",
+        "sourceUrl": "https://www.metmuseum.org/hubs/open-access",
+        "checkedAt": "2026-11-28"
+      },
+      "depictedEntityIds": [
+        "character-fereydun",
+        "character-manuchehr"
+      ],
+      "depictedEventIds": [],
+      "depictedContext": {
+        "kind": "later_artwork_of_literary_narrative",
+        "worldId": "world-shahnameh",
+        "scope": "A later manuscript painting of a scene of this story, catalogued by the museum as “Faridun Embraces Manuchihr”.",
+        "calendarDate": null
+      },
+      "creationDate": {
+        "label": "ca. 1525",
+        "year": 1500,
+        "calendar": null,
+        "precision": "year",
+        "approximate": true,
+        "refersTo": "artwork_creation",
+        "uncertaintyBounds": null,
+        "era": "CE",
+        "calendarStatus": "not_specified_in_catalogue_metadata"
+      },
+      "spoilerLevel": 5,
+      "status": "external_reference_metadata_verified",
+      "sourceIds": [
+        "src-met-452114",
+        "src-met-open-access"
+      ],
+      "catalogTitle": "\"Faridun Embraces Manuchihr\", Folio 59v from the Shahnama (Book of Kings) of Shah Tahmasp",
+      "accessionNumber": "1970.301.5",
+      "creditLine": "Gift of Arthur A. Houghton Jr., 1970",
+      "caption": "A manuscript painting of fereydun embraces Manuchehr, ca. 1525.",
+      "altText": "Manuscript painting catalogued as \"Faridun Embraces Manuchihr\"; detailed visual description pending image review.",
+      "altTextStatus": "draft_pending_visual_review",
+      "deliveryStatus": "external_reference_only_not_bundled",
+      "digitalCaptureDate": null,
+      "uploadDate": null,
+      "publicationDate": null,
+      "sharedAt": null,
+      "demoRenderEligibility": {
+        "allowed": false,
+        "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      }
+    },
+    {
+      "id": "media-agakhan-akm495",
+      "type": "image",
+      "label": "Salm and Tur receive the reply of Fereydun and Manuchehr",
+      "sourceUrl": "https://collections.agakhanmuseum.org/collection/artifact/salm-and-tur-receive-the-reply-of-faridun-and-manuchihr-akm495",
+      "creator": "Painter of the Shahnameh of Shah Tahmasp, as the museum catalogues it; Ferdowsi is credited as author of the underlying literary work.",
+      "rights": {
+        "status": "permission_not_verified",
+        "license": null,
+        "statement": "The museum page states Creative Commons CC BY-NC 4.0; a non-commercial licence is not an established permission for this project. The owner decides (D2).",
+        "sourceUrl": "https://collections.agakhanmuseum.org/collection/artifact/salm-and-tur-receive-the-reply-of-faridun-and-manuchihr-akm495",
+        "checkedAt": "2026-11-28"
+      },
+      "depictedEntityIds": [
+        "character-salm",
+        "character-tur",
+        "character-fereydun",
+        "character-manuchehr"
+      ],
+      "depictedEventIds": [],
+      "depictedContext": {
+        "kind": "later_artwork_of_literary_narrative",
+        "worldId": "world-shahnameh",
+        "scope": "A folio of the Shahnameh of Shah Tahmasp showing a scene of this story.",
+        "calendarDate": null
+      },
+      "creationDate": {
+        "label": "ca. 1522–1535",
+        "year": 1522,
+        "precision": "year",
+        "approximate": true,
+        "refersTo": "artwork_creation",
+        "era": "CE",
+        "calendarStatus": "not_specified_in_catalogue_metadata"
+      },
+      "spoilerLevel": 5,
+      "status": "external_reference_metadata_verified",
+      "sourceIds": [
+        "src-agakhan-akm495"
+      ],
+      "catalogTitle": "Salm and Tur receive the reply of Fereydun and Manuchehr",
+      "accessionNumber": "AKM495",
+      "creditLine": "The Aga Khan Museum, Toronto.",
+      "caption": "A folio of the Shahnameh of Shah Tahmasp: salm and Tur receive the reply of Fereydun and Manuchehr, ca. 1522–1535.",
+      "altText": "Manuscript painting catalogued by the Aga Khan Museum; not described until its rights are settled.",
+      "altTextStatus": "not_prepared_image_not_cleared",
+      "deliveryStatus": "external_reference_only_not_bundled",
+      "digitalCaptureDate": null,
+      "uploadDate": null,
+      "publicationDate": null,
+      "sharedAt": null,
+      "demoRenderEligibility": {
+        "allowed": false,
+        "reason": "Non-commercial licence; the rights decision is the owner’s (D2)."
+      }
+    },
+    {
+      "id": "media-agakhan-akm903",
+      "type": "image",
+      "label": "Fereydun tests his sons",
+      "sourceUrl": "https://collections.agakhanmuseum.org/collection/artifact/faridun-tests-his-sons-akm903",
+      "creator": "Painter of the Shahnameh of Shah Tahmasp, as the museum catalogues it; Ferdowsi is credited as author of the underlying literary work.",
+      "rights": {
+        "status": "permission_not_verified",
+        "license": null,
+        "statement": "The museum page states Creative Commons CC BY-NC 4.0; a non-commercial licence is not an established permission for this project. The owner decides (D2).",
+        "sourceUrl": "https://collections.agakhanmuseum.org/collection/artifact/faridun-tests-his-sons-akm903",
+        "checkedAt": "2026-11-28"
+      },
+      "depictedEntityIds": [
+        "character-fereydun",
+        "character-salm",
+        "character-tur",
+        "character-iraj"
+      ],
+      "depictedEventIds": [],
+      "depictedContext": {
+        "kind": "later_artwork_of_literary_narrative",
+        "worldId": "world-shahnameh",
+        "scope": "A folio of the Shahnameh of Shah Tahmasp showing a scene of this story.",
+        "calendarDate": null
+      },
+      "creationDate": {
+        "label": "ca. 1535",
+        "year": 1535,
+        "precision": "year",
+        "approximate": true,
+        "refersTo": "artwork_creation",
+        "era": "CE",
+        "calendarStatus": "not_specified_in_catalogue_metadata"
+      },
+      "spoilerLevel": 0,
+      "status": "external_reference_metadata_verified",
+      "sourceIds": [
+        "src-agakhan-akm903"
+      ],
+      "catalogTitle": "Fereydun tests his sons",
+      "accessionNumber": "AKM903",
+      "creditLine": "The Aga Khan Museum, Toronto.",
+      "caption": "A folio of the Shahnameh of Shah Tahmasp: fereydun tests his sons, ca. 1535.",
+      "altText": "Manuscript painting catalogued by the Aga Khan Museum; not described until its rights are settled.",
+      "altTextStatus": "not_prepared_image_not_cleared",
+      "deliveryStatus": "external_reference_only_not_bundled",
+      "digitalCaptureDate": null,
+      "uploadDate": null,
+      "publicationDate": null,
+      "sharedAt": null,
+      "demoRenderEligibility": {
+        "allowed": false,
+        "reason": "Non-commercial licence; the rights decision is the owner’s (D2)."
       }
     }
   ]

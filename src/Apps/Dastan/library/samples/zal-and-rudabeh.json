@@ -382,6 +382,126 @@
       "passageLocator": "Object metadata and Public Domain marker. Do not use the catalog narrative as the base text.",
       "spoilerLevel": 5,
       "reuseNote": "Reference and original paraphrase only; no complete page, modern translation, or AI-generated summary copied."
+    },
+    {
+      "id": "src-met-452041",
+      "title": "Met object 452041",
+      "url": "https://www.metmuseum.org/art/collection/search/452041",
+      "kind": "museum_object_record",
+      "accessedAt": "2026-11-28",
+      "passageLocator": "Object metadata and Public Domain marker. Do not use the catalog narrative as the base text.",
+      "spoilerLevel": 0,
+      "reuseNote": "Reference and original paraphrase only; no complete page, modern translation, or AI-generated summary copied."
+    },
+    {
+      "id": "src-met-452116",
+      "title": "Met object 452116",
+      "url": "https://www.metmuseum.org/art/collection/search/452116",
+      "kind": "museum_object_record",
+      "accessedAt": "2026-11-28",
+      "passageLocator": "Object metadata and Public Domain marker. Do not use the catalog narrative as the base text.",
+      "spoilerLevel": 5,
+      "reuseNote": "Reference and original paraphrase only; no complete page, modern translation, or AI-generated summary copied."
+    },
+    {
+      "id": "src-met-452115",
+      "title": "Met object 452115",
+      "url": "https://www.metmuseum.org/art/collection/search/452115",
+      "kind": "museum_object_record",
+      "accessedAt": "2026-11-28",
+      "passageLocator": "Object metadata and Public Domain marker. Do not use the catalog narrative as the base text.",
+      "spoilerLevel": 5,
+      "reuseNote": "Reference and original paraphrase only; no complete page, modern translation, or AI-generated summary copied."
+    },
+    {
+      "id": "src-met-452120",
+      "title": "Met object 452120",
+      "url": "https://www.metmuseum.org/art/collection/search/452120",
+      "kind": "museum_object_record",
+      "accessedAt": "2026-11-28",
+      "passageLocator": "Object metadata and Public Domain marker. Do not use the catalog narrative as the base text.",
+      "spoilerLevel": 5,
+      "reuseNote": "Reference and original paraphrase only; no complete page, modern translation, or AI-generated summary copied."
+    },
+    {
+      "id": "src-met-452121",
+      "title": "Met object 452121",
+      "url": "https://www.metmuseum.org/art/collection/search/452121",
+      "kind": "museum_object_record",
+      "accessedAt": "2026-11-28",
+      "passageLocator": "Object metadata and Public Domain marker. Do not use the catalog narrative as the base text.",
+      "spoilerLevel": 5,
+      "reuseNote": "Reference and original paraphrase only; no complete page, modern translation, or AI-generated summary copied."
+    },
+    {
+      "id": "src-met-452118",
+      "title": "Met object 452118",
+      "url": "https://www.metmuseum.org/art/collection/search/452118",
+      "kind": "museum_object_record",
+      "accessedAt": "2026-11-28",
+      "passageLocator": "Object metadata and Public Domain marker. Do not use the catalog narrative as the base text.",
+      "spoilerLevel": 5,
+      "reuseNote": "Reference and original paraphrase only; no complete page, modern translation, or AI-generated summary copied."
+    },
+    {
+      "id": "src-met-452119",
+      "title": "Met object 452119",
+      "url": "https://www.metmuseum.org/art/collection/search/452119",
+      "kind": "museum_object_record",
+      "accessedAt": "2026-11-28",
+      "passageLocator": "Object metadata and Public Domain marker. Do not use the catalog narrative as the base text.",
+      "spoilerLevel": 5,
+      "reuseNote": "Reference and original paraphrase only; no complete page, modern translation, or AI-generated summary copied."
+    },
+    {
+      "id": "src-met-452628",
+      "title": "Met object 452628",
+      "url": "https://www.metmuseum.org/art/collection/search/452628",
+      "kind": "museum_object_record",
+      "accessedAt": "2026-11-28",
+      "passageLocator": "Object metadata and Public Domain marker. Do not use the catalog narrative as the base text.",
+      "spoilerLevel": 5,
+      "reuseNote": "Reference and original paraphrase only; no complete page, modern translation, or AI-generated summary copied."
+    },
+    {
+      "id": "src-met-452117",
+      "title": "Met object 452117",
+      "url": "https://www.metmuseum.org/art/collection/search/452117",
+      "kind": "museum_object_record",
+      "accessedAt": "2026-11-28",
+      "passageLocator": "Object metadata and Public Domain marker. Do not use the catalog narrative as the base text.",
+      "spoilerLevel": 5,
+      "reuseNote": "Reference and original paraphrase only; no complete page, modern translation, or AI-generated summary copied."
+    },
+    {
+      "id": "src-met-452123",
+      "title": "Met object 452123",
+      "url": "https://www.metmuseum.org/art/collection/search/452123",
+      "kind": "museum_object_record",
+      "accessedAt": "2026-11-28",
+      "passageLocator": "Object metadata and Public Domain marker. Do not use the catalog narrative as the base text.",
+      "spoilerLevel": 5,
+      "reuseNote": "Reference and original paraphrase only; no complete page, modern translation, or AI-generated summary copied."
+    },
+    {
+      "id": "src-met-452122",
+      "title": "Met object 452122",
+      "url": "https://www.metmuseum.org/art/collection/search/452122",
+      "kind": "museum_object_record",
+      "accessedAt": "2026-11-28",
+      "passageLocator": "Object metadata and Public Domain marker. Do not use the catalog narrative as the base text.",
+      "spoilerLevel": 5,
+      "reuseNote": "Reference and original paraphrase only; no complete page, modern translation, or AI-generated summary copied."
+    },
+    {
+      "id": "src-agakhan-akm496",
+      "title": "Aga Khan Museum, AKM496",
+      "url": "https://collections.agakhanmuseum.org/collection/artifact/sindukht-comes-to-sam-bearing-gifts-akm496",
+      "kind": "museum_object_record",
+      "accessedAt": "2026-11-28",
+      "passageLocator": "Object record and its copyright statement. Do not use the catalogue text as the base text.",
+      "spoilerLevel": 5,
+      "reuseNote": "Reference and original paraphrase only."
     }
   ],
   "entities": [
@@ -2985,6 +3105,695 @@
       "demoRenderEligibility": {
         "allowed": true,
         "reason": "Original local explanatory diagram; still requires the reader boundary."
+      }
+    },
+    {
+      "id": "media-met-452041",
+      "type": "image",
+      "label": "Zal restored to Sam by the Simorgh",
+      "url": "https://images.metmuseum.org/CRDImages/is/original/sf69-74-1a.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/452041",
+      "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
+      "rights": {
+        "status": "verified_open_access_metadata",
+        "license": "CC0-1.0",
+        "statement": "The Met collection API marks the object Public Domain; the Met Open Access policy applies CC0 to eligible images and basic data. This does not license all prose on the website.",
+        "sourceUrl": "https://www.metmuseum.org/hubs/open-access",
+        "checkedAt": "2026-11-28"
+      },
+      "depictedEntityIds": [
+        "character-zal",
+        "character-simorgh",
+        "character-sam"
+      ],
+      "depictedEventIds": [],
+      "depictedContext": {
+        "kind": "later_artwork_of_literary_narrative",
+        "worldId": "world-shahnameh",
+        "scope": "A later manuscript painting of a scene of this story, catalogued by the museum as “Zal is Restored to his Father Sam by the Simurgh”.",
+        "calendarDate": null
+      },
+      "creationDate": {
+        "label": "ca. 1300–30",
+        "year": 1275,
+        "calendar": null,
+        "precision": "year",
+        "approximate": true,
+        "refersTo": "artwork_creation",
+        "uncertaintyBounds": null,
+        "era": "CE",
+        "calendarStatus": "not_specified_in_catalogue_metadata"
+      },
+      "spoilerLevel": 0,
+      "status": "external_reference_metadata_verified",
+      "sourceIds": [
+        "src-met-452041",
+        "src-met-open-access"
+      ],
+      "catalogTitle": "\"Zal is Restored to his Father Sam by the Simurgh\", Folio from a Shahnama (Book of Kings)",
+      "accessionNumber": "69.74.1",
+      "creditLine": "Rogers Fund, 1969",
+      "caption": "A manuscript painting of zal restored to Sam by the Simorgh, ca. 1300–30.",
+      "altText": "Manuscript painting catalogued as \"Zal is Restored to his Father Sam by the Simurgh\"; detailed visual description pending image review.",
+      "altTextStatus": "draft_pending_visual_review",
+      "deliveryStatus": "external_reference_only_not_bundled",
+      "digitalCaptureDate": null,
+      "uploadDate": null,
+      "publicationDate": null,
+      "sharedAt": null,
+      "demoRenderEligibility": {
+        "allowed": false,
+        "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      }
+    },
+    {
+      "id": "media-met-452116",
+      "type": "image",
+      "label": "Rudabeh lets down her tresses",
+      "url": "https://images.metmuseum.org/CRDImages/is/original/DP107194.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/452116",
+      "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
+      "rights": {
+        "status": "verified_open_access_metadata",
+        "license": "CC0-1.0",
+        "statement": "The Met collection API marks the object Public Domain; the Met Open Access policy applies CC0 to eligible images and basic data. This does not license all prose on the website.",
+        "sourceUrl": "https://www.metmuseum.org/hubs/open-access",
+        "checkedAt": "2026-11-28"
+      },
+      "depictedEntityIds": [
+        "character-rudabeh",
+        "character-zal"
+      ],
+      "depictedEventIds": [],
+      "depictedContext": {
+        "kind": "later_artwork_of_literary_narrative",
+        "worldId": "world-shahnameh",
+        "scope": "A later manuscript painting of a scene of this story, catalogued by the museum as “Rudaba Makes a Ladder of Her Tresses”.",
+        "calendarDate": null
+      },
+      "creationDate": {
+        "label": "ca. 1525",
+        "year": 1500,
+        "calendar": null,
+        "precision": "year",
+        "approximate": true,
+        "refersTo": "artwork_creation",
+        "uncertaintyBounds": null,
+        "era": "CE",
+        "calendarStatus": "not_specified_in_catalogue_metadata"
+      },
+      "spoilerLevel": 5,
+      "status": "external_reference_metadata_verified",
+      "sourceIds": [
+        "src-met-452116",
+        "src-met-open-access"
+      ],
+      "catalogTitle": "\"Rudaba Makes a Ladder of Her Tresses\", Folio 72v from the Shahnama (Book of Kings) of Shah Tahmasp",
+      "accessionNumber": "1970.301.7",
+      "creditLine": "Gift of Arthur A. Houghton Jr., 1970",
+      "caption": "A manuscript painting of rudabeh lets down her tresses, ca. 1525.",
+      "altText": "Manuscript painting catalogued as \"Rudaba Makes a Ladder of Her Tresses\"; detailed visual description pending image review.",
+      "altTextStatus": "draft_pending_visual_review",
+      "deliveryStatus": "external_reference_only_not_bundled",
+      "digitalCaptureDate": null,
+      "uploadDate": null,
+      "publicationDate": null,
+      "sharedAt": null,
+      "demoRenderEligibility": {
+        "allowed": false,
+        "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      }
+    },
+    {
+      "id": "media-met-452115",
+      "type": "image",
+      "label": "Rudabeh’s maids return to the palace",
+      "url": "https://images.metmuseum.org/CRDImages/is/original/DP107122.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/452115",
+      "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
+      "rights": {
+        "status": "verified_open_access_metadata",
+        "license": "CC0-1.0",
+        "statement": "The Met collection API marks the object Public Domain; the Met Open Access policy applies CC0 to eligible images and basic data. This does not license all prose on the website.",
+        "sourceUrl": "https://www.metmuseum.org/hubs/open-access",
+        "checkedAt": "2026-11-28"
+      },
+      "depictedEntityIds": [
+        "character-maids-of-rudabeh"
+      ],
+      "depictedEventIds": [],
+      "depictedContext": {
+        "kind": "later_artwork_of_literary_narrative",
+        "worldId": "world-shahnameh",
+        "scope": "A later manuscript painting of a scene of this story, catalogued by the museum as “Rudaba's Maids Return to the Palace”.",
+        "calendarDate": null
+      },
+      "creationDate": {
+        "label": "ca. 1525",
+        "year": 1500,
+        "calendar": null,
+        "precision": "year",
+        "approximate": true,
+        "refersTo": "artwork_creation",
+        "uncertaintyBounds": null,
+        "era": "CE",
+        "calendarStatus": "not_specified_in_catalogue_metadata"
+      },
+      "spoilerLevel": 5,
+      "status": "external_reference_metadata_verified",
+      "sourceIds": [
+        "src-met-452115",
+        "src-met-open-access"
+      ],
+      "catalogTitle": "\"Rudaba's Maids Return to the Palace\", Folio 71v from the Shahnama (Book of Kings) of Shah Tahmasp",
+      "accessionNumber": "1970.301.6",
+      "creditLine": "Gift of Arthur A. Houghton Jr., 1970",
+      "caption": "A manuscript painting of rudabeh’s maids return to the palace, ca. 1525.",
+      "altText": "Manuscript painting catalogued as \"Rudaba's Maids Return to the Palace\"; detailed visual description pending image review.",
+      "altTextStatus": "draft_pending_visual_review",
+      "deliveryStatus": "external_reference_only_not_bundled",
+      "digitalCaptureDate": null,
+      "uploadDate": null,
+      "publicationDate": null,
+      "sharedAt": null,
+      "demoRenderEligibility": {
+        "allowed": false,
+        "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      }
+    },
+    {
+      "id": "media-met-452120",
+      "type": "image",
+      "label": "Mehrab’s anger at Sindokht",
+      "url": "https://images.metmuseum.org/CRDImages/is/original/DP107127.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/452120",
+      "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
+      "rights": {
+        "status": "verified_open_access_metadata",
+        "license": "CC0-1.0",
+        "statement": "The Met collection API marks the object Public Domain; the Met Open Access policy applies CC0 to eligible images and basic data. This does not license all prose on the website.",
+        "sourceUrl": "https://www.metmuseum.org/hubs/open-access",
+        "checkedAt": "2026-11-28"
+      },
+      "depictedEntityIds": [
+        "character-mehrab",
+        "character-sindokht"
+      ],
+      "depictedEventIds": [],
+      "depictedContext": {
+        "kind": "later_artwork_of_literary_narrative",
+        "worldId": "world-shahnameh",
+        "scope": "A later manuscript painting of a scene of this story, catalogued by the museum as “Mihrab Vents His Anger Upon Sindukht”.",
+        "calendarDate": null
+      },
+      "creationDate": {
+        "label": "ca. 1525–30",
+        "year": 1500,
+        "calendar": null,
+        "precision": "year",
+        "approximate": true,
+        "refersTo": "artwork_creation",
+        "uncertaintyBounds": null,
+        "era": "CE",
+        "calendarStatus": "not_specified_in_catalogue_metadata"
+      },
+      "spoilerLevel": 5,
+      "status": "external_reference_metadata_verified",
+      "sourceIds": [
+        "src-met-452120",
+        "src-met-open-access"
+      ],
+      "catalogTitle": "\"Mihrab Vents His Anger Upon Sindukht\", Folio 83v from the Shahnama (Book of Kings) of Shah Tahmasp",
+      "accessionNumber": "1970.301.11",
+      "creditLine": "Gift of Arthur A. Houghton Jr., 1970",
+      "caption": "A manuscript painting of mehrab’s anger at Sindokht, ca. 1525–30.",
+      "altText": "Manuscript painting catalogued as \"Mihrab Vents His Anger Upon Sindukht\"; detailed visual description pending image review.",
+      "altTextStatus": "draft_pending_visual_review",
+      "deliveryStatus": "external_reference_only_not_bundled",
+      "digitalCaptureDate": null,
+      "uploadDate": null,
+      "publicationDate": null,
+      "sharedAt": null,
+      "demoRenderEligibility": {
+        "allowed": false,
+        "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      }
+    },
+    {
+      "id": "media-met-452121",
+      "type": "image",
+      "label": "Sam seals his pact with Sindokht",
+      "url": "https://images.metmuseum.org/CRDImages/is/original/DP107128.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/452121",
+      "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
+      "rights": {
+        "status": "verified_open_access_metadata",
+        "license": "CC0-1.0",
+        "statement": "The Met collection API marks the object Public Domain; the Met Open Access policy applies CC0 to eligible images and basic data. This does not license all prose on the website.",
+        "sourceUrl": "https://www.metmuseum.org/hubs/open-access",
+        "checkedAt": "2026-11-28"
+      },
+      "depictedEntityIds": [
+        "character-sam",
+        "character-sindokht"
+      ],
+      "depictedEventIds": [],
+      "depictedContext": {
+        "kind": "later_artwork_of_literary_narrative",
+        "worldId": "world-shahnameh",
+        "scope": "A later manuscript painting of a scene of this story, catalogued by the museum as “Sam Seals His Pact with Sindukht”.",
+        "calendarDate": null
+      },
+      "creationDate": {
+        "label": "ca. 1525–30",
+        "year": 1500,
+        "calendar": null,
+        "precision": "year",
+        "approximate": true,
+        "refersTo": "artwork_creation",
+        "uncertaintyBounds": null,
+        "era": "CE",
+        "calendarStatus": "not_specified_in_catalogue_metadata"
+      },
+      "spoilerLevel": 5,
+      "status": "external_reference_metadata_verified",
+      "sourceIds": [
+        "src-met-452121",
+        "src-met-open-access"
+      ],
+      "catalogTitle": "\"Sam Seals His Pact with Sindukht\", Folio 85v from the Shahnama (Book of Kings) of Shah Tahmasp",
+      "accessionNumber": "1970.301.12",
+      "creditLine": "Gift of Arthur A. Houghton Jr., 1970",
+      "caption": "A manuscript painting of sam seals his pact with Sindokht, ca. 1525–30.",
+      "altText": "Manuscript painting catalogued as \"Sam Seals His Pact with Sindukht\"; detailed visual description pending image review.",
+      "altTextStatus": "draft_pending_visual_review",
+      "deliveryStatus": "external_reference_only_not_bundled",
+      "digitalCaptureDate": null,
+      "uploadDate": null,
+      "publicationDate": null,
+      "sharedAt": null,
+      "demoRenderEligibility": {
+        "allowed": false,
+        "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      }
+    },
+    {
+      "id": "media-met-452118",
+      "type": "image",
+      "label": "Manuchehr welcomes Sam but orders war on Mehrab",
+      "url": "https://images.metmuseum.org/CRDImages/is/original/DP107125.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/452118",
+      "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
+      "rights": {
+        "status": "verified_open_access_metadata",
+        "license": "CC0-1.0",
+        "statement": "The Met collection API marks the object Public Domain; the Met Open Access policy applies CC0 to eligible images and basic data. This does not license all prose on the website.",
+        "sourceUrl": "https://www.metmuseum.org/hubs/open-access",
+        "checkedAt": "2026-11-28"
+      },
+      "depictedEntityIds": [
+        "character-manuchehr",
+        "character-sam"
+      ],
+      "depictedEventIds": [],
+      "depictedContext": {
+        "kind": "later_artwork_of_literary_narrative",
+        "worldId": "world-shahnameh",
+        "scope": "A later manuscript painting of a scene of this story, catalogued by the museum as “Manuchihr Welcomes Sam but Orders War upon Mihrab”.",
+        "calendarDate": null
+      },
+      "creationDate": {
+        "label": "ca. 1525",
+        "year": 1500,
+        "calendar": null,
+        "precision": "year",
+        "approximate": true,
+        "refersTo": "artwork_creation",
+        "uncertaintyBounds": null,
+        "era": "CE",
+        "calendarStatus": "not_specified_in_catalogue_metadata"
+      },
+      "spoilerLevel": 5,
+      "status": "external_reference_metadata_verified",
+      "sourceIds": [
+        "src-met-452118",
+        "src-met-open-access"
+      ],
+      "catalogTitle": "\"Manuchihr Welcomes Sam but Orders War upon Mihrab\", Folio 80v from the Shahnama (Book of Kings) of Shah Tahmasp",
+      "accessionNumber": "1970.301.9",
+      "creditLine": "Gift of Arthur A. Houghton Jr., 1970",
+      "caption": "A manuscript painting of manuchehr welcomes Sam but orders war on Mehrab, ca. 1525.",
+      "altText": "Manuscript painting catalogued as \"Manuchihr Welcomes Sam but Orders War upon Mihrab\"; detailed visual description pending image review.",
+      "altTextStatus": "draft_pending_visual_review",
+      "deliveryStatus": "external_reference_only_not_bundled",
+      "digitalCaptureDate": null,
+      "uploadDate": null,
+      "publicationDate": null,
+      "sharedAt": null,
+      "demoRenderEligibility": {
+        "allowed": false,
+        "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      }
+    },
+    {
+      "id": "media-met-452119",
+      "type": "image",
+      "label": "Zal questions Sam about the house of Mehrab",
+      "url": "https://images.metmuseum.org/CRDImages/is/original/DP107126.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/452119",
+      "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
+      "rights": {
+        "status": "verified_open_access_metadata",
+        "license": "CC0-1.0",
+        "statement": "The Met collection API marks the object Public Domain; the Met Open Access policy applies CC0 to eligible images and basic data. This does not license all prose on the website.",
+        "sourceUrl": "https://www.metmuseum.org/hubs/open-access",
+        "checkedAt": "2026-11-28"
+      },
+      "depictedEntityIds": [
+        "character-zal",
+        "character-sam"
+      ],
+      "depictedEventIds": [],
+      "depictedContext": {
+        "kind": "later_artwork_of_literary_narrative",
+        "worldId": "world-shahnameh",
+        "scope": "A later manuscript painting of a scene of this story, catalogued by the museum as “Zal Questions Sam's Intentions Regarding the House of Mihrab”.",
+        "calendarDate": null
+      },
+      "creationDate": {
+        "label": "ca. 1525–30",
+        "year": 1500,
+        "calendar": null,
+        "precision": "year",
+        "approximate": true,
+        "refersTo": "artwork_creation",
+        "uncertaintyBounds": null,
+        "era": "CE",
+        "calendarStatus": "not_specified_in_catalogue_metadata"
+      },
+      "spoilerLevel": 5,
+      "status": "external_reference_metadata_verified",
+      "sourceIds": [
+        "src-met-452119",
+        "src-met-open-access"
+      ],
+      "catalogTitle": "\"Zal Questions Sam's Intentions Regarding the House of Mihrab\", Folio 81v from the Shahnama (Book of Kings) of Shah Tahmasp",
+      "accessionNumber": "1970.301.10",
+      "creditLine": "Gift of Arthur A. Houghton Jr., 1970",
+      "caption": "A manuscript painting of zal questions Sam about the house of Mehrab, ca. 1525–30.",
+      "altText": "Manuscript painting catalogued as \"Zal Questions Sam's Intentions Regarding the House of Mihrab\"; detailed visual description pending image review.",
+      "altTextStatus": "draft_pending_visual_review",
+      "deliveryStatus": "external_reference_only_not_bundled",
+      "digitalCaptureDate": null,
+      "uploadDate": null,
+      "publicationDate": null,
+      "sharedAt": null,
+      "demoRenderEligibility": {
+        "allowed": false,
+        "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      }
+    },
+    {
+      "id": "media-met-452628",
+      "type": "image",
+      "label": "Zal brings Sam’s letter to Manuchehr",
+      "url": "https://images.metmuseum.org/CRDImages/is/original/DP108552.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/452628",
+      "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
+      "rights": {
+        "status": "verified_open_access_metadata",
+        "license": "CC0-1.0",
+        "statement": "The Met collection API marks the object Public Domain; the Met Open Access policy applies CC0 to eligible images and basic data. This does not license all prose on the website.",
+        "sourceUrl": "https://www.metmuseum.org/hubs/open-access",
+        "checkedAt": "2026-11-28"
+      },
+      "depictedEntityIds": [
+        "character-zal",
+        "character-manuchehr"
+      ],
+      "depictedEventIds": [],
+      "depictedContext": {
+        "kind": "later_artwork_of_literary_narrative",
+        "worldId": "world-shahnameh",
+        "scope": "A later manuscript painting of a scene of this story, catalogued by the museum as “Zal delivers Sam's letter to Manuchihr”.",
+        "calendarDate": null
+      },
+      "creationDate": {
+        "label": "ca. 1330–40",
+        "year": 1305,
+        "calendar": null,
+        "precision": "year",
+        "approximate": true,
+        "refersTo": "artwork_creation",
+        "uncertaintyBounds": null,
+        "era": "CE",
+        "calendarStatus": "not_specified_in_catalogue_metadata"
+      },
+      "spoilerLevel": 5,
+      "status": "external_reference_metadata_verified",
+      "sourceIds": [
+        "src-met-452628",
+        "src-met-open-access"
+      ],
+      "catalogTitle": "\"Zal delivers Sam's letter to Manuchihr\", Folio from a Shahnama (Book of Kings) of Firdausi",
+      "accessionNumber": "1974.290.3",
+      "creditLine": "Bequest of Monroe C. Gutman, 1974",
+      "caption": "A manuscript painting of zal brings Sam’s letter to Manuchehr, ca. 1330–40.",
+      "altText": "Manuscript painting catalogued as \"Zal delivers Sam's letter to Manuchihr\"; detailed visual description pending image review.",
+      "altTextStatus": "draft_pending_visual_review",
+      "deliveryStatus": "external_reference_only_not_bundled",
+      "digitalCaptureDate": null,
+      "uploadDate": null,
+      "publicationDate": null,
+      "sharedAt": null,
+      "demoRenderEligibility": {
+        "allowed": false,
+        "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      }
+    },
+    {
+      "id": "media-met-452117",
+      "type": "image",
+      "label": "Zal before the wise men",
+      "url": "https://images.metmuseum.org/CRDImages/is/original/DP107124.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/452117",
+      "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
+      "rights": {
+        "status": "verified_open_access_metadata",
+        "license": "CC0-1.0",
+        "statement": "The Met collection API marks the object Public Domain; the Met Open Access policy applies CC0 to eligible images and basic data. This does not license all prose on the website.",
+        "sourceUrl": "https://www.metmuseum.org/hubs/open-access",
+        "checkedAt": "2026-11-28"
+      },
+      "depictedEntityIds": [
+        "character-zal"
+      ],
+      "depictedEventIds": [],
+      "depictedContext": {
+        "kind": "later_artwork_of_literary_narrative",
+        "worldId": "world-shahnameh",
+        "scope": "A later manuscript painting of a scene of this story, catalogued by the museum as “Zal Consults the Magi”.",
+        "calendarDate": null
+      },
+      "creationDate": {
+        "label": "ca. 1530–35",
+        "year": 1505,
+        "calendar": null,
+        "precision": "year",
+        "approximate": true,
+        "refersTo": "artwork_creation",
+        "uncertaintyBounds": null,
+        "era": "CE",
+        "calendarStatus": "not_specified_in_catalogue_metadata"
+      },
+      "spoilerLevel": 5,
+      "status": "external_reference_metadata_verified",
+      "sourceIds": [
+        "src-met-452117",
+        "src-met-open-access"
+      ],
+      "catalogTitle": "\"Zal Consults the Magi\", Folio 73v from the Shahnama (Book of Kings) of Shah Tahmasp",
+      "accessionNumber": "1970.301.8",
+      "creditLine": "Gift of Arthur A. Houghton Jr., 1970",
+      "caption": "A manuscript painting of zal before the wise men, ca. 1530–35.",
+      "altText": "Manuscript painting catalogued as \"Zal Consults the Magi\"; detailed visual description pending image review.",
+      "altTextStatus": "draft_pending_visual_review",
+      "deliveryStatus": "external_reference_only_not_bundled",
+      "digitalCaptureDate": null,
+      "uploadDate": null,
+      "publicationDate": null,
+      "sharedAt": null,
+      "demoRenderEligibility": {
+        "allowed": false,
+        "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      }
+    },
+    {
+      "id": "media-met-452123",
+      "type": "image",
+      "label": "Zal answers the riddles of the wise men",
+      "url": "https://images.metmuseum.org/CRDImages/is/original/DP107130.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/452123",
+      "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
+      "rights": {
+        "status": "verified_open_access_metadata",
+        "license": "CC0-1.0",
+        "statement": "The Met collection API marks the object Public Domain; the Met Open Access policy applies CC0 to eligible images and basic data. This does not license all prose on the website.",
+        "sourceUrl": "https://www.metmuseum.org/hubs/open-access",
+        "checkedAt": "2026-11-28"
+      },
+      "depictedEntityIds": [
+        "character-zal"
+      ],
+      "depictedEventIds": [],
+      "depictedContext": {
+        "kind": "later_artwork_of_literary_narrative",
+        "worldId": "world-shahnameh",
+        "scope": "A later manuscript painting of a scene of this story, catalogued by the museum as “Zal Expounds the Mysteries of the Magi”.",
+        "calendarDate": null
+      },
+      "creationDate": {
+        "label": "ca. 1525",
+        "year": 1500,
+        "calendar": null,
+        "precision": "year",
+        "approximate": true,
+        "refersTo": "artwork_creation",
+        "uncertaintyBounds": null,
+        "era": "CE",
+        "calendarStatus": "not_specified_in_catalogue_metadata"
+      },
+      "spoilerLevel": 5,
+      "status": "external_reference_metadata_verified",
+      "sourceIds": [
+        "src-met-452123",
+        "src-met-open-access"
+      ],
+      "catalogTitle": "\"Zal Expounds the Mysteries of the Magi\", Folio 87v from the Shahnama (Book of Kings) of Shah Tahmasp",
+      "accessionNumber": "1970.301.14",
+      "creditLine": "Gift of Arthur A. Houghton Jr., 1970",
+      "caption": "A manuscript painting of zal answers the riddles of the wise men, ca. 1525.",
+      "altText": "Manuscript painting catalogued as \"Zal Expounds the Mysteries of the Magi\"; detailed visual description pending image review.",
+      "altTextStatus": "draft_pending_visual_review",
+      "deliveryStatus": "external_reference_only_not_bundled",
+      "digitalCaptureDate": null,
+      "uploadDate": null,
+      "publicationDate": null,
+      "sharedAt": null,
+      "demoRenderEligibility": {
+        "allowed": false,
+        "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      }
+    },
+    {
+      "id": "media-met-452122",
+      "type": "image",
+      "label": "The wise men approve Zal’s marriage",
+      "url": "https://images.metmuseum.org/CRDImages/is/original/DP107129.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/452122",
+      "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
+      "rights": {
+        "status": "verified_open_access_metadata",
+        "license": "CC0-1.0",
+        "statement": "The Met collection API marks the object Public Domain; the Met Open Access policy applies CC0 to eligible images and basic data. This does not license all prose on the website.",
+        "sourceUrl": "https://www.metmuseum.org/hubs/open-access",
+        "checkedAt": "2026-11-28"
+      },
+      "depictedEntityIds": [
+        "character-zal"
+      ],
+      "depictedEventIds": [],
+      "depictedContext": {
+        "kind": "later_artwork_of_literary_narrative",
+        "worldId": "world-shahnameh",
+        "scope": "A later manuscript painting of a scene of this story, catalogued by the museum as “The Shah's Wise Men Approve of Zal's Marriage”.",
+        "calendarDate": null
+      },
+      "creationDate": {
+        "label": "ca. 1525–30",
+        "year": 1500,
+        "calendar": null,
+        "precision": "year",
+        "approximate": true,
+        "refersTo": "artwork_creation",
+        "uncertaintyBounds": null,
+        "era": "CE",
+        "calendarStatus": "not_specified_in_catalogue_metadata"
+      },
+      "spoilerLevel": 5,
+      "status": "external_reference_metadata_verified",
+      "sourceIds": [
+        "src-met-452122",
+        "src-met-open-access"
+      ],
+      "catalogTitle": "\"The Shah's Wise Men Approve of Zal's Marriage\", Folio 86v from the Shahnama (Book of Kings) of Shah Tahmasp",
+      "accessionNumber": "1970.301.13",
+      "creditLine": "Gift of Arthur A. Houghton Jr., 1970",
+      "caption": "A manuscript painting of the wise men approve Zal’s marriage, ca. 1525–30.",
+      "altText": "Manuscript painting catalogued as \"The Shah's Wise Men Approve of Zal's Marriage\"; detailed visual description pending image review.",
+      "altTextStatus": "draft_pending_visual_review",
+      "deliveryStatus": "external_reference_only_not_bundled",
+      "digitalCaptureDate": null,
+      "uploadDate": null,
+      "publicationDate": null,
+      "sharedAt": null,
+      "demoRenderEligibility": {
+        "allowed": false,
+        "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      }
+    },
+    {
+      "id": "media-agakhan-akm496",
+      "type": "image",
+      "label": "Sindokht comes to Sam bearing gifts",
+      "sourceUrl": "https://collections.agakhanmuseum.org/collection/artifact/sindukht-comes-to-sam-bearing-gifts-akm496",
+      "creator": "Painter of the Shahnameh of Shah Tahmasp, as the museum catalogues it; Ferdowsi is credited as author of the underlying literary work.",
+      "rights": {
+        "status": "permission_not_verified",
+        "license": null,
+        "statement": "The museum page states Creative Commons CC BY-NC 4.0; a non-commercial licence is not an established permission for this project. The owner decides (D2).",
+        "sourceUrl": "https://collections.agakhanmuseum.org/collection/artifact/sindukht-comes-to-sam-bearing-gifts-akm496",
+        "checkedAt": "2026-11-28"
+      },
+      "depictedEntityIds": [
+        "character-sindokht",
+        "character-sam"
+      ],
+      "depictedEventIds": [],
+      "depictedContext": {
+        "kind": "later_artwork_of_literary_narrative",
+        "worldId": "world-shahnameh",
+        "scope": "A folio of the Shahnameh of Shah Tahmasp showing a scene of this story.",
+        "calendarDate": null
+      },
+      "creationDate": {
+        "label": "ca. 1525–1530",
+        "year": 1525,
+        "precision": "year",
+        "approximate": true,
+        "refersTo": "artwork_creation",
+        "era": "CE",
+        "calendarStatus": "not_specified_in_catalogue_metadata"
+      },
+      "spoilerLevel": 5,
+      "status": "external_reference_metadata_verified",
+      "sourceIds": [
+        "src-agakhan-akm496"
+      ],
+      "catalogTitle": "Sindokht comes to Sam bearing gifts",
+      "accessionNumber": "AKM496",
+      "creditLine": "The Aga Khan Museum, Toronto.",
+      "caption": "A folio of the Shahnameh of Shah Tahmasp: sindokht comes to Sam bearing gifts, ca. 1525–1530.",
+      "altText": "Manuscript painting catalogued by the Aga Khan Museum; not described until its rights are settled.",
+      "altTextStatus": "not_prepared_image_not_cleared",
+      "deliveryStatus": "external_reference_only_not_bundled",
+      "digitalCaptureDate": null,
+      "uploadDate": null,
+      "publicationDate": null,
+      "sharedAt": null,
+      "demoRenderEligibility": {
+        "allowed": false,
+        "reason": "Non-commercial licence; the rights decision is the owner’s (D2)."
       }
     }
   ]

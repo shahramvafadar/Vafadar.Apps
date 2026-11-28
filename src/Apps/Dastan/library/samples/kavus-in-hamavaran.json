@@ -207,6 +207,45 @@
       "kind": "primary_literary_text_transcription",
       "accessedAt": "2026-11-23",
       "spoilerLevel": 0
+    },
+    {
+      "id": "src-met-open-access",
+      "title": "The Met Open Access policy",
+      "url": "https://www.metmuseum.org/hubs/open-access",
+      "kind": "institutional_rights_policy",
+      "accessedAt": "2026-11-28",
+      "passageLocator": "CC0 availability for eligible images and basic data.",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-met-446290",
+      "title": "Met object 446290",
+      "url": "https://www.metmuseum.org/art/collection/search/446290",
+      "kind": "museum_object_record",
+      "accessedAt": "2026-11-28",
+      "passageLocator": "Object metadata and Public Domain marker. Do not use the catalog narrative as the base text.",
+      "spoilerLevel": 5,
+      "reuseNote": "Reference and original paraphrase only; no complete page, modern translation, or AI-generated summary copied."
+    },
+    {
+      "id": "src-met-452634",
+      "title": "Met object 452634",
+      "url": "https://www.metmuseum.org/art/collection/search/452634",
+      "kind": "museum_object_record",
+      "accessedAt": "2026-11-28",
+      "passageLocator": "Object metadata and Public Domain marker. Do not use the catalog narrative as the base text.",
+      "spoilerLevel": 5,
+      "reuseNote": "Reference and original paraphrase only; no complete page, modern translation, or AI-generated summary copied."
+    },
+    {
+      "id": "src-met-452130",
+      "title": "Met object 452130",
+      "url": "https://www.metmuseum.org/art/collection/search/452130",
+      "kind": "museum_object_record",
+      "accessedAt": "2026-11-28",
+      "passageLocator": "Object metadata and Public Domain marker. Do not use the catalog narrative as the base text.",
+      "spoilerLevel": 5,
+      "reuseNote": "Reference and original paraphrase only; no complete page, modern translation, or AI-generated summary copied."
     }
   ],
   "entities": [
@@ -2151,5 +2190,179 @@
       ]
     }
   ],
-  "media": []
+  "media": [
+    {
+      "id": "media-met-446290",
+      "type": "image",
+      "label": "Rostam overpowers the king of Hamavaran",
+      "url": "https://images.metmuseum.org/CRDImages/is/original/DP215771.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/446290",
+      "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
+      "rights": {
+        "status": "verified_open_access_metadata",
+        "license": "CC0-1.0",
+        "statement": "The Met collection API marks the object Public Domain; the Met Open Access policy applies CC0 to eligible images and basic data. This does not license all prose on the website.",
+        "sourceUrl": "https://www.metmuseum.org/hubs/open-access",
+        "checkedAt": "2026-11-28"
+      },
+      "depictedEntityIds": [
+        "character-rostam",
+        "character-king-of-hamavaran"
+      ],
+      "depictedEventIds": [],
+      "depictedContext": {
+        "kind": "later_artwork_of_literary_narrative",
+        "worldId": "world-shahnameh",
+        "scope": "A later manuscript painting of a scene of this story, catalogued by the museum as “Rustam Overpowers the King of Hamavaran”.",
+        "calendarDate": null
+      },
+      "creationDate": {
+        "label": "late 15th century",
+        "year": 1475,
+        "calendar": null,
+        "precision": "year",
+        "approximate": true,
+        "refersTo": "artwork_creation",
+        "uncertaintyBounds": null,
+        "era": "CE",
+        "calendarStatus": "not_specified_in_catalogue_metadata"
+      },
+      "spoilerLevel": 5,
+      "status": "external_reference_metadata_verified",
+      "sourceIds": [
+        "src-met-446290",
+        "src-met-open-access"
+      ],
+      "catalogTitle": "\"Rustam Overpowers the King of Hamavaran\", Folio from a Shahnama (Book of Kings)",
+      "accessionNumber": "13.160.2",
+      "creditLine": "Rogers Fund, 1913",
+      "caption": "A manuscript painting of rostam overpowers the king of Hamavaran, late 15th century.",
+      "altText": "Manuscript painting catalogued as \"Rustam Overpowers the King of Hamavaran\"; detailed visual description pending image review.",
+      "altTextStatus": "draft_pending_visual_review",
+      "deliveryStatus": "external_reference_only_not_bundled",
+      "digitalCaptureDate": null,
+      "uploadDate": null,
+      "publicationDate": null,
+      "sharedAt": null,
+      "demoRenderEligibility": {
+        "allowed": false,
+        "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      }
+    },
+    {
+      "id": "media-met-452634",
+      "type": "image",
+      "label": "Kay Kavus falls from the sky",
+      "url": "https://images.metmuseum.org/CRDImages/is/original/DP108558.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/452634",
+      "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
+      "rights": {
+        "status": "verified_open_access_metadata",
+        "license": "CC0-1.0",
+        "statement": "The Met collection API marks the object Public Domain; the Met Open Access policy applies CC0 to eligible images and basic data. This does not license all prose on the website.",
+        "sourceUrl": "https://www.metmuseum.org/hubs/open-access",
+        "checkedAt": "2026-11-28"
+      },
+      "depictedEntityIds": [
+        "character-kay-kavus"
+      ],
+      "depictedEventIds": [],
+      "depictedContext": {
+        "kind": "later_artwork_of_literary_narrative",
+        "worldId": "world-shahnameh",
+        "scope": "A later manuscript painting of a scene of this story, catalogued by the museum as “Kai Kavus Falls from the Sky”.",
+        "calendarDate": null
+      },
+      "creationDate": {
+        "label": "ca. 1330–40",
+        "year": 1305,
+        "calendar": null,
+        "precision": "year",
+        "approximate": true,
+        "refersTo": "artwork_creation",
+        "uncertaintyBounds": null,
+        "era": "CE",
+        "calendarStatus": "not_specified_in_catalogue_metadata"
+      },
+      "spoilerLevel": 5,
+      "status": "external_reference_metadata_verified",
+      "sourceIds": [
+        "src-met-452634",
+        "src-met-open-access"
+      ],
+      "catalogTitle": "\"Kai Kavus Falls from the Sky\", Folio from a Shahnama (Book of Kings) of Firdausi",
+      "accessionNumber": "1974.290.9",
+      "creditLine": "Bequest of Monroe C. Gutman, 1974",
+      "caption": "A manuscript painting of kay Kavus falls from the sky, ca. 1330–40.",
+      "altText": "Manuscript painting catalogued as \"Kai Kavus Falls from the Sky\"; detailed visual description pending image review.",
+      "altTextStatus": "draft_pending_visual_review",
+      "deliveryStatus": "external_reference_only_not_bundled",
+      "digitalCaptureDate": null,
+      "uploadDate": null,
+      "publicationDate": null,
+      "sharedAt": null,
+      "demoRenderEligibility": {
+        "allowed": false,
+        "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      }
+    },
+    {
+      "id": "media-met-452130",
+      "type": "image",
+      "label": "Kay Kavus rises to the sky",
+      "url": "https://images.metmuseum.org/CRDImages/is/original/DP107137.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/452130",
+      "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
+      "rights": {
+        "status": "verified_open_access_metadata",
+        "license": "CC0-1.0",
+        "statement": "The Met collection API marks the object Public Domain; the Met Open Access policy applies CC0 to eligible images and basic data. This does not license all prose on the website.",
+        "sourceUrl": "https://www.metmuseum.org/hubs/open-access",
+        "checkedAt": "2026-11-28"
+      },
+      "depictedEntityIds": [
+        "character-kay-kavus",
+        "character-eagles"
+      ],
+      "depictedEventIds": [],
+      "depictedContext": {
+        "kind": "later_artwork_of_literary_narrative",
+        "worldId": "world-shahnameh",
+        "scope": "A later manuscript painting of a scene of this story, catalogued by the museum as “Kai Kavus Ascends to the Sky”.",
+        "calendarDate": null
+      },
+      "creationDate": {
+        "label": "ca. 1525–30",
+        "year": 1500,
+        "calendar": null,
+        "precision": "year",
+        "approximate": true,
+        "refersTo": "artwork_creation",
+        "uncertaintyBounds": null,
+        "era": "CE",
+        "calendarStatus": "not_specified_in_catalogue_metadata"
+      },
+      "spoilerLevel": 5,
+      "status": "external_reference_metadata_verified",
+      "sourceIds": [
+        "src-met-452130",
+        "src-met-open-access"
+      ],
+      "catalogTitle": "\"Kai Kavus Ascends to the Sky\", Folio 134r from the Shahnama (Book of Kings) of Shah Tahmasp",
+      "accessionNumber": "1970.301.21",
+      "creditLine": "Gift of Arthur A. Houghton Jr., 1970",
+      "caption": "A manuscript painting of kay Kavus rises to the sky, ca. 1525–30.",
+      "altText": "Manuscript painting catalogued as \"Kai Kavus Ascends to the Sky\"; detailed visual description pending image review.",
+      "altTextStatus": "draft_pending_visual_review",
+      "deliveryStatus": "external_reference_only_not_bundled",
+      "digitalCaptureDate": null,
+      "uploadDate": null,
+      "publicationDate": null,
+      "sharedAt": null,
+      "demoRenderEligibility": {
+        "allowed": false,
+        "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      }
+    }
+  ]
 }

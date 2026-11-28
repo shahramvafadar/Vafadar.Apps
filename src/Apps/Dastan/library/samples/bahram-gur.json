@@ -538,6 +538,96 @@
       "passageLocator": "Object metadata and Public Domain marker. Do not use the catalog narrative as the base text.",
       "spoilerLevel": 0,
       "reuseNote": "Reference and original paraphrase only; no complete page, modern translation, or AI-generated summary copied."
+    },
+    {
+      "id": "src-met-452660",
+      "title": "Met object 452660",
+      "url": "https://www.metmuseum.org/art/collection/search/452660",
+      "kind": "museum_object_record",
+      "accessedAt": "2026-11-28",
+      "passageLocator": "Object metadata and Public Domain marker. Do not use the catalog narrative as the base text.",
+      "spoilerLevel": 0,
+      "reuseNote": "Reference and original paraphrase only; no complete page, modern translation, or AI-generated summary copied."
+    },
+    {
+      "id": "src-met-452171",
+      "title": "Met object 452171",
+      "url": "https://www.metmuseum.org/art/collection/search/452171",
+      "kind": "museum_object_record",
+      "accessedAt": "2026-11-28",
+      "passageLocator": "Object metadata and Public Domain marker. Do not use the catalog narrative as the base text.",
+      "spoilerLevel": 0,
+      "reuseNote": "Reference and original paraphrase only; no complete page, modern translation, or AI-generated summary copied."
+    },
+    {
+      "id": "src-met-452661",
+      "title": "Met object 452661",
+      "url": "https://www.metmuseum.org/art/collection/search/452661",
+      "kind": "museum_object_record",
+      "accessedAt": "2026-11-28",
+      "passageLocator": "Object metadata and Public Domain marker. Do not use the catalog narrative as the base text.",
+      "spoilerLevel": 4,
+      "reuseNote": "Reference and original paraphrase only; no complete page, modern translation, or AI-generated summary copied."
+    },
+    {
+      "id": "src-met-452763",
+      "title": "Met object 452763",
+      "url": "https://www.metmuseum.org/art/collection/search/452763",
+      "kind": "museum_object_record",
+      "accessedAt": "2026-11-28",
+      "passageLocator": "Object metadata and Public Domain marker. Do not use the catalog narrative as the base text.",
+      "spoilerLevel": 4,
+      "reuseNote": "Reference and original paraphrase only; no complete page, modern translation, or AI-generated summary copied."
+    },
+    {
+      "id": "src-met-452174",
+      "title": "Met object 452174",
+      "url": "https://www.metmuseum.org/art/collection/search/452174",
+      "kind": "museum_object_record",
+      "accessedAt": "2026-11-28",
+      "passageLocator": "Object metadata and Public Domain marker. Do not use the catalog narrative as the base text.",
+      "spoilerLevel": 4,
+      "reuseNote": "Reference and original paraphrase only; no complete page, modern translation, or AI-generated summary copied."
+    },
+    {
+      "id": "src-met-452172",
+      "title": "Met object 452172",
+      "url": "https://www.metmuseum.org/art/collection/search/452172",
+      "kind": "museum_object_record",
+      "accessedAt": "2026-11-28",
+      "passageLocator": "Object metadata and Public Domain marker. Do not use the catalog narrative as the base text.",
+      "spoilerLevel": 4,
+      "reuseNote": "Reference and original paraphrase only; no complete page, modern translation, or AI-generated summary copied."
+    },
+    {
+      "id": "src-met-452173",
+      "title": "Met object 452173",
+      "url": "https://www.metmuseum.org/art/collection/search/452173",
+      "kind": "museum_object_record",
+      "accessedAt": "2026-11-28",
+      "passageLocator": "Object metadata and Public Domain marker. Do not use the catalog narrative as the base text.",
+      "spoilerLevel": 4,
+      "reuseNote": "Reference and original paraphrase only; no complete page, modern translation, or AI-generated summary copied."
+    },
+    {
+      "id": "src-met-449005",
+      "title": "Met object 449005",
+      "url": "https://www.metmuseum.org/art/collection/search/449005",
+      "kind": "museum_object_record",
+      "accessedAt": "2026-11-28",
+      "passageLocator": "Object metadata and Public Domain marker. Do not use the catalog narrative as the base text.",
+      "spoilerLevel": 4,
+      "reuseNote": "Reference and original paraphrase only; no complete page, modern translation, or AI-generated summary copied."
+    },
+    {
+      "id": "src-met-449216",
+      "title": "Met object 449216",
+      "url": "https://www.metmuseum.org/art/collection/search/449216",
+      "kind": "museum_object_record",
+      "accessedAt": "2026-11-28",
+      "passageLocator": "Object metadata and Public Domain marker. Do not use the catalog narrative as the base text.",
+      "spoilerLevel": 4,
+      "reuseNote": "Reference and original paraphrase only; no complete page, modern translation, or AI-generated summary copied."
     }
   ],
   "entities": [
@@ -1486,6 +1576,522 @@
       "creditLine": "Rogers Fund, 1969",
       "caption": "A manuscript painting of bahram Gur and the daughters of Barzin, 1300–1330.",
       "altText": "Manuscript painting catalogued as \"Bahram Gur Entertained by the Daughters of Barzin\"; detailed visual description pending image review.",
+      "altTextStatus": "draft_pending_visual_review",
+      "deliveryStatus": "external_reference_only_not_bundled",
+      "digitalCaptureDate": null,
+      "uploadDate": null,
+      "publicationDate": null,
+      "sharedAt": null,
+      "demoRenderEligibility": {
+        "allowed": false,
+        "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      }
+    },
+    {
+      "id": "media-met-452660",
+      "type": "image",
+      "label": "Bahram Gur hunts the onager",
+      "url": "https://images.metmuseum.org/CRDImages/is/original/DP108582.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/452660",
+      "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
+      "rights": {
+        "status": "verified_open_access_metadata",
+        "license": "CC0-1.0",
+        "statement": "The Met collection API marks the object Public Domain; the Met Open Access policy applies CC0 to eligible images and basic data. This does not license all prose on the website.",
+        "sourceUrl": "https://www.metmuseum.org/hubs/open-access",
+        "checkedAt": "2026-11-28"
+      },
+      "depictedEntityIds": [
+        "character-bahram-v"
+      ],
+      "depictedEventIds": [],
+      "depictedContext": {
+        "kind": "later_artwork_of_literary_narrative",
+        "worldId": "world-shahnameh",
+        "scope": "A later manuscript painting of a scene of this story, catalogued by the museum as “Bahram Gur Hunts the Onager”.",
+        "calendarDate": null
+      },
+      "creationDate": {
+        "label": "ca. 1330–40",
+        "year": 1305,
+        "calendar": null,
+        "precision": "year",
+        "approximate": true,
+        "refersTo": "artwork_creation",
+        "uncertaintyBounds": null,
+        "era": "CE",
+        "calendarStatus": "not_specified_in_catalogue_metadata"
+      },
+      "spoilerLevel": 0,
+      "status": "external_reference_metadata_verified",
+      "sourceIds": [
+        "src-met-452660",
+        "src-met-open-access"
+      ],
+      "catalogTitle": "\"Bahram Gur Hunts the Onager\", Folio from a Shahnama (Book of Kings)",
+      "accessionNumber": "1974.290.35",
+      "creditLine": "Bequest of Monroe C. Gutman, 1974",
+      "caption": "A manuscript painting of bahram Gur hunts the onager, ca. 1330–40.",
+      "altText": "Manuscript painting catalogued as \"Bahram Gur Hunts the Onager\"; detailed visual description pending image review.",
+      "altTextStatus": "draft_pending_visual_review",
+      "deliveryStatus": "external_reference_only_not_bundled",
+      "digitalCaptureDate": null,
+      "uploadDate": null,
+      "publicationDate": null,
+      "sharedAt": null,
+      "demoRenderEligibility": {
+        "allowed": false,
+        "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      }
+    },
+    {
+      "id": "media-met-452171",
+      "type": "image",
+      "label": "Bahram Gur pins the coupling onagers",
+      "url": "https://images.metmuseum.org/CRDImages/is/original/DP107175.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/452171",
+      "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
+      "rights": {
+        "status": "verified_open_access_metadata",
+        "license": "CC0-1.0",
+        "statement": "The Met collection API marks the object Public Domain; the Met Open Access policy applies CC0 to eligible images and basic data. This does not license all prose on the website.",
+        "sourceUrl": "https://www.metmuseum.org/hubs/open-access",
+        "checkedAt": "2026-11-28"
+      },
+      "depictedEntityIds": [
+        "character-bahram-v"
+      ],
+      "depictedEventIds": [],
+      "depictedContext": {
+        "kind": "later_artwork_of_literary_narrative",
+        "worldId": "world-shahnameh",
+        "scope": "A later manuscript painting of a scene of this story, catalogued by the museum as “Bahram Gur Pins the Coupling Onagers”.",
+        "calendarDate": null
+      },
+      "creationDate": {
+        "label": "ca. 1530–35",
+        "year": 1505,
+        "calendar": null,
+        "precision": "year",
+        "approximate": true,
+        "refersTo": "artwork_creation",
+        "uncertaintyBounds": null,
+        "era": "CE",
+        "calendarStatus": "not_specified_in_catalogue_metadata"
+      },
+      "spoilerLevel": 0,
+      "status": "external_reference_metadata_verified",
+      "sourceIds": [
+        "src-met-452171",
+        "src-met-open-access"
+      ],
+      "catalogTitle": "\"Bahram Gur Pins the Coupling Onagers\", Folio 568r from the Shahnama (Book of Kings) of Shah Tahmasp",
+      "accessionNumber": "1970.301.62",
+      "creditLine": "Gift of Arthur A. Houghton Jr., 1970",
+      "caption": "A manuscript painting of bahram Gur pins the coupling onagers, ca. 1530–35.",
+      "altText": "Manuscript painting catalogued as \"Bahram Gur Pins the Coupling Onagers\"; detailed visual description pending image review.",
+      "altTextStatus": "draft_pending_visual_review",
+      "deliveryStatus": "external_reference_only_not_bundled",
+      "digitalCaptureDate": null,
+      "uploadDate": null,
+      "publicationDate": null,
+      "sharedAt": null,
+      "demoRenderEligibility": {
+        "allowed": false,
+        "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      }
+    },
+    {
+      "id": "media-met-452661",
+      "type": "image",
+      "label": "Bahram Gur slays a dragon",
+      "url": "https://images.metmuseum.org/CRDImages/is/original/DP108583.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/452661",
+      "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
+      "rights": {
+        "status": "verified_open_access_metadata",
+        "license": "CC0-1.0",
+        "statement": "The Met collection API marks the object Public Domain; the Met Open Access policy applies CC0 to eligible images and basic data. This does not license all prose on the website.",
+        "sourceUrl": "https://www.metmuseum.org/hubs/open-access",
+        "checkedAt": "2026-11-28"
+      },
+      "depictedEntityIds": [
+        "character-bahram-v"
+      ],
+      "depictedEventIds": [],
+      "depictedContext": {
+        "kind": "later_artwork_of_literary_narrative",
+        "worldId": "world-shahnameh",
+        "scope": "A later manuscript painting of a scene of this story, catalogued by the museum as “Bahram Gur Slays a Dragon”.",
+        "calendarDate": null
+      },
+      "creationDate": {
+        "label": "ca. 1330–40",
+        "year": 1305,
+        "calendar": null,
+        "precision": "year",
+        "approximate": true,
+        "refersTo": "artwork_creation",
+        "uncertaintyBounds": null,
+        "era": "CE",
+        "calendarStatus": "not_specified_in_catalogue_metadata"
+      },
+      "spoilerLevel": 4,
+      "status": "external_reference_metadata_verified",
+      "sourceIds": [
+        "src-met-452661",
+        "src-met-open-access"
+      ],
+      "catalogTitle": "\"Bahram Gur Slays a Dragon\", Folio from a Shahnama (Book of Kings)",
+      "accessionNumber": "1974.290.36",
+      "creditLine": "Bequest of Monroe C. Gutman, 1974",
+      "caption": "A manuscript painting of bahram Gur slays a dragon, ca. 1330–40.",
+      "altText": "Manuscript painting catalogued as \"Bahram Gur Slays a Dragon\"; detailed visual description pending image review.",
+      "altTextStatus": "draft_pending_visual_review",
+      "deliveryStatus": "external_reference_only_not_bundled",
+      "digitalCaptureDate": null,
+      "uploadDate": null,
+      "publicationDate": null,
+      "sharedAt": null,
+      "demoRenderEligibility": {
+        "allowed": false,
+        "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      }
+    },
+    {
+      "id": "media-met-452763",
+      "type": "image",
+      "label": "Bahram Gur slays the dragon",
+      "url": "https://images.metmuseum.org/CRDImages/is/original/DP215769.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/452763",
+      "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
+      "rights": {
+        "status": "verified_open_access_metadata",
+        "license": "CC0-1.0",
+        "statement": "The Met collection API marks the object Public Domain; the Met Open Access policy applies CC0 to eligible images and basic data. This does not license all prose on the website.",
+        "sourceUrl": "https://www.metmuseum.org/hubs/open-access",
+        "checkedAt": "2026-11-28"
+      },
+      "depictedEntityIds": [
+        "character-bahram-v"
+      ],
+      "depictedEventIds": [],
+      "depictedContext": {
+        "kind": "later_artwork_of_literary_narrative",
+        "worldId": "world-shahnameh",
+        "scope": "A later manuscript painting of a scene of this story, catalogued by the museum as “Bahram Gur Slays the Dragon”.",
+        "calendarDate": null
+      },
+      "creationDate": {
+        "label": "second half 17th century",
+        "year": 1650,
+        "calendar": null,
+        "precision": "year",
+        "approximate": true,
+        "refersTo": "artwork_creation",
+        "uncertaintyBounds": null,
+        "era": "CE",
+        "calendarStatus": "not_specified_in_catalogue_metadata"
+      },
+      "spoilerLevel": 4,
+      "status": "external_reference_metadata_verified",
+      "sourceIds": [
+        "src-met-452763",
+        "src-met-open-access"
+      ],
+      "catalogTitle": "\"Bahram Gur Slays the Dragon\", Folio from a Shahnama (Book of Kings)",
+      "accessionNumber": "1975.192.22",
+      "creditLine": "Gift of Richard Ettinghausen, 1975",
+      "caption": "A manuscript painting of bahram Gur slays the dragon, second half 17th century.",
+      "altText": "Manuscript painting catalogued as \"Bahram Gur Slays the Dragon\"; detailed visual description pending image review.",
+      "altTextStatus": "draft_pending_visual_review",
+      "deliveryStatus": "external_reference_only_not_bundled",
+      "digitalCaptureDate": null,
+      "uploadDate": null,
+      "publicationDate": null,
+      "sharedAt": null,
+      "demoRenderEligibility": {
+        "allowed": false,
+        "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      }
+    },
+    {
+      "id": "media-met-452174",
+      "type": "image",
+      "label": "Bahram Gur slays the rhino-wolf",
+      "url": "https://images.metmuseum.org/CRDImages/is/original/DP107178.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/452174",
+      "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
+      "rights": {
+        "status": "verified_open_access_metadata",
+        "license": "CC0-1.0",
+        "statement": "The Met collection API marks the object Public Domain; the Met Open Access policy applies CC0 to eligible images and basic data. This does not license all prose on the website.",
+        "sourceUrl": "https://www.metmuseum.org/hubs/open-access",
+        "checkedAt": "2026-11-28"
+      },
+      "depictedEntityIds": [
+        "character-bahram-v"
+      ],
+      "depictedEventIds": [],
+      "depictedContext": {
+        "kind": "later_artwork_of_literary_narrative",
+        "worldId": "world-shahnameh",
+        "scope": "A later manuscript painting of a scene of this story, catalogued by the museum as “Bahram Gur Slays the Rhino-Wolf”.",
+        "calendarDate": null
+      },
+      "creationDate": {
+        "label": "ca. 1530–35",
+        "year": 1505,
+        "calendar": null,
+        "precision": "year",
+        "approximate": true,
+        "refersTo": "artwork_creation",
+        "uncertaintyBounds": null,
+        "era": "CE",
+        "calendarStatus": "not_specified_in_catalogue_metadata"
+      },
+      "spoilerLevel": 4,
+      "status": "external_reference_metadata_verified",
+      "sourceIds": [
+        "src-met-452174",
+        "src-met-open-access"
+      ],
+      "catalogTitle": "\"Bahram Gur Slays the Rhino-Wolf\", Folio 586r from the Shahnama (Book of Kings) of Shah Tahmasp",
+      "accessionNumber": "1970.301.65",
+      "creditLine": "Gift of Arthur A. Houghton Jr., 1970",
+      "caption": "A manuscript painting of bahram Gur slays the rhino-wolf, ca. 1530–35.",
+      "altText": "Manuscript painting catalogued as \"Bahram Gur Slays the Rhino-Wolf\"; detailed visual description pending image review.",
+      "altTextStatus": "draft_pending_visual_review",
+      "deliveryStatus": "external_reference_only_not_bundled",
+      "digitalCaptureDate": null,
+      "uploadDate": null,
+      "publicationDate": null,
+      "sharedAt": null,
+      "demoRenderEligibility": {
+        "allowed": false,
+        "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      }
+    },
+    {
+      "id": "media-met-452172",
+      "type": "image",
+      "label": "Bahram Gur advances by stealth against the Khaqan",
+      "url": "https://images.metmuseum.org/CRDImages/is/original/DP107176.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/452172",
+      "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
+      "rights": {
+        "status": "verified_open_access_metadata",
+        "license": "CC0-1.0",
+        "statement": "The Met collection API marks the object Public Domain; the Met Open Access policy applies CC0 to eligible images and basic data. This does not license all prose on the website.",
+        "sourceUrl": "https://www.metmuseum.org/hubs/open-access",
+        "checkedAt": "2026-11-28"
+      },
+      "depictedEntityIds": [
+        "character-bahram-v",
+        "character-khaqan-of-bahram-gur"
+      ],
+      "depictedEventIds": [],
+      "depictedContext": {
+        "kind": "later_artwork_of_literary_narrative",
+        "worldId": "world-shahnameh",
+        "scope": "A later manuscript painting of a scene of this story, catalogued by the museum as “Bahram Gur Advances by Stealth against the Khaqan”.",
+        "calendarDate": null
+      },
+      "creationDate": {
+        "label": "ca. 1530–35",
+        "year": 1505,
+        "calendar": null,
+        "precision": "year",
+        "approximate": true,
+        "refersTo": "artwork_creation",
+        "uncertaintyBounds": null,
+        "era": "CE",
+        "calendarStatus": "not_specified_in_catalogue_metadata"
+      },
+      "spoilerLevel": 4,
+      "status": "external_reference_metadata_verified",
+      "sourceIds": [
+        "src-met-452172",
+        "src-met-open-access"
+      ],
+      "catalogTitle": "\"Bahram Gur Advances by Stealth against the Khaqan,\" Folio 577v  from the Shahnama (Book of Kings) of Shah Tahmasp",
+      "accessionNumber": "1970.301.63",
+      "creditLine": "Gift of Arthur A. Houghton Jr., 1970",
+      "caption": "A manuscript painting of bahram Gur advances by stealth against the Khaqan, ca. 1530–35.",
+      "altText": "Manuscript painting catalogued as \"Bahram Gur Advances by Stealth against the Khaqan,\" Folio 577v  from the Shahnama (Book of Kings) of Shah Tahmasp; detailed visual description pending image review.",
+      "altTextStatus": "draft_pending_visual_review",
+      "deliveryStatus": "external_reference_only_not_bundled",
+      "digitalCaptureDate": null,
+      "uploadDate": null,
+      "publicationDate": null,
+      "sharedAt": null,
+      "demoRenderEligibility": {
+        "allowed": false,
+        "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      }
+    },
+    {
+      "id": "media-met-452173",
+      "type": "image",
+      "label": "The Khaqan captive before Bahram Gur",
+      "url": "https://images.metmuseum.org/CRDImages/is/original/DP107177.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/452173",
+      "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
+      "rights": {
+        "status": "verified_open_access_metadata",
+        "license": "CC0-1.0",
+        "statement": "The Met collection API marks the object Public Domain; the Met Open Access policy applies CC0 to eligible images and basic data. This does not license all prose on the website.",
+        "sourceUrl": "https://www.metmuseum.org/hubs/open-access",
+        "checkedAt": "2026-11-28"
+      },
+      "depictedEntityIds": [
+        "character-bahram-v",
+        "character-khaqan-of-bahram-gur"
+      ],
+      "depictedEventIds": [],
+      "depictedContext": {
+        "kind": "later_artwork_of_literary_narrative",
+        "worldId": "world-shahnameh",
+        "scope": "A later manuscript painting of a scene of this story, catalogued by the museum as “The Khaqan Captive Before Bahram Gur”.",
+        "calendarDate": null
+      },
+      "creationDate": {
+        "label": "ca. 1530–35",
+        "year": 1505,
+        "calendar": null,
+        "precision": "year",
+        "approximate": true,
+        "refersTo": "artwork_creation",
+        "uncertaintyBounds": null,
+        "era": "CE",
+        "calendarStatus": "not_specified_in_catalogue_metadata"
+      },
+      "spoilerLevel": 4,
+      "status": "external_reference_metadata_verified",
+      "sourceIds": [
+        "src-met-452173",
+        "src-met-open-access"
+      ],
+      "catalogTitle": "\"The Khaqan Captive Before Bahram Gur\", Folio 578r from the Shahnama (Book of Kings) of Shah Tahmasp",
+      "accessionNumber": "1970.301.64",
+      "creditLine": "Gift of Arthur A. Houghton Jr., 1970",
+      "caption": "A manuscript painting of the Khaqan captive before Bahram Gur, ca. 1530–35.",
+      "altText": "Manuscript painting catalogued as \"The Khaqan Captive Before Bahram Gur\"; detailed visual description pending image review.",
+      "altTextStatus": "draft_pending_visual_review",
+      "deliveryStatus": "external_reference_only_not_bundled",
+      "digitalCaptureDate": null,
+      "uploadDate": null,
+      "publicationDate": null,
+      "sharedAt": null,
+      "demoRenderEligibility": {
+        "allowed": false,
+        "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      }
+    },
+    {
+      "id": "media-met-449005",
+      "type": "image",
+      "label": "Bahram Gur wrestles at the court of Shangal",
+      "url": "https://images.metmuseum.org/CRDImages/is/original/DP215667.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/449005",
+      "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
+      "rights": {
+        "status": "verified_open_access_metadata",
+        "license": "CC0-1.0",
+        "statement": "The Met collection API marks the object Public Domain; the Met Open Access policy applies CC0 to eligible images and basic data. This does not license all prose on the website.",
+        "sourceUrl": "https://www.metmuseum.org/hubs/open-access",
+        "checkedAt": "2026-11-28"
+      },
+      "depictedEntityIds": [
+        "character-bahram-v",
+        "character-shangal-of-bahram-gur"
+      ],
+      "depictedEventIds": [],
+      "depictedContext": {
+        "kind": "later_artwork_of_literary_narrative",
+        "worldId": "world-shahnameh",
+        "scope": "A later manuscript painting of a scene of this story, catalogued by the museum as “Bahram Gur Exhibiting his Prowess in Wrestling at the Court of Shangul, King of India”.",
+        "calendarDate": null
+      },
+      "creationDate": {
+        "label": "ca. 1300–30",
+        "year": 1275,
+        "calendar": null,
+        "precision": "year",
+        "approximate": true,
+        "refersTo": "artwork_creation",
+        "uncertaintyBounds": null,
+        "era": "CE",
+        "calendarStatus": "not_specified_in_catalogue_metadata"
+      },
+      "spoilerLevel": 4,
+      "status": "external_reference_metadata_verified",
+      "sourceIds": [
+        "src-met-449005",
+        "src-met-open-access"
+      ],
+      "catalogTitle": "\"Bahram Gur Exhibiting his Prowess in Wrestling at the Court of Shangul, King of India\", Folio from the First Small Shahnama (Book of Kings)",
+      "accessionNumber": "34.24.6",
+      "creditLine": "Purchase, Joseph Pulitzer Bequest, 1934",
+      "caption": "A manuscript painting of bahram Gur wrestles at the court of Shangal, ca. 1300–30.",
+      "altText": "Manuscript painting catalogued as \"Bahram Gur Exhibiting his Prowess in Wrestling at the Court of Shangul, King of India\"; detailed visual description pending image review.",
+      "altTextStatus": "draft_pending_visual_review",
+      "deliveryStatus": "external_reference_only_not_bundled",
+      "digitalCaptureDate": null,
+      "uploadDate": null,
+      "publicationDate": null,
+      "sharedAt": null,
+      "demoRenderEligibility": {
+        "allowed": false,
+        "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      }
+    },
+    {
+      "id": "media-met-449216",
+      "type": "image",
+      "label": "Bahram Gur meets a princess",
+      "url": "https://images.metmuseum.org/CRDImages/is/original/DP215763.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/449216",
+      "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
+      "rights": {
+        "status": "verified_open_access_metadata",
+        "license": "CC0-1.0",
+        "statement": "The Met collection API marks the object Public Domain; the Met Open Access policy applies CC0 to eligible images and basic data. This does not license all prose on the website.",
+        "sourceUrl": "https://www.metmuseum.org/hubs/open-access",
+        "checkedAt": "2026-11-28"
+      },
+      "depictedEntityIds": [
+        "character-bahram-v"
+      ],
+      "depictedEventIds": [],
+      "depictedContext": {
+        "kind": "later_artwork_of_literary_narrative",
+        "worldId": "world-shahnameh",
+        "scope": "A later manuscript painting of a scene of this story, catalogued by the museum as “Meeting of Bahram Gur with a Princess”.",
+        "calendarDate": null
+      },
+      "creationDate": {
+        "label": "mid-16th century",
+        "year": 1525,
+        "calendar": null,
+        "precision": "year",
+        "approximate": true,
+        "refersTo": "artwork_creation",
+        "uncertaintyBounds": null,
+        "era": "CE",
+        "calendarStatus": "not_specified_in_catalogue_metadata"
+      },
+      "spoilerLevel": 4,
+      "status": "external_reference_metadata_verified",
+      "sourceIds": [
+        "src-met-449216",
+        "src-met-open-access"
+      ],
+      "catalogTitle": "\"Meeting of Bahram Gur with a Princess\", Folio from a Shahnama (Book of Kings)",
+      "accessionNumber": "38.13",
+      "creditLine": "Rogers Fund, 1938",
+      "caption": "A manuscript painting of bahram Gur meets a princess, mid-16th century.",
+      "altText": "Manuscript painting catalogued as \"Meeting of Bahram Gur with a Princess\"; detailed visual description pending image review.",
       "altTextStatus": "draft_pending_visual_review",
       "deliveryStatus": "external_reference_only_not_bundled",
       "digitalCaptureDate": null,

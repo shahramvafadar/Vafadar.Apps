@@ -281,6 +281,106 @@
       "passageLocator": "Object metadata and Public Domain marker. Do not use the catalog narrative as the base text.",
       "spoilerLevel": 5,
       "reuseNote": "Reference and original paraphrase only; no complete page, modern translation, or AI-generated summary copied."
+    },
+    {
+      "id": "src-met-452632",
+      "title": "Met object 452632",
+      "url": "https://www.metmuseum.org/art/collection/search/452632",
+      "kind": "museum_object_record",
+      "accessedAt": "2026-11-28",
+      "passageLocator": "Object metadata and Public Domain marker. Do not use the catalog narrative as the base text.",
+      "spoilerLevel": 5,
+      "reuseNote": "Reference and original paraphrase only; no complete page, modern translation, or AI-generated summary copied."
+    },
+    {
+      "id": "src-met-452766",
+      "title": "Met object 452766",
+      "url": "https://www.metmuseum.org/art/collection/search/452766",
+      "kind": "museum_object_record",
+      "accessedAt": "2026-11-28",
+      "passageLocator": "Object metadata and Public Domain marker. Do not use the catalog narrative as the base text.",
+      "spoilerLevel": 5,
+      "reuseNote": "Reference and original paraphrase only; no complete page, modern translation, or AI-generated summary copied."
+    },
+    {
+      "id": "src-met-447305",
+      "title": "Met object 447305",
+      "url": "https://www.metmuseum.org/art/collection/search/447305",
+      "kind": "museum_object_record",
+      "accessedAt": "2026-11-28",
+      "passageLocator": "Object metadata and Public Domain marker. Do not use the catalog narrative as the base text.",
+      "spoilerLevel": 2,
+      "reuseNote": "Reference and original paraphrase only; no complete page, modern translation, or AI-generated summary copied."
+    },
+    {
+      "id": "src-met-452049",
+      "title": "Met object 452049",
+      "url": "https://www.metmuseum.org/art/collection/search/452049",
+      "kind": "museum_object_record",
+      "accessedAt": "2026-11-28",
+      "passageLocator": "Object metadata and Public Domain marker. Do not use the catalog narrative as the base text.",
+      "spoilerLevel": 2,
+      "reuseNote": "Reference and original paraphrase only; no complete page, modern translation, or AI-generated summary copied."
+    },
+    {
+      "id": "src-met-446293",
+      "title": "Met object 446293",
+      "url": "https://www.metmuseum.org/art/collection/search/446293",
+      "kind": "museum_object_record",
+      "accessedAt": "2026-11-28",
+      "passageLocator": "Object metadata and Public Domain marker. Do not use the catalog narrative as the base text.",
+      "spoilerLevel": 2,
+      "reuseNote": "Reference and original paraphrase only; no complete page, modern translation, or AI-generated summary copied."
+    },
+    {
+      "id": "src-met-452048",
+      "title": "Met object 452048",
+      "url": "https://www.metmuseum.org/art/collection/search/452048",
+      "kind": "museum_object_record",
+      "accessedAt": "2026-11-28",
+      "passageLocator": "Object metadata and Public Domain marker. Do not use the catalog narrative as the base text.",
+      "spoilerLevel": 2,
+      "reuseNote": "Reference and original paraphrase only; no complete page, modern translation, or AI-generated summary copied."
+    },
+    {
+      "id": "src-met-454874",
+      "title": "Met object 454874",
+      "url": "https://www.metmuseum.org/art/collection/search/454874",
+      "kind": "museum_object_record",
+      "accessedAt": "2026-11-28",
+      "passageLocator": "Object metadata and Public Domain marker. Do not use the catalog narrative as the base text.",
+      "spoilerLevel": 5,
+      "reuseNote": "Reference and original paraphrase only; no complete page, modern translation, or AI-generated summary copied."
+    },
+    {
+      "id": "src-met-452126",
+      "title": "Met object 452126",
+      "url": "https://www.metmuseum.org/art/collection/search/452126",
+      "kind": "museum_object_record",
+      "accessedAt": "2026-11-28",
+      "passageLocator": "Object metadata and Public Domain marker. Do not use the catalog narrative as the base text.",
+      "spoilerLevel": 5,
+      "reuseNote": "Reference and original paraphrase only; no complete page, modern translation, or AI-generated summary copied."
+    },
+    {
+      "id": "src-met-447303",
+      "title": "Met object 447303",
+      "url": "https://www.metmuseum.org/art/collection/search/447303",
+      "kind": "museum_object_record",
+      "accessedAt": "2026-11-28",
+      "passageLocator": "Object metadata and Public Domain marker. Do not use the catalog narrative as the base text.",
+      "spoilerLevel": 5,
+      "reuseNote": "Reference and original paraphrase only; no complete page, modern translation, or AI-generated summary copied."
+    },
+    {
+      "id": "src-met-452128",
+      "title": "Met object 452128",
+      "url": "https://www.metmuseum.org/art/collection/search/452128",
+      "kind": "museum_object_record",
+      "accessedAt": "2026-11-28",
+      "passageLocator": "Object metadata and Public Domain marker. Do not use the catalog narrative as the base text.",
+      "spoilerLevel": 5,
+      "reuseNote": "Reference and original paraphrase only; no complete page, modern translation, or AI-generated summary copied."
     }
   ],
   "entities": [
@@ -2491,6 +2591,587 @@
       "creditLine": "Purchase, Rogers Fund and Joseph V. McMullan Gift, 1965",
       "caption": "A manuscript painting of rostam slays the White Demon, 1560–80.",
       "altText": "Manuscript painting catalogued as \"Rustam Slays the White Div\"; detailed visual description pending image review.",
+      "altTextStatus": "draft_pending_visual_review",
+      "deliveryStatus": "external_reference_only_not_bundled",
+      "digitalCaptureDate": null,
+      "uploadDate": null,
+      "publicationDate": null,
+      "sharedAt": null,
+      "demoRenderEligibility": {
+        "allowed": false,
+        "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      }
+    },
+    {
+      "id": "media-met-452632",
+      "type": "image",
+      "label": "Rostam kills the White Demon",
+      "url": "https://images.metmuseum.org/CRDImages/is/original/DP108556.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/452632",
+      "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
+      "rights": {
+        "status": "verified_open_access_metadata",
+        "license": "CC0-1.0",
+        "statement": "The Met collection API marks the object Public Domain; the Met Open Access policy applies CC0 to eligible images and basic data. This does not license all prose on the website.",
+        "sourceUrl": "https://www.metmuseum.org/hubs/open-access",
+        "checkedAt": "2026-11-28"
+      },
+      "depictedEntityIds": [
+        "character-rostam",
+        "character-white-demon"
+      ],
+      "depictedEventIds": [],
+      "depictedContext": {
+        "kind": "later_artwork_of_literary_narrative",
+        "worldId": "world-shahnameh",
+        "scope": "A later manuscript painting of a scene of this story, catalogued by the museum as “Rustam Kills the White Div”.",
+        "calendarDate": null
+      },
+      "creationDate": {
+        "label": "ca. 1330–40",
+        "year": 1305,
+        "calendar": null,
+        "precision": "year",
+        "approximate": true,
+        "refersTo": "artwork_creation",
+        "uncertaintyBounds": null,
+        "era": "CE",
+        "calendarStatus": "not_specified_in_catalogue_metadata"
+      },
+      "spoilerLevel": 5,
+      "status": "external_reference_metadata_verified",
+      "sourceIds": [
+        "src-met-452632",
+        "src-met-open-access"
+      ],
+      "catalogTitle": "\"Rustam Kills the White Div\", Folio from a Shahnama (Book of Kings)",
+      "accessionNumber": "1974.290.7",
+      "creditLine": "Bequest of Monroe C. Gutman, 1974",
+      "caption": "A manuscript painting of rostam kills the White Demon, ca. 1330–40.",
+      "altText": "Manuscript painting catalogued as \"Rustam Kills the White Div\"; detailed visual description pending image review.",
+      "altTextStatus": "draft_pending_visual_review",
+      "deliveryStatus": "external_reference_only_not_bundled",
+      "digitalCaptureDate": null,
+      "uploadDate": null,
+      "publicationDate": null,
+      "sharedAt": null,
+      "demoRenderEligibility": {
+        "allowed": false,
+        "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      }
+    },
+    {
+      "id": "media-met-452766",
+      "type": "image",
+      "label": "Rostam’s seventh labour: the White Demon",
+      "url": "https://images.metmuseum.org/CRDImages/is/original/DP215923.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/452766",
+      "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
+      "rights": {
+        "status": "verified_open_access_metadata",
+        "license": "CC0-1.0",
+        "statement": "The Met collection API marks the object Public Domain; the Met Open Access policy applies CC0 to eligible images and basic data. This does not license all prose on the website.",
+        "sourceUrl": "https://www.metmuseum.org/hubs/open-access",
+        "checkedAt": "2026-11-28"
+      },
+      "depictedEntityIds": [
+        "character-rostam",
+        "character-white-demon"
+      ],
+      "depictedEventIds": [],
+      "depictedContext": {
+        "kind": "later_artwork_of_literary_narrative",
+        "worldId": "world-shahnameh",
+        "scope": "A later manuscript painting of a scene of this story, catalogued by the museum as “Rustam's Seventh Course: He Kills the White Div\", ”.",
+        "calendarDate": null
+      },
+      "creationDate": {
+        "label": "dated 1077 AH/1666–67 CE",
+        "year": 1666,
+        "calendar": null,
+        "precision": "year",
+        "approximate": true,
+        "refersTo": "artwork_creation",
+        "uncertaintyBounds": null,
+        "era": "CE",
+        "calendarStatus": "not_specified_in_catalogue_metadata"
+      },
+      "spoilerLevel": 5,
+      "status": "external_reference_metadata_verified",
+      "sourceIds": [
+        "src-met-452766",
+        "src-met-open-access"
+      ],
+      "catalogTitle": "\"Rustam's Seventh Course: He Kills the White Div\",  Folio from a Shahnama (Book of Kings)",
+      "accessionNumber": "1975.192.25",
+      "creditLine": "Gift of Richard Ettinghausen, 1975",
+      "caption": "A manuscript painting of rostam’s seventh labour: the White Demon, dated 1077 AH/1666–67 CE.",
+      "altText": "Manuscript painting catalogued as \"Rustam's Seventh Course: He Kills the White Div\",  Folio from a Shahnama (Book of Kings); detailed visual description pending image review.",
+      "altTextStatus": "draft_pending_visual_review",
+      "deliveryStatus": "external_reference_only_not_bundled",
+      "digitalCaptureDate": null,
+      "uploadDate": null,
+      "publicationDate": null,
+      "sharedAt": null,
+      "demoRenderEligibility": {
+        "allowed": false,
+        "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      }
+    },
+    {
+      "id": "media-met-447305",
+      "type": "image",
+      "label": "Rostam’s first labour: Rakhsh kills a lion",
+      "url": "https://images.metmuseum.org/CRDImages/is/original/DP215845.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/447305",
+      "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
+      "rights": {
+        "status": "verified_open_access_metadata",
+        "license": "CC0-1.0",
+        "statement": "The Met collection API marks the object Public Domain; the Met Open Access policy applies CC0 to eligible images and basic data. This does not license all prose on the website.",
+        "sourceUrl": "https://www.metmuseum.org/hubs/open-access",
+        "checkedAt": "2026-11-28"
+      },
+      "depictedEntityIds": [
+        "character-rakhsh"
+      ],
+      "depictedEventIds": [],
+      "depictedContext": {
+        "kind": "later_artwork_of_literary_narrative",
+        "worldId": "world-shahnameh",
+        "scope": "A later manuscript painting of a scene of this story, catalogued by the museum as “Rustam's First Course: Rakhsh Kills a Lion”.",
+        "calendarDate": null
+      },
+      "creationDate": {
+        "label": "ca. 1430–40",
+        "year": 1405,
+        "calendar": null,
+        "precision": "year",
+        "approximate": true,
+        "refersTo": "artwork_creation",
+        "uncertaintyBounds": null,
+        "era": "CE",
+        "calendarStatus": "not_specified_in_catalogue_metadata"
+      },
+      "spoilerLevel": 2,
+      "status": "external_reference_metadata_verified",
+      "sourceIds": [
+        "src-met-447305",
+        "src-met-open-access"
+      ],
+      "catalogTitle": "\"Rustam's First Course: Rakhsh Kills a Lion\", Folio from a Shahnama (Book of Kings)",
+      "accessionNumber": "20.120.246",
+      "creditLine": "The Grinnell Collection, Bequest of William Milne Grinnell, 1920",
+      "caption": "A manuscript painting of rostam’s first labour: Rakhsh kills a lion, ca. 1430–40.",
+      "altText": "Manuscript painting catalogued as \"Rustam's First Course: Rakhsh Kills a Lion\"; detailed visual description pending image review.",
+      "altTextStatus": "draft_pending_visual_review",
+      "deliveryStatus": "external_reference_only_not_bundled",
+      "digitalCaptureDate": null,
+      "uploadDate": null,
+      "publicationDate": null,
+      "sharedAt": null,
+      "demoRenderEligibility": {
+        "allowed": false,
+        "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      }
+    },
+    {
+      "id": "media-met-452049",
+      "type": "image",
+      "label": "Rakhsh kills a lion while Rostam sleeps",
+      "url": "https://images.metmuseum.org/CRDImages/is/original/sf69-74-9a.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/452049",
+      "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
+      "rights": {
+        "status": "verified_open_access_metadata",
+        "license": "CC0-1.0",
+        "statement": "The Met collection API marks the object Public Domain; the Met Open Access policy applies CC0 to eligible images and basic data. This does not license all prose on the website.",
+        "sourceUrl": "https://www.metmuseum.org/hubs/open-access",
+        "checkedAt": "2026-11-28"
+      },
+      "depictedEntityIds": [
+        "character-rakhsh",
+        "character-rostam"
+      ],
+      "depictedEventIds": [],
+      "depictedContext": {
+        "kind": "later_artwork_of_literary_narrative",
+        "worldId": "world-shahnameh",
+        "scope": "A later manuscript painting of a scene of this story, catalogued by the museum as “Rakhsh Kills a Lion while Rustam is Asleep”.",
+        "calendarDate": null
+      },
+      "creationDate": {
+        "label": "ca. 1300–30",
+        "year": 1275,
+        "calendar": null,
+        "precision": "year",
+        "approximate": true,
+        "refersTo": "artwork_creation",
+        "uncertaintyBounds": null,
+        "era": "CE",
+        "calendarStatus": "not_specified_in_catalogue_metadata"
+      },
+      "spoilerLevel": 2,
+      "status": "external_reference_metadata_verified",
+      "sourceIds": [
+        "src-met-452049",
+        "src-met-open-access"
+      ],
+      "catalogTitle": "\"Rakhsh Kills a Lion while Rustam is Asleep\", Folio from a Shahnama (Book of Kings) of Firdausi",
+      "accessionNumber": "69.74.9",
+      "creditLine": "Rogers Fund, 1969",
+      "caption": "A manuscript painting of rakhsh kills a lion while Rostam sleeps, ca. 1300–30.",
+      "altText": "Manuscript painting catalogued as \"Rakhsh Kills a Lion while Rustam is Asleep\"; detailed visual description pending image review.",
+      "altTextStatus": "draft_pending_visual_review",
+      "deliveryStatus": "external_reference_only_not_bundled",
+      "digitalCaptureDate": null,
+      "uploadDate": null,
+      "publicationDate": null,
+      "sharedAt": null,
+      "demoRenderEligibility": {
+        "allowed": false,
+        "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      }
+    },
+    {
+      "id": "media-met-446293",
+      "type": "image",
+      "label": "Rakhsh saves Rostam from a lion",
+      "url": "https://images.metmuseum.org/CRDImages/is/original/DP215775.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/446293",
+      "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
+      "rights": {
+        "status": "verified_open_access_metadata",
+        "license": "CC0-1.0",
+        "statement": "The Met collection API marks the object Public Domain; the Met Open Access policy applies CC0 to eligible images and basic data. This does not license all prose on the website.",
+        "sourceUrl": "https://www.metmuseum.org/hubs/open-access",
+        "checkedAt": "2026-11-28"
+      },
+      "depictedEntityIds": [
+        "character-rakhsh",
+        "character-rostam"
+      ],
+      "depictedEventIds": [],
+      "depictedContext": {
+        "kind": "later_artwork_of_literary_narrative",
+        "worldId": "world-shahnameh",
+        "scope": "A later manuscript painting of a scene of this story, catalogued by the museum as “Rustam Saved by his Horse Rakhsh from an Attacking Lion”.",
+        "calendarDate": null
+      },
+      "creationDate": {
+        "label": "late 15th century",
+        "year": 1475,
+        "calendar": null,
+        "precision": "year",
+        "approximate": true,
+        "refersTo": "artwork_creation",
+        "uncertaintyBounds": null,
+        "era": "CE",
+        "calendarStatus": "not_specified_in_catalogue_metadata"
+      },
+      "spoilerLevel": 2,
+      "status": "external_reference_metadata_verified",
+      "sourceIds": [
+        "src-met-446293",
+        "src-met-open-access"
+      ],
+      "catalogTitle": "\"Rustam Saved by his Horse Rakhsh from an Attacking Lion\", Folio from a Shahnama (Book of Kings) of Firdausi",
+      "accessionNumber": "13.160.6",
+      "creditLine": "Rogers Fund, 1913",
+      "caption": "A manuscript painting of rakhsh saves Rostam from a lion, late 15th century.",
+      "altText": "Manuscript painting catalogued as \"Rustam Saved by his Horse Rakhsh from an Attacking Lion\"; detailed visual description pending image review.",
+      "altTextStatus": "draft_pending_visual_review",
+      "deliveryStatus": "external_reference_only_not_bundled",
+      "digitalCaptureDate": null,
+      "uploadDate": null,
+      "publicationDate": null,
+      "sharedAt": null,
+      "demoRenderEligibility": {
+        "allowed": false,
+        "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      }
+    },
+    {
+      "id": "media-met-452048",
+      "type": "image",
+      "label": "How Rostam found a spring",
+      "url": "https://images.metmuseum.org/CRDImages/is/original/DP164673.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/452048",
+      "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
+      "rights": {
+        "status": "verified_open_access_metadata",
+        "license": "CC0-1.0",
+        "statement": "The Met collection API marks the object Public Domain; the Met Open Access policy applies CC0 to eligible images and basic data. This does not license all prose on the website.",
+        "sourceUrl": "https://www.metmuseum.org/hubs/open-access",
+        "checkedAt": "2026-11-28"
+      },
+      "depictedEntityIds": [
+        "character-rostam",
+        "character-ram"
+      ],
+      "depictedEventIds": [],
+      "depictedContext": {
+        "kind": "later_artwork_of_literary_narrative",
+        "worldId": "world-shahnameh",
+        "scope": "A later manuscript painting of a scene of this story, catalogued by the museum as “How Rustam Found a Spring”.",
+        "calendarDate": null
+      },
+      "creationDate": {
+        "label": "ca. 1300–30",
+        "year": 1275,
+        "calendar": null,
+        "precision": "year",
+        "approximate": true,
+        "refersTo": "artwork_creation",
+        "uncertaintyBounds": null,
+        "era": "CE",
+        "calendarStatus": "not_specified_in_catalogue_metadata"
+      },
+      "spoilerLevel": 2,
+      "status": "external_reference_metadata_verified",
+      "sourceIds": [
+        "src-met-452048",
+        "src-met-open-access"
+      ],
+      "catalogTitle": "\"How Rustam Found a Spring\", Folio from a Shahnama (Book of Kings) of Firdausi",
+      "accessionNumber": "69.74.8",
+      "creditLine": "Rogers Fund, 1969",
+      "caption": "A manuscript painting of how Rostam found a spring, ca. 1300–30.",
+      "altText": "Manuscript painting catalogued as \"How Rustam Found a Spring\"; detailed visual description pending image review.",
+      "altTextStatus": "draft_pending_visual_review",
+      "deliveryStatus": "external_reference_only_not_bundled",
+      "digitalCaptureDate": null,
+      "uploadDate": null,
+      "publicationDate": null,
+      "sharedAt": null,
+      "demoRenderEligibility": {
+        "allowed": false,
+        "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      }
+    },
+    {
+      "id": "media-met-454874",
+      "type": "image",
+      "label": "Rostam’s third labour: the dragon",
+      "url": "https://images.metmuseum.org/CRDImages/is/original/DP215910.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/454874",
+      "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
+      "rights": {
+        "status": "verified_open_access_metadata",
+        "license": "CC0-1.0",
+        "statement": "The Met collection API marks the object Public Domain; the Met Open Access policy applies CC0 to eligible images and basic data. This does not license all prose on the website.",
+        "sourceUrl": "https://www.metmuseum.org/hubs/open-access",
+        "checkedAt": "2026-11-28"
+      },
+      "depictedEntityIds": [
+        "character-rostam",
+        "character-dragon"
+      ],
+      "depictedEventIds": [],
+      "depictedContext": {
+        "kind": "later_artwork_of_literary_narrative",
+        "worldId": "world-shahnameh",
+        "scope": "A later manuscript painting of a scene of this story, catalogued by the museum as “Rustam Fights the Dragon (Rustam's Third Course)”.",
+        "calendarDate": null
+      },
+      "creationDate": {
+        "label": "ca. 1330–40",
+        "year": 1305,
+        "calendar": null,
+        "precision": "year",
+        "approximate": true,
+        "refersTo": "artwork_creation",
+        "uncertaintyBounds": null,
+        "era": "CE",
+        "calendarStatus": "not_specified_in_catalogue_metadata"
+      },
+      "spoilerLevel": 5,
+      "status": "external_reference_metadata_verified",
+      "sourceIds": [
+        "src-met-454874",
+        "src-met-open-access"
+      ],
+      "catalogTitle": "\"Rustam Fights the Dragon (Rustam's Third Course)\", Folio from a Shahnama (Book of Kings)",
+      "accessionNumber": "2003.330.1",
+      "creditLine": "Purchase, Gifts in memory of Richard S. Perkins, and funds from various donors, 2003",
+      "caption": "A manuscript painting of rostam’s third labour: the dragon, ca. 1330–40.",
+      "altText": "Manuscript painting catalogued as \"Rustam Fights the Dragon (Rustam's Third Course)\"; detailed visual description pending image review.",
+      "altTextStatus": "draft_pending_visual_review",
+      "deliveryStatus": "external_reference_only_not_bundled",
+      "digitalCaptureDate": null,
+      "uploadDate": null,
+      "publicationDate": null,
+      "sharedAt": null,
+      "demoRenderEligibility": {
+        "allowed": false,
+        "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      }
+    },
+    {
+      "id": "media-met-452126",
+      "type": "image",
+      "label": "Rostam’s fourth labour: he cleaves a witch",
+      "url": "https://images.metmuseum.org/CRDImages/is/original/DP107133.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/452126",
+      "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
+      "rights": {
+        "status": "verified_open_access_metadata",
+        "license": "CC0-1.0",
+        "statement": "The Met collection API marks the object Public Domain; the Met Open Access policy applies CC0 to eligible images and basic data. This does not license all prose on the website.",
+        "sourceUrl": "https://www.metmuseum.org/hubs/open-access",
+        "checkedAt": "2026-11-28"
+      },
+      "depictedEntityIds": [
+        "character-rostam",
+        "character-witch"
+      ],
+      "depictedEventIds": [],
+      "depictedContext": {
+        "kind": "later_artwork_of_literary_narrative",
+        "worldId": "world-shahnameh",
+        "scope": "A later manuscript painting of a scene of this story, catalogued by the museum as “Rustam's Fourth Course, He Cleaves a Witch”.",
+        "calendarDate": null
+      },
+      "creationDate": {
+        "label": "ca. 1525",
+        "year": 1500,
+        "calendar": null,
+        "precision": "year",
+        "approximate": true,
+        "refersTo": "artwork_creation",
+        "uncertaintyBounds": null,
+        "era": "CE",
+        "calendarStatus": "not_specified_in_catalogue_metadata"
+      },
+      "spoilerLevel": 5,
+      "status": "external_reference_metadata_verified",
+      "sourceIds": [
+        "src-met-452126",
+        "src-met-open-access"
+      ],
+      "catalogTitle": "\"Rustam's Fourth Course, He Cleaves a Witch\", Folio 120v from the Shahnama (Book of Kings) of Shah Tahmasp",
+      "accessionNumber": "1970.301.17",
+      "creditLine": "Gift of Arthur A. Houghton Jr., 1970",
+      "caption": "A manuscript painting of rostam’s fourth labour: he cleaves a witch, ca. 1525.",
+      "altText": "Manuscript painting catalogued as \"Rustam's Fourth Course, He Cleaves a Witch\"; detailed visual description pending image review.",
+      "altTextStatus": "draft_pending_visual_review",
+      "deliveryStatus": "external_reference_only_not_bundled",
+      "digitalCaptureDate": null,
+      "uploadDate": null,
+      "publicationDate": null,
+      "sharedAt": null,
+      "demoRenderEligibility": {
+        "allowed": false,
+        "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      }
+    },
+    {
+      "id": "media-met-447303",
+      "type": "image",
+      "label": "Rostam carries the king of Mazandaran to Kay Kavus",
+      "url": "https://images.metmuseum.org/CRDImages/is/original/DP215843.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/447303",
+      "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
+      "rights": {
+        "status": "verified_open_access_metadata",
+        "license": "CC0-1.0",
+        "statement": "The Met collection API marks the object Public Domain; the Met Open Access policy applies CC0 to eligible images and basic data. This does not license all prose on the website.",
+        "sourceUrl": "https://www.metmuseum.org/hubs/open-access",
+        "checkedAt": "2026-11-28"
+      },
+      "depictedEntityIds": [
+        "character-rostam",
+        "character-king-of-mazandaran",
+        "character-kay-kavus"
+      ],
+      "depictedEventIds": [],
+      "depictedContext": {
+        "kind": "later_artwork_of_literary_narrative",
+        "worldId": "world-shahnameh",
+        "scope": "A later manuscript painting of a scene of this story, catalogued by the museum as “Rustam Carrying the King of Mazandaran to Kai Kavus”.",
+        "calendarDate": null
+      },
+      "creationDate": {
+        "label": "ca. 1430–40",
+        "year": 1405,
+        "calendar": null,
+        "precision": "year",
+        "approximate": true,
+        "refersTo": "artwork_creation",
+        "uncertaintyBounds": null,
+        "era": "CE",
+        "calendarStatus": "not_specified_in_catalogue_metadata"
+      },
+      "spoilerLevel": 5,
+      "status": "external_reference_metadata_verified",
+      "sourceIds": [
+        "src-met-447303",
+        "src-met-open-access"
+      ],
+      "catalogTitle": "\"Rustam Carrying the King of Mazandaran to Kai Kavus\", Folio from a Shahnama (Book of Kings)",
+      "accessionNumber": "20.120.244",
+      "creditLine": "The Grinnell Collection, Bequest of William Milne Grinnell, 1920",
+      "caption": "A manuscript painting of rostam carries the king of Mazandaran to Kay Kavus, ca. 1430–40.",
+      "altText": "Manuscript painting catalogued as \"Rustam Carrying the King of Mazandaran to Kai Kavus\"; detailed visual description pending image review.",
+      "altTextStatus": "draft_pending_visual_review",
+      "deliveryStatus": "external_reference_only_not_bundled",
+      "digitalCaptureDate": null,
+      "uploadDate": null,
+      "publicationDate": null,
+      "sharedAt": null,
+      "demoRenderEligibility": {
+        "allowed": false,
+        "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      }
+    },
+    {
+      "id": "media-met-452128",
+      "type": "image",
+      "label": "The king of Mazandaran brought to Kay Kavus",
+      "url": "https://images.metmuseum.org/CRDImages/is/original/DP107199.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/452128",
+      "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
+      "rights": {
+        "status": "verified_open_access_metadata",
+        "license": "CC0-1.0",
+        "statement": "The Met collection API marks the object Public Domain; the Met Open Access policy applies CC0 to eligible images and basic data. This does not license all prose on the website.",
+        "sourceUrl": "https://www.metmuseum.org/hubs/open-access",
+        "checkedAt": "2026-11-28"
+      },
+      "depictedEntityIds": [
+        "character-rostam",
+        "character-king-of-mazandaran",
+        "character-kay-kavus"
+      ],
+      "depictedEventIds": [],
+      "depictedContext": {
+        "kind": "later_artwork_of_literary_narrative",
+        "worldId": "world-shahnameh",
+        "scope": "A later manuscript painting of a scene of this story, catalogued by the museum as “Rustam Brings the Div King to Kai Kavus for Execution”.",
+        "calendarDate": null
+      },
+      "creationDate": {
+        "label": "ca. 1525–30",
+        "year": 1500,
+        "calendar": null,
+        "precision": "year",
+        "approximate": true,
+        "refersTo": "artwork_creation",
+        "uncertaintyBounds": null,
+        "era": "CE",
+        "calendarStatus": "not_specified_in_catalogue_metadata"
+      },
+      "spoilerLevel": 5,
+      "status": "external_reference_metadata_verified",
+      "sourceIds": [
+        "src-met-452128",
+        "src-met-open-access"
+      ],
+      "catalogTitle": "\"Rustam Brings the Div King to Kai Kavus for Execution\", Folio 127v from the Shahnama (Book of Kings) of Shah Tahmasp",
+      "accessionNumber": "1970.301.19",
+      "creditLine": "Gift of Arthur A. Houghton Jr., 1970",
+      "caption": "A manuscript painting of the king of Mazandaran brought to Kay Kavus, ca. 1525–30.",
+      "altText": "Manuscript painting catalogued as \"Rustam Brings the Div King to Kai Kavus for Execution\"; detailed visual description pending image review.",
       "altTextStatus": "draft_pending_visual_review",
       "deliveryStatus": "external_reference_only_not_bundled",
       "digitalCaptureDate": null,

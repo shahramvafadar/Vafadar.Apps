@@ -4,6 +4,9 @@ Changes a visitor or the owner can notice, newest first. Technical decisions are
 
 ## Unreleased
 
+- The Babylonian Epic of Gilgamesh in sixteen scenes, from the twelve tablets.
+- Many more paintings of the Shahnameh, from the Metropolitan Museum and the Aga Khan Museum, are named on the
+  stages of the stories.
 - The summary of the content, the Persian glossary and the roadmap describe the library as it now is.
 - Five family trees drawn by the project: Sam to Rostam, Fereydun and his sons, the Kayanians, the Achaemenid and
   the Sasanian kings.

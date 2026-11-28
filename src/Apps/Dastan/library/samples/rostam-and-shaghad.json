@@ -167,6 +167,55 @@
       "kind": "primary_literary_text_transcription",
       "accessedAt": "2026-11-23",
       "spoilerLevel": 0
+    },
+    {
+      "id": "src-met-open-access",
+      "title": "The Met Open Access policy",
+      "url": "https://www.metmuseum.org/hubs/open-access",
+      "kind": "institutional_rights_policy",
+      "accessedAt": "2026-11-28",
+      "passageLocator": "CC0 availability for eligible images and basic data.",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-met-452655",
+      "title": "Met object 452655",
+      "url": "https://www.metmuseum.org/art/collection/search/452655",
+      "kind": "museum_object_record",
+      "accessedAt": "2026-11-28",
+      "passageLocator": "Object metadata and Public Domain marker. Do not use the catalog narrative as the base text.",
+      "spoilerLevel": 4,
+      "reuseNote": "Reference and original paraphrase only; no complete page, modern translation, or AI-generated summary copied."
+    },
+    {
+      "id": "src-met-452656",
+      "title": "Met object 452656",
+      "url": "https://www.metmuseum.org/art/collection/search/452656",
+      "kind": "museum_object_record",
+      "accessedAt": "2026-11-28",
+      "passageLocator": "Object metadata and Public Domain marker. Do not use the catalog narrative as the base text.",
+      "spoilerLevel": 4,
+      "reuseNote": "Reference and original paraphrase only; no complete page, modern translation, or AI-generated summary copied."
+    },
+    {
+      "id": "src-met-452165",
+      "title": "Met object 452165",
+      "url": "https://www.metmuseum.org/art/collection/search/452165",
+      "kind": "museum_object_record",
+      "accessedAt": "2026-11-28",
+      "passageLocator": "Object metadata and Public Domain marker. Do not use the catalog narrative as the base text.",
+      "spoilerLevel": 4,
+      "reuseNote": "Reference and original paraphrase only; no complete page, modern translation, or AI-generated summary copied."
+    },
+    {
+      "id": "src-met-449688",
+      "title": "Met object 449688",
+      "url": "https://www.metmuseum.org/art/collection/search/449688",
+      "kind": "museum_object_record",
+      "accessedAt": "2026-11-28",
+      "passageLocator": "Object metadata and Public Domain marker. Do not use the catalog narrative as the base text.",
+      "spoilerLevel": 4,
+      "reuseNote": "Reference and original paraphrase only; no complete page, modern translation, or AI-generated summary copied."
     }
   ],
   "entities": [
@@ -1067,5 +1116,238 @@
       ]
     }
   ],
-  "media": []
+  "media": [
+    {
+      "id": "media-met-452655",
+      "type": "image",
+      "label": "Rostam falls into the pit of spears",
+      "url": "https://images.metmuseum.org/CRDImages/is/original/sf1974-290-30a.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/452655",
+      "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
+      "rights": {
+        "status": "verified_open_access_metadata",
+        "license": "CC0-1.0",
+        "statement": "The Met collection API marks the object Public Domain; the Met Open Access policy applies CC0 to eligible images and basic data. This does not license all prose on the website.",
+        "sourceUrl": "https://www.metmuseum.org/hubs/open-access",
+        "checkedAt": "2026-11-28"
+      },
+      "depictedEntityIds": [
+        "character-rostam",
+        "character-rakhsh"
+      ],
+      "depictedEventIds": [],
+      "depictedContext": {
+        "kind": "later_artwork_of_literary_narrative",
+        "worldId": "world-shahnameh",
+        "scope": "A later manuscript painting of a scene of this story, catalogued by the museum as “Rustam Falls in the Spear-Lined Pit”.",
+        "calendarDate": null
+      },
+      "creationDate": {
+        "label": "ca. 1330–40",
+        "year": 1305,
+        "calendar": null,
+        "precision": "year",
+        "approximate": true,
+        "refersTo": "artwork_creation",
+        "uncertaintyBounds": null,
+        "era": "CE",
+        "calendarStatus": "not_specified_in_catalogue_metadata"
+      },
+      "spoilerLevel": 4,
+      "status": "external_reference_metadata_verified",
+      "sourceIds": [
+        "src-met-452655",
+        "src-met-open-access"
+      ],
+      "catalogTitle": "\"Rustam Falls in the Spear-Lined Pit\", Folio from a Shahnama (Book of Kings)",
+      "accessionNumber": "1974.290.30",
+      "creditLine": "Bequest of Monroe C. Gutman, 1974",
+      "caption": "A manuscript painting of rostam falls into the pit of spears, ca. 1330–40.",
+      "altText": "Manuscript painting catalogued as \"Rustam Falls in the Spear-Lined Pit\"; detailed visual description pending image review.",
+      "altTextStatus": "draft_pending_visual_review",
+      "deliveryStatus": "external_reference_only_not_bundled",
+      "digitalCaptureDate": null,
+      "uploadDate": null,
+      "publicationDate": null,
+      "sharedAt": null,
+      "demoRenderEligibility": {
+        "allowed": false,
+        "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      }
+    },
+    {
+      "id": "media-met-452656",
+      "type": "image",
+      "label": "Rostam avenges his own death",
+      "url": "https://images.metmuseum.org/CRDImages/is/original/DP108578.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/452656",
+      "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
+      "rights": {
+        "status": "verified_open_access_metadata",
+        "license": "CC0-1.0",
+        "statement": "The Met collection API marks the object Public Domain; the Met Open Access policy applies CC0 to eligible images and basic data. This does not license all prose on the website.",
+        "sourceUrl": "https://www.metmuseum.org/hubs/open-access",
+        "checkedAt": "2026-11-28"
+      },
+      "depictedEntityIds": [
+        "character-rostam",
+        "character-shaghad"
+      ],
+      "depictedEventIds": [],
+      "depictedContext": {
+        "kind": "later_artwork_of_literary_narrative",
+        "worldId": "world-shahnameh",
+        "scope": "A later manuscript painting of a scene of this story, catalogued by the museum as “Rustam Avenges his Own Impending Death”.",
+        "calendarDate": null
+      },
+      "creationDate": {
+        "label": "ca. 1330–40",
+        "year": 1305,
+        "calendar": null,
+        "precision": "year",
+        "approximate": true,
+        "refersTo": "artwork_creation",
+        "uncertaintyBounds": null,
+        "era": "CE",
+        "calendarStatus": "not_specified_in_catalogue_metadata"
+      },
+      "spoilerLevel": 4,
+      "status": "external_reference_metadata_verified",
+      "sourceIds": [
+        "src-met-452656",
+        "src-met-open-access"
+      ],
+      "catalogTitle": "\"Rustam Avenges his Own Impending Death\", Folio from a Shahnama (Book of Kings)",
+      "accessionNumber": "1974.290.31",
+      "creditLine": "Bequest of Monroe C. Gutman, 1974",
+      "caption": "A manuscript painting of rostam avenges his own death, ca. 1330–40.",
+      "altText": "Manuscript painting catalogued as \"Rustam Avenges his Own Impending Death\"; detailed visual description pending image review.",
+      "altTextStatus": "draft_pending_visual_review",
+      "deliveryStatus": "external_reference_only_not_bundled",
+      "digitalCaptureDate": null,
+      "uploadDate": null,
+      "publicationDate": null,
+      "sharedAt": null,
+      "demoRenderEligibility": {
+        "allowed": false,
+        "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      }
+    },
+    {
+      "id": "media-met-452165",
+      "type": "image",
+      "label": "Rostam avenges his own death",
+      "url": "https://images.metmuseum.org/CRDImages/is/original/DP107171.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/452165",
+      "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
+      "rights": {
+        "status": "verified_open_access_metadata",
+        "license": "CC0-1.0",
+        "statement": "The Met collection API marks the object Public Domain; the Met Open Access policy applies CC0 to eligible images and basic data. This does not license all prose on the website.",
+        "sourceUrl": "https://www.metmuseum.org/hubs/open-access",
+        "checkedAt": "2026-11-28"
+      },
+      "depictedEntityIds": [
+        "character-rostam",
+        "character-shaghad"
+      ],
+      "depictedEventIds": [],
+      "depictedContext": {
+        "kind": "later_artwork_of_literary_narrative",
+        "worldId": "world-shahnameh",
+        "scope": "A later manuscript painting of a scene of this story, catalogued by the museum as “Rustam Avenges His Own Impending Death”.",
+        "calendarDate": null
+      },
+      "creationDate": {
+        "label": "ca. 1525–30",
+        "year": 1500,
+        "calendar": null,
+        "precision": "year",
+        "approximate": true,
+        "refersTo": "artwork_creation",
+        "uncertaintyBounds": null,
+        "era": "CE",
+        "calendarStatus": "not_specified_in_catalogue_metadata"
+      },
+      "spoilerLevel": 4,
+      "status": "external_reference_metadata_verified",
+      "sourceIds": [
+        "src-met-452165",
+        "src-met-open-access"
+      ],
+      "catalogTitle": "\"Rustam Avenges His Own Impending Death\", Folio 472r from the Shahnama (Book of Kings) of Shah Tahmasp",
+      "accessionNumber": "1970.301.56",
+      "creditLine": "Gift of Arthur A. Houghton Jr., 1970",
+      "caption": "A manuscript painting of rostam avenges his own death, ca. 1525–30.",
+      "altText": "Manuscript painting catalogued as \"Rustam Avenges His Own Impending Death\"; detailed visual description pending image review.",
+      "altTextStatus": "draft_pending_visual_review",
+      "deliveryStatus": "external_reference_only_not_bundled",
+      "digitalCaptureDate": null,
+      "uploadDate": null,
+      "publicationDate": null,
+      "sharedAt": null,
+      "demoRenderEligibility": {
+        "allowed": false,
+        "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      }
+    },
+    {
+      "id": "media-met-449688",
+      "type": "image",
+      "label": "Rostam shoots Shaghad through a plane tree",
+      "url": "https://images.metmuseum.org/CRDImages/is/original/DP215676.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/449688",
+      "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
+      "rights": {
+        "status": "verified_open_access_metadata",
+        "license": "CC0-1.0",
+        "statement": "The Met collection API marks the object Public Domain; the Met Open Access policy applies CC0 to eligible images and basic data. This does not license all prose on the website.",
+        "sourceUrl": "https://www.metmuseum.org/hubs/open-access",
+        "checkedAt": "2026-11-28"
+      },
+      "depictedEntityIds": [
+        "character-rostam",
+        "character-shaghad"
+      ],
+      "depictedEventIds": [],
+      "depictedContext": {
+        "kind": "later_artwork_of_literary_narrative",
+        "worldId": "world-shahnameh",
+        "scope": "A later manuscript painting of a scene of this story, catalogued by the museum as “Rustam Shoots His Half-brother Shaghad through a Plane Tree”.",
+        "calendarDate": null
+      },
+      "creationDate": {
+        "label": "dated 887 AH/1482 CE",
+        "year": 1482,
+        "calendar": null,
+        "precision": "year",
+        "approximate": false,
+        "refersTo": "artwork_creation",
+        "uncertaintyBounds": null,
+        "era": "CE",
+        "calendarStatus": "not_specified_in_catalogue_metadata"
+      },
+      "spoilerLevel": 4,
+      "status": "external_reference_metadata_verified",
+      "sourceIds": [
+        "src-met-449688",
+        "src-met-open-access"
+      ],
+      "catalogTitle": "\"Rustam Shoots His Half-brother Shaghad through a Plane Tree\", Folio from a Shahnama (Book of Kings) of Firdausi",
+      "accessionNumber": "40.38.2",
+      "creditLine": "Samuel D. Lee Fund, 1940",
+      "caption": "A manuscript painting of rostam shoots Shaghad through a plane tree, dated 887 AH/1482 CE.",
+      "altText": "Manuscript painting catalogued as \"Rustam Shoots His Half-brother Shaghad through a Plane Tree\"; detailed visual description pending image review.",
+      "altTextStatus": "draft_pending_visual_review",
+      "deliveryStatus": "external_reference_only_not_bundled",
+      "digitalCaptureDate": null,
+      "uploadDate": null,
+      "publicationDate": null,
+      "sharedAt": null,
+      "demoRenderEligibility": {
+        "allowed": false,
+        "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      }
+    }
+  ]
 }
