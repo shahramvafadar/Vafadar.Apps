@@ -669,6 +669,24 @@
       "icon": "learning"
     },
     {
+      "key": "fable",
+      "label": "A fable",
+      "meaning": "A story told through animals to teach how to live and how to rule.",
+      "types": [
+        "storyArc"
+      ],
+      "icon": "scroll"
+    },
+    {
+      "key": "allegory",
+      "label": "An allegory",
+      "meaning": "A story whose people and journey stand for something else – the way of the soul, a teaching.",
+      "types": [
+        "storyArc"
+      ],
+      "icon": "faith"
+    },
+    {
       "key": "philosophy",
       "label": "Teaching",
       "meaning": "A work of thought or of a faith: sayings, a scripture, a book on how to live.",

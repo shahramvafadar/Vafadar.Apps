@@ -1,0 +1,1300 @@
+{
+  "schemaVersion": "dastan-pilot-0.2",
+  "datasetId": "kalila-and-dimna-of-monshi",
+  "worldId": "world-kalila-and-dimna",
+  "subjectId": "story-lion-and-ox",
+  "documentVersion": "0.1",
+  "preparedAt": "2026-11-28",
+  "status": "source_backed_editorial_sample_complete_arc",
+  "editionContext": {
+    "id": "edition-ganjoor-monshi-kd-2026-11-28",
+    "workId": "work-kalila-and-dimna-of-monshi",
+    "baseText": "Ganjoor online transcription of Nasrollah Monshi’s Kalila and Dimna: the chapter of the lion and the ox and the inquiry into Dimna.",
+    "baseUrl": "https://ganjoor.net/monshi/kelile-demni",
+    "criticalPrintEdition": "Not independently established for this online transcription.",
+    "scope": "The chapter of the lion and the ox and the chapter of the inquiry into Dimna in Nasrollah Monshi’s Kalila and Dimna, as transcribed on Ganjoor; the many fables told within them are left out.",
+    "evidencePolicy": "Use actual verse for narrative assertions. Site-generated summaries are not the selected base text.",
+    "calendarMapping": null,
+    "summaryLanguage": "English",
+    "translationPolicy": "Original English paraphrases prepared for this collection; not a quoted modern translation.",
+    "editorialReview": "A specialist edition and verse-locator check remains pending before release."
+  },
+  "spoilerPolicy": {
+    "kind": "minimum_reader_progress_level",
+    "levels": [
+      {
+        "level": 0,
+        "label": "The ox and the lion"
+      },
+      {
+        "level": 1,
+        "label": "Dimna’s slander"
+      },
+      {
+        "level": 2,
+        "label": "The inquiry into Dimna"
+      }
+    ],
+    "defaultLevel": 0,
+    "rule": "Show a record only when spoilerLevel is at or below the selected boundary and all other publication/access checks pass. Recompute graph layout, labels, counts, media and recommendations after filtering."
+  },
+  "publication": {
+    "state": "editorial_sample",
+    "localDemoAllowed": true,
+    "publicReleaseApproved": false
+  },
+  "inputContract": {
+    "rawDatasetPubliclyServable": false,
+    "reviewerFilesPubliclyServable": false
+  },
+  "sources": [
+    {
+      "id": "src-ganjoor-monshi-kd-index",
+      "title": "Ganjoor: Nasrollah Monshi, Kalila and Dimna: the lion and the ox, and the inquiry into Dimna, its sections",
+      "url": "https://ganjoor.net/monshi/kelile-demni",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-ganjoor-monshi-kd-s01",
+      "title": "Ganjoor: باب الاسد و الثور: بخش ۱ - باب شیر و گاو",
+      "url": "https://ganjoor.net/monshi/kelile-demni/shirogav/sh1",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "باب الاسد و الثور: بخش ۱ - باب شیر و گاو"
+    },
+    {
+      "id": "src-ganjoor-monshi-kd-s02",
+      "title": "Ganjoor: باب الاسد و الثور: بخش ۲ - ترسیدن شیر از بانگ شنزبه",
+      "url": "https://ganjoor.net/monshi/kelile-demni/shirogav/sh2",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "باب الاسد و الثور: بخش ۲ - ترسیدن شیر از بانگ شنزبه"
+    },
+    {
+      "id": "src-ganjoor-monshi-kd-s03",
+      "title": "Ganjoor: باب الاسد و الثور: بخش ۳ - کلیه و دمنه",
+      "url": "https://ganjoor.net/monshi/kelile-demni/shirogav/sh3",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "باب الاسد و الثور: بخش ۳ - کلیه و دمنه"
+    },
+    {
+      "id": "src-ganjoor-monshi-kd-s04",
+      "title": "Ganjoor: باب الاسد و الثور: بخش ۴",
+      "url": "https://ganjoor.net/monshi/kelile-demni/shirogav/sh4",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "باب الاسد و الثور: بخش ۴"
+    },
+    {
+      "id": "src-ganjoor-monshi-kd-s05",
+      "title": "Ganjoor: باب الاسد و الثور: بخش ۵",
+      "url": "https://ganjoor.net/monshi/kelile-demni/shirogav/sh5",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "باب الاسد و الثور: بخش ۵"
+    },
+    {
+      "id": "src-ganjoor-monshi-kd-s06",
+      "title": "Ganjoor: باب الاسد و الثور: بخش ۶",
+      "url": "https://ganjoor.net/monshi/kelile-demni/shirogav/sh6",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "باب الاسد و الثور: بخش ۶"
+    },
+    {
+      "id": "src-ganjoor-monshi-kd-s07",
+      "title": "Ganjoor: باب الاسد و الثور: بخش ۷",
+      "url": "https://ganjoor.net/monshi/kelile-demni/shirogav/sh7",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "باب الاسد و الثور: بخش ۷"
+    },
+    {
+      "id": "src-ganjoor-monshi-kd-s08",
+      "title": "Ganjoor: باب الاسد و الثور: بخش ۸",
+      "url": "https://ganjoor.net/monshi/kelile-demni/shirogav/sh8",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "باب الاسد و الثور: بخش ۸"
+    },
+    {
+      "id": "src-ganjoor-monshi-kd-s09",
+      "title": "Ganjoor: باب الاسد و الثور: بخش ۹",
+      "url": "https://ganjoor.net/monshi/kelile-demni/shirogav/sh9",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "باب الاسد و الثور: بخش ۹"
+    },
+    {
+      "id": "src-ganjoor-monshi-kd-s10",
+      "title": "Ganjoor: باب الاسد و الثور: بخش ۱۰",
+      "url": "https://ganjoor.net/monshi/kelile-demni/shirogav/sh10",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "باب الاسد و الثور: بخش ۱۰"
+    },
+    {
+      "id": "src-ganjoor-monshi-kd-s11",
+      "title": "Ganjoor: باب الاسد و الثور: بخش ۱۱",
+      "url": "https://ganjoor.net/monshi/kelile-demni/shirogav/sh11",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "باب الاسد و الثور: بخش ۱۱"
+    },
+    {
+      "id": "src-ganjoor-monshi-kd-s12",
+      "title": "Ganjoor: باب الاسد و الثور: بخش ۱۲",
+      "url": "https://ganjoor.net/monshi/kelile-demni/shirogav/sh12",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "باب الاسد و الثور: بخش ۱۲"
+    },
+    {
+      "id": "src-ganjoor-monshi-kd-s13",
+      "title": "Ganjoor: باب الاسد و الثور: بخش ۱۳",
+      "url": "https://ganjoor.net/monshi/kelile-demni/shirogav/sh13",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "باب الاسد و الثور: بخش ۱۳"
+    },
+    {
+      "id": "src-ganjoor-monshi-kd-s14",
+      "title": "Ganjoor: باب الاسد و الثور: بخش ۱۴",
+      "url": "https://ganjoor.net/monshi/kelile-demni/shirogav/sh14",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "باب الاسد و الثور: بخش ۱۴"
+    },
+    {
+      "id": "src-ganjoor-monshi-kd-s15",
+      "title": "Ganjoor: باب الاسد و الثور: بخش ۱۵",
+      "url": "https://ganjoor.net/monshi/kelile-demni/shirogav/sh15",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "باب الاسد و الثور: بخش ۱۵"
+    },
+    {
+      "id": "src-ganjoor-monshi-kd-s16",
+      "title": "Ganjoor: باب الاسد و الثور: بخش ۱۶",
+      "url": "https://ganjoor.net/monshi/kelile-demni/shirogav/sh16",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "باب الاسد و الثور: بخش ۱۶"
+    },
+    {
+      "id": "src-ganjoor-monshi-kd-s17",
+      "title": "Ganjoor: باب الاسد و الثور: بخش ۱۷",
+      "url": "https://ganjoor.net/monshi/kelile-demni/shirogav/sh17",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "باب الاسد و الثور: بخش ۱۷"
+    },
+    {
+      "id": "src-ganjoor-monshi-kd-s18",
+      "title": "Ganjoor: باب الاسد و الثور: بخش ۱۸",
+      "url": "https://ganjoor.net/monshi/kelile-demni/shirogav/sh18",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "باب الاسد و الثور: بخش ۱۸"
+    },
+    {
+      "id": "src-ganjoor-monshi-kd-s19",
+      "title": "Ganjoor: باب الاسد و الثور: بخش ۱۹",
+      "url": "https://ganjoor.net/monshi/kelile-demni/shirogav/sh19",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "باب الاسد و الثور: بخش ۱۹"
+    },
+    {
+      "id": "src-ganjoor-monshi-kd-s20",
+      "title": "Ganjoor: باب الاسد و الثور: بخش ۲۰ - ماهی‌خوار، پنج پایک و ماهیان",
+      "url": "https://ganjoor.net/monshi/kelile-demni/shirogav/sh20",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "باب الاسد و الثور: بخش ۲۰ - ماهی‌خوار، پنج پایک و ماهیان"
+    },
+    {
+      "id": "src-ganjoor-monshi-kd-s21",
+      "title": "Ganjoor: باب الاسد و الثور: بخش ۲۱",
+      "url": "https://ganjoor.net/monshi/kelile-demni/shirogav/sh21",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "باب الاسد و الثور: بخش ۲۱"
+    },
+    {
+      "id": "src-ganjoor-monshi-kd-s22",
+      "title": "Ganjoor: باب الاسد و الثور: بخش ۲۲ - شیر و خرگوش",
+      "url": "https://ganjoor.net/monshi/kelile-demni/shirogav/sh22",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "باب الاسد و الثور: بخش ۲۲ - شیر و خرگوش"
+    },
+    {
+      "id": "src-ganjoor-monshi-kd-s23",
+      "title": "Ganjoor: باب الاسد و الثور: بخش ۲۳",
+      "url": "https://ganjoor.net/monshi/kelile-demni/shirogav/sh23",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "باب الاسد و الثور: بخش ۲۳"
+    },
+    {
+      "id": "src-ganjoor-monshi-kd-s24",
+      "title": "Ganjoor: باب الاسد و الثور: بخش ۲۴ - حکایت آن سه ماهی",
+      "url": "https://ganjoor.net/monshi/kelile-demni/shirogav/sh24",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "باب الاسد و الثور: بخش ۲۴ - حکایت آن سه ماهی"
+    },
+    {
+      "id": "src-ganjoor-monshi-kd-s25",
+      "title": "Ganjoor: باب الاسد و الثور: بخش ۲۵",
+      "url": "https://ganjoor.net/monshi/kelile-demni/shirogav/sh25",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "باب الاسد و الثور: بخش ۲۵"
+    },
+    {
+      "id": "src-ganjoor-monshi-kd-s26",
+      "title": "Ganjoor: باب الاسد و الثور: بخش ۲۶",
+      "url": "https://ganjoor.net/monshi/kelile-demni/shirogav/sh26",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "باب الاسد و الثور: بخش ۲۶"
+    },
+    {
+      "id": "src-ganjoor-monshi-kd-s27",
+      "title": "Ganjoor: باب الاسد و الثور: بخش ۲۷",
+      "url": "https://ganjoor.net/monshi/kelile-demni/shirogav/sh27",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "باب الاسد و الثور: بخش ۲۷"
+    },
+    {
+      "id": "src-ganjoor-monshi-kd-s28",
+      "title": "Ganjoor: باب الاسد و الثور: بخش ۲۸",
+      "url": "https://ganjoor.net/monshi/kelile-demni/shirogav/sh28",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "باب الاسد و الثور: بخش ۲۸"
+    },
+    {
+      "id": "src-ganjoor-monshi-kd-s29",
+      "title": "Ganjoor: باب الاسد و الثور: بخش ۲۹ - حکایت بط",
+      "url": "https://ganjoor.net/monshi/kelile-demni/shirogav/sh29",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "باب الاسد و الثور: بخش ۲۹ - حکایت بط"
+    },
+    {
+      "id": "src-ganjoor-monshi-kd-s30",
+      "title": "Ganjoor: باب الاسد و الثور: بخش ۳۰ - باقی سخنان شنزبه",
+      "url": "https://ganjoor.net/monshi/kelile-demni/shirogav/sh30",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "باب الاسد و الثور: بخش ۳۰ - باقی سخنان شنزبه"
+    },
+    {
+      "id": "src-ganjoor-monshi-kd-s31",
+      "title": "Ganjoor: باب الاسد و الثور: بخش ۳۱",
+      "url": "https://ganjoor.net/monshi/kelile-demni/shirogav/sh31",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "باب الاسد و الثور: بخش ۳۱"
+    },
+    {
+      "id": "src-ganjoor-monshi-kd-s32",
+      "title": "Ganjoor: باب الاسد و الثور: بخش ۳۲ - حکایت گرگ و زاغ و شغال",
+      "url": "https://ganjoor.net/monshi/kelile-demni/shirogav/sh32",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "باب الاسد و الثور: بخش ۳۲ - حکایت گرگ و زاغ و شغال"
+    },
+    {
+      "id": "src-ganjoor-monshi-kd-s33",
+      "title": "Ganjoor: باب الاسد و الثور: بخش ۳۳",
+      "url": "https://ganjoor.net/monshi/kelile-demni/shirogav/sh33",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "باب الاسد و الثور: بخش ۳۳"
+    },
+    {
+      "id": "src-ganjoor-monshi-kd-s34",
+      "title": "Ganjoor: باب الاسد و الثور: بخش ۳۴ - حکایت طیطوها",
+      "url": "https://ganjoor.net/monshi/kelile-demni/shirogav/sh34",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "باب الاسد و الثور: بخش ۳۴ - حکایت طیطوها"
+    },
+    {
+      "id": "src-ganjoor-monshi-kd-s35",
+      "title": "Ganjoor: باب الاسد و الثور: بخش ۳۵ - حکایت باخه و دو بط",
+      "url": "https://ganjoor.net/monshi/kelile-demni/shirogav/sh35",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "باب الاسد و الثور: بخش ۳۵ - حکایت باخه و دو بط"
+    },
+    {
+      "id": "src-ganjoor-monshi-kd-s36",
+      "title": "Ganjoor: باب الاسد و الثور: بخش ۳۶ - ادامهٔ حکایت طیطوها",
+      "url": "https://ganjoor.net/monshi/kelile-demni/shirogav/sh36",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "باب الاسد و الثور: بخش ۳۶ - ادامهٔ حکایت طیطوها"
+    },
+    {
+      "id": "src-ganjoor-monshi-kd-s37",
+      "title": "Ganjoor: باب الاسد و الثور: بخش ۳۷",
+      "url": "https://ganjoor.net/monshi/kelile-demni/shirogav/sh37",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "باب الاسد و الثور: بخش ۳۷"
+    },
+    {
+      "id": "src-ganjoor-monshi-kd-s38",
+      "title": "Ganjoor: باب الاسد و الثور: بخش ۳۸ - حکایت بوزینگان",
+      "url": "https://ganjoor.net/monshi/kelile-demni/shirogav/sh38",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "باب الاسد و الثور: بخش ۳۸ - حکایت بوزینگان"
+    },
+    {
+      "id": "src-ganjoor-monshi-kd-s39",
+      "title": "Ganjoor: باب الاسد و الثور: بخش ۳۹ - حکایت دو شریک",
+      "url": "https://ganjoor.net/monshi/kelile-demni/shirogav/sh39",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "باب الاسد و الثور: بخش ۳۹ - حکایت دو شریک"
+    },
+    {
+      "id": "src-ganjoor-monshi-kd-s40",
+      "title": "Ganjoor: باب الاسد و الثور: بخش ۴۰ - حکایت غوک و مار",
+      "url": "https://ganjoor.net/monshi/kelile-demni/shirogav/sh40",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "باب الاسد و الثور: بخش ۴۰ - حکایت غوک و مار"
+    },
+    {
+      "id": "src-ganjoor-monshi-kd-s41",
+      "title": "Ganjoor: باب الاسد و الثور: بخش ۴۱ - ادامهٔ حکایت دو شریک",
+      "url": "https://ganjoor.net/monshi/kelile-demni/shirogav/sh41",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "باب الاسد و الثور: بخش ۴۱ - ادامهٔ حکایت دو شریک"
+    },
+    {
+      "id": "src-ganjoor-monshi-kd-s42",
+      "title": "Ganjoor: باب الاسد و الثور: بخش ۴۲",
+      "url": "https://ganjoor.net/monshi/kelile-demni/shirogav/sh42",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "باب الاسد و الثور: بخش ۴۲"
+    },
+    {
+      "id": "src-ganjoor-monshi-kd-s43",
+      "title": "Ganjoor: باب الاسد و الثور: بخش ۴۳ - بازرگان آهن‌فروش",
+      "url": "https://ganjoor.net/monshi/kelile-demni/shirogav/sh43",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "باب الاسد و الثور: بخش ۴۳ - بازرگان آهن‌فروش"
+    },
+    {
+      "id": "src-ganjoor-monshi-kd-s44",
+      "title": "Ganjoor: باب الاسد و الثور: بخش ۴۴ - سرانجام دمنه",
+      "url": "https://ganjoor.net/monshi/kelile-demni/shirogav/sh44",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "باب الاسد و الثور: بخش ۴۴ - سرانجام دمنه"
+    },
+    {
+      "id": "src-ganjoor-monshi-kd-s45",
+      "title": "Ganjoor: باب الفحص عن امر دمنة: بخش ۱ - بازجست کار دمنه",
+      "url": "https://ganjoor.net/monshi/kelile-demni/demne/sh1",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "باب الفحص عن امر دمنة: بخش ۱ - بازجست کار دمنه"
+    },
+    {
+      "id": "src-ganjoor-monshi-kd-s46",
+      "title": "Ganjoor: باب الفحص عن امر دمنة: بخش ۲",
+      "url": "https://ganjoor.net/monshi/kelile-demni/demne/sh2",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "باب الفحص عن امر دمنة: بخش ۲"
+    },
+    {
+      "id": "src-ganjoor-monshi-kd-s47",
+      "title": "Ganjoor: باب الفحص عن امر دمنة: بخش ۳",
+      "url": "https://ganjoor.net/monshi/kelile-demni/demne/sh3",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "باب الفحص عن امر دمنة: بخش ۳"
+    },
+    {
+      "id": "src-ganjoor-monshi-kd-s48",
+      "title": "Ganjoor: باب الفحص عن امر دمنة: بخش ۴",
+      "url": "https://ganjoor.net/monshi/kelile-demni/demne/sh4",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "باب الفحص عن امر دمنة: بخش ۴"
+    },
+    {
+      "id": "src-ganjoor-monshi-kd-s49",
+      "title": "Ganjoor: باب الفحص عن امر دمنة: بخش ۵",
+      "url": "https://ganjoor.net/monshi/kelile-demni/demne/sh5",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "باب الفحص عن امر دمنة: بخش ۵"
+    },
+    {
+      "id": "src-ganjoor-monshi-kd-s50",
+      "title": "Ganjoor: باب الفحص عن امر دمنة: بخش ۶ - حکایت زن بازرگان کشمیری",
+      "url": "https://ganjoor.net/monshi/kelile-demni/demne/sh6",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "باب الفحص عن امر دمنة: بخش ۶ - حکایت زن بازرگان کشمیری"
+    },
+    {
+      "id": "src-ganjoor-monshi-kd-s51",
+      "title": "Ganjoor: باب الفحص عن امر دمنة: بخش ۷",
+      "url": "https://ganjoor.net/monshi/kelile-demni/demne/sh7",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "باب الفحص عن امر دمنة: بخش ۷"
+    },
+    {
+      "id": "src-ganjoor-monshi-kd-s52",
+      "title": "Ganjoor: باب الفحص عن امر دمنة: بخش ۸",
+      "url": "https://ganjoor.net/monshi/kelile-demni/demne/sh8",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "باب الفحص عن امر دمنة: بخش ۸"
+    },
+    {
+      "id": "src-ganjoor-monshi-kd-s53",
+      "title": "Ganjoor: باب الفحص عن امر دمنة: بخش ۹",
+      "url": "https://ganjoor.net/monshi/kelile-demni/demne/sh9",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "باب الفحص عن امر دمنة: بخش ۹"
+    },
+    {
+      "id": "src-ganjoor-monshi-kd-s54",
+      "title": "Ganjoor: باب الفحص عن امر دمنة: بخش ۱۰ - حکایت طبیب حاذقی که چشمش ضعیف شده بود",
+      "url": "https://ganjoor.net/monshi/kelile-demni/demne/sh10",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "باب الفحص عن امر دمنة: بخش ۱۰ - حکایت طبیب حاذقی که چشمش ضعیف شده بود"
+    },
+    {
+      "id": "src-ganjoor-monshi-kd-s55",
+      "title": "Ganjoor: باب الفحص عن امر دمنة: بخش ۱۱",
+      "url": "https://ganjoor.net/monshi/kelile-demni/demne/sh11",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "باب الفحص عن امر دمنة: بخش ۱۱"
+    },
+    {
+      "id": "src-ganjoor-monshi-kd-s56",
+      "title": "Ganjoor: باب الفحص عن امر دمنة: بخش ۱۲",
+      "url": "https://ganjoor.net/monshi/kelile-demni/demne/sh12",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "باب الفحص عن امر دمنة: بخش ۱۲"
+    },
+    {
+      "id": "src-ganjoor-monshi-kd-s57",
+      "title": "Ganjoor: باب الفحص عن امر دمنة: بخش ۱۳",
+      "url": "https://ganjoor.net/monshi/kelile-demni/demne/sh13",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "باب الفحص عن امر دمنة: بخش ۱۳"
+    },
+    {
+      "id": "src-ganjoor-monshi-kd-s58",
+      "title": "Ganjoor: باب الفحص عن امر دمنة: بخش ۱۴ - حکایت زن مرزبان و غلام",
+      "url": "https://ganjoor.net/monshi/kelile-demni/demne/sh14",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "باب الفحص عن امر دمنة: بخش ۱۴ - حکایت زن مرزبان و غلام"
+    },
+    {
+      "id": "src-ganjoor-monshi-kd-s59",
+      "title": "Ganjoor: باب الفحص عن امر دمنة: بخش ۱۵ - عاقبت مکر",
+      "url": "https://ganjoor.net/monshi/kelile-demni/demne/sh15",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "باب الفحص عن امر دمنة: بخش ۱۵ - عاقبت مکر"
+    },
+    {
+      "id": "src-iranica-kalila-demna-i",
+      "title": "Kalila wa Demna i. Redactions and circulation – Encyclopaedia Iranica",
+      "url": "https://www.iranicaonline.org/articles/kalila-demna-i/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    }
+  ],
+  "entities": [
+    {
+      "id": "work-kalila-and-dimna-of-monshi",
+      "type": "Work",
+      "kinds": [
+        "treatise"
+      ],
+      "label": "Kalila and Dimna of Nasrollah Monshi",
+      "summary": "The Persian literary version of the fables of Kalila and Dimna by Nasrollah Monshi, Persian prose with Arabic verses, made for the Ghaznavid sultan Bahramshah from the Arabic of Ibn al-Muqaffa; it has dominated the Persian reception of the book ever since.",
+      "sourceIds": [
+        "src-ganjoor-monshi-kd-index",
+        "src-iranica-kalila-demna-i"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "Kalila wa Demna",
+          "language": "en",
+          "kind": "alternative"
+        }
+      ],
+      "facts": [
+        {
+          "fact": "creator",
+          "entityId": "person-nasrollah-monshi"
+        }
+      ]
+    },
+    {
+      "id": "person-nasrollah-monshi",
+      "type": "Person",
+      "kinds": [
+        "literary"
+      ],
+      "label": "Nasrollah Monshi",
+      "summary": "The Persian man of letters who composed the literary version of Kalila and Dimna for the Ghaznavid sultan Bahramshah.",
+      "sourceIds": [
+        "src-iranica-kalila-demna-i"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "knownFor",
+          "text": "The Persian Kalila and Dimna."
+        }
+      ]
+    },
+    {
+      "id": "story-lion-and-ox",
+      "type": "NarrativeArc",
+      "kinds": [
+        "fable"
+      ],
+      "label": "The lion and the ox",
+      "summary": "The frame story of Kalila and Dimna: an Indian king asks a Brahman for the parable of two friends parted by a talebearer. The jackal Dimna brings the ox Shanzaba to the lion, then, jealous of his favour, sets them against each other until the lion kills the ox; the lion’s mother learns the truth, Dimna is tried and dies in prison.",
+      "sourceIds": [
+        "src-ganjoor-monshi-kd-index"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "partOf",
+          "entityId": "work-kalila-and-dimna-of-monshi"
+        }
+      ]
+    },
+    {
+      "id": "character-rai-of-india",
+      "type": "Character",
+      "kinds": [
+        "king"
+      ],
+      "label": "The king of India",
+      "summary": "The king who asks the Brahman for parables; each chapter of the book answers one of his questions.",
+      "sourceIds": [
+        "src-ganjoor-monshi-kd-s01"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "King who asks"
+        }
+      ]
+    },
+    {
+      "id": "character-brahman-of-kalila",
+      "type": "Character",
+      "kinds": [
+        "sage"
+      ],
+      "label": "The Brahman",
+      "summary": "The sage who tells the king the stories of the book.",
+      "sourceIds": [
+        "src-ganjoor-monshi-kd-s01"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Teller of the parables"
+        }
+      ]
+    },
+    {
+      "id": "character-merchant-of-shanzaba",
+      "type": "Character",
+      "kinds": [
+        "commoner"
+      ],
+      "label": "The merchant",
+      "summary": "A rich merchant who sets out on a journey with the ox Shanzaba and leaves him behind in the mud.",
+      "sourceIds": [
+        "src-ganjoor-monshi-kd-s01"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Owner of the ox"
+        }
+      ]
+    },
+    {
+      "id": "character-shanzaba",
+      "type": "AnimalCharacter",
+      "kinds": [
+        "creature"
+      ],
+      "label": "Shanzaba",
+      "summary": "The ox left behind by the merchant, who grows strong in a meadow, becomes the lion’s confidant and is killed by him through Dimna’s slander.",
+      "sourceIds": [
+        "src-ganjoor-monshi-kd-s01"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "The ox"
+        }
+      ]
+    },
+    {
+      "id": "character-lion-of-kalila",
+      "type": "AnimalCharacter",
+      "kinds": [
+        "creature"
+      ],
+      "label": "The lion",
+      "summary": "The young king of the beasts of the meadow, frightened by the ox’s bellow, who befriends and then kills him.",
+      "sourceIds": [
+        "src-ganjoor-monshi-kd-s02"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "King of the beasts"
+        }
+      ]
+    },
+    {
+      "id": "character-kalila",
+      "type": "AnimalCharacter",
+      "kinds": [
+        "creature"
+      ],
+      "label": "Kalila",
+      "summary": "A jackal at the lion’s court, the wiser of the two brothers, who warns Dimna and dies of grief when Dimna is imprisoned.",
+      "sourceIds": [
+        "src-ganjoor-monshi-kd-s03"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Jackal, brother of Dimna"
+        }
+      ]
+    },
+    {
+      "id": "character-dimna",
+      "type": "AnimalCharacter",
+      "kinds": [
+        "creature"
+      ],
+      "label": "Dimna",
+      "summary": "A greedy and ambitious jackal who brings the ox to the lion, sets them against each other and dies in prison for it.",
+      "sourceIds": [
+        "src-ganjoor-monshi-kd-s03"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Jackal and talebearer"
+        }
+      ]
+    },
+    {
+      "id": "character-mother-of-the-lion",
+      "type": "AnimalCharacter",
+      "kinds": [
+        "creature"
+      ],
+      "label": "The lion’s mother",
+      "summary": "She learns from the leopard what Dimna has done and presses her son to judge him.",
+      "sourceIds": [
+        "src-ganjoor-monshi-kd-s47"
+      ],
+      "spoilerLevel": 2,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Mother of the lion"
+        }
+      ]
+    },
+    {
+      "id": "character-leopard-of-kalila",
+      "type": "AnimalCharacter",
+      "kinds": [
+        "creature"
+      ],
+      "label": "The leopard",
+      "summary": "He overhears Kalila and Dimna and tells the lion’s mother.",
+      "sourceIds": [
+        "src-ganjoor-monshi-kd-s47"
+      ],
+      "spoilerLevel": 2,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Witness"
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "id": "relation-01",
+      "from": "character-kalila",
+      "to": "character-dimna",
+      "type": "siblingOf",
+      "label": "Brothers",
+      "sourceIds": [
+        "src-ganjoor-monshi-kd-s03"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-lion-and-ox",
+        "eventIds": [
+          "event-04"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "symmetric"
+    },
+    {
+      "id": "relation-02",
+      "from": "character-mother-of-the-lion",
+      "to": "character-lion-of-kalila",
+      "type": "parentOf",
+      "label": "Mother of",
+      "sourceIds": [
+        "src-ganjoor-monshi-kd-s47"
+      ],
+      "spoilerLevel": 2,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-lion-and-ox",
+        "eventIds": [
+          "event-09"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "directed"
+    },
+    {
+      "id": "relation-03",
+      "from": "character-dimna",
+      "to": "character-shanzaba",
+      "type": "opponentOf",
+      "label": "Enemy of",
+      "sourceIds": [
+        "src-ganjoor-monshi-kd-s25"
+      ],
+      "spoilerLevel": 1,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-lion-and-ox",
+        "eventIds": [
+          "event-06"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "symmetric"
+    },
+    {
+      "id": "relation-04",
+      "from": "character-lion-of-kalila",
+      "to": "character-shanzaba",
+      "type": "opponentOf",
+      "label": "Turned against",
+      "sourceIds": [
+        "src-ganjoor-monshi-kd-s44"
+      ],
+      "spoilerLevel": 1,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-lion-and-ox",
+        "eventIds": [
+          "event-08"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "symmetric"
+    }
+  ],
+  "events": [
+    {
+      "id": "event-01",
+      "label": "The king’s question",
+      "summary": "The king of India asks the Brahman to tell him the parable of two friends whose friendship a treacherous talebearer turns to enmity and parting.",
+      "order": 1,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-monshi-kd-s01"
+      ],
+      "spoilerLevel": 0,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-rai-of-india",
+          "role": "king who asks",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-brahman-of-kalila",
+          "role": "teller",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-02",
+      "label": "The ox left behind",
+      "summary": "A merchant travelling with his ox Shanzaba leaves him stuck in the mud with a hired man, who soon tires of waiting and abandons him; in time Shanzaba recovers.",
+      "order": 2,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-monshi-kd-s01"
+      ],
+      "spoilerLevel": 0,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-merchant-of-shanzaba",
+          "role": "owner",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-shanzaba",
+          "role": "ox",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-03",
+      "label": "The bellow in the meadow",
+      "summary": "Grown fat in a meadow, the ox bellows aloud; a young lion who rules the beasts nearby has never seen an ox nor heard such a voice, and is afraid.",
+      "order": 3,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-monshi-kd-s02"
+      ],
+      "spoilerLevel": 0,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-shanzaba",
+          "role": "ox who bellows",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-lion-of-kalila",
+          "role": "frightened lion",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-04",
+      "label": "Kalila and Dimna",
+      "summary": "Among the lion’s followers are two jackals, Kalila and Dimna; the more ambitious Dimna asks why the king sits still, and Kalila tells him it is none of his business.",
+      "order": 4,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-monshi-kd-s03"
+      ],
+      "spoilerLevel": 0,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-kalila",
+          "role": "cautious brother",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-dimna",
+          "role": "ambitious brother",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-lion-of-kalila",
+          "role": "king",
+          "presence": "mentioned_only"
+        }
+      ]
+    },
+    {
+      "id": "event-05",
+      "label": "Dimna brings the ox",
+      "summary": "Dimna offers to bring the creature to the lion as an obedient servant; the lion welcomes Shanzaba, keeps him near and finds him wise.",
+      "order": 5,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-monshi-kd-s15",
+        "src-ganjoor-monshi-kd-s16"
+      ],
+      "spoilerLevel": 0,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-dimna",
+          "role": "go-between",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-shanzaba",
+          "role": "newcomer",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-lion-of-kalila",
+          "role": "king who welcomes",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-06",
+      "label": "Dimna’s slander",
+      "summary": "Jealous of the ox’s favour, Dimna tells the lion that Shanzaba plots against him and that he must act quickly before the chance is lost.",
+      "order": 6,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-monshi-kd-s25"
+      ],
+      "spoilerLevel": 1,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-dimna",
+          "role": "slanderer",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-lion-of-kalila",
+          "role": "king who listens",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-shanzaba",
+          "role": "ox slandered",
+          "presence": "mentioned_only"
+        }
+      ]
+    },
+    {
+      "id": "event-07",
+      "label": "Kalila’s warning",
+      "summary": "Kalila asks Dimna what grim end awaits his plot and answers himself: the lion’s grief, the broken pledge, the ox’s death and blood, and the scattering of the army.",
+      "order": 7,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-monshi-kd-s37"
+      ],
+      "spoilerLevel": 1,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-kalila",
+          "role": "warner",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-dimna",
+          "role": "plotter",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-08",
+      "label": "The ox killed",
+      "summary": "While Kalila and Dimna are still talking the lion has finished with the ox; seeing him lying in his blood, his anger cools and he begins to reflect.",
+      "order": 8,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-monshi-kd-s44"
+      ],
+      "spoilerLevel": 1,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-lion-of-kalila",
+          "role": "killer",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-shanzaba",
+          "role": "ox killed",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-09",
+      "label": "The leopard tells the lion’s mother",
+      "summary": "The leopard, who has overheard the jackals, tells the lion’s mother under a pledge of secrecy; the next day she visits her son and finds him grieving.",
+      "order": 9,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-monshi-kd-s47"
+      ],
+      "spoilerLevel": 2,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-leopard-of-kalila",
+          "role": "witness",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-mother-of-the-lion",
+          "role": "mother",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-lion-of-kalila",
+          "role": "grieving son",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-10",
+      "label": "Dimna in chains",
+      "summary": "The lion orders Dimna bound and handed to the judges; in prison under heavy chains Kalila visits him in secret and weeps.",
+      "order": 10,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-monshi-kd-s51",
+        "src-ganjoor-monshi-kd-s52"
+      ],
+      "spoilerLevel": 2,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-dimna",
+          "role": "prisoner",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-kalila",
+          "role": "visiting brother",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-lion-of-kalila",
+          "role": "king who orders",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-11",
+      "label": "Kalila dies",
+      "summary": "Kalila goes home sick with grief and dies that same night.",
+      "order": 11,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-monshi-kd-s53"
+      ],
+      "spoilerLevel": 2,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-kalila",
+          "role": "brother who dies",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-12",
+      "label": "Dimna’s end",
+      "summary": "On the testimony of two witnesses judgment goes against Dimna; the lion has him bound and kept without food until he dies of hunger and thirst. Such is the end of deceit.",
+      "order": 12,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-monshi-kd-s59"
+      ],
+      "spoilerLevel": 2,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-dimna",
+          "role": "condemned",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-lion-of-kalila",
+          "role": "judge",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    }
+  ],
+  "media": []
+}
