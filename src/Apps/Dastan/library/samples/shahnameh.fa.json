@@ -1115,7 +1115,8 @@
       "label": "بخشی از"
     },
     "relation-manuchehr-holder-of-king-of-iran": {
-      "label": "دارندهٔ سمتِ"
+      "label": "دارندهٔ سمتِ",
+      "note": "شعر می‌گوید دو شست سال."
     },
     "relation-manuchehr-successor-of-fereydun": {
       "label": "شاه پس از"
@@ -1283,7 +1284,8 @@
       "label": "بخشی از"
     },
     "relation-ardashir-i-holder-of-king-of-iran": {
-      "label": "دارندهٔ سمتِ"
+      "label": "دارندهٔ سمتِ",
+      "note": "چهل سال و دو ماه، به گفتهٔ خود شاه."
     },
     "relation-ardashir-i-successor-of-eskandar": {
       "label": "شاه پس از"
@@ -1295,7 +1297,8 @@
       "label": "بخشی از"
     },
     "relation-shapur-i-holder-of-king-of-iran": {
-      "label": "دارندهٔ سمتِ"
+      "label": "دارندهٔ سمتِ",
+      "note": "سی سال و دو ماه."
     },
     "relation-shapur-i-successor-of-ardashir-i": {
       "label": "شاه پس از"
@@ -1319,7 +1322,8 @@
       "label": "بخشی از"
     },
     "relation-bahram-i-holder-of-king-of-iran": {
-      "label": "دارندهٔ سمتِ"
+      "label": "دارندهٔ سمتِ",
+      "note": "سه سال و سه ماه و سه روز."
     },
     "relation-bahram-i-successor-of-ormazd-i": {
       "label": "شاه پس از"
@@ -1331,7 +1335,8 @@
       "label": "بخشی از"
     },
     "relation-bahram-ii-holder-of-king-of-iran": {
-      "label": "دارندهٔ سمتِ"
+      "label": "دارندهٔ سمتِ",
+      "note": "شعر می‌گوید بیست سال یکی کم."
     },
     "relation-bahram-ii-successor-of-bahram-i": {
       "label": "شاه پس از"
@@ -1403,7 +1408,8 @@
       "label": "بخشی از"
     },
     "relation-shapur-iii-holder-of-king-of-iran": {
-      "label": "دارندهٔ سمتِ"
+      "label": "دارندهٔ سمتِ",
+      "note": "پنج سال و چهار ماه."
     },
     "relation-shapur-iii-successor-of-ardashir-ii": {
       "label": "شاه پس از"
@@ -1415,7 +1421,8 @@
       "label": "بخشی از"
     },
     "relation-bahram-iv-holder-of-king-of-iran": {
-      "label": "دارندهٔ سمتِ"
+      "label": "دارندهٔ سمتِ",
+      "note": "شعر می‌گوید دو هفت سال."
     },
     "relation-bahram-iv-successor-of-shapur-iii": {
       "label": "شاه پس از"
@@ -1619,7 +1626,8 @@
       "label": "بخشی از"
     },
     "relation-yazdegerd-iii-holder-of-king-of-iran": {
-      "label": "دارندهٔ سمتِ"
+      "label": "دارندهٔ سمتِ",
+      "note": "شعر می‌گوید دو هشت سال."
     },
     "relation-yazdegerd-iii-successor-of-farrokhzad": {
       "label": "شاه پس از"
