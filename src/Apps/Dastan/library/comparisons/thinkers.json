@@ -1,0 +1,1166 @@
+{
+  "formatVersion": "dastan-comparison-0.1",
+  "id": "thinkers",
+  "status": "draft",
+  "note": "Built from the collections of the library: every person classed as a philosopher, historian, poet, writer, scientist or religious teacher whose birth and death the collection dates is the span of a life here, with the sources the collection gives for the person. A life is no period of history; it stands beside others to show who lived when. Every one of them is proposed, none is reviewed, and the comparison is not approved for the public. Left out: whoever the collections give no birth or no death, and Zarathustra, whose dates are hypotheses, not years.",
+  "frame": "commonEraYears",
+  "title": "Thinkers and writers side by side",
+  "summary": "The lives of the philosophers, historians, poets and teachers of faith of Greece, Rome, Iran and China, from Solon and Confucius to Ferdowsi and Avicenna – who lived at the same time as whom.",
+  "show": {
+    "from": {
+      "frame": "calendar",
+      "era": "beforeCommonEra",
+      "year": 700
+    },
+    "to": {
+      "frame": "calendar",
+      "era": "commonEra",
+      "year": 1100
+    }
+  },
+  "publication": {
+    "localDemoAllowed": true,
+    "publicReleaseApproved": false
+  },
+  "lanes": [
+    {
+      "key": "greece",
+      "label": "Greece",
+      "periods": [
+        {
+          "key": "greece-solon",
+          "kinds": [
+            "lifetime"
+          ],
+          "label": "Solon",
+          "summary": "Athenian statesman, poet and lawgiver, one of the Seven Sages, born about 650 BCE; appointed lawgiver in 594/593, he died in 561.",
+          "time": {
+            "kind": "period",
+            "start": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "beforeCommonEra",
+                "year": 650,
+                "approximate": true
+              }
+            },
+            "end": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "beforeCommonEra",
+                "year": 561
+              }
+            },
+            "continuity": "notAsserted"
+          },
+          "sourceIds": [
+            "src-livius-person-solon"
+          ],
+          "reviewStatus": "proposed"
+        },
+        {
+          "key": "greece-pythagoras",
+          "kinds": [
+            "lifetime"
+          ],
+          "label": "Pythagoras",
+          "summary": "Pythagoras of Samos, about 570 to 495 BCE, an almost legendary philosopher who looked for a first cause in numbers.",
+          "time": {
+            "kind": "period",
+            "start": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "beforeCommonEra",
+                "year": 570,
+                "approximate": true
+              }
+            },
+            "end": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "beforeCommonEra",
+                "year": 495,
+                "approximate": true
+              }
+            },
+            "continuity": "notAsserted"
+          },
+          "sourceIds": [
+            "src-livius-person-pythagoras"
+          ],
+          "reviewStatus": "proposed"
+        },
+        {
+          "key": "greece-herodotus",
+          "kinds": [
+            "lifetime"
+          ],
+          "label": "Herodotus",
+          "summary": "The Greek researcher of Halicarnassus, about 480 to 429 BCE, often called the first historian, who described the Persian empire and Xerxes’ expedition to Greece.",
+          "time": {
+            "kind": "period",
+            "start": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "beforeCommonEra",
+                "year": 480,
+                "approximate": true
+              }
+            },
+            "end": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "beforeCommonEra",
+                "year": 429,
+                "approximate": true
+              }
+            },
+            "continuity": "notAsserted"
+          },
+          "sourceIds": [
+            "src-livius-person-herodotus"
+          ],
+          "reviewStatus": "proposed"
+        },
+        {
+          "key": "greece-socrates",
+          "kinds": [
+            "lifetime"
+          ],
+          "label": "Socrates",
+          "summary": "Athenian sculptor and philosopher, 469 to 399 BCE, teacher of Plato, Xenophon and Antisthenes.",
+          "time": {
+            "kind": "period",
+            "start": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "beforeCommonEra",
+                "year": 469
+              }
+            },
+            "end": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "beforeCommonEra",
+                "year": 399
+              }
+            },
+            "continuity": "notAsserted"
+          },
+          "sourceIds": [
+            "src-livius-person-socrates"
+          ],
+          "reviewStatus": "proposed"
+        },
+        {
+          "key": "greece-xenophon",
+          "kinds": [
+            "lifetime"
+          ],
+          "label": "Xenophon",
+          "summary": "Athenian soldier and historian, about 430 to 354 BCE, a student of Socrates, who marched with Cyrus the Younger and wrote the Anabasis and the Hellenica.",
+          "time": {
+            "kind": "period",
+            "start": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "beforeCommonEra",
+                "year": 430,
+                "approximate": true
+              }
+            },
+            "end": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "beforeCommonEra",
+                "year": 354,
+                "approximate": true
+              }
+            },
+            "continuity": "notAsserted"
+          },
+          "sourceIds": [
+            "src-livius-person-xenophon"
+          ],
+          "reviewStatus": "proposed"
+        }
+      ],
+      "events": []
+    },
+    {
+      "key": "rome",
+      "label": "Rome",
+      "periods": [
+        {
+          "key": "rome-polybius",
+          "kinds": [
+            "lifetime"
+          ],
+          "label": "Polybius",
+          "summary": "Greek statesman and historian from Megalopolis, born about 200 BCE, who wrote of the rise of Rome to world prominence; he died about 118 BCE.",
+          "time": {
+            "kind": "period",
+            "start": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "beforeCommonEra",
+                "year": 200,
+                "approximate": true
+              }
+            },
+            "end": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "beforeCommonEra",
+                "year": 118,
+                "approximate": true
+              }
+            },
+            "continuity": "notAsserted"
+          },
+          "sourceIds": [
+            "src-britannica-polybius"
+          ],
+          "reviewStatus": "proposed"
+        },
+        {
+          "key": "rome-cicero",
+          "kinds": [
+            "lifetime"
+          ],
+          "label": "Cicero",
+          "summary": "The orator, born in 106 BCE, who as consul discovered the conspiracy of Catilina; proscribed by the triumvirs, he was killed in 43 BCE.",
+          "time": {
+            "kind": "period",
+            "start": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "beforeCommonEra",
+                "year": 106
+              }
+            },
+            "end": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "beforeCommonEra",
+                "year": 43
+              }
+            },
+            "continuity": "notAsserted"
+          },
+          "sourceIds": [
+            "src-livius-caesar-caesar-01",
+            "src-livius-caesar-caesar-02",
+            "src-livius-livy-livy-periochae-116-120",
+            "src-britannica-cicero"
+          ],
+          "reviewStatus": "proposed"
+        },
+        {
+          "key": "rome-virgil",
+          "kinds": [
+            "lifetime"
+          ],
+          "label": "Virgil",
+          "summary": "Publius Vergilius Maro, Roman poet born at Mantua, of the circle of Maecenas and Octavian, author of the Eclogues and of the Aeneid, the national poem of the Romans.",
+          "time": {
+            "kind": "period",
+            "start": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "beforeCommonEra",
+                "year": 70
+              }
+            },
+            "end": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "beforeCommonEra",
+                "year": 19
+              }
+            },
+            "continuity": "notAsserted"
+          },
+          "sourceIds": [
+            "src-livius-person-virgil"
+          ],
+          "reviewStatus": "proposed"
+        },
+        {
+          "key": "rome-livy",
+          "kinds": [
+            "lifetime"
+          ],
+          "label": "Livy",
+          "summary": "Titus Livius, Roman historian, author of the History of Rome from its foundation, the authorized version of the history of the Republic; Jerome dates his life from 59 BCE to 17 CE.",
+          "time": {
+            "kind": "period",
+            "start": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "beforeCommonEra",
+                "year": 59
+              }
+            },
+            "end": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "commonEra",
+                "year": 17
+              }
+            },
+            "continuity": "notAsserted"
+          },
+          "sourceIds": [
+            "src-livius-person-livy"
+          ],
+          "reviewStatus": "proposed"
+        },
+        {
+          "key": "rome-ovid",
+          "kinds": [
+            "lifetime"
+          ],
+          "label": "Ovid",
+          "summary": "Publius Ovidius Naso, Roman poet born at Sulmo in 43 BCE, noted for the Ars amatoria and the Metamorphoses, whose retelling of Classical myth had immense influence; he died at Tomis on the Black Sea in 17 CE.",
+          "time": {
+            "kind": "period",
+            "start": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "beforeCommonEra",
+                "year": 43
+              }
+            },
+            "end": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "commonEra",
+                "year": 17
+              }
+            },
+            "continuity": "notAsserted"
+          },
+          "sourceIds": [
+            "src-britannica-ovid"
+          ],
+          "reviewStatus": "proposed"
+        },
+        {
+          "key": "rome-tacitus-historian",
+          "kinds": [
+            "lifetime"
+          ],
+          "label": "Tacitus the historian",
+          "summary": "Roman orator and official, born in 56 CE, probably the greatest historian who wrote in Latin: the Germania, the Histories of 69–96 and the Annals of 14–68; he died about 120.",
+          "time": {
+            "kind": "period",
+            "start": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "commonEra",
+                "year": 56
+              }
+            },
+            "end": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "commonEra",
+                "year": 120,
+                "approximate": true
+              }
+            },
+            "continuity": "notAsserted"
+          },
+          "sourceIds": [
+            "src-britannica-tacitus"
+          ],
+          "reviewStatus": "proposed"
+        }
+      ],
+      "events": []
+    },
+    {
+      "key": "iran",
+      "label": "Iran",
+      "periods": [
+        {
+          "key": "iran-mani",
+          "kinds": [
+            "lifetime"
+          ],
+          "label": "Mani",
+          "summary": "A prophet (216–276) who tried to join Christianity, Buddhism and Zoroastrianism; under Bahram I he was arrested and executed.",
+          "time": {
+            "kind": "period",
+            "start": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "commonEra",
+                "year": 216
+              }
+            },
+            "end": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "commonEra",
+                "year": 276
+              }
+            },
+            "continuity": "notAsserted"
+          },
+          "sourceIds": [
+            "src-livius-dynasty-sasanians",
+            "src-livius-person-bahram-i"
+          ],
+          "reviewStatus": "proposed"
+        },
+        {
+          "key": "iran-rudaki",
+          "kinds": [
+            "lifetime"
+          ],
+          "label": "Rudaki",
+          "summary": "Poet, singer and musician born about 859, the first poet of note in New Persian and widely called the father of Persian poetry; he served Nasr II at Bukhara until 937 and translated Kalila wa Dimna into Persian.",
+          "time": {
+            "kind": "period",
+            "start": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "commonEra",
+                "year": 859,
+                "approximate": true
+              }
+            },
+            "end": {
+              "state": "between",
+              "earliest": {
+                "frame": "calendar",
+                "era": "commonEra",
+                "year": 940
+              },
+              "latest": {
+                "frame": "calendar",
+                "era": "commonEra",
+                "year": 941
+              }
+            },
+            "continuity": "notAsserted"
+          },
+          "sourceIds": [
+            "src-britannica-rudaki",
+            "src-britannica-samanid-dynasty"
+          ],
+          "reviewStatus": "proposed"
+        },
+        {
+          "key": "iran-ferdowsi",
+          "kinds": [
+            "lifetime"
+          ],
+          "label": "Ferdowsi",
+          "summary": "Abu’l-Qasem Ferdowsi of Tus, who began the Shahnameh about 977 after the death of Daqiqi, completed a first version by 994 and finished the poem on 8 March 1010; he died in 1020 or 1025.",
+          "time": {
+            "kind": "period",
+            "start": {
+              "state": "between",
+              "earliest": {
+                "frame": "calendar",
+                "era": "commonEra",
+                "year": 939
+              },
+              "latest": {
+                "frame": "calendar",
+                "era": "commonEra",
+                "year": 940
+              }
+            },
+            "end": {
+              "state": "between",
+              "earliest": {
+                "frame": "calendar",
+                "era": "commonEra",
+                "year": 1020
+              },
+              "latest": {
+                "frame": "calendar",
+                "era": "commonEra",
+                "year": 1025
+              }
+            },
+            "continuity": "notAsserted"
+          },
+          "sourceIds": [
+            "src-iranica-ferdowsi-i",
+            "src-golha-ferdowsi",
+            "src-agakhan-firdausi-court-poets"
+          ],
+          "reviewStatus": "proposed"
+        },
+        {
+          "key": "iran-avicenna",
+          "kinds": [
+            "lifetime"
+          ],
+          "label": "Avicenna",
+          "summary": "Physician and philosopher born near Bukhara in 980 and died at Hamadan in 1037, the most famous philosopher-scientist of the medieval Islamic world, author of the Book of the Cure and the Canon of Medicine.",
+          "time": {
+            "kind": "period",
+            "start": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "commonEra",
+                "year": 980
+              }
+            },
+            "end": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "commonEra",
+                "year": 1037
+              }
+            },
+            "continuity": "notAsserted"
+          },
+          "sourceIds": [
+            "src-britannica-avicenna"
+          ],
+          "reviewStatus": "proposed"
+        }
+      ],
+      "events": []
+    },
+    {
+      "key": "china",
+      "label": "China",
+      "periods": [
+        {
+          "key": "china-confucius",
+          "kinds": [
+            "lifetime"
+          ],
+          "label": "Confucius",
+          "summary": "Born in the state of Lu in about 551 BCE, where he held minor offices; a teacher whose sayings were collected in the Analects. He died about 479 BCE.",
+          "time": {
+            "kind": "period",
+            "start": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "beforeCommonEra",
+                "year": 551,
+                "approximate": true
+              }
+            },
+            "end": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "beforeCommonEra",
+                "year": 479,
+                "approximate": true
+              }
+            },
+            "continuity": "notAsserted"
+          },
+          "sourceIds": [
+            "src-afe-keypoints",
+            "src-hawaii-early-china"
+          ],
+          "reviewStatus": "proposed"
+        },
+        {
+          "key": "china-mencius",
+          "kinds": [
+            "lifetime"
+          ],
+          "label": "Mencius",
+          "summary": "A Confucian thinker, 371–289 BCE.",
+          "time": {
+            "kind": "period",
+            "start": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "beforeCommonEra",
+                "year": 371
+              }
+            },
+            "end": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "beforeCommonEra",
+                "year": 289
+              }
+            },
+            "continuity": "notAsserted"
+          },
+          "sourceIds": [
+            "src-afe-keypoints"
+          ],
+          "reviewStatus": "proposed"
+        },
+        {
+          "key": "china-zhuangzi",
+          "kinds": [
+            "lifetime"
+          ],
+          "label": "Zhuangzi",
+          "summary": "A Daoist thinker, about 369–286 BCE.",
+          "time": {
+            "kind": "period",
+            "start": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "beforeCommonEra",
+                "year": 369,
+                "approximate": true
+              }
+            },
+            "end": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "beforeCommonEra",
+                "year": 286,
+                "approximate": true
+              }
+            },
+            "continuity": "notAsserted"
+          },
+          "sourceIds": [
+            "src-afe-keypoints"
+          ],
+          "reviewStatus": "proposed"
+        },
+        {
+          "key": "china-xunzi",
+          "kinds": [
+            "lifetime"
+          ],
+          "label": "Xunzi",
+          "summary": "A Confucian thinker, 298–238 BCE.",
+          "time": {
+            "kind": "period",
+            "start": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "beforeCommonEra",
+                "year": 298
+              }
+            },
+            "end": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "beforeCommonEra",
+                "year": 238
+              }
+            },
+            "continuity": "notAsserted"
+          },
+          "sourceIds": [
+            "src-afe-keypoints"
+          ],
+          "reviewStatus": "proposed"
+        },
+        {
+          "key": "china-sima-qian",
+          "kinds": [
+            "lifetime"
+          ],
+          "label": "Sima Qian",
+          "summary": "The historian, about 145–86 BCE, author of the Records of the Grand Historian.",
+          "time": {
+            "kind": "period",
+            "start": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "beforeCommonEra",
+                "year": 145,
+                "approximate": true
+              }
+            },
+            "end": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "beforeCommonEra",
+                "year": 86
+              }
+            },
+            "continuity": "notAsserted"
+          },
+          "sourceIds": [
+            "src-major-cook-10"
+          ],
+          "reviewStatus": "proposed"
+        },
+        {
+          "key": "china-ban-zhao",
+          "kinds": [
+            "lifetime"
+          ],
+          "label": "Ban Zhao",
+          "summary": "A scholar, about 45–116 CE, sister of Ban Gu, who completed his history of the Western Han.",
+          "time": {
+            "kind": "period",
+            "start": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "commonEra",
+                "year": 45,
+                "approximate": true
+              }
+            },
+            "end": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "commonEra",
+                "year": 116,
+                "approximate": true
+              }
+            },
+            "continuity": "notAsserted"
+          },
+          "sourceIds": [
+            "src-ucla-ban-zhao"
+          ],
+          "reviewStatus": "proposed"
+        },
+        {
+          "key": "china-gu-kaizhi",
+          "kinds": [
+            "lifetime"
+          ],
+          "label": "Gu Kaizhi",
+          "summary": "A courtier of the Eastern Jin at Jiankang, a painter of portraits and figures and a poet, regarded as China’s first great genius in painting; the Nymph of the Luo River is recorded as his. Britannica gives his years as about 344 to about 406 in one article and about 348 to about 409 in another.",
+          "time": {
+            "kind": "period",
+            "start": {
+              "state": "between",
+              "earliest": {
+                "frame": "calendar",
+                "era": "commonEra",
+                "year": 344
+              },
+              "latest": {
+                "frame": "calendar",
+                "era": "commonEra",
+                "year": 348
+              }
+            },
+            "end": {
+              "state": "between",
+              "earliest": {
+                "frame": "calendar",
+                "era": "commonEra",
+                "year": 406
+              },
+              "latest": {
+                "frame": "calendar",
+                "era": "commonEra",
+                "year": 409
+              }
+            },
+            "continuity": "notAsserted"
+          },
+          "sourceIds": [
+            "src-britannica-gu-kaizhi",
+            "src-britannica-jin-dynasty"
+          ],
+          "reviewStatus": "proposed"
+        },
+        {
+          "key": "china-xuanzang",
+          "kinds": [
+            "lifetime"
+          ],
+          "label": "Xuanzang",
+          "summary": "A Buddhist monk who travelled to India in 629, studied at Nalanda and returned in 645 to translate the scriptures he brought back; his record of the journey is a source for Central Asia and India.",
+          "time": {
+            "kind": "period",
+            "start": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "commonEra",
+                "year": 602
+              }
+            },
+            "end": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "commonEra",
+                "year": 664
+              }
+            },
+            "continuity": "notAsserted"
+          },
+          "sourceIds": [
+            "src-britannica-xuanzang",
+            "src-afe-keypoints"
+          ],
+          "reviewStatus": "proposed"
+        },
+        {
+          "key": "china-li-bai",
+          "kinds": [
+            "lifetime"
+          ],
+          "label": "Li Bai",
+          "summary": "Tang poet, born in Sichuan in 701, who came to Chang’an in 742 hoping for a post at court and rivalled Du Fu for the title of China’s greatest poet; he died in 762.",
+          "time": {
+            "kind": "period",
+            "start": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "commonEra",
+                "year": 701
+              }
+            },
+            "end": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "commonEra",
+                "year": 762
+              }
+            },
+            "continuity": "notAsserted"
+          },
+          "sourceIds": [
+            "src-britannica-li-bai"
+          ],
+          "reviewStatus": "proposed"
+        },
+        {
+          "key": "china-du-fu",
+          "kinds": [
+            "lifetime"
+          ],
+          "label": "Du Fu",
+          "summary": "Tang poet, born in Henan in 712 into a scholarly family, who failed the examinations of 735, travelled, met Li Bai and is held by many critics to be the greatest poet of all time; he died on a riverboat in 770.",
+          "time": {
+            "kind": "period",
+            "start": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "commonEra",
+                "year": 712
+              }
+            },
+            "end": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "commonEra",
+                "year": 770
+              }
+            },
+            "continuity": "notAsserted"
+          },
+          "sourceIds": [
+            "src-britannica-du-fu"
+          ],
+          "reviewStatus": "proposed"
+        },
+        {
+          "key": "china-bai-juyi",
+          "kinds": [
+            "lifetime"
+          ],
+          "label": "Bai Juyi",
+          "summary": "Poet who wrote verse in clear and simple language.",
+          "time": {
+            "kind": "period",
+            "start": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "commonEra",
+                "year": 772
+              }
+            },
+            "end": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "commonEra",
+                "year": 846
+              }
+            },
+            "continuity": "notAsserted"
+          },
+          "sourceIds": [
+            "src-britannica-history-of-china-tang"
+          ],
+          "reviewStatus": "proposed"
+        }
+      ],
+      "events": []
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-livius-person-solon",
+      "title": "Solon – Livius",
+      "url": "https://www.livius.org/articles/person/solon/",
+      "kind": "scholarlyReference",
+      "accessedAt": "2026-11-28"
+    },
+    {
+      "id": "src-livius-person-socrates",
+      "title": "Socrates – Livius",
+      "url": "https://www.livius.org/articles/person/socrates/",
+      "kind": "scholarlyReference",
+      "accessedAt": "2026-11-28"
+    },
+    {
+      "id": "src-livius-person-herodotus",
+      "title": "Herodotus – Livius",
+      "url": "https://www.livius.org/articles/person/herodotus/",
+      "kind": "scholarlyReference",
+      "accessedAt": "2026-11-28"
+    },
+    {
+      "id": "src-livius-person-pythagoras",
+      "title": "Pythagoras – Livius",
+      "url": "https://www.livius.org/articles/person/pythagoras/",
+      "kind": "scholarlyReference",
+      "accessedAt": "2026-11-28"
+    },
+    {
+      "id": "src-livius-person-xenophon",
+      "title": "Xenophon – Livius",
+      "url": "https://www.livius.org/articles/person/xenophon/",
+      "kind": "scholarlyReference",
+      "accessedAt": "2026-11-28"
+    },
+    {
+      "id": "src-livius-caesar-caesar-01",
+      "title": "Gaius Julius Caesar: Youth – Livius",
+      "url": "https://www.livius.org/articles/person/caesar/caesar-01/",
+      "kind": "scholarlyReference",
+      "accessedAt": "2026-11-23"
+    },
+    {
+      "id": "src-livius-caesar-caesar-02",
+      "title": "Gaius Julius Caesar: Early career – Livius",
+      "url": "https://www.livius.org/articles/person/caesar/caesar-02/",
+      "kind": "scholarlyReference",
+      "accessedAt": "2026-11-23"
+    },
+    {
+      "id": "src-livius-livy-livy-periochae-116-120",
+      "title": "Livy, Periochae 116-120 – Livius",
+      "url": "https://www.livius.org/sources/content/livy/livy-periochae-116-120/",
+      "kind": "scholarlyReference",
+      "accessedAt": "2026-11-23"
+    },
+    {
+      "id": "src-britannica-cicero",
+      "title": "Cicero – Britannica",
+      "url": "https://www.britannica.com/biography/Cicero",
+      "kind": "scholarlyReference",
+      "accessedAt": "2026-11-28"
+    },
+    {
+      "id": "src-livius-person-virgil",
+      "title": "Virgil – Livius",
+      "url": "https://www.livius.org/articles/person/virgil/",
+      "kind": "scholarlyReference",
+      "accessedAt": "2026-11-28"
+    },
+    {
+      "id": "src-livius-person-livy",
+      "title": "Livy – Livius",
+      "url": "https://www.livius.org/articles/person/livy/",
+      "kind": "scholarlyReference",
+      "accessedAt": "2026-11-28"
+    },
+    {
+      "id": "src-britannica-tacitus",
+      "title": "Tacitus – Britannica",
+      "url": "https://www.britannica.com/biography/Tacitus-Roman-historian",
+      "kind": "scholarlyReference",
+      "accessedAt": "2026-11-28"
+    },
+    {
+      "id": "src-britannica-ovid",
+      "title": "Ovid – Britannica",
+      "url": "https://www.britannica.com/biography/Ovid-Roman-poet",
+      "kind": "scholarlyReference",
+      "accessedAt": "2026-11-28"
+    },
+    {
+      "id": "src-britannica-polybius",
+      "title": "Polybius – Britannica",
+      "url": "https://www.britannica.com/biography/Polybius",
+      "kind": "scholarlyReference",
+      "accessedAt": "2026-11-28"
+    },
+    {
+      "id": "src-livius-dynasty-sasanians",
+      "title": "Sasanians – Livius",
+      "url": "https://www.livius.org/articles/dynasty/sasanians/",
+      "kind": "scholarlyReference",
+      "accessedAt": "2026-11-27"
+    },
+    {
+      "id": "src-livius-person-bahram-i",
+      "title": "Bahram I – Livius",
+      "url": "https://www.livius.org/articles/person/bahram-i/",
+      "kind": "scholarlyReference",
+      "accessedAt": "2026-11-27"
+    },
+    {
+      "id": "src-britannica-rudaki",
+      "title": "Rudaki – Britannica",
+      "url": "https://www.britannica.com/biography/Rudaki",
+      "kind": "scholarlyReference",
+      "accessedAt": "2026-11-28"
+    },
+    {
+      "id": "src-britannica-samanid-dynasty",
+      "title": "Samanid dynasty – Britannica",
+      "url": "https://www.britannica.com/topic/Samanid-dynasty",
+      "kind": "scholarlyReference",
+      "accessedAt": "2026-11-28"
+    },
+    {
+      "id": "src-iranica-ferdowsi-i",
+      "title": "Ferdowsi, Abu’l-Qasem i. Life – Encyclopaedia Iranica",
+      "url": "https://www.iranicaonline.org/articles/ferdowsi-i/",
+      "kind": "scholarlyReference",
+      "accessedAt": "2026-11-28"
+    },
+    {
+      "id": "src-golha-ferdowsi",
+      "title": "Firdawsi – Golha project, people/587",
+      "url": "https://www.golha.co.uk/en/people/587",
+      "kind": "scholarlyReference",
+      "accessedAt": "2026-11-23"
+    },
+    {
+      "id": "src-agakhan-firdausi-court-poets",
+      "title": "Firdausi and the Three Poets of Ghazna, AKM156 – Aga Khan Museum",
+      "url": "https://collections.agakhanmuseum.org/collection/artifact/firdausi-and-the-three-poets-of-ghazna-akm156",
+      "kind": "scholarlyReference",
+      "accessedAt": "2026-11-23"
+    },
+    {
+      "id": "src-britannica-avicenna",
+      "title": "Avicenna – Britannica",
+      "url": "https://www.britannica.com/biography/Avicenna",
+      "kind": "scholarlyReference",
+      "accessedAt": "2026-11-28"
+    },
+    {
+      "id": "src-afe-keypoints",
+      "title": "Key Points: 4000 BCE – 1000 CE – Asia for Educators, Columbia University",
+      "url": "https://afe.easia.columbia.edu/main_pop/kpct/kp_4000bce-1000ce.htm",
+      "kind": "scholarlyReference",
+      "accessedAt": "2026-11-23"
+    },
+    {
+      "id": "src-hawaii-early-china",
+      "title": "China and East Asia to the Han Dynasty – Journeys in World History I, University of Hawaii",
+      "url": "https://pressbooks.oer.hawaii.edu/honcchist151/chapter/the-beginnings-of-asian-civilization/",
+      "kind": "scholarlyReference",
+      "accessedAt": "2026-11-23"
+    },
+    {
+      "id": "src-major-cook-10",
+      "title": "J. S. Major & C. A. Cook, Ancient China (Routledge, open access), ch. 10: The Western Han and Emperor Wu",
+      "url": "https://api.taylorfrancis.com/content/chapters/oa-mono/download?identifierName=doi&identifierValue=10.4324/9781315715322-10&type=chapterpdf",
+      "kind": "scholarlyReference",
+      "accessedAt": "2026-11-23"
+    },
+    {
+      "id": "src-ucla-ban-zhao",
+      "title": "Lessons for Women, Ban Zhao – UCLA Center for Chinese Studies",
+      "url": "https://www.international.ucla.edu/ccs/article/18475",
+      "kind": "scholarlyReference",
+      "accessedAt": "2026-11-23"
+    },
+    {
+      "id": "src-britannica-xuanzang",
+      "title": "Xuanzang – Britannica",
+      "url": "https://www.britannica.com/biography/Xuanzang",
+      "kind": "scholarlyReference",
+      "accessedAt": "2026-11-27"
+    },
+    {
+      "id": "src-britannica-gu-kaizhi",
+      "title": "Gu Kaizhi – Britannica",
+      "url": "https://www.britannica.com/biography/Gu-Kaizhi",
+      "kind": "scholarlyReference",
+      "accessedAt": "2026-11-28"
+    },
+    {
+      "id": "src-britannica-jin-dynasty",
+      "title": "Jin dynasty – Britannica",
+      "url": "https://www.britannica.com/topic/Jin-dynasty-China-AD-265-316-317-317-420",
+      "kind": "scholarlyReference",
+      "accessedAt": "2026-11-28"
+    },
+    {
+      "id": "src-britannica-history-of-china-tang",
+      "title": "History of China: the Tang dynasty – Britannica",
+      "url": "https://www.britannica.com/topic/history-of-China/The-Sui-dynasty",
+      "kind": "scholarlyReference",
+      "accessedAt": "2026-11-28"
+    },
+    {
+      "id": "src-britannica-li-bai",
+      "title": "Li Bai – Britannica",
+      "url": "https://www.britannica.com/biography/Li-Bai",
+      "kind": "scholarlyReference",
+      "accessedAt": "2026-11-28"
+    },
+    {
+      "id": "src-britannica-du-fu",
+      "title": "Du Fu – Britannica",
+      "url": "https://www.britannica.com/biography/Du-Fu",
+      "kind": "scholarlyReference",
+      "accessedAt": "2026-11-28"
+    }
+  ]
+}
