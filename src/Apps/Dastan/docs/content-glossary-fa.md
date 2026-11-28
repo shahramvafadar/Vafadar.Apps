@@ -288,6 +288,18 @@ and is added.
 | Taq-e Bostan | طاق بستان |
 | Thermopylae | ترموپیل |
 
+### Works
+
+| English | Persian |
+|---|---|
+| Biruni’s India | تحقیق ماللهند |
+| Rudaki’s Kalila wa Dimna | کلیله و دمنهٔ رودکی |
+| The Behistun inscription | سنگ‌نبشتهٔ بیستون |
+| The Book of the Cure | کتاب شفا |
+| The Canon of Medicine | قانون در پزشکی |
+| The Chronology of Ancient Nations | آثار الباقیه |
+| The Shahnameh | شاهنامه |
+
 ## Rome
 
 ### Houses and dynasties
@@ -507,6 +519,23 @@ and is added.
 | Veii | وئی |
 | Zama | زاما |
 
+### Works
+
+| English | Persian |
+|---|---|
+| History of Rome from its foundation | تاریخ رم از بنیادش |
+| History of the Wars | تاریخ جنگ‌ها |
+| The Aeneid | انه‌اید |
+| The Annals | سالنامه‌ها |
+| The Art of Love | هنر عشق |
+| The Buildings | بناها |
+| The Eclogues | اکلوگ‌ها |
+| The Germania | ژرمانیا |
+| The Histories of Tacitus | تاریخ‌های تاسیتوس |
+| The Metamorphoses | دگردیسی‌ها |
+| The Pantheon | پانتئون |
+| The Secret History | تاریخ نهانی |
+
 ## China
 
 ### Houses and dynasties
@@ -667,9 +696,20 @@ and is added.
 | Qi | چی (Qi) |
 | Qin | چین (Qin) |
 | The tomb of the First Emperor | آرامگاه نخستین امپراتور |
+| The tomb of the first Qin emperor | آرامگاه نخستین امپراتور چین |
 | Xianyang | شیان‌یانگ |
 | Yan | یان (Yan) |
 | Zhengzhou | ژنگ‌ژو |
+
+### Works
+
+| English | Persian |
+|---|---|
+| The Analects of Confucius | گفتارهای کنفوسیوس |
+| The Art of War | هنر جنگ |
+| The Daodejing | دائو دِ جینگ |
+| The history of the Western Han | تاریخ هان غربی |
+| The Records of the Grand Historian | یادداشت‌های تاریخ‌نگار بزرگ |
 
 ## Egypt
 
@@ -917,6 +957,16 @@ and is added.
 | Tanis | تانیس |
 | Thebes | تبس |
 
+### Works
+
+| English | Persian |
+|---|---|
+| The Great Pyramid of Giza | هرم بزرگ جیزه |
+| The pyramid of Khafre | هرم خفرع |
+| The pyramid of Menkaure | هرم منکاورع |
+| The Rosetta Stone | سنگ روزتا |
+| The Step Pyramid of Djoser | هرم پلکانی جوسر |
+
 ## Mesopotamia
 
 ### Houses and dynasties
@@ -1084,6 +1134,12 @@ and is added.
 | Sparta | اسپارت |
 | Thermopylae | ترموپیل |
 
+### Works
+
+| English | Persian |
+|---|---|
+| The Histories of Herodotus | تاریخ‌های هرودوت |
+
 ## India
 
 ### Houses and dynasties
@@ -1226,6 +1282,164 @@ and is added.
 | Tehran | تهران |
 | Tokyo | توکیو |
 | Toronto | تورنتو |
+
+## Nezami
+
+### People
+
+| English | Persian |
+|---|---|
+| Bahram Chubin | بهرام چوبین |
+| Farhad | فرهاد |
+| Ibn Salam | ابن‌سلام |
+| Khosrow | خسرو |
+| Khusrau II | خسرو دوم |
+| Layla | لیلی |
+| Layla’s father | پدر لیلی |
+| Mahin Banu | مهین‌بانو |
+| Majnun | مجنون |
+| Majnun’s father | پدر مجنون |
+| Majnun’s mother | مادر مجنون |
+| Maryam | مریم |
+| Nezami Ganjavi | نظامی گنجوی |
+| Nowfal | نوفل |
+| Shabdiz | شبدیز |
+| Shakar | شکر |
+| Shapur | شاپور |
+| Shirin | شیرین |
+| Shiruy | شیرویه |
+| The Caesar | قیصر |
+| The raven | زاغ |
+
+### Places and regions
+
+| English | Persian |
+|---|---|
+| Armen | ارمن |
+| Madain | مدائن |
+| The desert | بیابان |
+| The Kaaba | کعبه |
+| The mountain of Bisotun | کوه بیستون |
+
+### Works
+
+| English | Persian |
+|---|---|
+| Khosrow and Shirin | خسرو و شیرین |
+| Layla and Majnun | لیلی و مجنون |
+| The Book of Alexander | اسکندرنامه |
+| The Khamsa | خمسه |
+| The Seven Beauties | هفت پیکر |
+| The Treasury of Secrets | مخزن الاسرار |
+
+## Kalila and Dimna of Nasrollah Monshi
+
+### People
+
+| English | Persian |
+|---|---|
+| Dimna | دمنه |
+| Kalila | کلیله |
+| Nasrollah Monshi | نصرالله منشی |
+| Shanzaba | شنزبه |
+| The Brahman | برهمن |
+| The king of India | رای هند |
+| The leopard | پلنگ |
+| The lion | شیر |
+| The lion’s mother | مادر شیر |
+| The merchant | بازرگان |
+
+### Works
+
+| English | Persian |
+|---|---|
+| Kalila and Dimna of Nasrollah Monshi | کلیله و دمنهٔ نصرالله منشی |
+
+## Attar
+
+### People
+
+| English | Persian |
+|---|---|
+| Attar of Nishapur | عطار نیشابوری |
+| The hoopoe | هدهد |
+| The nightingale | بلبل |
+| The parrot | طوطی |
+| The peacock | طاووس |
+| The Simorgh | سیمرغ |
+| The thirty birds | سی مرغ |
+
+### Works
+
+| English | Persian |
+|---|---|
+| The Conference of the Birds | منطق‌الطیر |
+
+## Gilgamesh and Huwawa
+
+### People
+
+| English | Persian |
+|---|---|
+| Enkidu | انکیدو |
+| Enlil | انلیل |
+| Gilgamesh | گیلگمش |
+| Huwawa | هووا |
+| Utu | اوتو |
+
+### Places and regions
+
+| English | Persian |
+|---|---|
+| The Mountains of Cedar-felling | کوه‌های سدربُری |
+| Uruk | اوروک |
+
+### Works
+
+| English | Persian |
+|---|---|
+| Gilgamesh and Huwawa | گیلگمش و هووا |
+
+## The Iliad
+
+### People
+
+| English | Persian |
+|---|---|
+| Achilles | آخیلئوس |
+| Agamemnon | آگاممنون |
+| Ajax son of Telamon | آیاس پسر تلامون |
+| Alexandros (Paris) | الکساندروس (پاریس) |
+| Andromache | آندروماخه |
+| Aphrodite | آفرودیته |
+| Briseis | بریسئیس |
+| Diomedes | دیومدس |
+| Dolon | دولون |
+| Hector | هکتور |
+| Hephaestus | هفائستوس |
+| Hera | هرا |
+| Homer | هومر |
+| Menelaos | منلائوس |
+| Odysseus | اودوسئوس |
+| Pandaros | پانداروس |
+| Patroclus | پاتروکلوس |
+| Poseidon | پوسیدون |
+| Priam | پریام |
+| Zeus | زئوس |
+
+### Places and regions
+
+| English | Persian |
+|---|---|
+| The river Xanthos | رود کسانتوس |
+| Troy (Hisarlik) | تروا (حصارلیک) |
+| Troy of the Iliad | تروای ایلیاد |
+
+### Works
+
+| English | Persian |
+|---|---|
+| The Iliad | ایلیاد |
 
 ## The Shahnameh
 
@@ -1601,4 +1815,13 @@ and is added.
 | Yemen | یمن |
 | Zabulistan | زابلستان |
 | Zabulistan | زابلستان |
+
+### Works
+
+| English | Persian |
+|---|---|
+| The edition of Khaleghi-Motlagh | ویراست خالقی مطلق |
+| The Moscow edition | ویراست مسکو |
+| The prose Shahnameh of Abu Mansur | شاهنامهٔ ابومنصوری |
+| The Shahnameh | شاهنامه |
 
