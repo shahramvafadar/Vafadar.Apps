@@ -10,13 +10,13 @@ released.
 
 ### Statements without a quote
 
-Counted by the content tool's `quotes` on 2026-11-29, after the World History Encyclopedia was taken in (44 more relations) – relations, events and statements with a date that have
+Counted by the content tool's `quotes` on 2026-11-29, after the World History Encyclopedia was taken in (45 more relations) – relations, events and statements with a date that have
 neither a quote of their own nor, for a relation "during", the quoted dates of both ends:
 
 | Collection | Without a quote | "During" shown by dates |
 |---|---|---|
 | China (`ancient-china`) | 96 | 32 |
-| Egypt (`ancient-egypt`) | 93 | 13 |
+| Egypt (`ancient-egypt`) | 92 | 13 |
 | Rome (`ancient-rome`) | 77 | 65 |
 | Iran (`ancient-iran`) | 78 | 52 |
 | Mesopotamia (`ancient-mesopotamia`) | 12 | 5 |
@@ -83,7 +83,7 @@ neither a quote of their own nor, for a relation "during", the quoted dates of b
 | The Met collection API | Limited the reading after 70 objects; read again slowly | – |
 
 The World History Encyclopedia (worldhistory.org) was taken in by the owner on 2026-11-29 as the last source of
-[the work order](../content-work-order.md), articles with a named author only: 44 more relations rest on it.
+[the work order](../content-work-order.md), articles with a named author only: 45 more relations rest on it.
 
 To go on with them: the owner may allow the download from `api.taylorfrancis.com`, or put the three PDFs, or
 texts the owner can read (the Book of Han, the Oxford Classical Dictionary), into a folder of the project.
