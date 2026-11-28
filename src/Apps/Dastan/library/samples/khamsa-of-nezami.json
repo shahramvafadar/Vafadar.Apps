@@ -1,0 +1,354 @@
+{
+  "schemaVersion": "dastan-pilot-0.2",
+  "datasetId": "khamsa-of-nezami",
+  "worldId": "world-khamsa",
+  "subjectId": "work-khamsa",
+  "language": "en",
+  "spoilerPolicy": {
+    "kind": "minimum_reader_progress_level",
+    "levels": [
+      {
+        "level": 0,
+        "label": "Everything"
+      }
+    ],
+    "defaultLevel": 0
+  },
+  "publication": {
+    "state": "editorial_sample",
+    "localDemoAllowed": true,
+    "publicReleaseApproved": false
+  },
+  "inputContract": {
+    "rawDatasetPubliclyServable": false,
+    "reviewerFilesPubliclyServable": false
+  },
+  "entities": [
+    {
+      "id": "person-nezami",
+      "type": "Person",
+      "kinds": [
+        "poet"
+      ],
+      "label": "Nezami Ganjavi",
+      "summary": "The poet of Ganja, 1141 to 1209, acclaimed for the Khamsa, his quintet of narrative poems.",
+      "sourceIds": [
+        "src-iranica-kamsa-of-nezami"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1141
+            }
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1209
+            }
+          }
+        },
+        {
+          "fact": "knownFor",
+          "text": "The poet of the Khamsa."
+        }
+      ]
+    },
+    {
+      "id": "work-khamsa",
+      "type": "Work",
+      "kinds": [
+        "poem"
+      ],
+      "label": "The Khamsa",
+      "summary": "Nezami’s quintet of narrative poems – one didactic poem, three epic romances and the Eskandar-nama –, gathered after his death in codices called the Khamsa or the Five Treasures.",
+      "sourceIds": [
+        "src-iranica-kamsa-of-nezami",
+        "src-ganjoor-nezami-khamsa"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "Panj Ganj",
+          "language": "en",
+          "kind": "alternative"
+        },
+        {
+          "name": "The Five Treasures",
+          "language": "en",
+          "kind": "alternative"
+        }
+      ],
+      "facts": [
+        {
+          "fact": "creator",
+          "entityId": "person-nezami"
+        }
+      ]
+    },
+    {
+      "id": "work-makhzan-al-asrar",
+      "type": "Work",
+      "kinds": [
+        "philosophy"
+      ],
+      "label": "The Treasury of Secrets",
+      "summary": "Makhzan al-asrar, the didactic poem of the Khamsa, in about 2,260 couplets, finished in or shortly after 1166.",
+      "sourceIds": [
+        "src-iranica-kamsa-of-nezami"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "Makhzan al-asrar",
+          "language": "en",
+          "kind": "alternative"
+        }
+      ],
+      "facts": [
+        {
+          "fact": "creator",
+          "entityId": "person-nezami"
+        },
+        {
+          "fact": "partOf",
+          "entityId": "work-khamsa"
+        },
+        {
+          "fact": "created",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1166,
+              "approximate": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "work-khosrow-o-shirin-of-nezami",
+      "type": "Work",
+      "kinds": [
+        "poem"
+      ],
+      "label": "Khosrow and Shirin",
+      "summary": "The epic romance of the Sasanian king Khosrow Parviz and the princess Shirin, the second poem of the Khamsa, in about 6,500 couplets; finished between 1176 and 1186, its epilogue added by 1191.",
+      "sourceIds": [
+        "src-iranica-kamsa-of-nezami",
+        "src-iranica-kosrow-o-sirin"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "Khosrow o Shirin",
+          "language": "en",
+          "kind": "alternative"
+        }
+      ],
+      "facts": [
+        {
+          "fact": "creator",
+          "entityId": "person-nezami"
+        },
+        {
+          "fact": "partOf",
+          "entityId": "work-khamsa"
+        },
+        {
+          "fact": "created",
+          "time": {
+            "kind": "period",
+            "start": {
+              "state": "between",
+              "earliest": {
+                "frame": "calendar",
+                "era": "commonEra",
+                "year": 1175
+              },
+              "latest": {
+                "frame": "calendar",
+                "era": "commonEra",
+                "year": 1176
+              }
+            },
+            "end": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "commonEra",
+                "year": 1191
+              }
+            },
+            "continuity": "notAsserted"
+          }
+        }
+      ]
+    },
+    {
+      "id": "work-layli-o-majnun",
+      "type": "Work",
+      "kinds": [
+        "poem"
+      ],
+      "label": "Layla and Majnun",
+      "summary": "The epic romance of Layla and Majnun, in about 4,600 couplets, finished in 1188.",
+      "sourceIds": [
+        "src-iranica-kamsa-of-nezami"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "Leyli o Majnun",
+          "language": "en",
+          "kind": "alternative"
+        }
+      ],
+      "facts": [
+        {
+          "fact": "creator",
+          "entityId": "person-nezami"
+        },
+        {
+          "fact": "partOf",
+          "entityId": "work-khamsa"
+        },
+        {
+          "fact": "created",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1188
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "work-eskandar-nama-of-nezami",
+      "type": "Work",
+      "kinds": [
+        "poem"
+      ],
+      "label": "The Book of Alexander",
+      "summary": "The Eskandar-nama, an epic interlaced with didactic observations in two parts, about 10,500 couplets in all, finished in 1194.",
+      "sourceIds": [
+        "src-iranica-kamsa-of-nezami"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "Eskandar-nama",
+          "language": "en",
+          "kind": "alternative"
+        }
+      ],
+      "facts": [
+        {
+          "fact": "creator",
+          "entityId": "person-nezami"
+        },
+        {
+          "fact": "partOf",
+          "entityId": "work-khamsa"
+        },
+        {
+          "fact": "created",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1194
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "work-haft-peykar",
+      "type": "Work",
+      "kinds": [
+        "poem"
+      ],
+      "label": "The Seven Beauties",
+      "summary": "Haft peykar, the third epic romance of the Khamsa, in about 5,130 couplets, finished in 1197 – probably the last of the five poems Nezami composed.",
+      "sourceIds": [
+        "src-iranica-kamsa-of-nezami"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "Haft peykar",
+          "language": "en",
+          "kind": "alternative"
+        }
+      ],
+      "facts": [
+        {
+          "fact": "creator",
+          "entityId": "person-nezami"
+        },
+        {
+          "fact": "partOf",
+          "entityId": "work-khamsa"
+        },
+        {
+          "fact": "created",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1197
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "relations": [],
+  "sources": [
+    {
+      "id": "src-ganjoor-nezami-khamsa",
+      "title": "Ganjoor: Nezami, the Khamsa, its five poems",
+      "url": "https://ganjoor.net/nezami/5ganj",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-iranica-kamsa-of-nezami",
+      "title": "Ḵamsa of Neẓāmi – Encyclopaedia Iranica",
+      "url": "https://www.iranicaonline.org/articles/kamsa-of-nezami/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-iranica-kosrow-o-sirin",
+      "title": "Ḵosrow o Širin and its imitations – Encyclopaedia Iranica",
+      "url": "https://www.iranicaonline.org/articles/kosrow-o-sirin/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    }
+  ],
+  "events": [],
+  "media": []
+}
