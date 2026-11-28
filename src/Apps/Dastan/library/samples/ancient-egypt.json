@@ -12227,7 +12227,8 @@
       "directionality": "directed",
       "label": "Member of the house",
       "sourceIds": [
-        "src-britannica-list-of-pharaohs"
+        "src-britannica-list-of-pharaohs",
+        "src-web-pharaoh"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
@@ -19496,6 +19497,14 @@
       "id": "src-web-third-intermediate-period-of-egypt",
       "title": "Third Intermediate Period of Egypt – World History Encyclopedia",
       "url": "https://www.worldhistory.org/Third_Intermediate_Period_of_Egypt/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-web-pharaoh",
+      "title": "Pharaoh – World History Encyclopedia",
+      "url": "https://www.worldhistory.org/pharaoh/",
       "kind": "scholarly_reference",
       "accessedAt": "2026-11-28",
       "spoilerLevel": 0
