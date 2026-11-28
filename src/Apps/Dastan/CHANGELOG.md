@@ -4,7 +4,7 @@ Changes a visitor or the owner can notice, newest first. Technical decisions are
 
 ## Unreleased
 
-- The World History Encyclopedia is now a source of the library, last in order: 35 more relations rest on its
+- The World History Encyclopedia is now a source of the library, last in order: 44 more relations rest on its
   articles.
 - A relation “during” whose event lies inside the quoted years of its period now counts as shown by those dates; 177
   relations of the histories stand so. Every open problem of the content and the system is written down for later.
