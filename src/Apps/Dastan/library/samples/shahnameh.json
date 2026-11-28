@@ -1256,6 +1256,110 @@
       "kind": "scholarly_reference",
       "accessedAt": "2026-11-28",
       "spoilerLevel": 0
+    },
+    {
+      "id": "src-iranica-shapur-i",
+      "title": "Šāpur I: History – Encyclopaedia Iranica",
+      "url": "https://www.iranicaonline.org/articles/shapur-i/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-iranica-bahram-iv",
+      "title": "Bahrām IV – Encyclopaedia Iranica",
+      "url": "https://www.iranicaonline.org/articles/bahram-04/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-iranica-yazdegerd-i",
+      "title": "Yazdegerd I – Encyclopaedia Iranica",
+      "url": "https://www.iranicaonline.org/articles/yazdegerd-i/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-iranica-hormozd-iii",
+      "title": "Hormozd III – Encyclopaedia Iranica",
+      "url": "https://www.iranicaonline.org/articles/hormozd-iii/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-iranica-hormozd-iv",
+      "title": "Hormozd IV – Encyclopaedia Iranica",
+      "url": "https://www.iranicaonline.org/articles/hormozd-iv/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-iranica-ardasir-iii",
+      "title": "Ardašīr III – Encyclopaedia Iranica",
+      "url": "https://www.iranicaonline.org/articles/ardasir-iii/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-iranica-azarmigduxt",
+      "title": "Āzarmīgduxt – Encyclopaedia Iranica",
+      "url": "https://www.iranicaonline.org/articles/azarmigduxt/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-livius-person-shapur-i",
+      "title": "Shapur I – Livius",
+      "url": "https://www.livius.org/articles/person/shapur-i/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-livius-person-bahram-iv",
+      "title": "Bahram IV – Livius",
+      "url": "https://www.livius.org/articles/person/bahram-iv/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-livius-person-peroz-i",
+      "title": "Peroz I – Livius",
+      "url": "https://www.livius.org/articles/person/peroz-i/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-livius-person-yazdgard-ii",
+      "title": "Yazdgard II – Livius",
+      "url": "https://www.livius.org/articles/person/yazdgard-ii/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-livius-person-ardasir-iv",
+      "title": "Ardašir IV – Livius",
+      "url": "https://www.livius.org/articles/person/ardasir-iv/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-livius-person-buran",
+      "title": "Buran – Livius",
+      "url": "https://www.livius.org/articles/person/buran/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
     }
   ],
   "entities": [
@@ -5275,6 +5379,260 @@
               "era": "commonEra",
               "year": 628
             }
+          }
+        }
+      ]
+    },
+    {
+      "id": "person-shapur-i",
+      "type": "Person",
+      "kinds": [
+        "ruler"
+      ],
+      "label": "Shapur I",
+      "summary": "Son and successor of Ardašir I, king from 240 or 241 to 272. He defeated Gordian III in 244, made peace with Philip, captured the emperor Valerian in 260 and founded Bishapur.",
+      "sourceIds": [
+        "src-iranica-shapur-i",
+        "src-livius-person-shapur-i",
+        "src-livius-sasanians-sasanian-kings",
+        "src-livius-dynasty-sasanians"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "unknown"
+          }
+        }
+      ]
+    },
+    {
+      "id": "person-bahram-iv",
+      "type": "Person",
+      "kinds": [
+        "ruler"
+      ],
+      "label": "Bahram IV",
+      "summary": "Son of Shapur III, king from 388 to 399, who fought over Armenia and against the Huns.",
+      "sourceIds": [
+        "src-iranica-bahram-iv",
+        "src-livius-person-bahram-iv",
+        "src-livius-sasanians-sasanian-kings"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "unknown"
+          }
+        }
+      ]
+    },
+    {
+      "id": "person-yazdgard-i",
+      "type": "Person",
+      "kinds": [
+        "ruler"
+      ],
+      "label": "Yazdgard I",
+      "summary": "Sasanian king from 399 to 420, called \"the Sinner\"; father of Bahram V.",
+      "sourceIds": [
+        "src-iranica-yazdegerd-i",
+        "src-livius-sasanians-sasanian-kings",
+        "src-livius-person-bahram-v"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "unknown"
+          }
+        }
+      ]
+    },
+    {
+      "id": "person-hormizd-iii",
+      "type": "Person",
+      "kinds": [
+        "ruler"
+      ],
+      "label": "Hormizd III",
+      "summary": "Son of Yazdgard II, king from 457 to 459, who lost a civil war to his brother Peroz.",
+      "sourceIds": [
+        "src-iranica-hormozd-iii",
+        "src-livius-sasanians-sasanian-kings",
+        "src-livius-person-peroz-i",
+        "src-livius-person-yazdgard-ii"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "unknown"
+          }
+        }
+      ]
+    },
+    {
+      "id": "person-peroz-i",
+      "type": "Person",
+      "kinds": [
+        "ruler"
+      ],
+      "label": "Peroz I",
+      "summary": "Son of Yazdgard II, king from 457 to 484; he overcame his brother Hormizd III with the help of the Hephthalites, then fought several wars against them, and was killed in action in 484.",
+      "sourceIds": [
+        "src-iranica-hormozd-iii",
+        "src-livius-person-peroz-i",
+        "src-livius-sasanians-sasanian-kings"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 484
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "person-hormizd-iv",
+      "type": "Person",
+      "kinds": [
+        "ruler",
+        "general"
+      ],
+      "label": "Hormizd IV",
+      "summary": "King from 579 to 590, called \"the Turk\"; the rebel general Bahram VI rose against him and he was executed.",
+      "sourceIds": [
+        "src-iranica-hormozd-iv",
+        "src-livius-sasanians-sasanian-kings",
+        "src-livius-person-bahram-vi"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 590
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "person-ardashir-iv",
+      "type": "Person",
+      "kinds": [
+        "ruler",
+        "general"
+      ],
+      "label": "Ardašir IV",
+      "summary": "The young son of Kavad II, king from 628 to 630, when the general Shahrbaraz replaced him.",
+      "sourceIds": [
+        "src-iranica-ardasir-iii",
+        "src-livius-person-ardasir-iv",
+        "src-livius-sasanians-sasanian-kings",
+        "src-livius-dynasty-sasanians"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "Ardašīr III",
+          "language": "en",
+          "kind": "alternative"
+        }
+      ],
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "unknown"
+          }
+        }
+      ]
+    },
+    {
+      "id": "person-azarmedukht",
+      "type": "Person",
+      "kinds": [
+        "ruler"
+      ],
+      "label": "Azarmedukht",
+      "summary": "A sister of Buran and queen of Persia in 631.",
+      "sourceIds": [
+        "src-iranica-azarmigduxt",
+        "src-livius-sasanians-sasanian-kings",
+        "src-livius-person-buran"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "unknown"
           }
         }
       ]
@@ -11174,6 +11532,142 @@
       "label": "Portrays the king of history",
       "sourceIds": [
         "src-iranica-khosrow-ii"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-character-shapur-i-portrayal-of-shapur-i",
+      "from": "character-shapur-i",
+      "to": "person-shapur-i",
+      "type": "portrayalOf",
+      "directionality": "directed",
+      "label": "Portrays the king of history",
+      "sourceIds": [
+        "src-iranica-shapur-i"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-character-bahram-iv-portrayal-of-bahram-iv",
+      "from": "character-bahram-iv",
+      "to": "person-bahram-iv",
+      "type": "portrayalOf",
+      "directionality": "directed",
+      "label": "Portrays the king of history",
+      "sourceIds": [
+        "src-iranica-bahram-iv"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-character-yazdegerd-i-portrayal-of-yazdgard-i",
+      "from": "character-yazdegerd-i",
+      "to": "person-yazdgard-i",
+      "type": "portrayalOf",
+      "directionality": "directed",
+      "label": "Portrays the king of history",
+      "sourceIds": [
+        "src-iranica-yazdegerd-i"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-character-hormoz-iii-portrayal-of-hormizd-iii",
+      "from": "character-hormoz-iii",
+      "to": "person-hormizd-iii",
+      "type": "portrayalOf",
+      "directionality": "directed",
+      "label": "Portrays the king of history",
+      "sourceIds": [
+        "src-iranica-hormozd-iii"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-character-piruz-portrayal-of-peroz-i",
+      "from": "character-piruz",
+      "to": "person-peroz-i",
+      "type": "portrayalOf",
+      "directionality": "directed",
+      "label": "Portrays the king of history",
+      "sourceIds": [
+        "src-iranica-hormozd-iii"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-character-hormozd-iv-portrayal-of-hormizd-iv",
+      "from": "character-hormozd-iv",
+      "to": "person-hormizd-iv",
+      "type": "portrayalOf",
+      "directionality": "directed",
+      "label": "Portrays the king of history",
+      "sourceIds": [
+        "src-iranica-hormozd-iv"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-character-ardashir-iii-portrayal-of-ardashir-iv",
+      "from": "character-ardashir-iii",
+      "to": "person-ardashir-iv",
+      "type": "portrayalOf",
+      "directionality": "directed",
+      "label": "Portrays the king of history",
+      "sourceIds": [
+        "src-iranica-ardasir-iii"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-character-azarmdokht-portrayal-of-azarmedukht",
+      "from": "character-azarmdokht",
+      "to": "person-azarmedukht",
+      "type": "portrayalOf",
+      "directionality": "directed",
+      "label": "Portrays the king of history",
+      "sourceIds": [
+        "src-iranica-azarmigduxt"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
