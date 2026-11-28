@@ -992,7 +992,8 @@
       "label": "Member of the house",
       "sourceIds": [
         "src-livius-place-gandara",
-        "src-livius-dynasty-maurya"
+        "src-livius-dynasty-maurya",
+        "src-web-chandragupta-maurya"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
@@ -1415,7 +1416,8 @@
       "directionality": "directed",
       "label": "Member of the house",
       "sourceIds": [
-        "src-britannica-gupta-dynasty"
+        "src-britannica-gupta-dynasty",
+        "src-web-gupta-empire"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
@@ -1905,6 +1907,14 @@
       "id": "src-web-gupta-empire",
       "title": "Gupta Empire – World History Encyclopedia",
       "url": "https://www.worldhistory.org/Gupta_Empire/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-web-chandragupta-maurya",
+      "title": "Chandragupta Maurya – World History Encyclopedia",
+      "url": "https://www.worldhistory.org/Chandragupta_Maurya/",
       "kind": "scholarly_reference",
       "accessedAt": "2026-11-28",
       "spoilerLevel": 0

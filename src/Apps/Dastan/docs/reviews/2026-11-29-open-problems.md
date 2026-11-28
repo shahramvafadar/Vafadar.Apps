@@ -10,18 +10,18 @@ released.
 
 ### Statements without a quote
 
-Counted by the content tool's `quotes` on 2026-11-29, after the World History Encyclopedia was taken in (35 more relations) – relations, events and statements with a date that have
+Counted by the content tool's `quotes` on 2026-11-29, after the World History Encyclopedia was taken in (44 more relations) – relations, events and statements with a date that have
 neither a quote of their own nor, for a relation "during", the quoted dates of both ends:
 
 | Collection | Without a quote | "During" shown by dates |
 |---|---|---|
-| China (`ancient-china`) | 98 | 32 |
+| China (`ancient-china`) | 96 | 32 |
 | Egypt (`ancient-egypt`) | 93 | 13 |
-| Rome (`ancient-rome`) | 81 | 65 |
+| Rome (`ancient-rome`) | 77 | 65 |
 | Iran (`ancient-iran`) | 78 | 52 |
-| Mesopotamia (`ancient-mesopotamia`) | 13 | 5 |
+| Mesopotamia (`ancient-mesopotamia`) | 12 | 5 |
 | Greece (`ancient-greece`) | 15 | 6 |
-| India (`ancient-india`) | 6 | 1 |
+| India (`ancient-india`) | 4 | 1 |
 | Anatolia, Central Asia, Armenia | 2, 4, 4 | 3, 0, 0 |
 | The Levant | 0 | 0 |
 | The Shahnameh as a work (`shahnameh`) | 286 | – |
@@ -83,7 +83,7 @@ neither a quote of their own nor, for a relation "during", the quoted dates of b
 | The Met collection API | Limited the reading after 70 objects; read again slowly | – |
 
 The World History Encyclopedia (worldhistory.org) was taken in by the owner on 2026-11-29 as the last source of
-[the work order](../content-work-order.md), articles with a named author only: 35 more relations rest on it.
+[the work order](../content-work-order.md), articles with a named author only: 44 more relations rest on it.
 
 To go on with them: the owner may allow the download from `api.taylorfrancis.com`, or put the three PDFs, or
 texts the owner can read (the Book of Han, the Oxford Classical Dictionary), into a folder of the project.

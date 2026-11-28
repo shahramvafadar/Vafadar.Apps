@@ -743,6 +743,14 @@
       "kind": "scholarly_reference",
       "accessedAt": "2026-11-28",
       "spoilerLevel": 0
+    },
+    {
+      "id": "src-web-emperor-taizu-of-song",
+      "title": "Emperor Taizu of Song – World History Encyclopedia",
+      "url": "https://www.worldhistory.org/Emperor_Taizu_of_Song/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
     }
   ],
   "entities": [
@@ -15765,7 +15773,8 @@
       "directionality": "directed",
       "label": "Successor of",
       "sourceIds": [
-        "src-britannica-history-of-china-tang"
+        "src-britannica-history-of-china-tang",
+        "src-web-tang-dynasty"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
@@ -16305,7 +16314,8 @@
       "directionality": "directed",
       "label": "Successor of",
       "sourceIds": [
-        "src-britannica-history-of-china-five-dynasties"
+        "src-britannica-history-of-china-five-dynasties",
+        "src-web-emperor-taizu-of-song"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",

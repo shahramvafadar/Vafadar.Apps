@@ -1927,6 +1927,38 @@
       "kind": "scholarly_reference",
       "accessedAt": "2026-11-28",
       "spoilerLevel": 0
+    },
+    {
+      "id": "src-web-ostia",
+      "title": "Ostia – World History Encyclopedia",
+      "url": "https://www.worldhistory.org/Ostia/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-web-constans-ii",
+      "title": "Constans II – World History Encyclopedia",
+      "url": "https://www.worldhistory.org/Constans_II/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-web-nikephoros-i",
+      "title": "Nikephoros I – World History Encyclopedia",
+      "url": "https://www.worldhistory.org/Nikephoros_I/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-web-basil-i",
+      "title": "Basil I – World History Encyclopedia",
+      "url": "https://www.worldhistory.org/Basil_I/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
     }
   ],
   "entities": [
@@ -14678,7 +14710,8 @@
       "label": "Founder",
       "note": "According to tradition.",
       "sourceIds": [
-        "src-livius-place-ostia"
+        "src-livius-place-ostia",
+        "src-web-ostia"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
@@ -24805,7 +24838,8 @@
       "directionality": "directed",
       "label": "Successor of",
       "sourceIds": [
-        "src-britannica-byzantine-emperors"
+        "src-britannica-byzantine-emperors",
+        "src-web-constans-ii"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
@@ -25667,7 +25701,8 @@
       "directionality": "directed",
       "label": "Successor of",
       "sourceIds": [
-        "src-britannica-byzantine-emperors"
+        "src-britannica-byzantine-emperors",
+        "src-web-nikephoros-i"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
@@ -26320,7 +26355,8 @@
       "directionality": "directed",
       "label": "Successor of",
       "sourceIds": [
-        "src-britannica-byzantine-emperors"
+        "src-britannica-byzantine-emperors",
+        "src-web-basil-i"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
