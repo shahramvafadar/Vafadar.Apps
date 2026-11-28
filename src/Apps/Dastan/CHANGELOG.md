@@ -4,6 +4,8 @@ Changes a visitor or the owner can notice, newest first. Technical decisions are
 
 ## Unreleased
 
+- A long choice of kinds (more than twelve, as in the timeline of Iran) is folded under one line that names what is
+  chosen, so it no longer stands between the title and the chart on a phone; it is open while a kind is chosen.
 - The table under a chart of time names the sources of each period and event, instead of saying that no source is
   recorded.
 - Persian dates name the Gregorian month of their source (July 330 BCE, not Tir).

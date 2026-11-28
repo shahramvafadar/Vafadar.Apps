@@ -1,13 +1,54 @@
 @* The choice of kinds of a page that shows many records (ADR 0029): a link for every kind that what the page
    shows has, and for every wider kind above one – several may be chosen, and a wider kind takes in the kinds
    below it. Each link is an address with the choice in it, so a narrowed view can be shared and Back undoes
-   it; it works without a script. A page whose records have no kind shows no choice. *@
+   it; it works without a script. A page whose records have no kind shows no choice. A long choice is folded
+   under one line that names what is chosen, so that it does not stand before the chart on a phone (38 kinds in the
+   timeline of Iran took about 730 pixels at 360); it is open while a kind is chosen, to choose more or undo. *@
 @using System.Collections.Immutable
 @inject IStringLocalizer<Ui> T
 
-@if (!Offered.IsDefaultOrEmpty)
+@if (!Offered.IsDefaultOrEmpty && Offered.Length > Folded)
 {
     <nav class="chart-tools kind-choice" id="@Id" aria-label="@T["Kinds_Filter"]">
+        <details class="kind-fold" open="@(Chosen.Count > 0)">
+            <summary>
+                <span class="kind-fold-name">@T["Kinds_Filter"]</span>
+                <span class="kind-fold-state">
+                    @if (Chosen.Count == 0)
+                    {
+                        @T["Kinds_All"]
+                    }
+                    else
+                    {
+                        var first = true;
+                        foreach (var kind in Offered.Where(kind => Chosen.Contains(kind.Key)))
+                        {
+                            @if (!first)
+                            {
+                                @T["Kinds_Separator"]
+                            }
+                            first = false;
+                            <Loc Text="kind.Label" />
+                        }
+                    }
+                </span>
+            </summary>
+            @Choices()
+        </details>
+    </nav>
+}
+else if (!Offered.IsDefaultOrEmpty)
+{
+    <nav class="chart-tools kind-choice" id="@Id" aria-label="@T["Kinds_Filter"]">
+        @Choices()
+    </nav>
+}
+
+@code {
+    /// <summary>The number of kinds above which the choice is folded under one line.</summary>
+    public const int Folded = 12;
+
+    private RenderFragment Choices() => @<text>
         <p class="note">@T["Kinds_FilterLead"]</p>
         <p class="chart-tool">
             @if (Chosen.Count == 0)
@@ -25,10 +66,8 @@
                 <a class="choice" href="@Address(KindFilter.Written(next, Offered))" aria-current="@(chosen ? "true" : null)"><Icon Name="@KindNames.IconOf(kind)" /><Loc Text="kind.Label" /></a>
             }
         </p>
-    </nav>
-}
+    </text>;
 
-@code {
     /// <summary>Gets or sets the kinds the page offers, in the order of their list.</summary>
     [Parameter, EditorRequired]
     public ImmutableArray<Kind> Offered { get; set; }
