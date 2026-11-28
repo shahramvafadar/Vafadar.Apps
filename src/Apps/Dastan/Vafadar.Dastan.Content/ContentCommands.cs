@@ -41,7 +41,9 @@ public static class ContentCommands
               quotes names for each passage the record, the source and the words quoted; the folder holds a
               copy of each source as plain text, <source id>.txt. Both are the writer's own and belong to no
               collection. Says which quotes are not in their source, which sources have no copy and how many
-              statements have no quote. Asks no address of the network and changes nothing.
+              statements have no quote. A relation "during" without a quote of its own stands on the quoted
+              dates of both ends when the event lies wholly inside the period. Asks no address of the network
+              and changes nothing.
 
           revision <file> --number <n> --date <yyyy-MM-dd> --out <file> [--previous <file>] [--note <text>]
               For the editors: makes a published revision out of their working file – numbered, with the
@@ -163,6 +165,7 @@ public static class ContentCommands
                 writer.WriteNumber("compared", report.Compared);
                 writer.WriteNumber("found", report.Found);
                 writer.WriteNumber("statementsWithoutQuote", report.WithoutQuote);
+                writer.WriteNumber("shownByDates", report.ShownByDates);
                 writer.WriteStartArray("problems");
                 foreach (var problem in report.Problems)
                 {
@@ -193,6 +196,10 @@ public static class ContentCommands
         }
 
         output.WriteLine($"{report.Found} of {report.Compared} quote(s) stand in their source. {report.WithoutQuote} statement(s) of the collection have no quote.");
+        if (report.ShownByDates > 0)
+        {
+            output.WriteLine($"{report.ShownByDates} relation(s) \"during\" stand on the quoted dates of both ends.");
+        }
         return report.InOrder ? Done : NotUsable;
     }
 

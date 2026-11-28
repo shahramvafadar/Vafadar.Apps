@@ -105,6 +105,47 @@ public sealed class QuoteCheckTests : IDisposable
             report.Problems);
     }
 
+    private string Dated(int happened, int began, int ended)
+    {
+        static JsonNode Year(int year) => new JsonObject { ["frame"] = "calendar", ["era"] = year < 0 ? "beforeCommonEra" : "commonEra", ["year"] = Math.Abs(year) };
+        static JsonNode Fact(string fact, int year) => new JsonObject { ["fact"] = fact, ["time"] = new JsonObject { ["kind"] = "occurrence", ["at"] = Year(year) } };
+        var file = Path.Combine(_folder, "dated.json");
+        File.WriteAllText(file, new JsonObject
+        {
+            ["datasetId"] = "test-dated",
+            ["sources"] = new JsonArray(new JsonObject { ["id"] = "src-test" }),
+            ["entities"] = new JsonArray(
+                new JsonObject { ["id"] = "event-test", ["sourceIds"] = new JsonArray("src-test"), ["facts"] = new JsonArray(Fact("happened", happened)) },
+                new JsonObject { ["id"] = "period-test", ["sourceIds"] = new JsonArray("src-test"), ["facts"] = new JsonArray(Fact("began", began), Fact("ended", ended)) }),
+            ["relations"] = new JsonArray(new JsonObject { ["id"] = "relation-test-during", ["type"] = "during", ["from"] = "event-test", ["to"] = "period-test", ["sourceIds"] = new JsonArray("src-test") }),
+        }.ToJsonString());
+        File.WriteAllText(Path.Combine(Sources, "src-test.txt"), "Test data. The event of the test. The period of the test.");
+        return file;
+    }
+
+    [Theory]
+    [InlineData(-43, -509, -27, 1)]
+    [InlineData(-27, -509, -27, 1)]
+    [InlineData(-20, -509, -27, 0)]
+    [InlineData(612, 600, 700, 1)]
+    public void A_relation_during_stands_on_the_quoted_dates_of_both_ends_only_when_the_event_lies_inside_the_period(int happened, int began, int ended, int shown)
+    {
+        var report = QuoteCheck.Compare(Dated(happened, began, ended), Quotes(("event-test", "src-test", "The event of the test"), ("period-test", "src-test", "The period of the test")), Sources);
+
+        Assert.True(report.InOrder, string.Join('\n', report.Problems));
+        Assert.Equal(shown, report.ShownByDates);
+        Assert.Equal(1 - shown, report.WithoutQuote);
+    }
+
+    [Fact]
+    public void A_relation_during_whose_end_has_no_quote_that_stands_is_not_shown_by_dates()
+    {
+        var report = QuoteCheck.Compare(Dated(-43, -509, -27), Quotes(("event-test", "src-test", "The event of the test")), Sources);
+
+        Assert.Equal(0, report.ShownByDates);
+        Assert.Equal(1, report.WithoutQuote);
+    }
+
     [Fact]
     public void The_command_says_what_it_found_and_answers_with_its_exit_code()
     {
