@@ -116,7 +116,8 @@ span is a question of the site, not of the collections.
   narrower ones, the choice is in the address, nothing scrolls sideways. The boxes of kinds in the search of a
   collection were stretched to the width of a line one under the other (47 kinds, about 5,000 pixels); they now
   stand in columns. In the timeline of Iran the choice offers 38 kinds and takes six rows before the chart (about
-  730 pixels at 360); whether it should fold away is left to the owner.
+  730 pixels at 360); on the owner's word a choice of more than twelve kinds now folds under one line
+  that names what is chosen ("Show by kind · Every kind", or the kinds chosen), open while a kind is chosen.
 
 ## The last review of everything written (2026-11-28)
 
@@ -130,3 +131,13 @@ span is a question of the site, not of the collections.
 
 The other differences of numbers the script reports are counts written out in words (fifteen thousand, thirty-
 seven years), the Solar Hijri year beside 1934 for the University of Tehran and the Persian group separator.
+
+## The second review (2026-11-28, on the owner's word)
+
+* The months of dates were read again: in 5,241 records the Gregorian months of the Persian equal those of the
+  English, and no Iranian month stands before a year. Eight differences a script reports are no months: Mars the
+  god, mist and wine in the stories, and "May of that year" where the English has no number beside May.
+* Persian beside English: 3,059 records, all present; the 14 names of Rostam and Sohrab and the 17 differences of
+  numbers are the ones already explained above.
+* The sources of times keep the test that a time without sources of its own takes those of its record.
+* The folded choice of kinds and the columns of kinds of the search were seen at 360 pixels in Persian.

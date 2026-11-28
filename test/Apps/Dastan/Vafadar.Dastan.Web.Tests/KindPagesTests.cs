@@ -1,5 +1,6 @@
 using System.Net;
 using System.Text.Json.Nodes;
+using System.Text.RegularExpressions;
 using Microsoft.AspNetCore.Hosting;
 using Vafadar.Dastan.Core;
 using Vafadar.Dastan.Data;
@@ -148,6 +149,24 @@ public sealed class KindPagesTests(KindsSite site) : IClassFixture<KindsSite>
         // A kind that is no kind of the page is not asked for: the whole chart, and its choice says every kind.
         Assert.Contains("kinds=war#timeline-kinds", unknown.Html, StringComparison.Ordinal);
         Assert.Contains("kinds=naturalEvent#timeline-kinds", unknown.Html, StringComparison.Ordinal);
+    }
+
+    [Fact]
+    public async Task A_long_choice_of_kinds_is_folded_under_a_line_naming_the_choice_and_open_while_one_is_chosen()
+    {
+        _ = site.Server;
+        var all = await site.Visitor().Get($"/en/{Collection}/timeline");
+        var wars = await site.Visitor().Get($"/en/{Collection}/timeline?{KindFilter.Parameter}=war,naturalEvent");
+
+        // The timeline of the collection offers more kinds than are shown unfolded.
+        Assert.True(Regex.Matches(all.Html, "#timeline-kinds\"").Count > KindChoice.Folded + 1);
+        Assert.Contains("<details class=\"kind-fold\">", all.Html, StringComparison.Ordinal);
+        Assert.Matches("kind-fold-state\">\\s*Every kind\\s*<", all.Html);
+
+        Assert.Contains("<details class=\"kind-fold\" open", wars.Html, StringComparison.Ordinal);
+        var state = Regex.Match(wars.Html, "kind-fold-state\">(.*?)</span>", RegexOptions.Singleline).Groups[1].Value;
+        Assert.Contains(", ", state, StringComparison.Ordinal);
+        Assert.DoesNotContain("Every kind", state, StringComparison.Ordinal);
     }
 
     [Fact]

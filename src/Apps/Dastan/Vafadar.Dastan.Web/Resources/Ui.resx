@@ -4692,6 +4692,9 @@
   <data name="Kinds_None" xml:space="preserve">
     <value>Nothing here is of the kinds chosen.</value>
   </data>
+  <data name="Kinds_Separator" xml:space="preserve">
+    <value>, </value>
+  </data>
   <data name="Search_Kinds" xml:space="preserve">
     <value>Of these kinds</value>
   </data>

@@ -4425,6 +4425,50 @@ ul.statements .evidence-link {
   gap: var(--space-1);
 }
 
+/* A long choice of kinds folds under one line that names what is chosen: pressed like a button, the state on
+   its own line where the width is short. */
+.kind-fold > summary {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: var(--space-1) var(--space-3);
+  padding-inline: var(--space-3);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
+
+.kind-fold-name {
+  font-weight: 600;
+}
+
+.kind-fold-state {
+  color: var(--text-muted);
+}
+
+/* The fold has no marker of its own once its line is a flex row: an arrow at the far end says it opens. */
+.kind-fold > summary::after {
+  content: "";
+  inline-size: 0.5em;
+  block-size: 0.5em;
+  margin-inline-start: auto;
+  align-self: center;
+  border-bottom: 2px solid currentColor;
+  border-right: 2px solid currentColor;
+  transform: rotate(45deg);
+}
+
+.kind-fold[open] > summary::after {
+  transform: rotate(-135deg);
+}
+
+.kind-fold > summary::-webkit-details-marker {
+  display: none;
+}
+
+.kind-fold[open] > summary {
+  margin-block-end: var(--space-2);
+}
+
 /* The kinds of the search: a row of boxes that can be ticked, each a target large enough for a finger. */
 .kind-fields {
   display: flex;

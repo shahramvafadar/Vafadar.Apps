@@ -4692,6 +4692,9 @@
   <data name="Kinds_None" xml:space="preserve">
     <value>هیچ چیزی در این‌جا از دسته‌های برگزیده نیست.</value>
   </data>
+  <data name="Kinds_Separator" xml:space="preserve">
+    <value>، </value>
+  </data>
   <data name="Search_Kinds" xml:space="preserve">
     <value>از این دسته‌ها</value>
   </data>
