@@ -1,0 +1,1357 @@
+{
+  "schemaVersion": "dastan-pilot-0.2",
+  "datasetId": "bahram-gur",
+  "worldId": "world-shahnameh",
+  "subjectId": "story-reign-bahram-v",
+  "documentVersion": "0.1",
+  "preparedAt": "2026-11-28",
+  "status": "source_backed_editorial_sample_complete_arc",
+  "editionContext": {
+    "id": "edition-ganjoor-bahgoor-2026-11-28",
+    "workId": "work-shahnameh",
+    "baseText": "Ganjoor online transcription of Ferdowsi’s Shahnameh: the reign of Bahram Gur, its forty-six sections.",
+    "baseUrl": "https://ganjoor.net/ferdousi/shahname/bahgoor",
+    "criticalPrintEdition": "Not independently established for this online transcription.",
+    "scope": "The reign of Bahram Gur as the poem tells it, from his accession to his death, in scenes drawn from its forty-six sections.",
+    "evidencePolicy": "Use actual verse for narrative assertions. Site-generated summaries are not the selected base text.",
+    "calendarMapping": null,
+    "summaryLanguage": "English",
+    "translationPolicy": "Original English paraphrases prepared for this collection; not a quoted modern translation.",
+    "editorialReview": "A specialist edition and verse-locator check remains pending before release."
+  },
+  "spoilerPolicy": {
+    "kind": "minimum_reader_progress_level",
+    "levels": [
+      {
+        "level": 0,
+        "label": "The young king"
+      },
+      {
+        "level": 1,
+        "label": "Among the people"
+      },
+      {
+        "level": 2,
+        "label": "The Khaqan"
+      },
+      {
+        "level": 3,
+        "label": "India"
+      },
+      {
+        "level": 4,
+        "label": "The end of the reign"
+      }
+    ],
+    "defaultLevel": 0,
+    "rule": "Show a record only when spoilerLevel is at or below the selected boundary and all other publication/access checks pass. Recompute graph layout, labels, counts, media and recommendations after filtering."
+  },
+  "publication": {
+    "state": "editorial_sample",
+    "localDemoAllowed": true,
+    "publicReleaseApproved": false
+  },
+  "inputContract": {
+    "rawDatasetPubliclyServable": false,
+    "reviewerFilesPubliclyServable": false
+  },
+  "sources": [
+    {
+      "id": "src-ganjoor-bahgoor-index",
+      "title": "Ganjoor: the reign of Bahram Gur, its sections",
+      "url": "https://ganjoor.net/ferdousi/shahname/bahgoor",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-ganjoor-bahgoor-s01",
+      "title": "Ganjoor: بخش ۱ - بر تخت نشستن بهرام گور، بیعت ایرانیان و خطبه‌های نه‌روزه و نامه به مهتران",
+      "url": "https://ganjoor.net/ferdousi/shahname/bahgoor/sh1",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۱ - بر تخت نشستن بهرام گور، بیعت ایرانیان و خطبه‌های نه‌روزه و نامه به مهتران"
+    },
+    {
+      "id": "src-ganjoor-bahgoor-s02",
+      "title": "Ganjoor: بخش ۲ - بخشایش بهرام به پایمردی منذر، سپردن سپاه به نرسی، سوختن دیوان خراج و منادی داد",
+      "url": "https://ganjoor.net/ferdousi/shahname/bahgoor/sh2",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۲ - بخشایش بهرام به پایمردی منذر، سپردن سپاه به نرسی، سوختن دیوان خراج و منادی داد"
+    },
+    {
+      "id": "src-ganjoor-bahgoor-s03",
+      "title": "Ganjoor: بخش ۳ - سه روز مهمانی بهرام گور در جامهٔ سپاهی نزد لنبک آبکش و گرو نهادن جامه و مشک",
+      "url": "https://ganjoor.net/ferdousi/shahname/bahgoor/sh3",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۳ - سه روز مهمانی بهرام گور در جامهٔ سپاهی نزد لنبک آبکش و گرو نهادن جامه و مشک"
+    },
+    {
+      "id": "src-ganjoor-bahgoor-s04",
+      "title": "Ganjoor: بخش ۴ - پناه شبانهٔ بهرام گور به خانهٔ جهود، شرط پاک‌کردن سرگین و وفای پیمان با دستار حریر",
+      "url": "https://ganjoor.net/ferdousi/shahname/bahgoor/sh4",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۴ - پناه شبانهٔ بهرام گور به خانهٔ جهود، شرط پاک‌کردن سرگین و وفای پیمان با دستار حریر"
+    },
+    {
+      "id": "src-ganjoor-bahgoor-s05",
+      "title": "Ganjoor: بخش ۵ - گشودن خان پرگنج بهرام جهود، شگفتی شاه و سپردن خواسته به لنبک آبکش با چهار درم به جهود",
+      "url": "https://ganjoor.net/ferdousi/shahname/bahgoor/sh5",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۵ - گشودن خان پرگنج بهرام جهود، شگفتی شاه و سپردن خواسته به لنبک آبکش با چهار درم به جهود"
+    },
+    {
+      "id": "src-ganjoor-bahgoor-s06",
+      "title": "Ganjoor: بخش ۶ - شکار بهرام در بیشهٔ شیران، کشتن نر و ماده و بخشیدن جایگاه به مهربنداد",
+      "url": "https://ganjoor.net/ferdousi/shahname/bahgoor/sh6",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۶ - شکار بهرام در بیشهٔ شیران، کشتن نر و ماده و بخشیدن جایگاه به مهربنداد"
+    },
+    {
+      "id": "src-ganjoor-bahgoor-s07",
+      "title": "Ganjoor: بخش ۷ - مستی کبروی در بزم بهرام، کندن چشمانش به دست زاغ و حرام‌کردن می",
+      "url": "https://ganjoor.net/ferdousi/shahname/bahgoor/sh7",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۷ - مستی کبروی در بزم بهرام، کندن چشمانش به دست زاغ و حرام‌کردن می"
+    },
+    {
+      "id": "src-ganjoor-bahgoor-s08",
+      "title": "Ganjoor: بخش ۸ - خواستگاری پسر کفشگر، درمان سستی با می نهان، نشستن بر شیر و حلال شدن نبید",
+      "url": "https://ganjoor.net/ferdousi/shahname/bahgoor/sh8",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۸ - خواستگاری پسر کفشگر، درمان سستی با می نهان، نشستن بر شیر و حلال شدن نبید"
+    },
+    {
+      "id": "src-ganjoor-bahgoor-s09",
+      "title": "Ganjoor: بخش ۹ - خشم بهرام گور بر ده بی‌آفرین، ویرانی از همه‌مهتری و آبادی دوباره با یک کدخدا",
+      "url": "https://ganjoor.net/ferdousi/shahname/bahgoor/sh9",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۹ - خشم بهرام گور بر ده بی‌آفرین، ویرانی از همه‌مهتری و آبادی دوباره با یک کدخدا"
+    },
+    {
+      "id": "src-ganjoor-bahgoor-s10",
+      "title": "Ganjoor: بخش ۱۰ - شکار بهرام در نخچیرگاه، جشن شبانهٔ دختران آسیابان و خواستگاری چهار دوشیزهٔ بی‌چیز",
+      "url": "https://ganjoor.net/ferdousi/shahname/bahgoor/sh10",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۱۰ - شکار بهرام در نخچیرگاه، جشن شبانهٔ دختران آسیابان و خواستگاری چهار دوشیزهٔ بی‌چیز"
+    },
+    {
+      "id": "src-ganjoor-bahgoor-s11",
+      "title": "Ganjoor: بخش ۱۱ - یافتن گنج گاوان جمشید به نشان دهقان، نپذیرفتن بهرام و بخشش گوهر به نیازمندان",
+      "url": "https://ganjoor.net/ferdousi/shahname/bahgoor/sh11",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۱۱ - یافتن گنج گاوان جمشید به نشان دهقان، نپذیرفتن بهرام و بخشش گوهر به نیازمندان"
+    },
+    {
+      "id": "src-ganjoor-bahgoor-s12",
+      "title": "Ganjoor: بخش ۱۲ - شکار بهرام گور، پریدن طغری و خواستگاری سه دختر برزین",
+      "url": "https://ganjoor.net/ferdousi/shahname/bahgoor/sh12",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۱۲ - شکار بهرام گور، پریدن طغری و خواستگاری سه دختر برزین"
+    },
+    {
+      "id": "src-ganjoor-bahgoor-s13",
+      "title": "Ganjoor: بخش ۱۳ - شکار هشتم بهرام: دوختن گور نر و ماده به یک تیر و آفرین لشکر",
+      "url": "https://ganjoor.net/ferdousi/shahname/bahgoor/sh13",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۱۳ - شکار هشتم بهرام: دوختن گور نر و ماده به یک تیر و آفرین لشکر"
+    },
+    {
+      "id": "src-ganjoor-bahgoor-s14",
+      "title": "Ganjoor: بخش ۱۴ - کشتن دو شیر، شب زناشویی پنهان بهرام با آرزو در خان ماهیار و فاش شدن هویت",
+      "url": "https://ganjoor.net/ferdousi/shahname/bahgoor/sh14",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۱۴ - کشتن دو شیر، شب زناشویی پنهان بهرام با آرزو در خان ماهیار و فاش شدن هویت"
+    },
+    {
+      "id": "src-ganjoor-bahgoor-s15",
+      "title": "Ganjoor: بخش ۱۵ - دیدار بهرام گور با فرشیدوردِ ناسپاس، کشف گنج نهان و فرمان بخشش خواسته به نیازمندان",
+      "url": "https://ganjoor.net/ferdousi/shahname/bahgoor/sh15",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۱۵ - دیدار بهرام گور با فرشیدوردِ ناسپاس، کشف گنج نهان و فرمان بخشش خواسته به نیازمندان"
+    },
+    {
+      "id": "src-ganjoor-bahgoor-s16",
+      "title": "Ganjoor: بخش ۱۶ - تأمل بهرام گور در مرگ، کشتن شیران به شمشیر در جز و فرمان داد",
+      "url": "https://ganjoor.net/ferdousi/shahname/bahgoor/sh16",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۱۶ - تأمل بهرام گور در مرگ، کشتن شیران به شمشیر در جز و فرمان داد"
+    },
+    {
+      "id": "src-ganjoor-bahgoor-s17",
+      "title": "Ganjoor: بخش ۱۷ - شکار بهرام گور: زخم شگفت تیر و تیغ، بخشش گوران و باژ، آراستن شبستان در اصطخر",
+      "url": "https://ganjoor.net/ferdousi/shahname/bahgoor/sh17",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۱۷ - شکار بهرام گور: زخم شگفت تیر و تیغ، بخشش گوران و باژ، آراستن شبستان در اصطخر"
+    },
+    {
+      "id": "src-ganjoor-bahgoor-s18",
+      "title": "Ganjoor: بخش ۱۸ - شب بهرام در سرای بازارگان بخیل، خوان شاگرد و بندگی بازارگان بر تخت شاه",
+      "url": "https://ganjoor.net/ferdousi/shahname/bahgoor/sh18",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۱۸ - شب بهرام در سرای بازارگان بخیل، خوان شاگرد و بندگی بازارگان بر تخت شاه"
+    },
+    {
+      "id": "src-ganjoor-bahgoor-s19",
+      "title": "Ganjoor: بخش ۱۹ - کشتن اژدها، میهمانی نهانی بهرام گور و خشک شدن شیر گاو از بیداد",
+      "url": "https://ganjoor.net/ferdousi/shahname/bahgoor/sh19",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۱۹ - کشتن اژدها، میهمانی نهانی بهرام گور و خشک شدن شیر گاو از بیداد"
+    },
+    {
+      "id": "src-ganjoor-bahgoor-s20",
+      "title": "Ganjoor: بخش ۲۰ - بازی بهرام و غفلت مرزها، تاختن خاقان به مرو و نامهٔ بندگی ایرانیان",
+      "url": "https://ganjoor.net/ferdousi/shahname/bahgoor/sh20",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۲۰ - بازی بهرام و غفلت مرزها، تاختن خاقان به مرو و نامهٔ بندگی ایرانیان"
+    },
+    {
+      "id": "src-ganjoor-bahgoor-s21",
+      "title": "Ganjoor: بخش ۲۱ - تاختن نهانی بهرام به مرو، شبیخون بر خاقان در نخچیر کشمیهن و گرفتاری او",
+      "url": "https://ganjoor.net/ferdousi/shahname/bahgoor/sh21",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۲۱ - تاختن نهانی بهرام به مرو، شبیخون بر خاقان در نخچیر کشمیهن و گرفتاری او"
+    },
+    {
+      "id": "src-ganjoor-bahgoor-s22",
+      "title": "Ganjoor: بخش ۲۲ - تاخت بهرام‌گور سوی آموی، زاری ترکان و ستدن باژ، نهادن مرز جیحون و شاهی شمر",
+      "url": "https://ganjoor.net/ferdousi/shahname/bahgoor/sh22",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۲۲ - تاخت بهرام‌گور سوی آموی، زاری ترکان و ستدن باژ، نهادن مرز جیحون و شاهی شمر"
+    },
+    {
+      "id": "src-ganjoor-bahgoor-s23",
+      "title": "Ganjoor: بخش ۲۳ - نامهٔ شاه از مرز چین به نرسی: اسارت خاقان، پوزش ایرانیان و پذیرش باژ",
+      "url": "https://ganjoor.net/ferdousi/shahname/bahgoor/sh23",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۲۳ - نامهٔ شاه از مرز چین به نرسی: اسارت خاقان، پوزش ایرانیان و پذیرش باژ"
+    },
+    {
+      "id": "src-ganjoor-bahgoor-s24",
+      "title": "Ganjoor: بخش ۲۴ - زیارت آذرآبادگان و بخشش شش‌گانه در اصطخر، آراستن آذر و تخت‌نشینی بهرام در طیسفون",
+      "url": "https://ganjoor.net/ferdousi/shahname/bahgoor/sh24",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۲۴ - زیارت آذرآبادگان و بخشش شش‌گانه در اصطخر، آراستن آذر و تخت‌نشینی بهرام در طیسفون"
+    },
+    {
+      "id": "src-ganjoor-bahgoor-s25",
+      "title": "Ganjoor: بخش ۲۵ - نامهٔ داد بهرام گور به مرزبانان: بخشش خراج هفت‌ساله و شادمانی جهان",
+      "url": "https://ganjoor.net/ferdousi/shahname/bahgoor/sh25",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۲۵ - نامهٔ داد بهرام گور به مرزبانان: بخشش خراج هفت‌ساله و شادمانی جهان"
+    },
+    {
+      "id": "src-ganjoor-bahgoor-s26",
+      "title": "Ganjoor: بخش ۲۶ - گسیل نرسی به خراسان و رای بهرام به نواختن فرستادهٔ قیصر",
+      "url": "https://ganjoor.net/ferdousi/shahname/bahgoor/sh26",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۲۶ - گسیل نرسی به خراسان و رای بهرام به نواختن فرستادهٔ قیصر"
+    },
+    {
+      "id": "src-ganjoor-bahgoor-s27",
+      "title": "Ganjoor: بخش ۲۷ - نشاندن فرستادهٔ قیصر بر تخت بهرام، هفت پرسش نهان و پاسخ موبد در ستایش خرد",
+      "url": "https://ganjoor.net/ferdousi/shahname/bahgoor/sh27",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۲۷ - نشاندن فرستادهٔ قیصر بر تخت بهرام، هفت پرسش نهان و پاسخ موبد در ستایش خرد"
+    },
+    {
+      "id": "src-ganjoor-bahgoor-s28",
+      "title": "Ganjoor: بخش ۲۸ - گفتگوی موبد با فرستادهٔ قیصر در سود و زیان خرد، و خلعت شاه بر او",
+      "url": "https://ganjoor.net/ferdousi/shahname/bahgoor/sh28",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۲۸ - گفتگوی موبد با فرستادهٔ قیصر در سود و زیان خرد، و خلعت شاه بر او"
+    },
+    {
+      "id": "src-ganjoor-bahgoor-s29",
+      "title": "Ganjoor: بخش ۲۹ - بخشش کشور بر پهلوانان، نکوهش بیداد یزدگرد و پیمان داد شاه با زیردستان",
+      "url": "https://ganjoor.net/ferdousi/shahname/bahgoor/sh29",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۲۹ - بخشش کشور بر پهلوانان، نکوهش بیداد یزدگرد و پیمان داد شاه با زیردستان"
+    },
+    {
+      "id": "src-ganjoor-bahgoor-s30",
+      "title": "Ganjoor: بخش ۳۰ - هشدار وزیر از سرکشی شنگل، عزم نهان بهرام و نامهٔ باژ یا جنگ به هند",
+      "url": "https://ganjoor.net/ferdousi/shahname/bahgoor/sh30",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۳۰ - هشدار وزیر از سرکشی شنگل، عزم نهان بهرام و نامهٔ باژ یا جنگ به هند"
+    },
+    {
+      "id": "src-ganjoor-bahgoor-s31",
+      "title": "Ganjoor: بخش ۳۱ - سفر نهانی بهرام گور به هند در کسوت فرستاده و گشودن پیام شاه در بارگاه شنگل",
+      "url": "https://ganjoor.net/ferdousi/shahname/bahgoor/sh31",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۳۱ - سفر نهانی بهرام گور به هند در کسوت فرستاده و گشودن پیام شاه در بارگاه شنگل"
+    },
+    {
+      "id": "src-ganjoor-bahgoor-s32",
+      "title": "Ganjoor: بخش ۳۲ - خواندن نامهٔ باژخواهی، نازش شاه هند و پاسخ بهرام به آزمون خرد یا نبرد یک با صد",
+      "url": "https://ganjoor.net/ferdousi/shahname/bahgoor/sh32",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۳۲ - خواندن نامهٔ باژخواهی، نازش شاه هند و پاسخ بهرام به آزمون خرد یا نبرد یک با صد"
+    },
+    {
+      "id": "src-ganjoor-bahgoor-s33",
+      "title": "Ganjoor: بخش ۳۳ - بزم شنگل، پیروزی بهرام در کشتی و شکستن نشانه با یک تیر",
+      "url": "https://ganjoor.net/ferdousi/shahname/bahgoor/sh33",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۳۳ - بزم شنگل، پیروزی بهرام در کشتی و شکستن نشانه با یک تیر"
+    },
+    {
+      "id": "src-ganjoor-bahgoor-s34",
+      "title": "Ganjoor: بخش ۳۴ - گمان شنگل در فر بهرام، برادر خواندن او و پیشنهاد سپهداری، و نهفتن نام به برزوی",
+      "url": "https://ganjoor.net/ferdousi/shahname/bahgoor/sh34",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۳۴ - گمان شنگل در فر بهرام، برادر خواندن او و پیشنهاد سپهداری، و نهفتن نام به برزوی"
+    },
+    {
+      "id": "src-ganjoor-bahgoor-s35",
+      "title": "Ganjoor: بخش ۳۵ - کشتن کرگ خونریز هند به دست بهرام، بریدن سر او و آفرین شنگلِ دل‌غمگین",
+      "url": "https://ganjoor.net/ferdousi/shahname/bahgoor/sh35",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۳۵ - کشتن کرگ خونریز هند به دست بهرام، بریدن سر او و آفرین شنگلِ دل‌غمگین"
+    },
+    {
+      "id": "src-ganjoor-bahgoor-s36",
+      "title": "Ganjoor: بخش ۳۶ - نیرنگ شنگل: گسیل بهرام به اژدهای هند، کشتن اژدها و کشیدن سرش نزد شاه",
+      "url": "https://ganjoor.net/ferdousi/shahname/bahgoor/sh36",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۳۶ - نیرنگ شنگل: گسیل بهرام به اژدهای هند، کشتن اژدها و کشیدن سرش نزد شاه"
+    },
+    {
+      "id": "src-ganjoor-bahgoor-s37",
+      "title": "Ganjoor: بخش ۳۷ - رای شنگل بر کشتن نهانی بهرام، پند فرزانه، پیوند با سپینود و بزم هند",
+      "url": "https://ganjoor.net/ferdousi/shahname/bahgoor/sh37",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۳۷ - رای شنگل بر کشتن نهانی بهرام، پند فرزانه، پیوند با سپینود و بزم هند"
+    },
+    {
+      "id": "src-ganjoor-bahgoor-s38",
+      "title": "Ganjoor: بخش ۳۸ - نامهٔ فغفور چین به بهرام گور، دعوت به چین و پاسخ سرافرازانهٔ نرفتن",
+      "url": "https://ganjoor.net/ferdousi/shahname/bahgoor/sh38",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۳۸ - نامهٔ فغفور چین به بهرام گور، دعوت به چین و پاسخ سرافرازانهٔ نرفتن"
+    },
+    {
+      "id": "src-ganjoor-bahgoor-s39",
+      "title": "Ganjoor: بخش ۳۹ - رازبندی بهرام با سپینود، بهانهٔ بیماری برزوی، سوگند بازرگانان و گریز شبانه از هند",
+      "url": "https://ganjoor.net/ferdousi/shahname/bahgoor/sh39",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۳۹ - رازبندی بهرام با سپینود، بهانهٔ بیماری برزوی، سوگند بازرگانان و گریز شبانه از هند"
+    },
+    {
+      "id": "src-ganjoor-bahgoor-s40",
+      "title": "Ganjoor: بخش ۴۰ - تعقیب شنگل تا کنار دریا، نکوهش سپینود، آشتی با بهرام و سوگند وفای دو شاه",
+      "url": "https://ganjoor.net/ferdousi/shahname/bahgoor/sh40",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۴۰ - تعقیب شنگل تا کنار دریا، نکوهش سپینود، آشتی با بهرام و سوگند وفای دو شاه"
+    },
+    {
+      "id": "src-ganjoor-bahgoor-s41",
+      "title": "Ganjoor: بخش ۴۱ - بازگشت بهرام از قنوج، خطبهٔ داد بر تخت و دین‌آموزی سپینود در آذرگشسپ",
+      "url": "https://ganjoor.net/ferdousi/shahname/bahgoor/sh41",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۴۱ - بازگشت بهرام از قنوج، خطبهٔ داد بر تخت و دین‌آموزی سپینود در آذرگشسپ"
+    },
+    {
+      "id": "src-ganjoor-bahgoor-s42",
+      "title": "Ganjoor: بخش ۴۲ - آمدن شنگل به ایران، دیدار با بهرام و دختر، و بزم و نخچیر دو شاه",
+      "url": "https://ganjoor.net/ferdousi/shahname/bahgoor/sh42",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۴۲ - آمدن شنگل به ایران، دیدار با بهرام و دختر، و بزم و نخچیر دو شاه"
+    },
+    {
+      "id": "src-ganjoor-bahgoor-s43",
+      "title": "Ganjoor: بخش ۴۳ - نوشتن عهدنامهٔ شنگل، سپردن سپینود و هند به بهرام‌شاه و بازگشت او با هدایا",
+      "url": "https://ganjoor.net/ferdousi/shahname/bahgoor/sh43",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۴۳ - نوشتن عهدنامهٔ شنگل، سپردن سپینود و هند به بهرام‌شاه و بازگشت او با هدایا"
+    },
+    {
+      "id": "src-ganjoor-bahgoor-s44",
+      "title": "Ganjoor: بخش ۴۴ - بهرام گور: اندیشهٔ مرگ و شمار گنج، برداشتن خراج و فرمان کشت و آبادانی",
+      "url": "https://ganjoor.net/ferdousi/shahname/bahgoor/sh44",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۴۴ - بهرام گور: اندیشهٔ مرگ و شمار گنج، برداشتن خراج و فرمان کشت و آبادانی"
+    },
+    {
+      "id": "src-ganjoor-bahgoor-s45",
+      "title": "Ganjoor: بخش ۴۵ - شکایت درویشان از بی‌رامشی، آوردن لوریان از شنگل و آغاز آوارگی و دزدی آنان",
+      "url": "https://ganjoor.net/ferdousi/shahname/bahgoor/sh45",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۴۵ - شکایت درویشان از بی‌رامشی، آوردن لوریان از شنگل و آغاز آوارگی و دزدی آنان"
+    },
+    {
+      "id": "src-ganjoor-bahgoor-s46",
+      "title": "Ganjoor: بخش ۴۶ - تهی شدن گنج بهرام، تاج‌بخشی به یزدگرد و مرگ شاه در خواب",
+      "url": "https://ganjoor.net/ferdousi/shahname/bahgoor/sh46",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۴۶ - تهی شدن گنج بهرام، تاج‌بخشی به یزدگرد و مرگ شاه در خواب"
+    },
+    {
+      "id": "src-iranica-ferdowsi-i",
+      "title": "Ferdowsi, Abu’l-Qasem i. Life – Encyclopaedia Iranica",
+      "url": "https://www.iranicaonline.org/articles/ferdowsi-i/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-23",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-golha-ferdowsi",
+      "title": "Firdawsi – Golha project, people/587",
+      "url": "https://www.golha.co.uk/en/people/587",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-23",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-agakhan-firdausi-court-poets",
+      "title": "Firdausi and the Three Poets of Ghazna, AKM156 – Aga Khan Museum",
+      "url": "https://collections.agakhanmuseum.org/collection/artifact/firdausi-and-the-three-poets-of-ghazna-akm156",
+      "kind": "museum_object_record",
+      "accessedAt": "2026-11-23",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-ganjoor-index",
+      "title": "Ganjoor, Ferdowsi’s Shahnameh: the table of contents",
+      "url": "https://ganjoor.net/ferdousi/shahname",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-23",
+      "spoilerLevel": 0
+    }
+  ],
+  "entities": [
+    {
+      "id": "work-shahnameh",
+      "type": "Work",
+      "kinds": [
+        "poem"
+      ],
+      "label": "The Shahnameh",
+      "summary": "The literary work in which the story of The reign of Bahram Gur is told.",
+      "sourceIds": [
+        "src-ganjoor-bahgoor-index",
+        "src-iranica-ferdowsi-i",
+        "src-agakhan-firdausi-court-poets",
+        "src-golha-ferdowsi",
+        "src-ganjoor-index"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "creator",
+          "entityId": "person-ferdowsi"
+        },
+        {
+          "fact": "created",
+          "time": {
+            "kind": "period",
+            "start": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "commonEra",
+                "year": 977,
+                "approximate": true
+              }
+            },
+            "end": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "commonEra",
+                "year": 1010
+              }
+            },
+            "continuity": "notAsserted"
+          }
+        }
+      ]
+    },
+    {
+      "id": "person-ferdowsi",
+      "type": "Person",
+      "kinds": [
+        "poet"
+      ],
+      "label": "Ferdowsi",
+      "summary": "The poet of the Shahnameh.",
+      "sourceIds": [
+        "src-ganjoor-bahgoor-index",
+        "src-iranica-ferdowsi-i",
+        "src-golha-ferdowsi",
+        "src-agakhan-firdausi-court-poets"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 939
+            },
+            "latest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 940
+            }
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1020
+            },
+            "latest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1025
+            }
+          }
+        },
+        {
+          "fact": "knownFor",
+          "text": "The poet of the Shahnameh."
+        }
+      ]
+    },
+    {
+      "id": "story-reign-bahram-v",
+      "type": "NarrativeArc",
+      "kinds": [
+        "reignStory"
+      ],
+      "label": "The reign of Bahram Gur",
+      "summary": "The reign of Bahram Gur as tales of a king among his people: the generous water-carrier and the miserly Jew, the wine forbidden and allowed again, the miller’s daughters and Jamshid’s treasure, the onagers pinned with one arrow, the night raid on the Khaqan, the journey to India in disguise with the rhinoceros and the dragon, the Luri musicians, and his death in his sleep.",
+      "sourceIds": [
+        "src-ganjoor-bahgoor-index"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "partOf",
+          "entityId": "work-shahnameh"
+        }
+      ]
+    },
+    {
+      "id": "character-bahram-v",
+      "type": "Character",
+      "kinds": [
+        "king"
+      ],
+      "label": "Bahram Gur",
+      "summary": "The king of Iran, a hunter of lions and onagers, who goes among his people in disguise, routs the Khaqan, wins a wife in India and dies in his sleep.",
+      "sourceIds": [
+        "src-ganjoor-bahgoor-s01"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "King of Iran"
+        }
+      ]
+    },
+    {
+      "id": "character-lanbak",
+      "type": "Character",
+      "kinds": [
+        "commoner"
+      ],
+      "label": "Lanbak the water-carrier",
+      "summary": "A poor water-carrier who spends all he has to host the disguised king for three days.",
+      "sourceIds": [
+        "src-ganjoor-bahgoor-s03"
+      ],
+      "spoilerLevel": 1,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Water-carrier"
+        }
+      ]
+    },
+    {
+      "id": "character-barahom",
+      "type": "Character",
+      "kinds": [
+        "commoner"
+      ],
+      "label": "Barahom the Jew",
+      "summary": "A rich miser who grudges the king a night’s shelter and whose treasure is given to Lanbak.",
+      "sourceIds": [
+        "src-ganjoor-bahgoor-s03"
+      ],
+      "spoilerLevel": 1,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Rich miser"
+        }
+      ]
+    },
+    {
+      "id": "character-kebrui",
+      "type": "Character",
+      "kinds": [
+        "noble"
+      ],
+      "label": "Kebrui",
+      "summary": "A lord who drinks too much at the king’s feast and has his eyes plucked out by a crow while he sleeps.",
+      "sourceIds": [
+        "src-ganjoor-bahgoor-s07"
+      ],
+      "spoilerLevel": 1,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Lord of the court"
+        }
+      ]
+    },
+    {
+      "id": "character-young-shoemaker",
+      "type": "Character",
+      "kinds": [
+        "commoner"
+      ],
+      "label": "The young shoemaker",
+      "summary": "A young shoemaker who, drunk on wine, rides a lion escaped from the king’s den.",
+      "sourceIds": [
+        "src-ganjoor-bahgoor-s07"
+      ],
+      "spoilerLevel": 1,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Shoemaker"
+        }
+      ]
+    },
+    {
+      "id": "character-miller-daughters",
+      "type": "Character",
+      "kinds": [
+        "commoner"
+      ],
+      "label": "The miller’s daughters",
+      "summary": "Four daughters of a miller, dancing by a fire, whom the king marries.",
+      "sourceIds": [
+        "src-ganjoor-bahgoor-s10"
+      ],
+      "spoilerLevel": 1,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Wives of the king"
+        }
+      ]
+    },
+    {
+      "id": "character-khaqan-of-bahram-gur",
+      "type": "Character",
+      "kinds": [
+        "king"
+      ],
+      "label": "The Khaqan of Chin in Bahram Gur’s time",
+      "summary": "The ruler who invades Marv while the king seems careless, and is taken in a night raid.",
+      "sourceIds": [
+        "src-ganjoor-bahgoor-s20"
+      ],
+      "spoilerLevel": 2,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Ruler of Chin"
+        }
+      ]
+    },
+    {
+      "id": "character-shangal-of-bahram-gur",
+      "type": "Character",
+      "kinds": [
+        "king"
+      ],
+      "label": "Shangal of India",
+      "summary": "The king of India in Bahram Gur’s time, who receives the disguised Bahram as an envoy, sends him against a rhinoceros and a dragon, and gives him his daughter.",
+      "sourceIds": [
+        "src-ganjoor-bahgoor-s30"
+      ],
+      "spoilerLevel": 3,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "King of India"
+        }
+      ]
+    },
+    {
+      "id": "character-sepinud",
+      "type": "Character",
+      "kinds": [
+        "royal"
+      ],
+      "label": "Sepinud",
+      "summary": "Shangal’s daughter, married to Bahram, who helps him leave India in secret.",
+      "sourceIds": [
+        "src-ganjoor-bahgoor-s37"
+      ],
+      "spoilerLevel": 3,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Wife of Bahram"
+        }
+      ]
+    },
+    {
+      "id": "character-yazdegerd-ii",
+      "type": "Character",
+      "kinds": [
+        "king"
+      ],
+      "label": "Yazdegerd",
+      "summary": "Bahram’s son, to whom he gives the crown before he dies.",
+      "sourceIds": [
+        "src-ganjoor-bahgoor-s46"
+      ],
+      "spoilerLevel": 4,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Son of Bahram"
+        }
+      ]
+    },
+    {
+      "id": "place-iran",
+      "type": "NarrativeRegion",
+      "kinds": [
+        "land",
+        "state"
+      ],
+      "label": "Iran",
+      "summary": "The kingdom of Bahram Gur.",
+      "sourceIds": [
+        "src-ganjoor-bahgoor-s01"
+      ],
+      "spoilerLevel": 0
+    },
+    {
+      "id": "place-marv",
+      "type": "NarrativePlace",
+      "kinds": [
+        "city"
+      ],
+      "label": "Marv",
+      "summary": "Where the Khaqan camps and is taken.",
+      "sourceIds": [
+        "src-ganjoor-bahgoor-s20"
+      ],
+      "spoilerLevel": 2
+    },
+    {
+      "id": "place-india",
+      "type": "NarrativeRegion",
+      "kinds": [
+        "land",
+        "state"
+      ],
+      "label": "India",
+      "summary": "The kingdom of Shangal.",
+      "sourceIds": [
+        "src-ganjoor-bahgoor-s30"
+      ],
+      "spoilerLevel": 3
+    }
+  ],
+  "relations": [
+    {
+      "id": "relation-01",
+      "from": "character-bahram-v",
+      "to": "place-iran",
+      "type": "leaderOf",
+      "label": "King of",
+      "sourceIds": [
+        "src-ganjoor-bahgoor-s01"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-bahram-v",
+        "eventIds": [
+          "event-01"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "directed"
+    },
+    {
+      "id": "relation-02",
+      "from": "character-shangal-of-bahram-gur",
+      "to": "place-india",
+      "type": "leaderOf",
+      "label": "King of",
+      "sourceIds": [
+        "src-ganjoor-bahgoor-s30"
+      ],
+      "spoilerLevel": 3,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-bahram-v",
+        "eventIds": [
+          "event-07"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "directed"
+    },
+    {
+      "id": "relation-03",
+      "from": "character-bahram-v",
+      "to": "character-sepinud",
+      "type": "spouseOf",
+      "label": "Husband and wife",
+      "sourceIds": [
+        "src-ganjoor-bahgoor-s37"
+      ],
+      "spoilerLevel": 3,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-bahram-v",
+        "eventIds": [
+          "event-09"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "symmetric"
+    },
+    {
+      "id": "relation-04",
+      "from": "character-shangal-of-bahram-gur",
+      "to": "character-sepinud",
+      "type": "parentOf",
+      "label": "Father of",
+      "sourceIds": [
+        "src-ganjoor-bahgoor-s37"
+      ],
+      "spoilerLevel": 3,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-bahram-v",
+        "eventIds": [
+          "event-09"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "directed"
+    },
+    {
+      "id": "relation-05",
+      "from": "character-bahram-v",
+      "to": "character-yazdegerd-ii",
+      "type": "parentOf",
+      "label": "Father of",
+      "sourceIds": [
+        "src-ganjoor-bahgoor-s46"
+      ],
+      "spoilerLevel": 4,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-bahram-v",
+        "eventIds": [
+          "event-11"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "directed"
+    },
+    {
+      "id": "relation-06",
+      "from": "character-bahram-v",
+      "to": "character-khaqan-of-bahram-gur",
+      "type": "opponentOf",
+      "label": "Opponents",
+      "sourceIds": [
+        "src-ganjoor-bahgoor-s20"
+      ],
+      "spoilerLevel": 2,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-bahram-v",
+        "eventIds": [
+          "event-06"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "symmetric"
+    }
+  ],
+  "events": [
+    {
+      "id": "event-01",
+      "label": "Bahram takes the throne",
+      "summary": "Bahram Gur sits on the throne and the Iranians acclaim him; for nine days he speaks to them of justice and says that his treasure gives him no joy unless his people are glad.",
+      "order": 1,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-bahgoor-s01"
+      ],
+      "spoilerLevel": 0,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-bahram-v",
+          "role": "new king",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "place-iran",
+          "role": "kingdom",
+          "presence": "setting"
+        }
+      ]
+    },
+    {
+      "id": "event-02",
+      "label": "The water-carrier and the miser",
+      "summary": "Hearing of the generous water-carrier Lanbak and the miserly Barahom, the king goes in disguise: Lanbak sells his waterskin to feed him for three days, while Barahom grudges him the bare floor. The king gives Barahom’s treasure to Lanbak.",
+      "order": 2,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-bahgoor-s03",
+        "src-ganjoor-bahgoor-s04",
+        "src-ganjoor-bahgoor-s05"
+      ],
+      "spoilerLevel": 1,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-bahram-v",
+          "role": "disguised king",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-lanbak",
+          "role": "generous host",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-barahom",
+          "role": "miser",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-03",
+      "label": "Wine forbidden and allowed",
+      "summary": "At a feast the lord Kebrui drinks too much and falls asleep on a hillside, where a crow plucks out his eyes, and the king forbids wine. Then a young shoemaker, drunk with a little wine, rides a lion escaped from the king’s den, and the king allows wine again in measure.",
+      "order": 3,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-bahgoor-s07",
+        "src-ganjoor-bahgoor-s08"
+      ],
+      "spoilerLevel": 1,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-kebrui",
+          "role": "drunkard blinded",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-young-shoemaker",
+          "role": "lion-rider",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-bahram-v",
+          "role": "king who forbids and allows",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-04",
+      "label": "The miller’s daughters and Jamshid’s treasure",
+      "summary": "Out hunting, the king finds four daughters of a miller singing by a fire and marries them. A farmer shows him the hidden treasure of Jamshid – golden oxen with jewelled eyes – but the king will not take it and gives it to the poor in Jamshid’s name.",
+      "order": 4,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-bahgoor-s10",
+        "src-ganjoor-bahgoor-s11"
+      ],
+      "spoilerLevel": 1,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-bahram-v",
+          "role": "hunter king",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-miller-daughters",
+          "role": "brides",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-05",
+      "label": "Two onagers, one arrow",
+      "summary": "On a plain full of onagers in the mating season, Bahram strings his royal bow and pins a male and a female together with one arrow, and the army praises the shot.",
+      "order": 5,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-bahgoor-s13"
+      ],
+      "spoilerLevel": 1,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-bahram-v",
+          "role": "archer",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-06",
+      "label": "The night raid on the Khaqan",
+      "summary": "While Bahram seems lost in play, the Khaqan of Chin invades and camps at Marv, and the Iranians, despairing, offer to submit. Bahram rides in secret with a small band, falls on the Khaqan at night in his hunting ground and takes him; then he marches to the Oxus and sets the border.",
+      "order": 6,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-bahgoor-s20",
+        "src-ganjoor-bahgoor-s21",
+        "src-ganjoor-bahgoor-s22",
+        "src-ganjoor-bahgoor-s23"
+      ],
+      "spoilerLevel": 2,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-bahram-v",
+          "role": "raider",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-khaqan-of-bahram-gur",
+          "role": "ruler taken",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "place-marv",
+          "role": "camp of the Khaqan",
+          "presence": "setting"
+        }
+      ]
+    },
+    {
+      "id": "event-07",
+      "label": "An envoy to India",
+      "summary": "Warned that Shangal of India grows proud, Bahram goes himself to India disguised as his own envoy, delivers a demand for tribute, wins at wrestling and splits the mark with one arrow at Shangal’s feast.",
+      "order": 7,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-bahgoor-s30",
+        "src-ganjoor-bahgoor-s31",
+        "src-ganjoor-bahgoor-s32",
+        "src-ganjoor-bahgoor-s33"
+      ],
+      "spoilerLevel": 3,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-bahram-v",
+          "role": "king disguised as envoy",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-shangal-of-bahram-gur",
+          "role": "proud king",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "place-india",
+          "role": "land of Shangal",
+          "presence": "setting"
+        }
+      ]
+    },
+    {
+      "id": "event-08",
+      "label": "The rhinoceros and the dragon",
+      "summary": "Suspecting who he is, Shangal sends him against a rhinoceros that even the lions flee, and then against a dragon of land and sea; Bahram kills both and drags the dragon’s head before the king.",
+      "order": 8,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-bahgoor-s35",
+        "src-ganjoor-bahgoor-s36"
+      ],
+      "spoilerLevel": 3,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-bahram-v",
+          "role": "slayer",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-shangal-of-bahram-gur",
+          "role": "king who sends him",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-09",
+      "label": "Sepinud and the flight from India",
+      "summary": "Shangal, now plotting his death, gives him his daughter Sepinud; Bahram tells her who he is, and with her help leaves India in secret by the sea. Shangal pursues, learns the truth, makes peace and swears friendship; Bahram returns to his throne.",
+      "order": 9,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-bahgoor-s37",
+        "src-ganjoor-bahgoor-s39",
+        "src-ganjoor-bahgoor-s40",
+        "src-ganjoor-bahgoor-s41"
+      ],
+      "spoilerLevel": 3,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-bahram-v",
+          "role": "king who flees",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-sepinud",
+          "role": "wife who helps",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-shangal-of-bahram-gur",
+          "role": "father-in-law",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-10",
+      "label": "The Luri musicians",
+      "summary": "Hearing that the poor drink without music, Bahram asks Shangal for ten thousand Luri players of the lute, men and women, and settles them among his people.",
+      "order": 10,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-bahgoor-s45"
+      ],
+      "spoilerLevel": 4,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-bahram-v",
+          "role": "king",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-shangal-of-bahram-gur",
+          "role": "sender of musicians",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-11",
+      "label": "The death of Bahram",
+      "summary": "When his treasury is empty Bahram gives the crown to his son Yazdegerd, and that night he lies down to sleep and is found dead on his brocade.",
+      "order": 11,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-bahgoor-s46"
+      ],
+      "spoilerLevel": 4,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-bahram-v",
+          "role": "dying king",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-yazdegerd-ii",
+          "role": "heir",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    }
+  ],
+  "media": []
+}
