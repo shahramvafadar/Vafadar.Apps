@@ -1823,6 +1823,46 @@
       "kind": "scholarly_reference",
       "accessedAt": "2026-11-28",
       "spoilerLevel": 0
+    },
+    {
+      "id": "src-britannica-constantine-vi",
+      "title": "Constantine VI – Britannica",
+      "url": "https://www.britannica.com/biography/Constantine-VI",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-britannica-michael-i-rhangabe",
+      "title": "Michael I Rhangabe – Britannica",
+      "url": "https://www.britannica.com/biography/Michael-I-Rhangabe",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-britannica-michael-ii",
+      "title": "Michael II – Britannica",
+      "url": "https://www.britannica.com/biography/Michael-II",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-britannica-michael-iii-byzantine-emperor",
+      "title": "Michael III Byzantine emperor – Britannica",
+      "url": "https://www.britannica.com/biography/Michael-III-Byzantine-emperor",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-britannica-constantine-vii-porphyrogenitus",
+      "title": "Constantine VII Porphyrogenitus – Britannica",
+      "url": "https://www.britannica.com/biography/Constantine-VII-Porphyrogenitus",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
     }
   ],
   "entities": [
@@ -25464,7 +25504,8 @@
       "directionality": "directed",
       "label": "Successor of",
       "sourceIds": [
-        "src-britannica-byzantine-emperors"
+        "src-britannica-byzantine-emperors",
+        "src-britannica-constantine-vi"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
@@ -25720,7 +25761,8 @@
       "directionality": "directed",
       "label": "Successor of",
       "sourceIds": [
-        "src-britannica-byzantine-emperors"
+        "src-britannica-byzantine-emperors",
+        "src-britannica-michael-i-rhangabe"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
@@ -25846,7 +25888,8 @@
       "directionality": "directed",
       "label": "Successor of",
       "sourceIds": [
-        "src-britannica-byzantine-emperors"
+        "src-britannica-byzantine-emperors",
+        "src-britannica-michael-ii"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
@@ -26024,7 +26067,8 @@
       "directionality": "directed",
       "label": "Successor of",
       "sourceIds": [
-        "src-britannica-byzantine-emperors"
+        "src-britannica-byzantine-emperors",
+        "src-britannica-michael-iii-byzantine-emperor"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
@@ -26041,7 +26085,8 @@
       "directionality": "directed",
       "label": "Father of",
       "sourceIds": [
-        "src-britannica-byzantine-empire-iconoclasm"
+        "src-britannica-byzantine-empire-iconoclasm",
+        "src-britannica-michael-iii-byzantine-emperor"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
@@ -26345,7 +26390,8 @@
       "directionality": "directed",
       "label": "Successor of",
       "sourceIds": [
-        "src-britannica-byzantine-emperors"
+        "src-britannica-byzantine-emperors",
+        "src-britannica-constantine-vii-porphyrogenitus"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
