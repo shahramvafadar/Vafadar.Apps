@@ -1,0 +1,44 @@
+{
+  "formatVersion": "dastan-translation-0.1",
+  "datasetId": "khamsa-of-nezami",
+  "language": "fa",
+  "review": "draft",
+  "note": "Persian text of the collection of Nezami’s Khamsa, drafted from its English summaries; nobody has reviewed it yet.",
+  "readingStages": {
+    "0": "همه"
+  },
+  "entities": {
+    "person-nezami": {
+      "label": "نظامی گنجوی",
+      "summary": "شاعر گنجه، ۱۱۴۱ تا ۱۲۰۹، که به خمسه، پنج منظومهٔ داستانی‌اش، نامور است.",
+      "facts": {
+        "knownFor": "سرایندهٔ خمسه."
+      }
+    },
+    "work-khamsa": {
+      "label": "خمسه",
+      "summary": "پنج منظومهٔ داستانی نظامی – یک منظومهٔ اندرزی، سه داستان عاشقانهٔ حماسی و اسکندرنامه – که پس از مرگ او در دست‌نوشته‌هایی به نام خمسه یا پنج گنج گرد آمد."
+    },
+    "work-makhzan-al-asrar": {
+      "label": "مخزن الاسرار",
+      "summary": "مخزن الاسرار، منظومهٔ اندرزی خمسه در حدود ۲۲۶۰ بیت، که در ۱۱۶۶ یا اندکی پس از آن پایان یافت."
+    },
+    "work-khosrow-o-shirin-of-nezami": {
+      "label": "خسرو و شیرین",
+      "summary": "داستان عاشقانهٔ حماسی خسرو پرویز ساسانی و شاهزاده شیرین، دومین منظومهٔ خمسه در حدود ۶۵۰۰ بیت؛ میان ۱۱۷۶ و ۱۱۸۶ پایان یافت و پایانه‌اش تا ۱۱۹۱ افزوده شد."
+    },
+    "work-layli-o-majnun": {
+      "label": "لیلی و مجنون",
+      "summary": "داستان عاشقانهٔ لیلی و مجنون در حدود ۴۶۰۰ بیت، که در ۱۱۸۸ پایان یافت."
+    },
+    "work-eskandar-nama-of-nezami": {
+      "label": "اسکندرنامه",
+      "summary": "اسکندرنامه، حماسه‌ای آمیخته با اندرز در دو بخش، روی هم حدود ۱۰۵۰۰ بیت، که در ۱۱۹۴ پایان یافت."
+    },
+    "work-haft-peykar": {
+      "label": "هفت پیکر",
+      "summary": "هفت پیکر، سومین داستان عاشقانهٔ حماسی خمسه در حدود ۵۱۳۰ بیت، که در ۱۱۹۷ پایان یافت – احتمالاً واپسین منظومه از پنج منظومهٔ نظامی."
+    }
+  },
+  "relations": {}
+}

@@ -4,6 +4,8 @@ Changes a visitor or the owner can notice, newest first. Technical decisions are
 
 ## Unreleased
 
+- Nezami’s Khamsa as a work, and two of its stories told scene by scene with a verse each: Khosrow and Shirin, and
+  Layla and Majnun.
 - The Persian names of the library gathered in one glossary again, and a few spellings made the same in every story.
 - Comparisons can show figures of legend in a hatched lane of their own, placed in time but never dated – first the
   birth of Rostam beside the Near East.

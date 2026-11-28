@@ -1,0 +1,2343 @@
+{
+  "schemaVersion": "dastan-pilot-0.2",
+  "datasetId": "khosrow-and-shirin-of-nezami",
+  "worldId": "world-khamsa",
+  "subjectId": "story-khosrow-shirin-of-nezami",
+  "documentVersion": "0.1",
+  "preparedAt": "2026-11-28",
+  "status": "source_backed_editorial_sample_complete_arc",
+  "editionContext": {
+    "id": "edition-ganjoor-nezami-ks-2026-11-28",
+    "workId": "work-khosrow-o-shirin-of-nezami",
+    "baseText": "Ganjoor online transcription of Nezami’s Khosrow and Shirin, sections 14 to 113.",
+    "baseUrl": "https://ganjoor.net/nezami/5ganj/khosro-shirin",
+    "criticalPrintEdition": "Not independently established for this online transcription.",
+    "scope": "The story of Khosrow and Shirin from the poem of Nezami, sections 14 to 113 of Ganjoor; the prologue, the eulogies and the wise counsels between are left out.",
+    "evidencePolicy": "Use actual verse for narrative assertions. Site-generated summaries are not the selected base text.",
+    "calendarMapping": null,
+    "summaryLanguage": "English",
+    "translationPolicy": "Original English paraphrases prepared for this collection; not a quoted modern translation.",
+    "editorialReview": "A specialist edition and verse-locator check remains pending before release."
+  },
+  "spoilerPolicy": {
+    "kind": "minimum_reader_progress_level",
+    "levels": [
+      {
+        "level": 0,
+        "label": "The portraits and the flight"
+      },
+      {
+        "level": 1,
+        "label": "The throne, Bahram and Maryam"
+      },
+      {
+        "level": 2,
+        "label": "Farhad and the mountain"
+      },
+      {
+        "level": 3,
+        "label": "Shakar and the wedding"
+      },
+      {
+        "level": 4,
+        "label": "Shiruy and the tomb"
+      }
+    ],
+    "defaultLevel": 0,
+    "rule": "Show a record only when spoilerLevel is at or below the selected boundary and all other publication/access checks pass. Recompute graph layout, labels, counts, media and recommendations after filtering."
+  },
+  "publication": {
+    "state": "editorial_sample",
+    "localDemoAllowed": true,
+    "publicReleaseApproved": false
+  },
+  "inputContract": {
+    "rawDatasetPubliclyServable": false,
+    "reviewerFilesPubliclyServable": false
+  },
+  "sources": [
+    {
+      "id": "src-ganjoor-nezami-ks-index",
+      "title": "Ganjoor: Nezami, Khosrow and Shirin, its sections",
+      "url": "https://ganjoor.net/nezami/5ganj/khosro-shirin",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-ganjoor-nezami-ks-s14",
+      "title": "Ganjoor: بخش ۱۴ - آغاز داستان خسرو و شیرین",
+      "url": "https://ganjoor.net/nezami/5ganj/khosro-shirin/sh14",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۱۴ - آغاز داستان خسرو و شیرین"
+    },
+    {
+      "id": "src-ganjoor-nezami-ks-s15",
+      "title": "Ganjoor: بخش ۱۵ - عشرت خسرو در مرغزار و سیاست هرمز",
+      "url": "https://ganjoor.net/nezami/5ganj/khosro-shirin/sh15",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۱۵ - عشرت خسرو در مرغزار و سیاست هرمز"
+    },
+    {
+      "id": "src-ganjoor-nezami-ks-s16",
+      "title": "Ganjoor: بخش ۱۶ - شفیع انگیختن خسرو پیران را پیش پدر",
+      "url": "https://ganjoor.net/nezami/5ganj/khosro-shirin/sh16",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۱۶ - شفیع انگیختن خسرو پیران را پیش پدر"
+    },
+    {
+      "id": "src-ganjoor-nezami-ks-s17",
+      "title": "Ganjoor: بخش ۱۷ - به خواب دیدن خسرو نیای خویش انوشیروان را",
+      "url": "https://ganjoor.net/nezami/5ganj/khosro-shirin/sh17",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۱۷ - به خواب دیدن خسرو نیای خویش انوشیروان را"
+    },
+    {
+      "id": "src-ganjoor-nezami-ks-s18",
+      "title": "Ganjoor: بخش ۱۸ - حکایت کردن شاپور از شیرین و شبدیز",
+      "url": "https://ganjoor.net/nezami/5ganj/khosro-shirin/sh18",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۱۸ - حکایت کردن شاپور از شیرین و شبدیز"
+    },
+    {
+      "id": "src-ganjoor-nezami-ks-s19",
+      "title": "Ganjoor: بخش ۱۹ - رفتن شاپور در ارمن به طلب شیرین",
+      "url": "https://ganjoor.net/nezami/5ganj/khosro-shirin/sh19",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۱۹ - رفتن شاپور در ارمن به طلب شیرین"
+    },
+    {
+      "id": "src-ganjoor-nezami-ks-s20",
+      "title": "Ganjoor: بخش ۲۰ - نمودن شاپور صورت خسرو را بار اول",
+      "url": "https://ganjoor.net/nezami/5ganj/khosro-shirin/sh20",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۲۰ - نمودن شاپور صورت خسرو را بار اول"
+    },
+    {
+      "id": "src-ganjoor-nezami-ks-s21",
+      "title": "Ganjoor: بخش ۲۱ - نمودن شاپور صورت خسرو را بار دوم",
+      "url": "https://ganjoor.net/nezami/5ganj/khosro-shirin/sh21",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۲۱ - نمودن شاپور صورت خسرو را بار دوم"
+    },
+    {
+      "id": "src-ganjoor-nezami-ks-s22",
+      "title": "Ganjoor: بخش ۲۲ - نمودن شاپور صورت خسرو را بار سوم",
+      "url": "https://ganjoor.net/nezami/5ganj/khosro-shirin/sh22",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۲۲ - نمودن شاپور صورت خسرو را بار سوم"
+    },
+    {
+      "id": "src-ganjoor-nezami-ks-s23",
+      "title": "Ganjoor: بخش ۲۳ - پیدا شدن شاپور",
+      "url": "https://ganjoor.net/nezami/5ganj/khosro-shirin/sh23",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۲۳ - پیدا شدن شاپور"
+    },
+    {
+      "id": "src-ganjoor-nezami-ks-s24",
+      "title": "Ganjoor: بخش ۲۴ - گریختن شیرین از نزد مهین‌بانو به مداین",
+      "url": "https://ganjoor.net/nezami/5ganj/khosro-shirin/sh24",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۲۴ - گریختن شیرین از نزد مهین‌بانو به مداین"
+    },
+    {
+      "id": "src-ganjoor-nezami-ks-s25",
+      "title": "Ganjoor: بخش ۲۵ - دیدن خسرو شیرین را در چشمه‌سار",
+      "url": "https://ganjoor.net/nezami/5ganj/khosro-shirin/sh25",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۲۵ - دیدن خسرو شیرین را در چشمه‌سار"
+    },
+    {
+      "id": "src-ganjoor-nezami-ks-s26",
+      "title": "Ganjoor: بخش ۲۶ - رسیدن شیرین به مشگوی خسرو در مداین",
+      "url": "https://ganjoor.net/nezami/5ganj/khosro-shirin/sh26",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۲۶ - رسیدن شیرین به مشگوی خسرو در مداین"
+    },
+    {
+      "id": "src-ganjoor-nezami-ks-s27",
+      "title": "Ganjoor: بخش ۲۷ - ترتیب کردن کوشک برای شیرین",
+      "url": "https://ganjoor.net/nezami/5ganj/khosro-shirin/sh27",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۲۷ - ترتیب کردن کوشک برای شیرین"
+    },
+    {
+      "id": "src-ganjoor-nezami-ks-s28",
+      "title": "Ganjoor: بخش ۲۸ - رسیدن خسرو به ارمن نزد مهین بانو",
+      "url": "https://ganjoor.net/nezami/5ganj/khosro-shirin/sh28",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۲۸ - رسیدن خسرو به ارمن نزد مهین بانو"
+    },
+    {
+      "id": "src-ganjoor-nezami-ks-s29",
+      "title": "Ganjoor: بخش ۲۹ - مجلس بزم خسرو و باز آمدن شاپور",
+      "url": "https://ganjoor.net/nezami/5ganj/khosro-shirin/sh29",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۲۹ - مجلس بزم خسرو و باز آمدن شاپور"
+    },
+    {
+      "id": "src-ganjoor-nezami-ks-s30",
+      "title": "Ganjoor: بخش ۳۰ - رفتن شاپور دیگر بار به طلب شیرین",
+      "url": "https://ganjoor.net/nezami/5ganj/khosro-shirin/sh30",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۳۰ - رفتن شاپور دیگر بار به طلب شیرین"
+    },
+    {
+      "id": "src-ganjoor-nezami-ks-s31",
+      "title": "Ganjoor: بخش ۳۱ - آگاهی خسرو از مرگ پدر",
+      "url": "https://ganjoor.net/nezami/5ganj/khosro-shirin/sh31",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۳۱ - آگاهی خسرو از مرگ پدر"
+    },
+    {
+      "id": "src-ganjoor-nezami-ks-s32",
+      "title": "Ganjoor: بخش ۳۲ - بر تخت نشستن خسرو به جای پدر",
+      "url": "https://ganjoor.net/nezami/5ganj/khosro-shirin/sh32",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۳۲ - بر تخت نشستن خسرو به جای پدر"
+    },
+    {
+      "id": "src-ganjoor-nezami-ks-s33",
+      "title": "Ganjoor: بخش ۳۳ - باز آوردن شاپور شیرین را پیش مهین‌بانو",
+      "url": "https://ganjoor.net/nezami/5ganj/khosro-shirin/sh33",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۳۳ - باز آوردن شاپور شیرین را پیش مهین‌بانو"
+    },
+    {
+      "id": "src-ganjoor-nezami-ks-s34",
+      "title": "Ganjoor: بخش ۳۴ - گریختن خسرو از بهرام چوبین",
+      "url": "https://ganjoor.net/nezami/5ganj/khosro-shirin/sh34",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۳۴ - گریختن خسرو از بهرام چوبین"
+    },
+    {
+      "id": "src-ganjoor-nezami-ks-s35",
+      "title": "Ganjoor: بخش ۳۵ - به هم رسیدن خسرو و شیرین در شکارگاه",
+      "url": "https://ganjoor.net/nezami/5ganj/khosro-shirin/sh35",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۳۵ - به هم رسیدن خسرو و شیرین در شکارگاه"
+    },
+    {
+      "id": "src-ganjoor-nezami-ks-s36",
+      "title": "Ganjoor: بخش ۳۶ - اندرز و سوگند دادن مهین‌بانو شیرین را",
+      "url": "https://ganjoor.net/nezami/5ganj/khosro-shirin/sh36",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۳۶ - اندرز و سوگند دادن مهین‌بانو شیرین را"
+    },
+    {
+      "id": "src-ganjoor-nezami-ks-s37",
+      "title": "Ganjoor: بخش ۳۷ - صفت بهار و عیش خسرو و شیرین",
+      "url": "https://ganjoor.net/nezami/5ganj/khosro-shirin/sh37",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۳۷ - صفت بهار و عیش خسرو و شیرین"
+    },
+    {
+      "id": "src-ganjoor-nezami-ks-s38",
+      "title": "Ganjoor: بخش ۳۸ - شیرکشتن خسرو در بزم‌گاه",
+      "url": "https://ganjoor.net/nezami/5ganj/khosro-shirin/sh38",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۳۸ - شیرکشتن خسرو در بزم‌گاه"
+    },
+    {
+      "id": "src-ganjoor-nezami-ks-s39",
+      "title": "Ganjoor: بخش ۳۹ - افسانه گفتن خسرو و شیرین و شاپور و دختران",
+      "url": "https://ganjoor.net/nezami/5ganj/khosro-shirin/sh39",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۳۹ - افسانه گفتن خسرو و شیرین و شاپور و دختران"
+    },
+    {
+      "id": "src-ganjoor-nezami-ks-s40",
+      "title": "Ganjoor: بخش ۴۰ - افسانه‌سرایی ده دختر",
+      "url": "https://ganjoor.net/nezami/5ganj/khosro-shirin/sh40",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۴۰ - افسانه‌سرایی ده دختر"
+    },
+    {
+      "id": "src-ganjoor-nezami-ks-s41",
+      "title": "Ganjoor: بخش ۴۱ - مراد طلبیدن خسرو از شیرین و مانع شدن او",
+      "url": "https://ganjoor.net/nezami/5ganj/khosro-shirin/sh41",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۴۱ - مراد طلبیدن خسرو از شیرین و مانع شدن او"
+    },
+    {
+      "id": "src-ganjoor-nezami-ks-s42",
+      "title": "Ganjoor: بخش ۴۲ - به خشم رفتن خسرو از پیش شیرین و رفتن به روم و پیوند او با مریم",
+      "url": "https://ganjoor.net/nezami/5ganj/khosro-shirin/sh42",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۴۲ - به خشم رفتن خسرو از پیش شیرین و رفتن به روم و پیوند او با مریم"
+    },
+    {
+      "id": "src-ganjoor-nezami-ks-s43",
+      "title": "Ganjoor: بخش ۴۳ - جنگ خسرو با بهرام و گریختن بهرام",
+      "url": "https://ganjoor.net/nezami/5ganj/khosro-shirin/sh43",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۴۳ - جنگ خسرو با بهرام و گریختن بهرام"
+    },
+    {
+      "id": "src-ganjoor-nezami-ks-s44",
+      "title": "Ganjoor: بخش ۴۴ - بر تخت نشستن خسرو به مدائن برای بار دوم",
+      "url": "https://ganjoor.net/nezami/5ganj/khosro-shirin/sh44",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۴۴ - بر تخت نشستن خسرو به مدائن برای بار دوم"
+    },
+    {
+      "id": "src-ganjoor-nezami-ks-s45",
+      "title": "Ganjoor: بخش ۴۵ - نالیدن شیرین در جدایی خسرو",
+      "url": "https://ganjoor.net/nezami/5ganj/khosro-shirin/sh45",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۴۵ - نالیدن شیرین در جدایی خسرو"
+    },
+    {
+      "id": "src-ganjoor-nezami-ks-s46",
+      "title": "Ganjoor: بخش ۴۶ - وصیت کردن مهین‌بانو شیرین را",
+      "url": "https://ganjoor.net/nezami/5ganj/khosro-shirin/sh46",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۴۶ - وصیت کردن مهین‌بانو شیرین را"
+    },
+    {
+      "id": "src-ganjoor-nezami-ks-s47",
+      "title": "Ganjoor: بخش ۴۷ - نشستن شیرین به پادشاهی بر جای مهین‌بانو",
+      "url": "https://ganjoor.net/nezami/5ganj/khosro-shirin/sh47",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۴۷ - نشستن شیرین به پادشاهی بر جای مهین‌بانو"
+    },
+    {
+      "id": "src-ganjoor-nezami-ks-s48",
+      "title": "Ganjoor: بخش ۴۸ - آگهی خسرو از مرگ بهرام چوبین",
+      "url": "https://ganjoor.net/nezami/5ganj/khosro-shirin/sh48",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۴۸ - آگهی خسرو از مرگ بهرام چوبین"
+    },
+    {
+      "id": "src-ganjoor-nezami-ks-s49",
+      "title": "Ganjoor: بخش ۴۹ - بزم‌آرایی خسرو",
+      "url": "https://ganjoor.net/nezami/5ganj/khosro-shirin/sh49",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۴۹ - بزم‌آرایی خسرو"
+    },
+    {
+      "id": "src-ganjoor-nezami-ks-s50",
+      "title": "Ganjoor: بخش ۵۰ - (سی لحن باربد)",
+      "url": "https://ganjoor.net/nezami/5ganj/khosro-shirin/sh50",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۵۰ - (سی لحن باربد)"
+    },
+    {
+      "id": "src-ganjoor-nezami-ks-s51",
+      "title": "Ganjoor: بخش ۵۱ - شفاعت کردن خسرو پیش مریم از شیرین",
+      "url": "https://ganjoor.net/nezami/5ganj/khosro-shirin/sh51",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۵۱ - شفاعت کردن خسرو پیش مریم از شیرین"
+    },
+    {
+      "id": "src-ganjoor-nezami-ks-s52",
+      "title": "Ganjoor: بخش ۵۲ - فرستادن خسرو شاپور را به طلب شیرین",
+      "url": "https://ganjoor.net/nezami/5ganj/khosro-shirin/sh52",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۵۲ - فرستادن خسرو شاپور را به طلب شیرین"
+    },
+    {
+      "id": "src-ganjoor-nezami-ks-s53",
+      "title": "Ganjoor: بخش ۵۳ - آغاز عشق فرهاد",
+      "url": "https://ganjoor.net/nezami/5ganj/khosro-shirin/sh53",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۵۳ - آغاز عشق فرهاد"
+    },
+    {
+      "id": "src-ganjoor-nezami-ks-s54",
+      "title": "Ganjoor: بخش ۵۴ - زاری کردن فرهاد از عشق شیرین",
+      "url": "https://ganjoor.net/nezami/5ganj/khosro-shirin/sh54",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۵۴ - زاری کردن فرهاد از عشق شیرین"
+    },
+    {
+      "id": "src-ganjoor-nezami-ks-s55",
+      "title": "Ganjoor: بخش ۵۵ - آگاهی یافتن خسرو از عشق فرهاد",
+      "url": "https://ganjoor.net/nezami/5ganj/khosro-shirin/sh55",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۵۵ - آگاهی یافتن خسرو از عشق فرهاد"
+    },
+    {
+      "id": "src-ganjoor-nezami-ks-s56",
+      "title": "Ganjoor: بخش ۵۶ - رای زدن خسرو در کار فرهاد",
+      "url": "https://ganjoor.net/nezami/5ganj/khosro-shirin/sh56",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۵۶ - رای زدن خسرو در کار فرهاد"
+    },
+    {
+      "id": "src-ganjoor-nezami-ks-s57",
+      "title": "Ganjoor: بخش ۵۷ - مناظرهٔ خسرو با فرهاد",
+      "url": "https://ganjoor.net/nezami/5ganj/khosro-shirin/sh57",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۵۷ - مناظرهٔ خسرو با فرهاد"
+    },
+    {
+      "id": "src-ganjoor-nezami-ks-s58",
+      "title": "Ganjoor: بخش ۵۸ - کوه کندن فرهاد و زاری او",
+      "url": "https://ganjoor.net/nezami/5ganj/khosro-shirin/sh58",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۵۸ - کوه کندن فرهاد و زاری او"
+    },
+    {
+      "id": "src-ganjoor-nezami-ks-s59",
+      "title": "Ganjoor: بخش ۵۹ - رفتن شیرین به کوه بیستون و مردن اسب وی",
+      "url": "https://ganjoor.net/nezami/5ganj/khosro-shirin/sh59",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۵۹ - رفتن شیرین به کوه بیستون و مردن اسب وی"
+    },
+    {
+      "id": "src-ganjoor-nezami-ks-s60",
+      "title": "Ganjoor: بخش ۶۰ - آگاهی خسرو از رفتن شیرین نزد فرهاد و کشتن فرهاد به مکر",
+      "url": "https://ganjoor.net/nezami/5ganj/khosro-shirin/sh60",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۶۰ - آگاهی خسرو از رفتن شیرین نزد فرهاد و کشتن فرهاد به مکر"
+    },
+    {
+      "id": "src-ganjoor-nezami-ks-s61",
+      "title": "Ganjoor: بخش ۶۱ - تعزیت‌نامهٔ خسرو به شیرین به افسوس",
+      "url": "https://ganjoor.net/nezami/5ganj/khosro-shirin/sh61",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۶۱ - تعزیت‌نامهٔ خسرو به شیرین به افسوس"
+    },
+    {
+      "id": "src-ganjoor-nezami-ks-s62",
+      "title": "Ganjoor: بخش ۶۲ - مردن مریم و تعزیت‌نامهٔ شیرین به خسرو از راه باد افراه",
+      "url": "https://ganjoor.net/nezami/5ganj/khosro-shirin/sh62",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۶۲ - مردن مریم و تعزیت‌نامهٔ شیرین به خسرو از راه باد افراه"
+    },
+    {
+      "id": "src-ganjoor-nezami-ks-s63",
+      "title": "Ganjoor: بخش ۶۳ - رسیدن نامهٔ شیرین به خسرو",
+      "url": "https://ganjoor.net/nezami/5ganj/khosro-shirin/sh63",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۶۳ - رسیدن نامهٔ شیرین به خسرو"
+    },
+    {
+      "id": "src-ganjoor-nezami-ks-s64",
+      "title": "Ganjoor: بخش ۶۴ - صفت داد و دهِش خسرو",
+      "url": "https://ganjoor.net/nezami/5ganj/khosro-shirin/sh64",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۶۴ - صفت داد و دهِش خسرو"
+    },
+    {
+      "id": "src-ganjoor-nezami-ks-s65",
+      "title": "Ganjoor: بخش ۶۵ - شنیدن خسرو از اوصاف شِکر خانمِ اسپهانی (اصفهانی)",
+      "url": "https://ganjoor.net/nezami/5ganj/khosro-shirin/sh65",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۶۵ - شنیدن خسرو از اوصاف شِکر خانمِ اسپهانی (اصفهانی)"
+    },
+    {
+      "id": "src-ganjoor-nezami-ks-s66",
+      "title": "Ganjoor: بخش ۶۶ - تنها ماندن شیرین و زاری کردن وی",
+      "url": "https://ganjoor.net/nezami/5ganj/khosro-shirin/sh66",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۶۶ - تنها ماندن شیرین و زاری کردن وی"
+    },
+    {
+      "id": "src-ganjoor-nezami-ks-s67",
+      "title": "Ganjoor: بخش ۶۷ - رفتن خسرو سوی قصر شیرین به بهانهٔ شکار",
+      "url": "https://ganjoor.net/nezami/5ganj/khosro-shirin/sh67",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۶۷ - رفتن خسرو سوی قصر شیرین به بهانهٔ شکار"
+    },
+    {
+      "id": "src-ganjoor-nezami-ks-s68",
+      "title": "Ganjoor: بخش ۶۸ - دیدن شیرین و سخن گفتن با او",
+      "url": "https://ganjoor.net/nezami/5ganj/khosro-shirin/sh68",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۶۸ - دیدن شیرین و سخن گفتن با او"
+    },
+    {
+      "id": "src-ganjoor-nezami-ks-s69",
+      "title": "Ganjoor: بخش ۶۹ - پاسخ دادن شیرین خسرو را",
+      "url": "https://ganjoor.net/nezami/5ganj/khosro-shirin/sh69",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۶۹ - پاسخ دادن شیرین خسرو را"
+    },
+    {
+      "id": "src-ganjoor-nezami-ks-s70",
+      "title": "Ganjoor: بخش ۷۰ - پاسخ دادن خسرو شیرین را",
+      "url": "https://ganjoor.net/nezami/5ganj/khosro-shirin/sh70",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۷۰ - پاسخ دادن خسرو شیرین را"
+    },
+    {
+      "id": "src-ganjoor-nezami-ks-s71",
+      "title": "Ganjoor: بخش ۷۱ - پاسخ دادن شیرین خسرو را",
+      "url": "https://ganjoor.net/nezami/5ganj/khosro-shirin/sh71",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۷۱ - پاسخ دادن شیرین خسرو را"
+    },
+    {
+      "id": "src-ganjoor-nezami-ks-s72",
+      "title": "Ganjoor: بخش ۷۲ - پاسخ خسرو شیرین را",
+      "url": "https://ganjoor.net/nezami/5ganj/khosro-shirin/sh72",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۷۲ - پاسخ خسرو شیرین را"
+    },
+    {
+      "id": "src-ganjoor-nezami-ks-s73",
+      "title": "Ganjoor: بخش ۷۳ - پاسخ دادن شیرین به خسرو",
+      "url": "https://ganjoor.net/nezami/5ganj/khosro-shirin/sh73",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۷۳ - پاسخ دادن شیرین به خسرو"
+    },
+    {
+      "id": "src-ganjoor-nezami-ks-s74",
+      "title": "Ganjoor: بخش ۷۴ - پاسخ دادن خسرو شیرین را",
+      "url": "https://ganjoor.net/nezami/5ganj/khosro-shirin/sh74",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۷۴ - پاسخ دادن خسرو شیرین را"
+    },
+    {
+      "id": "src-ganjoor-nezami-ks-s75",
+      "title": "Ganjoor: بخش ۷۵ - پاسخ دادن شیرین خسرو را",
+      "url": "https://ganjoor.net/nezami/5ganj/khosro-shirin/sh75",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۷۵ - پاسخ دادن شیرین خسرو را"
+    },
+    {
+      "id": "src-ganjoor-nezami-ks-s76",
+      "title": "Ganjoor: بخش ۷۶ - پاسخ خسرو شیرین را",
+      "url": "https://ganjoor.net/nezami/5ganj/khosro-shirin/sh76",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۷۶ - پاسخ خسرو شیرین را"
+    },
+    {
+      "id": "src-ganjoor-nezami-ks-s77",
+      "title": "Ganjoor: بخش ۷۷ - پاسخ دادن شیرین خسرو را",
+      "url": "https://ganjoor.net/nezami/5ganj/khosro-shirin/sh77",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۷۷ - پاسخ دادن شیرین خسرو را"
+    },
+    {
+      "id": "src-ganjoor-nezami-ks-s78",
+      "title": "Ganjoor: بخش ۷۸ - بازگشتن خسرو از قصر شیرین",
+      "url": "https://ganjoor.net/nezami/5ganj/khosro-shirin/sh78",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۷۸ - بازگشتن خسرو از قصر شیرین"
+    },
+    {
+      "id": "src-ganjoor-nezami-ks-s79",
+      "title": "Ganjoor: بخش ۷۹ - پشیمان شدن شیرین از رفتن خسرو",
+      "url": "https://ganjoor.net/nezami/5ganj/khosro-shirin/sh79",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۷۹ - پشیمان شدن شیرین از رفتن خسرو"
+    },
+    {
+      "id": "src-ganjoor-nezami-ks-s80",
+      "title": "Ganjoor: بخش ۸۰ - غزل گفتن نکیسا از زبان شیرین",
+      "url": "https://ganjoor.net/nezami/5ganj/khosro-shirin/sh80",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۸۰ - غزل گفتن نکیسا از زبان شیرین"
+    },
+    {
+      "id": "src-ganjoor-nezami-ks-s81",
+      "title": "Ganjoor: بخش ۸۱ - سرود گفتن باربد از زبان خسرو",
+      "url": "https://ganjoor.net/nezami/5ganj/khosro-shirin/sh81",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۸۱ - سرود گفتن باربد از زبان خسرو"
+    },
+    {
+      "id": "src-ganjoor-nezami-ks-s82",
+      "title": "Ganjoor: بخش ۸۲ - سرود گفتن نکیسا از زبان شیرین",
+      "url": "https://ganjoor.net/nezami/5ganj/khosro-shirin/sh82",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۸۲ - سرود گفتن نکیسا از زبان شیرین"
+    },
+    {
+      "id": "src-ganjoor-nezami-ks-s83",
+      "title": "Ganjoor: بخش ۸۳ - سرود گفتن باربد از زبان خسرو",
+      "url": "https://ganjoor.net/nezami/5ganj/khosro-shirin/sh83",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۸۳ - سرود گفتن باربد از زبان خسرو"
+    },
+    {
+      "id": "src-ganjoor-nezami-ks-s84",
+      "title": "Ganjoor: بخش ۸۴ - سرود گفتن نکیسا از زبان شیرین",
+      "url": "https://ganjoor.net/nezami/5ganj/khosro-shirin/sh84",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۸۴ - سرود گفتن نکیسا از زبان شیرین"
+    },
+    {
+      "id": "src-ganjoor-nezami-ks-s85",
+      "title": "Ganjoor: بخش ۸۵ - غزل گفتن باربد از زبان خسرو",
+      "url": "https://ganjoor.net/nezami/5ganj/khosro-shirin/sh85",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۸۵ - غزل گفتن باربد از زبان خسرو"
+    },
+    {
+      "id": "src-ganjoor-nezami-ks-s86",
+      "title": "Ganjoor: بخش ۸۶ - سرود گفتن نیکسا از زبان شیرین",
+      "url": "https://ganjoor.net/nezami/5ganj/khosro-shirin/sh86",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۸۶ - سرود گفتن نیکسا از زبان شیرین"
+    },
+    {
+      "id": "src-ganjoor-nezami-ks-s87",
+      "title": "Ganjoor: بخش ۸۷ - سرود گفتن باربد از زبان خسرو",
+      "url": "https://ganjoor.net/nezami/5ganj/khosro-shirin/sh87",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۸۷ - سرود گفتن باربد از زبان خسرو"
+    },
+    {
+      "id": "src-ganjoor-nezami-ks-s88",
+      "title": "Ganjoor: بخش ۸۸ - بیرون آمدن شیرین از خرگاه",
+      "url": "https://ganjoor.net/nezami/5ganj/khosro-shirin/sh88",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۸۸ - بیرون آمدن شیرین از خرگاه"
+    },
+    {
+      "id": "src-ganjoor-nezami-ks-s89",
+      "title": "Ganjoor: بخش ۸۹ - آوردن خسرو شیرین را از قصر به مدائن",
+      "url": "https://ganjoor.net/nezami/5ganj/khosro-shirin/sh89",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۸۹ - آوردن خسرو شیرین را از قصر به مدائن"
+    },
+    {
+      "id": "src-ganjoor-nezami-ks-s90",
+      "title": "Ganjoor: بخش ۹۰ - زفاف خسرو و شیرین",
+      "url": "https://ganjoor.net/nezami/5ganj/khosro-shirin/sh90",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۹۰ - زفاف خسرو و شیرین"
+    },
+    {
+      "id": "src-ganjoor-nezami-ks-s91",
+      "title": "Ganjoor: بخش ۹۱ - اندرز شیرین خسرو را در داد و دانش",
+      "url": "https://ganjoor.net/nezami/5ganj/khosro-shirin/sh91",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۹۱ - اندرز شیرین خسرو را در داد و دانش"
+    },
+    {
+      "id": "src-ganjoor-nezami-ks-s92",
+      "title": "Ganjoor: بخش ۹۲ - سوال و جواب خسرو و بزرگ امید",
+      "url": "https://ganjoor.net/nezami/5ganj/khosro-shirin/sh92",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۹۲ - سوال و جواب خسرو و بزرگ امید"
+    },
+    {
+      "id": "src-ganjoor-nezami-ks-s93",
+      "title": "Ganjoor: بخش ۹۳ - اولین جنبش",
+      "url": "https://ganjoor.net/nezami/5ganj/khosro-shirin/sh93",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۹۳ - اولین جنبش"
+    },
+    {
+      "id": "src-ganjoor-nezami-ks-s94",
+      "title": "Ganjoor: بخش ۹۴ - چگونگی فلک",
+      "url": "https://ganjoor.net/nezami/5ganj/khosro-shirin/sh94",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۹۴ - چگونگی فلک"
+    },
+    {
+      "id": "src-ganjoor-nezami-ks-s95",
+      "title": "Ganjoor: بخش ۹۵ - اجرام کواکب",
+      "url": "https://ganjoor.net/nezami/5ganj/khosro-shirin/sh95",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۹۵ - اجرام کواکب"
+    },
+    {
+      "id": "src-ganjoor-nezami-ks-s96",
+      "title": "Ganjoor: بخش ۹۶ - مبداء و معاد",
+      "url": "https://ganjoor.net/nezami/5ganj/khosro-shirin/sh96",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۹۶ - مبداء و معاد"
+    },
+    {
+      "id": "src-ganjoor-nezami-ks-s97",
+      "title": "Ganjoor: بخش ۹۷ - گذشتن از جهان",
+      "url": "https://ganjoor.net/nezami/5ganj/khosro-shirin/sh97",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۹۷ - گذشتن از جهان"
+    },
+    {
+      "id": "src-ganjoor-nezami-ks-s98",
+      "title": "Ganjoor: بخش ۹۸ - در بقای جان",
+      "url": "https://ganjoor.net/nezami/5ganj/khosro-shirin/sh98",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۹۸ - در بقای جان"
+    },
+    {
+      "id": "src-ganjoor-nezami-ks-s99",
+      "title": "Ganjoor: بخش ۹۹ - در چگونگی دیدار کالبد در خواب",
+      "url": "https://ganjoor.net/nezami/5ganj/khosro-shirin/sh99",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۹۹ - در چگونگی دیدار کالبد در خواب"
+    },
+    {
+      "id": "src-ganjoor-nezami-ks-s100",
+      "title": "Ganjoor: بخش ۱۰۰ - در یاد کردن دوره زندگی پس از مرگ",
+      "url": "https://ganjoor.net/nezami/5ganj/khosro-shirin/sh100",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۱۰۰ - در یاد کردن دوره زندگی پس از مرگ"
+    },
+    {
+      "id": "src-ganjoor-nezami-ks-s101",
+      "title": "Ganjoor: بخش ۱۰۱ - چگونگی زمین و هوا",
+      "url": "https://ganjoor.net/nezami/5ganj/khosro-shirin/sh101",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۱۰۱ - چگونگی زمین و هوا"
+    },
+    {
+      "id": "src-ganjoor-nezami-ks-s102",
+      "title": "Ganjoor: بخش ۱۰۲ - در پاس تندرستی از راه اعتدال",
+      "url": "https://ganjoor.net/nezami/5ganj/khosro-shirin/sh102",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۱۰۲ - در پاس تندرستی از راه اعتدال"
+    },
+    {
+      "id": "src-ganjoor-nezami-ks-s103",
+      "title": "Ganjoor: بخش ۱۰۳ - چگونگی رفتن جان از جسم",
+      "url": "https://ganjoor.net/nezami/5ganj/khosro-shirin/sh103",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۱۰۳ - چگونگی رفتن جان از جسم"
+    },
+    {
+      "id": "src-ganjoor-nezami-ks-s104",
+      "title": "Ganjoor: بخش ۱۰۴ - تمثیل موبد اول",
+      "url": "https://ganjoor.net/nezami/5ganj/khosro-shirin/sh104",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۱۰۴ - تمثیل موبد اول"
+    },
+    {
+      "id": "src-ganjoor-nezami-ks-s105",
+      "title": "Ganjoor: بخش ۱۰۵ - تمثیل موبد دوم",
+      "url": "https://ganjoor.net/nezami/5ganj/khosro-shirin/sh105",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۱۰۵ - تمثیل موبد دوم"
+    },
+    {
+      "id": "src-ganjoor-nezami-ks-s106",
+      "title": "Ganjoor: بخش ۱۰۶ - تمثیل موبد سوم",
+      "url": "https://ganjoor.net/nezami/5ganj/khosro-shirin/sh106",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۱۰۶ - تمثیل موبد سوم"
+    },
+    {
+      "id": "src-ganjoor-nezami-ks-s107",
+      "title": "Ganjoor: بخش ۱۰۷ - تمثیل موبد چهارم",
+      "url": "https://ganjoor.net/nezami/5ganj/khosro-shirin/sh107",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۱۰۷ - تمثیل موبد چهارم"
+    },
+    {
+      "id": "src-ganjoor-nezami-ks-s108",
+      "title": "Ganjoor: بخش ۱۰۸ - در نبوت پیغمبر اکرم",
+      "url": "https://ganjoor.net/nezami/5ganj/khosro-shirin/sh108",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۱۰۸ - در نبوت پیغمبر اکرم"
+    },
+    {
+      "id": "src-ganjoor-nezami-ks-s109",
+      "title": "Ganjoor: بخش ۱۰۹ - گفتن چهل قصه از کلیله و دمنه با چهل نکته",
+      "url": "https://ganjoor.net/nezami/5ganj/khosro-shirin/sh109",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۱۰۹ - گفتن چهل قصه از کلیله و دمنه با چهل نکته"
+    },
+    {
+      "id": "src-ganjoor-nezami-ks-s110",
+      "title": "Ganjoor: بخش ۱۱۰ - حکمت و اندرز سرایی حکیم نظامی",
+      "url": "https://ganjoor.net/nezami/5ganj/khosro-shirin/sh110",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۱۱۰ - حکمت و اندرز سرایی حکیم نظامی"
+    },
+    {
+      "id": "src-ganjoor-nezami-ks-s111",
+      "title": "Ganjoor: بخش ۱۱۱ - صفت شیرویه و انجام کار خسرو",
+      "url": "https://ganjoor.net/nezami/5ganj/khosro-shirin/sh111",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۱۱۱ - صفت شیرویه و انجام کار خسرو"
+    },
+    {
+      "id": "src-ganjoor-nezami-ks-s112",
+      "title": "Ganjoor: بخش ۱۱۲ - کشتن شیرویه خسرو را",
+      "url": "https://ganjoor.net/nezami/5ganj/khosro-shirin/sh112",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۱۱۲ - کشتن شیرویه خسرو را"
+    },
+    {
+      "id": "src-ganjoor-nezami-ks-s113",
+      "title": "Ganjoor: بخش ۱۱۳ - جان دادن شیرین در دخمه خسرو",
+      "url": "https://ganjoor.net/nezami/5ganj/khosro-shirin/sh113",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۱۱۳ - جان دادن شیرین در دخمه خسرو"
+    },
+    {
+      "id": "src-iranica-kamsa-of-nezami",
+      "title": "Ḵamsa of Neẓāmi – Encyclopaedia Iranica",
+      "url": "https://www.iranicaonline.org/articles/kamsa-of-nezami/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-iranica-kosrow-o-sirin",
+      "title": "Ḵosrow o Širin and its imitations – Encyclopaedia Iranica",
+      "url": "https://www.iranicaonline.org/articles/kosrow-o-sirin/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    }
+  ],
+  "entities": [
+    {
+      "id": "work-khosrow-o-shirin-of-nezami",
+      "type": "Work",
+      "kinds": [
+        "poem"
+      ],
+      "label": "Khosrow and Shirin",
+      "summary": "The epic romance of the Sasanian king Khosrow Parviz and the princess Shirin, the second poem of the Khamsa, in about 6,500 couplets; finished between 1176 and 1186, its epilogue added by 1191.",
+      "sourceIds": [
+        "src-ganjoor-nezami-ks-index",
+        "src-iranica-kamsa-of-nezami",
+        "src-iranica-kosrow-o-sirin"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "Khosrow o Shirin",
+          "language": "en",
+          "kind": "alternative"
+        }
+      ],
+      "facts": [
+        {
+          "fact": "creator",
+          "entityId": "person-nezami"
+        },
+        {
+          "fact": "partOf",
+          "entityId": "work-khamsa"
+        },
+        {
+          "fact": "created",
+          "time": {
+            "kind": "period",
+            "start": {
+              "state": "between",
+              "earliest": {
+                "frame": "calendar",
+                "era": "commonEra",
+                "year": 1175
+              },
+              "latest": {
+                "frame": "calendar",
+                "era": "commonEra",
+                "year": 1176
+              }
+            },
+            "end": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "commonEra",
+                "year": 1191
+              }
+            },
+            "continuity": "notAsserted"
+          }
+        }
+      ]
+    },
+    {
+      "id": "person-nezami",
+      "type": "Person",
+      "kinds": [
+        "poet"
+      ],
+      "label": "Nezami Ganjavi",
+      "summary": "The poet of Ganja, 1141 to 1209, acclaimed for the Khamsa, his quintet of narrative poems.",
+      "sourceIds": [
+        "src-iranica-kamsa-of-nezami"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1141
+            }
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1209
+            }
+          }
+        },
+        {
+          "fact": "knownFor",
+          "text": "The poet of the Khamsa."
+        }
+      ]
+    },
+    {
+      "id": "story-khosrow-shirin-of-nezami",
+      "type": "NarrativeArc",
+      "kinds": [
+        "loveStory"
+      ],
+      "label": "Khosrow and Shirin of Nezami",
+      "summary": "The love of the prince Khosrow and the princess Shirin of Armenia as Nezami tells it: kindled by the painter Shapur’s portraits, tried by flight, war and Khosrow’s marriages to Maryam of Rum and Shakar of Isfahan, rivalled by the stone-cutter Farhad, and fulfilled at last – until Khosrow’s son Shiruy kills him and Shirin dies beside him in his tomb.",
+      "sourceIds": [
+        "src-ganjoor-nezami-ks-index"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "partOf",
+          "entityId": "work-khosrow-o-shirin-of-nezami"
+        }
+      ]
+    },
+    {
+      "id": "character-khosrow-of-nezami",
+      "type": "Character",
+      "kinds": [
+        "king"
+      ],
+      "label": "Khosrow",
+      "summary": "The prince and then king of Iran of Nezami’s poem, who falls in love with Shirin through her portrait and wins her only after long trials.",
+      "sourceIds": [
+        "src-ganjoor-nezami-ks-s18"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Prince, then king of Iran"
+        }
+      ]
+    },
+    {
+      "id": "character-shirin-of-nezami",
+      "type": "Character",
+      "kinds": [
+        "royal"
+      ],
+      "label": "Shirin",
+      "summary": "The princess of Armenia of Nezami’s poem, niece of Mahin Banu and later queen in her place, chaste and steadfast in her love for Khosrow.",
+      "sourceIds": [
+        "src-ganjoor-nezami-ks-s18"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Princess, then queen of Armenia"
+        }
+      ]
+    },
+    {
+      "id": "character-shapur-of-nezami",
+      "type": "Character",
+      "kinds": [
+        "commoner"
+      ],
+      "label": "Shapur",
+      "summary": "Khosrow’s companion, a far-travelled painter, who tells him of Shirin and shows her his portrait three times.",
+      "sourceIds": [
+        "src-ganjoor-nezami-ks-s18"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Painter and companion of Khosrow"
+        }
+      ]
+    },
+    {
+      "id": "character-mahin-banu",
+      "type": "Character",
+      "kinds": [
+        "royal"
+      ],
+      "label": "Mahin Banu",
+      "summary": "The queen of Armenia, Shirin’s aunt, who counsels her and leaves her the throne.",
+      "sourceIds": [
+        "src-ganjoor-nezami-ks-s24"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Queen of Armenia, aunt of Shirin"
+        }
+      ]
+    },
+    {
+      "id": "character-shabdiz-of-nezami",
+      "type": "AnimalCharacter",
+      "kinds": [
+        "steed"
+      ],
+      "label": "Shabdiz",
+      "summary": "Shirin’s night-black horse, on which she rides away to Khosrow’s land.",
+      "sourceIds": [
+        "src-ganjoor-nezami-ks-s18"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Shirin’s horse"
+        }
+      ]
+    },
+    {
+      "id": "character-bahram-chubin-of-nezami",
+      "type": "Character",
+      "kinds": [
+        "rebel"
+      ],
+      "label": "Bahram Chubin",
+      "summary": "The army commander who rises against the young king and drives him from his throne.",
+      "sourceIds": [
+        "src-ganjoor-nezami-ks-s34"
+      ],
+      "spoilerLevel": 1,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Rebel commander"
+        }
+      ]
+    },
+    {
+      "id": "character-qeysar-of-nezami",
+      "type": "Character",
+      "kinds": [
+        "king"
+      ],
+      "label": "The Caesar",
+      "summary": "The emperor of Rum at Constantinople, who gives the fugitive Khosrow his help and his daughter Maryam.",
+      "sourceIds": [
+        "src-ganjoor-nezami-ks-s42"
+      ],
+      "spoilerLevel": 1,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Emperor of Rum"
+        }
+      ]
+    },
+    {
+      "id": "character-maryam-of-nezami",
+      "type": "Character",
+      "kinds": [
+        "royal"
+      ],
+      "label": "Maryam",
+      "summary": "The Caesar’s daughter and Khosrow’s wife, who keeps him from Shirin while she lives.",
+      "sourceIds": [
+        "src-ganjoor-nezami-ks-s42"
+      ],
+      "spoilerLevel": 1,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Wife of Khosrow, daughter of the Caesar"
+        }
+      ]
+    },
+    {
+      "id": "character-farhad",
+      "type": "Character",
+      "kinds": [
+        "commoner"
+      ],
+      "label": "Farhad",
+      "summary": "The master builder who loves Shirin, cuts the mountain for her and dies at a false word of her death.",
+      "sourceIds": [
+        "src-ganjoor-nezami-ks-s53"
+      ],
+      "spoilerLevel": 2,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Master builder, lover of Shirin"
+        }
+      ]
+    },
+    {
+      "id": "character-shakar-of-isfahan",
+      "type": "Character",
+      "kinds": [
+        "commoner"
+      ],
+      "label": "Shakar",
+      "summary": "A woman of Isfahan of whom Khosrow hears at his feast and whom he marries for a time.",
+      "sourceIds": [
+        "src-ganjoor-nezami-ks-s65"
+      ],
+      "spoilerLevel": 3,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Woman of Isfahan"
+        }
+      ]
+    },
+    {
+      "id": "character-shiruy-of-nezami",
+      "type": "Character",
+      "kinds": [
+        "royal"
+      ],
+      "label": "Shiruy",
+      "summary": "Khosrow’s son by Maryam, who kills his father and wants Shirin for himself.",
+      "sourceIds": [
+        "src-ganjoor-nezami-ks-s111"
+      ],
+      "spoilerLevel": 4,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Son of Khosrow and Maryam"
+        }
+      ]
+    },
+    {
+      "id": "place-armen-of-nezami",
+      "type": "NarrativePlace",
+      "kinds": [
+        "landscape"
+      ],
+      "label": "Armen",
+      "summary": "The land of Mahin Banu and Shirin in Nezami’s poem.",
+      "sourceIds": [
+        "src-ganjoor-nezami-ks-s19"
+      ],
+      "spoilerLevel": 0
+    },
+    {
+      "id": "place-madain-of-nezami",
+      "type": "NarrativePlace",
+      "kinds": [
+        "capital"
+      ],
+      "label": "Madain",
+      "summary": "Khosrow’s royal city in Nezami’s poem, where Shirin comes at last as his bride.",
+      "sourceIds": [
+        "src-ganjoor-nezami-ks-s32"
+      ],
+      "spoilerLevel": 1
+    },
+    {
+      "id": "place-bisotun-of-nezami",
+      "type": "NarrativePlace",
+      "kinds": [
+        "mountain"
+      ],
+      "label": "The mountain of Bisotun",
+      "summary": "The mountain Farhad cuts for Shirin in Nezami’s poem.",
+      "sourceIds": [
+        "src-ganjoor-nezami-ks-s58"
+      ],
+      "spoilerLevel": 2
+    },
+    {
+      "id": "work-khamsa",
+      "type": "Work",
+      "kinds": [
+        "poem"
+      ],
+      "label": "The Khamsa",
+      "summary": "Nezami’s quintet of narrative poems – one didactic poem, three epic romances and the Eskandar-nama –, gathered after his death in codices called the Khamsa or the Five Treasures.",
+      "sourceIds": [
+        "src-iranica-kamsa-of-nezami"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "Panj Ganj",
+          "language": "en",
+          "kind": "alternative"
+        },
+        {
+          "name": "The Five Treasures",
+          "language": "en",
+          "kind": "alternative"
+        }
+      ],
+      "facts": [
+        {
+          "fact": "creator",
+          "entityId": "person-nezami"
+        }
+      ]
+    },
+    {
+      "id": "person-khusrau-ii",
+      "type": "Person",
+      "kinds": [
+        "ruler"
+      ],
+      "label": "Khusrau II",
+      "summary": "Son of Hormizd IV, king from 590 to 628, called \"the victorious\". Restored by a Byzantine army in 591, he later attacked the Byzantines, took Jerusalem in 614 and Alexandria in 619; after Heraclius defeated him he was deposed by his son and died in 628.",
+      "sourceIds": [
+        "src-iranica-kosrow-o-sirin"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "Khosrow II Parviz",
+          "language": "en",
+          "kind": "alternative"
+        }
+      ],
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 628
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "id": "relation-01",
+      "from": "character-shirin-of-nezami",
+      "to": "place-armen-of-nezami",
+      "type": "nativeOf",
+      "label": "Of",
+      "sourceIds": [
+        "src-ganjoor-nezami-ks-s24"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-khosrow-shirin-of-nezami",
+        "eventIds": [
+          "event-03"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "directed"
+    },
+    {
+      "id": "relation-02",
+      "from": "character-shirin-of-nezami",
+      "to": "character-shabdiz-of-nezami",
+      "type": "rides",
+      "label": "Rides",
+      "sourceIds": [
+        "src-ganjoor-nezami-ks-s24"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-khosrow-shirin-of-nezami",
+        "eventIds": [
+          "event-03"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "directed"
+    },
+    {
+      "id": "relation-03",
+      "from": "character-bahram-chubin-of-nezami",
+      "to": "character-khosrow-of-nezami",
+      "type": "opponentOf",
+      "label": "Rises against",
+      "sourceIds": [
+        "src-ganjoor-nezami-ks-s34"
+      ],
+      "spoilerLevel": 1,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-khosrow-shirin-of-nezami",
+        "eventIds": [
+          "event-06"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "symmetric"
+    },
+    {
+      "id": "relation-04",
+      "from": "character-qeysar-of-nezami",
+      "to": "character-maryam-of-nezami",
+      "type": "parentOf",
+      "label": "Father of",
+      "sourceIds": [
+        "src-ganjoor-nezami-ks-s42"
+      ],
+      "spoilerLevel": 1,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-khosrow-shirin-of-nezami",
+        "eventIds": [
+          "event-09"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "directed"
+    },
+    {
+      "id": "relation-05",
+      "from": "character-khosrow-of-nezami",
+      "to": "character-maryam-of-nezami",
+      "type": "spouseOf",
+      "label": "Husband and wife",
+      "sourceIds": [
+        "src-ganjoor-nezami-ks-s42"
+      ],
+      "spoilerLevel": 1,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-khosrow-shirin-of-nezami",
+        "eventIds": [
+          "event-09"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "symmetric"
+    },
+    {
+      "id": "relation-06",
+      "from": "character-farhad",
+      "to": "character-khosrow-of-nezami",
+      "type": "opponentOf",
+      "label": "Rival in love",
+      "sourceIds": [
+        "src-ganjoor-nezami-ks-s57"
+      ],
+      "spoilerLevel": 2,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-khosrow-shirin-of-nezami",
+        "eventIds": [
+          "event-12"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "symmetric"
+    },
+    {
+      "id": "relation-07",
+      "from": "character-khosrow-of-nezami",
+      "to": "character-shakar-of-isfahan",
+      "type": "spouseOf",
+      "label": "Husband and wife",
+      "sourceIds": [
+        "src-ganjoor-nezami-ks-s65"
+      ],
+      "spoilerLevel": 3,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-khosrow-shirin-of-nezami",
+        "eventIds": [
+          "event-16"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "symmetric"
+    },
+    {
+      "id": "relation-08",
+      "from": "character-khosrow-of-nezami",
+      "to": "character-shirin-of-nezami",
+      "type": "spouseOf",
+      "label": "Husband and wife",
+      "sourceIds": [
+        "src-ganjoor-nezami-ks-s89"
+      ],
+      "spoilerLevel": 3,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-khosrow-shirin-of-nezami",
+        "eventIds": [
+          "event-18"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "symmetric"
+    },
+    {
+      "id": "relation-09",
+      "from": "character-khosrow-of-nezami",
+      "to": "character-shiruy-of-nezami",
+      "type": "parentOf",
+      "label": "Father of",
+      "sourceIds": [
+        "src-ganjoor-nezami-ks-s111"
+      ],
+      "spoilerLevel": 4,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-khosrow-shirin-of-nezami",
+        "eventIds": [
+          "event-19"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "directed"
+    },
+    {
+      "id": "relation-10",
+      "from": "character-maryam-of-nezami",
+      "to": "character-shiruy-of-nezami",
+      "type": "parentOf",
+      "label": "Mother of",
+      "sourceIds": [
+        "src-ganjoor-nezami-ks-s111"
+      ],
+      "spoilerLevel": 4,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-khosrow-shirin-of-nezami",
+        "eventIds": [
+          "event-19"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "directed"
+    },
+    {
+      "id": "relation-character-khosrow-of-nezami-portrayal-of-khusrau-ii",
+      "from": "character-khosrow-of-nezami",
+      "to": "person-khusrau-ii",
+      "type": "portrayalOf",
+      "directionality": "directed",
+      "label": "Portrays the king of history",
+      "sourceIds": [
+        "src-iranica-kosrow-o-sirin"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    }
+  ],
+  "events": [
+    {
+      "id": "event-01",
+      "label": "Shapur tells of Shirin",
+      "summary": "Khosrow’s companion Shapur, a painter who has travelled the world, tells the prince of the princess of Armenia: sweet are her lips and sweet her name, Shirin, and there is no horse like her black Shabdiz.",
+      "order": 1,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-nezami-ks-s18"
+      ],
+      "spoilerLevel": 0,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-shapur-of-nezami",
+          "role": "storyteller",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-khosrow-of-nezami",
+          "role": "listener",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-shirin-of-nezami",
+          "role": "spoken of",
+          "presence": "mentioned_only"
+        },
+        {
+          "entityId": "character-shabdiz-of-nezami",
+          "role": "spoken of",
+          "presence": "mentioned_only"
+        }
+      ]
+    },
+    {
+      "id": "event-02",
+      "label": "The portrait shown three times",
+      "summary": "Shapur goes to Armen in search of Shirin and three times hangs a portrait of Khosrow where she and her companions rest; the third time her loving eye finds again the picture that is the peace of her soul.",
+      "order": 2,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-nezami-ks-s19",
+        "src-ganjoor-nezami-ks-s22"
+      ],
+      "spoilerLevel": 0,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-shapur-of-nezami",
+          "role": "painter",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-shirin-of-nezami",
+          "role": "woman who sees",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "place-armen-of-nezami",
+          "role": "setting",
+          "presence": "setting"
+        }
+      ]
+    },
+    {
+      "id": "event-03",
+      "label": "Shirin rides away on Shabdiz",
+      "summary": "Shirin escapes from Mahin Banu’s court and rides off on Shabdiz towards Khosrow’s land; her companions search the plains in vain for a trace of the horse.",
+      "order": 3,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-nezami-ks-s24"
+      ],
+      "spoilerLevel": 0,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-shirin-of-nezami",
+          "role": "rider",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-shabdiz-of-nezami",
+          "role": "steed",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-mahin-banu",
+          "role": "aunt she leaves",
+          "presence": "mentioned_only"
+        }
+      ]
+    },
+    {
+      "id": "event-04",
+      "label": "Khosrow sees Shirin at the spring",
+      "summary": "On his own way to Armen, Khosrow comes upon a woman bathing in a spring and does not know her; she trembles for shame like the moon in the water. They pass each other without a word.",
+      "order": 4,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-nezami-ks-s25"
+      ],
+      "spoilerLevel": 0,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-khosrow-of-nezami",
+          "role": "prince who sees",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-shirin-of-nezami",
+          "role": "woman in the spring",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-05",
+      "label": "Khosrow takes his father’s throne",
+      "summary": "When God’s decree has brought Hormoz’s kingship to ruin, the young prince goes back to his royal city and takes the throne; though his heart is with Shirin, to abandon the kingdom would be a fault.",
+      "order": 5,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-nezami-ks-s32"
+      ],
+      "spoilerLevel": 1,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-khosrow-of-nezami",
+          "role": "new king",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "place-madain-of-nezami",
+          "role": "royal city",
+          "presence": "setting"
+        }
+      ]
+    },
+    {
+      "id": "event-06",
+      "label": "Flight from Bahram Chubin",
+      "summary": "Bahram, strong in counsel, learns that Khosrow has become ruler of the world and rises against him; the young king has to flee.",
+      "order": 6,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-nezami-ks-s34"
+      ],
+      "spoilerLevel": 1,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-bahram-chubin-of-nezami",
+          "role": "rebel",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-khosrow-of-nezami",
+          "role": "fugitive king",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-07",
+      "label": "The meeting at the hunt",
+      "summary": "Hunting in the plain, Khosrow sees a cloud of dust rise from the other side: Shirin has come out to hunt with her companions, and the two meet at last.",
+      "order": 7,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-nezami-ks-s35"
+      ],
+      "spoilerLevel": 1,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-khosrow-of-nezami",
+          "role": "king at the hunt",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-shirin-of-nezami",
+          "role": "princess at the hunt",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-08",
+      "label": "Shirin sets her condition",
+      "summary": "On a moonlit spring night Khosrow asks for Shirin’s love; she refuses him until he has won back his kingdom: take the realm into your hands, she says, and I shall be yours if fortune is with us.",
+      "order": 8,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-nezami-ks-s41"
+      ],
+      "spoilerLevel": 1,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-shirin-of-nezami",
+          "role": "woman who refuses",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-khosrow-of-nezami",
+          "role": "king who asks",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-09",
+      "label": "Maryam, the Caesar’s daughter",
+      "summary": "Angry, Khosrow rides to Constantinople; the Caesar, glad of him in the faith of Jesus, gives him his throne’s help and his daughter Maryam.",
+      "order": 9,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-nezami-ks-s42"
+      ],
+      "spoilerLevel": 1,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-khosrow-of-nezami",
+          "role": "bridegroom",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-qeysar-of-nezami",
+          "role": "emperor",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-maryam-of-nezami",
+          "role": "bride",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-10",
+      "label": "Shirin, queen of Armen",
+      "summary": "After Mahin Banu’s death Shirin takes the throne of Armen; her subjects rejoice in her justice and all prisoners are set free.",
+      "order": 10,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-nezami-ks-s47"
+      ],
+      "spoilerLevel": 1,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-shirin-of-nezami",
+          "role": "queen",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-mahin-banu",
+          "role": "queen before her",
+          "presence": "mentioned_only"
+        },
+        {
+          "entityId": "place-armen-of-nezami",
+          "role": "realm",
+          "presence": "setting"
+        }
+      ]
+    },
+    {
+      "id": "event-11",
+      "label": "Farhad the master builder",
+      "summary": "To bring milk to Shirin’s palace a channel must be cut through the rock; Shapur finds the young master builder Farhad, and Farhad falls in love with Shirin.",
+      "order": 11,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-nezami-ks-s53"
+      ],
+      "spoilerLevel": 2,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-farhad",
+          "role": "builder and lover",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-shapur-of-nezami",
+          "role": "finder",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-shirin-of-nezami",
+          "role": "beloved",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-12",
+      "label": "Khosrow and Farhad dispute",
+      "summary": "Khosrow summons his rival and questions him; to every question Farhad answers from love: where he comes from, the land of friendship, where men buy sorrow and sell their souls.",
+      "order": 12,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-nezami-ks-s57"
+      ],
+      "spoilerLevel": 2,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-khosrow-of-nezami",
+          "role": "questioner",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-farhad",
+          "role": "lover who answers",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-13",
+      "label": "Farhad cuts the mountain",
+      "summary": "Set the task of cutting a road through the mountain of Bisotun, Farhad works from morning to night without rest, cutting the rock in memory of his beloved.",
+      "order": 13,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-nezami-ks-s58"
+      ],
+      "spoilerLevel": 2,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-farhad",
+          "role": "stone-cutter",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "place-bisotun-of-nezami",
+          "role": "mountain",
+          "presence": "setting"
+        }
+      ]
+    },
+    {
+      "id": "event-14",
+      "label": "Farhad dies at a false word",
+      "summary": "Khosrow sends a messenger to tell Farhad on the mountain that Shirin has suddenly died; Farhad falls from the mountain like a mountain and gives up his life.",
+      "order": 14,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-nezami-ks-s60"
+      ],
+      "spoilerLevel": 2,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-farhad",
+          "role": "lover who dies",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-khosrow-of-nezami",
+          "role": "king who deceives",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "place-bisotun-of-nezami",
+          "role": "mountain",
+          "presence": "setting"
+        }
+      ]
+    },
+    {
+      "id": "event-15",
+      "label": "Maryam dies",
+      "summary": "By God’s decree Maryam’s reign comes to its end; Shirin answers Khosrow’s mocking condolence on Farhad with a condolence of her own.",
+      "order": 15,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-nezami-ks-s62"
+      ],
+      "spoilerLevel": 3,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-maryam-of-nezami",
+          "role": "queen who dies",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-shirin-of-nezami",
+          "role": "writer of condolence",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-khosrow-of-nezami",
+          "role": "widower",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-16",
+      "label": "Shakar of Isfahan",
+      "summary": "At his feast Khosrow hears that a woman named Shakar in Isfahan is fit for the banquets of kings; he goes to her and marries her.",
+      "order": 16,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-nezami-ks-s65"
+      ],
+      "spoilerLevel": 3,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-khosrow-of-nezami",
+          "role": "king",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-shakar-of-isfahan",
+          "role": "woman of Isfahan",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-17",
+      "label": "At Shirin’s castle",
+      "summary": "On the pretext of a hunt Khosrow rides to Shirin’s castle and pleads with her from below; in long exchanges she rejects him, and he rides away with only Shapur beside him.",
+      "order": 17,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-nezami-ks-s67",
+        "src-ganjoor-nezami-ks-s78"
+      ],
+      "spoilerLevel": 3,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-khosrow-of-nezami",
+          "role": "king who pleads",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-shirin-of-nezami",
+          "role": "queen who refuses",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-shapur-of-nezami",
+          "role": "companion",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-18",
+      "label": "The wedding in Madain",
+      "summary": "Reconciled at last, Khosrow brings Shirin from her castle to Madain in a royal litter, and the earth there grows rich with treasure; the two are wed.",
+      "order": 18,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-nezami-ks-s89",
+        "src-ganjoor-nezami-ks-s90"
+      ],
+      "spoilerLevel": 3,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-khosrow-of-nezami",
+          "role": "bridegroom",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-shirin-of-nezami",
+          "role": "bride",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "place-madain-of-nezami",
+          "role": "royal city",
+          "presence": "setting"
+        }
+      ]
+    },
+    {
+      "id": "event-19",
+      "label": "Shiruy, the son of Maryam",
+      "summary": "Khosrow has one son by Maryam, Shiruy, of whom the poet has heard that even as a child of nine he was a killer at heart.",
+      "order": 19,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-nezami-ks-s111"
+      ],
+      "spoilerLevel": 4,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-shiruy-of-nezami",
+          "role": "son",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-khosrow-of-nezami",
+          "role": "father",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-maryam-of-nezami",
+          "role": "mother",
+          "presence": "mentioned_only"
+        }
+      ]
+    },
+    {
+      "id": "event-20",
+      "label": "Shiruy kills Khosrow",
+      "summary": "On a dark night, while the king sleeps with Shirin at his side, Shiruy comes to his bed sword in hand, tears open his side and puts out the candle; Shiruy wants Shirin for himself.",
+      "order": 20,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-nezami-ks-s112"
+      ],
+      "spoilerLevel": 4,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-shiruy-of-nezami",
+          "role": "killer",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-khosrow-of-nezami",
+          "role": "king killed",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-shirin-of-nezami",
+          "role": "wife at his side",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-21",
+      "label": "Shirin dies in the tomb",
+      "summary": "Shirin follows Khosrow’s litter to the domed tomb as if untroubled; there she shuts the door on the people, goes to the king’s body with a dagger and strikes herself where his wound was.",
+      "order": 21,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-nezami-ks-s113"
+      ],
+      "spoilerLevel": 4,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-shirin-of-nezami",
+          "role": "woman who dies",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-khosrow-of-nezami",
+          "role": "king mourned",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    }
+  ],
+  "media": []
+}
