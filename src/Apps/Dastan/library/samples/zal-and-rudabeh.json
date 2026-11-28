@@ -2920,6 +2920,72 @@
         "allowed": false,
         "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
       }
+    },
+    {
+      "id": "media-dastan-family-sam-to-rostam",
+      "type": "image",
+      "label": "The house of Sam to Rostam",
+      "url": "../media/dastan-family-sam-to-rostam.svg",
+      "sourceUrl": null,
+      "creator": "Original Dastan project diagram using geometric shapes and text",
+      "rights": {
+        "status": "original_project_content",
+        "license": null,
+        "statement": "Original explanatory family diagram prepared for this project from the relations of the collection. No third-party artwork or photographic image is included; cited source publications retain their own terms.",
+        "checkedAt": "2026-11-28"
+      },
+      "depictedEntityIds": [
+        "character-sam",
+        "character-zal",
+        "character-zal-mother",
+        "character-mehrab",
+        "character-rudabeh",
+        "character-sindokht",
+        "character-rostam"
+      ],
+      "depictedEventIds": [],
+      "depictedContext": {
+        "kind": "present_day_explanatory_diagram",
+        "worldId": "world-shahnameh",
+        "scope": "Parentage in the story of Zal and Rudabeh; no historical dates.",
+        "calendarDate": null
+      },
+      "creationDate": {
+        "label": "2026-11-28",
+        "date": "2026-11-28",
+        "calendar": "Gregorian",
+        "precision": "day",
+        "approximate": false,
+        "refersTo": "diagram_creation",
+        "era": "CE"
+      },
+      "spoilerLevel": 5,
+      "status": "local_content_sample_created",
+      "sourceIds": [
+        "src-ganjoor-manoochehr-s02",
+        "src-ganjoor-manoochehr-s05",
+        "src-ganjoor-manoochehr-s26"
+      ],
+      "relatedRelationIds": [
+        "relation-03",
+        "relation-04",
+        "relation-09",
+        "relation-10",
+        "relation-16",
+        "relation-17"
+      ],
+      "caption": "A present-day diagram of the house of Sam to Rostam, drawn from the parentage relations of the collection.",
+      "altText": "Family diagram: Sam – father of – Zal; The mother of Zal – mother of – Zal; Mehrab – father of – Rudabeh; Sindokht – mother of – Rudabeh; Zal – father of – Rostam; Rudabeh – mother of – Rostam.",
+      "altTextStatus": "project_authored_for_exact_diagram",
+      "deliveryStatus": "bundled_local_image_not_product_delivery_or_access_control",
+      "digitalCaptureDate": null,
+      "uploadDate": null,
+      "publicationDate": null,
+      "sharedAt": null,
+      "demoRenderEligibility": {
+        "allowed": true,
+        "reason": "Original local explanatory diagram; still requires the reader boundary."
+      }
     }
   ]
 }

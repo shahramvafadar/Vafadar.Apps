@@ -52,6 +52,12 @@ public sealed class KindsSite : DemoSite
             File.Copy(Path.Combine(library, file), Path.Combine(_content, file));
         }
 
+        // The pictures of the library go with it: a collection names the files its media show.
+        foreach (var file in Directory.EnumerateFiles(Path.Combine(library, "media")))
+        {
+            File.Copy(file, Path.Combine(_content, "media", Path.GetFileName(file)));
+        }
+
         // The records given a kind are found in what the pages show: events of the chart and a person of the list.
         var original = PilotSample.Load(Path.Combine(library, "samples", "ancient-iran.json"));
         var projection = Projection.Of(original, ReadingLevel.Opening, Audience.LocalDemonstration)!;

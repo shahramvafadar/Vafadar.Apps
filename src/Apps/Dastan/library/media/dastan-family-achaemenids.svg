@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="470" height="1028" viewBox="0 0 470 1028" role="img" aria-label="Fathers and sons of the Achaemenid kings">
+<rect width="470" height="1028" fill="#ffffff"/>
+<text x="235" y="34" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="20" fill="#173344">Fathers and sons of the Achaemenid kings</text>
+<text x="235" y="58" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#5A6870">Original explanatory diagram · Each line is a parentage stated in the collection</text>
+<path d="M125,144 C125,179 125,179 125,214" fill="none" stroke="#53736D" stroke-width="2"/>
+<path d="M345,144 C345,179 345,179 345,214" fill="none" stroke="#53736D" stroke-width="2"/>
+<path d="M345,278 C345,313 345,313 345,348" fill="none" stroke="#53736D" stroke-width="2"/>
+<path d="M345,412 C345,447 345,447 345,482" fill="none" stroke="#53736D" stroke-width="2"/>
+<path d="M345,546 C345,581 345,581 345,616" fill="none" stroke="#53736D" stroke-width="2"/>
+<path d="M345,680 C345,715 345,715 345,750" fill="none" stroke="#53736D" stroke-width="2"/>
+<path d="M345,814 C345,849 345,849 345,884" fill="none" stroke="#53736D" stroke-width="2"/>
+<rect x="30" y="80" width="190" height="64" rx="8" fill="#F0F6F5" stroke="#37756B" stroke-width="1.5"/>
+<text x="125" y="118" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#173344">Cyrus II the Great</text>
+<rect x="30" y="214" width="190" height="64" rx="8" fill="#F0F6F5" stroke="#37756B" stroke-width="1.5"/>
+<text x="125" y="252" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#173344">Cambyses II</text>
+<rect x="250" y="80" width="190" height="64" rx="8" fill="#F0F6F5" stroke="#37756B" stroke-width="1.5"/>
+<text x="345" y="118" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#173344">Darius I the Great</text>
+<rect x="250" y="214" width="190" height="64" rx="8" fill="#F0F6F5" stroke="#37756B" stroke-width="1.5"/>
+<text x="345" y="252" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#173344">Xerxes I</text>
+<rect x="250" y="348" width="190" height="64" rx="8" fill="#F0F6F5" stroke="#37756B" stroke-width="1.5"/>
+<text x="345" y="386" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#173344">Artaxerxes I</text>
+<rect x="250" y="482" width="190" height="64" rx="8" fill="#F0F6F5" stroke="#37756B" stroke-width="1.5"/>
+<text x="345" y="520" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#173344">Darius II</text>
+<rect x="250" y="616" width="190" height="64" rx="8" fill="#F0F6F5" stroke="#37756B" stroke-width="1.5"/>
+<text x="345" y="654" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#173344">Artaxerxes II</text>
+<rect x="250" y="750" width="190" height="64" rx="8" fill="#F0F6F5" stroke="#37756B" stroke-width="1.5"/>
+<text x="345" y="788" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#173344">Artaxerxes III</text>
+<rect x="250" y="884" width="190" height="64" rx="8" fill="#F0F6F5" stroke="#37756B" stroke-width="1.5"/>
+<text x="345" y="922" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#173344">Artaxerxes IV</text>
+</svg>
