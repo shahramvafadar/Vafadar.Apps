@@ -144,7 +144,8 @@
       "label": "Maracanda",
       "summary": "The chief city of Sogdia, modern Samarkand, perhaps the capital of the satrapy under Darius; one of the most important stations of the Silk Road under the Tang.",
       "sourceIds": [
-        "src-livius-place-maracanda"
+        "src-livius-place-maracanda",
+        "src-pleiades-59915"
       ],
       "spoilerLevel": 0,
       "facts": [
@@ -152,7 +153,12 @@
           "fact": "partOf",
           "entityId": "subject-central-asia"
         }
-      ]
+      ],
+      "position": {
+        "latitude": 39.6565,
+        "longitude": 66.9472,
+        "precision": "approximate"
+      }
     },
     {
       "id": "place-ai-khanum",
@@ -163,7 +169,8 @@
       "label": "Ai Khanum",
       "summary": "A Greek city at the confluence of the Oxus and the Kokcha, probably Alexandria on the Oxus, renamed Eucratidia by Eucratides I and sacked by nomads about 135 BCE.",
       "sourceIds": [
-        "src-livius-place-ai-khanum"
+        "src-livius-place-ai-khanum",
+        "src-pleiades-971693"
       ],
       "spoilerLevel": 0,
       "facts": [
@@ -171,7 +178,12 @@
           "fact": "partOf",
           "entityId": "subject-central-asia"
         }
-      ]
+      ],
+      "position": {
+        "latitude": 37.1659,
+        "longitude": 69.4121,
+        "precision": "approximate"
+      }
     },
     {
       "id": "route-silk-road",
@@ -1197,8 +1209,77 @@
       "kind": "scholarly_reference",
       "accessedAt": "2026-11-28",
       "spoilerLevel": 0
+    },
+    {
+      "id": "src-pleiades-59915",
+      "title": "Pleiades: Marakanda",
+      "url": "https://pleiades.stoa.org/places/59915",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-pleiades-971693",
+      "title": "Pleiades: Ai Khanoum (Alexandria Oxiana?)",
+      "url": "https://pleiades.stoa.org/places/971693",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
     }
   ],
   "events": [],
-  "media": []
+  "media": [
+    {
+      "id": "media-dastan-map-central-asia",
+      "type": "image",
+      "label": "The places of the history of Central Asia",
+      "url": "../media/dastan-map-central-asia.svg",
+      "sourceUrl": null,
+      "creator": "Original Dastan project diagram using geometric shapes and text",
+      "rights": {
+        "status": "original_project_content",
+        "license": null,
+        "statement": "Original explanatory map prepared for this project from the positions of the collection. No third-party map, artwork or photograph is included; cited source publications retain their own terms.",
+        "checkedAt": "2026-11-28"
+      },
+      "depictedEntityIds": [
+        "place-maracanda",
+        "place-ai-khanum"
+      ],
+      "depictedEventIds": [],
+      "depictedContext": {
+        "kind": "present_day_explanatory_diagram",
+        "worldId": "world-central-asia",
+        "scope": "Where the places of the collection lie, by their positions; no borders, coastlines or dates.",
+        "calendarDate": null
+      },
+      "creationDate": {
+        "label": "2026-11-28",
+        "date": "2026-11-28",
+        "calendar": "Gregorian",
+        "precision": "day",
+        "approximate": false,
+        "refersTo": "diagram_creation",
+        "era": "CE"
+      },
+      "spoilerLevel": 0,
+      "status": "local_content_sample_created",
+      "sourceIds": [
+        "src-pleiades-59915",
+        "src-pleiades-971693"
+      ],
+      "caption": "A present-day map of the places of the history of Central Asia, drawn from the positions of the collection.",
+      "altText": "Map of points: Maracanda (39.7° N, 66.9° E); Ai Khanum (37.2° N, 69.4° E).",
+      "altTextStatus": "project_authored_for_exact_diagram",
+      "deliveryStatus": "bundled_local_image_not_product_delivery_or_access_control",
+      "digitalCaptureDate": null,
+      "uploadDate": null,
+      "publicationDate": null,
+      "sharedAt": null,
+      "demoRenderEligibility": {
+        "allowed": true,
+        "reason": "Original local explanatory diagram; still requires the reader boundary."
+      }
+    }
+  ]
 }

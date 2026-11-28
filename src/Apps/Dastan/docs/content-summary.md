@@ -23,8 +23,8 @@ a draft too.
 | Statements about a record with a time or a quantity (facts and dated statements) | 4,275 |
 | Steps of the stories | 617 |
 | Sources named | 2,057 |
-| Quotes compared with their sources by the content tool | 3,707 – kept by the writer outside the repository (`.local/`), all standing |
-| Pictures | 137 media items: 121 references to paintings of Shahnameh manuscripts at the Metropolitan Museum, 7 folios at the Aga Khan Museum (rights not established), 5 family diagrams and a map of the places of Iran drawn by the project, and the pilot's own 3 |
+| Quotes compared with their sources by the content tool | 3,727 – kept by the writer outside the repository (`.local/`), all standing |
+| Pictures | 148 media items: 121 references to paintings of Shahnameh manuscripts at the Metropolitan Museum, 7 folios at the Aga Khan Museum (rights not established), drawn by the project 5 family diagrams, a map of the places of each of the 11 histories and a diagram of the 50 reigns of the Shahnameh, and the pilot's own 3 |
 | Languages | English and Persian for every record, relation, step, picture and comparison item |
 | Kinds | every record names its kinds (ADR 0029) |
 
@@ -36,21 +36,22 @@ Every dated statement rests on a quoted sentence of a page that gives the year.
 
 | Collection | Reaches | Records | Relations | Relations with a quote |
 |---|---|---|---|---|
-| Iran (`ancient-iran`) | the first settlement at Susa, about 5000 BCE – the Ghaznavids, 1030 CE | 359 | 728 | 497 |
-| Rome (`ancient-rome`) | the Villanovan culture – the death of Basil II, 1025 CE | 349 | 643 | 468 |
-| China (`ancient-china`) | the first pottery – the Northern Song to 1025 CE | 259 | 372 | 205 |
+| Iran (`ancient-iran`) | the first settlement at Susa, about 5000 BCE – the Ghaznavids, 1030 CE | 359 | 728 | 501 |
+| Rome (`ancient-rome`) | the Villanovan culture – the death of Basil II, 1025 CE | 349 | 643 | 471 |
+| China (`ancient-china`) | the first pottery – the Northern Song to 1025 CE | 259 | 372 | 210 |
 | Egypt (`ancient-egypt`) | the first dynasty, about 2900 BCE – the Arab conquest, 641 CE | 261 | 415 | 217 |
 | Mesopotamia (`ancient-mesopotamia`) | about 2200 BCE – the Seleucid epilogue | 69 | 96 | 64 |
 | Anatolia (`ancient-anatolia`) | the Hittite Old Kingdom – the fall of Sardis | 42 | 60 | 51 |
 | Greece (`ancient-greece`) | the Archaic poleis – the Roman conquest, 146 BCE; Pythagoras and Xenophon added | 62 | 70 | 42 |
-| India (`ancient-india`) | the Indus civilization – Harsha | 32 | 38 | 27 |
+| India (`ancient-india`) | the Indus civilization – Harsha | 32 | 38 | 29 |
 | Central Asia (`central-asia`) | Bactria and Sogdia to the Silk Road and the Samanids | 33 | 11 | 7 |
 | Armenia (`armenia`) | the Orontids and Artaxiads between Rome and Persia | 34 | 41 | 35 |
 | The Levant (`levant`) | the Phoenician cities, Damascus and Jerusalem to Rome | 31 | 10 | 9 |
 
 The objects of the histories now stand as things with their holders: the Behistun relief on its rock, the Cyrus
 Cylinder at the British Museum, the terracotta army at the tomb of the first Qin emperor. The family diagrams of the
-Achaemenid and Sasanian kings are drawn from the collection's own parent relations.
+Achaemenid and Sasanian kings are drawn from the collection's own parent relations, and every history has a map of
+its places drawn from their positions – points and names only, without coastlines or borders.
 
 Myth and history are kept apart in time ([the chronology guidelines](content-chronology-guidelines.md)): a character
 of a story has no year; a placement in time is a placement statement (ADR 0028) and, in a comparison, stands in a
@@ -76,7 +77,8 @@ content tool:
 The poem's own records keep identifiers of their own (the Sasanians of the poem, its Baghdad and Babylon); a test
 refuses one identifier used for two things. 121 paintings of manuscripts at the Metropolitan Museum and 7 folios of
 the Shahnameh of Shah Tahmasp at the Aga Khan Museum stand on the stages of 22 stories as references, and three
-family diagrams of the poem's houses are drawn by the project.
+family diagrams of the poem's houses and a diagram of its 50 reigns in order, by house and with the lengths the poem
+gives, are drawn by the project.
 
 ## Other works and myths
 
@@ -105,15 +107,17 @@ family diagrams of the poem's houses are drawn by the project.
 ## What was checked
 
 The content tool's `check` reads every file as the site does (57 files, all in order); `quotes` finds every stored
-quote in its source (3,707); a script compares every Persian label and summary with the English, and five short
+quote in its source (3,727); a script compares every Persian label and summary with the English, and five short
 names of a story keep following their English; the Data and Web tests pass. The goal's review is
 [the goal review](reviews/2026-11-28-goal-review.md).
 
 ## What is not there
 
-* **862 relations of the histories without a quote**: their sources give them only as a list, a table or a heading,
-  or in two sentences – most memberOf, successorOf and during relations – and some cite pages that refuse a plain
-  reading (Britannica, Iranica, Taylor & Francis).
+* **848 relations of the histories without a quote**: their sources give them only as a list, a table or a heading,
+  or in two sentences – most memberOf, successorOf and during relations. The Britannica and Iranica pages they cite
+  were read in a browser on 2026-11-28 and gave 20 more quotes (with the Shahnameh); the rest of those pages state
+  the relations only across sentences or not at all. The three open chapters at Taylor & Francis could not be
+  fetched here.
 * **The Cambridge Shahnama Project**: its site no longer exists, so its pages cannot be referenced.
 * **Gaps no free source read closes**: listed in the progress table of [the plan of the next goal](plan-next-goal.md).
 * **The owner's**: the review and release of every collection (D1), the rights of pictures (D2), the Persian read by

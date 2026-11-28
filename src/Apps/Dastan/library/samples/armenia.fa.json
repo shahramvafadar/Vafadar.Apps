@@ -268,5 +268,12 @@
     "relation-tiridates-iii-of-armenia-participant-in-conversion-of-armenia": {
       "label": "شرکت در"
     }
+  },
+  "media": {
+    "media-dastan-map-armenia": {
+      "label": "جای‌های تاریخ ارمنستان",
+      "caption": "نقشه‌ای امروزی از جای‌های تاریخ ارمنستان که از مختصات مجموعه کشیده شده است.",
+      "altText": "نقشهٔ نقطه‌ها: آرتاشات (39.9° شمالی، 44.6° خاوری)؛ تیگرانوکرت (38.0° شمالی، 41.4° خاوری)."
+    }
   }
 }

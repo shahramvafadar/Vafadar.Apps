@@ -18682,5 +18682,69 @@
     }
   ],
   "events": [],
-  "media": []
+  "media": [
+    {
+      "id": "media-dastan-map-ancient-egypt",
+      "type": "image",
+      "label": "The places of the history of Egypt",
+      "url": "../media/dastan-map-ancient-egypt.svg",
+      "sourceUrl": null,
+      "creator": "Original Dastan project diagram using geometric shapes and text",
+      "rights": {
+        "status": "original_project_content",
+        "license": null,
+        "statement": "Original explanatory map prepared for this project from the positions of the collection. No third-party map, artwork or photograph is included; cited source publications retain their own terms.",
+        "checkedAt": "2026-11-28"
+      },
+      "depictedEntityIds": [
+        "place-alexandria",
+        "place-memphis",
+        "place-thebes-egypt",
+        "place-tanis",
+        "place-sais",
+        "place-heracleopolis",
+        "place-giza",
+        "place-karnak"
+      ],
+      "depictedEventIds": [],
+      "depictedContext": {
+        "kind": "present_day_explanatory_diagram",
+        "worldId": "world-ancient-egypt",
+        "scope": "Where the places of the collection lie, by their positions; no borders, coastlines or dates.",
+        "calendarDate": null
+      },
+      "creationDate": {
+        "label": "2026-11-28",
+        "date": "2026-11-28",
+        "calendar": "Gregorian",
+        "precision": "day",
+        "approximate": false,
+        "refersTo": "diagram_creation",
+        "era": "CE"
+      },
+      "spoilerLevel": 0,
+      "status": "local_content_sample_created",
+      "sourceIds": [
+        "src-pleiades-727070",
+        "src-pleiades-736963",
+        "src-pleiades-786017",
+        "src-pleiades-727236",
+        "src-pleiades-727217",
+        "src-pleiades-736920",
+        "src-pleiades-442962448"
+      ],
+      "caption": "A present-day map of the places of the history of Egypt, drawn from the positions of the collection.",
+      "altText": "Map of points: Alexandria (31.2° N, 29.9° E); Memphis (29.8° N, 31.3° E); Thebes (25.7° N, 32.6° E); Tanis (31.0° N, 31.9° E); Sais (31.0° N, 30.8° E); Heracleopolis (29.1° N, 30.9° E); Giza (30.0° N, 31.1° E); Karnak (25.7° N, 32.6° E).",
+      "altTextStatus": "project_authored_for_exact_diagram",
+      "deliveryStatus": "bundled_local_image_not_product_delivery_or_access_control",
+      "digitalCaptureDate": null,
+      "uploadDate": null,
+      "publicationDate": null,
+      "sharedAt": null,
+      "demoRenderEligibility": {
+        "allowed": true,
+        "reason": "Original local explanatory diagram; still requires the reader boundary."
+      }
+    }
+  ]
 }

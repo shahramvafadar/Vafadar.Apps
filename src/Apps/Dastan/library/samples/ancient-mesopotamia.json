@@ -4548,5 +4548,68 @@
     }
   ],
   "events": [],
-  "media": []
+  "media": [
+    {
+      "id": "media-dastan-map-ancient-mesopotamia",
+      "type": "image",
+      "label": "The places of the history of Mesopotamia",
+      "url": "../media/dastan-map-ancient-mesopotamia.svg",
+      "sourceUrl": null,
+      "creator": "Original Dastan project diagram using geometric shapes and text",
+      "rights": {
+        "status": "original_project_content",
+        "license": null,
+        "statement": "Original explanatory map prepared for this project from the positions of the collection. No third-party map, artwork or photograph is included; cited source publications retain their own terms.",
+        "checkedAt": "2026-11-28"
+      },
+      "depictedEntityIds": [
+        "place-babylon",
+        "place-nineveh",
+        "place-ashur",
+        "place-kalhu",
+        "place-ur",
+        "place-uruk",
+        "place-harran"
+      ],
+      "depictedEventIds": [],
+      "depictedContext": {
+        "kind": "present_day_explanatory_diagram",
+        "worldId": "world-ancient-mesopotamia",
+        "scope": "Where the places of the collection lie, by their positions; no borders, coastlines or dates.",
+        "calendarDate": null
+      },
+      "creationDate": {
+        "label": "2026-11-28",
+        "date": "2026-11-28",
+        "calendar": "Gregorian",
+        "precision": "day",
+        "approximate": false,
+        "refersTo": "diagram_creation",
+        "era": "CE"
+      },
+      "spoilerLevel": 0,
+      "status": "local_content_sample_created",
+      "sourceIds": [
+        "src-pleiades-893951",
+        "src-pleiades-874621",
+        "src-pleiades-893945",
+        "src-pleiades-942018830",
+        "src-pleiades-912985",
+        "src-pleiades-912986",
+        "src-pleiades-658427"
+      ],
+      "caption": "A present-day map of the places of the history of Mesopotamia, drawn from the positions of the collection.",
+      "altText": "Map of points: Babylon (32.5° N, 44.4° E); Nineveh (36.4° N, 43.2° E); Aššur (35.5° N, 43.3° E); Kalhu (36.1° N, 43.3° E); Ur (31.0° N, 46.1° E); Uruk (31.3° N, 45.6° E); Harran (36.9° N, 39.0° E).",
+      "altTextStatus": "project_authored_for_exact_diagram",
+      "deliveryStatus": "bundled_local_image_not_product_delivery_or_access_control",
+      "digitalCaptureDate": null,
+      "uploadDate": null,
+      "publicationDate": null,
+      "sharedAt": null,
+      "demoRenderEligibility": {
+        "allowed": true,
+        "reason": "Original local explanatory diagram; still requires the reader boundary."
+      }
+    }
+  ]
 }

@@ -4,6 +4,9 @@ Changes a visitor or the owner can notice, newest first. Technical decisions are
 
 ## Unreleased
 
+- Every history now has a map of its places, and the Shahnameh a diagram of its fifty reigns in order, by house and
+  with the lengths the poem gives; 20 more relations rest on a quoted sentence of Britannica or the Encyclopaedia
+  Iranica.
 - A first map drawn by the project: the places of the history of Iran.
 - More works told scene by scene: the Odyssey, the frame story of the Thousand and One Nights and the Ramayana.
 - The Babylonian Epic of Gilgamesh in sixteen scenes, from the twelve tablets.

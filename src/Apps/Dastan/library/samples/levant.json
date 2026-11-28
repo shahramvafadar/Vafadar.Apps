@@ -145,7 +145,8 @@
       "sourceIds": [
         "src-livius-place-tyre",
         "src-livius-place-tyre-2",
-        "src-livius-place-tyre-3"
+        "src-livius-place-tyre-3",
+        "src-pleiades-678437"
       ],
       "spoilerLevel": 0,
       "facts": [
@@ -153,7 +154,12 @@
           "fact": "partOf",
           "entityId": "subject-levant"
         }
-      ]
+      ],
+      "position": {
+        "latitude": 33.2693,
+        "longitude": 35.2018,
+        "precision": "approximate"
+      }
     },
     {
       "id": "place-sidon",
@@ -185,7 +191,8 @@
       "summary": "The main port of the Bronze Age Levant, trading with Egypt from the third millennium BCE; the first of the Phoenician cities.",
       "sourceIds": [
         "src-livius-place-byblos",
-        "src-livius-people-phoenicians"
+        "src-livius-people-phoenicians",
+        "src-pleiades-668216"
       ],
       "spoilerLevel": 0,
       "facts": [
@@ -193,7 +200,12 @@
           "fact": "partOf",
           "entityId": "subject-levant"
         }
-      ]
+      ],
+      "position": {
+        "latitude": 34.1192,
+        "longitude": 35.6461,
+        "precision": "approximate"
+      }
     },
     {
       "id": "place-ugarit",
@@ -225,7 +237,8 @@
       "summary": "The Phoenician colony on Cyprus, founded in the ninth century BCE on the site of a Bronze Age town.",
       "sourceIds": [
         "src-livius-place-kition",
-        "src-livius-people-phoenicians"
+        "src-livius-people-phoenicians",
+        "src-pleiades-707534"
       ],
       "spoilerLevel": 0,
       "facts": [
@@ -233,7 +246,12 @@
           "fact": "partOf",
           "entityId": "subject-levant"
         }
-      ]
+      ],
+      "position": {
+        "latitude": 34.9212,
+        "longitude": 33.632,
+        "precision": "approximate"
+      }
     },
     {
       "id": "place-damascus",
@@ -244,7 +262,8 @@
       "label": "Damascus",
       "summary": "The city of Aram, which led the coalition against Assyria at Qarqar, became Assyrian, and was taken by Alexander’s general Parmenio.",
       "sourceIds": [
-        "src-livius-place-damascus"
+        "src-livius-place-damascus",
+        "src-pleiades-678106"
       ],
       "spoilerLevel": 0,
       "facts": [
@@ -252,7 +271,12 @@
           "fact": "partOf",
           "entityId": "subject-levant"
         }
-      ]
+      ],
+      "position": {
+        "latitude": 33.5116,
+        "longitude": 36.3091,
+        "precision": "approximate"
+      }
     },
     {
       "id": "place-carthage",
@@ -1190,8 +1214,101 @@
       "kind": "scholarly_reference",
       "accessedAt": "2026-11-28",
       "spoilerLevel": 0
+    },
+    {
+      "id": "src-pleiades-678437",
+      "title": "Pleiades: Tyrus/Col. Septimia Severa",
+      "url": "https://pleiades.stoa.org/places/678437",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-pleiades-668216",
+      "title": "Pleiades: Byblos",
+      "url": "https://pleiades.stoa.org/places/668216",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-pleiades-707534",
+      "title": "Pleiades: Kition",
+      "url": "https://pleiades.stoa.org/places/707534",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-pleiades-678106",
+      "title": "Pleiades: Damascus",
+      "url": "https://pleiades.stoa.org/places/678106",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
     }
   ],
   "events": [],
-  "media": []
+  "media": [
+    {
+      "id": "media-dastan-map-levant",
+      "type": "image",
+      "label": "The places of the history of the Levant",
+      "url": "../media/dastan-map-levant.svg",
+      "sourceUrl": null,
+      "creator": "Original Dastan project diagram using geometric shapes and text",
+      "rights": {
+        "status": "original_project_content",
+        "license": null,
+        "statement": "Original explanatory map prepared for this project from the positions of the collection. No third-party map, artwork or photograph is included; cited source publications retain their own terms.",
+        "checkedAt": "2026-11-28"
+      },
+      "depictedEntityIds": [
+        "place-tyre",
+        "place-byblos",
+        "place-kition",
+        "place-damascus",
+        "place-carthage",
+        "place-jerusalem"
+      ],
+      "depictedEventIds": [],
+      "depictedContext": {
+        "kind": "present_day_explanatory_diagram",
+        "worldId": "world-levant",
+        "scope": "Where the places of the collection lie, by their positions; no borders, coastlines or dates.",
+        "calendarDate": null
+      },
+      "creationDate": {
+        "label": "2026-11-28",
+        "date": "2026-11-28",
+        "calendar": "Gregorian",
+        "precision": "day",
+        "approximate": false,
+        "refersTo": "diagram_creation",
+        "era": "CE"
+      },
+      "spoilerLevel": 0,
+      "status": "local_content_sample_created",
+      "sourceIds": [
+        "src-pleiades-678437",
+        "src-pleiades-668216",
+        "src-pleiades-707534",
+        "src-pleiades-678106",
+        "src-pleiades-314921",
+        "src-pleiades-687928"
+      ],
+      "caption": "A present-day map of the places of the history of the Levant, drawn from the positions of the collection.",
+      "altText": "Map of points: Tyre (33.3° N, 35.2° E); Byblos (34.1° N, 35.6° E); Kition (34.9° N, 33.6° E); Damascus (33.5° N, 36.3° E); Carthage (36.9° N, 10.3° E); Jerusalem (31.8° N, 35.2° E).",
+      "altTextStatus": "project_authored_for_exact_diagram",
+      "deliveryStatus": "bundled_local_image_not_product_delivery_or_access_control",
+      "digitalCaptureDate": null,
+      "uploadDate": null,
+      "publicationDate": null,
+      "sharedAt": null,
+      "demoRenderEligibility": {
+        "allowed": true,
+        "reason": "Original local explanatory diagram; still requires the reader boundary."
+      }
+    }
+  ]
 }
