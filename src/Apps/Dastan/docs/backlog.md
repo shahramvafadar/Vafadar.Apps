@@ -1,6 +1,6 @@
 # Dastan – backlog
 
-What is left to do for Dastan, in one place, as of 2026-11-26. **Every row of development is done**; what is
+What is left to do for Dastan, in one place, as of 2026-11-28. **Every row of development is done**; what is
 left is content (part B and the content roadmap), trying it with the owner (part C) and going online (part D). The history of what was built is in the
 [delivery plan](delivery-plan.md); the decisions are in
 [the decisions of the product](product/12-decisions-questions-and-change-log.md). This page says what comes
@@ -50,7 +50,11 @@ it is written and when it is finished. Nothing here is reviewed or released by w
 | B10 | Persian for all of the above | Done 2026-11-24 with each item (drafts, not reviewed) |
 
 The passes after this first one – the further stories of the Shahnameh, the histories into late antiquity, the
-neighbours, other works, pictures and comparisons – are planned in [the content roadmap](content-roadmap.md).
+neighbours, other works, pictures and comparisons – are planned in [the content roadmap](content-roadmap.md). By
+2026-11-28 the library holds 21 collections and 4 comparisons; what each holds is in [the summary of the
+content](content-summary.md), and what comes next in [the plan of the next goal](plan-next-goal.md). "Not yet looked
+at in a browser" in the rows above is of their day: the new content was looked at on 2026-11-28 on the owner's word
+([the review of the new histories](reviews/2026-11-28-new-histories-review.md)).
 
 ## C. Trying it – with the owner
 

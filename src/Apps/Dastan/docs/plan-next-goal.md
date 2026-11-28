@@ -1,0 +1,172 @@
+# The plan of the next goal – the rest of the poem, the meeting lands, other works, and their pictures
+
+Written on 2026-11-28 on the owner's word, after [the next content plan](content-plan-next.md) was carried out to its
+end. What the library holds at the start is summed up in [the summary of the content](content-summary.md). This
+plan gathers everything that is left and can be done without the owner into one goal of many batches, in nine
+parts:
+
+| Part | What | Batches |
+|---|---|---|
+| **P** | Development the content asks for: the span of a story, a lane of placements, the poem's own records | P1–P4 |
+| **Q** | The quality of what is there: quotes for the earlier stories and for the relations without one | Q1–Q4 |
+| **S** | The rest of the Shahnameh: the heroic stories not yet told, the reigns with their lengths, the historical part | S1–S8 |
+| **H** | The lands where the lanes meet: Central Asia and the Silk Road, Armenia, the Levant; the gaps of the eight histories | H1–H5 |
+| **W** | Other works: Nezami, Attar, Kalila and Dimna | W1–W4 |
+| **M** | Myths of the other lands: Gilgamesh, the Iliad | M1–M2 |
+| **C** | Comparisons: Iran and Rome at war, the Silk Road, the thinkers, the lane of placements | C1–C4 |
+| **I** | Pictures: references to the paintings of the manuscripts, and the project's own diagrams | I1–I3 |
+| **R** | The review of everything new, and the report | R1–R2 |
+
+About 35 batches; each is one working session. Nothing here is reviewed or released by who writes it; the review
+and the release stay the owner's (backlog D1), as everything listed under "Not in this goal" below.
+
+## Decisions for the owner, before the goal starts
+
+Each decision has a recommendation; the goal follows the recommendation as a working default where the owner has
+not answered, as the previous goal did with F2–F6, and names that in its report. A decision marked **asks first**
+changes the format or the site in a way the owner should approve before it is built.
+
+| # | Question | Options | Recommendation |
+|---|---|---|---|
+| K1 | **The span in the head of a story page** – every story shows "940 CE to 1025 CE", the life of the poet, the only dated record of a story; a visitor may take it for the time of the story | (a) no span on the page of a story whose steps have no time; (b) the span labelled "the poet's life"; (c) as now | (a): a story of the poem has no time of its own, and the poet's years belong to the page of the poet and of the work. **Asks first** – shown with a picture before and after when the site may be started |
+| K2 | **The poem's own records** – `dynasty-sasanian` and `place-baghdad` are each one record for the thing of history and the thing of the poem | (a) the poem's own identifiers, joined to history by `portrayalOf`, as the kings are; (b) one record as now | (a): one record, one thing (the rule of the review); the poem's Baghdad is no city of history |
+| K3 | **A lane of placements in the comparisons** (ADR 0028 left it for later) | (a) a lane of its own, drawn in a style that cannot be read as history, with its heading; (b) placements on the pages of the names only, as now | (a), after K1: Rostam's placement beside the histories is what the chronology guidelines are for. **Asks first** – a change to the site |
+| K4 | **The four open questions of [the content review](reviews/2026-11-28-content-review.md)** | 509 or 510 for the end of the Roman monarchy; 940 or a window 939–940 for Ferdowsi's birth; early mentions in the stories kept or rewritten; Major and Cook and Eno if a copy is at hand | 509 and 510 kept as the sources give them, each summary naming the other; the window 939–940, as Iranica allows; the passing mentions rewritten (Kabul and Sistan, Rakhsh, Siavash and Afrasiab), the descriptions that name a story's people by its title kept; the books left until a copy is at hand |
+| K5 | **Which lands next** | Central Asia and the Silk Road, Armenia, the Levant; later Arabia before Islam, the steppe as a land of its own, Mesoamerica and the Andes | the first three: each meets two lanes or more of the library (Iran and China; Rome and Iran; Egypt, Mesopotamia and Rome) |
+| K6 | **Which other works** | Nezami's Khosrow and Shirin and Layla and Majnun, Attar's Conference of the Birds, Kalila and Dimna; later the Thousand and One Nights | Khosrow and Shirin first – the same pair as in the Shahnameh, told again –, then Layla and Majnun, Kalila and Dimna (the poem tells its arrival) and Attar, all from Ganjoor |
+| K7 | **Myths of the other lands** (F5 (a), now that placements exist) | Gilgamesh, the Iliad, the Osiris myth; or none yet | Gilgamesh and the Iliad, each as one story collection, if a translation free to quote is found; nothing is written from a translation that cannot be cited |
+| K8 | **Pictures** | (a) references to the paintings of the manuscripts at their holders, not shown until their rights are the owner's (D2), and the project's own diagrams; (b) none yet | (a): a reference names the holder and shows nothing; the diagrams – family trees of the houses, the order of the reigns – are the project's own and can be shown |
+
+## How every batch is done
+
+As in [the next content plan](content-plan-next.md), "How every batch is done", and [the chronology
+guidelines](content-chronology-guidelines.md): sources read in full (Livius, Ganjoor, Pleiades and the university
+sites by fetching, Britannica and the Encyclopaedia Iranica page by page in the built-in browser), every dated
+statement and every scene with a quote kept outside the repository, the content tool's `check` and `quotes` clean,
+the library tests after each batch and the whole suite at the end of each part, one commit merged into `main` and
+pushed per batch, the changelog and this plan's progress table written in the same commit. A batch of development
+(part P and C4) is built whole – the code, its tests in English and Persian, the format page, an ADR where a rule
+changes – as the rows of the backlog were. The site is started only on the owner's word; a batch that needs a look
+in a browser names it and the goal goes on.
+
+## Part P – development the content asks for
+
+| Batch | What | Done when |
+|---|---|---|
+| P1 | **The span of a story** (K1): the head of a story page shows no span when no step and no record of its own has a time; the work and the poet keep theirs | tests of the page of a story with and without dated records, in English and Persian; the format page says it |
+| P2 | **The poem's own records** (K2): the Sasanians of the poem and the poem's Baghdad get identifiers of their own in the Shahnameh and in Jamshid, Zahhak and Fereydun, joined to the history by `portrayalOf` where a source says so; a check of the content tool refuses one identifier used as a `Character`/narrative type in one collection and a history type in another | the check; `check` and `quotes` clean on every collection |
+| P3 | **The four questions** (K4): the Roman years, Ferdowsi's window, the early mentions | `check` clean; the review's list answered |
+| P4 | **The lane of placements** (K3): a comparison may show the placements of its collections in a lane of their own, drawn apart, with a heading that says what a placement is; no other lane changes | tests of the chart and the table in English and Persian; ADR 0028 amended; the comparison format page |
+
+## Part Q – the quality of what is there
+
+| Batch | What | Sources |
+|---|---|---|
+| Q1 | **Verses for the seven earlier stories**: every step of Jamshid, Zahhak and Fereydun, Salm, Tur and Iraj, Zal and Rudabeh, the seven labours, Rostam and Sohrab, Siavash and Forud gets a verse of its section as its quote, as the four later stories have, compared by the content tool (about 220 steps) | Ganjoor |
+| Q2 | **Quotes for relations without one, Iran and Rome**: offices, membership and participation, each sentence read, a quote only where it says the relation (about 600 relations) | the sources already cited |
+| Q3 | **The same for China, Egypt and the other histories** (about 500 relations) | the sources already cited |
+| Q4 | **The Persian**: the glossary regenerated from the collections; every new name of the goal in it; the script that compares Persian and English run on the whole library | the collections |
+
+## Part S – the rest of the Shahnameh
+
+Each story is a collection of its own, made like Forud and Rostam and Esfandiar: every section of its Ganjoor text
+read, a verse of the section as the quote of each scene, reading stages, characters with the identifiers the work
+and the other stories give them. The stories are named in the work already (`story-*`).
+
+| Batch | Story | Ganjoor | Why |
+|---|---|---|---|
+| S1 | Kay Kavus in Hamavaran, and the flight of Kavus (`story-kavus-hamavaran`) | kkavoos | between the seven labours and Sohrab; Sudabeh's land (`nativeOf`) |
+| S2 | Kamus of Kashan and the Khaqan of Chin (`story-kamus`, `story-khaqan-chin`) | kamoos, khaghan | the war after Forud, before Akvan |
+| S3 | The twelve combats (`story-davazdah-rokh`) | 12rokh | the great war collection begins after them |
+| S4 | The seven labours of Esfandiar (`story-haft-khan-esfandiar`) | haftkhan-esfandyar | before Rostam and Esfandiar |
+| S5 | Rostam and Shaghad (`story-rostam-shaghad`), the end of Rostam | shqad | roadmap 1.9 |
+| S6 | **The reigns of the poem with their lengths**: each of the 50 reigns of the work carries the length the poem gives (`length`, backlog E2), quoted from its verse | every reign's section | the last content E2 waits for |
+| S7 | **Eskandar and Ardashir**: Alexander of the poem and Ardashir I's rise (`story-reign-eskandar`, `story-reign-ardashir-i`) as stories, linked to the history (`portrayalOf` exists for Ardashir; Alexander where a source says so) | eskandar, ardeshir | where the poem meets the history of Iran |
+| S8 | **The court of the Sasanians in the poem**: Bahram Gur, Mazdak, Bozorgmehr, chess and Kalila and Dimna, Khosrow and Shirin (`story-mazdak`, `story-bozorgmehr`, `story-chess`, `story-kalila-dimna`, `story-khosrow-shirin`) – roadmap 1.10; Mazdak of the poem beside Mazdak of history if a source gives him | bahgoor, anooshirvan, parviz | meets W1 (Nezami's Khosrow and Shirin) |
+
+The names of the Ganjoor sections are those of the roadmap where it gives them (`kkavoos`, `12rokh`, `shqad`, `bahgoor`, `anooshirvan`, `parviz`); the others are found on Ganjoor before the batch begins.
+
+## Part H – the lands where the lanes meet
+
+Each is a history built as the eight are: framework, events, before writing where a source goes there, detail, and
+places from Pleiades or GeoNames. Shared events take the identifiers they have in the other histories.
+
+| Batch | Collection | What | Sources to try first |
+|---|---|---|---|
+| H1 | Central Asia (`central-asia`) | Bactria and Sogdiana, the Greco-Bactrians, the Xiongnu, the Yuezhi and Kushans, the Hephthalites, the Sogdian merchants, the Turkic khaganates to the Samanids | Livius, the Encyclopaedia Iranica (browser), Britannica |
+| H2 | The Silk Road in Central Asia | Zhang Qian, Gan Ying, the routes and their cities (Samarkand, Bukhara, Merv, Dunhuang, Kashgar) as places and events, shared with China and Iran | Iranica, Britannica, Pleiades |
+| H3 | Armenia (`armenia`) | the Orontids, the Artaxiads, Tigranes the Great, the Arsacids of Armenia, the settlement of Rhandeia (63 CE), the conversion, the partition of 387, the Mamikonians and Avarayr (451), to the Arab conquest | Livius, Iranica, Britannica |
+| H4 | The Levant (`levant`) | Phoenicia and its cities, Israel and Judah, the Aramaean states, Carthage as Phoenicia's colony, to the Persian and Hellenistic rule – Bronze Age Ugarit and Byblos where a source gives years | Livius, Britannica, Pleiades |
+| H5 | **The gaps of the eight histories**, one more try: Mazdak and Tansar (the Iranica article on the Khorramis), the Sasanian offices with holders; Horace; the middle emperors of the Jin and the Northern Wei; the Kassite and Assyrian kings between those named; Sumer and Akkad; the Mycenaeans; the Vedic period – each only where a page that can be read gives it | Iranica, Britannica, Livius, open books |
+
+## Part W – other works
+
+Each work is a collection like the Shahnameh – the poet, the making of the work, its parts and its people –,
+followed by one story of it as a collection of its own. The base text is Ganjoor.
+
+| Batch | What | Meets |
+|---|---|---|
+| W1 | Nezami's Khamsa as a work; the story of Khosrow and Shirin | S8 – the same pair in the Shahnameh; Khosrow II of history |
+| W2 | Layla and Majnun | the Khamsa of W1 |
+| W3 | Kalila and Dimna (Nasrollah Monshi) as a work and its frame story | the poem tells its arrival from India (S8); India |
+| W4 | Attar's Conference of the Birds as a work and its frame story | |
+
+## Part M – myths of the other lands
+
+Only where a translation that may be quoted can be read: a story is written from its text, never from a summary of
+it. A myth takes no year; a placement only where a source proposes one.
+
+| Batch | Story | Meets | Text to try first |
+|---|---|---|---|
+| M1 | The epic of Gilgamesh | Mesopotamia: Uruk, Gilgamesh of the Sumerian king list | an open translation (ETCSL for the Sumerian poems; an open-access edition of the standard version) |
+| M2 | The Iliad | Greece; Troy (Hisarlik) as a place of history beside the Troy of the poem | a translation in the public domain (Perseus) |
+
+## Part C – comparisons
+
+| Batch | Comparison | What |
+|---|---|---|
+| C1 | `iran-and-rome` | Iran and Rome at war, 53 BCE (Carrhae) to 628 (the peace after Khosrow II): the periods and the battles of both lanes in one span |
+| C2 | `silk-road` | China, Central Asia and Iran (H1, H2), with the envoys and the cities where the lanes meet |
+| C3 | `thinkers` | Confucius, Laozi, the Greek philosophers, Zoroaster's proposed dates as a placement, Mani and Mazdak – as far as sources date them; the people missing from the histories (Plato, Aristotle, Homer) written first where a page gives them |
+| C4 | The comparisons with H3 and H4: Armenia joins `near-east`, the Levant joins `near-east` and `mediterranean` | the lanes as the collections give them |
+
+## Part I – pictures
+
+| Batch | What |
+|---|---|
+| I1 | **References to the paintings of the Shahnameh manuscripts** at their holders – the Shah Tahmasp folios (the Metropolitan Museum, the Aga Khan Museum), the Great Mongol Shahnameh pages that holders publish – each on the stage of the story it shows, as `media-met-452419` of the pilot; `permission_not_verified`, nothing shown (work order, part 6) |
+| I2 | **The project's own diagrams**: the family trees of the houses of the poem (Sam to Rostam, the Kayanians, Fereydun's sons) and of history (the Achaemenids, the Sasanians), drawn as the pilot's diagrams are (`original_project_content`), each with what it shows and its sources |
+| I3 | **Objects of the histories** – the Behistun relief, the Cyrus Cylinder, the terracotta army – as `Object` entities with their holders, the pictures of a history waiting for D2 |
+
+## Part R – the review
+
+| Batch | What |
+|---|---|
+| R1 | The review of everything the goal wrote, as N9 was: `check` and `quotes` on every file, Persian beside English, one record one thing, the shared identifiers, the stories' names before their stage |
+| R2 | The report (`reviews/<day>-goal-review.md`), the summary of the content brought to its new state, the backlog and the roadmap |
+
+## The order
+
+P1–P3 and Q4 first (small, and they change what later batches write: the poem's own records, the span), then S in
+the order of the poem, H1–H4 with C1, C2 and C4 after the lands they need, W and M, I, Q1–Q3 between the long batches,
+P4 and C3 when K3 is answered, R last. A batch that waits for an answer of the owner is passed and named; the goal
+goes on with the next.
+
+## The goal, as it can be given
+
+> Carry out `src/Apps/Dastan/docs/plan-next-goal.md` with the decisions K1–K8 as answered, or on their
+> recommendations as working defaults where they are not: one batch at a time, each finished as "How every batch is
+> done" says, committed, merged into `main` and pushed before the next. Follow `content-chronology-guidelines.md`
+> throughout. Start the site only on the owner's word. Stop only when every batch is done or a decision only the
+> owner can make is reached; report in Persian after each part.
+
+## Not in this goal – the owner's
+
+The review and release of every collection (backlog D1); the rights of pictures (D2); a mailbox, a host, the keys
+(D3–D5); the owner's family tree (B9) and a second account (C2); a real phone, Safari, a screen reader, five first
+visitors (C4, C5); the owner's photographs (C6); reading the Persian drafts and marking them reviewed.
+
+## Progress
+
+| Batch | Done | Note |
+|---|---|---|
