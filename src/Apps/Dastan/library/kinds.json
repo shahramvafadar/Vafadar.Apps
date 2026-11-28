@@ -531,6 +531,15 @@
       "icon": "building"
     },
     {
+      "key": "lifetime",
+      "label": "A life",
+      "meaning": "The span of one life, from birth to death, set beside others in a comparison.",
+      "types": [
+        "period"
+      ],
+      "icon": "learning"
+    },
+    {
       "key": "royal",
       "label": "Of the royal house",
       "meaning": "A member of a ruling house who did not rule: a queen, a consort, a prince, a princess.",

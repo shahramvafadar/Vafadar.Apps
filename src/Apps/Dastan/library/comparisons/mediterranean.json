@@ -5,7 +5,7 @@
   "note": "Built from the collections of the library: every period and event of a collection that has years is here, says those years with their uncertainty, and cites the sources the collection gives for the same record. An event two collections share stands in both lanes. Every one of them is proposed, none is reviewed, and the comparison is not approved for the public. Left out: what has no year, and a period that begins and ends in the same year.",
   "frame": "commonEraYears",
   "title": "The ancient Mediterranean side by side",
-  "summary": "Egypt, Greece and Rome: the pharaohs beside archaic Athens and the kings of Rome of tradition, the Persian wars, Alexander and the Ptolemies, the Roman conquest of Greece and of Egypt, and Rome and Byzantium to 1025 – every dated period and event of the three collections.",
+  "summary": "Egypt, Greece, Rome and the Levant: the pharaohs beside archaic Athens and the kings of Rome of tradition, the Phoenician cities and Carthage, the Persian wars, Alexander and the Ptolemies, the Punic wars, the Roman conquest of Greece and of Egypt, and Rome and Byzantium to 1025 – every dated period and event of the four collections.",
   "show": {
     "from": {
       "frame": "calendar",
@@ -3810,6 +3810,488 @@
           "reviewStatus": "proposed"
         }
       ]
+    },
+    {
+      "key": "levant",
+      "label": "The Levant",
+      "periods": [
+        {
+          "key": "levant-phoenician-cities",
+          "kinds": [
+            "era"
+          ],
+          "label": "The Phoenician city states",
+          "summary": "From about 1000 BCE, when the ports of the Levant are called Phoenician, to 332 BCE, when all the cities surrendered to Alexander but Tyre, which fell after a siege.",
+          "time": {
+            "kind": "period",
+            "start": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "beforeCommonEra",
+                "year": 1000,
+                "approximate": true
+              }
+            },
+            "end": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "beforeCommonEra",
+                "year": 332
+              }
+            },
+            "continuity": "notAsserted"
+          },
+          "sourceIds": [
+            "src-livius-place-byblos",
+            "src-livius-people-phoenicians"
+          ],
+          "reviewStatus": "proposed"
+        },
+        {
+          "key": "levant-carthaginian-empire",
+          "kinds": [
+            "era"
+          ],
+          "label": "The Carthaginian empire",
+          "summary": "After the fall of its mother-city Tyre in 585 BCE Carthage led the Phoenician colonies of the west, until the Romans sacked it in 146 BCE.",
+          "time": {
+            "kind": "period",
+            "start": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "beforeCommonEra",
+                "year": 585
+              }
+            },
+            "end": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "beforeCommonEra",
+                "year": 146
+              }
+            },
+            "continuity": "notAsserted"
+          },
+          "sourceIds": [
+            "src-livius-place-carthage"
+          ],
+          "reviewStatus": "proposed"
+        }
+      ],
+      "events": [
+        {
+          "key": "levant-sea-people-in-egypt",
+          "kinds": [
+            "war"
+          ],
+          "label": "The Sea People reach Egypt",
+          "summary": "In about 1177 BCE a different group of the Sea People arrived in Egypt, where Ramesses III fought them.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 1177,
+              "approximate": true
+            }
+          },
+          "sourceIds": [
+            "src-livius-people-sea-people"
+          ],
+          "reviewStatus": "proposed"
+        },
+        {
+          "key": "levant-sea-people-destroy-ugarit",
+          "kinds": [
+            "fall"
+          ],
+          "label": "The Sea People destroy Ugarit",
+          "summary": "In the age of the Sea People Ugarit was destroyed, perhaps by them, about 1175 BCE.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 1175,
+              "approximate": true
+            }
+          },
+          "sourceIds": [
+            "src-livius-place-ugarit-ras-shamra"
+          ],
+          "reviewStatus": "proposed"
+        },
+        {
+          "key": "levant-founding-of-kition",
+          "kinds": [
+            "founding"
+          ],
+          "label": "The founding of Kition",
+          "summary": "Phoenician expansion overseas began in the tenth century BCE, first to Cyprus, where Kition was founded in the ninth century.",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 900
+            },
+            "latest": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 801
+            }
+          },
+          "sourceIds": [
+            "src-livius-people-phoenicians"
+          ],
+          "reviewStatus": "proposed"
+        },
+        {
+          "key": "levant-battle-of-qarqar",
+          "kinds": [
+            "battle"
+          ],
+          "label": "The battle of Qarqar",
+          "summary": "A Levantine coalition led by Hadad-Ezer of Damascus kept the Assyrians of Shalmaneser III away at Qarqar in 853 BCE.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 853
+            }
+          },
+          "sourceIds": [
+            "src-livius-place-damascus",
+            "src-livius-place-tyre"
+          ],
+          "reviewStatus": "proposed"
+        },
+        {
+          "key": "levant-founding-of-carthage",
+          "kinds": [
+            "founding"
+          ],
+          "label": "The founding of Carthage",
+          "summary": "According to Timaeus, Carthage was founded in 814 or 813 BCE; Justin suggested 825.",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 825
+            },
+            "latest": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 813
+            }
+          },
+          "sourceIds": [
+            "src-livius-place-carthage"
+          ],
+          "reviewStatus": "proposed"
+        },
+        {
+          "key": "levant-damascus-revolt-727",
+          "kinds": [
+            "revolt"
+          ],
+          "label": "The revolt of Damascus",
+          "summary": "Damascus, Assyrian from the last quarter of the ninth century, revolted in 727 BCE and was suppressed.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 727
+            }
+          },
+          "sourceIds": [
+            "src-livius-place-damascus"
+          ],
+          "reviewStatus": "proposed"
+        },
+        {
+          "key": "levant-sennacherib-in-the-levant",
+          "kinds": [
+            "war"
+          ],
+          "label": "Sennacherib in the Levant",
+          "summary": "Sennacherib campaigned in the lands of Lulli of Tyre before his advance to Lachish and Jerusalem in 701 BCE.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 701
+            }
+          },
+          "sourceIds": [
+            "src-livius-place-tyre"
+          ],
+          "reviewStatus": "proposed"
+        },
+        {
+          "key": "levant-fall-of-nineveh",
+          "kinds": [
+            "fall"
+          ],
+          "label": "The fall of Nineveh",
+          "summary": "The Medes under Cyaxares and the Babylonians captured the Assyrian capital Nineveh in July 612 BCE.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 612
+            }
+          },
+          "sourceIds": [
+            "src-livius-person-cyaxares",
+            "src-livius-people-medes"
+          ],
+          "reviewStatus": "proposed"
+        },
+        {
+          "key": "levant-babylonians-take-jerusalem",
+          "kinds": [
+            "conquest"
+          ],
+          "label": "The Babylonians take Jerusalem",
+          "summary": "Jerusalem was taken in 597 BCE and, after its vassal king revolted, again in 587, when its people were deported to Babylonia.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 587
+            }
+          },
+          "sourceIds": [
+            "src-livius-place-babylonian-empire"
+          ],
+          "reviewStatus": "proposed"
+        },
+        {
+          "key": "levant-nebuchadnezzar-takes-tyre",
+          "kinds": [
+            "siege"
+          ],
+          "label": "Nebuchadnezzar takes Tyre",
+          "summary": "After a blockade of thirteen years Nebuchadnezzar captured Tyre about 585 BCE; it lost its independence and could no longer help its colonies.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 585,
+              "approximate": true
+            }
+          },
+          "sourceIds": [
+            "src-livius-place-carthage",
+            "src-livius-people-phoenicians"
+          ],
+          "reviewStatus": "proposed"
+        },
+        {
+          "key": "levant-cambyses-fleet",
+          "kinds": [
+            "war"
+          ],
+          "label": "The Persian fleet of Cambyses",
+          "summary": "In 525 BCE the Phoenician ports became the harbour of the Persian fleet that Cambyses created to attack Egypt.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 525
+            }
+          },
+          "sourceIds": [
+            "src-livius-people-phoenicians"
+          ],
+          "reviewStatus": "proposed"
+        },
+        {
+          "key": "levant-battle-of-himera-480",
+          "kinds": [
+            "battle"
+          ],
+          "label": "The battle of Himera",
+          "summary": "In 480 BCE the Carthaginian leader Hamilcar was defeated near Himera by Gelon, tyrant of Syracuse.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 480
+            }
+          },
+          "sourceIds": [
+            "src-livius-place-carthage-carthaginian-empire"
+          ],
+          "reviewStatus": "proposed"
+        },
+        {
+          "key": "levant-revolt-of-sidon",
+          "kinds": [
+            "revolt"
+          ],
+          "label": "The revolt of Sidon",
+          "summary": "One final revolt of Sidon, supported by Egypt, about 350–346 BCE, was suppressed by the Persians.",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 350
+            },
+            "latest": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 346
+            }
+          },
+          "sourceIds": [
+            "src-livius-people-phoenicians"
+          ],
+          "reviewStatus": "proposed"
+        },
+        {
+          "key": "levant-parmenio-takes-damascus",
+          "kinds": [
+            "conquest"
+          ],
+          "label": "Parmenio takes Damascus",
+          "summary": "After the battle of Issus in 333 BCE Alexander’s general Parmenio captured Damascus.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 333
+            }
+          },
+          "sourceIds": [
+            "src-livius-place-damascus"
+          ],
+          "reviewStatus": "proposed"
+        },
+        {
+          "key": "levant-alexander-besieges-tyre",
+          "kinds": [
+            "siege"
+          ],
+          "label": "Alexander besieges Tyre",
+          "summary": "In 332 BCE all the Phoenician cities surrendered to Alexander except Tyre, which was besieged and taken.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 332
+            }
+          },
+          "sourceIds": [
+            "src-livius-people-phoenicians"
+          ],
+          "reviewStatus": "proposed"
+        },
+        {
+          "key": "levant-antigonus-besieges-tyre",
+          "kinds": [
+            "siege"
+          ],
+          "label": "Antigonus besieges Tyre",
+          "summary": "In the early summer of 315 BCE Antigonus began the siege of Tyre, held for Ptolemy, which fell after a long siege.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 315
+            }
+          },
+          "sourceIds": [
+            "src-livius-place-tyre-3"
+          ],
+          "reviewStatus": "proposed"
+        },
+        {
+          "key": "levant-first-punic-war",
+          "kinds": [
+            "war"
+          ],
+          "label": "The First Punic War",
+          "summary": "The war of Rome and Carthage from 264 to 241 BCE, in which Rome conquered Sicily.",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 264
+            },
+            "latest": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 241
+            }
+          },
+          "sourceIds": [
+            "src-livius-concept-first-punic-war"
+          ],
+          "reviewStatus": "proposed"
+        },
+        {
+          "key": "levant-destruction-of-carthage",
+          "kinds": [
+            "conquest"
+          ],
+          "label": "The destruction of Carthage",
+          "summary": "In 146 BCE Rome took and sacked Carthage; Corinth was sacked in the same year.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 146
+            }
+          },
+          "sourceIds": [
+            "src-livius-place-carthage",
+            "src-livius-place-corinth"
+          ],
+          "reviewStatus": "proposed"
+        },
+        {
+          "key": "levant-aelia-capitolina",
+          "kinds": [
+            "construction"
+          ],
+          "label": "Jerusalem rebuilt as Aelia Capitolina",
+          "summary": "About 130 CE Hadrian rebuilt Jerusalem as the colony Aelia Capitolina, with temples on Christian and Jewish sacred sites.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 130,
+              "approximate": true
+            }
+          },
+          "sourceIds": [
+            "src-livius-place-jerusalem"
+          ],
+          "reviewStatus": "proposed"
+        }
+      ]
     }
   ],
   "sources": [
@@ -4608,6 +5090,90 @@
       "id": "src-livius-place-cumae",
       "title": "Cumae – Livius",
       "url": "https://www.livius.org/articles/place/cumae/",
+      "kind": "scholarlyReference",
+      "accessedAt": "2026-11-28"
+    },
+    {
+      "id": "src-livius-place-byblos",
+      "title": "Byblos – Livius",
+      "url": "https://www.livius.org/articles/place/byblos/",
+      "kind": "scholarlyReference",
+      "accessedAt": "2026-11-28"
+    },
+    {
+      "id": "src-livius-people-phoenicians",
+      "title": "Phoenicians – Livius",
+      "url": "https://www.livius.org/articles/people/phoenicians/",
+      "kind": "scholarlyReference",
+      "accessedAt": "2026-11-28"
+    },
+    {
+      "id": "src-livius-place-ugarit-ras-shamra",
+      "title": "Ugarit (Ras Shamra) – Livius",
+      "url": "https://www.livius.org/articles/place/ugarit-ras-shamra/",
+      "kind": "scholarlyReference",
+      "accessedAt": "2026-11-28"
+    },
+    {
+      "id": "src-livius-people-sea-people",
+      "title": "Sea People – Livius",
+      "url": "https://www.livius.org/articles/people/sea-people/",
+      "kind": "scholarlyReference",
+      "accessedAt": "2026-11-28"
+    },
+    {
+      "id": "src-livius-place-damascus",
+      "title": "Damascus – Livius",
+      "url": "https://www.livius.org/articles/place/damascus/",
+      "kind": "scholarlyReference",
+      "accessedAt": "2026-11-28"
+    },
+    {
+      "id": "src-livius-place-tyre",
+      "title": "Tyre – Livius",
+      "url": "https://www.livius.org/articles/place/tyre/",
+      "kind": "scholarlyReference",
+      "accessedAt": "2026-11-28"
+    },
+    {
+      "id": "src-livius-person-cyaxares",
+      "title": "Cyaxares – Livius",
+      "url": "https://www.livius.org/articles/person/cyaxares/",
+      "kind": "scholarlyReference",
+      "accessedAt": "2026-11-28"
+    },
+    {
+      "id": "src-livius-people-medes",
+      "title": "Medes – Livius",
+      "url": "https://www.livius.org/articles/people/medes/",
+      "kind": "scholarlyReference",
+      "accessedAt": "2026-11-28"
+    },
+    {
+      "id": "src-livius-place-babylonian-empire",
+      "title": "Babylonian Empire – Livius",
+      "url": "https://www.livius.org/articles/place/babylonian-empire/",
+      "kind": "scholarlyReference",
+      "accessedAt": "2026-11-28"
+    },
+    {
+      "id": "src-livius-place-carthage-carthaginian-empire",
+      "title": "The Carthaginian Empire – Livius",
+      "url": "https://www.livius.org/articles/place/carthage/carthaginian-empire/",
+      "kind": "scholarlyReference",
+      "accessedAt": "2026-11-28"
+    },
+    {
+      "id": "src-livius-place-tyre-3",
+      "title": "Tyre (3) – Livius",
+      "url": "https://www.livius.org/articles/place/tyre/tyre-3/",
+      "kind": "scholarlyReference",
+      "accessedAt": "2026-11-28"
+    },
+    {
+      "id": "src-livius-place-jerusalem",
+      "title": "Jerusalem – Livius",
+      "url": "https://www.livius.org/articles/place/jerusalem/",
       "kind": "scholarlyReference",
       "accessedAt": "2026-11-28"
     }
