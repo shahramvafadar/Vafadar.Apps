@@ -1923,6 +1923,14 @@
       "facts": {
         "knownFor": "گرگان را از قابوس گرفت."
       }
+    },
+    "organisation-british-museum": {
+      "label": "موزهٔ بریتانیا",
+      "summary": "موزه‌ای در لندن که منشور کوروش، یافته‌شده در ۱۸۷۹، را نگه می‌دارد."
+    },
+    "object-behistun-relief": {
+      "label": "نگاره‌سنگ بیستون",
+      "summary": "نگاره‌ای بر فراز سنگ‌نبشتهٔ بیستون، حدود ۵٫۵ در ۳ متر: داریوش یکم با کمان‌دار و نیزه‌دارش بر نه نمایندهٔ بسته‌گردن مردمان شکست‌خورده می‌نگرد، دهمی زیر پای اوست و اهورامزدا بالای سر؛ دو پیکر پس از پیروزی‌های ۵۲۰ تا ۵۱۹ پیش از میلاد افزوده شد."
     }
   },
   "relations": {
@@ -4122,6 +4130,12 @@
     },
     "relation-fakhr-al-dawla-member-of-buyid": {
       "label": "از خاندانِ"
+    },
+    "relation-work-cyrus-cylinder-kept-at-organisation-british-museum": {
+      "label": "نگهداری‌شده در"
+    },
+    "relation-object-behistun-relief-kept-at-behistun": {
+      "label": "بر سنگِ"
     }
   }
 }

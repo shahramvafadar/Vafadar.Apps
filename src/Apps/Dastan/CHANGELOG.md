@@ -4,6 +4,8 @@ Changes a visitor or the owner can notice, newest first. Technical decisions are
 
 ## Unreleased
 
+- The Behistun relief, the Cyrus Cylinder in the British Museum and the terracotta army are things of their
+  histories, with where they are kept.
 - Two more works told scene by scene: the lion and the ox from Kalila and Dimna of Nasrollah Monshi, and Attar’s
   journey of the birds through the seven valleys.
 - Nezami’s Khamsa as a work, and two of its stories told scene by scene with a verse each: Khosrow and Shirin, and

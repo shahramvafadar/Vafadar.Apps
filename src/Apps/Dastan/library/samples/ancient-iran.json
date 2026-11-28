@@ -4314,10 +4314,6 @@
           "time": {
             "kind": "unknown"
           }
-        },
-        {
-          "fact": "keptAt",
-          "entityId": "place-babylon"
         }
       ]
     },
@@ -13927,6 +13923,51 @@
         {
           "fact": "knownFor",
           "text": "Took Gorgan from Qabus."
+        }
+      ]
+    },
+    {
+      "id": "organisation-british-museum",
+      "type": "Organisation",
+      "kinds": [
+        "museum"
+      ],
+      "label": "The British Museum",
+      "summary": "The museum in London that keeps the Cyrus Cylinder, found in 1879.",
+      "sourceIds": [
+        "src-livius-content-cyrus-cylinder"
+      ],
+      "spoilerLevel": 0,
+      "facts": []
+    },
+    {
+      "id": "object-behistun-relief",
+      "type": "Object",
+      "kinds": [
+        "monument"
+      ],
+      "label": "The Behistun relief",
+      "summary": "The relief above the Behistun inscription, about 5.5 by 3 metres: Darius I with his bow carrier and lance carrier overlooks nine bound representatives of conquered peoples, a tenth under his feet, with Ahuramazda above; two figures were added after his victories of 520–519 BCE.",
+      "sourceIds": [
+        "src-livius-place-behistun"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "created",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 522
+            },
+            "latest": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 519
+            }
+          }
         }
       ]
     }
@@ -29402,6 +29443,40 @@
       "label": "Member of the house",
       "sourceIds": [
         "src-iranica-ziyarids"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-work-cyrus-cylinder-kept-at-organisation-british-museum",
+      "from": "work-cyrus-cylinder",
+      "to": "organisation-british-museum",
+      "type": "keptAt",
+      "directionality": "directed",
+      "label": "Kept at",
+      "sourceIds": [
+        "src-livius-content-cyrus-cylinder"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-object-behistun-relief-kept-at-behistun",
+      "from": "object-behistun-relief",
+      "to": "place-behistun",
+      "type": "keptAt",
+      "directionality": "directed",
+      "label": "On the rock of",
+      "sourceIds": [
+        "src-livius-place-behistun"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
