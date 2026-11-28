@@ -285,6 +285,48 @@ public sealed class ComparisonSampleTests
         Assert.Equal(("en", "Qin"), (comparison.Lanes[0].Periods[1].Label.Resolve("fa", "en").Language, comparison.Lanes[0].Periods[1].Label.Resolve("fa", "en").Value));
     }
 
+    /// <summary>Adds a lane of one hypothetical placement – a copy of the period of the Medes, placed by a story.</summary>
+    private static void AddPlacementLane(JsonObject sample, string basis = "narrative", string confidence = "veryLow")
+    {
+        var item = Item(sample, "iran", "periods", "medes").DeepClone().AsObject();
+        item["key"] = "rostam";
+        item["label"] = "Rostam";
+        item["placement"] = new JsonObject { ["basis"] = basis, ["confidence"] = confidence, ["explanation"] = "Placed by the reigns of the poem." };
+        sample["lanes"]!.AsArray().Add(new JsonObject { ["key"] = "story", ["label"] = "The story", ["periods"] = new JsonArray(item), ["events"] = new JsonArray() });
+    }
+
+    [Fact]
+    public void A_hypothetical_placement_is_read_in_a_lane_of_its_own()
+    {
+        var comparison = Read(sample => AddPlacementLane(sample), translation =>
+        {
+            translation["lanes"]!["story"] = "داستان";
+            translation["items"]!["rostam"] = new JsonObject { ["label"] = "رستم", ["placement"] = "به پادشاهی‌های شعر نهاده شده." };
+        });
+
+        var story = comparison.Lanes.Single(lane => lane.Key == "story");
+        var placement = Assert.Single(story.Periods).Placement!;
+        Assert.True(story.IsHypothetical);
+        Assert.Equal(PlacementBasis.Narrative, placement.Basis);
+        Assert.Equal(PlacementConfidence.VeryLow, placement.Confidence);
+        Assert.Equal("به پادشاهی‌های شعر نهاده شده.", Text(placement.Explanation!, "fa"));
+        Assert.All(comparison.Lanes.Where(lane => lane.Key != "story"), lane => Assert.False(lane.IsHypothetical));
+    }
+
+    [Fact]
+    public void A_placement_never_mixes_with_dates_and_says_what_it_rests_on()
+    {
+        Assert.Equal(
+            ["the lane \"iran\" holds hypothetical placements and dated statements; a placement stands in a lane of placements of its own (ADR 0028)."],
+            Problems(sample => Item(sample, "iran", "periods", "medes")["placement"] = new JsonObject { ["basis"] = "narrative", ["confidence"] = "low" }));
+        Assert.Equal(
+            ["the placement of \"rostam\" has the unknown basis \"legend\"; it is narrative, synchronism or editorialHypothesis."],
+            Problems(sample => AddPlacementLane(sample, basis: "legend")));
+        Assert.Equal(
+            ["the placement of \"rostam\" has the unknown confidence \"high\"; it is veryLow, low or medium – a placement never has more."],
+            Problems(sample => AddPlacementLane(sample, confidence: "high")));
+    }
+
     [Fact]
     public void A_refusal_of_a_file_names_the_file()
     {

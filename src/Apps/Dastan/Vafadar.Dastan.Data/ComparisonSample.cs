@@ -165,6 +165,17 @@ public static partial class ComparisonSample
             }
         });
         var lanes = document.Lanes.Select(lane => ReadLane(lane, texts, problems, list)).ToList();
+
+        // A hypothetical placement in time is never a date of history (ADR 0028): it stands in a lane of placements of
+        // its own, so that no lane mixes what is dated with what is placed.
+        foreach (var lane in document.Lanes)
+        {
+            var items = lane.Periods.Concat(lane.Events).ToList();
+            if (items.Any(item => item.Placement is not null) && items.Any(item => item.Placement is null))
+            {
+                problems.Add($"the lane \"{lane.Key}\" holds hypothetical placements and dated statements; a placement stands in a lane of placements of its own (ADR 0028).");
+            }
+        }
         if (problems.Count > 0)
         {
             throw new SampleFormatException(problems);
@@ -353,6 +364,7 @@ public static partial class ComparisonSample
                     Sources = [.. period.SourceIds.Select(id => new SourceId(id))],
                     Review = Review(period.ReviewStatus, period.Key, problems),
                     Kinds = Kinds(period, EntityTypes.Period, problems, kinds),
+                    Placement = Placement(period, translations, problems),
                 };
             }),
         ],
@@ -367,9 +379,51 @@ public static partial class ComparisonSample
                 Sources = [.. single.SourceIds.Select(id => new SourceId(id))],
                 Review = Review(single.ReviewStatus, single.Key, problems),
                 Kinds = Kinds(single, EntityTypes.Event, problems, kinds),
+                Placement = Placement(single, translations, problems),
             }),
         ],
     };
+
+    // What makes an item a hypothetical placement in time (ADR 0028), in the words of the collections: what it rests on,
+    // how much confidence it has – never more than medium – and why, in a sentence that may be translated.
+    private static HypotheticalPlacement? Placement(ItemDocument item, List<TranslationDocument> translations, List<string> problems)
+    {
+        if (item.Placement is not { } placement)
+        {
+            return null;
+        }
+
+        PlacementBasis? basis = placement.Basis switch
+        {
+            "narrative" => PlacementBasis.Narrative,
+            "synchronism" => PlacementBasis.Synchronism,
+            "editorialHypothesis" => PlacementBasis.EditorialHypothesis,
+            _ => null,
+        };
+        PlacementConfidence? confidence = placement.Confidence switch
+        {
+            "veryLow" => PlacementConfidence.VeryLow,
+            "low" => PlacementConfidence.Low,
+            "medium" => PlacementConfidence.Medium,
+            _ => null,
+        };
+        if (basis is null)
+        {
+            problems.Add($"the placement of \"{item.Key}\" has the unknown basis \"{placement.Basis}\"; it is narrative, synchronism or editorialHypothesis.");
+        }
+
+        if (confidence is null)
+        {
+            problems.Add($"the placement of \"{item.Key}\" has the unknown confidence \"{placement.Confidence}\"; it is veryLow, low or medium – a placement never has more.");
+        }
+
+        return basis is null || confidence is null ? null : new HypotheticalPlacement
+        {
+            Basis = basis.Value,
+            Confidence = confidence.Value,
+            Explanation = placement.Explanation is null ? null : Localized(placement.Explanation, translations, translation => translation.Items.GetValueOrDefault(item.Key)?.Placement),
+        };
+    }
 
     private static ReviewStatus Review(string name, string key, List<string> problems)
     {
@@ -499,6 +553,17 @@ public static partial class ComparisonSample
         public required string ReviewStatus { get; init; }
 
         public List<string>? Kinds { get; init; }
+
+        public PlacementDocument? Placement { get; init; }
+    }
+
+    private sealed class PlacementDocument
+    {
+        public required string Basis { get; init; }
+
+        public required string Confidence { get; init; }
+
+        public string? Explanation { get; init; }
     }
 
     private sealed class TranslationDocument
@@ -527,5 +592,7 @@ public static partial class ComparisonSample
         public required string Label { get; init; }
 
         public string? Summary { get; init; }
+
+        public string? Placement { get; init; }
     }
 }

@@ -49,6 +49,12 @@ public sealed class ComparisonPeriod
 
     /// <summary>Gets the kinds of the item (ADR 0029): a war, a drought, a reign. Empty while the comparison is not classified.</summary>
     public ImmutableArray<Kind> Kinds { get; init; } = [];
+
+    /// <summary>
+    /// Gets what makes the item a hypothetical placement in time (ADR 0028), or <see langword="null"/> for a statement of
+    /// history. A placement stands only in a lane of placements (<see cref="ComparisonLane.IsHypothetical"/>), drawn apart.
+    /// </summary>
+    public HypotheticalPlacement? Placement { get; init; }
 }
 
 /// <summary>A single event of a lane, with the time it is stated to have happened.</summary>
@@ -74,6 +80,12 @@ public sealed class ComparisonEvent
 
     /// <summary>Gets the kinds of the item (ADR 0029): a war, a drought, a reign. Empty while the comparison is not classified.</summary>
     public ImmutableArray<Kind> Kinds { get; init; } = [];
+
+    /// <summary>
+    /// Gets what makes the item a hypothetical placement in time (ADR 0028), or <see langword="null"/> for a statement of
+    /// history. A placement stands only in a lane of placements (<see cref="ComparisonLane.IsHypothetical"/>), drawn apart.
+    /// </summary>
+    public HypotheticalPlacement? Placement { get; init; }
 }
 
 /// <summary>One of the subjects that are compared, with its periods and its single events.</summary>
@@ -90,6 +102,12 @@ public sealed class ComparisonLane
 
     /// <summary>Gets the single events, in the order of the editors.</summary>
     public required ImmutableArray<ComparisonEvent> Events { get; init; }
+
+    /// <summary>
+    /// Gets whether the lane is a lane of hypothetical placements in time (ADR 0028): it holds at least one item and only
+    /// placements. Such a lane is drawn apart and says what it is; it is no history beside the others.
+    /// </summary>
+    public bool IsHypothetical => (!Periods.IsEmpty || !Events.IsEmpty) && Periods.All(period => period.Placement is not null) && Events.All(single => single.Placement is not null);
 }
 
 /// <summary>
@@ -303,7 +321,7 @@ public static class ComparisonCharts
             {
                 if (Start(period.Time) is { } start && End(period.Time) is { } end && end.At > start.At)
                 {
-                    bands.Add(new TimelineBand(period.Key, text(period.Label), start.At, end.At, start.Approximate, end.Approximate) { IsDisputed = period.Review == ReviewStatus.Disputed });
+                    bands.Add(new TimelineBand(period.Key, text(period.Label), start.At, end.At, start.Approximate, end.Approximate) { IsDisputed = period.Review == ReviewStatus.Disputed, IsHypothetical = period.Placement is not null });
                 }
                 else
                 {
@@ -324,6 +342,7 @@ public static class ComparisonCharts
                     marks.Add(new TimelineMark(single.Key, callout?.Invoke(single) ?? text(single.Label), moment.At, moment.Approximate)
                     {
                         IsDisputed = single.Review == ReviewStatus.Disputed,
+                        IsHypothetical = single.Placement is not null,
                         WindowFrom = window?.From,
                         WindowTo = window?.To,
                     });

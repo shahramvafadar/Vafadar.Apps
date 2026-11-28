@@ -119,6 +119,11 @@ RenderFragment Lanes(string stage) => Steps(
 
 </TimelineLive>
 
+@if (Comparison.Lanes.Any(lane => lane.IsHypothetical))
+{
+    <p class="note">@T["Chart_PlacementLegend"]</p>
+}
+
 @if (Comparison.Lanes.Any(lane => lane.Periods.Any(period => period.Review == ReviewStatus.Disputed) || lane.Events.Any(single => single.Review == ReviewStatus.Disputed)))
 {
     <p class="note">@T["Disputed_Legend"]</p>
@@ -130,7 +135,11 @@ RenderFragment Lanes(string stage) => Steps(
     @foreach (var lane in Comparison.Lanes)
     {
         <table class="chart-table">
-            <caption><Loc Text="lane.Label" /></caption>
+            <caption><Loc Text="lane.Label" />@if (lane.IsHypothetical)
+                {
+                    @* A lane of hypothetical placements says what it is where it is read (ADR 0028). *@
+                    <span class="chart-summary">@T["Chart_PlacementLane"]</span>
+                }</caption>
             <thead>
                 <tr>
                     <th scope="col">@T["Chart_Col_What"]</th>
@@ -145,7 +154,7 @@ RenderFragment Lanes(string stage) => Steps(
                     @foreach (var period in lane.Periods)
                     {
                         <tr id="@($"item-{period.Key}")">
-                            @Row(period.Label, period.Summary, period.Time, period.Review, period.Sources)
+                            @Row(period.Label, period.Summary, period.Time, period.Review, period.Sources, period.Placement)
                         </tr>
                     }
                 </tbody>
@@ -157,7 +166,7 @@ RenderFragment Lanes(string stage) => Steps(
                     @foreach (var single in lane.Events)
                     {
                         <tr id="@($"item-{single.Key}")">
-                            @Row(single.Label, single.Summary, single.Time, single.Review, single.Sources)
+                            @Row(single.Label, single.Summary, single.Time, single.Review, single.Sources, single.Placement)
                         </tr>
                     }
                 </tbody>
@@ -316,13 +325,22 @@ RenderFragment Lanes(string stage) => Steps(
         ? @<span class="choice" aria-disabled="true"><span aria-hidden="true">@name</span><span class="visually-hidden">@string.Format(CultureInfo.CurrentCulture, T["Stage_NotAvailable"], name)</span></span>
         : @<a class="choice" href="@AddressOf(state)">@name</a>;
 
-    private RenderFragment Row(LocalizedText label, LocalizedText? summary, TemporalExpression time, ReviewStatus review, System.Collections.Immutable.ImmutableArray<SourceId> sources) =>
+    private RenderFragment Row(LocalizedText label, LocalizedText? summary, TemporalExpression time, ReviewStatus review, System.Collections.Immutable.ImmutableArray<SourceId> sources, HypotheticalPlacement? placement = null) =>
         @<text>
             <th scope="row">
                 <Loc Text="label" />
                 @if (summary is not null)
                 {
                     <span class="chart-summary"><Loc Text="summary" /></span>
+                }
+                @if (placement is not null)
+                {
+                    @* What a placement rests on and how sure it is, in the words of the page of a name (ADR 0028). *@
+                    <span class="chart-summary placement-line">@string.Format(CultureInfo.CurrentCulture, T["Placement_Line"], TimeText.Of(time, Visitor, T), T[$"Placement_Basis_{placement.Basis}"], T[$"Placement_Confidence_{placement.Confidence}"])</span>
+                    @if (placement.Explanation is { } explanation)
+                    {
+                        <span class="chart-summary"><Loc Text="explanation" /></span>
+                    }
                 }
             </th>
             <td>@TimeText.Of(time, Visitor, T)</td>

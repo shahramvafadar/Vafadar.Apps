@@ -4698,4 +4698,13 @@
   <data name="Search_Kinds" xml:space="preserve">
     <value>Of these kinds</value>
   </data>
+  <data name="Placement_Mark" xml:space="preserve">
+    <value>hypothetical placement, not a date of history</value>
+  </data>
+  <data name="Chart_PlacementLane" xml:space="preserve">
+    <value>Hypothetical placements in time – not dates of history.</value>
+  </data>
+  <data name="Chart_PlacementLegend" xml:space="preserve">
+    <value>A hatched lane holds hypothetical placements in time: times given to figures of legend that have no date of history, with what they rest on and how much confidence they have. They stand apart from the lanes of history and are never read as dates.</value>
+  </data>
 </root>

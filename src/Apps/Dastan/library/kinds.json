@@ -173,6 +173,15 @@
       "icon": "learning"
     },
     {
+      "key": "birth",
+      "label": "A birth",
+      "meaning": "Someone is born – of history, or of a story, where the birth is placed and not dated.",
+      "types": [
+        "event"
+      ],
+      "icon": "family"
+    },
+    {
       "key": "death",
       "label": "Death",
       "meaning": "The death of somebody, as an event of its own.",
