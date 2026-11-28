@@ -17568,5 +17568,71 @@
     }
   ],
   "events": [],
-  "media": []
+  "media": [
+    {
+      "id": "media-dastan-map-ancient-china",
+      "type": "image",
+      "label": "The places of the history of China",
+      "url": "../media/dastan-map-ancient-china.svg",
+      "sourceUrl": null,
+      "creator": "Original Dastan project diagram using geometric shapes and text",
+      "rights": {
+        "status": "original_project_content",
+        "license": null,
+        "statement": "Original explanatory map prepared for this project from the positions of the collection. No third-party map, artwork or photograph is included; cited source publications retain their own terms.",
+        "checkedAt": "2026-11-28"
+      },
+      "depictedEntityIds": [
+        "place-anyang",
+        "place-zhengzhou",
+        "place-hao",
+        "place-luoyang",
+        "place-xianyang",
+        "place-changan",
+        "place-kashgar",
+        "place-jiankang",
+        "place-kaifeng"
+      ],
+      "depictedEventIds": [],
+      "depictedContext": {
+        "kind": "present_day_explanatory_diagram",
+        "worldId": "world-ancient-china",
+        "scope": "Where the places of the collection lie, by their positions; no borders, coastlines or dates.",
+        "calendarDate": null
+      },
+      "creationDate": {
+        "label": "2026-11-28",
+        "date": "2026-11-28",
+        "calendar": "Gregorian",
+        "precision": "day",
+        "approximate": false,
+        "refersTo": "diagram_creation",
+        "era": "CE"
+      },
+      "spoilerLevel": 0,
+      "status": "local_content_sample_created",
+      "sourceIds": [
+        "src-geonames-1785294",
+        "src-geonames-1784658",
+        "src-geonames-1790630",
+        "src-geonames-1801792",
+        "src-geonames-1790353",
+        "src-geonames-1280849",
+        "src-geonames-1799962",
+        "src-geonames-1804879"
+      ],
+      "caption": "A present-day map of the places of the history of China, drawn from the positions of the collection.",
+      "altText": "Map of points: Anyang (36.1° N, 114.4° E); Zhengzhou (34.8° N, 113.6° E); Hao (34.3° N, 108.9° E); Luoyang (34.7° N, 112.4° E); Xianyang (34.3° N, 108.7° E); Chang’an (34.3° N, 108.9° E); Kashgar (39.5° N, 76.0° E); Jiankang (Nanjing) (32.1° N, 118.8° E); Kaifeng (34.8° N, 114.3° E).",
+      "altTextStatus": "project_authored_for_exact_diagram",
+      "deliveryStatus": "bundled_local_image_not_product_delivery_or_access_control",
+      "digitalCaptureDate": null,
+      "uploadDate": null,
+      "publicationDate": null,
+      "sharedAt": null,
+      "demoRenderEligibility": {
+        "allowed": true,
+        "reason": "Original local explanatory diagram; still requires the reader boundary."
+      }
+    }
+  ]
 }

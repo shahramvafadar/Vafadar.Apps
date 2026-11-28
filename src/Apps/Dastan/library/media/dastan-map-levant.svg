@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="578" viewBox="0 0 1500 578" role="img" aria-label="The places of the history of the Levant">
+<rect width="1500" height="578" fill="#ffffff"/>
+<text x="750" y="34" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="20" fill="#173344">The places of the history of the Levant</text>
+<text x="750" y="58" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#5A6870">Original explanatory diagram · positions of the collection (Pleiades), equirectangular, no coastlines</text>
+<line x1="60.903539639826114" y1="80" x2="60.903539639826114" y2="568" stroke="#E3ECEA"/><text x="63.903539639826114" y="564" font-family="DejaVu Sans, sans-serif" font-size="11" fill="#8A989E">10°E</text>
+<line x1="319.6491409646036" y1="80" x2="319.6491409646036" y2="568" stroke="#E3ECEA"/><text x="322.6491409646036" y="564" font-family="DejaVu Sans, sans-serif" font-size="11" fill="#8A989E">15°E</text>
+<line x1="578.394742289381" y1="80" x2="578.394742289381" y2="568" stroke="#E3ECEA"/><text x="581.394742289381" y="564" font-family="DejaVu Sans, sans-serif" font-size="11" fill="#8A989E">20°E</text>
+<line x1="837.1403436141585" y1="80" x2="837.1403436141585" y2="568" stroke="#E3ECEA"/><text x="840.1403436141585" y="564" font-family="DejaVu Sans, sans-serif" font-size="11" fill="#8A989E">25°E</text>
+<line x1="1095.885944938936" y1="80" x2="1095.885944938936" y2="568" stroke="#E3ECEA"/><text x="1098.885944938936" y="564" font-family="DejaVu Sans, sans-serif" font-size="11" fill="#8A989E">30°E</text>
+<line x1="1354.6315462637135" y1="80" x2="1354.6315462637135" y2="568" stroke="#E3ECEA"/><text x="1357.6315462637135" y="564" font-family="DejaVu Sans, sans-serif" font-size="11" fill="#8A989E">35°E</text>
+<line x1="0" y1="253.51997516042215" x2="1500" y2="253.51997516042215" stroke="#E3ECEA"/><text x="4" y="250.51997516042215" font-family="DejaVu Sans, sans-serif" font-size="11" fill="#8A989E">35°N</text>
+<circle cx="77.6" cy="157.6" r="4" fill="#37756B"/><text x="85.6" y="161.6" font-family="DejaVu Sans, sans-serif" font-size="12" fill="#173344">Carthage</text>
+<circle cx="1283.8" cy="257.6" r="4" fill="#37756B"/><text x="1291.8" y="261.6" font-family="DejaVu Sans, sans-serif" font-size="12" fill="#173344">Kition</text>
+<circle cx="1388.1" cy="299.1" r="4" fill="#37756B"/><text x="1396.1" y="303.1" font-family="DejaVu Sans, sans-serif" font-size="12" fill="#173344">Byblos</text>
+<circle cx="1422.4" cy="330.5" r="4" fill="#37756B"/><text x="1430.4" y="334.5" font-family="DejaVu Sans, sans-serif" font-size="12" fill="#173344">Damascus</text>
+<circle cx="1365.1" cy="343.1" r="4" fill="#37756B"/><text x="1373.1" y="347.1" font-family="DejaVu Sans, sans-serif" font-size="12" fill="#173344">Tyre</text>
+<circle cx="1366.8" cy="420.3" r="4" fill="#37756B"/><text x="1374.8" y="424.3" font-family="DejaVu Sans, sans-serif" font-size="12" fill="#173344">Jerusalem</text>
+</svg>

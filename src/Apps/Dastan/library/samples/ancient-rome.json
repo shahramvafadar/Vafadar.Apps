@@ -28070,5 +28070,86 @@
     }
   ],
   "events": [],
-  "media": []
+  "media": [
+    {
+      "id": "media-dastan-map-ancient-rome",
+      "type": "image",
+      "label": "The places of the history of Rome",
+      "url": "../media/dastan-map-ancient-rome.svg",
+      "sourceUrl": null,
+      "creator": "Original Dastan project diagram using geometric shapes and text",
+      "rights": {
+        "status": "original_project_content",
+        "license": null,
+        "statement": "Original explanatory map prepared for this project from the positions of the collection. No third-party map, artwork or photograph is included; cited source publications retain their own terms.",
+        "checkedAt": "2026-11-28"
+      },
+      "depictedEntityIds": [
+        "place-rome",
+        "place-ostia",
+        "place-pompeii",
+        "place-cannae",
+        "place-antium",
+        "place-narnia",
+        "place-falacrinae",
+        "place-carthage",
+        "place-zama",
+        "place-alexandria",
+        "place-actium",
+        "place-philippi",
+        "place-pharsalus",
+        "place-carrhae",
+        "place-jerusalem",
+        "place-antioch",
+        "place-lugdunum",
+        "place-constantinople",
+        "place-palmyra",
+        "place-milvian-bridge",
+        "place-alba-longa",
+        "place-veii",
+        "place-pithecusae",
+        "place-cumae"
+      ],
+      "depictedEventIds": [],
+      "depictedContext": {
+        "kind": "present_day_explanatory_diagram",
+        "worldId": "world-ancient-rome",
+        "scope": "Where the places of the collection lie, by their positions; no borders, coastlines or dates.",
+        "calendarDate": null
+      },
+      "creationDate": {
+        "label": "2026-11-28",
+        "date": "2026-11-28",
+        "calendar": "Gregorian",
+        "precision": "day",
+        "approximate": false,
+        "refersTo": "diagram_creation",
+        "era": "CE"
+      },
+      "spoilerLevel": 0,
+      "status": "local_content_sample_created",
+      "sourceIds": [
+        "src-pleiades-423025",
+        "src-pleiades-422995",
+        "src-pleiades-433032",
+        "src-pleiades-442523",
+        "src-pleiades-422837",
+        "src-pleiades-413225",
+        "src-pleiades-413251",
+        "src-pleiades-314921"
+      ],
+      "caption": "A present-day map of the places of the history of Rome, drawn from the positions of the collection.",
+      "altText": "Map of points: Rome (41.9° N, 12.5° E); Ostia (41.8° N, 12.3° E); Pompeii (40.7° N, 14.5° E); Cannae (41.3° N, 16.2° E); Antium (41.4° N, 12.6° E); Narnia (42.5° N, 12.5° E); Falacrinae (42.6° N, 13.2° E); Carthage (36.9° N, 10.3° E); Zama (36.1° N, 9.3° E); Alexandria (31.2° N, 29.9° E); Actium (38.9° N, 20.7° E); Philippi (41.0° N, 24.3° E); Pharsalus (39.3° N, 22.4° E); Carrhae (36.9° N, 39.0° E); Jerusalem (31.8° N, 35.2° E); Antioch (36.2° N, 36.2° E); Lugdunum (45.8° N, 4.8° E); Constantinople (41.0° N, 29.0° E); Palmyra (34.6° N, 38.3° E); The Milvian Bridge (41.9° N, 12.5° E); Alba Longa (41.7° N, 12.6° E); Veii (42.0° N, 12.4° E); Pithecusae (40.8° N, 13.9° E); Cumae (40.8° N, 14.1° E).",
+      "altTextStatus": "project_authored_for_exact_diagram",
+      "deliveryStatus": "bundled_local_image_not_product_delivery_or_access_control",
+      "digitalCaptureDate": null,
+      "uploadDate": null,
+      "publicationDate": null,
+      "sharedAt": null,
+      "demoRenderEligibility": {
+        "allowed": true,
+        "reason": "Original local explanatory diagram; still requires the reader boundary."
+      }
+    }
+  ]
 }

@@ -702,7 +702,8 @@
       "summary": "The capital founded by Artaxias in 188 BCE on the advice of Hannibal; sacked by Corbulo in 58 CE.",
       "sourceIds": [
         "src-livius-place-armenia",
-        "src-livius-place-artaxata"
+        "src-livius-place-artaxata",
+        "src-pleiades-874361"
       ],
       "spoilerLevel": 0,
       "facts": [
@@ -721,7 +722,12 @@
           "fact": "partOf",
           "entityId": "subject-armenia"
         }
-      ]
+      ],
+      "position": {
+        "latitude": 39.8819,
+        "longitude": 44.5752,
+        "precision": "approximate"
+      }
     },
     {
       "id": "place-tigranocerta",
@@ -733,7 +739,8 @@
       "label": "Tigranocerta",
       "summary": "The younger capital of Armenia on the Nymphius, built by Tigranes the Great.",
       "sourceIds": [
-        "src-livius-place-armenia"
+        "src-livius-place-armenia",
+        "src-pleiades-874774"
       ],
       "spoilerLevel": 0,
       "facts": [
@@ -741,7 +748,12 @@
           "fact": "partOf",
           "entityId": "subject-armenia"
         }
-      ]
+      ],
+      "position": {
+        "latitude": 37.977,
+        "longitude": 41.382,
+        "precision": "approximate"
+      }
     },
     {
       "id": "event-armenian-revolt-521",
@@ -2154,8 +2166,77 @@
       "kind": "scholarly_reference",
       "accessedAt": "2026-11-28",
       "spoilerLevel": 0
+    },
+    {
+      "id": "src-pleiades-874361",
+      "title": "Pleiades: Artaxata",
+      "url": "https://pleiades.stoa.org/places/874361",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-pleiades-874774",
+      "title": "Pleiades: Tigranocerta/Cholimma/Chlomaron",
+      "url": "https://pleiades.stoa.org/places/874774",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
     }
   ],
   "events": [],
-  "media": []
+  "media": [
+    {
+      "id": "media-dastan-map-armenia",
+      "type": "image",
+      "label": "The places of the history of Armenia",
+      "url": "../media/dastan-map-armenia.svg",
+      "sourceUrl": null,
+      "creator": "Original Dastan project diagram using geometric shapes and text",
+      "rights": {
+        "status": "original_project_content",
+        "license": null,
+        "statement": "Original explanatory map prepared for this project from the positions of the collection. No third-party map, artwork or photograph is included; cited source publications retain their own terms.",
+        "checkedAt": "2026-11-28"
+      },
+      "depictedEntityIds": [
+        "place-artaxata",
+        "place-tigranocerta"
+      ],
+      "depictedEventIds": [],
+      "depictedContext": {
+        "kind": "present_day_explanatory_diagram",
+        "worldId": "world-armenia",
+        "scope": "Where the places of the collection lie, by their positions; no borders, coastlines or dates.",
+        "calendarDate": null
+      },
+      "creationDate": {
+        "label": "2026-11-28",
+        "date": "2026-11-28",
+        "calendar": "Gregorian",
+        "precision": "day",
+        "approximate": false,
+        "refersTo": "diagram_creation",
+        "era": "CE"
+      },
+      "spoilerLevel": 0,
+      "status": "local_content_sample_created",
+      "sourceIds": [
+        "src-pleiades-874361",
+        "src-pleiades-874774"
+      ],
+      "caption": "A present-day map of the places of the history of Armenia, drawn from the positions of the collection.",
+      "altText": "Map of points: Artaxata (39.9° N, 44.6° E); Tigranocerta (38.0° N, 41.4° E).",
+      "altTextStatus": "project_authored_for_exact_diagram",
+      "deliveryStatus": "bundled_local_image_not_product_delivery_or_access_control",
+      "digitalCaptureDate": null,
+      "uploadDate": null,
+      "publicationDate": null,
+      "sharedAt": null,
+      "demoRenderEligibility": {
+        "allowed": true,
+        "reason": "Original local explanatory diagram; still requires the reader boundary."
+      }
+    }
+  ]
 }
