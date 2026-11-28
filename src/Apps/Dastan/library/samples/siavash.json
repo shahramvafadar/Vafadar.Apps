@@ -207,6 +207,45 @@
       "kind": "primary_literary_text_transcription",
       "accessedAt": "2026-11-23",
       "spoilerLevel": 0
+    },
+    {
+      "id": "src-met-open-access",
+      "title": "The Met Open Access policy",
+      "url": "https://www.metmuseum.org/hubs/open-access",
+      "kind": "institutional_rights_policy",
+      "accessedAt": "2026-11-28",
+      "passageLocator": "CC0 availability for eligible images and basic data.",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-met-450576",
+      "title": "Met object 450576",
+      "url": "https://www.metmuseum.org/art/collection/search/450576",
+      "kind": "museum_object_record",
+      "accessedAt": "2026-11-28",
+      "passageLocator": "Object metadata and Public Domain marker. Do not use the catalog narrative as the base text.",
+      "spoilerLevel": 1,
+      "reuseNote": "Reference and original paraphrase only; no complete page, modern translation, or AI-generated summary copied."
+    },
+    {
+      "id": "src-met-451414",
+      "title": "Met object 451414",
+      "url": "https://www.metmuseum.org/art/collection/search/451414",
+      "kind": "museum_object_record",
+      "accessedAt": "2026-11-28",
+      "passageLocator": "Object metadata and Public Domain marker. Do not use the catalog narrative as the base text.",
+      "spoilerLevel": 2,
+      "reuseNote": "Reference and original paraphrase only; no complete page, modern translation, or AI-generated summary copied."
+    },
+    {
+      "id": "src-met-452138",
+      "title": "Met object 452138",
+      "url": "https://www.metmuseum.org/art/collection/search/452138",
+      "kind": "museum_object_record",
+      "accessedAt": "2026-11-28",
+      "passageLocator": "Object metadata and Public Domain marker. Do not use the catalog narrative as the base text.",
+      "spoilerLevel": 5,
+      "reuseNote": "Reference and original paraphrase only; no complete page, modern translation, or AI-generated summary copied."
     }
   ],
   "entities": [
@@ -3349,5 +3388,179 @@
       ]
     }
   ],
-  "media": []
+  "media": [
+    {
+      "id": "media-met-450576",
+      "type": "image",
+      "label": "The fire ordeal of Siavash",
+      "url": "https://images.metmuseum.org/CRDImages/is/original/DP164658.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/450576",
+      "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
+      "rights": {
+        "status": "verified_open_access_metadata",
+        "license": "CC0-1.0",
+        "statement": "The Met collection API marks the object Public Domain; the Met Open Access policy applies CC0 to eligible images and basic data. This does not license all prose on the website.",
+        "sourceUrl": "https://www.metmuseum.org/hubs/open-access",
+        "checkedAt": "2026-11-28"
+      },
+      "depictedEntityIds": [
+        "character-siavash"
+      ],
+      "depictedEventIds": [],
+      "depictedContext": {
+        "kind": "later_artwork_of_literary_narrative",
+        "worldId": "world-shahnameh",
+        "scope": "A later manuscript painting of a scene of this story, catalogued by the museum as “The Fire Ordeal of Siyavush”.",
+        "calendarDate": null
+      },
+      "creationDate": {
+        "label": "dated 887 AH/1482 CE",
+        "year": 1481,
+        "calendar": null,
+        "precision": "year",
+        "approximate": true,
+        "refersTo": "artwork_creation",
+        "uncertaintyBounds": null,
+        "era": "CE",
+        "calendarStatus": "not_specified_in_catalogue_metadata"
+      },
+      "spoilerLevel": 1,
+      "status": "external_reference_metadata_verified",
+      "sourceIds": [
+        "src-met-450576",
+        "src-met-open-access"
+      ],
+      "catalogTitle": "\"The Fire Ordeal of Siyavush\", Folio from a Shahnama (Book of Kings) of Firdausi",
+      "accessionNumber": "45.150",
+      "creditLine": "Rogers Fund, 1945",
+      "caption": "A manuscript painting of the fire ordeal of Siavash, dated 887 AH/1482 CE.",
+      "altText": "Manuscript painting catalogued as \"The Fire Ordeal of Siyavush\"; detailed visual description pending image review.",
+      "altTextStatus": "draft_pending_visual_review",
+      "deliveryStatus": "external_reference_only_not_bundled",
+      "digitalCaptureDate": null,
+      "uploadDate": null,
+      "publicationDate": null,
+      "sharedAt": null,
+      "demoRenderEligibility": {
+        "allowed": false,
+        "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      }
+    },
+    {
+      "id": "media-met-451414",
+      "type": "image",
+      "label": "Siavash plays polo before Afrasiab",
+      "url": "https://images.metmuseum.org/CRDImages/is/original/sf57-51-35r.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/451414",
+      "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
+      "rights": {
+        "status": "verified_open_access_metadata",
+        "license": "CC0-1.0",
+        "statement": "The Met collection API marks the object Public Domain; the Met Open Access policy applies CC0 to eligible images and basic data. This does not license all prose on the website.",
+        "sourceUrl": "https://www.metmuseum.org/hubs/open-access",
+        "checkedAt": "2026-11-28"
+      },
+      "depictedEntityIds": [
+        "character-siavash",
+        "character-afrasiab"
+      ],
+      "depictedEventIds": [],
+      "depictedContext": {
+        "kind": "later_artwork_of_literary_narrative",
+        "worldId": "world-shahnameh",
+        "scope": "A later manuscript painting of a scene of this story, catalogued by the museum as “Siyavush Displays his Skill at Polo before Afrasiyab”.",
+        "calendarDate": null
+      },
+      "creationDate": {
+        "label": "dated 741 AH/1341 CE",
+        "year": 1341,
+        "calendar": null,
+        "precision": "year",
+        "approximate": false,
+        "refersTo": "artwork_creation",
+        "uncertaintyBounds": null,
+        "era": "CE",
+        "calendarStatus": "not_specified_in_catalogue_metadata"
+      },
+      "spoilerLevel": 2,
+      "status": "external_reference_metadata_verified",
+      "sourceIds": [
+        "src-met-451414",
+        "src-met-open-access"
+      ],
+      "catalogTitle": "\"Siyavush Displays his Skill at Polo before Afrasiyab,\" Folio from a Shahnama (Book of Kings)",
+      "accessionNumber": "57.51.35",
+      "creditLine": "Cora Timken Burnett Collection of Persian Miniatures and Other Persian Art Objects, Bequest of Cora Timken Burnett, 1956",
+      "caption": "A manuscript painting of siavash plays polo before Afrasiab, dated 741 AH/1341 CE.",
+      "altText": "Manuscript painting catalogued as \"Siyavush Displays his Skill at Polo before Afrasiyab,\" Folio from a Shahnama (Book of Kings); detailed visual description pending image review.",
+      "altTextStatus": "draft_pending_visual_review",
+      "deliveryStatus": "external_reference_only_not_bundled",
+      "digitalCaptureDate": null,
+      "uploadDate": null,
+      "publicationDate": null,
+      "sharedAt": null,
+      "demoRenderEligibility": {
+        "allowed": false,
+        "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      }
+    },
+    {
+      "id": "media-met-452138",
+      "type": "image",
+      "label": "Siavash tells Farangis his nightmare",
+      "url": "https://images.metmuseum.org/CRDImages/is/original/DP107145.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/452138",
+      "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
+      "rights": {
+        "status": "verified_open_access_metadata",
+        "license": "CC0-1.0",
+        "statement": "The Met collection API marks the object Public Domain; the Met Open Access policy applies CC0 to eligible images and basic data. This does not license all prose on the website.",
+        "sourceUrl": "https://www.metmuseum.org/hubs/open-access",
+        "checkedAt": "2026-11-28"
+      },
+      "depictedEntityIds": [
+        "character-siavash",
+        "character-farangis"
+      ],
+      "depictedEventIds": [],
+      "depictedContext": {
+        "kind": "later_artwork_of_literary_narrative",
+        "worldId": "world-shahnameh",
+        "scope": "A later manuscript painting of a scene of this story, catalogued by the museum as “Siyavush Recounts His Nightmare to Farangis”.",
+        "calendarDate": null
+      },
+      "creationDate": {
+        "label": "ca. 1525–30",
+        "year": 1500,
+        "calendar": null,
+        "precision": "year",
+        "approximate": true,
+        "refersTo": "artwork_creation",
+        "uncertaintyBounds": null,
+        "era": "CE",
+        "calendarStatus": "not_specified_in_catalogue_metadata"
+      },
+      "spoilerLevel": 5,
+      "status": "external_reference_metadata_verified",
+      "sourceIds": [
+        "src-met-452138",
+        "src-met-open-access"
+      ],
+      "catalogTitle": "\"Siyavush Recounts His Nightmare to Farangis\", Folio 195r from the Shahnama (Book of Kings) of Shah Tahmasp",
+      "accessionNumber": "1970.301.29",
+      "creditLine": "Gift of Arthur A. Houghton Jr., 1970",
+      "caption": "A manuscript painting of siavash tells Farangis his nightmare, ca. 1525–30.",
+      "altText": "Manuscript painting catalogued as \"Siyavush Recounts His Nightmare to Farangis\"; detailed visual description pending image review.",
+      "altTextStatus": "draft_pending_visual_review",
+      "deliveryStatus": "external_reference_only_not_bundled",
+      "digitalCaptureDate": null,
+      "uploadDate": null,
+      "publicationDate": null,
+      "sharedAt": null,
+      "demoRenderEligibility": {
+        "allowed": false,
+        "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      }
+    }
+  ]
 }

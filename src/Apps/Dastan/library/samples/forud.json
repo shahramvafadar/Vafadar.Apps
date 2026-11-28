@@ -324,6 +324,45 @@
       "kind": "primary_literary_text_transcription",
       "accessedAt": "2026-11-23",
       "spoilerLevel": 0
+    },
+    {
+      "id": "src-met-open-access",
+      "title": "The Met Open Access policy",
+      "url": "https://www.metmuseum.org/hubs/open-access",
+      "kind": "institutional_rights_policy",
+      "accessedAt": "2026-11-28",
+      "passageLocator": "CC0 availability for eligible images and basic data.",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-met-447306",
+      "title": "Met object 447306",
+      "url": "https://www.metmuseum.org/art/collection/search/447306",
+      "kind": "museum_object_record",
+      "accessedAt": "2026-11-28",
+      "passageLocator": "Object metadata and Public Domain marker. Do not use the catalog narrative as the base text.",
+      "spoilerLevel": 5,
+      "reuseNote": "Reference and original paraphrase only; no complete page, modern translation, or AI-generated summary copied."
+    },
+    {
+      "id": "src-met-453267",
+      "title": "Met object 453267",
+      "url": "https://www.metmuseum.org/art/collection/search/453267",
+      "kind": "museum_object_record",
+      "accessedAt": "2026-11-28",
+      "passageLocator": "Object metadata and Public Domain marker. Do not use the catalog narrative as the base text.",
+      "spoilerLevel": 5,
+      "reuseNote": "Reference and original paraphrase only; no complete page, modern translation, or AI-generated summary copied."
+    },
+    {
+      "id": "src-met-452144",
+      "title": "Met object 452144",
+      "url": "https://www.metmuseum.org/art/collection/search/452144",
+      "kind": "museum_object_record",
+      "accessedAt": "2026-11-28",
+      "passageLocator": "Object metadata and Public Domain marker. Do not use the catalog narrative as the base text.",
+      "spoilerLevel": 5,
+      "reuseNote": "Reference and original paraphrase only; no complete page, modern translation, or AI-generated summary copied."
     }
   ],
   "entities": [
@@ -3257,5 +3296,179 @@
       ]
     }
   ],
-  "media": []
+  "media": [
+    {
+      "id": "media-met-447306",
+      "type": "image",
+      "label": "Bizhan drives Forud back into his fort",
+      "url": "https://images.metmuseum.org/CRDImages/is/original/DP246523.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/447306",
+      "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
+      "rights": {
+        "status": "verified_open_access_metadata",
+        "license": "CC0-1.0",
+        "statement": "The Met collection API marks the object Public Domain; the Met Open Access policy applies CC0 to eligible images and basic data. This does not license all prose on the website.",
+        "sourceUrl": "https://www.metmuseum.org/hubs/open-access",
+        "checkedAt": "2026-11-28"
+      },
+      "depictedEntityIds": [
+        "character-bizhan",
+        "character-forud"
+      ],
+      "depictedEventIds": [],
+      "depictedContext": {
+        "kind": "later_artwork_of_literary_narrative",
+        "worldId": "world-shahnameh",
+        "scope": "A later manuscript painting of a scene of this story, catalogued by the museum as “Bizhan Forces Farud to Retreat into his Fort”.",
+        "calendarDate": null
+      },
+      "creationDate": {
+        "label": "ca. 1430–40",
+        "year": 1405,
+        "calendar": null,
+        "precision": "year",
+        "approximate": true,
+        "refersTo": "artwork_creation",
+        "uncertaintyBounds": null,
+        "era": "CE",
+        "calendarStatus": "not_specified_in_catalogue_metadata"
+      },
+      "spoilerLevel": 5,
+      "status": "external_reference_metadata_verified",
+      "sourceIds": [
+        "src-met-447306",
+        "src-met-open-access"
+      ],
+      "catalogTitle": "\"Bizhan Forces Farud to Retreat into his Fort\", Folio from a Shahnama (Book of Kings)",
+      "accessionNumber": "20.120.247",
+      "creditLine": "The Grinnell Collection, Bequest of William Milne Grinnell, 1920",
+      "caption": "A manuscript painting of bizhan drives Forud back into his fort, ca. 1430–40.",
+      "altText": "Manuscript painting catalogued as \"Bizhan Forces Farud to Retreat into his Fort\"; detailed visual description pending image review.",
+      "altTextStatus": "draft_pending_visual_review",
+      "deliveryStatus": "external_reference_only_not_bundled",
+      "digitalCaptureDate": null,
+      "uploadDate": null,
+      "publicationDate": null,
+      "sharedAt": null,
+      "demoRenderEligibility": {
+        "allowed": false,
+        "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      }
+    },
+    {
+      "id": "media-met-453267",
+      "type": "image",
+      "label": "The death of Forud",
+      "url": "https://images.metmuseum.org/CRDImages/is/original/DP215851.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/453267",
+      "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
+      "rights": {
+        "status": "verified_open_access_metadata",
+        "license": "CC0-1.0",
+        "statement": "The Met collection API marks the object Public Domain; the Met Open Access policy applies CC0 to eligible images and basic data. This does not license all prose on the website.",
+        "sourceUrl": "https://www.metmuseum.org/hubs/open-access",
+        "checkedAt": "2026-11-28"
+      },
+      "depictedEntityIds": [
+        "character-forud"
+      ],
+      "depictedEventIds": [],
+      "depictedContext": {
+        "kind": "later_artwork_of_literary_narrative",
+        "worldId": "world-shahnameh",
+        "scope": "A later manuscript painting of a scene of this story, catalogued by the museum as “Death of Farud”.",
+        "calendarDate": null
+      },
+      "creationDate": {
+        "label": "ca. 1610",
+        "year": 1585,
+        "calendar": null,
+        "precision": "year",
+        "approximate": true,
+        "refersTo": "artwork_creation",
+        "uncertaintyBounds": null,
+        "era": "CE",
+        "calendarStatus": "not_specified_in_catalogue_metadata"
+      },
+      "spoilerLevel": 5,
+      "status": "external_reference_metadata_verified",
+      "sourceIds": [
+        "src-met-453267",
+        "src-met-open-access"
+      ],
+      "catalogTitle": "\"Death of Farud\", Folio from a Shahnama (Book of Kings) of Firdausi",
+      "accessionNumber": "1985.405.1",
+      "creditLine": "Gift of Steven Kossak, The Kronos Collections, 1985",
+      "caption": "A manuscript painting of the death of Forud, ca. 1610.",
+      "altText": "Manuscript painting catalogued as \"Death of Farud\"; detailed visual description pending image review.",
+      "altTextStatus": "draft_pending_visual_review",
+      "deliveryStatus": "external_reference_only_not_bundled",
+      "digitalCaptureDate": null,
+      "uploadDate": null,
+      "publicationDate": null,
+      "sharedAt": null,
+      "demoRenderEligibility": {
+        "allowed": false,
+        "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      }
+    },
+    {
+      "id": "media-met-452144",
+      "type": "image",
+      "label": "The Iranians mourn Forud and Jarira",
+      "url": "https://images.metmuseum.org/CRDImages/is/original/DP107151.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/452144",
+      "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
+      "rights": {
+        "status": "verified_open_access_metadata",
+        "license": "CC0-1.0",
+        "statement": "The Met collection API marks the object Public Domain; the Met Open Access policy applies CC0 to eligible images and basic data. This does not license all prose on the website.",
+        "sourceUrl": "https://www.metmuseum.org/hubs/open-access",
+        "checkedAt": "2026-11-28"
+      },
+      "depictedEntityIds": [
+        "character-forud",
+        "character-jarira"
+      ],
+      "depictedEventIds": [],
+      "depictedContext": {
+        "kind": "later_artwork_of_literary_narrative",
+        "worldId": "world-shahnameh",
+        "scope": "A later manuscript painting of a scene of this story, catalogued by the museum as “The Iranians Mourn Farud and Jarira”.",
+        "calendarDate": null
+      },
+      "creationDate": {
+        "label": "ca. 1525–30",
+        "year": 1500,
+        "calendar": null,
+        "precision": "year",
+        "approximate": true,
+        "refersTo": "artwork_creation",
+        "uncertaintyBounds": null,
+        "era": "CE",
+        "calendarStatus": "not_specified_in_catalogue_metadata"
+      },
+      "spoilerLevel": 5,
+      "status": "external_reference_metadata_verified",
+      "sourceIds": [
+        "src-met-452144",
+        "src-met-open-access"
+      ],
+      "catalogTitle": "\"The Iranians Mourn Farud and Jarira\", Folio 236r from the Shahnama (Book of Kings) of Shah Tahmasp",
+      "accessionNumber": "1970.301.35",
+      "creditLine": "Gift of Arthur A. Houghton Jr., 1970",
+      "caption": "A manuscript painting of the Iranians mourn Forud and Jarira, ca. 1525–30.",
+      "altText": "Manuscript painting catalogued as \"The Iranians Mourn Farud and Jarira\"; detailed visual description pending image review.",
+      "altTextStatus": "draft_pending_visual_review",
+      "deliveryStatus": "external_reference_only_not_bundled",
+      "digitalCaptureDate": null,
+      "uploadDate": null,
+      "publicationDate": null,
+      "sharedAt": null,
+      "demoRenderEligibility": {
+        "allowed": false,
+        "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      }
+    }
+  ]
 }

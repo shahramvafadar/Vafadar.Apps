@@ -509,6 +509,35 @@
       "kind": "primary_literary_text_transcription",
       "accessedAt": "2026-11-23",
       "spoilerLevel": 0
+    },
+    {
+      "id": "src-met-open-access",
+      "title": "The Met Open Access policy",
+      "url": "https://www.metmuseum.org/hubs/open-access",
+      "kind": "institutional_rights_policy",
+      "accessedAt": "2026-11-28",
+      "passageLocator": "CC0 availability for eligible images and basic data.",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-met-451411",
+      "title": "Met object 451411",
+      "url": "https://www.metmuseum.org/art/collection/search/451411",
+      "kind": "museum_object_record",
+      "accessedAt": "2026-11-28",
+      "passageLocator": "Object metadata and Public Domain marker. Do not use the catalog narrative as the base text.",
+      "spoilerLevel": 0,
+      "reuseNote": "Reference and original paraphrase only; no complete page, modern translation, or AI-generated summary copied."
+    },
+    {
+      "id": "src-met-452046",
+      "title": "Met object 452046",
+      "url": "https://www.metmuseum.org/art/collection/search/452046",
+      "kind": "museum_object_record",
+      "accessedAt": "2026-11-28",
+      "passageLocator": "Object metadata and Public Domain marker. Do not use the catalog narrative as the base text.",
+      "spoilerLevel": 0,
+      "reuseNote": "Reference and original paraphrase only; no complete page, modern translation, or AI-generated summary copied."
     }
   ],
   "entities": [
@@ -1353,5 +1382,120 @@
       ]
     }
   ],
-  "media": []
+  "media": [
+    {
+      "id": "media-met-451411",
+      "type": "image",
+      "label": "Bahram Gur hunting with Azadeh",
+      "url": "https://images.metmuseum.org/CRDImages/is/original/DT200631.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/451411",
+      "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
+      "rights": {
+        "status": "verified_open_access_metadata",
+        "license": "CC0-1.0",
+        "statement": "The Met collection API marks the object Public Domain; the Met Open Access policy applies CC0 to eligible images and basic data. This does not license all prose on the website.",
+        "sourceUrl": "https://www.metmuseum.org/hubs/open-access",
+        "checkedAt": "2026-11-28"
+      },
+      "depictedEntityIds": [
+        "character-bahram-v"
+      ],
+      "depictedEventIds": [],
+      "depictedContext": {
+        "kind": "later_artwork_of_literary_narrative",
+        "worldId": "world-shahnameh",
+        "scope": "A later manuscript painting of a scene of this story, catalogued by the museum as “Bahram Gur Hunting with Azada”.",
+        "calendarDate": null
+      },
+      "creationDate": {
+        "label": "dated 753 AH/1352 CE",
+        "year": 1351,
+        "calendar": null,
+        "precision": "year",
+        "approximate": true,
+        "refersTo": "artwork_creation",
+        "uncertaintyBounds": null,
+        "era": "CE",
+        "calendarStatus": "not_specified_in_catalogue_metadata"
+      },
+      "spoilerLevel": 0,
+      "status": "external_reference_metadata_verified",
+      "sourceIds": [
+        "src-met-451411",
+        "src-met-open-access"
+      ],
+      "catalogTitle": "\"Bahram Gur Hunting with Azada\", Folio from a Shahnama (Book of Kings)",
+      "accessionNumber": "57.51.32",
+      "creditLine": "Cora Timken Burnett Collection of Persian Miniatures and Other Persian Art Objects, Bequest of Cora Timken Burnett, 1956",
+      "caption": "A manuscript painting of bahram Gur hunting with Azadeh, dated 753 AH/1352 CE.",
+      "altText": "Manuscript painting catalogued as \"Bahram Gur Hunting with Azada\"; detailed visual description pending image review.",
+      "altTextStatus": "draft_pending_visual_review",
+      "deliveryStatus": "external_reference_only_not_bundled",
+      "digitalCaptureDate": null,
+      "uploadDate": null,
+      "publicationDate": null,
+      "sharedAt": null,
+      "demoRenderEligibility": {
+        "allowed": false,
+        "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      }
+    },
+    {
+      "id": "media-met-452046",
+      "type": "image",
+      "label": "Bahram Gur and the daughters of Barzin",
+      "url": "https://images.metmuseum.org/CRDImages/is/original/DP159353.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/452046",
+      "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
+      "rights": {
+        "status": "verified_open_access_metadata",
+        "license": "CC0-1.0",
+        "statement": "The Met collection API marks the object Public Domain; the Met Open Access policy applies CC0 to eligible images and basic data. This does not license all prose on the website.",
+        "sourceUrl": "https://www.metmuseum.org/hubs/open-access",
+        "checkedAt": "2026-11-28"
+      },
+      "depictedEntityIds": [
+        "character-bahram-v"
+      ],
+      "depictedEventIds": [],
+      "depictedContext": {
+        "kind": "later_artwork_of_literary_narrative",
+        "worldId": "world-shahnameh",
+        "scope": "A later manuscript painting of a scene of this story, catalogued by the museum as “Bahram Gur Entertained by the Daughters of Barzin”.",
+        "calendarDate": null
+      },
+      "creationDate": {
+        "label": "1300–1330",
+        "year": 1275,
+        "calendar": null,
+        "precision": "year",
+        "approximate": true,
+        "refersTo": "artwork_creation",
+        "uncertaintyBounds": null,
+        "era": "CE",
+        "calendarStatus": "not_specified_in_catalogue_metadata"
+      },
+      "spoilerLevel": 0,
+      "status": "external_reference_metadata_verified",
+      "sourceIds": [
+        "src-met-452046",
+        "src-met-open-access"
+      ],
+      "catalogTitle": "\"Bahram Gur Entertained by the Daughters of Barzin\", Folio from a Shahnama (Book of Kings)",
+      "accessionNumber": "69.74.6",
+      "creditLine": "Rogers Fund, 1969",
+      "caption": "A manuscript painting of bahram Gur and the daughters of Barzin, 1300–1330.",
+      "altText": "Manuscript painting catalogued as \"Bahram Gur Entertained by the Daughters of Barzin\"; detailed visual description pending image review.",
+      "altTextStatus": "draft_pending_visual_review",
+      "deliveryStatus": "external_reference_only_not_bundled",
+      "digitalCaptureDate": null,
+      "uploadDate": null,
+      "publicationDate": null,
+      "sharedAt": null,
+      "demoRenderEligibility": {
+        "allowed": false,
+        "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      }
+    }
+  ]
 }
