@@ -54,11 +54,12 @@ characters with the identifiers the work and the other stories give them.
 | 1.9 | Rostam and Shaghad | shqad | |
 | 1.10 | Bahram Gur; Khosrow and Shirin; Bozorgmehr and chess | bahgoor, parviz, anooshirvan | the historical part, where it meets pass 2 |
 
-Done: 1.1 on 2026-11-27 (`library/samples/jamshid-zahhak-fereydun.json`, 35 steps in six reading stages, from Jamshid taking the throne to the crowning of Fereydun, with its Persian; not yet looked at in a browser). Done: 1.2 on 2026-11-27 (`library/samples/salm-tur-iraj.json`, 31 steps in six reading stages, from the birth of the three sons to the death of Fereydun, with its Persian; not yet looked at in a browser). Done: 1.3 on 2026-11-27 (`library/samples/zal-and-rudabeh.json`, 34 steps in six reading stages, from the birth of Zal to Sam's visit to the young Rostam, with its Persian; not yet looked at in a browser). Done: 1.4 on 2026-11-27 (`library/samples/haft-khan-rostam.json`, 27 steps in six reading stages; it takes in the whole war of Mazandaran, sections 1 to 17, since the seven labours make sense only with the king's capture before them and his victory after; with its Persian; not yet looked at in a browser). Done: 1.5 on 2026-11-27 (`library/samples/forud.json`, 32 steps in six reading stages, from the army given to Tus to Piran’s return to Khotan; it shares its people with the Siavash collection, and keeps the two warriors named Rivniz apart; with its Persian; not yet looked at in a browser).
+Done: 1.1 on 2026-11-27 (`library/samples/jamshid-zahhak-fereydun.json`, 35 steps in six reading stages, from Jamshid taking the throne to the crowning of Fereydun, with its Persian; not yet looked at in a browser). Done: 1.2 on 2026-11-27 (`library/samples/salm-tur-iraj.json`, 31 steps in six reading stages, from the birth of the three sons to the death of Fereydun, with its Persian; not yet looked at in a browser). Done: 1.3 on 2026-11-27 (`library/samples/zal-and-rudabeh.json`, 34 steps in six reading stages, from the birth of Zal to Sam's visit to the young Rostam, with its Persian; not yet looked at in a browser). Done: 1.4 on 2026-11-27 (`library/samples/haft-khan-rostam.json`, 27 steps in six reading stages; it takes in the whole war of Mazandaran, sections 1 to 17, since the seven labours make sense only with the king's capture before them and his victory after; with its Persian; not yet looked at in a browser). Done: 1.5 on 2026-11-27 (`library/samples/forud.json`, 32 steps in six reading stages, from the army given to Tus to Piran’s return to Khotan; it shares its people with the Siavash collection, and keeps the two warriors named Rivniz apart; with its Persian; not yet looked at in a browser). Done: 1.6 to 1.8 on 2026-11-28 by [the next content plan](content-plan-next.md), batch G5 – Bizhan and Manizheh (15 scenes), Akvan the demon (9, a story the list above did not name), the great war of Kay Khosrow (23, drawn from groups of its 47 sections) and Rostam and Esfandiar (24), each with a verse of its section as the quote of every scene. Left: 1.9 Rostam and Shaghad and 1.10 Bahram Gur, Khosrow and Shirin, Bozorgmehr and chess – planned in [the plan of the next goal](plan-next-goal.md).
 
 Alongside each: `spoilerPolicy.correspondences` between stories where a reader of one has certainly read a stage
 of another (Siavash before Forud; Rostam and Sohrab before Rostam and Esfandiar), and the same Persian review as
-pass 0.
+pass 0. Read on 2026-11-28 for the eleven stories (backlog E8): none is stated, because each story tells a stretch of
+the poem of its own and no stage of one retells a stage of another.
 
 About 10 collections, each 30–50 records and 20–35 steps. One collection a session.
 
@@ -93,6 +94,11 @@ Done: 2.1 on 2026-11-27 (`library/samples/ancient-iran.json` goes on to 651: the
 
 About 5 collections of 60–120 records.
 
+Done on 2026-11-28 by [the next content plan](content-plan-next.md), part N: Greece (3.1, carried to the Roman
+conquest), Egypt (3.2, from the beginning to the Arab conquest of 641), India (3.3, in part), and two that were not
+in this list, Mesopotamia and Anatolia. Left: 3.4 Central Asia and the Silk Road and 3.5 Armenia – planned in
+[the plan of the next goal](plan-next-goal.md).
+
 ## Pass 4 – other works
 
 The format of a work and its stories serves any literature. Candidates, one work collection each and then a story
@@ -116,10 +122,17 @@ Each needs its own base text that can be read and cited (Ganjoor for the Persian
 
 ## Pass 6 – comparisons
 
-* The kings of the Shahnameh's historical part against the Sasanian kings of history (after 2.1).
+* The kings of the Shahnameh's historical part against the Sasanian kings of history (after 2.1). Begun on
+  2026-11-28 as links rather than a comparison: 13 of the 29 Sasanian kings of the poem lead to the king of history
+  they portray (`portrayalOf`), each on a sentence of the Encyclopaedia Iranica.
 * Iran and Rome at war, 53 BCE to 628 CE.
 * Thinkers of the same centuries: Confucius, Laozi, the Greek philosophers, as far as sources date them.
 * The Silk Road: who reached whom, from Zhang Qian to Gan Ying and beyond.
+
+Done on 2026-11-28: three regional comparisons beside `iran-china-rome` – `near-east`, `mediterranean` and
+`asia` ([the review of the new histories](reviews/2026-11-28-new-histories-review.md)). The others are planned in
+[the plan of the next goal](plan-next-goal.md). What the library holds now is summed up in
+[the summary of the content](content-summary.md).
 
 ## Development the content needs
 

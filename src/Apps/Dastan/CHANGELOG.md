@@ -4,6 +4,9 @@ Changes a visitor or the owner can notice, newest first. Technical decisions are
 
 ## Unreleased
 
+- A summary of what the library holds now (docs/content-summary.md) and the plan of the next goal (docs/plan-next-goal.md):
+  the rest of the Shahnameh, Central Asia, Armenia and the Levant, other works, myths, comparisons and pictures,
+  with the decisions the owner is asked first.
 - Eight more kings of the Shahnameh lead to the king of history they portray (Shapur I, Bahram IV, Yazdegerd I,
   Hormozd III, Peroz, Hormozd IV, Ardashir III and Azarmidokht), each on the word of the Encyclopaedia Iranica.
 - A long choice of kinds (more than twelve, as in the timeline of Iran) is folded under one line that names what is

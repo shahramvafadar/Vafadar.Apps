@@ -106,7 +106,8 @@ few passing mentions – Kabul and Sistan in the second step of Zal and Rudabeh,
 labours, Siavash and Afrasiab in the first descriptions of Siavash. Lowering their stage is refused by the content
 tool, because their sources belong to the later stage; the wording is the owner's to choose.
 
-Not done: correspondences between stories where a reader has certainly read a stage of another.
+Correspondences between stories where a reader has certainly read a stage of another: read later the same day
+(backlog E8), none is stated – each story tells a stretch of the poem of its own.
 
 ## D5 – looking at it
 

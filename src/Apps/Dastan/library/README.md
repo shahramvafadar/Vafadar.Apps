@@ -14,6 +14,7 @@ It has the same shape as [`content/`](../content), and the site reads it the sam
 of the software are written against and is not changed by content work; everything that is written to be
 read by visitors goes here.
 
+* What the folder holds now, collection by collection: [the summary of the content](../docs/content-summary.md).
 * What is to be written, and how: [the work order for content](../docs/content-work-order.md) and
   [the guide for writers](../docs/content-guide.md).
 * Nothing here is reviewed or released by who writes it. A public site shows a statement only after the
