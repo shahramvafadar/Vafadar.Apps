@@ -4,6 +4,8 @@ Changes a visitor or the owner can notice, newest first. Technical decisions are
 
 ## Unreleased
 
+- A first map drawn by the project: the places of the history of Iran.
+- More works told scene by scene: the Odyssey, the frame story of the Thousand and One Nights and the Ramayana.
 - The Babylonian Epic of Gilgamesh in sixteen scenes, from the twelve tablets.
 - Many more paintings of the Shahnameh, from the Metropolitan Museum and the Aga Khan Museum, are named on the
   stages of the stories.

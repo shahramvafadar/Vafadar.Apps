@@ -1375,22 +1375,35 @@ and is added.
 |---|---|
 | The Conference of the Birds | منطق‌الطیر |
 
-## Gilgamesh and Huwawa
+## Gilgamesh
 
 ### People
 
 | English | Persian |
 |---|---|
+| E. A. Wallis Budge | ای. ای. والیس باج |
+| Enkidu | انکیدو |
 | Enkidu | انکیدو |
 | Enlil | انلیل |
 | Gilgamesh | گیلگمش |
+| Gilgamesh | گیلگمش |
 | Huwawa | هووا |
+| Ishtar | ایشتر |
+| Khumbaba | خومبابا |
+| Siduri | سیدوری |
+| The bull of heaven | گاو آسمان |
+| The hunter | شکارچی |
+| The serpent | مار |
+| Ur-Shanabi | اورشنابی |
+| Uta-Napishtim | اوتانپیشتیم |
 | Utu | اوتو |
 
 ### Places and regions
 
 | English | Persian |
 |---|---|
+| Erech of the epic | اِرِک حماسه |
+| The cedar forest | جنگل سدر |
 | The Mountains of Cedar-felling | کوه‌های سدربُری |
 | Uruk | اوروک |
 
@@ -1399,8 +1412,9 @@ and is added.
 | English | Persian |
 |---|---|
 | Gilgamesh and Huwawa | گیلگمش و هووا |
+| The Epic of Gilgamesh | حماسهٔ گیلگمش |
 
-## The Iliad
+## Homer
 
 ### People
 
@@ -1409,28 +1423,45 @@ and is added.
 | Achilles | آخیلئوس |
 | Agamemnon | آگاممنون |
 | Ajax son of Telamon | آیاس پسر تلامون |
+| Alcinous | آلکینوئوس |
 | Alexandros (Paris) | الکساندروس (پاریس) |
 | Andromache | آندروماخه |
 | Aphrodite | آفرودیته |
+| Argos | آرگوس |
 | Briseis | بریسئیس |
+| Calypso | کالیپسو |
+| Circe | کیرکه |
+| Demodocus | دمودوکوس |
 | Diomedes | دیومدس |
 | Dolon | دولون |
+| Eumaeus | ائومائوس |
+| Eurycleia | ائوروکلئا |
 | Hector | هکتور |
 | Hephaestus | هفائستوس |
 | Hera | هرا |
 | Homer | هومر |
+| Laertes | لائرتس |
 | Menelaos | منلائوس |
+| Menelaos | منلائوس |
+| Nausicaa | نائوسیکا |
+| Nestor | نستور |
+| Odysseus | اودوسئوس |
 | Odysseus | اودوسئوس |
 | Pandaros | پانداروس |
 | Patroclus | پاتروکلوس |
+| Penelope | پنلوپه |
 | Poseidon | پوسیدون |
 | Priam | پریام |
+| Teiresias | تیرسیاس |
+| Telemachus | تلماخوس |
+| The Cyclops | کوکلوپس |
 | Zeus | زئوس |
 
 ### Places and regions
 
 | English | Persian |
 |---|---|
+| Ithaca | ایتاکا |
 | The river Xanthos | رود کسانتوس |
 | Troy (Hisarlik) | تروا (حصارلیک) |
 | Troy of the Iliad | تروای ایلیاد |
@@ -1440,6 +1471,61 @@ and is added.
 | English | Persian |
 |---|---|
 | The Iliad | ایلیاد |
+| The Odyssey | ادیسه |
+
+## The Thousand and One Nights
+
+### People
+
+| English | Persian |
+|---|---|
+| Dunyazad | دنیازاد |
+| Richard F. Burton | ریچارد برتون |
+| Shah Zaman | شاه‌زمان |
+| Shahrazad | شهرزاد |
+| Shahryar | شهریار |
+| The Ifrit | عفریت |
+| The vizier | وزیر |
+
+### Works
+
+| English | Persian |
+|---|---|
+| The Thousand and One Nights | هزار و یک شب |
+
+## The Ramayana
+
+### People
+
+| English | Persian |
+|---|---|
+| Bali | بالی |
+| Bharat | بهرت |
+| Dasaratha | دشرت |
+| Hanuman | هنومان |
+| Janak | جنک |
+| Jatayus | جتایو |
+| Kaikeyi | کیکئی |
+| Kumbhakarna | کومبهکرن |
+| Lakshman | لکشمن |
+| Rama | راما |
+| Ravana | راونا |
+| Sita | سیتا |
+| Sugriva | سوگریو |
+| Valmiki | والمیکی |
+
+### Places and regions
+
+| English | Persian |
+|---|---|
+| Ayodhya | ایودهیا |
+| Lanka | لنکا |
+
+### Works
+
+| English | Persian |
+|---|---|
+| The Ramayana | رامایانا |
 
 ## The Shahnameh
 

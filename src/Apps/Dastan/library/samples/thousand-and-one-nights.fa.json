@@ -1,0 +1,157 @@
+{
+  "formatVersion": "dastan-translation-0.1",
+  "datasetId": "thousand-and-one-nights",
+  "language": "fa",
+  "review": "draft",
+  "note": "Persian text of the collection of Shahryar and Shahrazad, drafted from its English summaries; nobody has reviewed it yet. It translates the editors’ summaries, not the poem.",
+  "readingStages": {
+    "0": "دو شاه",
+    "1": "سوگند",
+    "2": "شهرزاد"
+  },
+  "entities": {
+    "work-thousand-and-one-nights": {
+      "label": "هزار و یک شب",
+      "summary": "مجموعهٔ داستان‌هایی که در چارچوب شب‌های شهرزاد گفته می‌شوند؛ مسعودی در سدهٔ دهم پیشینهٔ پارسی آن، «هزار افسان»، را نام می‌برد."
+    },
+    "person-richard-burton": {
+      "label": "ریچارد برتون",
+      "summary": "جهانگرد انگلیسی که هزار و یک شب را در ۱۸۸۵ ترجمه کرد؛ گویندگان داستان‌ها شناخته نیستند."
+    },
+    "story-shahryar-and-shahrazad": {
+      "label": "شهریار و شهرزاد",
+      "summary": "داستان چارچوب هزار و یک شب: دو برادر شاه، شهریار و شاه‌زمان، هر دو از همسرانشان خیانت می‌بینند؛ شهریار سوگند می‌خورد هر شب عروسی تازه بگیرد و بامداد او را بکشد، تا آنکه شهرزاد، دختر دانای وزیر، می‌خواهد به همسری او درآید و با خواهرش دنیازاد داستانی را برایش آغاز می‌کند که سپیده‌دم آن را می‌بُرد."
+    },
+    "character-shahryar": {
+      "label": "شهریار",
+      "summary": "شاهی که پس از خیانت همسرش سوگند می‌خورد هر بامداد عروسی تازه را بکشد.",
+      "facts": {
+        "role": "شاه"
+      }
+    },
+    "character-shah-zaman": {
+      "label": "شاه‌زمان",
+      "summary": "برادر کوچک شهریار، شاه سمرقند، که هر دو خیانت را درمی‌یابد.",
+      "facts": {
+        "role": "شاه سمرقند"
+      }
+    },
+    "character-shahrazad": {
+      "label": "شهرزاد",
+      "summary": "دختر بزرگ و دانای وزیر که می‌خواهد به همسری شاه درآید و شب‌ها برایش داستان می‌گوید.",
+      "facts": {
+        "role": "گویندهٔ داستان‌ها"
+      }
+    },
+    "character-dunyazad": {
+      "label": "دنیازاد",
+      "summary": "خواهر کوچک شهرزاد که از او داستان می‌خواهد.",
+      "facts": {
+        "role": "خواهر شهرزاد"
+      }
+    },
+    "character-wazir-of-shahryar": {
+      "label": "وزیر",
+      "summary": "وزیر شهریار، پدر شهرزاد و دنیازاد، که کشتن‌ها به او سپرده شده است.",
+      "facts": {
+        "role": "وزیر"
+      }
+    },
+    "character-ifrit-of-the-nights": {
+      "label": "عفریت",
+      "summary": "جنی که دو برادر در سرگردانی‌شان به زن اسیر او برمی‌خورند.",
+      "facts": {
+        "role": "جن"
+      }
+    }
+  },
+  "relations": {
+    "relation-01": {
+      "label": "برادران"
+    },
+    "relation-02": {
+      "label": "پدرِ"
+    },
+    "relation-03": {
+      "label": "پدرِ"
+    },
+    "relation-04": {
+      "label": "خواهران"
+    }
+  },
+  "events": {
+    "event-01": {
+      "label": "دو برادر شاه",
+      "summary": "شاه شهریار بر قلمرو خود فرمان می‌راند و برادر کوچکش شاه‌زمان را شاه سمرقند می‌کند.",
+      "roles": {
+        "character-shahryar": "شاه",
+        "character-shah-zaman": "برادر"
+      }
+    },
+    "event-02": {
+      "label": "اندوه شاه‌زمان",
+      "summary": "شاه‌زمان در راه دیدار برادر بازمی‌گردد و همسرش را نابکار می‌یابد؛ او و دلدارش را می‌کشد و اندوهگین راه می‌افتد.",
+      "roles": {
+        "character-shah-zaman": "شاه فریب‌خورده"
+      }
+    },
+    "event-03": {
+      "label": "کنار پنجره",
+      "summary": "شاه‌زمان در دربار برادرش کنار پنجره‌ای مشبک رو به باغ می‌نشیند و می‌بیند که ملکهٔ شهریار نیز به او خیانت می‌کند.",
+      "roles": {
+        "character-shah-zaman": "گواه",
+        "character-shahryar": "شاه فریب‌خورده"
+      }
+    },
+    "event-04": {
+      "label": "برادران سرگردان",
+      "summary": "شهریار خود آن را می‌بیند؛ دو برادر پادشاهی را رها می‌کنند و سرگردان می‌شوند، و به زن اسیر عفریتی برمی‌خورند که نشان می‌دهد هیچ نگهبانی زن را نگاه نمی‌دارد.",
+      "roles": {
+        "character-shahryar": "سرگردان",
+        "character-shah-zaman": "سرگردان",
+        "character-ifrit-of-the-nights": "جن"
+      }
+    },
+    "event-05": {
+      "label": "سوگند",
+      "summary": "شهریار در شهرش ملکه را می‌کشد و سوگند می‌خورد هر همسری که بگیرد بامداد بمیرد؛ وزیر باید هر شب عروسی برایش بیاورد.",
+      "roles": {
+        "character-shahryar": "شاه سوگندخورده",
+        "character-wazir-of-shahryar": "وزیر"
+      }
+    },
+    "event-06": {
+      "label": "شهرزاد",
+      "summary": "شهرزاد، دختر بزرگ وزیر که کتاب‌های شاهان و شاعران و فرزانگان را خوانده است، می‌خواهد به شاه داده شود تا یا بمیرد یا دختران سرزمین را برهاند.",
+      "roles": {
+        "character-shahrazad": "دختری که خود را پیش می‌نهد",
+        "character-wazir-of-shahryar": "پدر"
+      }
+    },
+    "event-07": {
+      "label": "هشدار پدر",
+      "summary": "وزیر می‌کوشد با داستان گاو و خر او را از این کار بازدارد.",
+      "roles": {
+        "character-wazir-of-shahryar": "پدر هشداردهنده",
+        "character-shahrazad": "دختر"
+      }
+    },
+    "event-08": {
+      "label": "نخستین شب",
+      "summary": "نیمه‌شب شهرزاد به خواهرش دنیازاد اشاره می‌کند و او داستانی می‌خواهد؛ شاه گوش می‌دهد و شهرزاد آغاز می‌کند.",
+      "roles": {
+        "character-shahrazad": "گوینده",
+        "character-dunyazad": "خواهر خواهنده",
+        "character-shahryar": "شنونده"
+      }
+    },
+    "event-09": {
+      "label": "سپیده‌دم",
+      "summary": "سپیده‌دم در میانهٔ داستانش می‌دمد و او خاموش می‌شود؛ شاه او را زنده می‌گذارد تا بقیه را بشنود.",
+      "roles": {
+        "character-shahrazad": "گوینده",
+        "character-shahryar": "شاه"
+      }
+    }
+  }
+}

@@ -1,0 +1,612 @@
+{
+  "schemaVersion": "dastan-pilot-0.2",
+  "datasetId": "thousand-and-one-nights",
+  "worldId": "world-thousand-and-one-nights",
+  "subjectId": "story-shahryar-and-shahrazad",
+  "documentVersion": "0.1",
+  "preparedAt": "2026-11-28",
+  "status": "source_backed_editorial_sample_complete_arc",
+  "editionContext": {
+    "id": "edition-archive-nights-2026-11-28",
+    "workId": "work-thousand-and-one-nights",
+    "baseText": "Richard F. Burton, The Book of the Thousand Nights and a Night, volume 1 (1885), Project Gutenberg text at the Internet Archive.",
+    "baseUrl": "https://archive.org/details/aplainandliteral51252gut",
+    "criticalPrintEdition": "Not independently established for this online transcription.",
+    "scope": "The beginning of the frame story of the Thousand and One Nights in Burton’s first volume, from the two brothers to the end of the first night; the tales told within it are left out.",
+    "evidencePolicy": "Use the words of Burton’s translation (1885, public domain); every scene quotes a sentence of it. The paraphrase leaves out what the frame tells explicitly.",
+    "calendarMapping": null,
+    "summaryLanguage": "English",
+    "translationPolicy": "Original English paraphrases prepared for this collection; not a quoted modern translation.",
+    "editorialReview": "A specialist edition and verse-locator check remains pending before release."
+  },
+  "spoilerPolicy": {
+    "kind": "minimum_reader_progress_level",
+    "levels": [
+      {
+        "level": 0,
+        "label": "The two kings"
+      },
+      {
+        "level": 1,
+        "label": "The oath"
+      },
+      {
+        "level": 2,
+        "label": "Shahrazad"
+      }
+    ],
+    "defaultLevel": 0,
+    "rule": "Show a record only when spoilerLevel is at or below the selected boundary and all other publication/access checks pass. Recompute graph layout, labels, counts, media and recommendations after filtering."
+  },
+  "publication": {
+    "state": "editorial_sample",
+    "localDemoAllowed": true,
+    "publicReleaseApproved": false
+  },
+  "inputContract": {
+    "rawDatasetPubliclyServable": false,
+    "reviewerFilesPubliclyServable": false
+  },
+  "sources": [
+    {
+      "id": "src-archive-nights-index",
+      "title": "Internet Archive: Burton, The Book of the Thousand Nights and a Night, volume 1, its sections",
+      "url": "https://archive.org/details/aplainandliteral51252gut",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-archive-nights-s01",
+      "title": "Internet Archive: Richard F. Burton, The Book of the Thousand Nights and a Night, volume 1 (1885): the story of King Shahryar and his brother",
+      "url": "https://archive.org/details/aplainandliteral51252gut",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "Richard F. Burton, The Book of the Thousand Nights and a Night, volume 1 (1885): the story of King Shahryar and his brother"
+    },
+    {
+      "id": "src-iranica-alf-layla-wa-layla",
+      "title": "Alf layla wa layla – Encyclopaedia Iranica",
+      "url": "https://www.iranicaonline.org/articles/alf-layla-wa-layla/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    }
+  ],
+  "entities": [
+    {
+      "id": "work-thousand-and-one-nights",
+      "type": "Work",
+      "kinds": [
+        "treatise"
+      ],
+      "label": "The Thousand and One Nights",
+      "summary": "The collection of tales framed by the nights of Shahrazad; Masudi, in the tenth century, names its Persian forerunner, Hazar afsan, “the thousand tales”.",
+      "sourceIds": [
+        "src-archive-nights-index",
+        "src-iranica-alf-layla-wa-layla"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "Alf layla wa layla",
+          "language": "en",
+          "kind": "alternative"
+        },
+        {
+          "name": "Hazar afsan",
+          "language": "en",
+          "kind": "alternative"
+        }
+      ],
+      "facts": []
+    },
+    {
+      "id": "person-richard-burton",
+      "type": "Person",
+      "kinds": [
+        "literary"
+      ],
+      "label": "Richard F. Burton",
+      "summary": "The English traveller who translated the Thousand Nights and a Night in 1885; the tellers of the tales are not known.",
+      "sourceIds": [
+        "src-archive-nights-index"
+      ],
+      "spoilerLevel": 0,
+      "facts": []
+    },
+    {
+      "id": "story-shahryar-and-shahrazad",
+      "type": "NarrativeArc",
+      "kinds": [
+        "courtTale"
+      ],
+      "label": "Shahryar and Shahrazad",
+      "summary": "The frame story of the Nights: two royal brothers, Shahryar and Shah Zaman, are each betrayed by their wives; Shahryar swears to marry a new bride every night and put her to death at dawn, until the vizier’s learned daughter Shahrazad asks to be married to him and, with her sister Dunyazad, begins to tell him a tale that the dawn breaks off.",
+      "sourceIds": [
+        "src-archive-nights-index"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "partOf",
+          "entityId": "work-thousand-and-one-nights"
+        }
+      ]
+    },
+    {
+      "id": "character-shahryar",
+      "type": "Character",
+      "kinds": [
+        "king"
+      ],
+      "label": "Shahryar",
+      "summary": "The king who, betrayed by his wife, swears to put a new bride to death each dawn.",
+      "sourceIds": [
+        "src-archive-nights-s01"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "King"
+        }
+      ]
+    },
+    {
+      "id": "character-shah-zaman",
+      "type": "Character",
+      "kinds": [
+        "king"
+      ],
+      "label": "Shah Zaman",
+      "summary": "Shahryar’s younger brother, king of Samarcand, who discovers both betrayals.",
+      "sourceIds": [
+        "src-archive-nights-s01"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "King of Samarcand"
+        }
+      ]
+    },
+    {
+      "id": "character-shahrazad",
+      "type": "Character",
+      "kinds": [
+        "noble"
+      ],
+      "label": "Shahrazad",
+      "summary": "The vizier’s learned elder daughter, who asks to be married to the king and tells him tales night after night.",
+      "sourceIds": [
+        "src-archive-nights-s01"
+      ],
+      "spoilerLevel": 2,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Teller of the tales"
+        }
+      ]
+    },
+    {
+      "id": "character-dunyazad",
+      "type": "Character",
+      "kinds": [
+        "noble"
+      ],
+      "label": "Dunyazad",
+      "summary": "Shahrazad’s younger sister, who asks her for a story.",
+      "sourceIds": [
+        "src-archive-nights-s01"
+      ],
+      "spoilerLevel": 2,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Sister of Shahrazad"
+        }
+      ]
+    },
+    {
+      "id": "character-wazir-of-shahryar",
+      "type": "Character",
+      "kinds": [
+        "noble"
+      ],
+      "label": "The vizier",
+      "summary": "Shahryar’s vizier, father of Shahrazad and Dunyazad, charged with the executions.",
+      "sourceIds": [
+        "src-archive-nights-s01"
+      ],
+      "spoilerLevel": 1,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Vizier"
+        }
+      ]
+    },
+    {
+      "id": "character-ifrit-of-the-nights",
+      "type": "Character",
+      "kinds": [
+        "demon"
+      ],
+      "label": "The Ifrit",
+      "summary": "A jinni whose captive woman the two brothers meet on their wanderings.",
+      "sourceIds": [
+        "src-archive-nights-s01"
+      ],
+      "spoilerLevel": 1,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Jinni"
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "id": "relation-01",
+      "from": "character-shahryar",
+      "to": "character-shah-zaman",
+      "type": "siblingOf",
+      "label": "Brothers",
+      "sourceIds": [
+        "src-archive-nights-s01"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-shahryar-and-shahrazad",
+        "eventIds": [
+          "event-01"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "symmetric"
+    },
+    {
+      "id": "relation-02",
+      "from": "character-wazir-of-shahryar",
+      "to": "character-shahrazad",
+      "type": "parentOf",
+      "label": "Father of",
+      "sourceIds": [
+        "src-archive-nights-s01"
+      ],
+      "spoilerLevel": 2,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-shahryar-and-shahrazad",
+        "eventIds": [
+          "event-06"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "directed"
+    },
+    {
+      "id": "relation-03",
+      "from": "character-wazir-of-shahryar",
+      "to": "character-dunyazad",
+      "type": "parentOf",
+      "label": "Father of",
+      "sourceIds": [
+        "src-archive-nights-s01"
+      ],
+      "spoilerLevel": 2,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-shahryar-and-shahrazad",
+        "eventIds": [
+          "event-08"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "directed"
+    },
+    {
+      "id": "relation-04",
+      "from": "character-shahrazad",
+      "to": "character-dunyazad",
+      "type": "siblingOf",
+      "label": "Sisters",
+      "sourceIds": [
+        "src-archive-nights-s01"
+      ],
+      "spoilerLevel": 2,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-shahryar-and-shahrazad",
+        "eventIds": [
+          "event-08"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "symmetric"
+    }
+  ],
+  "events": [
+    {
+      "id": "event-01",
+      "label": "Two royal brothers",
+      "summary": "King Shahryar rules his realm and makes his younger brother Shah Zaman king of Samarcand.",
+      "order": 1,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-archive-nights-s01"
+      ],
+      "spoilerLevel": 0,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-shahryar",
+          "role": "king",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-shah-zaman",
+          "role": "brother",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-02",
+      "label": "Shah Zaman’s grief",
+      "summary": "Setting out to visit his brother, Shah Zaman turns back and finds his wife unfaithful; he kills her and her lover and leaves in grief.",
+      "order": 2,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-archive-nights-s01"
+      ],
+      "spoilerLevel": 0,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-shah-zaman",
+          "role": "betrayed king",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-03",
+      "label": "At the window",
+      "summary": "At his brother’s court Shah Zaman sits at a lattice window over the gardens and sees that Shahryar’s queen betrays him too.",
+      "order": 3,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-archive-nights-s01"
+      ],
+      "spoilerLevel": 0,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-shah-zaman",
+          "role": "witness",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-shahryar",
+          "role": "king betrayed",
+          "presence": "mentioned_only"
+        }
+      ]
+    },
+    {
+      "id": "event-04",
+      "label": "The wandering brothers",
+      "summary": "Shahryar sees it with his own eyes; the brothers leave their kingdoms to wander, and meet the captive woman of an Ifrit, who shows that no guard can keep a woman.",
+      "order": 4,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-archive-nights-s01"
+      ],
+      "spoilerLevel": 1,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-shahryar",
+          "role": "wanderer",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-shah-zaman",
+          "role": "wanderer",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-ifrit-of-the-nights",
+          "role": "jinni",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-05",
+      "label": "The oath",
+      "summary": "Back in his city Shahryar has his queen put to death and swears that every wife he marries shall die at dawn; the vizier must bring him a bride each night.",
+      "order": 5,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-archive-nights-s01"
+      ],
+      "spoilerLevel": 1,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-shahryar",
+          "role": "king who swears",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-wazir-of-shahryar",
+          "role": "vizier",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-06",
+      "label": "Shahrazad",
+      "summary": "The vizier’s elder daughter Shahrazad, who has read the books of kings, poets and sages, asks to be given to the king, to die or to deliver the daughters of the land.",
+      "order": 6,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-archive-nights-s01"
+      ],
+      "spoilerLevel": 2,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-shahrazad",
+          "role": "daughter who offers herself",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-wazir-of-shahryar",
+          "role": "father",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-07",
+      "label": "The father’s warning",
+      "summary": "The vizier tries to turn her from it with the tale of the bull and the ass.",
+      "order": 7,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-archive-nights-s01"
+      ],
+      "spoilerLevel": 2,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-wazir-of-shahryar",
+          "role": "father who warns",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-shahrazad",
+          "role": "daughter",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-08",
+      "label": "The first night",
+      "summary": "At midnight Shahrazad signals to her sister Dunyazad, who asks her for a story; the king listens, and she begins.",
+      "order": 8,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-archive-nights-s01"
+      ],
+      "spoilerLevel": 2,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-shahrazad",
+          "role": "teller",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-dunyazad",
+          "role": "sister who asks",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-shahryar",
+          "role": "listener",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-09",
+      "label": "Dawn",
+      "summary": "Dawn breaks in the middle of her tale, and she stops; the king lets her live to hear the rest.",
+      "order": 9,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-archive-nights-s01"
+      ],
+      "spoilerLevel": 2,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-shahrazad",
+          "role": "teller",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-shahryar",
+          "role": "king",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    }
+  ],
+  "media": []
+}

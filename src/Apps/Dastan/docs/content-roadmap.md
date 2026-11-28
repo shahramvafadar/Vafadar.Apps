@@ -114,7 +114,8 @@ Each needs its own base text that can be read and cited (Ganjoor for the Persian
 
 Done on 2026-11-28 by [the plan of the next goal](plan-next-goal.md), parts W and M: Nezami's Khamsa with Khosrow and
 Shirin and Layla and Majnun, Kalila and Dimna of Nasrollah Monshi, Attar's Conference of the Birds, Gilgamesh and
-Huwawa and the Iliad. Left: the Thousand and One Nights, the Odyssey, the Ramayana, the standard Babylonian Gilgamesh.
+Huwawa and the Iliad. Done the same day: the Babylonian Epic of Gilgamesh, the Odyssey, the frame story of the Thousand and One Nights and
+the Ramayana.
 
 ## Pass 5 – pictures
 
@@ -125,8 +126,8 @@ Huwawa and the Iliad. Left: the Thousand and One Nights, the Odyssey, the Ramaya
   timelines – made as diagrams of today, like the pilot's two items.
 
 Done on 2026-11-28 by [the plan of the next goal](plan-next-goal.md), part I: 27 paintings at the Metropolitan Museum
-as references, five family diagrams, and the objects of the histories with their holders. Left: the Aga Khan Museum
-and Cambridge pages, maps.
+as references, five family diagrams, and the objects of the histories with their holders. The same day: all 251 Shahnama objects of the Met read (121 on the stages), seven Aga Khan Museum folios as references
+whose rights wait for D2; the Cambridge Shahnama Project no longer exists online. A first map of the project as well: the places of the history of Iran by their positions. Maps of the other histories and of the reigns of the poem follow the same way.
 
 ## Pass 6 – comparisons
 
