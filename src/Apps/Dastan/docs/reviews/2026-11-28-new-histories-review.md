@@ -141,3 +141,18 @@ seven years), the Solar Hijri year beside 1934 for the University of Tehran and 
   numbers are the ones already explained above.
 * The sources of times keep the test that a time without sources of its own takes those of its record.
 * The folded choice of kinds and the columns of kinds of the search were seen at 360 pixels in Persian.
+
+## The kings of the poem and of history, and the stories one after the other (2026-11-28)
+
+* Eight more Sasanian kings of the Shahnameh now portray the king of history, each on a sentence of the
+  Encyclopaedia Iranica that names the poem's account of that king: Shapur I, Bahram IV, Yazdegerd I (the poem's
+  "bazahgar", the Sinner), Hormozd III and Peroz (the poem has Peroz pardon his brother), Hormozd IV (the poem's
+  "Torkzād"), Ardashir III and Azarmidokht. The history counts the son of Kavad II as Ardashir IV, as Livius does;
+  the Iranica's Ardashir III is kept as another name. Eight quotes, all standing in their sources; thirteen of the
+  twenty-nine kings of the poem are linked.
+* Not linked, because no sentence read says so: the articles on Hormozd I and II, Bahram I to III, Narseh, Balash,
+  Kavad I and II and Boran name the poem in their bibliography or not at all; Shapur III, Yazdegerd II and III have
+  no article at the addresses tried. Farayin is not linked to Shahrbaraz: the Iranica gives the poem's name for him
+  as Goraz, not Farayin.
+* Correspondences between the stories (E8): none. The eleven stories tell stretches of the poem one after the other,
+  and no stage of one retells a stage of another.

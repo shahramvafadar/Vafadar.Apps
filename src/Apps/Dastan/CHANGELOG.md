@@ -4,6 +4,8 @@ Changes a visitor or the owner can notice, newest first. Technical decisions are
 
 ## Unreleased
 
+- Eight more kings of the Shahnameh lead to the king of history they portray (Shapur I, Bahram IV, Yazdegerd I,
+  Hormozd III, Peroz, Hormozd IV, Ardashir III and Azarmidokht), each on the word of the Encyclopaedia Iranica.
 - A long choice of kinds (more than twelve, as in the timeline of Iran) is folded under one line that names what is
   chosen, so it no longer stands between the title and the chart on a phone; it is open while a kind is chosen.
 - The table under a chart of time names the sources of each period and event, instead of saying that no source is

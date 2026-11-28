@@ -995,6 +995,38 @@
     "person-khusrau-ii": {
       "label": "خسرو دوم",
       "summary": "پسر هرمز چهارم، شاه از ۵۹۰ تا ۶۲۸، ملقب به «پیروز». در ۵۹۱ سپاهی بیزانسی او را به تخت بازگرداند؛ سپس بر بیزانس تاخت، در ۶۱۴ اورشلیم و در ۶۱۹ اسکندریه را گرفت؛ پس از آنکه هراکلیوس او را شکست داد، پسرش او را برکنار کرد و در ۶۲۸ درگذشت."
+    },
+    "person-shapur-i": {
+      "label": "شاپور یکم",
+      "summary": "پسر و جانشین اردشیر یکم، شاه از ۲۴۰ یا ۲۴۱ تا ۲۷۲. در ۲۴۴ گوردیان سوم را شکست داد، با فیلیپ آشتی کرد، در ۲۶۰ امپراتور والرین را اسیر گرفت و بیشاپور را بنیاد نهاد."
+    },
+    "person-bahram-iv": {
+      "label": "بهرام چهارم",
+      "summary": "پسر شاپور سوم، شاه از ۳۸۸ تا ۳۹۹، که بر سر ارمنستان و با هون‌ها جنگید."
+    },
+    "person-yazdgard-i": {
+      "label": "یزدگرد یکم",
+      "summary": "شاه ساسانی از ۳۹۹ تا ۴۲۰، ملقب به «بزه‌گر»؛ پدر بهرام پنجم."
+    },
+    "person-hormizd-iii": {
+      "label": "هرمز سوم",
+      "summary": "پسر یزدگرد دوم، شاه از ۴۵۷ تا ۴۵۹، که جنگ داخلی را به برادرش پیروز باخت."
+    },
+    "person-peroz-i": {
+      "label": "پیروز یکم",
+      "summary": "پسر یزدگرد دوم، شاه از ۴۵۷ تا ۴۸۴؛ با یاری هپتالیان بر برادرش هرمز سوم چیره شد، سپس چند بار با آنان جنگید و در ۴۸۴ در نبرد کشته شد."
+    },
+    "person-hormizd-iv": {
+      "label": "هرمز چهارم",
+      "summary": "شاه از ۵۷۹ تا ۵۹۰، ملقب به «ترک»؛ سردار شورشی بهرام ششم بر او شورید و او کشته شد."
+    },
+    "person-ardashir-iv": {
+      "label": "اردشیر چهارم",
+      "summary": "پسر خردسال قباد دوم، شاه از ۶۲۸ تا ۶۳۰، که سردار شهربراز جای او را گرفت."
+    },
+    "person-azarmedukht": {
+      "label": "آزرمیدخت",
+      "summary": "خواهر پوران و شهبانوی ایران در ۶۳۱."
     }
   },
   "relations": {
@@ -1959,6 +1991,30 @@
       "label": "نمایانگر شاه تاریخی"
     },
     "relation-character-khosrow-parviz-portrayal-of-khusrau-ii": {
+      "label": "نمایانگر شاه تاریخی"
+    },
+    "relation-character-shapur-i-portrayal-of-shapur-i": {
+      "label": "نمایانگر شاه تاریخی"
+    },
+    "relation-character-bahram-iv-portrayal-of-bahram-iv": {
+      "label": "نمایانگر شاه تاریخی"
+    },
+    "relation-character-yazdegerd-i-portrayal-of-yazdgard-i": {
+      "label": "نمایانگر شاه تاریخی"
+    },
+    "relation-character-hormoz-iii-portrayal-of-hormizd-iii": {
+      "label": "نمایانگر شاه تاریخی"
+    },
+    "relation-character-piruz-portrayal-of-peroz-i": {
+      "label": "نمایانگر شاه تاریخی"
+    },
+    "relation-character-hormozd-iv-portrayal-of-hormizd-iv": {
+      "label": "نمایانگر شاه تاریخی"
+    },
+    "relation-character-ardashir-iii-portrayal-of-ardashir-iv": {
+      "label": "نمایانگر شاه تاریخی"
+    },
+    "relation-character-azarmdokht-portrayal-of-azarmedukht": {
       "label": "نمایانگر شاه تاریخی"
     }
   },
