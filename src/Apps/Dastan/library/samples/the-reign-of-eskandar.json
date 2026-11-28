@@ -522,6 +522,35 @@
       "kind": "primary_literary_text_transcription",
       "accessedAt": "2026-11-23",
       "spoilerLevel": 0
+    },
+    {
+      "id": "src-met-open-access",
+      "title": "The Met Open Access policy",
+      "url": "https://www.metmuseum.org/hubs/open-access",
+      "kind": "institutional_rights_policy",
+      "accessedAt": "2026-11-28",
+      "passageLocator": "CC0 availability for eligible images and basic data.",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-met-452659",
+      "title": "Met object 452659",
+      "url": "https://www.metmuseum.org/art/collection/search/452659",
+      "kind": "museum_object_record",
+      "accessedAt": "2026-11-28",
+      "passageLocator": "Object metadata and Public Domain marker. Do not use the catalog narrative as the base text.",
+      "spoilerLevel": 5,
+      "reuseNote": "Reference and original paraphrase only; no complete page, modern translation, or AI-generated summary copied."
+    },
+    {
+      "id": "src-met-451407",
+      "title": "Met object 451407",
+      "url": "https://www.metmuseum.org/art/collection/search/451407",
+      "kind": "museum_object_record",
+      "accessedAt": "2026-11-28",
+      "passageLocator": "Object metadata and Public Domain marker. Do not use the catalog narrative as the base text.",
+      "spoilerLevel": 3,
+      "reuseNote": "Reference and original paraphrase only; no complete page, modern translation, or AI-generated summary copied."
     }
   ],
   "entities": [
@@ -1293,5 +1322,120 @@
       ]
     }
   ],
-  "media": []
+  "media": [
+    {
+      "id": "media-met-452659",
+      "type": "image",
+      "label": "The funeral of Eskandar",
+      "url": "https://images.metmuseum.org/CRDImages/is/original/DP108581.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/452659",
+      "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
+      "rights": {
+        "status": "verified_open_access_metadata",
+        "license": "CC0-1.0",
+        "statement": "The Met collection API marks the object Public Domain; the Met Open Access policy applies CC0 to eligible images and basic data. This does not license all prose on the website.",
+        "sourceUrl": "https://www.metmuseum.org/hubs/open-access",
+        "checkedAt": "2026-11-28"
+      },
+      "depictedEntityIds": [
+        "character-eskandar"
+      ],
+      "depictedEventIds": [],
+      "depictedContext": {
+        "kind": "later_artwork_of_literary_narrative",
+        "worldId": "world-shahnameh",
+        "scope": "A later manuscript painting of a scene of this story, catalogued by the museum as “The Funeral of Iskandar”.",
+        "calendarDate": null
+      },
+      "creationDate": {
+        "label": "ca. 1330–40",
+        "year": 1305,
+        "calendar": null,
+        "precision": "year",
+        "approximate": true,
+        "refersTo": "artwork_creation",
+        "uncertaintyBounds": null,
+        "era": "CE",
+        "calendarStatus": "not_specified_in_catalogue_metadata"
+      },
+      "spoilerLevel": 5,
+      "status": "external_reference_metadata_verified",
+      "sourceIds": [
+        "src-met-452659",
+        "src-met-open-access"
+      ],
+      "catalogTitle": "\"The Funeral of Iskandar\", Folio from a Shahnama (Book of Kings)",
+      "accessionNumber": "1974.290.34",
+      "creditLine": "Bequest of Monroe C. Gutman, 1974",
+      "caption": "A manuscript painting of the funeral of Eskandar, ca. 1330–40.",
+      "altText": "Manuscript painting catalogued as \"The Funeral of Iskandar\"; detailed visual description pending image review.",
+      "altTextStatus": "draft_pending_visual_review",
+      "deliveryStatus": "external_reference_only_not_bundled",
+      "digitalCaptureDate": null,
+      "uploadDate": null,
+      "publicationDate": null,
+      "sharedAt": null,
+      "demoRenderEligibility": {
+        "allowed": false,
+        "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      }
+    },
+    {
+      "id": "media-met-451407",
+      "type": "image",
+      "label": "Elias and Khezr at the fountain of life",
+      "url": "https://images.metmuseum.org/CRDImages/is/original/sf57-51-28r.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/451407",
+      "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
+      "rights": {
+        "status": "verified_open_access_metadata",
+        "license": "CC0-1.0",
+        "statement": "The Met collection API marks the object Public Domain; the Met Open Access policy applies CC0 to eligible images and basic data. This does not license all prose on the website.",
+        "sourceUrl": "https://www.metmuseum.org/hubs/open-access",
+        "checkedAt": "2026-11-28"
+      },
+      "depictedEntityIds": [
+        "character-khezr"
+      ],
+      "depictedEventIds": [],
+      "depictedContext": {
+        "kind": "later_artwork_of_literary_narrative",
+        "worldId": "world-shahnameh",
+        "scope": "A later manuscript painting of a scene of this story, catalogued by the museum as “Elias and Khizr at the Fountain of Life'”.",
+        "calendarDate": null
+      },
+      "creationDate": {
+        "label": "late 15th century",
+        "year": 1475,
+        "calendar": null,
+        "precision": "year",
+        "approximate": true,
+        "refersTo": "artwork_creation",
+        "uncertaintyBounds": null,
+        "era": "CE",
+        "calendarStatus": "not_specified_in_catalogue_metadata"
+      },
+      "spoilerLevel": 3,
+      "status": "external_reference_metadata_verified",
+      "sourceIds": [
+        "src-met-451407",
+        "src-met-open-access"
+      ],
+      "catalogTitle": "\"Elias and Khizr at the Fountain of Life', Folio from a Shahnama (Book of Kings) of Firdausi",
+      "accessionNumber": "57.51.28",
+      "creditLine": "Cora Timken Burnett Collection of Persian Miniatures and Other Persian Art Objects, Bequest of Cora Timken Burnett, 1956",
+      "caption": "A manuscript painting of elias and Khezr at the fountain of life, late 15th century.",
+      "altText": "Manuscript painting catalogued as \"Elias and Khizr at the Fountain of Life'; detailed visual description pending image review.",
+      "altTextStatus": "draft_pending_visual_review",
+      "deliveryStatus": "external_reference_only_not_bundled",
+      "digitalCaptureDate": null,
+      "uploadDate": null,
+      "publicationDate": null,
+      "sharedAt": null,
+      "demoRenderEligibility": {
+        "allowed": false,
+        "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      }
+    }
+  ]
 }

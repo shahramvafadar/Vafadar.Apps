@@ -252,6 +252,35 @@
       "kind": "primary_literary_text_transcription",
       "accessedAt": "2026-11-23",
       "spoilerLevel": 0
+    },
+    {
+      "id": "src-met-open-access",
+      "title": "The Met Open Access policy",
+      "url": "https://www.metmuseum.org/hubs/open-access",
+      "kind": "institutional_rights_policy",
+      "accessedAt": "2026-11-28",
+      "passageLocator": "CC0 availability for eligible images and basic data.",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-met-452047",
+      "title": "Met object 452047",
+      "url": "https://www.metmuseum.org/art/collection/search/452047",
+      "kind": "museum_object_record",
+      "accessedAt": "2026-11-28",
+      "passageLocator": "Object metadata and Public Domain marker. Do not use the catalog narrative as the base text.",
+      "spoilerLevel": 5,
+      "reuseNote": "Reference and original paraphrase only; no complete page, modern translation, or AI-generated summary copied."
+    },
+    {
+      "id": "src-met-451783",
+      "title": "Met object 451783",
+      "url": "https://www.metmuseum.org/art/collection/search/451783",
+      "kind": "museum_object_record",
+      "accessedAt": "2026-11-28",
+      "passageLocator": "Object metadata and Public Domain marker. Do not use the catalog narrative as the base text.",
+      "spoilerLevel": 5,
+      "reuseNote": "Reference and original paraphrase only; no complete page, modern translation, or AI-generated summary copied."
     }
   ],
   "entities": [
@@ -2356,5 +2385,122 @@
       ]
     }
   ],
-  "media": []
+  "media": [
+    {
+      "id": "media-met-452047",
+      "type": "image",
+      "label": "Rostam kills the White Demon",
+      "url": "https://images.metmuseum.org/CRDImages/is/original/sf69-74-7a.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/452047",
+      "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
+      "rights": {
+        "status": "verified_open_access_metadata",
+        "license": "CC0-1.0",
+        "statement": "The Met collection API marks the object Public Domain; the Met Open Access policy applies CC0 to eligible images and basic data. This does not license all prose on the website.",
+        "sourceUrl": "https://www.metmuseum.org/hubs/open-access",
+        "checkedAt": "2026-11-28"
+      },
+      "depictedEntityIds": [
+        "character-rostam",
+        "character-white-demon"
+      ],
+      "depictedEventIds": [],
+      "depictedContext": {
+        "kind": "later_artwork_of_literary_narrative",
+        "worldId": "world-shahnameh",
+        "scope": "A later manuscript painting of a scene of this story, catalogued by the museum as “Rustam Kills the White Div”.",
+        "calendarDate": null
+      },
+      "creationDate": {
+        "label": "ca. 1300–30",
+        "year": 1275,
+        "calendar": null,
+        "precision": "year",
+        "approximate": true,
+        "refersTo": "artwork_creation",
+        "uncertaintyBounds": null,
+        "era": "CE",
+        "calendarStatus": "not_specified_in_catalogue_metadata"
+      },
+      "spoilerLevel": 5,
+      "status": "external_reference_metadata_verified",
+      "sourceIds": [
+        "src-met-452047",
+        "src-met-open-access"
+      ],
+      "catalogTitle": "\"Rustam Kills the White Div\", Folio from a Shahnama (Book of Kings)",
+      "accessionNumber": "69.74.7",
+      "creditLine": "Rogers Fund, 1969",
+      "caption": "A manuscript painting of rostam kills the White Demon, ca. 1300–30.",
+      "altText": "Manuscript painting catalogued as \"Rustam Kills the White Div\"; detailed visual description pending image review.",
+      "altTextStatus": "draft_pending_visual_review",
+      "deliveryStatus": "external_reference_only_not_bundled",
+      "digitalCaptureDate": null,
+      "uploadDate": null,
+      "publicationDate": null,
+      "sharedAt": null,
+      "demoRenderEligibility": {
+        "allowed": false,
+        "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      }
+    },
+    {
+      "id": "media-met-451783",
+      "type": "image",
+      "label": "Rostam slays the White Demon",
+      "url": "https://images.metmuseum.org/CRDImages/is/original/DP215760.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/451783",
+      "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
+      "rights": {
+        "status": "verified_open_access_metadata",
+        "license": "CC0-1.0",
+        "statement": "The Met collection API marks the object Public Domain; the Met Open Access policy applies CC0 to eligible images and basic data. This does not license all prose on the website.",
+        "sourceUrl": "https://www.metmuseum.org/hubs/open-access",
+        "checkedAt": "2026-11-28"
+      },
+      "depictedEntityIds": [
+        "character-rostam",
+        "character-white-demon"
+      ],
+      "depictedEventIds": [],
+      "depictedContext": {
+        "kind": "later_artwork_of_literary_narrative",
+        "worldId": "world-shahnameh",
+        "scope": "A later manuscript painting of a scene of this story, catalogued by the museum as “Rustam Slays the White Div”.",
+        "calendarDate": null
+      },
+      "creationDate": {
+        "label": "1560–80",
+        "year": 1535,
+        "calendar": null,
+        "precision": "year",
+        "approximate": true,
+        "refersTo": "artwork_creation",
+        "uncertaintyBounds": null,
+        "era": "CE",
+        "calendarStatus": "not_specified_in_catalogue_metadata"
+      },
+      "spoilerLevel": 5,
+      "status": "external_reference_metadata_verified",
+      "sourceIds": [
+        "src-met-451783",
+        "src-met-open-access"
+      ],
+      "catalogTitle": "\"Rustam Slays the White Div\", Folio from a Shahnama (Book of Kings)",
+      "accessionNumber": "65.7.3",
+      "creditLine": "Purchase, Rogers Fund and Joseph V. McMullan Gift, 1965",
+      "caption": "A manuscript painting of rostam slays the White Demon, 1560–80.",
+      "altText": "Manuscript painting catalogued as \"Rustam Slays the White Div\"; detailed visual description pending image review.",
+      "altTextStatus": "draft_pending_visual_review",
+      "deliveryStatus": "external_reference_only_not_bundled",
+      "digitalCaptureDate": null,
+      "uploadDate": null,
+      "publicationDate": null,
+      "sharedAt": null,
+      "demoRenderEligibility": {
+        "allowed": false,
+        "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      }
+    }
+  ]
 }

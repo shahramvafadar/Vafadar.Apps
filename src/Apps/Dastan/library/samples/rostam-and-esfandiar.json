@@ -373,6 +373,45 @@
       "kind": "primary_literary_text_transcription",
       "accessedAt": "2026-11-23",
       "spoilerLevel": 0
+    },
+    {
+      "id": "src-met-open-access",
+      "title": "The Met Open Access policy",
+      "url": "https://www.metmuseum.org/hubs/open-access",
+      "kind": "institutional_rights_policy",
+      "accessedAt": "2026-11-28",
+      "passageLocator": "CC0 availability for eligible images and basic data.",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-met-448279",
+      "title": "Met object 448279",
+      "url": "https://www.metmuseum.org/art/collection/search/448279",
+      "kind": "museum_object_record",
+      "accessedAt": "2026-11-28",
+      "passageLocator": "Object metadata and Public Domain marker. Do not use the catalog narrative as the base text.",
+      "spoilerLevel": 0,
+      "reuseNote": "Reference and original paraphrase only; no complete page, modern translation, or AI-generated summary copied."
+    },
+    {
+      "id": "src-met-452767",
+      "title": "Met object 452767",
+      "url": "https://www.metmuseum.org/art/collection/search/452767",
+      "kind": "museum_object_record",
+      "accessedAt": "2026-11-28",
+      "passageLocator": "Object metadata and Public Domain marker. Do not use the catalog narrative as the base text.",
+      "spoilerLevel": 6,
+      "reuseNote": "Reference and original paraphrase only; no complete page, modern translation, or AI-generated summary copied."
+    },
+    {
+      "id": "src-met-448938",
+      "title": "Met object 448938",
+      "url": "https://www.metmuseum.org/art/collection/search/448938",
+      "kind": "museum_object_record",
+      "accessedAt": "2026-11-28",
+      "passageLocator": "Object metadata and Public Domain marker. Do not use the catalog narrative as the base text.",
+      "spoilerLevel": 6,
+      "reuseNote": "Reference and original paraphrase only; no complete page, modern translation, or AI-generated summary copied."
     }
   ],
   "entities": [
@@ -2022,5 +2061,179 @@
       ]
     }
   ],
-  "media": []
+  "media": [
+    {
+      "id": "media-met-448279",
+      "type": "image",
+      "label": "Rostam speaks with Esfandiar",
+      "url": "https://images.metmuseum.org/CRDImages/is/original/DP215881.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/448279",
+      "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
+      "rights": {
+        "status": "verified_open_access_metadata",
+        "license": "CC0-1.0",
+        "statement": "The Met collection API marks the object Public Domain; the Met Open Access policy applies CC0 to eligible images and basic data. This does not license all prose on the website.",
+        "sourceUrl": "https://www.metmuseum.org/hubs/open-access",
+        "checkedAt": "2026-11-28"
+      },
+      "depictedEntityIds": [
+        "character-rostam",
+        "character-esfandiar"
+      ],
+      "depictedEventIds": [],
+      "depictedContext": {
+        "kind": "later_artwork_of_literary_narrative",
+        "worldId": "world-shahnameh",
+        "scope": "A later manuscript painting of a scene of this story, catalogued by the museum as “Rustam Discoursing with Isfandiyar”.",
+        "calendarDate": null
+      },
+      "creationDate": {
+        "label": "dated 741 AH/1341 CE",
+        "year": 1340,
+        "calendar": null,
+        "precision": "year",
+        "approximate": true,
+        "refersTo": "artwork_creation",
+        "uncertaintyBounds": null,
+        "era": "CE",
+        "calendarStatus": "not_specified_in_catalogue_metadata"
+      },
+      "spoilerLevel": 0,
+      "status": "external_reference_metadata_verified",
+      "sourceIds": [
+        "src-met-448279",
+        "src-met-open-access"
+      ],
+      "catalogTitle": "\"Rustam Discoursing with Isfandiyar\", Folio from a Shahnama (Book of Kings)",
+      "accessionNumber": "29.160.21",
+      "creditLine": "H. O. Havemeyer Collection, Gift of Horace Havemeyer, 1929",
+      "caption": "A manuscript painting of rostam speaks with Esfandiar, dated 741 AH/1341 CE.",
+      "altText": "Manuscript painting catalogued as \"Rustam Discoursing with Isfandiyar\"; detailed visual description pending image review.",
+      "altTextStatus": "draft_pending_visual_review",
+      "deliveryStatus": "external_reference_only_not_bundled",
+      "digitalCaptureDate": null,
+      "uploadDate": null,
+      "publicationDate": null,
+      "sharedAt": null,
+      "demoRenderEligibility": {
+        "allowed": false,
+        "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      }
+    },
+    {
+      "id": "media-met-452767",
+      "type": "image",
+      "label": "Rostam slays Esfandiar",
+      "url": "https://images.metmuseum.org/CRDImages/is/original/DP215924.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/452767",
+      "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
+      "rights": {
+        "status": "verified_open_access_metadata",
+        "license": "CC0-1.0",
+        "statement": "The Met collection API marks the object Public Domain; the Met Open Access policy applies CC0 to eligible images and basic data. This does not license all prose on the website.",
+        "sourceUrl": "https://www.metmuseum.org/hubs/open-access",
+        "checkedAt": "2026-11-28"
+      },
+      "depictedEntityIds": [
+        "character-rostam",
+        "character-esfandiar"
+      ],
+      "depictedEventIds": [],
+      "depictedContext": {
+        "kind": "later_artwork_of_literary_narrative",
+        "worldId": "world-shahnameh",
+        "scope": "A later manuscript painting of a scene of this story, catalogued by the museum as “Rustam Slays Esfandiyar”.",
+        "calendarDate": null
+      },
+      "creationDate": {
+        "label": "1666–67",
+        "year": 1641,
+        "calendar": null,
+        "precision": "year",
+        "approximate": true,
+        "refersTo": "artwork_creation",
+        "uncertaintyBounds": null,
+        "era": "CE",
+        "calendarStatus": "not_specified_in_catalogue_metadata"
+      },
+      "spoilerLevel": 6,
+      "status": "external_reference_metadata_verified",
+      "sourceIds": [
+        "src-met-452767",
+        "src-met-open-access"
+      ],
+      "catalogTitle": "\"Rustam Slays Esfandiyar\", Folio from a Shahnama (Book of Kings)",
+      "accessionNumber": "1975.192.26",
+      "creditLine": "Gift of Richard Ettinghausen, 1975",
+      "caption": "A manuscript painting of rostam slays Esfandiar, 1666–67.",
+      "altText": "Manuscript painting catalogued as \"Rustam Slays Esfandiyar\"; detailed visual description pending image review.",
+      "altTextStatus": "draft_pending_visual_review",
+      "deliveryStatus": "external_reference_only_not_bundled",
+      "digitalCaptureDate": null,
+      "uploadDate": null,
+      "publicationDate": null,
+      "sharedAt": null,
+      "demoRenderEligibility": {
+        "allowed": false,
+        "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      }
+    },
+    {
+      "id": "media-met-448938",
+      "type": "image",
+      "label": "The funeral of Esfandiar",
+      "url": "https://images.metmuseum.org/CRDImages/is/original/DP238058.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/448938",
+      "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
+      "rights": {
+        "status": "verified_open_access_metadata",
+        "license": "CC0-1.0",
+        "statement": "The Met collection API marks the object Public Domain; the Met Open Access policy applies CC0 to eligible images and basic data. This does not license all prose on the website.",
+        "sourceUrl": "https://www.metmuseum.org/hubs/open-access",
+        "checkedAt": "2026-11-28"
+      },
+      "depictedEntityIds": [
+        "character-esfandiar"
+      ],
+      "depictedEventIds": [],
+      "depictedContext": {
+        "kind": "later_artwork_of_literary_narrative",
+        "worldId": "world-shahnameh",
+        "scope": "A later manuscript painting of a scene of this story, catalogued by the museum as “The Funeral of Isfandiyar”.",
+        "calendarDate": null
+      },
+      "creationDate": {
+        "label": "1330s",
+        "year": 1305,
+        "calendar": null,
+        "precision": "year",
+        "approximate": true,
+        "refersTo": "artwork_creation",
+        "uncertaintyBounds": null,
+        "era": "CE",
+        "calendarStatus": "not_specified_in_catalogue_metadata"
+      },
+      "spoilerLevel": 6,
+      "status": "external_reference_metadata_verified",
+      "sourceIds": [
+        "src-met-448938",
+        "src-met-open-access"
+      ],
+      "catalogTitle": "\"The Funeral of Isfandiyar,\" Folio from a Shahnama (Book of Kings)",
+      "accessionNumber": "33.70",
+      "creditLine": "Purchase, Joseph Pulitzer Bequest, 1933",
+      "caption": "A manuscript painting of the funeral of Esfandiar, 1330s.",
+      "altText": "Manuscript painting catalogued as \"The Funeral of Isfandiyar,\" Folio from a Shahnama (Book of Kings); detailed visual description pending image review.",
+      "altTextStatus": "draft_pending_visual_review",
+      "deliveryStatus": "external_reference_only_not_bundled",
+      "digitalCaptureDate": null,
+      "uploadDate": null,
+      "publicationDate": null,
+      "sharedAt": null,
+      "demoRenderEligibility": {
+        "allowed": false,
+        "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      }
+    }
+  ]
 }

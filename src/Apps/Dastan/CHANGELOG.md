@@ -4,6 +4,10 @@ Changes a visitor or the owner can notice, newest first. Technical decisions are
 
 ## Unreleased
 
+- Paintings of Shahnameh manuscripts at the Metropolitan Museum are named on the stages of eleven stories, as
+  references only.
+- Two myths of other lands, told from their texts: the Sumerian Gilgamesh and Huwawa, and the Iliad in twenty-four
+  scenes.
 - The Behistun relief, the Cyrus Cylinder in the British Museum and the terracotta army are things of their
   histories, with where they are kept.
 - Two more works told scene by scene: the lion and the ox from Kalila and Dimna of Nasrollah Monshi, and Attar’s

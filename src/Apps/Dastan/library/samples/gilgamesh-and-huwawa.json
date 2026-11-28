@@ -1,0 +1,645 @@
+{
+  "schemaVersion": "dastan-pilot-0.2",
+  "datasetId": "gilgamesh-and-huwawa",
+  "worldId": "world-gilgamesh",
+  "subjectId": "story-gilgamesh-and-huwawa",
+  "documentVersion": "0.1",
+  "preparedAt": "2026-11-28",
+  "status": "source_backed_editorial_sample_complete_arc",
+  "editionContext": {
+    "id": "edition-etcsl-gh-2026-11-28",
+    "workId": "work-gilgamesh-and-huwawa",
+    "baseText": "ETCSL translation t.1.8.1.5, Gilgamesh and Huwawa, version A.",
+    "baseUrl": "https://etcsl.orinst.ox.ac.uk/section1/tr1815.htm",
+    "criticalPrintEdition": "Not independently established for this online transcription.",
+    "scope": "The Sumerian poem Gilgamesh and Huwawa, version A, in the English translation of the Electronic Text Corpus of Sumerian Literature; the variant readings of single manuscripts are left out.",
+    "evidencePolicy": "Use the words of the ETCSL translation for narrative assertions; every scene quotes a sentence of it, with its line numbers.",
+    "calendarMapping": null,
+    "summaryLanguage": "English",
+    "translationPolicy": "Original English paraphrases prepared for this collection; not a quoted modern translation.",
+    "editorialReview": "A specialist edition and verse-locator check remains pending before release."
+  },
+  "spoilerPolicy": {
+    "kind": "minimum_reader_progress_level",
+    "levels": [
+      {
+        "level": 0,
+        "label": "The journey"
+      },
+      {
+        "level": 1,
+        "label": "Huwawa"
+      },
+      {
+        "level": 2,
+        "label": "Before Enlil"
+      }
+    ],
+    "defaultLevel": 0,
+    "rule": "Show a record only when spoilerLevel is at or below the selected boundary and all other publication/access checks pass. Recompute graph layout, labels, counts, media and recommendations after filtering."
+  },
+  "publication": {
+    "state": "editorial_sample",
+    "localDemoAllowed": true,
+    "publicReleaseApproved": false
+  },
+  "inputContract": {
+    "rawDatasetPubliclyServable": false,
+    "reviewerFilesPubliclyServable": false
+  },
+  "sources": [
+    {
+      "id": "src-etcsl-gh-index",
+      "title": "ETCSL: Gilgamesh and Huwawa, version A, its sections",
+      "url": "https://etcsl.orinst.ox.ac.uk/section1/tr1815.htm",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-etcsl-gh-s01",
+      "title": "ETCSL: Gilgamesh and Huwawa, version A (translation)",
+      "url": "https://etcsl.orinst.ox.ac.uk/section1/tr1815.htm",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "Gilgamesh and Huwawa, version A (translation)"
+    },
+    {
+      "id": "src-livius-place-uruk",
+      "title": "Uruk – Livius",
+      "url": "https://www.livius.org/articles/place/uruk/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    }
+  ],
+  "entities": [
+    {
+      "id": "work-gilgamesh-and-huwawa",
+      "type": "Work",
+      "kinds": [
+        "poem"
+      ],
+      "label": "Gilgamesh and Huwawa",
+      "summary": "A Sumerian poem of how Gilgamesh, lord of Kulaba, goes with Enkidu to the Mountains of Cedar-felling to win renown and overcomes Huwawa; version A in the translation of the ETCSL.",
+      "sourceIds": [
+        "src-etcsl-gh-index"
+      ],
+      "spoilerLevel": 0,
+      "facts": []
+    },
+    {
+      "id": "organisation-etcsl",
+      "type": "Organisation",
+      "kinds": [
+        "research"
+      ],
+      "label": "The Electronic Text Corpus of Sumerian Literature",
+      "summary": "The Oxford project that published the Sumerian texts and their English translations; the poet of the Sumerian poem is not known.",
+      "sourceIds": [
+        "src-etcsl-gh-index"
+      ],
+      "spoilerLevel": 0,
+      "facts": []
+    },
+    {
+      "id": "story-gilgamesh-and-huwawa",
+      "type": "NarrativeArc",
+      "kinds": [
+        "heroicTale"
+      ],
+      "label": "Gilgamesh and Huwawa",
+      "summary": "Seeing the dead in the river of his city, Gilgamesh resolves to win renown in the mountains; Utu gives him seven warriors, he and Enkidu find the cedars, and Gilgamesh tricks Huwawa into handing over his seven terrors. He pities the captive, but Enkidu cuts his throat, and Enlil is angry.",
+      "sourceIds": [
+        "src-etcsl-gh-index"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "partOf",
+          "entityId": "work-gilgamesh-and-huwawa"
+        }
+      ]
+    },
+    {
+      "id": "character-gilgamesh",
+      "type": "Character",
+      "kinds": [
+        "king"
+      ],
+      "label": "Gilgamesh",
+      "summary": "The young lord of Kulaba of the poem, who sets out to win renown in the mountains.",
+      "sourceIds": [
+        "src-etcsl-gh-s01"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Lord of Kulaba"
+        }
+      ]
+    },
+    {
+      "id": "character-enkidu",
+      "type": "Character",
+      "kinds": [
+        "commoner"
+      ],
+      "label": "Enkidu",
+      "summary": "Gilgamesh’s servant and companion, who fears Huwawa and in the end kills him.",
+      "sourceIds": [
+        "src-etcsl-gh-s01"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Servant of Gilgamesh"
+        }
+      ]
+    },
+    {
+      "id": "character-utu",
+      "type": "Character",
+      "kinds": [
+        "divineBeing"
+      ],
+      "label": "Utu",
+      "summary": "The sun god, who accepts Gilgamesh’s tears and gives him seven warriors.",
+      "sourceIds": [
+        "src-etcsl-gh-s01"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Sun god"
+        }
+      ]
+    },
+    {
+      "id": "character-huwawa",
+      "type": "Character",
+      "kinds": [
+        "creature"
+      ],
+      "label": "Huwawa",
+      "summary": "The guardian of the cedars in the mountains, whose look is death, who hands over his seven terrors and is killed.",
+      "sourceIds": [
+        "src-etcsl-gh-s01"
+      ],
+      "spoilerLevel": 1,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Guardian of the cedars"
+        }
+      ]
+    },
+    {
+      "id": "character-enlil",
+      "type": "Character",
+      "kinds": [
+        "divineBeing"
+      ],
+      "label": "Enlil",
+      "summary": "The great god before whom the head of Huwawa is laid, and who is angry at the killing.",
+      "sourceIds": [
+        "src-etcsl-gh-s01"
+      ],
+      "spoilerLevel": 2,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Great god"
+        }
+      ]
+    },
+    {
+      "id": "place-mountains-of-cedar-felling",
+      "type": "NarrativePlace",
+      "kinds": [
+        "mountain"
+      ],
+      "label": "The Mountains of Cedar-felling",
+      "summary": "The mountains where the cedars grow and Huwawa lives.",
+      "sourceIds": [
+        "src-etcsl-gh-s01"
+      ],
+      "spoilerLevel": 0
+    },
+    {
+      "id": "place-uruk",
+      "type": "Place",
+      "kinds": [
+        "city"
+      ],
+      "label": "Uruk",
+      "summary": "A city already important in the fourth millennium BCE, which about 3200 BCE covered some 250 hectares.",
+      "sourceIds": [
+        "src-livius-place-uruk"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "Erech",
+          "language": "en",
+          "kind": "alternative"
+        }
+      ],
+      "facts": [],
+      "position": {
+        "latitude": 31.32338,
+        "longitude": 45.63905,
+        "precision": "approximate"
+      }
+    }
+  ],
+  "relations": [
+    {
+      "id": "relation-character-gilgamesh-lived-in-place-uruk",
+      "from": "character-gilgamesh",
+      "to": "place-uruk",
+      "type": "livedIn",
+      "directionality": "directed",
+      "label": "Residence of the king",
+      "sourceIds": [
+        "src-livius-place-uruk"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    }
+  ],
+  "events": [
+    {
+      "id": "event-01",
+      "label": "Gilgamesh resolves to go",
+      "summary": "Gilgamesh sees the dead in the river by his city wall and resolves to set off to the mountains to establish his renown; he tells his servant Enkidu.",
+      "order": 1,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-etcsl-gh-s01"
+      ],
+      "spoilerLevel": 0,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-gilgamesh",
+          "role": "lord who sets out",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-enkidu",
+          "role": "servant",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-02",
+      "label": "The prayer to Utu",
+      "summary": "At Enkidu’s word Gilgamesh brings an offering and prays to Utu to be his helper.",
+      "order": 2,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-etcsl-gh-s01"
+      ],
+      "spoilerLevel": 0,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-gilgamesh",
+          "role": "suppliant",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-utu",
+          "role": "god prayed to",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-03",
+      "label": "Seven warriors",
+      "summary": "Utu accepts his tears as a fitting gift and gives him seven warriors, sons of one mother.",
+      "order": 3,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-etcsl-gh-s01"
+      ],
+      "spoilerLevel": 0,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-utu",
+          "role": "giver",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-gilgamesh",
+          "role": "hero",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-04",
+      "label": "The cedars found",
+      "summary": "After crossing seven mountain ranges Gilgamesh finds the cedars and begins to chop them, while Enkidu lops off their branches.",
+      "order": 4,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-etcsl-gh-s01"
+      ],
+      "spoilerLevel": 0,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-gilgamesh",
+          "role": "cutter",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-enkidu",
+          "role": "helper",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "place-mountains-of-cedar-felling",
+          "role": "mountains",
+          "presence": "setting"
+        }
+      ]
+    },
+    {
+      "id": "event-05",
+      "label": "The deep sleep",
+      "summary": "Gilgamesh is overcome by sleep; Enkidu wakes from a dream and rouses him with oil and hard words.",
+      "order": 5,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-etcsl-gh-s01"
+      ],
+      "spoilerLevel": 0,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-enkidu",
+          "role": "one who wakes",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-gilgamesh",
+          "role": "sleeper",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-06",
+      "label": "Enkidu’s fear",
+      "summary": "Enkidu describes Huwawa, whom he has seen before, and wants to go back; Gilgamesh answers that two together will not perish.",
+      "order": 6,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-etcsl-gh-s01"
+      ],
+      "spoilerLevel": 1,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-enkidu",
+          "role": "servant afraid",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-gilgamesh",
+          "role": "lord who insists",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-huwawa",
+          "role": "one described",
+          "presence": "mentioned_only"
+        }
+      ]
+    },
+    {
+      "id": "event-07",
+      "label": "The seven terrors",
+      "summary": "Gilgamesh swears by Ninsun and Lugalbanda and offers Huwawa his sisters and gifts; one by one Huwawa hands over his seven terrors.",
+      "order": 7,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-etcsl-gh-s01"
+      ],
+      "spoilerLevel": 1,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-gilgamesh",
+          "role": "trickster",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-huwawa",
+          "role": "guardian disarmed",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-08",
+      "label": "The blow",
+      "summary": "Close beside the disarmed Huwawa, Gilgamesh makes as if to kiss him but strikes him on the cheek.",
+      "order": 8,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-etcsl-gh-s01"
+      ],
+      "spoilerLevel": 1,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-gilgamesh",
+          "role": "striker",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-huwawa",
+          "role": "one struck",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-09",
+      "label": "Pity for the captive",
+      "summary": "Huwawa clutches his hand and prostrates himself, and Gilgamesh’s noble heart takes pity: let the captured bird run home.",
+      "order": 9,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-etcsl-gh-s01"
+      ],
+      "spoilerLevel": 1,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-gilgamesh",
+          "role": "lord who pities",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-huwawa",
+          "role": "captive",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-10",
+      "label": "Enkidu kills Huwawa",
+      "summary": "When Huwawa answers him, Enkidu, full of rage, cuts his throat and puts his head in a leather bag.",
+      "order": 10,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-etcsl-gh-s01"
+      ],
+      "spoilerLevel": 1,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-enkidu",
+          "role": "killer",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-huwawa",
+          "role": "guardian killed",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-11",
+      "label": "Before Enlil",
+      "summary": "They lay the head of Huwawa before Enlil, who speaks angrily: Huwawa should have sat before them and eaten their bread.",
+      "order": 11,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-etcsl-gh-s01"
+      ],
+      "spoilerLevel": 2,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-enlil",
+          "role": "angry god",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-gilgamesh",
+          "role": "lord rebuked",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-enkidu",
+          "role": "servant",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-12",
+      "label": "The auras given away",
+      "summary": "Enlil gives Huwawa’s auras away – the first to the fields, the second to the rivers, the third to the reed-beds, the fourth to the lions.",
+      "order": 12,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-etcsl-gh-s01"
+      ],
+      "spoilerLevel": 2,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-enlil",
+          "role": "god who gives",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-huwawa",
+          "role": "the dead",
+          "presence": "mentioned_only"
+        }
+      ]
+    }
+  ],
+  "media": []
+}
