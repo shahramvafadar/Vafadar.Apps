@@ -4,6 +4,8 @@ Changes a visitor or the owner can notice, newest first. Technical decisions are
 
 ## Unreleased
 
+- The reign of Bahram Gur told as tales of a king among his people.
+- The reigns of Ardashir and of Eskandar told as stories of the Shahnameh.
 - Five stories of the Sasanian court in the Shahnameh: Mazdak, Bozorgmehr, the game of chess, Kalila and Dimna, and
   Khosrow and Shirin.
 - Twenty-six reigns of the Shahnameh say how long the king reigned, each in a verse of its own section.
