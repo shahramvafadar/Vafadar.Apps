@@ -402,8 +402,13 @@
         {
           "fact": "born",
           "time": {
-            "kind": "occurrence",
-            "at": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 939
+            },
+            "latest": {
               "frame": "calendar",
               "era": "commonEra",
               "year": 940
@@ -1424,7 +1429,7 @@
     {
       "id": "event-06",
       "label": "At the court of Manuchehr",
-      "summary": "Manuchehr sends Nowzar to welcome Sam and receives him with Qaren beside him. Struck by Zal, he has the star-readers consult the stars, and they foretell that Zal will be a renowned hero; the king grants Sam rich gifts and a charter over Kabul, Zabul and the lands to India.",
+      "summary": "Manuchehr sends Nowzar to welcome Sam and receives him with Qaren beside him. Struck by Zal, he has the star-readers consult the stars, and they foretell that Zal will be a renowned hero; the king grants Sam rich gifts and a charter over Zabul and the lands to India.",
       "order": 6,
       "orderBasis": "narrative",
       "sourceIds": [
@@ -1468,7 +1473,7 @@
     {
       "id": "event-07",
       "label": "Zal left in Zabulistan",
-      "summary": "Back in Sistan, Sam goes to war against the Gorgsaran and Mazandaran and leaves Zal in charge of Zabulistan. Zal protests at being parted from his father again, but Sam tells him the stars have set his seat there; Zal gathers the wise and learns until none in the world equals him.",
+      "summary": "Back in his own land, Sam goes to war against the Gorgsaran and Mazandaran and leaves Zal in charge of Zabulistan. Zal protests at being parted from his father again, but Sam tells him the stars have set his seat there; Zal gathers the wise and learns until none in the world equals him.",
       "order": 7,
       "orderBasis": "narrative",
       "sourceIds": [

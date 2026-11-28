@@ -43,6 +43,36 @@ public sealed class LibraryTests
         }
     }
 
+    [Fact]
+    public void AnIdentifierIsOneThingOfOneTypeInEveryCollectionOfTheLibrary()
+    {
+        // One record, one thing: collections that share an identifier speak of the same thing (the site joins them
+        // by it), so its type is the same in each. A place of a poem is not the city of history of the same name,
+        // and a land of one story is not a city of another (review of 2026-11-28).
+        var types = new Dictionary<string, HashSet<string>>(StringComparer.Ordinal);
+        foreach (var file in ContentCheck.FilesOf(Path.Combine(Library, "samples")).Where(file => !file.EndsWith(".fa.json", StringComparison.Ordinal)))
+        {
+            using var document = System.Text.Json.JsonDocument.Parse(File.ReadAllText(file));
+            foreach (var entity in document.RootElement.GetProperty("entities").EnumerateArray())
+            {
+                var id = entity.GetProperty("id").GetString()!;
+                var type = entity.GetProperty("type").GetString()!;
+                if (!types.TryGetValue(id, out var seen))
+                {
+                    types[id] = seen = new HashSet<string>(StringComparer.Ordinal);
+                }
+
+                seen.Add($"{type} ({Path.GetFileNameWithoutExtension(file)})");
+            }
+        }
+
+        var mixed = types
+            .Where(pair => pair.Value.Select(seen => seen[..seen.IndexOf(' ', StringComparison.Ordinal)]).Distinct(StringComparer.Ordinal).Count() > 1)
+            .Select(pair => $"{pair.Key}: {string.Join(", ", pair.Value.Order(StringComparer.Ordinal))}")
+            .ToList();
+        Assert.True(mixed.Count == 0, "An identifier names things of different types:\n" + string.Join('\n', mixed));
+    }
+
     [Theory]
     [InlineData("Dockerfile.dockerignore")]
     [InlineData("Dockerfile.studio.dockerignore")]

@@ -201,7 +201,7 @@
       "label": "اروندرود",
       "summary": "رودی بر سر راه فریدون که به گفتهٔ شاهنامه در تازی دجله خوانده می‌شود."
     },
-    "place-baghdad": {
+    "place-baghdad-of-the-poem": {
       "label": "بغداد",
       "summary": "شهری بر کرانهٔ دجله که سپاه فریدون در آن فرود می‌آید."
     },
@@ -572,7 +572,7 @@
         "character-kianush": "برادر همراه",
         "character-purmayeh": "برادر همراه",
         "place-arvand-rud": "رودی که به آن می‌رسند",
-        "place-baghdad": "شهر کنار اردوگاه"
+        "place-baghdad-of-the-poem": "شهر کنار اردوگاه"
       }
     },
     "event-27": {
