@@ -18092,7 +18092,8 @@
       "directionality": "directed",
       "label": "During",
       "sourceIds": [
-        "src-britannica-list-of-pharaohs"
+        "src-britannica-list-of-pharaohs",
+        "src-livius-ptolemy-i-soter"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
@@ -19405,6 +19406,14 @@
       "id": "src-web-egypt-in-the-third-intermediate-period-1070-712-b-c",
       "title": "Egypt in the Third Intermediate Period (1070–712 B.C.) – The Metropolitan Museum of Art",
       "url": "https://www.metmuseum.org/essays/egypt-in-the-third-intermediate-period-1070-712-b-c",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-livius-ptolemy-i-soter",
+      "title": "Ptolemy I Soter – Livius",
+      "url": "https://www.livius.org/articles/person/ptolemy-i-soter/",
       "kind": "scholarly_reference",
       "accessedAt": "2026-11-28",
       "spoilerLevel": 0

@@ -1370,6 +1370,14 @@
       "passageLocator": "Object record and its copyright statement. Do not use the catalogue text as the base text.",
       "spoilerLevel": 0,
       "reuseNote": "Reference and original paraphrase only."
+    },
+    {
+      "id": "src-web-sh2",
+      "title": "Ganjoor: بخش ۲ - آغاز داستان بیژن و منیژه: کشتن گرازان ارمان فریب گرگین و بردن بیژن به ایوان افراسیاب",
+      "url": "https://ganjoor.net/ferdousi/shahname/bizhan/sh2",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
     }
   ],
   "entities": [
@@ -10972,7 +10980,8 @@
       "directionality": "directed",
       "label": "Father of, in the poem",
       "sourceIds": [
-        "src-ganjoor-12rokh-sh16"
+        "src-ganjoor-12rokh-sh16",
+        "src-web-sh2"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",

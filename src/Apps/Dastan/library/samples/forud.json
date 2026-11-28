@@ -393,6 +393,14 @@
       "passageLocator": "Object metadata and Public Domain marker. Do not use the catalog narrative as the base text.",
       "spoilerLevel": 5,
       "reuseNote": "Reference and original paraphrase only; no complete page, modern translation, or AI-generated summary copied."
+    },
+    {
+      "id": "src-web-sh2",
+      "title": "Ganjoor: بخش ۲ - آغاز داستان بیژن و منیژه: کشتن گرازان ارمان فریب گرگین و بردن بیژن به ایوان افراسیاب",
+      "url": "https://ganjoor.net/ferdousi/shahname/bizhan/sh2",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
     }
   ],
   "entities": [
@@ -1187,7 +1195,8 @@
       "type": "authorOf",
       "label": "Poet",
       "sourceIds": [
-        "src-ganjoor-forood-index"
+        "src-ganjoor-forood-index",
+        "src-iranica-ferdowsi-i"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
@@ -1450,7 +1459,8 @@
       "type": "parentOf",
       "label": "Father of",
       "sourceIds": [
-        "src-ganjoor-forood-s12"
+        "src-ganjoor-forood-s12",
+        "src-web-sh2"
       ],
       "spoilerLevel": 2,
       "reviewStatus": "source_backed_editorial_review_pending",

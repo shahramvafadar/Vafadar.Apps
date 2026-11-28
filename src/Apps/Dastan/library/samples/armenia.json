@@ -1554,7 +1554,8 @@
       "directionality": "directed",
       "label": "Member of the house",
       "sourceIds": [
-        "src-livius-place-armenia"
+        "src-livius-place-armenia",
+        "src-britannica-tigranes-ii-the-great"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
@@ -2188,6 +2189,14 @@
       "id": "src-livius-tigranes-iii",
       "title": "Tigranes III – Livius",
       "url": "https://www.livius.org/articles/person/tigranes-iii/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-britannica-tigranes-ii-the-great",
+      "title": "Tigranes II the Great – Britannica",
+      "url": "https://www.britannica.com/biography/Tigranes-II-the-Great",
       "kind": "scholarly_reference",
       "accessedAt": "2026-11-28",
       "spoilerLevel": 0

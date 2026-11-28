@@ -404,7 +404,8 @@
       "type": "authorOf",
       "label": "Poet",
       "sourceIds": [
-        "src-ganjoor-akvan-index"
+        "src-ganjoor-akvan-index",
+        "src-iranica-ferdowsi-i"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",

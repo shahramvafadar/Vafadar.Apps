@@ -1242,7 +1242,8 @@
       "type": "authorOf",
       "label": "Poet",
       "sourceIds": [
-        "src-ganjoor-siavosh-index"
+        "src-ganjoor-siavosh-index",
+        "src-iranica-ferdowsi-i"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",

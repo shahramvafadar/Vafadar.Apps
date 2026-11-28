@@ -2031,6 +2031,102 @@
       "kind": "scholarly_reference",
       "accessedAt": "2026-11-28",
       "spoilerLevel": 0
+    },
+    {
+      "id": "src-iranica-phraortes",
+      "title": "Phraortes – Encyclopaedia Iranica",
+      "url": "https://www.iranicaonline.org/articles/phraortes/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-iranica-artaxerxes-ii-achaemenid-king",
+      "title": "Artaxerxes II – Encyclopaedia Iranica",
+      "url": "https://www.iranicaonline.org/articles/artaxerxes-ii-achaemenid-king/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-iranica-artaxerxes-iii-throne-name-of-ochus-gk",
+      "title": "Artaxerxes III – Encyclopaedia Iranica",
+      "url": "https://www.iranicaonline.org/articles/artaxerxes-iii-throne-name-of-ochus-gk/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-iranica-ardasir-i",
+      "title": "Ardašīr I i. History – Encyclopaedia Iranica",
+      "url": "https://www.iranicaonline.org/articles/ardasir-i/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-iranica-armenia-ii",
+      "title": "Armenia and Iran ii. The pre-Islamic period – Encyclopaedia Iranica",
+      "url": "https://www.iranicaonline.org/articles/armenia-ii/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-iranica-yaqub-b-lay-b-moaddal",
+      "title": "Yaʿqub b. Layṯ b. Moʿaddal – Encyclopaedia Iranica",
+      "url": "https://www.iranicaonline.org/articles/yaqub-b-lay-b-moaddal/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-iranica-ahmad-b-14",
+      "title": "Aḥmad b. Sahl b. Hāšem – Encyclopaedia Iranica",
+      "url": "https://www.iranicaonline.org/articles/ahmad-b-14/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-britannica-saffarid-dynasty",
+      "title": "Saffarid dynasty – Britannica",
+      "url": "https://www.britannica.com/topic/Saffarid-dynasty",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-iranica-arsacids-ii",
+      "title": "Arsacids ii. The Arsacid dynasty – Encyclopaedia Iranica",
+      "url": "https://www.iranicaonline.org/articles/arsacids-ii/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-iranica-ctesiphon",
+      "title": "Ctesiphon – Encyclopaedia Iranica",
+      "url": "https://www.iranicaonline.org/articles/ctesiphon/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-iranica-nisibis",
+      "title": "Nisibis – Encyclopaedia Iranica",
+      "url": "https://www.iranicaonline.org/articles/nisibis/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-iranica-arab-ii",
+      "title": "ʿArab ii. Arab conquest of Iran – Encyclopaedia Iranica",
+      "url": "https://www.iranicaonline.org/articles/arab-ii/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
     }
   ],
   "entities": [
@@ -14761,7 +14857,8 @@
       "directionality": "directed",
       "label": "Member of the house",
       "sourceIds": [
-        "src-livius-people-medes"
+        "src-livius-people-medes",
+        "src-iranica-phraortes"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
@@ -15917,7 +16014,8 @@
       "directionality": "directed",
       "label": "Father of",
       "sourceIds": [
-        "src-livius-person-artaxerxes-i-makrocheir"
+        "src-livius-person-artaxerxes-i-makrocheir",
+        "src-livius-person-xerxes-ii-and-sogdianus"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
@@ -16413,7 +16511,8 @@
       "directionality": "directed",
       "label": "Member of the house",
       "sourceIds": [
-        "src-livius-achaemenids-achaemenid-kings"
+        "src-livius-achaemenids-achaemenid-kings",
+        "src-iranica-artaxerxes-ii-achaemenid-king"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
@@ -16430,7 +16529,8 @@
       "directionality": "directed",
       "label": "Member of the house",
       "sourceIds": [
-        "src-livius-achaemenids-achaemenid-kings"
+        "src-livius-achaemenids-achaemenid-kings",
+        "src-iranica-artaxerxes-iii-throne-name-of-ochus-gk"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
@@ -16464,7 +16564,8 @@
       "directionality": "directed",
       "label": "Member of the house",
       "sourceIds": [
-        "src-livius-achaemenids-achaemenid-kings"
+        "src-livius-achaemenids-achaemenid-kings",
+        "src-iranica-ardasir-i"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
@@ -20189,7 +20290,8 @@
       "directionality": "directed",
       "label": "Father of",
       "sourceIds": [
-        "src-livius-person-orodes-iii"
+        "src-livius-person-orodes-iii",
+        "src-iranica-armenia-ii"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
@@ -24334,7 +24436,8 @@
       "directionality": "directed",
       "label": "Successor of",
       "sourceIds": [
-        "src-livius-sasanians-sasanian-kings"
+        "src-livius-sasanians-sasanian-kings",
+        "src-iranica-armenia-ii"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
@@ -24568,7 +24671,8 @@
       "label": "Took part in",
       "sourceIds": [
         "src-livius-person-vologases-v",
-        "src-livius-place-ctesiphon"
+        "src-livius-place-ctesiphon",
+        "src-iranica-arsacids-ii"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
@@ -24604,7 +24708,8 @@
       "label": "During",
       "sourceIds": [
         "src-livius-person-vologases-v",
-        "src-livius-place-ctesiphon"
+        "src-livius-place-ctesiphon",
+        "src-iranica-arsacids-ii"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
@@ -24658,7 +24763,8 @@
       "label": "During",
       "sourceIds": [
         "src-livius-person-artabanus-iv",
-        "src-livius-person-vologases-vi"
+        "src-livius-person-vologases-vi",
+        "src-iranica-arsacids-ii"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
@@ -24775,7 +24881,8 @@
         "src-livius-person-ardasir-i",
         "src-livius-place-ctesiphon",
         "src-livius-dynasty-sasanians",
-        "src-livius-place-ardasir-khureh-firuzabad"
+        "src-livius-place-ardasir-khureh-firuzabad",
+        "src-iranica-ctesiphon"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
@@ -24793,7 +24900,8 @@
       "label": "Took part in",
       "sourceIds": [
         "src-livius-person-ardasir-i",
-        "src-livius-dynasty-sasanians"
+        "src-livius-dynasty-sasanians",
+        "src-iranica-nisibis"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
@@ -24811,7 +24919,8 @@
       "label": "Took place in",
       "sourceIds": [
         "src-livius-person-ardasir-i",
-        "src-livius-dynasty-sasanians"
+        "src-livius-dynasty-sasanians",
+        "src-iranica-nisibis"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
@@ -25221,7 +25330,8 @@
       "label": "Took part in",
       "sourceIds": [
         "src-livius-person-shapur-iii",
-        "src-livius-person-bahram-iv"
+        "src-livius-person-bahram-iv",
+        "src-iranica-armenia-ii"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
@@ -25513,7 +25623,8 @@
       "directionality": "directed",
       "label": "Took part in",
       "sourceIds": [
-        "src-livius-person-bahram-vi"
+        "src-livius-person-bahram-vi",
+        "src-iranica-armenia-ii"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
@@ -25857,7 +25968,8 @@
       "label": "Took part in",
       "sourceIds": [
         "src-livius-dynasty-sasanians",
-        "src-livius-place-ctesiphon"
+        "src-livius-place-ctesiphon",
+        "src-iranica-arab-ii"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
@@ -26872,7 +26984,8 @@
       "directionality": "directed",
       "label": "Successor of",
       "sourceIds": [
-        "src-iranica-saffarids"
+        "src-iranica-saffarids",
+        "src-britannica-saffarid-dynasty"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
@@ -27917,7 +28030,8 @@
       "directionality": "directed",
       "label": "Took part in",
       "sourceIds": [
-        "src-britannica-samanid-dynasty"
+        "src-britannica-samanid-dynasty",
+        "src-iranica-ghaznavids"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
@@ -28937,7 +29051,8 @@
       "directionality": "directed",
       "label": "Member of the house",
       "sourceIds": [
-        "src-iranica-taherids"
+        "src-iranica-taherids",
+        "src-iranica-yaqub-b-lay-b-moaddal"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
@@ -29130,7 +29245,8 @@
       "directionality": "directed",
       "label": "Member of the house",
       "sourceIds": [
-        "src-iranica-khorasan-vi"
+        "src-iranica-khorasan-vi",
+        "src-iranica-ahmad-b-14"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
@@ -29181,7 +29297,8 @@
       "directionality": "directed",
       "label": "Successor of",
       "sourceIds": [
-        "src-iranica-khorasan-vi"
+        "src-iranica-khorasan-vi",
+        "src-iranica-ahmad-b-14"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
