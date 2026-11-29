@@ -6,8 +6,8 @@
 @inject IStringLocalizer<Ui> T
 
 <div class="@(Tall ? "node-card tall" : "node-card")">
-    @* A node of another collection shows the drawing of its kind: its picture is asked of its own pages. *@
-    <ProfilePicture Profile="@(Collection is null || Collection == Site.Collection ? Profile : Profile with { Picture = null })" Small="!Tall" />
+    @* A node of another collection shows the picture its own collection gives this visitor (ADR 0033 §3). *@
+    <ProfilePicture Profile="Profile" Collection="@Collection" Small="!Tall" />
     <div class="node-card-words">
         @if (Level == 2)
         {

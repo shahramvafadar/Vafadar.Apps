@@ -4710,4 +4710,37 @@
   <data name="Chart_PlacementLegend" xml:space="preserve">
     <value>ردیف هاشورخورده جای‌گذاری‌های فرضی در زمان را دارد: زمان‌هایی که به چهره‌های افسانه داده شده‌اند و تاریخی از تاریخ ندارند، با آنچه بر آن استوارند و اندازهٔ اطمینان به آن‌ها. این‌ها جدا از ردیف‌های تاریخ می‌ایستند و هرگز تاریخ خوانده نمی‌شوند.</value>
   </data>
+  <data name="Reader_GoOn" xml:space="preserve">
+    <value>رفتن به بخش بعد</value>
+  </data>
+  <data name="Reader_Beyond" xml:space="preserve">
+    <value>آن گام از جایی که برای خواندن برگزیده‌اید فراتر است. این آخرین گامی است که اکنون می‌توانید بخوانید.</value>
+  </data>
+  <data name="Discover_WaysIn" xml:space="preserve">
+    <value>سه راه آغاز</value>
+  </data>
+  <data name="Discover_Way_Story" xml:space="preserve">
+    <value>دنبال کردن یک داستان</value>
+  </data>
+  <data name="Discover_Way_Compare" xml:space="preserve">
+    <value>دیدن آنچه هم‌زمان رخ داد</value>
+  </data>
+  <data name="Discover_Way_Pictures" xml:space="preserve">
+    <value>گشت‌وگذار با تصویرها</value>
+  </data>
+  <data name="Discover_Way_Pictures_Action" xml:space="preserve">
+    <value>دیدن تصویرها</value>
+  </data>
+  <data name="Discover_Featured" xml:space="preserve">
+    <value>مجموعه‌هایی برای آغاز</value>
+  </data>
+  <data name="Discover_AllCollections" xml:space="preserve">
+    <value>همهٔ کتابخانه ({0})</value>
+  </data>
+  <data name="Library_Title" xml:space="preserve">
+    <value>کتابخانه</value>
+  </data>
+  <data name="Library_Lead" xml:space="preserve">
+    <value>همهٔ مجموعه‌هایی که اینجا می‌توانید بگشایید، بر پایهٔ موضوعشان: سرزمین‌ها و تاریخشان، داستان‌ها و آثار.</value>
+  </data>
 </root>

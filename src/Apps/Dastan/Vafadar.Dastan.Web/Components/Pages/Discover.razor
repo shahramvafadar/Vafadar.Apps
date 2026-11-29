@@ -41,8 +41,56 @@
         }
     </section>
 
-    @* What is laid side by side comes first after the search (D-092): it is what the site is for. Each comparison
-       names its lanes in their colours; the way to compare names of one's own choosing is beside them. *@
+    @* Three ways in (review F08), each from what the library really holds and this visitor may see: a story to read
+       from its first step, a comparison of what happened at the same time, and a picture that leads into its
+       collection. A way the library cannot offer is not shown – no card stands for something the site does not have. *@
+    @if (_story is not null || _comparison is not null || _picture is not null)
+    {
+        <section class="ways-in" aria-labelledby="ways-in">
+            <h2 id="ways-in">@T["Discover_WaysIn"]</h2>
+            <ul class="cards ways" role="list">
+                @if (_story is var (storySite, storyProfile, storyAddress))
+                {
+                    <li class="card way">
+                        <ProfilePicture Profile="storyProfile" Collection="@storySite.Collection" />
+                        <p class="way-kind">@T["Discover_Way_Story"]</p>
+                        <h3><a href="@storyAddress"><Loc Text="storyProfile.Entity.Label" /></a></h3>
+                        <p><Loc Text="storyProfile.Entity.Summary" /></p>
+                        <p class="actions"><a class="action" href="@storyAddress"><Icon Name="story" /><span>@T["Story_ReadStepByStep"]</span><span class="visually-hidden"> – @Visitor.Text(storyProfile.Entity.Label).Value</span></a></p>
+                    </li>
+                }
+                @if (_comparison is { } comparison)
+                {
+                    <li class="card way">
+                        <p class="way-kind">@T["Discover_Way_Compare"]</p>
+                        <h3><a href="@($"compare/{comparison.Id}")"><Loc Text="comparison.Title" /></a></h3>
+                        <ul class="compare-lanes" role="list" aria-label="@T["Compare_Hub_Lanes"]">
+                            @foreach (var (lane, index) in comparison.Lanes.Select((lane, index) => (lane, index)))
+                            {
+                                <li class="@($"lane-{(index % 6) + 1}")"><span class="compare-swatch" aria-hidden="true"></span><Loc Text="lane.Label" /></li>
+                            }
+                        </ul>
+                        <p><Loc Text="comparison.Summary" /></p>
+                        <p class="actions"><a class="action" href="@($"compare/{comparison.Id}")">@T["Discover_OpenComparison"]<span class="visually-hidden"> – @Visitor.Text(comparison.Title).Value</span></a></p>
+                    </li>
+                }
+                @if (_picture is var (pictureSite, picture))
+                {
+                    <li class="card way">
+                        <span class="profile-picture">
+                            <img src="@MediaAddress.File(pictureSite.Collection, picture.Id)" alt="@Visitor.Text(picture.AltText ?? picture.Label).Value" loading="lazy" />
+                        </span>
+                        <p class="way-kind">@T["Discover_Way_Pictures"]</p>
+                        <h3><a href="@($"{pictureSite.Collection}/media/{picture.Id}")"><Loc Text="picture.Label" /></a></h3>
+                        <p class="actions"><a class="action" href="@($"{pictureSite.Collection}/gallery")"><Icon Name="pictures" /><span>@T["Discover_Way_Pictures_Action"]</span></a></p>
+                    </li>
+                }
+            </ul>
+        </section>
+    }
+
+    @* What is laid side by side (D-092): a few comparisons, and the way to all of them and to comparing names of
+       one's own choosing. *@
     <section class="side-by-side" aria-labelledby="side-by-side">
         <div class="section-head">
             <h2 id="side-by-side">@T["Discover_Comparisons"]</h2>
@@ -52,7 +100,7 @@
         @if (!Library.Comparisons.IsEmpty)
         {
             <ul class="cards compare-cards" role="list">
-                @foreach (var comparison in Library.Comparisons)
+                @foreach (var comparison in Library.Comparisons.Where(comparison => comparison != _comparison).Take(MostComparisons))
                 {
                     <li class="card compare-card featured">
                         <h3><a href="@($"compare/{comparison.Id}")"><Loc Text="comparison.Title" /></a></h3>
@@ -72,47 +120,17 @@
 
     @if (shown.Count > 0)
     {
-        // The collections in groups of what they are about (D-096): lands and their history, stories and works,
-        // the rest – each group once, in that order; one group alone needs no heading of its own.
-        var groups = shown.GroupBy(entry => entry.Projection!.Overview().Subject.Type.Nature switch
-        {
-            EntityNature.Place => "Discover_Group_Lands",
-            EntityNature.Work => "Discover_Group_Works",
-            _ => "Discover_Group_Other",
-        }).OrderBy(group => group.Key switch { "Discover_Group_Lands" => 0, "Discover_Group_Works" => 1, _ => 2 }).ToList();
+        @* A few collections to begin with, in the order of the library, and the way to all of them (review F08):
+           a start, not the inventory. *@
         <section aria-labelledby="first-story">
-            <h2 id="first-story">@T[shown.Count == 1 ? "Discover_First" : "Discover_Collections"]</h2>
-            @foreach (var group in groups)
-            {
-            if (groups.Count > 1)
-            {
-                <h3 class="collection-group">@T[group.Key]</h3>
-            }
-            <div class="features">
-                @foreach (var (collection, projection) in group)
+            <div class="section-head">
+                <h2 id="first-story">@T[shown.Count == 1 ? "Discover_First" : shown.Count > MostCollections ? "Discover_Featured" : "Discover_Collections"]</h2>
+                @if (shown.Count > MostCollections)
                 {
-                    var overview = projection!.Overview();
-                    <article class="card feature">
-                        @if (projection.Profile(overview.Subject.Id) is { } profile)
-                        {
-                            @* The picture of what the collection is about, or the drawing of its kind. A collection
-                               that is not the one of this page shows the drawing only – its files are asked of its
-                               own pages –, so that every card of the row has its sign. *@
-                            <ProfilePicture Profile="profile" DrawingOnly="@(collection != Site)" />
-                        }
-                        <div class="feature-words">
-                            <h3><a href="@collection.Collection"><Loc Text="overview.Subject.Label" /></a></h3>
-                            @if (overview.Work is { } work)
-                            {
-                                <p class="meta"><Loc Text="work.Label" /></p>
-                            }
-                            <p><Loc Text="overview.Subject.Summary" /></p>
-                            <p><a class="action" href="@collection.Collection">@T[projection.Stories.IsEmpty ? "Discover_OpenCollection" : "Discover_Open"]<span class="visually-hidden"> – @Visitor.Text(overview.Subject.Label).Value</span></a></p>
-                        </div>
-                    </article>
+                    <a class="action secondary" href="library"><Icon Name="discover" /><span>@string.Format(CultureInfo.CurrentCulture, T["Discover_AllCollections"], Visitor.Number(shown.Count))</span></a>
                 }
             </div>
-            }
+            <CollectionShelf Shown="@([.. shown.Take(MostCollections).Select(entry => (entry.Collection, entry.Projection!))])" />
         </section>
     }
     else if (Site.Comparisons.IsEmpty)
@@ -171,12 +189,43 @@
     // How many names the start shows as cards: a page to begin with, not the list of the collection.
     private const int MostSubjects = 6;
 
+    // How many collections and comparisons the start shows; the library and the page of comparing have all (F08).
+    private const int MostCollections = 6;
+    private const int MostComparisons = 3;
+
+    // The three ways in, as far as the library offers them to this visitor.
+    private (DastanSite Site, NodeProfile Profile, string Address)? _story;
+    private Comparison? _comparison;
+    private (DastanSite Site, MediaItem Item)? _picture;
+
     private readonly List<(string Collection, NodeProfile Profile)> _subjects = [];
     private ConnectionsChart? _chart;
     private static readonly IReadOnlyList<EntityId> _none = [];
 
     protected override void OnInitialized()
     {
+        // A story to read from its first step: of the collection the site begins with, else of the first that
+        // tells one. A picture: the first image of the library this visitor may see whose file is there.
+        foreach (var site in Library.Collections)
+        {
+            if (Visitor.Of(site) is not { } seen)
+            {
+                continue;
+            }
+
+            if (_story is null && seen.Stories.FirstOrDefault() is { } story && seen.Profile(story) is { } told && seen.Story(story) is { Steps.IsEmpty: false })
+            {
+                _story = (site, told, $"{StoryAddress.Of(site, Visitor, story)}?step=1#reading");
+            }
+
+            if (_picture is null && seen.Media.FirstOrDefault(item => item.Kind == MediaKind.Image && site.ContentFile(item.File) is not null) is { } image)
+            {
+                _picture = (site, image);
+            }
+        }
+
+        _comparison = Library.Comparisons.FirstOrDefault();
+
         // Of the collection the site begins with, as far as this visitor has read it.
         if (Visitor.Projection is not { } projection)
         {

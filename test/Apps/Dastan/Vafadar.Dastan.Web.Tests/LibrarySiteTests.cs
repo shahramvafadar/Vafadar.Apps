@@ -254,8 +254,13 @@ public sealed class LibrarySiteTests
             }
         }
 
+        // The start shows a few collections and leads to the library, which shows every one (review F08).
         var start = (await visitor.Get($"/{language}/")).Html;
-        var cards = System.Text.RegularExpressions.Regex.Matches(start, "<article class=\"card feature\">(.*?)</article>", System.Text.RegularExpressions.RegexOptions.Singleline);
+        var first = System.Text.RegularExpressions.Regex.Matches(start, "<article class=\"card feature\">(.*?)</article>", System.Text.RegularExpressions.RegexOptions.Singleline);
+        Assert.InRange(first.Count, 1, 6);
+        Assert.Contains("href=\"library\"", start, StringComparison.Ordinal);
+        var all = (await visitor.Get($"/{language}/library")).Html;
+        var cards = System.Text.RegularExpressions.Regex.Matches(all, "<article class=\"card feature\">(.*?)</article>", System.Text.RegularExpressions.RegexOptions.Singleline);
         Assert.Equal(library.Collections.Count(), cards.Count);
         Assert.All(cards, card => Assert.Contains("class=\"profile-picture", card.Value, StringComparison.Ordinal));
     }

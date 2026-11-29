@@ -2,12 +2,13 @@
    visitor may see it and its file is there – otherwise a drawing of the kind of the node. The drawing is
    decoration: the kind is said in words beside it. *@
 @inject DastanSite Site
+@inject DastanLibrary Library
 @inject Visitor Visitor
 
 <span class="profile-picture @(Small ? "small" : null)">
     @if (_file is not null && Profile.Picture is { } item)
     {
-        <img src="@_file" srcset="@MediaAddress.SourceSet(Site.Collection, item, file => Site.ContentFile(file) is not null)" sizes="@(item.Sizes.IsEmpty ? null : Small ? "4rem" : "(min-width: 40rem) 14rem, 60vw")" alt="@_alt" loading="lazy" />
+        <img src="@_file" srcset="@MediaAddress.SourceSet(_owner.Collection, item, file => _owner.ContentFile(file) is not null)" sizes="@(item.Sizes.IsEmpty ? null : Small ? "4rem" : "(min-width: 40rem) 14rem, 60vw")" alt="@_alt" loading="lazy" />
     }
     else
     {
@@ -65,6 +66,7 @@
 
 @code {
     private string? _file;
+    private DastanSite _owner = null!;
     private string _alt = string.Empty;
 
     /// <summary>Gets or sets the profile, as the visitor of this request may see it.</summary>
@@ -76,15 +78,19 @@
     public bool Small { get; set; }
 
     /// <summary>
-    /// Gets or sets a value indicating whether only the drawing of the kind is shown: for a name of a collection
-    /// other than the one of the page, whose files are asked of its own pages.
+    /// Gets or sets the collection the profile is of, when it is not the collection of the page (ADR 0033 §3): the
+    /// profile was made by the projection of that collection for this visitor, and its picture is a file of that
+    /// collection, given by the route of its media, which asks that projection again.
     /// </summary>
     [Parameter]
-    public bool DrawingOnly { get; set; }
+    public string? Collection { get; set; }
 
     protected override void OnParametersSet()
     {
-        _file = !DrawingOnly && Profile.Picture is { Kind: MediaKind.Image } item && Site.ContentFile(item.File) is not null ? MediaAddress.File(Site.Collection, item.Id) : null;
+        // A collection the library does not hold gives no picture: the drawing of the kind stands there.
+        var owner = Collection is null || Collection == Site.Collection ? Site : Library.Find(Collection);
+        _owner = owner ?? Site;
+        _file = owner is not null && Profile.Picture is { Kind: MediaKind.Image } item && owner.ContentFile(item.File) is not null ? MediaAddress.File(owner.Collection, item.Id) : null;
 
         // On a card the name stands beside the picture and says what it is; on the page the picture is described
         // by the words written for it, or by its title where nobody wrote any.

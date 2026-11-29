@@ -4,6 +4,11 @@ Changes a visitor or the owner can notice, newest first. Technical decisions are
 
 ## Unreleased
 
+- The start page is a start, not the inventory: three ways in – a story to read from its first step, what happened at
+  the same time, and a picture –, a few comparisons and collections, and the whole library on a page of its own.
+- Cards of another collection now show that collection’s own picture where this visitor may see it.
+- The story reader offers “Go on to the next part” at the last step a reader has chosen to read; an address with a
+  later step shows the last readable step instead.
 - Pages and images kept for reading without a connection now always belong to the reading position and sign-in
   they were fetched in: a page still loading in another tab when the reading position changes is not kept.
 - A sign-in through Google or Microsoft now ends as it began: a provider is added only to the account that asked

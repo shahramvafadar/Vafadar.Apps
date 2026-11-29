@@ -37,13 +37,51 @@ public sealed class StoryReaderTests(DemoSite site) : IClassFixture<DemoSite>
         Assert.Contains("All the steps", second.Main, StringComparison.Ordinal);
     }
 
+    // The number of the last step a visitor may read now, from the list of the steps.
+    private static async Task<int> LastStep(Browser visitor) =>
+        System.Text.RegularExpressions.Regex.Matches((await visitor.Get($"/en/{Story}/story")).Html, "id=\"step-(\\d+)\"").Max(found => int.Parse(found.Groups[1].Value, System.Globalization.CultureInfo.InvariantCulture));
+
     [Fact]
-    public async Task A_step_beyond_the_reading_position_is_no_step_and_the_list_is_shown()
+    public async Task A_step_beyond_the_reading_position_is_answered_with_the_last_step_the_reader_may_read()
     {
-        var page = await site.Visitor().Get($"/en/{Story}/story?step=99");
+        // ADR 0033 §2: a step in an address is a destination, not a permission.
+        var visitor = site.Visitor();
+        var last = await LastStep(visitor);
+        var readable = await visitor.Get($"/en/{Story}/story?step={last}");
+
+        var page = await visitor.Get($"/en/{Story}/story?step=99");
 
         Assert.Equal(HttpStatusCode.OK, page.Status);
-        Assert.DoesNotContain("id=\"reading\"", page.Html, StringComparison.Ordinal);
-        Assert.Contains("Read step by step", page.Main, StringComparison.Ordinal);
+        Assert.Contains("id=\"reading\"", page.Html, StringComparison.Ordinal);
+        Assert.Contains("beyond where you chose to read", page.Main, StringComparison.Ordinal);
+        Assert.Equal(Heading(readable), Heading(page));
+        Assert.Equal(last, await LastStep(visitor));
     }
+
+    [Fact]
+    public async Task At_the_last_step_the_reader_goes_on_only_by_their_own_act_and_comes_to_the_next_step()
+    {
+        var visitor = site.Visitor();
+        var last = await LastStep(visitor);
+        var at = await visitor.Get($"/en/{Story}/story?step={last}");
+
+        Assert.Contains("Go on to the next part", at.Main, StringComparison.Ordinal);
+        Assert.Contains("action=\"/preferences/reading\" class=\"reader-go-on\"", at.Html, StringComparison.Ordinal);
+
+        // Asking for the next step, or opening anything else, moves nothing.
+        await visitor.Get($"/en/{Story}/story?step={last + 1}");
+        Assert.Equal(last, await LastStep(visitor));
+
+        // The act: the reading position moves by one stage, and the reader is sent to the step after this one.
+        var level = System.Text.RegularExpressions.Regex.Match(at.Html, "class=\"reader-go-on\">.*?name=\"level\" value=\"(\\d+)\"", System.Text.RegularExpressions.RegexOptions.Singleline).Groups[1].Value;
+        var moved = await visitor.Post("/preferences/reading", $"/en/{Story}/story?step={last}", ("collection", Story), ("level", level), ("returnUrl", $"/en/{Story}/story?step={last + 1}#reading"));
+
+        Assert.EndsWith($"/en/{Story}/story?step={last + 1}#reading", moved.Response.Headers.Location!.OriginalString, StringComparison.Ordinal);
+        Assert.True(await LastStep(visitor) > last);
+        var next = await visitor.Get($"/en/{Story}/story?step={last + 1}");
+        Assert.DoesNotContain("beyond where you chose to read", next.Main, StringComparison.Ordinal);
+    }
+
+    private static string Heading(Page page) =>
+        System.Text.RegularExpressions.Regex.Match(page.Html, "<h2 id=\"reading-step\">(.*?)</h2>", System.Text.RegularExpressions.RegexOptions.Singleline).Groups[1].Value;
 }
