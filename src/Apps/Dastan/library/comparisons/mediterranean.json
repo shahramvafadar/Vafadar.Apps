@@ -26,6 +26,7 @@
     {
       "key": "egypt",
       "label": "Egypt",
+      "collection": "subject-ancient-egypt",
       "periods": [
         {
           "key": "egypt-egypt-early-dynastic",
@@ -677,6 +678,7 @@
     {
       "key": "greece",
       "label": "Greece",
+      "collection": "subject-ancient-greece",
       "periods": [
         {
           "key": "greece-persian-wars",
@@ -1092,6 +1094,7 @@
     {
       "key": "rome",
       "label": "Rome",
+      "collection": "subject-ancient-rome",
       "periods": [
         {
           "key": "rome-villanovan",
@@ -3814,6 +3817,7 @@
     {
       "key": "levant",
       "label": "The Levant",
+      "collection": "subject-levant",
       "periods": [
         {
           "key": "levant-phoenician-cities",

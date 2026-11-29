@@ -346,6 +346,7 @@ public static partial class ComparisonSample
     {
         Key = lane.Key,
         Label = Localized(lane.Label, translations, translation => translation.Lanes.GetValueOrDefault(lane.Key)),
+        Collection = string.IsNullOrWhiteSpace(lane.Collection) ? null : lane.Collection,
         Periods =
         [
             .. lane.Periods.Select(period =>
@@ -531,6 +532,8 @@ public static partial class ComparisonSample
         public required string Key { get; init; }
 
         public required string Label { get; init; }
+
+        public string? Collection { get; init; }
 
         public required List<ItemDocument> Periods { get; init; }
 

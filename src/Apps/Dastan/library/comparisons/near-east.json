@@ -26,6 +26,7 @@
     {
       "key": "iran",
       "label": "Iran",
+      "collection": "subject-ancient-iran",
       "periods": [
         {
           "key": "iran-shahr-i-sokhta",
@@ -2383,6 +2384,7 @@
     {
       "key": "egypt",
       "label": "Egypt",
+      "collection": "subject-ancient-egypt",
       "periods": [
         {
           "key": "egypt-egypt-early-dynastic",
@@ -3034,6 +3036,7 @@
     {
       "key": "mesopotamia",
       "label": "Mesopotamia",
+      "collection": "subject-ancient-mesopotamia",
       "periods": [
         {
           "key": "mesopotamia-ur-iii",
@@ -3448,6 +3451,7 @@
     {
       "key": "anatolia",
       "label": "Anatolia",
+      "collection": "subject-ancient-anatolia",
       "periods": [
         {
           "key": "anatolia-hittite-old-kingdom",
@@ -3693,6 +3697,7 @@
     {
       "key": "armenia",
       "label": "Armenia",
+      "collection": "subject-armenia",
       "periods": [
         {
           "key": "armenia-achaemenid-armenia",
@@ -4062,6 +4067,7 @@
     {
       "key": "levant",
       "label": "The Levant",
+      "collection": "subject-levant",
       "periods": [
         {
           "key": "levant-phoenician-cities",

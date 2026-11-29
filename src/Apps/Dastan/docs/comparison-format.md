@@ -28,7 +28,11 @@ version, and the reader refuses what it does not understand.
 
 ## A lane, a period, an event
 
-A lane has a `key`, a `label`, `periods` and `events`. A period and an event have the same fields:
+A lane has a `key`, a `label`, `periods` and `events`, and optionally `collection`: the subject identifier (the
+address) of the library collection the lane is about. It is the explicit reference that makes the comparison
+relevant to that collection – the page of the collection offers the comparisons whose lanes name it, and not every
+comparison of the site ([ADR 0033](adr/0033-shared-projection-contracts.md) §6). A lane that names no collection,
+or one the site does not hold, is drawn as before. A period and an event have the same fields:
 
 | Field | Meaning |
 |---|---|

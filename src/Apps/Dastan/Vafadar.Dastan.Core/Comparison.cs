@@ -97,6 +97,13 @@ public sealed class ComparisonLane
     /// <summary>Gets the name of the subject.</summary>
     public required LocalizedText Label { get; init; }
 
+    /// <summary>
+    /// Gets the collection of the library the lane is about – its subject identifier, as in its address – when the
+    /// editors say so (ADR 0033 §6). It is what makes a comparison relevant to that collection: a page of the
+    /// collection offers the comparisons that name it, not every comparison of the site.
+    /// </summary>
+    public string? Collection { get; init; }
+
     /// <summary>Gets the periods, in the order of the editors.</summary>
     public required ImmutableArray<ComparisonPeriod> Periods { get; init; }
 
