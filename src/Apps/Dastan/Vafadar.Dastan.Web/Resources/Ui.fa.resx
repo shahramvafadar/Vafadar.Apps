@@ -4755,4 +4755,10 @@
   <data name="Search_Earlier" xml:space="preserve">
     <value>نتیجه‌های پیشین</value>
   </data>
+  <data name="Compare_Hub_Tray" xml:space="preserve">
+    <value>برگزیده: {0} از بیشینهٔ {1}</value>
+  </data>
+  <data name="Compare_Hub_Full" xml:space="preserve">
+    <value>به اندازهٔ بیشینهٔ مقایسه ({0}) برگزیده‌اید. برای برگزیدن نامی دیگر، یکی را بیرون بیاورید.</value>
+  </data>
 </root>

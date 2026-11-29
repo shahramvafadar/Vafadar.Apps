@@ -4755,4 +4755,10 @@
   <data name="Search_Earlier" xml:space="preserve">
     <value>Earlier results</value>
   </data>
+  <data name="Compare_Hub_Tray" xml:space="preserve">
+    <value>Chosen: {0} of at most {1}</value>
+  </data>
+  <data name="Compare_Hub_Full" xml:space="preserve">
+    <value>You have chosen as many as can be compared ({0}). Take one out to choose another.</value>
+  </data>
 </root>
