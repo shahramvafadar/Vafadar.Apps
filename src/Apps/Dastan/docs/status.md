@@ -6,8 +6,10 @@ the commit named below; *looked at* means a person or the review screenshots loo
 *released* are the editors' acts; *operationally ready* means it can be run as the operations guide says.
 
 Verified at the branch `feature/dastan-photo-consent` merged into `main` on 2026-11-29 (see the release candidate
-record for the commit). Local runs: People 351, Web 1,165, Data and Core suites, browser 422+ per engine in
-Chromium, Firefox and WebKit (timing budgets measured, not enforced). CI on `main` is checked once after the merge.
+record for the commit). Local runs on 2026-11-29: Core 492, Data 626, People 342, Store 150, Studio 198, Web 1,164 (with the
+restore drill) – all passed; browser 427 per engine: Chromium 427 passed, Firefox 424 passed and 3 skipped, WebKit
+426 passed and 1 skipped (the documented cases where an engine cannot be put offline for a service worker);
+timing budgets recorded, not enforced. CI on `main` is checked once after the merge.
 
 | Area | Implemented | Verified | Looked at | Content reviewed | Operationally ready | Released |
 |---|---|---|---|---|---|---|
