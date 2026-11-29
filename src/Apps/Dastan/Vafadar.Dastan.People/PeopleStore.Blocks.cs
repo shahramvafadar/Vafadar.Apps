@@ -27,17 +27,28 @@ public sealed partial class PeopleStore
                 return false;
             }
 
+            // The photographs of the two are locked like in every act on a photograph (ADR 0030), before the
+            // block decides on their tags: an objection or an agreement that arrives meanwhile waits or is seen.
+            var photographs = _context.Photos.AsNoTracking().Where(photo => photo.Owner == id || photo.Owner == other).Select(photo => photo.Id).ToList();
+            Hold(photographs.Select(OfPhoto));
+
             Reach("block");
 
             // What the two showed together, and what waited for an answer between them, is gone – with the
             // circles and the trees they shared and the photographs of one that are said to show the other.
             _context.Relationships.RemoveRange(_context.Relationships.Where(stored => (stored.From == id && stored.To == other) || (stored.From == other && stored.To == id)));
             Parted(id, other);
-            var photographs = _context.Photos.AsNoTracking().Where(photo => photo.Owner == id || photo.Owner == other).Select(photo => new { photo.Id, photo.Owner }).ToList();
-            foreach (var photograph in photographs)
+
+            // A block never shows a photograph to more people. A tag that holds a photograph back – an objection,
+            // or a person named on a photograph shown to everybody who has not agreed – is the word of who is on
+            // it, not something the two showed together: it stays, and while the block stands that person is not
+            // among who sees the photograph (Asked).
+            foreach (var photograph in _context.Photos.AsNoTracking().Where(photo => photographs.Contains(photo.Id)).ToList())
             {
                 var shown = photograph.Owner == id ? other : id;
-                _context.PhotoTags.RemoveRange(_context.PhotoTags.Where(tag => tag.Photo == photograph.Id && tag.Account == shown));
+                _context.PhotoTags.RemoveRange(_context.PhotoTags
+                    .Where(tag => tag.Photo == photograph.Id && tag.Account == shown).ToList()
+                    .Where(tag => !Restricts(photograph, tag)));
             }
 
             _context.Blocks.Add(new StoredBlock { By = id, Blocked = other, At = Now });

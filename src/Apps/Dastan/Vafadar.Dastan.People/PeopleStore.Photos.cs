@@ -135,6 +135,7 @@ public sealed partial class PeopleStore
             return false;
         }
 
+        Reach("share");
         (stored.Scope, stored.Circle) = ((int)shown, shown == ScopeKind.Circle ? circle : null);
         if (shown != ScopeKind.Public)
         {
@@ -164,7 +165,9 @@ public sealed partial class PeopleStore
     /// Removes a photograph. Only its owner can. Returns the name of its file, which the caller deletes, or
     /// <see langword="null"/> when nothing was removed.
     /// </summary>
-    public string? RemovePhoto(string id, string photo)
+    public string? RemovePhoto(string id, string photo) => Guarded([OfPhoto(photo)], () => RemovePhotoUnguarded(id, photo));
+
+    private string? RemovePhotoUnguarded(string id, string photo)
     {
         var stored = _context.Photos.SingleOrDefault(candidate => candidate.Id == photo);
         if (stored is null || !IsOpen(id) || Rule(stored, []).Withdraw(new AccountId(id)) != ActOutcome.Done)
@@ -215,7 +218,9 @@ public sealed partial class PeopleStore
     }
 
     /// <summary>Takes back a tag the owner of a photograph put on it.</summary>
-    public bool UntagPhoto(string id, string photo, string account)
+    public bool UntagPhoto(string id, string photo, string account) => Guarded([OfPhoto(photo)], () => UntagPhotoUnguarded(id, photo, account));
+
+    private bool UntagPhotoUnguarded(string id, string photo, string account)
     {
         var tag = _context.PhotoTags.SingleOrDefault(candidate => candidate.Photo == photo && candidate.Account == account);
         // A tag the person took away stays as it is: taken back and put on again, it would ask them a second time.
@@ -237,7 +242,9 @@ public sealed partial class PeopleStore
     /// may see. Approving connects the photograph with the person; it shows it to nobody who could not see it
     /// (PRIV-013).
     /// </summary>
-    public bool AnswerTag(string id, string photo, bool approve)
+    public bool AnswerTag(string id, string photo, bool approve) => Guarded([OfPhoto(photo)], () => AnswerTagUnguarded(id, photo, approve));
+
+    private bool AnswerTagUnguarded(string id, string photo, bool approve)
     {
         var stored = _context.Photos.AsNoTracking().SingleOrDefault(candidate => candidate.Id == photo);
         var tags = _context.PhotoTags.Where(candidate => candidate.Photo == photo).ToList();
@@ -271,7 +278,11 @@ public sealed partial class PeopleStore
     /// person the photograph is said to show can, for themselves. Until everybody it names agreed, the
     /// photograph is seen by its owner and by them alone; an agreement taken back hides it at once.
     /// </summary>
-    public bool AgreeToEverybody(string id, string photo, bool agree)
+    public bool AgreeToEverybody(string id, string photo, bool agree) => Guarded([OfPhoto(photo)], () => AgreeToEverybodyUnguarded(id, photo, agree));
+
+    // Under the lock of the photograph (ADR 0030): that it is shown to everybody, read here, still holds when
+    // the agreement is written. A change of its audience that arrives meanwhile waits, or came first and is seen.
+    private bool AgreeToEverybodyUnguarded(string id, string photo, bool agree)
     {
         var stored = _context.Photos.AsNoTracking().SingleOrDefault(candidate => candidate.Id == photo);
         var tag = _context.PhotoTags.SingleOrDefault(candidate => candidate.Photo == photo && candidate.Account == id);
@@ -282,6 +293,7 @@ public sealed partial class PeopleStore
             return false;
         }
 
+        Reach("agree");
         tag.Everybody = agree;
         Save();
         return true;
@@ -315,6 +327,7 @@ public sealed partial class PeopleStore
             return false;
         }
 
+        Reach("object");
         if (mine is null)
         {
             _context.PhotoTags.Add(new StoredPhotoTag { Photo = photo, Account = id, State = (int)TagState.Approved, Objection = true });
@@ -330,7 +343,9 @@ public sealed partial class PeopleStore
     }
 
     /// <summary>Takes an objection back: the account is not named by the photograph any more. Only who objected can.</summary>
-    public bool WithdrawObjection(string id, string photo)
+    public bool WithdrawObjection(string id, string photo) => Guarded([OfPhoto(photo)], () => WithdrawObjectionUnguarded(id, photo));
+
+    private bool WithdrawObjectionUnguarded(string id, string photo)
     {
         var tag = _context.PhotoTags.SingleOrDefault(candidate => candidate.Photo == photo && candidate.Account == id && candidate.Objection);
         if (tag is null || !IsOpen(id))
@@ -443,6 +458,24 @@ public sealed partial class PeopleStore
     private static bool IsHeld(StoredPhoto photo, IEnumerable<StoredPhotoTag> tags) =>
         photo.Scope == (int)ScopeKind.Public && tags.Any(tag => tag.Account != photo.Owner && (TagState)tag.State != TagState.Removed && !tag.Everybody);
 
+    // Whether a tag restricts who sees its photograph, now or when it is shown to everybody again (ADR 0030):
+    // an objection always; the tag of somebody who has not agreed while the photograph is shown to everybody.
+    // Such a tag is the word of who is on the photograph and outlives the social acts of others.
+    private static bool Restricts(StoredPhoto photo, StoredPhotoTag tag) =>
+        tag.Objection || (photo.Scope == (int)ScopeKind.Public && tag.Account != photo.Owner && (TagState)tag.State != TagState.Removed && !tag.Everybody);
+
+    // Who sees a photograph that is held back besides its owner: the people it names – but nobody in a block
+    // with the owner, whichever of the two blocked (ADR 0030). Their tag still holds the photograph back.
+    private List<AccountId> Asked(StoredPhoto photo, IEnumerable<StoredPhotoTag> tags)
+    {
+        var named = tags.Where(tag => (TagState)tag.State != TagState.Removed).Select(tag => tag.Account).ToList();
+        var parted = _context.Blocks.AsNoTracking()
+            .Where(block => (block.By == photo.Owner && named.Contains(block.Blocked)) || (block.Blocked == photo.Owner && named.Contains(block.By)))
+            .Select(block => block.By == photo.Owner ? block.Blocked : block.By)
+            .ToHashSet(StringComparer.Ordinal);
+        return [.. named.Where(account => !parted.Contains(account)).Select(account => new AccountId(account))];
+    }
+
     // The photograph as the rules know it, brought to where the store says it stands.
     private SharedMedia Rule(StoredPhoto photo, IReadOnlyList<StoredPhotoTag> tags)
     {
@@ -451,7 +484,7 @@ public sealed partial class PeopleStore
         var scope = IsRestricted(RestrictionKind.Photo, photo.Id)
             ? AccessScope.OnlyMe(new AccountId(photo.Owner))
             : IsHeld(photo, tags)
-            ? AccessScope.Circle(new AccountId(photo.Owner), [.. tags.Where(tag => (TagState)tag.State != TagState.Removed).Select(tag => new AccountId(tag.Account))])
+            ? AccessScope.Circle(new AccountId(photo.Owner), [.. Asked(photo, tags)])
             : Scope(photo.Owner, (ScopeKind)photo.Scope, photo.Circle);
         var rule = new SharedMedia(photo.Id, scope, photo.Taken ?? shared, shared);
         foreach (var tag in tags)

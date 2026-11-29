@@ -4,6 +4,9 @@ Changes a visitor or the owner can notice, newest first. Technical decisions are
 
 ## Unreleased
 
+- Blocking somebody never shows a photograph to more people any more: an objection, or the missing agreement of
+  somebody a public photograph names, keeps holding it back after either of the two blocks the other. An agreement
+  given while a photograph was public no longer carries over when its owner makes it private at the same moment.
 - The work on quotes for the relations of the histories is closed for this goal; what remains is listed in the open
   problems.
 - The World History Encyclopedia is now a source of the library, last in order: 44 more relations rest on its
