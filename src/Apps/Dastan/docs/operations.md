@@ -162,7 +162,17 @@ dotnet Vafadar.Dastan.Content.dll store withdraw <collection> --store env --by "
 
 Then start the site again. Every word is kept with who said it and when, and nothing that was published is
 removed. A revision is kept with the hash of its text; a site that finds a revision changed does not show it
-and does not start. The comparisons are still read from the folder `comparisons`.
+and does not start. Comparisons are released and withdrawn in the store the same way
+(`store comparison release <id>` / `store comparison withdraw <id>`); then start the site again.
+
+**How long a release or a withdrawal takes to be seen** is the time of a restart: the site reads what was released
+when it starts and keeps it unchanged while it runs, so two revisions are never mixed in one answer. That delay –
+seconds with a proxy that switches, the start of a container without one – is accepted for this site: nothing
+requires a withdrawal to act faster than a restart (decision of 2026-11-29, prompt 04). After a withdrawal and the
+restart, the collection is gone from every page, the search, the sitemap and the media route, because they are
+answers of the same projection. What a visitor's device kept for reading without a connection stays on that device
+until the visitor forgets it or changes a preference (ADR 0032); the site cannot erase it remotely and does not
+claim to. Rolling back is releasing the earlier revision again and restarting.
 
 Taking the program back is the same with the image: the tag of the commit before.
 

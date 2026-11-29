@@ -1,6 +1,8 @@
 # Dastan – backlog
 
-What is left to do for Dastan, in one place, as of 2026-11-28. **Every row of development is done**; what is
+What is left to do for Dastan, in one place, as of 2026-11-28. The current state of each area – implemented,
+verified, looked at, reviewed, ready to run, released, kept apart – is in [the status](status.md) of 2026-11-29;
+the sentence that every row of development was done is withdrawn. Beside development, what is
 left is content (part B and the content roadmap), trying it with the owner (part C) and going online (part D). The history of what was built is in the
 [delivery plan](delivery-plan.md); the decisions are in
 [the decisions of the product](product/12-decisions-questions-and-change-log.md). This page says what comes
