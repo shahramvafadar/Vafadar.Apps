@@ -189,4 +189,33 @@ public sealed class ExternalSignInIntentTests : IDisposable
         Assert.Contains("Sign in again", asked.Main, StringComparison.Ordinal);
         Assert.Equal("Mina", Owner());
     }
+
+    [Fact]
+    public async Task Signing_out_everywhere_does_not_make_an_old_sign_in_recent()
+    {
+        // Whoever holds an old session can end the others, but cannot so earn the right to add a way in.
+        var mina = _site.Visitor();
+        await Register(mina, "Mina");
+        _site.Clock.Now += TimeSpan.FromMinutes(20);
+
+        await Send(mina, "sign-out-everywhere");
+        var asked = await Leave(mina);
+
+        Assert.Empty(_site.Waiting);
+        Assert.Contains("Sign in again", asked.Main, StringComparison.Ordinal);
+    }
+
+    [Fact]
+    public async Task A_provider_that_answers_after_the_sign_in_grew_old_adds_nothing()
+    {
+        var mina = _site.Visitor();
+        await Register(mina, "Mina");
+        await Leave(mina);
+        _site.Clock.Now += TimeSpan.FromMinutes(16);
+
+        var back = await Return(mina, 0);
+
+        Assert.Null(Owner());
+        Assert.Contains("Sign in again", back.Main, StringComparison.Ordinal);
+    }
 }

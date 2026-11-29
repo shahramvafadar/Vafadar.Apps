@@ -39,6 +39,11 @@ account; otherwise the visitor was signed in or offered a new account. Reproduce
    provider, taking one away and setting a password require a sign-in within 15 minutes
    (`AccountDesk.Recently`); otherwise the account page says `sign-in-again`. A session issued before this
    change carries no moment and counts as old. The last way into an account is still kept (`Unlink`).
+   Corrected on 2026-11-29 after a second review: only an act that proves who the visitor is (a password, a
+   recovery code, a token sent to the address of the account, a provider) makes the moment new
+   (`AccountDesk.SignIn`); an act that proves nothing – signing out everywhere, setting a password, confirming a
+   new address – issues the sign-in again with the moment it had (`AccountDesk.Reissue`). Adding a provider asks
+   for the recent sign-in again when the provider answers, not only when the visitor leaves for it.
 
 The cookie is strictly necessary for the security of signing in, carries no personal data and is not used for
 anything else.

@@ -132,4 +132,30 @@ public sealed class EvidenceManifestTests : IDisposable
         Assert.EndsWith("/fact/role", facts[0].Claim.Id, StringComparison.Ordinal);
         Assert.EndsWith("/fact/role#2", facts[1].Claim.Id, StringComparison.Ordinal);
     }
+
+    [Fact]
+    public void A_broken_file_is_reported_unusable_and_broken_quotes_or_a_doubled_approval_carry_nothing()
+    {
+        var broken = Path.Combine(_folder, "broken.json");
+        File.WriteAllText(broken, "{ \"datasetId\": ");
+        var report = EvidenceManifest.Read(broken, null, null);
+        Assert.NotEmpty(report.FormatProblems);
+        Assert.Empty(report.Claims);
+
+        var file = Written(_pilot);
+        var quotes = Path.Combine(_folder, "pilot.quotes.json");
+        File.WriteAllText(quotes, "[ not json");
+        var claim = EvidenceManifest.Claims(_pilot).First(candidate => candidate.Kind == "relation");
+        var previous = new JsonObject
+        {
+            ["claims"] = new JsonArray(
+                new JsonObject { ["id"] = claim.Id, ["approvedHash"] = claim.Hash },
+                new JsonObject { ["id"] = claim.Id, ["approvedHash"] = new string('0', 64) }),
+        };
+
+        var read = EvidenceManifest.Read(file, quotes, null, previous);
+        Assert.Equal(0, read.Matched);
+        Assert.Equal(0, read.Stale);
+        Assert.Null(EvidenceManifest.Parse(quotes));
+    }
 }

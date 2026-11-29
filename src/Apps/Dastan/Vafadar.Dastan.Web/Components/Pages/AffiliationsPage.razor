@@ -251,8 +251,12 @@
             else
             {
                 <p class="note">@T["Affiliations_Found_Note"]</p>
+                @if (Pages > 1)
+                {
+                    <p class="meta">@string.Format(CultureInfo.CurrentCulture, T["Search_Page"], Visitor.Number(Shown + 1), Visitor.Number(Pages))</p>
+                }
                 <ul class="people" role="list">
-                    @foreach (var found in _found)
+                    @foreach (var found in _found.Skip(Shown * FoundPerPage).Take(FoundPerPage))
                     {
                         var when = found.Shown.DatesShown ? AffiliationEndpoints.When(found.Shown.Terms, T, Visitor) : string.Empty;
                         <li>
@@ -278,6 +282,20 @@
                         </li>
                     }
                 </ul>
+                @if (Pages > 1)
+                {
+                    @* Pages of the answer (review F11): counted after what this visitor may find, the same order every time. *@
+                    <nav class="reader-nav" aria-label="@T["Search_Pages"]">
+                        @if (Shown > 0)
+                        {
+                            <a class="action secondary" rel="prev" href="@FoundPage(Shown - 1)">@T["Search_Earlier"]</a>
+                        }
+                        @if (Shown < Pages - 1)
+                        {
+                            <a class="action" rel="next" href="@FoundPage(Shown + 1)">@T["Search_More"]</a>
+                        }
+                    </nav>
+                }
             }
         }
     </section>
@@ -342,6 +360,20 @@
 
     [SupplyParameterFromQuery]
     private string? Year { get; set; }
+
+    /// <summary>Gets or sets the page of the people found, from 1; anything else is the first.</summary>
+    [SupplyParameterFromQuery(Name = "page")]
+    private string? FoundAt { get; set; }
+
+    // How many people found one page shows (review F11: a long answer is read a page at a time).
+    private const int FoundPerPage = 20;
+
+    private int Pages => Math.Max(1, ((_found?.Count ?? 0) + FoundPerPage - 1) / FoundPerPage);
+
+    private int Shown => int.TryParse(FoundAt, System.Globalization.NumberStyles.None, CultureInfo.InvariantCulture, out var asked) && asked >= 1 ? Math.Min(asked, Pages) - 1 : 0;
+
+    // The same question with another page, relative to the base of the page (its language): no host is written.
+    private string FoundPage(int page) => Navigation.ToBaseRelativePath(Navigation.GetUriWithQueryParameter("page", page + 1)) + "#found";
 
     [SupplyParameterFromQuery]
     private string? Question { get; set; }

@@ -73,8 +73,11 @@ public sealed class StoryReaderTests(DemoSite site) : IClassFixture<DemoSite>
         Assert.Equal(last, await LastStep(visitor));
 
         // The act: the reading position moves by one stage, and the reader is sent to the step after this one.
-        var level = System.Text.RegularExpressions.Regex.Match(at.Html, "class=\"reader-go-on\">.*?name=\"level\" value=\"(\\d+)\"", System.Text.RegularExpressions.RegexOptions.Singleline).Groups[1].Value;
-        var moved = await visitor.Post("/preferences/reading", $"/en/{Story}/story?step={last}", ("collection", Story), ("level", level), ("returnUrl", $"/en/{Story}/story?step={last + 1}#reading"));
+        // What is posted is what the form of the page holds – its own address to come back to included.
+        var form = System.Text.RegularExpressions.Regex.Match(at.Html, "class=\"reader-go-on\">.*?</form>", System.Text.RegularExpressions.RegexOptions.Singleline).Value;
+        string Field(string name) => System.Net.WebUtility.HtmlDecode(System.Text.RegularExpressions.Regex.Match(form, $"name=\"{name}\" value=\"([^\"]*)\"").Groups[1].Value);
+        Assert.Equal($"/en/{Story}/story?step={last + 1}#reading", Field("returnUrl"));
+        var moved = await visitor.Post("/preferences/reading", $"/en/{Story}/story?step={last}", ("collection", Field("collection")), ("level", Field("level")), ("returnUrl", Field("returnUrl")));
 
         Assert.EndsWith($"/en/{Story}/story?step={last + 1}#reading", moved.Response.Headers.Location!.OriginalString, StringComparison.Ordinal);
         Assert.True(await LastStep(visitor) > last);

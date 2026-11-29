@@ -73,7 +73,7 @@ gallery or album (`AlbumsShown`), recent shares, the owner's list, the lists of 
 | Public, B named, not agreed (held) | A blocks B / B blocks A | held; B not in audience | B's tag stands |
 | Public, B objects (held) | either blocks the other | held; B not in audience | objection stands |
 | Public, B agreed | either blocks | Public, B not named | none (B had agreed) |
-| Private/Circle, B named | either blocks | same audience, B not named | none (nothing was public) |
+| Private/Circle, B named | either blocks | same audience, B not named | none (nothing was public; reviewed again on 2026-11-29: the owner may untag a person who has not agreed at any time, so a block opens no way the owner did not have – only an objection outlives an untag) |
 | Private/Circle, B objects | either blocks | same audience | objection stands for the next Public |
 | Public, B agrees ∥ A shares Private | (concurrent) | Private, `Everybody` false | the next Public asks B again |
 | Public → Circle → Public with B's agreement | sequential | held again | B is asked again |

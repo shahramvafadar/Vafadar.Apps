@@ -161,6 +161,24 @@ public sealed class AccountDesk
     }
 
     /// <summary>
+    /// Whether a failure says that the database of the accounts cannot be reached now – not that a request was
+    /// wrong. Such a failure leaves the public pages answered (operations, "Is it alive, and is it ready").
+    /// </summary>
+    public static bool IsUnreachable(Exception failure)
+    {
+        ArgumentNullException.ThrowIfNull(failure);
+        for (var at = failure; at is not null; at = at.InnerException)
+        {
+            if (at is System.Data.Common.DbException or TimeoutException or System.Net.Sockets.SocketException)
+            {
+                return true;
+            }
+        }
+
+        return false;
+    }
+
+    /// <summary>
     /// Opens the store for one request. Once a day, the first request deletes for good the accounts that were
     /// closed long enough ago (D-055): the site needs no other clockwork for it.
     /// </summary>
@@ -248,15 +266,34 @@ public sealed class AccountDesk
             && now - DateTimeOffset.FromUnixTimeSeconds(seconds) is var since && since >= TimeSpan.Zero && since <= Recently;
     }
 
-    /// <summary>Signs a visitor in for the browser of the request.</summary>
+    /// <summary>
+    /// Signs a visitor in for the browser of the request, after they proved who they are just now: a password, a
+    /// recovery code, a token sent by mail or a provider. The sign-in counts as recent from now on (ADR 0031).
+    /// </summary>
     public static Task SignIn(HttpContext context, VisitorSession session)
     {
         ArgumentNullException.ThrowIfNull(context);
-        ArgumentNullException.ThrowIfNull(session);
         var now = context.RequestServices.GetRequiredService<TimeProvider>().GetUtcNow().ToUnixTimeSeconds();
+        return SignIn(context, session, now.ToString(System.Globalization.CultureInfo.InvariantCulture));
+    }
+
+    /// <summary>
+    /// Issues the sign-in of this browser again for a changed session – another stamp after an act – without the
+    /// visitor proving anything now. It keeps the time of the sign-in it replaces, so that an act that asks no
+    /// credential (signing out everywhere, setting a password a recent sign-in allowed) never makes a sign-in recent.
+    /// </summary>
+    public static Task Reissue(HttpContext context, VisitorSession session)
+    {
+        ArgumentNullException.ThrowIfNull(context);
+        return SignIn(context, session, context.User.FindFirstValue(SignedAtClaim) ?? "0");
+    }
+
+    private static Task SignIn(HttpContext context, VisitorSession session, string signedAt)
+    {
+        ArgumentNullException.ThrowIfNull(session);
         var identity = new ClaimsIdentity(
             [new Claim(ClaimTypes.Name, session.Name), new Claim(IdClaim, session.Id), new Claim(StampClaim, session.Stamp),
-                new Claim(SignedAtClaim, now.ToString(System.Globalization.CultureInfo.InvariantCulture))],
+                new Claim(SignedAtClaim, signedAt)],
             CookieAuthenticationDefaults.AuthenticationScheme);
         return context.SignInAsync(
             CookieAuthenticationDefaults.AuthenticationScheme,
@@ -433,8 +470,20 @@ public static class AccountEndpoints
                 var holds = false;
                 if (desk.IsOpen && AccountDesk.Session(context.Principal) is { } session)
                 {
-                    using var store = desk.Open();
-                    holds = store.Holds(session);
+                    try
+                    {
+                        using var store = desk.Open();
+                        holds = store.Holds(session);
+                    }
+                    catch (Exception away) when (AccountDesk.IsUnreachable(away))
+                    {
+                        // The database is away: whether the sign-in holds cannot be asked now. This request is
+                        // answered as for a visitor who is not signed in – the public pages are read as always –
+                        // and the cookie is kept, so the sign-in is asked again when the database is back.
+                        context.ReplacePrincipal(new System.Security.Claims.ClaimsPrincipal(new System.Security.Claims.ClaimsIdentity()));
+                        context.ShouldRenew = false;
+                        return;
+                    }
                 }
 
                 if (!holds)
@@ -782,7 +831,8 @@ public static class AccountEndpoints
                 return Link(returnUrl, "address", null, null, "link");
             }
 
-            await AccountDesk.SignIn(context, session).ConfigureAwait(false);
+            // A token to the new address proves the address, not the account: the sign-in keeps its age.
+            await AccountDesk.Reissue(context, session).ConfigureAwait(false);
             return Said(returnUrl, "address-changed");
         });
     }
@@ -820,8 +870,8 @@ public static class AccountEndpoints
                 return Results.BadRequest();
             }
 
-            // This browser stays signed in; every other one has ended.
-            await AccountDesk.SignIn(context, kept).ConfigureAwait(false);
+            // This browser stays signed in; every other one has ended. Nothing was proved: the sign-in keeps its age.
+            await AccountDesk.Reissue(context, kept).ConfigureAwait(false);
             return Said(returnUrl, "signed-out-everywhere");
         });
     }
