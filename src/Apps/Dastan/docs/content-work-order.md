@@ -56,7 +56,11 @@ Use sources a reader can open, in this order of preference:
 | The text of the Shahnameh | Ganjoor (`ganjoor.net`), the text the pilot follows; name the section | `primary_literary_text_transcription` |
 | Iran, and the Shahnameh as a work | Encyclopaedia Iranica (`iranicaonline.org`) | `scholarly_reference` |
 | Rome, Greece, the Near East | Livius (`livius.org`); the Oxford Classical Dictionary where it can be read; Encyclopaedia Britannica | `scholarly_reference` |
+| Roman and Byzantine emperors (owner, 2026-11-29) | De Imperatoribus Romanis (`roman-emperors.sites.luc.edu`), the reviewed encyclopedia of the emperors | `scholarly_reference` |
+| A passage of an ancient author (owner, 2026-11-29) | LacusCurtius (`penelope.uchicago.edu`) and the Perseus Digital Library, public-domain translations; name the work, book and chapter | `primary_literary_text_transcription` |
 | China | Britannica; the Metropolitan Museum's Heilbrunn Timeline of Art History; the Chinese Text Project for a passage of a classic | `scholarly_reference`, `primary_literary_text_transcription` |
+| The Chinese histories in their own words (owner, 2026-11-29) | Chinese Wikisource (`zh.wikisource.org`): the Book of Han and the Records of the Grand Historian; name the chapter | `primary_literary_text_transcription` |
+| Egypt (owner, 2026-11-29) | The British Museum collection (its pages on persons) and Digital Egypt for Universities (University College London) | `museum_object_record`, `scholarly_reference` |
 | An object, a manuscript, a painting | The page of the museum or library that holds it | `museum_object_record` |
 | The rights of a picture | The page of the holder that states the terms | `institutional_rights_policy` |
 | Last, where none of the above says it (owner, 2026-11-29) | The World History Encyclopedia (`worldhistory.org`): only an article with a named author, never a generated summary | `scholarly_reference` |

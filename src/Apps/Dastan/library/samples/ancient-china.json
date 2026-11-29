@@ -751,6 +751,46 @@
       "kind": "scholarly_reference",
       "accessedAt": "2026-11-28",
       "spoilerLevel": 0
+    },
+    {
+      "id": "src-wikisource-hanshu-4",
+      "title": "漢書 卷四 文帝紀 – Wikisource",
+      "url": "https://zh.wikisource.org/wiki/漢書/卷004",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-wikisource-hanshu-5",
+      "title": "漢書 卷五 景帝紀 – Wikisource",
+      "url": "https://zh.wikisource.org/wiki/漢書/卷005",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-wikisource-hanshu-7",
+      "title": "漢書 卷七 昭帝紀 – Wikisource",
+      "url": "https://zh.wikisource.org/wiki/漢書/卷007",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-wikisource-hanshu-9",
+      "title": "漢書 卷九 元帝紀 – Wikisource",
+      "url": "https://zh.wikisource.org/wiki/漢書/卷009",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-wikisource-hanshu-11",
+      "title": "漢書 卷十一 哀帝紀 – Wikisource",
+      "url": "https://zh.wikisource.org/wiki/漢書/卷011",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
     }
   ],
   "entities": [
@@ -11012,7 +11052,8 @@
       "directionality": "directed",
       "label": "Successor of",
       "sourceIds": [
-        "src-eno-early-han"
+        "src-eno-early-han",
+        "src-wikisource-hanshu-5"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
@@ -11154,7 +11195,8 @@
       "directionality": "directed",
       "label": "Successor of",
       "sourceIds": [
-        "src-eno-wudi"
+        "src-eno-wudi",
+        "src-wikisource-hanshu-7"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
@@ -11298,7 +11340,8 @@
       "directionality": "directed",
       "label": "Successor of",
       "sourceIds": [
-        "src-major-cook-11"
+        "src-major-cook-11",
+        "src-wikisource-hanshu-9"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
@@ -11441,7 +11484,8 @@
       "directionality": "directed",
       "label": "Successor of",
       "sourceIds": [
-        "src-major-cook-11"
+        "src-major-cook-11",
+        "src-wikisource-hanshu-11"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
@@ -11622,7 +11666,8 @@
       "directionality": "directed",
       "label": "Father of",
       "sourceIds": [
-        "src-major-cook-10"
+        "src-major-cook-10",
+        "src-wikisource-hanshu-4"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
@@ -11639,7 +11684,8 @@
       "directionality": "directed",
       "label": "Father of",
       "sourceIds": [
-        "src-major-cook-10"
+        "src-major-cook-10",
+        "src-wikisource-hanshu-5"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
@@ -11673,7 +11719,8 @@
       "directionality": "directed",
       "label": "Father of",
       "sourceIds": [
-        "src-eno-wudi"
+        "src-eno-wudi",
+        "src-wikisource-hanshu-7"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "source_backed_editorial_review_pending",
