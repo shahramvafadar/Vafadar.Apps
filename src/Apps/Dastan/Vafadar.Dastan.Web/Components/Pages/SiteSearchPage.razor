@@ -34,8 +34,12 @@
     }
     else
     {
-        <p class="note" role="status">@string.Format(CultureInfo.CurrentCulture, T["Search_Results"], _query, Visitor.Number(_found.Sum(group => group.Hits.Length) + _themes.Count))</p>
-        @if (_themes.Count > 0)
+        <p class="note" role="status">@string.Format(CultureInfo.CurrentCulture, T["Search_Results"], _query, Visitor.Number(_total + _themes.Count))</p>
+        @if (_pages > 1)
+        {
+            <p class="meta">@string.Format(CultureInfo.CurrentCulture, T["Search_Page"], Visitor.Number(_page + 1), Visitor.Number(_pages))</p>
+        }
+        @if (_themes.Count > 0 && _page == 0)
         {
             @* A theme several collections have is found once (step 25.4), with the way to its pictures in all of them. *@
             <section aria-labelledby="found-themes">
@@ -52,7 +56,7 @@
                 </ul>
             </section>
         }
-        @foreach (var (collection, name, hits) in _found.Where(group => !group.Hits.IsEmpty))
+        @foreach (var (collection, name, hits) in _shown)
         {
             <section aria-labelledby="@($"found-{collection.Collection}")">
                 <h2 id="@($"found-{collection.Collection}")"><a href="@collection.Collection"><Loc Text="name" /></a></h2>
@@ -72,6 +76,20 @@
                 </ul>
             </section>
         }
+        @if (_pages > 1)
+        {
+            @* Pages of the answer (review F11): the same order every time, and the question kept in the address. *@
+            <nav class="reader-nav" aria-label="@T["Search_Pages"]">
+                @if (_page > 0)
+                {
+                    <a class="action secondary" rel="prev" href="@Address(_page - 1)">@T["Search_Earlier"]</a>
+                }
+                @if (_page < _pages - 1)
+                {
+                    <a class="action" rel="next" href="@Address(_page + 1)">@T["Search_More"]</a>
+                }
+            </nav>
+        }
     }
 }
 
@@ -79,6 +97,20 @@
     // What a visitor types is a name. Longer text is cut; more hits than these are not a list anybody reads.
     private const int LongestQuery = 80;
     private const int MostHits = 10;
+
+    // How many hits a page of the answer shows: the answer of many collections is read a page at a time.
+    private const int PageSize = 20;
+
+    private List<(DastanSite Collection, LocalizedText Name, ImmutableArray<SearchHit> Hits)> _shown = [];
+    private int _total;
+    private int _page;
+    private int _pages;
+
+    /// <summary>Gets or sets the page of the answer, counted from 1, in the address.</summary>
+    [SupplyParameterFromQuery(Name = "page")]
+    public string? Page { get; set; }
+
+    private string Address(int page) => page == 0 ? $"search?q={Uri.EscapeDataString(_query)}" : $"search?q={Uri.EscapeDataString(_query)}&page={page + 1}";
 
     private string _query = string.Empty;
     private List<(DastanSite Collection, LocalizedText Name, ImmutableArray<SearchHit> Hits)> _found = [];
@@ -122,5 +154,19 @@
                 _found[index] = (collection, name, [.. hits.Except(shared)]);
             }
         }
+
+        // One order for the whole answer: the best hits of every collection first, then the second best, each
+        // round in the order of the library – the same order every time, so that a page follows the one before.
+        var ordered = _found
+            .SelectMany((group, at) => group.Hits.Select((hit, rank) => (Rank: rank, At: at, Hit: hit)))
+            .OrderBy(entry => entry.Rank).ThenBy(entry => entry.At)
+            .ToList();
+        _total = ordered.Count;
+        _pages = Math.Max(1, (_total + PageSize - 1) / PageSize);
+        _page = int.TryParse(Page, System.Globalization.NumberStyles.None, CultureInfo.InvariantCulture, out var asked) && asked >= 1 ? Math.Min(asked, _pages) - 1 : 0;
+        _shown = [.. ordered.Skip(_page * PageSize).Take(PageSize)
+            .GroupBy(entry => entry.At)
+            .OrderBy(group => group.Key)
+            .Select(group => (_found[group.Key].Collection, _found[group.Key].Name, ImmutableArray.CreateRange(group.Select(entry => entry.Hit))))];
     }
 }

@@ -4743,4 +4743,16 @@
   <data name="Library_Lead" xml:space="preserve">
     <value>Every collection you can open here, by what it is about: lands and their history, stories and works.</value>
   </data>
+  <data name="Search_Page" xml:space="preserve">
+    <value>Page {0} of {1}</value>
+  </data>
+  <data name="Search_Pages" xml:space="preserve">
+    <value>Pages of the results</value>
+  </data>
+  <data name="Search_More" xml:space="preserve">
+    <value>More results</value>
+  </data>
+  <data name="Search_Earlier" xml:space="preserve">
+    <value>Earlier results</value>
+  </data>
 </root>

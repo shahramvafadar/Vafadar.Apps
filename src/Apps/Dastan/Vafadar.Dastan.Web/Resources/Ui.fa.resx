@@ -4743,4 +4743,16 @@
   <data name="Library_Lead" xml:space="preserve">
     <value>همهٔ مجموعه‌هایی که اینجا می‌توانید بگشایید، بر پایهٔ موضوعشان: سرزمین‌ها و تاریخشان، داستان‌ها و آثار.</value>
   </data>
+  <data name="Search_Page" xml:space="preserve">
+    <value>صفحهٔ {0} از {1}</value>
+  </data>
+  <data name="Search_Pages" xml:space="preserve">
+    <value>صفحه‌های نتیجه‌ها</value>
+  </data>
+  <data name="Search_More" xml:space="preserve">
+    <value>نتیجه‌های بیشتر</value>
+  </data>
+  <data name="Search_Earlier" xml:space="preserve">
+    <value>نتیجه‌های پیشین</value>
+  </data>
 </root>
