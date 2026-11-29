@@ -22,8 +22,8 @@ a draft too.
 | Relations | 3,193 |
 | Statements about a record with a time or a quantity (facts and dated statements) | 4,275 |
 | Steps of the stories | 617 |
-| Sources named | 2,274 |
-| Quotes compared with their sources by the content tool | 4,027 – kept by the writer outside the repository (`.local/`), all standing |
+| Sources named | 2,279 |
+| Quotes compared with their sources by the content tool | 4,034 – kept by the writer outside the repository (`.local/`), all standing |
 | Pictures | 148 media items: 121 references to paintings of Shahnameh manuscripts at the Metropolitan Museum, 7 folios at the Aga Khan Museum (rights not established), drawn by the project 5 family diagrams, a map of the places of each of the 11 histories and a diagram of the 50 reigns of the Shahnameh, and the pilot's own 3 |
 | Languages | English and Persian for every record, relation, step, picture and comparison item |
 | Kinds | every record names its kinds (ADR 0029) |
@@ -107,7 +107,7 @@ gives, are drawn by the project.
 ## What was checked
 
 The content tool's `check` reads every file as the site does (57 files, all in order); `quotes` finds every stored
-quote in its source (4,027); a script compares every Persian label and summary with the English, and five short
+quote in its source (4,034); a script compares every Persian label and summary with the English, and five short
 names of a story keep following their English; the Data and Web tests pass. The goal's review is
 [the goal review](reviews/2026-11-28-goal-review.md).
 
@@ -116,7 +116,7 @@ names of a story keep following their English; the Data and Web tests pass. The 
 * **Every open problem** of the content and the system is listed in [the open problems](reviews/2026-11-29-open-problems.md).
 * **Relations "during" stand on dates** (owner's decision, 2026-11-29): 177 relations that no sentence states
   count as shown because the quoted dates of the event lie inside the quoted dates of the period; the content
-  tool says so. The World History Encyclopedia, taken in as the last source, gave 45 more; 384 statements of the
+  tool says so. The World History Encyclopedia, taken in as the last source, gave 45 more and Chinese Wikisource 7; 377 statements of the
   histories remain without a quote.
 * **606 relations of the histories without a quote** before that rule: their sources give them only as a list, a table or a heading,
   or in two sentences – most of them during relations (an event within a period, which no sentence names as such),

@@ -15,7 +15,7 @@ neither a quote of their own nor, for a relation "during", the quoted dates of b
 
 | Collection | Without a quote | "During" shown by dates |
 |---|---|---|
-| China (`ancient-china`) | 96 | 32 |
+| China (`ancient-china`) | 89 | 32 |
 | Egypt (`ancient-egypt`) | 92 | 13 |
 | Rome (`ancient-rome`) | 77 | 65 |
 | Iran (`ancient-iran`) | 78 | 52 |
@@ -84,6 +84,16 @@ neither a quote of their own nor, for a relation "during", the quoted dates of b
 
 The World History Encyclopedia (worldhistory.org) was taken in by the owner on 2026-11-29 as the last source of
 [the work order](../content-work-order.md), articles with a named author only: 45 more relations rest on it.
+
+Four more open sources were taken in by the owner on 2026-11-29 and tried:
+
+* **Chinese Wikisource** (the Book of Han): 7 parentages and successions of the Western Han emperors in the text
+  of their annals. The annals of the Later Han name no predecessor at an accession and were not used.
+* **LacusCurtius and Perseus** (Suetonius): no sentence that states a remaining Roman relation.
+* **De Imperatoribus Romanis**: its address (`roman-emperors.sites.luc.edu`) could not be opened in this
+  environment; the old address `roman-emperors.org` now belongs to an unrelated site.
+* **The British Museum and UCL's Digital Egypt**: UCL gives the pharaohs as lists under dynasty headings, not in
+  sentences; the British Museum's search loads slowly and names mostly private persons of the same name.
 
 To go on with them: the owner may allow the download from `api.taylorfrancis.com`, or put the three PDFs, or
 texts the owner can read (the Book of Han, the Oxford Classical Dictionary), into a folder of the project.
