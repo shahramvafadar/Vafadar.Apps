@@ -45,6 +45,17 @@ public static class ContentCommands
               dates of both ends when the event lies wholly inside the period. Asks no address of the network
               and changes nothing.
 
+          evidence <content root> --quotes <folder> --sources <folder> [--out <folder>] [--require <percent>] [--json]
+              The evidence manifest (ADR 0033): every claim of every collection and comparison of the root –
+              summaries, facts, dated statements, relations, events, items – with its identity, the hash of
+              what it asserts, its sources and its support. Reports four states apart: whether each file is
+              usable; how many evidence entries match their saved copy, and how many copies are not here; how
+              far the claims are covered – by an entry, by their own sources only, by their entity’s only, by
+              nothing, stale, disputed; and how many were reviewed. With --out it writes one manifest per file
+              and carries approvals over by their hash. Exits 1 only when a file is not usable, or when
+              --require is given and fewer than that percent of the statements have a matched entry: a gate
+              that is asked for. The copies may not be published; without them an entry is not matched.
+
           revision <file> --number <n> --date <yyyy-MM-dd> --out <file> [--previous <file>] [--note <text>]
               For the editors: makes a published revision out of their working file – numbered, with the
               history of the revisions before and what this one changes. Refuses a file in which a statement
@@ -93,6 +104,7 @@ public static class ContentCommands
             ["quotes", _, "--quotes", _, "--sources", _] => Quotes(words[1], words[3], words[5], output, json),
             ["quotes", _, "--sources", _, "--quotes", _] => Quotes(words[1], words[5], words[3], output, json),
             ["revision", _, ..] => Revision(words[1], words[2..], output),
+            ["evidence", _, ..] => Evidence(words[1], words[2..], output, json),
             ["reports", "forget", _, "--looked-at-before", _] => ForgetReports(words[2], words[4], output),
             ["photos", "sizes", _] => PhotoSizesOf(words[2], output),
             ["reports", "forget", _] => ForgetReports(words[2], today.AddDays(-ReportsKeptDays).ToString("yyyy-MM-dd", System.Globalization.CultureInfo.InvariantCulture), output),
@@ -201,6 +213,111 @@ public static class ContentCommands
             output.WriteLine($"{report.ShownByDates} relation(s) \"during\" stand on the quoted dates of both ends.");
         }
         return report.InOrder ? Done : NotUsable;
+    }
+
+    // The evidence of a content root, in four states (ADR 0033 §4).
+    private static int Evidence(string root, IReadOnlyList<string> rest, TextWriter output, bool json)
+    {
+        var given = new Dictionary<string, string>(StringComparer.Ordinal);
+        for (var i = 0; i + 1 < rest.Count; i += 2)
+        {
+            given[rest[i]] = rest[i + 1];
+        }
+
+        if (rest.Count % 2 != 0 || given.Keys.Any(key => key is not ("--quotes" or "--sources" or "--out" or "--require"))
+            || !given.TryGetValue("--quotes", out var quotes) || !given.TryGetValue("--sources", out var copies) || !Directory.Exists(root))
+        {
+            return NotAsked(output);
+        }
+
+        double? required = null;
+        if (given.TryGetValue("--require", out var asked))
+        {
+            if (!double.TryParse(asked, System.Globalization.NumberStyles.Float, System.Globalization.CultureInfo.InvariantCulture, out var percent) || percent is < 0 or > 100)
+            {
+                return NotAsked(output);
+            }
+
+            required = percent;
+        }
+
+        var files = new[] { "samples", "comparisons" }
+            .Select(folder => Path.Combine(root, folder))
+            .Where(Directory.Exists)
+            .SelectMany(folder => Directory.EnumerateFiles(folder, "*.json"))
+            .Where(file => !Path.GetFileNameWithoutExtension(file).Contains('.', StringComparison.Ordinal))
+            .Order(StringComparer.Ordinal)
+            .ToList();
+        var reports = new List<EvidenceReport>();
+        foreach (var file in files)
+        {
+            var name = Path.GetFileNameWithoutExtension(file);
+            var document = System.Text.Json.Nodes.JsonNode.Parse(File.ReadAllText(file)) as System.Text.Json.Nodes.JsonObject ?? [];
+            var target = given.TryGetValue("--out", out var folder) ? Path.Combine(folder, name + ".evidence.json") : null;
+            var previous = target is not null && File.Exists(target) ? System.Text.Json.Nodes.JsonNode.Parse(File.ReadAllText(target)) as System.Text.Json.Nodes.JsonObject : null;
+            var report = EvidenceManifest.Read(file, Path.Combine(quotes, name + ".quotes.json"), Path.Combine(copies, name), previous);
+            reports.Add(report);
+            if (target is not null)
+            {
+                Directory.CreateDirectory(Path.GetDirectoryName(target)!);
+                using var writer = new StringWriter(System.Globalization.CultureInfo.InvariantCulture);
+                EvidenceManifest.Write(report, document, previous, writer);
+                File.WriteAllText(target, writer.ToString());
+            }
+        }
+
+        // A statement is what a source can say in a sentence or a row: relations, events, dated statements, items.
+        static bool Statement(ClaimEvidence claim) => claim.Claim.Kind is "relation" or "event" or "dated" or "item";
+        var statements = reports.SelectMany(report => report.Claims).Where(Statement).ToList();
+        var matchedShare = statements.Count == 0 ? 100.0 : 100.0 * statements.Count(claim => claim.Evidence == "matched") / statements.Count;
+        var unusable = reports.Where(report => !report.FormatProblems.IsEmpty).ToList();
+        var passed = unusable.Count == 0 && (required is not { } least || matchedShare >= least);
+        var invariant = System.Globalization.CultureInfo.InvariantCulture;
+        if (json)
+        {
+            Write(output, writer =>
+            {
+                writer.WriteStartObject();
+                writer.WriteNumber("files", reports.Count);
+                writer.WriteNumber("unusableFiles", unusable.Count);
+                writer.WriteNumber("claims", reports.Sum(report => report.Claims.Length));
+                writer.WriteNumber("statements", statements.Count);
+                writer.WriteNumber("matched", reports.Sum(report => report.Matched));
+                writer.WriteNumber("notFound", reports.Sum(report => report.NotFound));
+                writer.WriteNumber("inaccessible", reports.Sum(report => report.Inaccessible));
+                writer.WriteNumber("citedOnly", reports.Sum(report => report.CitedOnly));
+                writer.WriteNumber("entityLevelOnly", reports.Sum(report => report.EntityLevelOnly));
+                writer.WriteNumber("missing", reports.Sum(report => report.Missing));
+                writer.WriteNumber("stale", reports.Sum(report => report.Stale));
+                writer.WriteNumber("disputed", reports.Sum(report => report.Disputed));
+                writer.WriteNumber("reviewed", reports.Sum(report => report.Reviewed));
+                writer.WriteNumber("statementsMatchedPercent", Math.Round(matchedShare, 1));
+                writer.WriteBoolean("passed", passed);
+                writer.WriteEndObject();
+            });
+            return passed ? Done : NotUsable;
+        }
+
+        output.WriteLine("1. Format and references");
+        output.WriteLine($"   {reports.Count - unusable.Count} of {reports.Count} files usable by the site");
+        foreach (var report in unusable)
+        {
+            output.WriteLine($"   {report.Dataset}: {string.Join("; ", report.FormatProblems)}");
+        }
+
+        output.WriteLine("2. Evidence entries against the saved copies");
+        output.WriteLine($"   matched {reports.Sum(report => report.Matched)}, not found {reports.Sum(report => report.NotFound)}, copy not available here {reports.Sum(report => report.Inaccessible)}");
+        output.WriteLine("3. Coverage of the claims");
+        output.WriteLine($"   claims {reports.Sum(report => report.Claims.Length)}, statements among them {statements.Count}; statements with a matched entry {matchedShare.ToString("0.0", invariant)} %");
+        output.WriteLine($"   own sources only {reports.Sum(report => report.CitedOnly)}, the entity's sources only {reports.Sum(report => report.EntityLevelOnly)}, no source {reports.Sum(report => report.Missing)}, stale {reports.Sum(report => report.Stale)}, disputed {reports.Sum(report => report.Disputed)}");
+        output.WriteLine("4. Review");
+        output.WriteLine($"   reviewed and still holding {reports.Sum(report => report.Reviewed)} of {reports.Sum(report => report.Claims.Length)}; a matched entry is no review");
+        if (required is { } gate)
+        {
+            output.WriteLine(passed ? $"The gate of {gate.ToString(invariant)} % holds." : $"The gate of {gate.ToString(invariant)} % does not hold.");
+        }
+
+        return passed ? Done : NotUsable;
     }
 
     private static int NotAsked(TextWriter output)

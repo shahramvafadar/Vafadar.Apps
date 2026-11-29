@@ -123,6 +123,34 @@ dotnet run --project $content -- quotes src/Apps/Dastan/library/samples/my-story
   mean). The command says how many stand so and leaves them out of the statements without a quote. Only years of
   the calendar count; a story has none.
 
+### The evidence manifest and its four states
+
+A matched quote says only that the words stand in the saved copy. What the library as a whole rests on is
+reported by a separate command (ADR 0033 §4, review finding F09):
+
+```powershell
+dotnet run --project $content -- evidence src/Apps/Dastan/library --quotes .local/quotes --sources .local/sources --out src/Apps/Dastan/library/evidence
+```
+
+* **Every claim** is listed with an identity that does not depend on the order of an array –
+  `{dataset}/entity/{id}/summary`, `…/fact/{name}` (`#2` for the second fact of the same name), `…/dated/{key}`,
+  `{dataset}/relation/{id}`, `{dataset}/event/{id}`, `{comparison}/item/{key}` –, the JSON pointer where it stands
+  now, and the hash of what it asserts (without review state, sources, stage and picture).
+* **Four states, never one:** (1) whether each file is usable by the site; (2) how many evidence entries match
+  their saved copy, how many do not, and how many copies are not available here; (3) coverage – claims with a
+  matched entry, with their own sources only, with only their entity's sources (background, not precise
+  evidence for each fact), with none, and stale and disputed claims; (4) how many claims were reviewed.
+* **Evidence that is no sentence:** an entry may say `"support": "table"`, `"inscription"`, `"museum-record"` or
+  `"structured-data"`; its `quote` then holds the row or the words as the record gives them.
+* **Manifests** (`library/evidence/<file>.evidence.json`) are committed: they name no text of a source, only
+  identities, hashes, source ids and states. A manifest records the hash of its collection file beside it,
+  never inside it. An approval is written as `approvedHash`; when the claim changes, its hash changes and the
+  approval is reported **stale** until an editor reviews it again.
+* Without the saved copies (a fresh checkout) every entry is *not available here* – never *matched*. The copies
+  stay in authorised storage outside the repository.
+* **A gate is asked for:** `--require 60` exits 1 when fewer than 60 % of the statements have a matched entry.
+  Without it the command only measures; `quotes` keeps its own meaning.
+
 ## How to work
 
 1. **Read** this page and the page of the format you write.
