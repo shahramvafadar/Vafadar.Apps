@@ -2487,6 +2487,9 @@
   <data name="Account_Problem_login-taken" xml:space="preserve">
     <value>این ورود از پیش به حساب دیگری تعلق دارد، یا این حساب یکی از همین نوع دارد.</value>
   </data>
+  <data name="Account_Problem_sign-in-again" xml:space="preserve">
+    <value>نخست دوباره وارد شوید: راه ورود به حساب تنها کمی پس از ورود تغییر می‌کند. بیرون بروید، دوباره وارد شوید و آن‌گاه این کار را بکنید.</value>
+  </data>
   <data name="Account_Problem_last-way-in" xml:space="preserve">
     <value>این تنها راه ورود به حساب است. نخست گذرواژه بگذارید یا راه دیگری بیفزایید.</value>
   </data>

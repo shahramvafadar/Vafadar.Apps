@@ -2487,6 +2487,9 @@
   <data name="Account_Problem_login-taken" xml:space="preserve">
     <value>That sign-in belongs to another account already, or this account has one of the same kind.</value>
   </data>
+  <data name="Account_Problem_sign-in-again" xml:space="preserve">
+    <value>Sign in again first: how the account is entered is changed only shortly after signing in. Sign out, sign in, and do it then.</value>
+  </data>
   <data name="Account_Problem_last-way-in" xml:space="preserve">
     <value>That is the only way into the account. Set a password or add another way first.</value>
   </data>

@@ -2,6 +2,8 @@ using System.Net;
 using System.Security.Claims;
 using System.Text.Encodings.Web;
 using Microsoft.AspNetCore.Authentication;
+using Microsoft.AspNetCore.Builder;
+using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Hosting;
 using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.Logging;
@@ -35,6 +37,29 @@ public sealed class ExternalSite : DemoSite
     /// <summary>Gets the port of a catcher of mail the site sends its mail to while it runs. Nothing: the mail waits in the outbox.</summary>
     public int? MailPort { get; init; }
 
+    /// <summary>
+    /// Gets or sets a value indicating whether the provider keeps the visitor on its own pages: the challenge is
+    /// noted in <see cref="Waiting"/> and the visitor comes back only when the test opens
+    /// <c>/test-provider/return/{number}</c> – as somebody who finishes at Google minutes later, in another tab.
+    /// </summary>
+    public bool Deferred { get; set; }
+
+    /// <summary>Gets the challenges that wait at the provider, in the order they were made.</summary>
+    public List<AuthenticationProperties> Waiting { get; } = [];
+
+    /// <summary>Gets the clock of the site, which a test moves on.</summary>
+    public SiteClock Clock { get; } = new(new DateTimeOffset(2026, 11, 29, 9, 0, 0, TimeSpan.Zero));
+
+    /// <summary>A clock a test moves on by hand.</summary>
+    public sealed class SiteClock(DateTimeOffset now) : TimeProvider
+    {
+        /// <summary>Gets or sets the moment it says.</summary>
+        public DateTimeOffset Now { get; set; } = now;
+
+        /// <inheritdoc />
+        public override DateTimeOffset GetUtcNow() => Now;
+    }
+
     protected override void ConfigureWebHost(IWebHostBuilder builder)
     {
         builder.UseSetting("Dastan:Database", TestDatabase.For(File));
@@ -49,9 +74,52 @@ public sealed class ExternalSite : DemoSite
         builder.ConfigureServices(services =>
         {
             services.AddSingleton(this);
+            services.AddSingleton<TimeProvider>(Clock);
             services.AddAuthentication().AddScheme<AuthenticationSchemeOptions, MadeUpProvider>("test", null);
             services.Configure<ExternalSignInOptions>(options => options.Providers.Add("test"));
+            services.AddSingleton<Microsoft.AspNetCore.Hosting.IStartupFilter>(new ProviderReturn(this));
         });
+    }
+
+    // What the callback of a real provider does when the visitor comes back from its pages: it signs the
+    // visitor in for the moment with what the provider said and the properties of the challenge, and sends them
+    // on to the address the site named.
+    private sealed class ProviderReturn(ExternalSite site) : Microsoft.AspNetCore.Hosting.IStartupFilter
+    {
+        public Action<Microsoft.AspNetCore.Builder.IApplicationBuilder> Configure(Action<Microsoft.AspNetCore.Builder.IApplicationBuilder> next) => app =>
+        {
+            app.Use(async (context, go) =>
+            {
+                const string Path = "/test-provider/return/";
+                if (context.Request.Path.Value is { } path && path.StartsWith(Path, StringComparison.Ordinal)
+                    && int.TryParse(path[Path.Length..], out var number) && number < site.Waiting.Count)
+                {
+                    var properties = site.Waiting[number];
+                    await context.SignInAsync(ExternalSignIn.Arriving, new ClaimsPrincipal(site.Said()), properties);
+                    context.Response.Redirect(properties.RedirectUri!);
+                    return;
+                }
+
+                await go();
+            });
+            next(app);
+        };
+    }
+
+    // Who the provider says the visitor is, as a provider sends it: the site takes the identifier and the address only.
+    internal ClaimsIdentity Said()
+    {
+        var said = new ClaimsIdentity([new(ClaimTypes.NameIdentifier, Subject!), new(ClaimTypes.Name, "Name At The Provider")], "test");
+        if ((Mail ?? $"{Subject}@example.org") is { Length: > 0 } mail)
+        {
+            said.AddClaim(new(ClaimTypes.Email, mail));
+            if (Proves)
+            {
+                said.AddClaim(new(ExternalSignIn.AddressProven, "true"));
+            }
+        }
+
+        return said;
     }
 
     protected override void Dispose(bool disposing)
@@ -70,20 +138,17 @@ public sealed class ExternalSite : DemoSite
 
         protected override async Task HandleChallengeAsync(AuthenticationProperties properties)
         {
-            if (site.Subject is { } subject)
+            if (site.Deferred)
             {
-                // A name and the mail address it confirmed, as a provider sends them: the site takes the address only.
-                var said = new ClaimsIdentity([new(ClaimTypes.NameIdentifier, subject), new(ClaimTypes.Name, "Name At The Provider")], "test");
-                if ((site.Mail ?? $"{subject}@example.org") is { Length: > 0 } mail)
-                {
-                    said.AddClaim(new(ClaimTypes.Email, mail));
-                    if (site.Proves)
-                    {
-                        said.AddClaim(new(ExternalSignIn.AddressProven, "true"));
-                    }
-                }
+                // The visitor stays at the provider; the test brings them back.
+                site.Waiting.Add(properties);
+                Response.Redirect("/en/");
+                return;
+            }
 
-                await Context.SignInAsync(ExternalSignIn.Arriving, new ClaimsPrincipal(said), properties);
+            if (site.Subject is not null)
+            {
+                await Context.SignInAsync(ExternalSignIn.Arriving, new ClaimsPrincipal(site.Said()), properties);
             }
 
             Response.Redirect(properties.RedirectUri!);

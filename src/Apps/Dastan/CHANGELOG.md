@@ -4,6 +4,9 @@ Changes a visitor or the owner can notice, newest first. Technical decisions are
 
 ## Unreleased
 
+- A sign-in through Google or Microsoft now ends as it began: a provider is added only to the account that asked
+  for it, never to one signed in meanwhile in another tab. Adding or removing a way into the account, or setting a
+  password, asks for a sign-in within the last 15 minutes.
 - Blocking somebody never shows a photograph to more people any more: an objection, or the missing agreement of
   somebody a public photograph names, keeps holding it back after either of the two blocks the other. An agreement
   given while a photograph was public no longer carries over when its owner makes it private at the same moment.

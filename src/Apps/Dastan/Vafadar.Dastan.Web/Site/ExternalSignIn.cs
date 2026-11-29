@@ -45,8 +45,23 @@ public static class ExternalSignIn
     /// </summary>
     public const string AddressProven = "dastan:address-proven";
 
+    /// <summary>
+    /// The name of the cookie that ties a return from a provider to the challenge this browser began last
+    /// (ADR 0031): it holds a random value that the challenge carries too, and is taken away at the return.
+    /// </summary>
+    public const string IntentCookie = "dastan.visitor.external-intent";
+
     private const string ProviderItem = "dastan.provider";
     private const string InvitationItem = "dastan.invitation";
+    private const string IntentItem = "dastan.intent";
+    private const string AccountItem = "dastan.account";
+    private const string StampItem = "dastan.stamp";
+    private const string NonceItem = "dastan.nonce";
+
+    // What a visitor began at the provider: to sign in (or make an account), or to add the provider to the
+    // account that was signed in then.
+    private const string ToSignIn = "sign-in";
+    private const string ToLink = "link";
 
     /// <summary>Adds the providers the owner entered a client for.</summary>
     public static void AddExternalSignIn(this AuthenticationBuilder authentication, IConfiguration configuration)
@@ -165,6 +180,18 @@ public static class ExternalSignIn
         }
     }
 
+    // The cookie of the challenge lives as long as the moment between leaving and coming back may last, is read
+    // by the site alone and travels with the return from the provider, a navigation of the top window.
+    private static CookieOptions IntentCookieOptions(HttpContext context) => new()
+    {
+        HttpOnly = true,
+        Path = "/",
+        SameSite = SameSiteMode.Lax,
+        Secure = context.Request.IsHttps,
+        MaxAge = TimeSpan.FromMinutes(10),
+        IsEssential = true,
+    };
+
     private static string? Text(System.Text.Json.JsonElement user, string key) =>
         user.ValueKind == System.Text.Json.JsonValueKind.Object && user.TryGetProperty(key, out var value) && value.ValueKind == System.Text.Json.JsonValueKind.String ? value.GetString() : null;
 
@@ -200,13 +227,32 @@ public static class ExternalSignIn
                 return Results.BadRequest();
             }
 
+            // What the visitor begins is said now and travels with the challenge, protected by the provider's
+            // handler: adding a provider belongs to the account signed in at this moment, and asks that it was
+            // signed in lately; signing in belongs to nobody yet (ADR 0031).
+            var session = AccountDesk.Session(context.User);
+            if (session is not null && !AccountDesk.SignedInLately(context))
+            {
+                return AccountEndpoints.Back(returnUrl, "providers", "sign-in-again");
+            }
+
             var properties = new AuthenticationProperties { RedirectUri = $"{AccountDesk.Root}/external/done?returnUrl={Uri.EscapeDataString(AccountEndpoints.Home(returnUrl))}" };
             properties.Items[ProviderItem] = provider;
+            properties.Items[IntentItem] = session is null ? ToSignIn : ToLink;
+            if (session is not null)
+            {
+                (properties.Items[AccountItem], properties.Items[StampItem]) = (session.Id, session.Stamp);
+            }
+
             if (invitation is { Length: > 0 and <= 40 } && invitation.All(char.IsAsciiLetterOrDigit))
             {
                 properties.Items[InvitationItem] = invitation;
             }
 
+            // Only the challenge this browser began last comes through, and only once.
+            var nonce = Convert.ToHexString(System.Security.Cryptography.RandomNumberGenerator.GetBytes(16));
+            properties.Items[NonceItem] = nonce;
+            context.Response.Cookies.Append(IntentCookie, nonce, IntentCookieOptions(context));
             return Results.Challenge(properties, [provider]);
         });
 
@@ -214,20 +260,46 @@ public static class ExternalSignIn
         {
             var arrived = await context.AuthenticateAsync(Arriving).ConfigureAwait(false);
             await context.SignOutAsync(Arriving).ConfigureAwait(false);
-            if (!arrived.Succeeded
-                || arrived.Properties?.Items.TryGetValue(ProviderItem, out var provider) != true || provider is null
-                || arrived.Principal?.FindFirstValue(ClaimTypes.NameIdentifier) is not { Length: > 0 } subject)
+            // The return belongs to the challenge this browser began last; that challenge is used up by it. A
+            // return of an older challenge leaves the later one waiting.
+            var nonce = context.Request.Cookies[IntentCookie];
+            var ours = arrived.Succeeded && arrived.Properties?.Items.TryGetValue(NonceItem, out var expected) == true && expected is not null && nonce is not null
+                && System.Security.Cryptography.CryptographicOperations.FixedTimeEquals(System.Text.Encoding.ASCII.GetBytes(expected), System.Text.Encoding.ASCII.GetBytes(nonce));
+            if (ours)
             {
-                return AccountEndpoints.Back(returnUrl, "sign-in", "external-failed");
+                context.Response.Cookies.Delete(IntentCookie, IntentCookieOptions(context));
+            }
+
+            if (!ours
+                || arrived.Properties?.Items.TryGetValue(ProviderItem, out var provider) != true || provider is null
+                || arrived.Principal?.FindFirstValue(ClaimTypes.NameIdentifier) is not { Length: > 0 } subject
+                || !arrived.Properties.Items.TryGetValue(IntentItem, out var intent))
+            {
+                // Said where the visitor looks: at the ways in of the account when signed in.
+                return AccountEndpoints.Back(returnUrl, AccountDesk.Session(context.User) is null ? "sign-in" : "providers", "external-failed");
             }
 
             using var store = desk.Open();
-            if (AccountDesk.Session(context.User) is { } signedIn)
+            var signedIn = AccountDesk.Session(context.User);
+            if (intent == ToLink)
             {
-                // Somebody who is signed in adds the provider to their account.
+                // The provider is added to the account that began – while that very sign-in still holds. Another
+                // account signed in meanwhile, or none, gets nothing, and no account is made instead.
+                if (signedIn is null || !arrived.Properties.Items.TryGetValue(AccountItem, out var began) || began != signedIn.Id
+                    || !arrived.Properties.Items.TryGetValue(StampItem, out var stamp) || stamp != signedIn.Stamp)
+                {
+                    return AccountEndpoints.Back(returnUrl, "providers", "external-failed");
+                }
+
                 return store.Accounts.Link(signedIn.Id, provider, subject)
                     ? AccountEndpoints.Said(returnUrl, "linked")
                     : AccountEndpoints.Back(returnUrl, "providers", "login-taken");
+            }
+
+            if (intent != ToSignIn || signedIn is not null)
+            {
+                // Begun signed out, ended signed in (in another tab): the sign-in is not added to that account.
+                return AccountEndpoints.Back(returnUrl, "sign-in", "external-failed");
             }
 
             if (store.Accounts.SignInWith(provider, subject) is { } session)
@@ -322,6 +394,11 @@ public static class ExternalSignIn
                 return Results.BadRequest();
             }
 
+            if (!AccountDesk.SignedInLately(context))
+            {
+                return AccountEndpoints.Back(returnUrl, "providers", "sign-in-again");
+            }
+
             using var store = desk.Open();
             return store.Accounts.Unlink(session.Id, provider ?? string.Empty) ? AccountEndpoints.Said(returnUrl, "unlinked") : AccountEndpoints.Back(returnUrl, "providers", "last-way-in");
         });
@@ -336,6 +413,11 @@ public static class ExternalSignIn
             if (password != again)
             {
                 return AccountEndpoints.Back(returnUrl, "password", "password-differs");
+            }
+
+            if (!AccountDesk.SignedInLately(context))
+            {
+                return AccountEndpoints.Back(returnUrl, "password", "sign-in-again");
             }
 
             using var store = desk.Open();
