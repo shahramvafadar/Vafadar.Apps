@@ -38,6 +38,7 @@ the whole repository are in [`docs/adr`](../../../../../docs/adr/README.md); the
 | [0029](0029-kinds.md) | A kind of record is a key of the library's list of kinds, shown with its drawing and chosen in the address | Accepted; owner's request of 2026-11-28, K1–K4 of the plan of kinds |
 | [0030](0030-photo-publication-restrictions.md) | A photograph’s publication restrictions outlive the social acts of others; every writer of its tags and audience holds the lock of the photograph | Accepted; review findings F01/F02; purge of an objector open |
 | [0031](0031-external-sign-in-intent.md) | A sign-in through a provider is bound to what began it and to the account that began it; changes of the ways in need a recent sign-in | Accepted; review finding F03 |
+| [0032](0032-offline-cache-generations.md) | What the service worker keeps belongs to a generation of the visitor’s state; collection images are kept only on the site’s word | Accepted; review finding F10 |
 
 Related repository decisions: [0011](../../../../../docs/adr/0011-languages-per-app.md) (languages per app),
 [0012](../../../../../docs/adr/0012-temporal-model.md) (stated time), [0013](../../../../../docs/adr/0013-web-library.md) (the web library).

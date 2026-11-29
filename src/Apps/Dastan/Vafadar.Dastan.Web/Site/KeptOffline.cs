@@ -17,12 +17,36 @@ public static class KeptOffline
     /// <summary>What the header says for a page.</summary>
     public const string Page = "page";
 
+    /// <summary>
+    /// What the header says for an image of a collection (ADR 0032): the route of the media answered it to this
+    /// visitor after asking the projection, for a visitor who is not signed in and agreed to pages being kept.
+    /// The worker keeps no image of a collection without it.
+    /// </summary>
+    public const string File = "file";
+
     /// <summary>Marks the answers that may be kept. It stands after the language was taken out of the path and after the visitor is known.</summary>
     public static IApplicationBuilder UseKeptOffline(this IApplicationBuilder app)
     {
         ArgumentNullException.ThrowIfNull(app);
         return app.Use((context, next) =>
         {
+            // An image of a collection, given by the route that asks the projection: kept like the page it stands on.
+            if (HttpMethods.IsGet(context.Request.Method) && context.Request.Path.StartsWithSegments("/media", StringComparison.Ordinal))
+            {
+                context.Response.OnStarting(() =>
+                {
+                    if (context.Response.StatusCode == StatusCodes.Status200OK
+                        && context.Response.ContentType?.StartsWith("image/", StringComparison.OrdinalIgnoreCase) == true
+                        && AccountDesk.Session(context.User) is null
+                        && DeviceStorage.KeepsOffline(context))
+                    {
+                        context.Response.Headers[Header] = File;
+                    }
+
+                    return Task.CompletedTask;
+                });
+            }
+
             // An address with a question – what somebody searched for, the word of thanks after a form – is a
             // moment of one visitor and not a page: it is not kept.
             if (HttpMethods.IsGet(context.Request.Method) && !context.Request.QueryString.HasValue && IsPublicContent(context.Request.Path))

@@ -4,6 +4,8 @@ Changes a visitor or the owner can notice, newest first. Technical decisions are
 
 ## Unreleased
 
+- Pages and images kept for reading without a connection now always belong to the reading position and sign-in
+  they were fetched in: a page still loading in another tab when the reading position changes is not kept.
 - A sign-in through Google or Microsoft now ends as it began: a provider is added only to the account that asked
   for it, never to one signed in meanwhile in another tab. Adding or removing a way into the account, or setting a
   password, asks for a sign-in within the last 15 minutes.

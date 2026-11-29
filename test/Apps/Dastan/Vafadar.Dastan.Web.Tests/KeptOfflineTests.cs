@@ -107,9 +107,32 @@ public sealed class KeptOfflineTests : IDisposable
         // it is the script of the site, it names the cache of the read pages and the place on the page, and it
         // forgets by deleting that cache.
         Assert.Equal(System.Net.HttpStatusCode.OK, script.Status);
-        Assert.Contains("\"dastan-read-1\"", script.Html, StringComparison.Ordinal);
+        Assert.Contains("\"dastan-read-\"", script.Html, StringComparison.Ordinal);
+        Assert.Contains("\"dastan-state\"", script.Html, StringComparison.Ordinal);
         Assert.Contains("[data-kept-pages]", script.Html, StringComparison.Ordinal);
         Assert.Contains("caches.delete(", script.Html, StringComparison.Ordinal);
+    }
+
+    [Fact]
+    public async Task An_image_of_a_collection_is_marked_like_its_page_and_nothing_else_of_media_is()
+    {
+        const string image = $"/media/{Story}/media-dastan-family-illustration/file";
+        var reader = await Reader();
+        await reader.ReadTo(2);
+        var visitor = _site.Visitor();
+        await visitor.ReadTo(2);
+
+        var given = await reader.Get(image);
+
+        // Answered after the projection was asked, for somebody who agreed: kept like the page it stands on.
+        Assert.Equal(HttpStatusCode.OK, given.Status);
+        Assert.Equal("file", Kept(given));
+        Assert.Null(Kept(await visitor.Get(image)));
+
+        // An image this reader may not see is no answer, and nothing is marked.
+        var hidden = await (await Reader()).Get(image);
+        Assert.NotEqual(HttpStatusCode.OK, hidden.Status);
+        Assert.Null(Kept(hidden));
     }
 
     [Fact]
