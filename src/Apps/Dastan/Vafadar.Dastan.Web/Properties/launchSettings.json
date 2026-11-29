@@ -20,6 +20,18 @@
         "Dastan__Content": "../library",
         "Dastan__Sample": ""
       }
+    },
+    "release": {
+      "commandName": "Project",
+      "dotnetRunMessages": true,
+      "launchBrowser": false,
+      "applicationUrl": "http://localhost:5230",
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Development",
+        "Dastan__Content": "../published",
+        "Dastan__Sample": "",
+        "Dastan__Audience": "Public"
+      }
     }
   }
 }

@@ -1,0 +1,1795 @@
+{
+  "schemaVersion": "dastan-pilot-0.2",
+  "datasetId": "the-khaqan-of-chin",
+  "worldId": "world-shahnameh",
+  "subjectId": "story-khaqan-chin",
+  "documentVersion": "0.1",
+  "preparedAt": "2026-11-28",
+  "status": "source_backed_editorial_sample_complete_arc",
+  "editionContext": {
+    "id": "edition-ganjoor-khaghan-2026-11-28",
+    "workId": "work-shahnameh",
+    "baseText": "Ganjoor online transcription of Ferdowsi’s Shahnameh: the story of the Khaqan of Chin, its seventeen sections.",
+    "baseUrl": "https://ganjoor.net/ferdousi/shahname/khaghan",
+    "criticalPrintEdition": "Not independently established for this online transcription.",
+    "scope": "The story of the Khaqan of Chin as the poem tells it, from the news of Kamus’ death to Rostam’s return to Zabulistan.",
+    "evidencePolicy": "Use actual verse for narrative assertions. Site-generated summaries are not the selected base text.",
+    "calendarMapping": null,
+    "summaryLanguage": "English",
+    "translationPolicy": "Original English paraphrases prepared for this collection; not a quoted modern translation.",
+    "editorialReview": "A specialist edition and verse-locator check remains pending before release."
+  },
+  "spoilerPolicy": {
+    "kind": "minimum_reader_progress_level",
+    "levels": [
+      {
+        "level": 0,
+        "label": "Revenge for Kamus"
+      },
+      {
+        "level": 1,
+        "label": "Piran’s peace"
+      },
+      {
+        "level": 2,
+        "label": "The great battle"
+      },
+      {
+        "level": 3,
+        "label": "The Khaqan in the lasso"
+      },
+      {
+        "level": 4,
+        "label": "Letters and gifts"
+      },
+      {
+        "level": 5,
+        "label": "Bidad and Puladvand"
+      },
+      {
+        "level": 6,
+        "label": "The return"
+      }
+    ],
+    "defaultLevel": 0,
+    "rule": "Show a record only when spoilerLevel is at or below the selected boundary and all other publication/access checks pass. Recompute graph layout, labels, counts, media and recommendations after filtering."
+  },
+  "publication": {
+    "state": "published_revision",
+    "localDemoAllowed": true,
+    "publicReleaseApproved": true,
+    "revision": {
+      "number": 1,
+      "publishedAt": "2026-11-29"
+    },
+    "history": [
+      {
+        "number": 1,
+        "publishedAt": "2026-11-29",
+        "note": "The first publication, on the owner's decision D-104.",
+        "changes": []
+      }
+    ]
+  },
+  "inputContract": {
+    "rawDatasetPubliclyServable": false,
+    "reviewerFilesPubliclyServable": false
+  },
+  "sources": [
+    {
+      "id": "src-ganjoor-khaghan-index",
+      "title": "Ganjoor: the story of the Khaqan of Chin, its sections",
+      "url": "https://ganjoor.net/ferdousi/shahname/khaghan",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-ganjoor-khaghan-s01",
+      "title": "Ganjoor: بخش ۱ - خبر کشته شدن کاموس به خاقان چین، زاری سپاه و داوطلب شدن چنگش برای کین",
+      "url": "https://ganjoor.net/ferdousi/shahname/khaghan/sh1",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۱ - خبر کشته شدن کاموس به خاقان چین، زاری سپاه و داوطلب شدن چنگش برای کین"
+    },
+    {
+      "id": "src-ganjoor-khaghan-s02",
+      "title": "Ganjoor: بخش ۲ - جنگ رستم و چنگش، گریز و کشته شدن چنگش، و گفتگوی خاقان با هومان",
+      "url": "https://ganjoor.net/ferdousi/shahname/khaghan/sh2",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۲ - جنگ رستم و چنگش، گریز و کشته شدن چنگش، و گفتگوی خاقان با هومان"
+    },
+    {
+      "id": "src-ganjoor-khaghan-s03",
+      "title": "Ganjoor: بخش ۳ - گفتگوی هومانِ ناشناس با رستم، طلب خون سیاوش و آگاهی پیران و خاقان از هویت او",
+      "url": "https://ganjoor.net/ferdousi/shahname/khaghan/sh3",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۳ - گفتگوی هومانِ ناشناس با رستم، طلب خون سیاوش و آگاهی پیران و خاقان از هویت او"
+    },
+    {
+      "id": "src-ganjoor-khaghan-s04",
+      "title": "Ganjoor: بخش ۴ - پیران نزد رستم: گله از خون سیاوش و پیشنهاد آشتی، لاف شنگل و صف‌آرایی دو سپاه",
+      "url": "https://ganjoor.net/ferdousi/shahname/khaghan/sh4",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۴ - پیران نزد رستم: گله از خون سیاوش و پیشنهاد آشتی، لاف شنگل و صف‌آرایی دو سپاه"
+    },
+    {
+      "id": "src-ganjoor-khaghan-s05",
+      "title": "Ganjoor: بخش ۵ - بازگشت پیران با پاسخ جنگ توران، خشم رستم بر فریب او و آغاز نبرد سهمگین",
+      "url": "https://ganjoor.net/ferdousi/shahname/khaghan/sh5",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۵ - بازگشت پیران با پاسخ جنگ توران، خشم رستم بر فریب او و آغاز نبرد سهمگین"
+    },
+    {
+      "id": "src-ganjoor-khaghan-s06",
+      "title": "Ganjoor: بخش ۶ - رزم رستم با شنگل، گریختن شنگل و درهم شکستن لشکر چین و سقلاب",
+      "url": "https://ganjoor.net/ferdousi/shahname/khaghan/sh6",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۶ - رزم رستم با شنگل، گریختن شنگل و درهم شکستن لشکر چین و سقلاب"
+    },
+    {
+      "id": "src-ganjoor-khaghan-s07",
+      "title": "Ganjoor: بخش ۷ - کین‌خواهی ساوه از رستم به خون کاموس، کشته شدنش به گرز و پریشانی لشکر کشان",
+      "url": "https://ganjoor.net/ferdousi/shahname/khaghan/sh7",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۷ - کین‌خواهی ساوه از رستم به خون کاموس، کشته شدنش به گرز و پریشانی لشکر کشان"
+    },
+    {
+      "id": "src-ganjoor-khaghan-s08",
+      "title": "Ganjoor: بخش ۸ - کشتن گهار گهانی، تاختن رستم بر خاقان چین و افکندن کمند بر مهتران",
+      "url": "https://ganjoor.net/ferdousi/shahname/khaghan/sh8",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۸ - کشتن گهار گهانی، تاختن رستم بر خاقان چین و افکندن کمند بر مهتران"
+    },
+    {
+      "id": "src-ganjoor-khaghan-s09",
+      "title": "Ganjoor: بخش ۹ - پیام آشتی خاقان چین به رستم پس از کشته شدن کاموس و رد کردن صلح",
+      "url": "https://ganjoor.net/ferdousi/shahname/khaghan/sh9",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۹ - پیام آشتی خاقان چین به رستم پس از کشته شدن کاموس و رد کردن صلح"
+    },
+    {
+      "id": "src-ganjoor-khaghan-s10",
+      "title": "Ganjoor: بخش ۱۰ - بند خاقان چین به کمند رستم، گریز پیران و سپردن بستگان و غنایم به فریبرز",
+      "url": "https://ganjoor.net/ferdousi/shahname/khaghan/sh10",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۱۰ - بند خاقان چین به کمند رستم، گریز پیران و سپردن بستگان و غنایم به فریبرز"
+    },
+    {
+      "id": "src-ganjoor-khaghan-s11",
+      "title": "Ganjoor: بخش ۱۱ - نامهٔ پیروزی رستم به کیخسرو، آمدن فریبرز با اسیران و نیایش شاه برای جان رستم",
+      "url": "https://ganjoor.net/ferdousi/shahname/khaghan/sh11",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۱۱ - نامهٔ پیروزی رستم به کیخسرو، آمدن فریبرز با اسیران و نیایش شاه برای جان رستم"
+    },
+    {
+      "id": "src-ganjoor-khaghan-s12",
+      "title": "Ganjoor: بخش ۱۲ - پاسخ‌نامهٔ خسرو در سپاس هدایا و ستایش رستم، و بازفرستادن فریبرز با خلعت و فرمان بستن افراسیاب",
+      "url": "https://ganjoor.net/ferdousi/shahname/khaghan/sh12",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۱۲ - پاسخ‌نامهٔ خسرو در سپاس هدایا و ستایش رستم، و بازفرستادن فریبرز با خلعت و فرمان بستن افراسیاب"
+    },
+    {
+      "id": "src-ganjoor-khaghan-s13",
+      "title": "Ganjoor: بخش ۱۳ - آگاهی افراسیاب از شکست کاموس و خاقان چین، انجمن موبدان و خلعت رستم در سغد",
+      "url": "https://ganjoor.net/ferdousi/shahname/khaghan/sh13",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۱۳ - آگاهی افراسیاب از شکست کاموس و خاقان چین، انجمن موبدان و خلعت رستم در سغد"
+    },
+    {
+      "id": "src-ganjoor-khaghan-s14",
+      "title": "Ganjoor: بخش ۱۴ - کشتن کافور و گشودن دژ بیداد، نامهٔ افراسیاب به پولادوند و لاف کشتن رستم",
+      "url": "https://ganjoor.net/ferdousi/shahname/khaghan/sh14",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۱۴ - کشتن کافور و گشودن دژ بیداد، نامهٔ افراسیاب به پولادوند و لاف کشتن رستم"
+    },
+    {
+      "id": "src-ganjoor-khaghan-s15",
+      "title": "Ganjoor: بخش ۱۵ - افکندن گردان ایران و بریدن درفش کاویان، کشتی رستم با پولادوند و گریز دیو",
+      "url": "https://ganjoor.net/ferdousi/shahname/khaghan/sh15",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۱۵ - افکندن گردان ایران و بریدن درفش کاویان، کشتی رستم با پولادوند و گریز دیو"
+    },
+    {
+      "id": "src-ganjoor-khaghan-s16",
+      "title": "Ganjoor: بخش ۱۶ - گریز افراسیاب به چین و ماچین، کشتار سپاه توران و پند رستم در گذر گیتی",
+      "url": "https://ganjoor.net/ferdousi/shahname/khaghan/sh16",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۱۶ - گریز افراسیاب به چین و ماچین، کشتار سپاه توران و پند رستم در گذر گیتی"
+    },
+    {
+      "id": "src-ganjoor-khaghan-s17",
+      "title": "Ganjoor: بخش ۱۷ - بازگشت رستم از توران، استقبال و بزم کیخسرو، بخشش و رفتن به زابلستان",
+      "url": "https://ganjoor.net/ferdousi/shahname/khaghan/sh17",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۱۷ - بازگشت رستم از توران، استقبال و بزم کیخسرو، بخشش و رفتن به زابلستان"
+    },
+    {
+      "id": "src-iranica-ferdowsi-i",
+      "title": "Ferdowsi, Abu’l-Qasem i. Life – Encyclopaedia Iranica",
+      "url": "https://www.iranicaonline.org/articles/ferdowsi-i/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-23",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-golha-ferdowsi",
+      "title": "Firdawsi – Golha project, people/587",
+      "url": "https://www.golha.co.uk/en/people/587",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-23",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-agakhan-firdausi-court-poets",
+      "title": "Firdausi and the Three Poets of Ghazna, AKM156 – Aga Khan Museum",
+      "url": "https://collections.agakhanmuseum.org/collection/artifact/firdausi-and-the-three-poets-of-ghazna-akm156",
+      "kind": "museum_object_record",
+      "accessedAt": "2026-11-23",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-ganjoor-index",
+      "title": "Ganjoor, Ferdowsi’s Shahnameh: the table of contents",
+      "url": "https://ganjoor.net/ferdousi/shahname",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-23",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-met-open-access",
+      "title": "The Met Open Access policy",
+      "url": "https://www.metmuseum.org/hubs/open-access",
+      "kind": "institutional_rights_policy",
+      "accessedAt": "2026-11-28",
+      "passageLocator": "CC0 availability for eligible images and basic data.",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-met-452638",
+      "title": "Met object 452638",
+      "url": "https://www.metmuseum.org/art/collection/search/452638",
+      "kind": "museum_object_record",
+      "accessedAt": "2026-11-28",
+      "passageLocator": "Object metadata and Public Domain marker. Do not use the catalog narrative as the base text.",
+      "spoilerLevel": 6,
+      "reuseNote": "Reference and original paraphrase only; no complete page, modern translation, or AI-generated summary copied."
+    },
+    {
+      "id": "src-met-452639",
+      "title": "Met object 452639",
+      "url": "https://www.metmuseum.org/art/collection/search/452639",
+      "kind": "museum_object_record",
+      "accessedAt": "2026-11-28",
+      "passageLocator": "Object metadata and Public Domain marker. Do not use the catalog narrative as the base text.",
+      "spoilerLevel": 6,
+      "reuseNote": "Reference and original paraphrase only; no complete page, modern translation, or AI-generated summary copied."
+    }
+  ],
+  "entities": [
+    {
+      "id": "work-shahnameh",
+      "type": "Work",
+      "kinds": [
+        "poem"
+      ],
+      "label": "The Shahnameh",
+      "summary": "The literary work in which the story of The Khaqan of Chin is told.",
+      "sourceIds": [
+        "src-ganjoor-khaghan-index",
+        "src-iranica-ferdowsi-i",
+        "src-agakhan-firdausi-court-poets",
+        "src-golha-ferdowsi",
+        "src-ganjoor-index"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "creator",
+          "entityId": "person-ferdowsi"
+        },
+        {
+          "fact": "created",
+          "time": {
+            "kind": "period",
+            "start": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "commonEra",
+                "year": 977,
+                "approximate": true
+              }
+            },
+            "end": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "commonEra",
+                "year": 1010
+              }
+            },
+            "continuity": "notAsserted"
+          }
+        }
+      ]
+    },
+    {
+      "id": "person-ferdowsi",
+      "type": "Person",
+      "kinds": [
+        "poet"
+      ],
+      "label": "Ferdowsi",
+      "summary": "The poet of the Shahnameh.",
+      "sourceIds": [
+        "src-ganjoor-khaghan-index",
+        "src-iranica-ferdowsi-i",
+        "src-golha-ferdowsi",
+        "src-agakhan-firdausi-court-poets"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 939
+            },
+            "latest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 940
+            }
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1020
+            },
+            "latest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1025
+            }
+          }
+        },
+        {
+          "fact": "knownFor",
+          "text": "The poet of the Shahnameh."
+        }
+      ]
+    },
+    {
+      "id": "story-khaqan-chin",
+      "type": "NarrativeArc",
+      "kinds": [
+        "warStory"
+      ],
+      "label": "The Khaqan of Chin",
+      "summary": "The war after the death of Kamus: the Khaqan of Chin and the allies of Turan seek revenge on the rider with the lasso, and Rostam meets their champions.",
+      "sourceIds": [
+        "src-ganjoor-khaghan-index"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "partOf",
+          "entityId": "work-shahnameh"
+        }
+      ]
+    },
+    {
+      "id": "character-khaqan-of-chin",
+      "type": "Character",
+      "kinds": [
+        "king"
+      ],
+      "label": "The Khaqan of Chin",
+      "summary": "The ruler of Chin, who hears that Kamus was killed in the lasso and whose army weeps for him.",
+      "sourceIds": [
+        "src-ganjoor-khaghan-s01"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Ruler of Chin"
+        }
+      ]
+    },
+    {
+      "id": "character-changesh",
+      "type": "Character",
+      "kinds": [
+        "hero"
+      ],
+      "label": "Changesh",
+      "summary": "A warrior of the Khaqan’s army who vows to avenge Kamus, flees from Rostam and is killed.",
+      "sourceIds": [
+        "src-ganjoor-khaghan-s01"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Warrior of Chin"
+        }
+      ]
+    },
+    {
+      "id": "character-rostam",
+      "type": "Character",
+      "kinds": [
+        "hero"
+      ],
+      "label": "Rostam",
+      "summary": "The champion of Iran, who meets the avengers of Kamus and kills Changesh.",
+      "sourceIds": [
+        "src-ganjoor-khaghan-s02"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Champion"
+        }
+      ]
+    },
+    {
+      "id": "character-rakhsh",
+      "type": "AnimalCharacter",
+      "kinds": [
+        "steed"
+      ],
+      "label": "Rakhsh",
+      "summary": "Rostam’s horse.",
+      "sourceIds": [
+        "src-ganjoor-khaghan-s02"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Horse of Rostam"
+        }
+      ]
+    },
+    {
+      "id": "character-human",
+      "type": "Character",
+      "kinds": [
+        "hero"
+      ],
+      "label": "Human",
+      "summary": "Piran’s brother, a champion of Turan whose soul is weary of war.",
+      "sourceIds": [
+        "src-ganjoor-khaghan-s01"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Champion of Turan"
+        }
+      ]
+    },
+    {
+      "id": "character-piran",
+      "type": "Character",
+      "kinds": [
+        "hero"
+      ],
+      "label": "Piran",
+      "summary": "Afrasiab’s commander, who comes to Rostam, names himself, grieves for Siavash and offers peace.",
+      "sourceIds": [
+        "src-ganjoor-khaghan-s04"
+      ],
+      "spoilerLevel": 1,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Commander of Turan"
+        }
+      ]
+    },
+    {
+      "id": "character-shangal",
+      "type": "Character",
+      "kinds": [
+        "king"
+      ],
+      "label": "Shangal",
+      "summary": "A king among Turan’s allies, who boasts as the armies form.",
+      "sourceIds": [
+        "src-ganjoor-khaghan-s04"
+      ],
+      "spoilerLevel": 1,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Ally of Turan"
+        }
+      ]
+    },
+    {
+      "id": "character-saveh",
+      "type": "Character",
+      "kinds": [
+        "hero"
+      ],
+      "label": "Saveh",
+      "summary": "A kinsman of Kamus who seeks his revenge and is killed by Rostam’s mace.",
+      "sourceIds": [
+        "src-ganjoor-khaghan-s07"
+      ],
+      "spoilerLevel": 2,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Kinsman of Kamus"
+        }
+      ]
+    },
+    {
+      "id": "character-gahar-gahani",
+      "type": "Character",
+      "kinds": [
+        "hero"
+      ],
+      "label": "Gahar of Gahan",
+      "summary": "A champion with a black banner, who flees from Rostam and is killed by his spear.",
+      "sourceIds": [
+        "src-ganjoor-khaghan-s07"
+      ],
+      "spoilerLevel": 2,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Champion of Turan"
+        }
+      ]
+    },
+    {
+      "id": "character-kay-khosrow",
+      "type": "Character",
+      "kinds": [
+        "king"
+      ],
+      "label": "Kay Khosrow",
+      "summary": "The king of Iran, who receives Rostam’s letter, prays for him, sends him robes and orders him to take Afrasiab.",
+      "sourceIds": [
+        "src-ganjoor-khaghan-s11"
+      ],
+      "spoilerLevel": 4,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "King of Iran"
+        }
+      ]
+    },
+    {
+      "id": "character-fariborz",
+      "type": "Character",
+      "kinds": [
+        "royal"
+      ],
+      "label": "Fariborz",
+      "summary": "Son of Kay Kavus, to whom the captives and spoils are given.",
+      "sourceIds": [
+        "src-ganjoor-khaghan-s10"
+      ],
+      "spoilerLevel": 3,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Son of Kay Kavus"
+        }
+      ]
+    },
+    {
+      "id": "character-afrasiab",
+      "type": "Character",
+      "kinds": [
+        "king"
+      ],
+      "label": "Afrasiab",
+      "summary": "The king of Turan, who hears of the defeat of Kamus and the Khaqan and gathers his priests and counsellors.",
+      "sourceIds": [
+        "src-ganjoor-khaghan-s13"
+      ],
+      "spoilerLevel": 4,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "King of Turan"
+        }
+      ]
+    },
+    {
+      "id": "character-kafur",
+      "type": "Character",
+      "kinds": [
+        "hero"
+      ],
+      "label": "Kafur",
+      "summary": "The lord of the fortress-city of Bidad, a man-eater, who fights Rostam and is killed.",
+      "sourceIds": [
+        "src-ganjoor-khaghan-s14"
+      ],
+      "spoilerLevel": 5,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Lord of Bidad"
+        }
+      ]
+    },
+    {
+      "id": "character-gostaham",
+      "type": "Character",
+      "kinds": [
+        "hero"
+      ],
+      "label": "Gostaham",
+      "summary": "Iranian champion, who sees the fight at Bidad going badly and sends Bizhan for Rostam.",
+      "sourceIds": [
+        "src-ganjoor-khaghan-s14"
+      ],
+      "spoilerLevel": 5,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Iranian champion"
+        }
+      ]
+    },
+    {
+      "id": "character-bizhan",
+      "type": "Character",
+      "kinds": [
+        "hero"
+      ],
+      "label": "Bizhan",
+      "summary": "Iranian champion, son of Giv, who rides to tell Rostam.",
+      "sourceIds": [
+        "src-ganjoor-khaghan-s14"
+      ],
+      "spoilerLevel": 5,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Iranian champion"
+        }
+      ]
+    },
+    {
+      "id": "character-puladvand",
+      "type": "Character",
+      "kinds": [
+        "demon"
+      ],
+      "label": "Puladvand",
+      "summary": "A demon-like champion called by Afrasiab, who lassoes Tus and Giv and is thrown by Rostam in wrestling.",
+      "sourceIds": [
+        "src-ganjoor-khaghan-s15"
+      ],
+      "spoilerLevel": 5,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Ally of Afrasiab"
+        }
+      ]
+    },
+    {
+      "id": "character-tus",
+      "type": "Character",
+      "kinds": [
+        "hero"
+      ],
+      "label": "Tus",
+      "summary": "Iranian commander, caught in Puladvand’s lasso.",
+      "sourceIds": [
+        "src-ganjoor-khaghan-s15"
+      ],
+      "spoilerLevel": 5,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Commander of Iran"
+        }
+      ]
+    },
+    {
+      "id": "character-giv",
+      "type": "Character",
+      "kinds": [
+        "hero"
+      ],
+      "label": "Giv",
+      "summary": "Iranian champion, caught in Puladvand’s lasso.",
+      "sourceIds": [
+        "src-ganjoor-khaghan-s15"
+      ],
+      "spoilerLevel": 5,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Iranian champion"
+        }
+      ]
+    },
+    {
+      "id": "place-shahd-river",
+      "type": "NarrativePlace",
+      "kinds": [
+        "river"
+      ],
+      "label": "The river Shahd",
+      "summary": "The river to which the bound Khaqan is driven on foot.",
+      "sourceIds": [
+        "src-ganjoor-khaghan-s10"
+      ],
+      "spoilerLevel": 3
+    },
+    {
+      "id": "place-sughd",
+      "type": "NarrativeRegion",
+      "kinds": [
+        "land"
+      ],
+      "label": "Sughd",
+      "summary": "Where Rostam stays two weeks after the victory.",
+      "sourceIds": [
+        "src-ganjoor-khaghan-s13"
+      ],
+      "spoilerLevel": 4
+    },
+    {
+      "id": "place-bidad",
+      "type": "NarrativePlace",
+      "kinds": [
+        "fortress",
+        "city"
+      ],
+      "label": "Bidad",
+      "summary": "A fortress-city of Turan ruled by Kafur.",
+      "sourceIds": [
+        "src-ganjoor-khaghan-s14"
+      ],
+      "spoilerLevel": 5
+    },
+    {
+      "id": "place-chin",
+      "type": "NarrativeRegion",
+      "kinds": [
+        "land",
+        "state"
+      ],
+      "label": "Chin and Machin",
+      "summary": "Where Afrasiab flees.",
+      "sourceIds": [
+        "src-ganjoor-khaghan-s16"
+      ],
+      "spoilerLevel": 6
+    },
+    {
+      "id": "place-zabulistan",
+      "type": "NarrativeRegion",
+      "kinds": [
+        "land"
+      ],
+      "label": "Zabulistan",
+      "summary": "Rostam’s land, to which he returns.",
+      "sourceIds": [
+        "src-ganjoor-khaghan-s17"
+      ],
+      "spoilerLevel": 6
+    }
+  ],
+  "relations": [
+    {
+      "id": "relation-01",
+      "from": "character-rostam",
+      "to": "character-changesh",
+      "type": "opponentOf",
+      "label": "Opponents",
+      "sourceIds": [
+        "src-ganjoor-khaghan-s02"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-khaqan-chin",
+        "eventIds": [
+          "event-02"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "symmetric"
+    },
+    {
+      "id": "relation-02",
+      "from": "character-rostam",
+      "to": "character-shangal",
+      "type": "opponentOf",
+      "label": "Opponents",
+      "sourceIds": [
+        "src-ganjoor-khaghan-s06"
+      ],
+      "spoilerLevel": 2,
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-khaqan-chin",
+        "eventIds": [
+          "event-06"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "symmetric"
+    },
+    {
+      "id": "relation-03",
+      "from": "character-rostam",
+      "to": "character-saveh",
+      "type": "opponentOf",
+      "label": "Opponents",
+      "sourceIds": [
+        "src-ganjoor-khaghan-s07"
+      ],
+      "spoilerLevel": 2,
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-khaqan-chin",
+        "eventIds": [
+          "event-07"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "symmetric"
+    },
+    {
+      "id": "relation-04",
+      "from": "character-rostam",
+      "to": "character-gahar-gahani",
+      "type": "opponentOf",
+      "label": "Opponents",
+      "sourceIds": [
+        "src-ganjoor-khaghan-s07"
+      ],
+      "spoilerLevel": 2,
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-khaqan-chin",
+        "eventIds": [
+          "event-07"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "symmetric"
+    },
+    {
+      "id": "relation-05",
+      "from": "character-rostam",
+      "to": "character-khaqan-of-chin",
+      "type": "opponentOf",
+      "label": "Opponents",
+      "sourceIds": [
+        "src-ganjoor-khaghan-s10"
+      ],
+      "spoilerLevel": 3,
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-khaqan-chin",
+        "eventIds": [
+          "event-09"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "symmetric"
+    },
+    {
+      "id": "relation-06",
+      "from": "character-rostam",
+      "to": "character-kafur",
+      "type": "opponentOf",
+      "label": "Opponents",
+      "sourceIds": [
+        "src-ganjoor-khaghan-s14"
+      ],
+      "spoilerLevel": 5,
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-khaqan-chin",
+        "eventIds": [
+          "event-12"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "symmetric"
+    },
+    {
+      "id": "relation-07",
+      "from": "character-rostam",
+      "to": "character-puladvand",
+      "type": "opponentOf",
+      "label": "Opponents",
+      "sourceIds": [
+        "src-ganjoor-khaghan-s15"
+      ],
+      "spoilerLevel": 5,
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-khaqan-chin",
+        "eventIds": [
+          "event-13"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "symmetric"
+    },
+    {
+      "id": "relation-08",
+      "from": "character-kafur",
+      "to": "place-bidad",
+      "type": "leaderOf",
+      "label": "Lord of",
+      "sourceIds": [
+        "src-ganjoor-khaghan-s14"
+      ],
+      "spoilerLevel": 5,
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-khaqan-chin",
+        "eventIds": [
+          "event-12"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "directed"
+    },
+    {
+      "id": "relation-09",
+      "from": "character-rostam",
+      "to": "character-rakhsh",
+      "type": "rides",
+      "label": "Rides",
+      "sourceIds": [
+        "src-ganjoor-khaghan-s02"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-khaqan-chin",
+        "eventIds": [
+          "event-02"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "directed"
+    }
+  ],
+  "events": [
+    {
+      "id": "event-01",
+      "label": "The Khaqan hears of Kamus",
+      "summary": "The Khaqan hears that Kamus was killed in the lasso; the army weeps, Human says his soul is weary of war, and Changesh offers to take revenge first on the rider with the lasso.",
+      "order": 1,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-khaghan-s01"
+      ],
+      "spoilerLevel": 0,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "entityAssociations": [
+        {
+          "entityId": "character-khaqan-of-chin",
+          "role": "grieving ruler",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-human",
+          "role": "weary champion",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-changesh",
+          "role": "volunteer",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-02",
+      "label": "The death of Changesh",
+      "summary": "Changesh shoots at Rostam, who covers himself with his shield; seeing his size, Changesh turns to flee, but Rostam seizes his horse’s tail, throws him down and cuts off his head.",
+      "order": 2,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-khaghan-s02"
+      ],
+      "spoilerLevel": 0,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "entityAssociations": [
+        {
+          "entityId": "character-changesh",
+          "role": "challenger killed",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-rostam",
+          "role": "slayer",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-rakhsh",
+          "role": "horse",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-03",
+      "label": "Human comes unnamed",
+      "summary": "Human comes to Rostam without his name and speaks of peace. Rostam answers that peace means giving up those who shed the blood of Siavash, Garsivaz first; Human brings word to Piran and the Khaqan that the rider is Rostam.",
+      "order": 3,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-khaghan-s03"
+      ],
+      "spoilerLevel": 1,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "entityAssociations": [
+        {
+          "entityId": "character-human",
+          "role": "envoy without a name",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-rostam",
+          "role": "who demands the guilty",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-04",
+      "label": "Piran before Rostam",
+      "summary": "Piran comes, names himself and greets Rostam; he says Siavash held him like a father, that he grieved at his death, and offers peace. Shangal boasts, and the armies form.",
+      "order": 4,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-khaghan-s04"
+      ],
+      "spoilerLevel": 1,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "entityAssociations": [
+        {
+          "entityId": "character-piran",
+          "role": "envoy of peace",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-rostam",
+          "role": "listener",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-shangal",
+          "role": "boaster",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-05",
+      "label": "Peace refused",
+      "summary": "Piran returns from the Turanian lords with war: so great an army has come from Chin, Saqlab and Khotan that they will not make peace. Rostam, angry at the deceit, tells the Iranians to fill their hearts with vengeance.",
+      "order": 5,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-khaghan-s05"
+      ],
+      "spoilerLevel": 2,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "entityAssociations": [
+        {
+          "entityId": "character-piran",
+          "role": "bearer of war",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-rostam",
+          "role": "angry champion",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-06",
+      "label": "Shangal flees",
+      "summary": "Shangal roars that he will fight. Rostam rides at him, tells him it is Zal who named him Rostam, and strikes him from his horse; Shangal escapes by his armour and says this is no man, and the army of Chin and Saqlab breaks.",
+      "order": 6,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-khaghan-s06"
+      ],
+      "spoilerLevel": 2,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "entityAssociations": [
+        {
+          "entityId": "character-shangal",
+          "role": "fleeing king",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-rostam",
+          "role": "champion",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-07",
+      "label": "Saveh and Gahar",
+      "summary": "Saveh, kinsman of Kamus, comes for revenge and is killed with one blow of Rostam’s mace; Gahar of Gahan with his black banner rides out, turns to flee, and Rostam’s spear brings him and his banner down.",
+      "order": 7,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-khaghan-s07",
+        "src-ganjoor-khaghan-s08"
+      ],
+      "spoilerLevel": 2,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "entityAssociations": [
+        {
+          "entityId": "character-saveh",
+          "role": "avenger killed",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-gahar-gahani",
+          "role": "champion killed",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-rostam",
+          "role": "slayer",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-08",
+      "label": "The Khaqan offers peace",
+      "summary": "From the back of his elephant the Khaqan sees the field like the Nile and sends to Rostam for peace. Rostam answers that he wants the elephants, the crown and the ivory throne, and that the Khaqan of Chin is no match for his lasso.",
+      "order": 8,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-khaghan-s09"
+      ],
+      "spoilerLevel": 3,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "entityAssociations": [
+        {
+          "entityId": "character-khaqan-of-chin",
+          "role": "ruler seeking peace",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-rostam",
+          "role": "champion who refuses",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-09",
+      "label": "The Khaqan bound",
+      "summary": "Rostam throws his lasso over the riders and reaches the white elephant; the noose falls on the Khaqan, who is pulled down, his arms bound, and driven on foot to the river Shahd. Piran flees, and the captives and spoils are given to Fariborz.",
+      "order": 9,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-khaghan-s10"
+      ],
+      "spoilerLevel": 3,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "entityAssociations": [
+        {
+          "entityId": "character-rostam",
+          "role": "captor",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-khaqan-of-chin",
+          "role": "captive",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-piran",
+          "role": "fugitive",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-fariborz",
+          "role": "keeper of the captives",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "place-shahd-river",
+          "role": "river",
+          "presence": "setting"
+        }
+      ]
+    },
+    {
+      "id": "event-10",
+      "label": "Letters of victory",
+      "summary": "Rostam writes to Kay Khosrow that he has taken every king from Kashmir to the river Shahd in his lasso, and Fariborz brings the captives and elephants. The king prays for Rostam, writes back his thanks, and sends Fariborz with robes and the order not to rest until Afrasiab is bound.",
+      "order": 10,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-khaghan-s11",
+        "src-ganjoor-khaghan-s12"
+      ],
+      "spoilerLevel": 4,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "entityAssociations": [
+        {
+          "entityId": "character-rostam",
+          "role": "writer of the letter",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-kay-khosrow",
+          "role": "king",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-fariborz",
+          "role": "messenger",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-11",
+      "label": "Afrasiab’s grief",
+      "summary": "Afrasiab hears of the defeat of Kamus and the Khaqan, his heart full of pain; he gathers his priests and counsellors. Rostam, in the king’s robes, marches to Sughd and stays two weeks.",
+      "order": 11,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-khaghan-s13"
+      ],
+      "spoilerLevel": 4,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "entityAssociations": [
+        {
+          "entityId": "character-afrasiab",
+          "role": "grieving king",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-rostam",
+          "role": "victor",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "place-sughd",
+          "role": "resting place",
+          "presence": "setting"
+        }
+      ]
+    },
+    {
+      "id": "event-12",
+      "label": "Kafur of Bidad",
+      "summary": "At the fortress-city of Bidad its lord Kafur fights the Iranians; Gostaham sees the battle going badly and sends Bizhan to Rostam. Rostam comes, holds up his shield against Kafur’s attack, kills him and opens the fortress; Afrasiab writes to Puladvand for help.",
+      "order": 12,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-khaghan-s14"
+      ],
+      "spoilerLevel": 5,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "entityAssociations": [
+        {
+          "entityId": "character-kafur",
+          "role": "lord killed",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-gostaham",
+          "role": "champion",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-bizhan",
+          "role": "messenger",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-rostam",
+          "role": "conqueror",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-afrasiab",
+          "role": "king who calls for help",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "place-bidad",
+          "role": "fortress taken",
+          "presence": "setting"
+        }
+      ]
+    },
+    {
+      "id": "event-13",
+      "label": "Puladvand",
+      "summary": "Puladvand lassoes Tus and Giv and cuts down the banner of Kaveh. Rostam goes against him; they agree to wrestle, and Rostam lifts him and throws him to the ground; the demon survives, flees to Afrasiab and leads his army away.",
+      "order": 13,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-khaghan-s15"
+      ],
+      "spoilerLevel": 5,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "entityAssociations": [
+        {
+          "entityId": "character-puladvand",
+          "role": "demon thrown",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-tus",
+          "role": "lassoed commander",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-giv",
+          "role": "lassoed champion",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-rostam",
+          "role": "wrestler",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-14",
+      "label": "Afrasiab flees to Chin",
+      "summary": "Afrasiab leaves his banner and goes to Chin and Machin; part of his army asks quarter and part flees, and no trace of him is found on mountain, sea or plain. Rostam speaks of the passing of the world.",
+      "order": 14,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-khaghan-s16"
+      ],
+      "spoilerLevel": 6,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "entityAssociations": [
+        {
+          "entityId": "character-afrasiab",
+          "role": "fleeing king",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-rostam",
+          "role": "victor",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "place-chin",
+          "role": "land of refuge",
+          "presence": "setting"
+        }
+      ]
+    },
+    {
+      "id": "event-15",
+      "label": "The return to Kay Khosrow",
+      "summary": "Kay Khosrow comes out with his elephants to meet Rostam; at the feast Rostam tells of Afrasiab and Puladvand, the wrestling and the lasso. The king gives gifts and goes some way with him, and Rostam goes home to Zabulistan.",
+      "order": 15,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-khaghan-s17"
+      ],
+      "spoilerLevel": 6,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "entityAssociations": [
+        {
+          "entityId": "character-kay-khosrow",
+          "role": "king who welcomes",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-rostam",
+          "role": "returning champion",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "place-zabulistan",
+          "role": "home",
+          "presence": "setting"
+        }
+      ]
+    }
+  ],
+  "media": [
+    {
+      "id": "media-met-452638",
+      "type": "image",
+      "label": "Rostam lassos the Khaqan of Chin from his white elephant",
+      "url": "https://images.metmuseum.org/CRDImages/is/original/DP108562.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/452638",
+      "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
+      "rights": {
+        "status": "verified_open_access_metadata",
+        "license": "CC0-1.0",
+        "statement": "The Met collection API marks the object Public Domain; the Met Open Access policy applies CC0 to eligible images and basic data. This does not license all prose on the website.",
+        "sourceUrl": "https://www.metmuseum.org/hubs/open-access",
+        "checkedAt": "2026-11-28"
+      },
+      "depictedEntityIds": [
+        "character-rostam",
+        "character-khaqan-of-chin"
+      ],
+      "depictedEventIds": [],
+      "depictedContext": {
+        "kind": "later_artwork_of_literary_narrative",
+        "worldId": "world-shahnameh",
+        "scope": "A later manuscript painting of a scene of this story, catalogued by the museum as “Rustam Lassos the Khaqan of Chin, Pulling him from his White Elephant”.",
+        "calendarDate": null
+      },
+      "creationDate": {
+        "label": "ca. 1330–40",
+        "year": 1305,
+        "calendar": null,
+        "precision": "year",
+        "approximate": true,
+        "refersTo": "artwork_creation",
+        "uncertaintyBounds": null,
+        "era": "CE",
+        "calendarStatus": "not_specified_in_catalogue_metadata"
+      },
+      "spoilerLevel": 6,
+      "status": "external_reference_metadata_verified",
+      "sourceIds": [
+        "src-met-452638",
+        "src-met-open-access"
+      ],
+      "catalogTitle": "\"Rustam Lassos the Khaqan of Chin, Pulling him from his White Elephant\", Folio from a Shahnama (Book of Kings)",
+      "accessionNumber": "1974.290.13",
+      "creditLine": "Bequest of Monroe C. Gutman, 1974",
+      "caption": "A manuscript painting of rostam lassos the Khaqan of Chin from his white elephant, ca. 1330–40.",
+      "altText": "Manuscript painting catalogued as \"Rustam Lassos the Khaqan of Chin, Pulling him from his White Elephant\"; detailed visual description pending image review.",
+      "altTextStatus": "draft_pending_visual_review",
+      "deliveryStatus": "external_reference_only_not_bundled",
+      "digitalCaptureDate": null,
+      "uploadDate": null,
+      "publicationDate": null,
+      "sharedAt": null,
+      "demoRenderEligibility": {
+        "allowed": false,
+        "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      }
+    },
+    {
+      "id": "media-met-452639",
+      "type": "image",
+      "label": "The combat of Rostam and Kafur",
+      "url": "https://images.metmuseum.org/CRDImages/is/original/DP108563.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/452639",
+      "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
+      "rights": {
+        "status": "verified_open_access_metadata",
+        "license": "CC0-1.0",
+        "statement": "The Met collection API marks the object Public Domain; the Met Open Access policy applies CC0 to eligible images and basic data. This does not license all prose on the website.",
+        "sourceUrl": "https://www.metmuseum.org/hubs/open-access",
+        "checkedAt": "2026-11-28"
+      },
+      "depictedEntityIds": [
+        "character-rostam",
+        "character-kafur"
+      ],
+      "depictedEventIds": [],
+      "depictedContext": {
+        "kind": "later_artwork_of_literary_narrative",
+        "worldId": "world-shahnameh",
+        "scope": "A later manuscript painting of a scene of this story, catalogued by the museum as “The Combat of Rustam and Kafur”.",
+        "calendarDate": null
+      },
+      "creationDate": {
+        "label": "ca. 1330–40",
+        "year": 1305,
+        "calendar": null,
+        "precision": "year",
+        "approximate": true,
+        "refersTo": "artwork_creation",
+        "uncertaintyBounds": null,
+        "era": "CE",
+        "calendarStatus": "not_specified_in_catalogue_metadata"
+      },
+      "spoilerLevel": 6,
+      "status": "external_reference_metadata_verified",
+      "sourceIds": [
+        "src-met-452639",
+        "src-met-open-access"
+      ],
+      "catalogTitle": "\"The Combat of Rustam and Kafur\", Folio from a Shahnama (Book of Kings)",
+      "accessionNumber": "1974.290.14",
+      "creditLine": "Bequest of Monroe C. Gutman, 1974",
+      "caption": "A manuscript painting of the combat of Rostam and Kafur, ca. 1330–40.",
+      "altText": "Manuscript painting catalogued as \"The Combat of Rustam and Kafur\"; detailed visual description pending image review.",
+      "altTextStatus": "draft_pending_visual_review",
+      "deliveryStatus": "external_reference_only_not_bundled",
+      "digitalCaptureDate": null,
+      "uploadDate": null,
+      "publicationDate": null,
+      "sharedAt": null,
+      "demoRenderEligibility": {
+        "allowed": false,
+        "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      }
+    }
+  ]
+}

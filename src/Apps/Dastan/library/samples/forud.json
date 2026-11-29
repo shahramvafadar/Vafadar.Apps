@@ -1178,7 +1178,12 @@
         "src-ganjoor-forood-index"
       ],
       "spoilerLevel": 0,
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
       "scope": {
         "kind": "work_structure",
         "storyId": "story-forud",
@@ -1199,7 +1204,12 @@
         "src-iranica-ferdowsi-i"
       ],
       "spoilerLevel": 0,
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
       "scope": {
         "kind": "outside_the_story",
         "eventIds": []
@@ -1216,7 +1226,12 @@
         "src-ganjoor-forood-s03"
       ],
       "spoilerLevel": 0,
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
       "scope": {
         "kind": "relationship_revealed_in_beat",
         "storyId": "story-forud",
@@ -1239,7 +1254,12 @@
         "src-ganjoor-forood-s02"
       ],
       "spoilerLevel": 0,
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
       "scope": {
         "kind": "relationship_revealed_in_beat",
         "storyId": "story-forud",
@@ -1261,7 +1281,12 @@
         "src-ganjoor-forood-s04"
       ],
       "spoilerLevel": 1,
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
       "scope": {
         "kind": "relationship_revealed_in_beat",
         "storyId": "story-forud",
@@ -1283,7 +1308,12 @@
         "src-ganjoor-forood-s04"
       ],
       "spoilerLevel": 1,
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
       "scope": {
         "kind": "relationship_revealed_in_beat",
         "storyId": "story-forud",
@@ -1305,7 +1335,12 @@
         "src-ganjoor-forood-s04"
       ],
       "spoilerLevel": 1,
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
       "scope": {
         "kind": "relationship_revealed_in_beat",
         "storyId": "story-forud",
@@ -1328,7 +1363,12 @@
         "src-ganjoor-forood-s05"
       ],
       "spoilerLevel": 1,
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
       "scope": {
         "kind": "relationship_revealed_in_beat",
         "storyId": "story-forud",
@@ -1351,7 +1391,12 @@
         "src-ganjoor-forood-s05"
       ],
       "spoilerLevel": 1,
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
       "scope": {
         "kind": "relationship_revealed_in_beat",
         "storyId": "story-forud",
@@ -1373,7 +1418,12 @@
         "src-ganjoor-forood-s08"
       ],
       "spoilerLevel": 2,
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
       "scope": {
         "kind": "relationship_revealed_in_beat",
         "storyId": "story-forud",
@@ -1395,7 +1445,12 @@
         "src-ganjoor-forood-s09"
       ],
       "spoilerLevel": 2,
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
       "scope": {
         "kind": "relationship_revealed_in_beat",
         "storyId": "story-forud",
@@ -1417,7 +1472,12 @@
         "src-ganjoor-forood-s09"
       ],
       "spoilerLevel": 2,
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
       "scope": {
         "kind": "relationship_revealed_in_beat",
         "storyId": "story-forud",
@@ -1440,7 +1500,12 @@
         "src-ganjoor-forood-s11"
       ],
       "spoilerLevel": 2,
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
       "scope": {
         "kind": "relationship_revealed_in_beat",
         "storyId": "story-forud",
@@ -1463,7 +1528,12 @@
         "src-web-sh2"
       ],
       "spoilerLevel": 2,
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
       "scope": {
         "kind": "relationship_revealed_in_beat",
         "storyId": "story-forud",
@@ -1485,7 +1555,12 @@
         "src-ganjoor-forood-s13"
       ],
       "spoilerLevel": 2,
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
       "scope": {
         "kind": "relationship_revealed_in_beat",
         "storyId": "story-forud",
@@ -1507,7 +1582,12 @@
         "src-ganjoor-forood-s15"
       ],
       "spoilerLevel": 3,
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
       "scope": {
         "kind": "relationship_revealed_in_beat",
         "storyId": "story-forud",
@@ -1529,7 +1609,12 @@
         "src-ganjoor-forood-s16"
       ],
       "spoilerLevel": 4,
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
       "scope": {
         "kind": "relationship_revealed_in_beat",
         "storyId": "story-forud",
@@ -1551,7 +1636,12 @@
         "src-ganjoor-forood-s18"
       ],
       "spoilerLevel": 4,
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
       "scope": {
         "kind": "relationship_revealed_in_beat",
         "storyId": "story-forud",
@@ -1573,7 +1663,12 @@
         "src-ganjoor-forood-s17"
       ],
       "spoilerLevel": 4,
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
       "scope": {
         "kind": "relationship_revealed_in_beat",
         "storyId": "story-forud",
@@ -1595,7 +1690,12 @@
         "src-ganjoor-forood-s18"
       ],
       "spoilerLevel": 4,
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
       "scope": {
         "kind": "relationship_revealed_in_beat",
         "storyId": "story-forud",
@@ -1617,7 +1717,12 @@
         "src-ganjoor-forood-s18"
       ],
       "spoilerLevel": 4,
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
       "scope": {
         "kind": "relationship_revealed_in_beat",
         "storyId": "story-forud",
@@ -1639,7 +1744,12 @@
         "src-ganjoor-forood-s22"
       ],
       "spoilerLevel": 5,
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
       "scope": {
         "kind": "relationship_revealed_in_beat",
         "storyId": "story-forud",
@@ -1661,7 +1771,12 @@
         "src-ganjoor-forood-s22"
       ],
       "spoilerLevel": 5,
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
       "scope": {
         "kind": "relationship_revealed_in_beat",
         "storyId": "story-forud",
@@ -1683,7 +1798,12 @@
         "src-ganjoor-forood-s23"
       ],
       "spoilerLevel": 5,
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
       "scope": {
         "kind": "relationship_revealed_in_beat",
         "storyId": "story-forud",
@@ -1705,7 +1825,12 @@
         "src-ganjoor-forood-s23"
       ],
       "spoilerLevel": 5,
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
       "scope": {
         "kind": "relationship_revealed_in_beat",
         "storyId": "story-forud",
@@ -1727,7 +1852,12 @@
         "src-ganjoor-forood-s24"
       ],
       "spoilerLevel": 5,
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
       "scope": {
         "kind": "relationship_revealed_in_beat",
         "storyId": "story-forud",
@@ -1749,7 +1879,12 @@
         "src-ganjoor-forood-s24"
       ],
       "spoilerLevel": 5,
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
       "scope": {
         "kind": "relationship_revealed_in_beat",
         "storyId": "story-forud",
@@ -1779,7 +1914,12 @@
         "calendarMapping": null,
         "duration": null
       },
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
       "entityAssociations": [
         {
           "entityId": "character-kay-khosrow",
@@ -1833,7 +1973,12 @@
         "calendarMapping": null,
         "duration": null
       },
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
       "entityAssociations": [
         {
           "entityId": "character-kay-khosrow",
@@ -1877,7 +2022,12 @@
         "calendarMapping": null,
         "duration": null
       },
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
       "entityAssociations": [
         {
           "entityId": "character-tus",
@@ -1921,7 +2071,12 @@
         "calendarMapping": null,
         "duration": null
       },
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
       "entityAssociations": [
         {
           "entityId": "character-forud",
@@ -1986,7 +2141,12 @@
         "calendarMapping": null,
         "duration": null
       },
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
       "entityAssociations": [
         {
           "entityId": "character-forud",
@@ -2065,7 +2225,12 @@
         "calendarMapping": null,
         "duration": null
       },
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
       "entityAssociations": [
         {
           "entityId": "character-tus",
@@ -2104,7 +2269,12 @@
         "calendarMapping": null,
         "duration": null
       },
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
       "entityAssociations": [
         {
           "entityId": "character-bahram-pahlavan",
@@ -2153,7 +2323,12 @@
         "calendarMapping": null,
         "duration": null
       },
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
       "entityAssociations": [
         {
           "entityId": "character-tus",
@@ -2192,7 +2367,12 @@
         "calendarMapping": null,
         "duration": null
       },
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
       "entityAssociations": [
         {
           "entityId": "character-rivniz",
@@ -2241,7 +2421,12 @@
         "calendarMapping": null,
         "duration": null
       },
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
       "entityAssociations": [
         {
           "entityId": "character-zarasp",
@@ -2291,7 +2476,12 @@
         "calendarMapping": null,
         "duration": null
       },
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
       "entityAssociations": [
         {
           "entityId": "character-tokhar",
@@ -2331,7 +2521,12 @@
         "calendarMapping": null,
         "duration": null
       },
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
       "entityAssociations": [
         {
           "entityId": "character-giv",
@@ -2375,7 +2570,12 @@
         "calendarMapping": null,
         "duration": null
       },
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
       "entityAssociations": [
         {
           "entityId": "character-bizhan",
@@ -2414,7 +2614,12 @@
         "calendarMapping": null,
         "duration": null
       },
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
       "entityAssociations": [
         {
           "entityId": "character-bizhan",
@@ -2458,7 +2663,12 @@
         "calendarMapping": null,
         "duration": null
       },
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
       "entityAssociations": [
         {
           "entityId": "character-jarira",
@@ -2502,7 +2712,12 @@
         "calendarMapping": null,
         "duration": null
       },
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
       "entityAssociations": [
         {
           "entityId": "character-forud",
@@ -2546,7 +2761,12 @@
         "calendarMapping": null,
         "duration": null
       },
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
       "entityAssociations": [
         {
           "entityId": "character-jarira",
@@ -2585,7 +2805,12 @@
         "calendarMapping": null,
         "duration": null
       },
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
       "entityAssociations": [
         {
           "entityId": "character-bahram-pahlavan",
@@ -2654,7 +2879,12 @@
         "calendarMapping": null,
         "duration": null
       },
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
       "entityAssociations": [
         {
           "entityId": "character-bizhan",
@@ -2703,7 +2933,12 @@
         "calendarMapping": null,
         "duration": null
       },
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
       "entityAssociations": [
         {
           "entityId": "character-afrasiab",
@@ -2752,7 +2987,12 @@
         "calendarMapping": null,
         "duration": null
       },
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
       "entityAssociations": [
         {
           "entityId": "character-giv",
@@ -2796,7 +3036,12 @@
         "calendarMapping": null,
         "duration": null
       },
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
       "entityAssociations": [
         {
           "entityId": "character-bahram-pahlavan",
@@ -2835,7 +3080,12 @@
         "calendarMapping": null,
         "duration": null
       },
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
       "entityAssociations": [
         {
           "entityId": "character-tazhav",
@@ -2884,7 +3134,12 @@
         "calendarMapping": null,
         "duration": null
       },
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
       "entityAssociations": [
         {
           "entityId": "character-tazhav",
@@ -2928,7 +3183,12 @@
         "calendarMapping": null,
         "duration": null
       },
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
       "entityAssociations": [
         {
           "entityId": "character-piran",
@@ -2987,7 +3247,12 @@
         "calendarMapping": null,
         "duration": null
       },
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
       "entityAssociations": [
         {
           "entityId": "character-kay-khosrow",
@@ -3041,7 +3306,12 @@
         "calendarMapping": null,
         "duration": null
       },
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
       "entityAssociations": [
         {
           "entityId": "character-fariborz",
@@ -3085,7 +3355,12 @@
         "calendarMapping": null,
         "duration": null
       },
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
       "entityAssociations": [
         {
           "entityId": "character-fariborz",
@@ -3144,7 +3419,12 @@
         "calendarMapping": null,
         "duration": null
       },
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
       "entityAssociations": [
         {
           "entityId": "character-bizhan",
@@ -3208,7 +3488,12 @@
         "calendarMapping": null,
         "duration": null
       },
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
       "entityAssociations": [
         {
           "entityId": "character-bahram-pahlavan",
@@ -3262,7 +3547,12 @@
         "calendarMapping": null,
         "duration": null
       },
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
       "entityAssociations": [
         {
           "entityId": "character-giv",
@@ -3306,7 +3596,12 @@
         "calendarMapping": null,
         "duration": null
       },
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
       "entityAssociations": [
         {
           "entityId": "character-piran",

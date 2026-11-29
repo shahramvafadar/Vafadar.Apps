@@ -372,7 +372,12 @@
         "src-ganjoor-parviz-s66"
       ],
       "spoilerLevel": 0,
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
       "scope": {
         "kind": "relationship_revealed_in_beat",
         "storyId": "story-khosrow-shirin",
@@ -394,7 +399,12 @@
         "src-ganjoor-parviz-s68"
       ],
       "spoilerLevel": 2,
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
       "scope": {
         "kind": "relationship_revealed_in_beat",
         "storyId": "story-khosrow-shirin",
@@ -416,7 +426,12 @@
         "src-ganjoor-parviz-s68"
       ],
       "spoilerLevel": 2,
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
       "scope": {
         "kind": "relationship_revealed_in_beat",
         "storyId": "story-khosrow-shirin",
@@ -438,7 +453,12 @@
         "src-ganjoor-parviz-s68"
       ],
       "spoilerLevel": 2,
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
       "scope": {
         "kind": "relationship_revealed_in_beat",
         "storyId": "story-khosrow-shirin",
@@ -467,7 +487,12 @@
         "calendarMapping": null,
         "duration": null
       },
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
       "entityAssociations": [
         {
           "entityId": "character-shirin",
@@ -496,7 +521,12 @@
         "calendarMapping": null,
         "duration": null
       },
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
       "entityAssociations": [
         {
           "entityId": "character-shirin",
@@ -530,7 +560,12 @@
         "calendarMapping": null,
         "duration": null
       },
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
       "entityAssociations": [
         {
           "entityId": "character-chief-priest-of-khosrow",
@@ -564,7 +599,12 @@
         "calendarMapping": null,
         "duration": null
       },
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
       "entityAssociations": [
         {
           "entityId": "character-khosrow-parviz",
@@ -593,7 +633,12 @@
         "calendarMapping": null,
         "duration": null
       },
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
       "entityAssociations": [
         {
           "entityId": "character-shirin",
@@ -627,7 +672,12 @@
         "calendarMapping": null,
         "duration": null
       },
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
       "entityAssociations": [
         {
           "entityId": "character-shiruy",

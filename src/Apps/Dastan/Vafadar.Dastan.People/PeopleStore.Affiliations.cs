@@ -215,6 +215,26 @@ public sealed partial class PeopleStore
         var asked = new AccountId(viewer);
         var open = stored.Where(candidate => names.ContainsKey(candidate.Account) && !apart.Contains(candidate.Account)).ToList();
 
+        // The circles all these affiliations are shown to, read at once (review F11): one question for every
+        // circle and its members, not two for each affiliation. A circle that is not its owner's shows to nobody.
+        var circles = open
+            .SelectMany(candidate => new[] { (candidate.Account, Kind: candidate.FindableScope, Circle: candidate.FindableCircle), (candidate.Account, Kind: candidate.DatesScope, Circle: candidate.DatesCircle) })
+            .Where(shown => shown.Kind == (int)ScopeKind.Circle && shown.Circle is not null)
+            .Select(shown => shown.Circle!.Value)
+            .Distinct()
+            .ToList();
+        var owners = _context.Circles.AsNoTracking().Where(circle => circles.Contains(circle.Number)).ToDictionary(circle => circle.Number, circle => circle.Owner);
+        var members = _context.CircleMembers.AsNoTracking().Where(member => circles.Contains(member.Circle)).AsEnumerable()
+            .GroupBy(member => member.Circle).ToDictionary(group => group.Key, group => group.Select(member => member.Member).ToList());
+        AccessScope ScopeOf(string owner, int kind, long? circle)
+        {
+            var account = new AccountId(owner);
+            return (ScopeKind)kind == ScopeKind.Public ? AccessScope.Everybody(account)
+                : (ScopeKind)kind == ScopeKind.Circle && circle is { } number && owners.TryGetValue(number, out var whose) && whose == owner
+                    ? AccessScope.Circle(account, [.. (members.TryGetValue(number, out var them) ? them : []).Select(member => new AccountId(member))])
+                    : AccessScope.OnlyMe(account);
+        }
+
         // One record of the rules for each affiliation, with its times as the rules can count them.
         Affiliation Rule(StoredAffiliation candidate, Func<TemporalExpression?, TemporalExpression?> counted) => new(
             new PersonId(candidate.Number.ToString(System.Globalization.CultureInfo.InvariantCulture)),
@@ -222,8 +242,8 @@ public sealed partial class PeopleStore
             place,
             Attended(counted(PersonTime.Read(candidate.Since)), counted(PersonTime.Read(candidate.Until))),
             counted(PersonTime.Read(candidate.Graduated)),
-            Scope(candidate.Account, (ScopeKind)candidate.FindableScope, candidate.FindableCircle),
-            Scope(candidate.Account, (ScopeKind)candidate.DatesScope, candidate.DatesCircle));
+            ScopeOf(candidate.Account, candidate.FindableScope, candidate.FindableCircle),
+            ScopeOf(candidate.Account, candidate.DatesScope, candidate.DatesCircle));
 
         Holding Answer(StoredAffiliation candidate)
         {
@@ -251,8 +271,13 @@ public sealed partial class PeopleStore
             .. open
                 .Select(candidate => (Holding: Answer(candidate), Stored: candidate))
                 .Where(person => person.Holding != Holding.No)
-                .Select(person => new FoundThrough(names[person.Stored.Account], person.Stored.Role, person.Holding, Shown(person.Stored, asked)))
-                .OrderBy(person => person.Person.Name, StringComparer.CurrentCultureIgnoreCase),
+                // One row for each affiliation: a person who was at the place twice is there twice, each time with
+                // its own dates. The order is the same every time – by name, then by who, then by the affiliation –
+                // so that the pages of the answer neither repeat nor leave out a row.
+                .OrderBy(person => names[person.Stored.Account].Name, StringComparer.CurrentCultureIgnoreCase)
+                .ThenBy(person => person.Stored.Account, StringComparer.Ordinal)
+                .ThenBy(person => person.Stored.Number)
+                .Select(person => new FoundThrough(names[person.Stored.Account], person.Stored.Role, person.Holding, Shown(person.Stored, ScopeOf(person.Stored.Account, person.Stored.DatesScope, person.Stored.DatesCircle).Allows(asked)))),
         ];
     }
 
@@ -266,9 +291,11 @@ public sealed partial class PeopleStore
     ];
 
     // An affiliation as a viewer may read it: without its dates where those are not for this viewer.
-    private ShownAffiliation Shown(StoredAffiliation stored, AccountId? viewer)
+    private ShownAffiliation Shown(StoredAffiliation stored, AccountId? viewer) =>
+        Shown(stored, Scope(stored.Account, (ScopeKind)stored.DatesScope, stored.DatesCircle).Allows(viewer));
+
+    private static ShownAffiliation Shown(StoredAffiliation stored, bool dates)
     {
-        var dates = Scope(stored.Account, (ScopeKind)stored.DatesScope, stored.DatesCircle).Allows(viewer);
         var terms = Terms(stored);
         return new(dates ? terms : terms with { Since = null, Until = null, Graduated = null }, dates);
     }

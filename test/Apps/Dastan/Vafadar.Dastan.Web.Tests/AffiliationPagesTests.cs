@@ -104,6 +104,31 @@ public sealed class AffiliationPagesTests : IDisposable
     }
 
     [Fact]
+    public async Task A_long_answer_is_read_a_page_at_a_time_in_the_same_order()
+    {
+        // Review F11: twenty-one terms at one place – each its own row – are two pages, counted after authorization.
+        var mina = await Signed("Mina");
+        var dara = await Signed("Dara");
+        for (var term = 0; term < 21; term++)
+        {
+            await At(mina, "School of Kabul", "public", "public", ("since", (1950 + (term * 2)).ToString(System.Globalization.CultureInfo.InvariantCulture)), ("role", $"term {term:D2}"));
+        }
+
+        var first = await dara.Get($"{Page}?place=School+of+Kabul");
+        Assert.Contains("Page 1 of 2", Found(first), StringComparison.Ordinal);
+        Assert.Equal(20, Regex.Matches(Found(first), "Mina – term").Count);
+        var next = Regex.Match(first.Html, "rel=\"next\" href=\"([^\"]+)\"").Groups[1].Value;
+        next = WebUtility.HtmlDecode(next);
+        Assert.StartsWith("account/affiliations?", next, StringComparison.Ordinal);
+        Assert.Contains("page=2", next, StringComparison.Ordinal);
+
+        var second = await dara.Get("/en/" + next[..next.IndexOf('#', StringComparison.Ordinal)]);
+        Assert.Contains("Page 2 of 2", Found(second), StringComparison.Ordinal);
+        Assert.Equal(["term 20"], Regex.Matches(Found(second), "term \\d\\d").Select(match => match.Value));
+        Assert.Contains("rel=\"prev\"", second.Html, StringComparison.Ordinal);
+    }
+
+    [Fact]
     public async Task A_search_finds_who_chose_to_be_found_and_says_the_same_about_nobody_and_about_somebody_hidden()
     {
         var mina = await Signed("Mina");

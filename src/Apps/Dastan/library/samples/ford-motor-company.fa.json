@@ -2,7 +2,7 @@
   "formatVersion": "dastan-translation-0.1",
   "datasetId": "ford-motor-company",
   "language": "fa",
-  "review": "draft",
+  "review": "reviewed",
   "readingStages": {
     "0": "همه"
   },
@@ -164,7 +164,7 @@
       "note": "رئیس از ۱۹۱۹ تا مرگش در ۱۹۴۳."
     },
     "relation-edsel-ford-successor-of-henry-ford": {
-      "label": "جانشینِ در ریاست"
+      "label": "جانشین در ریاستِ"
     },
     "relation-henry-ford-owner-of-ford": {
       "label": "مالک، نخست بخشی و سپس با خانواده‌اش همه",
@@ -263,7 +263,7 @@
       "note": "تولید در نوامبر ۱۹۲۷ آغاز شد و تا فوریهٔ ۱۹۳۲ ادامه یافت."
     },
     "relation-ford-acquired-lincoln": {
-      "label": "خریدار",
+      "label": "خریدارِ",
       "note": "به بهای ۸ میلیون دلار خریده شد."
     },
     "relation-edsel-ford-leader-of-lincoln": {

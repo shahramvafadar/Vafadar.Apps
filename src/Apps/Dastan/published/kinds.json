@@ -1,0 +1,1072 @@
+{
+  "formatVersion": "dastan-kinds-0.1",
+  "note": "The kinds of records under their types (ADR 0029, docs/plan-kinds.md). A kind that is no longer wanted is marked retired, never deleted. The first list of 2026-11-28, widened the same day while the whole library was classified.",
+  "kinds": [
+    {
+      "key": "war",
+      "label": "War",
+      "meaning": "An armed struggle between powers over a span of time, of history or of a story.",
+      "types": [
+        "event",
+        "period"
+      ],
+      "icon": "war"
+    },
+    {
+      "key": "battle",
+      "label": "Battle",
+      "meaning": "One fight of armies at one place, often part of a war.",
+      "types": [
+        "event"
+      ],
+      "icon": "war",
+      "parent": "war"
+    },
+    {
+      "key": "siege",
+      "label": "Siege",
+      "meaning": "The surrounding of a city or a stronghold to take it.",
+      "types": [
+        "event"
+      ],
+      "icon": "war",
+      "parent": "war"
+    },
+    {
+      "key": "revolt",
+      "label": "Revolt",
+      "meaning": "A rising against a ruler or a state.",
+      "types": [
+        "event",
+        "period"
+      ],
+      "icon": "flag"
+    },
+    {
+      "key": "conquest",
+      "label": "Conquest",
+      "meaning": "The taking of a land or a city by force.",
+      "types": [
+        "event"
+      ],
+      "icon": "flag"
+    },
+    {
+      "key": "treaty",
+      "label": "Treaty",
+      "meaning": "An agreement between powers: a peace, an alliance, a border.",
+      "types": [
+        "event"
+      ],
+      "icon": "scroll"
+    },
+    {
+      "key": "founding",
+      "label": "Founding",
+      "meaning": "The beginning of a city, a state, a dynasty or an institution.",
+      "types": [
+        "event"
+      ],
+      "icon": "building"
+    },
+    {
+      "key": "naturalEvent",
+      "label": "Natural event",
+      "meaning": "Something nature does that marks the time and the people: a drought, a flood, an earthquake.",
+      "types": [
+        "event",
+        "period"
+      ],
+      "icon": "nature"
+    },
+    {
+      "key": "drought",
+      "label": "Drought",
+      "meaning": "A long time without enough rain.",
+      "types": [
+        "event",
+        "period"
+      ],
+      "icon": "nature",
+      "parent": "naturalEvent"
+    },
+    {
+      "key": "flood",
+      "label": "Flood",
+      "meaning": "Water that rises over the land.",
+      "types": [
+        "event"
+      ],
+      "icon": "river",
+      "parent": "naturalEvent"
+    },
+    {
+      "key": "earthquake",
+      "label": "Earthquake",
+      "meaning": "A shaking of the earth.",
+      "types": [
+        "event"
+      ],
+      "icon": "nature",
+      "parent": "naturalEvent"
+    },
+    {
+      "key": "frost",
+      "label": "Frost",
+      "meaning": "A cold that kills crops or people: a hard winter, a late frost.",
+      "types": [
+        "event",
+        "period"
+      ],
+      "icon": "nature",
+      "parent": "naturalEvent"
+    },
+    {
+      "key": "famine",
+      "label": "Famine",
+      "meaning": "A time when there is not enough food.",
+      "types": [
+        "event",
+        "period"
+      ],
+      "icon": "nature",
+      "parent": "naturalEvent"
+    },
+    {
+      "key": "epidemic",
+      "label": "Epidemic",
+      "meaning": "A disease that spreads among many people.",
+      "types": [
+        "event",
+        "period"
+      ],
+      "icon": "nature",
+      "parent": "naturalEvent"
+    },
+    {
+      "key": "religiousEvent",
+      "label": "Religious event",
+      "meaning": "Something that happened in a faith: a council, a reform, a conversion.",
+      "types": [
+        "event",
+        "period"
+      ],
+      "icon": "faith"
+    },
+    {
+      "key": "construction",
+      "label": "Building",
+      "meaning": "The making of a building or a work of building: a palace, a wall, a canal.",
+      "types": [
+        "event",
+        "period"
+      ],
+      "icon": "building"
+    },
+    {
+      "key": "discovery",
+      "label": "Discovery",
+      "meaning": "A finding of knowledge or of a place.",
+      "types": [
+        "event"
+      ],
+      "icon": "learning"
+    },
+    {
+      "key": "birth",
+      "label": "A birth",
+      "meaning": "Someone is born – of history, or of a story, where the birth is placed and not dated.",
+      "types": [
+        "event"
+      ],
+      "icon": "family"
+    },
+    {
+      "key": "death",
+      "label": "Death",
+      "meaning": "The death of somebody, as an event of its own.",
+      "types": [
+        "event"
+      ],
+      "icon": "candle"
+    },
+    {
+      "key": "accession",
+      "label": "Accession",
+      "meaning": "The coming of a ruler to the throne.",
+      "types": [
+        "event"
+      ],
+      "icon": "crown"
+    },
+    {
+      "key": "political",
+      "label": "Political",
+      "meaning": "A person known for a part in power and the state.",
+      "types": [
+        "person"
+      ],
+      "icon": "crown"
+    },
+    {
+      "key": "ruler",
+      "label": "Ruler",
+      "meaning": "A person who ruled: a king, a queen, an emperor, a caliph.",
+      "types": [
+        "person"
+      ],
+      "icon": "crown",
+      "parent": "political"
+    },
+    {
+      "key": "statesman",
+      "label": "Statesman",
+      "meaning": "A person who served a state: a vizier, a minister, an envoy.",
+      "types": [
+        "person"
+      ],
+      "icon": "scroll",
+      "parent": "political"
+    },
+    {
+      "key": "general",
+      "label": "General",
+      "meaning": "A person who led armies.",
+      "types": [
+        "person"
+      ],
+      "icon": "war",
+      "parent": "political"
+    },
+    {
+      "key": "religious",
+      "label": "Religious",
+      "meaning": "A person known for a part in a faith: a prophet, a priest, a saint, a scholar of a faith.",
+      "types": [
+        "person"
+      ],
+      "icon": "faith"
+    },
+    {
+      "key": "literary",
+      "label": "Literary",
+      "meaning": "A person known for writing.",
+      "types": [
+        "person"
+      ],
+      "icon": "pen"
+    },
+    {
+      "key": "poet",
+      "label": "Poet",
+      "meaning": "A person who wrote poems.",
+      "types": [
+        "person"
+      ],
+      "icon": "pen",
+      "parent": "literary"
+    },
+    {
+      "key": "historian",
+      "label": "Historian",
+      "meaning": "A person who wrote history.",
+      "types": [
+        "person"
+      ],
+      "icon": "scroll",
+      "parent": "literary"
+    },
+    {
+      "key": "scientific",
+      "label": "Scientific",
+      "meaning": "A person known for knowledge of nature, numbers or medicine.",
+      "types": [
+        "person"
+      ],
+      "icon": "learning"
+    },
+    {
+      "key": "artistic",
+      "label": "Artistic",
+      "meaning": "A person known for making art: painting, music, building, calligraphy.",
+      "types": [
+        "person"
+      ],
+      "icon": "art"
+    },
+    {
+      "key": "philosopher",
+      "label": "Philosopher",
+      "meaning": "A person known for thought about being, knowing and living.",
+      "types": [
+        "person"
+      ],
+      "icon": "learning"
+    },
+    {
+      "key": "hero",
+      "label": "Hero",
+      "meaning": "A character of a story known for deeds of strength and courage.",
+      "types": [
+        "character"
+      ],
+      "icon": "hero"
+    },
+    {
+      "key": "king",
+      "label": "King",
+      "meaning": "A character of a story who rules.",
+      "types": [
+        "character"
+      ],
+      "icon": "crown"
+    },
+    {
+      "key": "demon",
+      "label": "Demon",
+      "meaning": "A being of a story of evil and harm: a div.",
+      "types": [
+        "character",
+        "animalCharacter"
+      ],
+      "icon": "demon"
+    },
+    {
+      "key": "divineBeing",
+      "label": "Divine being",
+      "meaning": "A being of a story of the other world: a god, an angel, a yazata.",
+      "types": [
+        "character"
+      ],
+      "icon": "divine"
+    },
+    {
+      "key": "creature",
+      "label": "Creature",
+      "meaning": "A creature of a story that is not of this world: a Simorgh, a dragon.",
+      "types": [
+        "character",
+        "animalCharacter"
+      ],
+      "icon": "creature"
+    },
+    {
+      "key": "city",
+      "label": "City",
+      "meaning": "A town or a city.",
+      "types": [
+        "place",
+        "narrativePlace"
+      ],
+      "icon": "city"
+    },
+    {
+      "key": "capital",
+      "label": "Capital",
+      "meaning": "A city from which a land was ruled.",
+      "types": [
+        "place",
+        "narrativePlace"
+      ],
+      "icon": "crown",
+      "parent": "city"
+    },
+    {
+      "key": "battlefield",
+      "label": "Battlefield",
+      "meaning": "A place where battles were fought.",
+      "types": [
+        "place",
+        "narrativePlace",
+        "region",
+        "narrativeRegion"
+      ],
+      "icon": "war"
+    },
+    {
+      "key": "sanctuary",
+      "label": "Sanctuary",
+      "meaning": "A holy place: a temple, a fire temple, a shrine.",
+      "types": [
+        "place",
+        "narrativePlace"
+      ],
+      "icon": "faith"
+    },
+    {
+      "key": "river",
+      "label": "River",
+      "meaning": "A river or its valley.",
+      "types": [
+        "place",
+        "narrativePlace",
+        "region",
+        "narrativeRegion"
+      ],
+      "icon": "river"
+    },
+    {
+      "key": "mountain",
+      "label": "Mountain",
+      "meaning": "A mountain or a range of mountains.",
+      "types": [
+        "place",
+        "narrativePlace",
+        "region",
+        "narrativeRegion"
+      ],
+      "icon": "mountain"
+    },
+    {
+      "key": "poem",
+      "label": "Poem",
+      "meaning": "A work of poetry.",
+      "types": [
+        "work"
+      ],
+      "icon": "pen"
+    },
+    {
+      "key": "history",
+      "label": "Work of history",
+      "meaning": "A work that tells history: a chronicle, a history.",
+      "types": [
+        "work"
+      ],
+      "icon": "scroll"
+    },
+    {
+      "key": "inscription",
+      "label": "Inscription",
+      "meaning": "Words cut or pressed into stone, clay or metal.",
+      "types": [
+        "work",
+        "object"
+      ],
+      "icon": "scroll"
+    },
+    {
+      "key": "monument",
+      "label": "Monument",
+      "meaning": "A building or a work that was made to be remembered.",
+      "types": [
+        "object",
+        "place",
+        "narrativePlace",
+        "work"
+      ],
+      "icon": "monument"
+    },
+    {
+      "key": "lawReform",
+      "label": "Law and reform",
+      "meaning": "A law, an edict, a code or a reform of the state.",
+      "types": [
+        "event",
+        "period"
+      ],
+      "icon": "scroll"
+    },
+    {
+      "key": "journey",
+      "label": "Journey and embassy",
+      "meaning": "A journey to far lands, a pilgrimage or an embassy.",
+      "types": [
+        "event"
+      ],
+      "icon": "globe"
+    },
+    {
+      "key": "fall",
+      "label": "Fall of a state",
+      "meaning": "The end of a state, an empire or a ruling house.",
+      "types": [
+        "event"
+      ],
+      "icon": "flag"
+    },
+    {
+      "key": "writing",
+      "label": "Writing of a work",
+      "meaning": "The writing, the completion or a gathering for the making of a work.",
+      "types": [
+        "event"
+      ],
+      "icon": "pen"
+    },
+    {
+      "key": "ceremony",
+      "label": "Ceremony",
+      "meaning": "A wedding, a coronation or another ceremony.",
+      "types": [
+        "event"
+      ],
+      "icon": "candle"
+    },
+    {
+      "key": "disaster",
+      "label": "Disaster",
+      "meaning": "A great fire or another catastrophe that nature did not bring.",
+      "types": [
+        "event"
+      ],
+      "icon": "nature"
+    },
+    {
+      "key": "reign",
+      "label": "Rule of a house",
+      "meaning": "A period named after the house or the state that ruled.",
+      "types": [
+        "period"
+      ],
+      "icon": "crown"
+    },
+    {
+      "key": "era",
+      "label": "Age of history",
+      "meaning": "A period historians name for a land: a kingdom, an intermediate period, a republic.",
+      "types": [
+        "period"
+      ],
+      "icon": "timeline"
+    },
+    {
+      "key": "culture",
+      "label": "Ancient culture",
+      "meaning": "A culture known from what archaeologists dig up, before or beside written history.",
+      "types": [
+        "period"
+      ],
+      "icon": "building"
+    },
+    {
+      "key": "lifetime",
+      "label": "A life",
+      "meaning": "The span of one life, from birth to death, set beside others in a comparison.",
+      "types": [
+        "period"
+      ],
+      "icon": "learning"
+    },
+    {
+      "key": "royal",
+      "label": "Of the royal house",
+      "meaning": "A member of a ruling house who did not rule: a queen, a consort, a prince, a princess.",
+      "types": [
+        "person",
+        "character"
+      ],
+      "icon": "crown"
+    },
+    {
+      "key": "rebel",
+      "label": "Rebel",
+      "meaning": "A person who led a revolt against a ruler or a state.",
+      "types": [
+        "person",
+        "character"
+      ],
+      "icon": "flag"
+    },
+    {
+      "key": "sage",
+      "label": "Sage",
+      "meaning": "A character of a story known for wisdom, faith or foresight: a mobad, a hermit, a reader of the stars.",
+      "types": [
+        "character"
+      ],
+      "icon": "candle"
+    },
+    {
+      "key": "sorcerer",
+      "label": "Sorcerer",
+      "meaning": "A character of a story who works magic: a sorcerer, a witch.",
+      "types": [
+        "character"
+      ],
+      "icon": "demon"
+    },
+    {
+      "key": "noble",
+      "label": "Noble",
+      "meaning": "A lord, a counsellor or an envoy of a court in a story.",
+      "types": [
+        "character"
+      ],
+      "icon": "flag"
+    },
+    {
+      "key": "commoner",
+      "label": "Of the people",
+      "meaning": "A character who is neither a ruler nor a champion: a servant, a keeper, a craftsman, a messenger.",
+      "types": [
+        "character"
+      ],
+      "icon": "family"
+    },
+    {
+      "key": "steed",
+      "label": "Steed",
+      "meaning": "A horse of a story with a name and a part of its own.",
+      "types": [
+        "animalCharacter",
+        "character"
+      ],
+      "icon": "creature"
+    },
+    {
+      "key": "reignStory",
+      "label": "Story of a reign",
+      "meaning": "A section of a work on the reign of one king.",
+      "types": [
+        "storyArc"
+      ],
+      "icon": "crown"
+    },
+    {
+      "key": "warStory",
+      "label": "War story",
+      "meaning": "A story told mostly through war and battle.",
+      "types": [
+        "storyArc"
+      ],
+      "icon": "war"
+    },
+    {
+      "key": "heroicTale",
+      "label": "Tale of a hero",
+      "meaning": "A story of a hero's trials, labours and growing up.",
+      "types": [
+        "storyArc"
+      ],
+      "icon": "hero"
+    },
+    {
+      "key": "loveStory",
+      "label": "Love story",
+      "meaning": "A story of love and of what lovers go through.",
+      "types": [
+        "storyArc"
+      ],
+      "icon": "family"
+    },
+    {
+      "key": "tragedy",
+      "label": "Tragedy",
+      "meaning": "A story that ends in the death or the ruin of its heroes.",
+      "types": [
+        "storyArc"
+      ],
+      "icon": "candle"
+    },
+    {
+      "key": "courtTale",
+      "label": "Tale of the court",
+      "meaning": "A story of wisdom, counsel and games at a king's court.",
+      "types": [
+        "storyArc"
+      ],
+      "icon": "learning"
+    },
+    {
+      "key": "fable",
+      "label": "A fable",
+      "meaning": "A story told through animals to teach how to live and how to rule.",
+      "types": [
+        "storyArc"
+      ],
+      "icon": "scroll"
+    },
+    {
+      "key": "allegory",
+      "label": "An allegory",
+      "meaning": "A story whose people and journey stand for something else – the way of the soul, a teaching.",
+      "types": [
+        "storyArc"
+      ],
+      "icon": "faith"
+    },
+    {
+      "key": "philosophy",
+      "label": "Teaching",
+      "meaning": "A work of thought or of a faith: sayings, a scripture, a book on how to live.",
+      "types": [
+        "work"
+      ],
+      "icon": "learning"
+    },
+    {
+      "key": "treatise",
+      "label": "Treatise",
+      "meaning": "A work of knowledge: medicine, the stars, the art of war, lands and peoples.",
+      "types": [
+        "work"
+      ],
+      "icon": "learning"
+    },
+    {
+      "key": "edition",
+      "label": "Edition",
+      "meaning": "A printed edition of a work, prepared by scholars.",
+      "types": [
+        "work"
+      ],
+      "icon": "scroll"
+    },
+    {
+      "key": "manuscript",
+      "label": "Manuscript",
+      "meaning": "A handwritten copy of a work.",
+      "types": [
+        "object"
+      ],
+      "icon": "scroll"
+    },
+    {
+      "key": "document",
+      "label": "Document",
+      "meaning": "A written decree, a record, a letter or a testimony.",
+      "types": [
+        "work",
+        "object",
+        "narrativeObject"
+      ],
+      "icon": "scroll"
+    },
+    {
+      "key": "weapon",
+      "label": "Weapon",
+      "meaning": "A weapon: a mace, a sword, an arrow.",
+      "types": [
+        "object",
+        "narrativeObject"
+      ],
+      "icon": "war"
+    },
+    {
+      "key": "keepsake",
+      "label": "Keepsake",
+      "meaning": "A ring, a token or a gift kept as a sign.",
+      "types": [
+        "object",
+        "narrativeObject"
+      ],
+      "icon": "saved"
+    },
+    {
+      "key": "wonder",
+      "label": "Wondrous thing",
+      "meaning": "A thing of a story with a power not of this world.",
+      "types": [
+        "narrativeObject"
+      ],
+      "icon": "divine"
+    },
+    {
+      "key": "emblem",
+      "label": "Banner",
+      "meaning": "A banner or another sign of a people or a cause.",
+      "types": [
+        "object",
+        "narrativeObject"
+      ],
+      "icon": "flag"
+    },
+    {
+      "key": "prison",
+      "label": "Prison",
+      "meaning": "A pit, a cell or another place where someone is held captive.",
+      "types": [
+        "place",
+        "narrativePlace",
+        "narrativeObject"
+      ],
+      "icon": "building"
+    },
+    {
+      "key": "fortress",
+      "label": "Fortress",
+      "meaning": "A castle or a stronghold.",
+      "types": [
+        "place",
+        "narrativePlace"
+      ],
+      "icon": "building"
+    },
+    {
+      "key": "camp",
+      "label": "Camp",
+      "meaning": "The encampment of an army.",
+      "types": [
+        "place",
+        "narrativePlace"
+      ],
+      "icon": "war"
+    },
+    {
+      "key": "sea",
+      "label": "Sea or lake",
+      "meaning": "A sea, a lake or another great water.",
+      "types": [
+        "place",
+        "narrativePlace",
+        "region",
+        "narrativeRegion"
+      ],
+      "icon": "river"
+    },
+    {
+      "key": "landscape",
+      "label": "Open land",
+      "meaning": "A plain, a meadow, a forest or a pass.",
+      "types": [
+        "place",
+        "narrativePlace",
+        "region",
+        "narrativeRegion"
+      ],
+      "icon": "nature"
+    },
+    {
+      "key": "geologicPeriod",
+      "label": "Geological period",
+      "meaning": "A span of the history of the earth that geologists name and date by its rocks: the Cretaceous, the Paleogene.",
+      "types": [
+        "period"
+      ],
+      "icon": "timeline"
+    },
+    {
+      "key": "geologicFeature",
+      "label": "Geological feature",
+      "meaning": "A shape of the earth made by its forces or by an impact: a crater, a stack of lava flows, a fault.",
+      "types": [
+        "place",
+        "region"
+      ],
+      "icon": "mountain"
+    },
+    {
+      "key": "land",
+      "label": "Land",
+      "meaning": "A land or a country as a stretch of the earth.",
+      "types": [
+        "region",
+        "narrativeRegion"
+      ],
+      "icon": "globe"
+    },
+    {
+      "key": "state",
+      "label": "State",
+      "meaning": "A kingdom, a republic or an empire as a power.",
+      "types": [
+        "region",
+        "narrativeRegion",
+        "government"
+      ],
+      "icon": "flag"
+    },
+    {
+      "key": "kingship",
+      "label": "Throne",
+      "meaning": "The office of a ruler: a kingship, an imperial throne, a caliphate, an emirate.",
+      "types": [
+        "office"
+      ],
+      "icon": "crown"
+    },
+    {
+      "key": "magistracy",
+      "label": "Office of state",
+      "meaning": "An office of government under the ruler or of a republic: a consul, a governor.",
+      "types": [
+        "office"
+      ],
+      "icon": "flag"
+    },
+    {
+      "key": "religiousOffice",
+      "label": "Office of a faith",
+      "meaning": "An office held in a faith: the leadership of believers, a priesthood.",
+      "types": [
+        "office"
+      ],
+      "icon": "faith"
+    },
+    {
+      "key": "rulingHouse",
+      "label": "Ruling house",
+      "meaning": "A house of kings, emperors or governors.",
+      "types": [
+        "dynasty",
+        "family"
+      ],
+      "icon": "crown"
+    },
+    {
+      "key": "legendaryHouse",
+      "label": "House of legend",
+      "meaning": "A house of the epic or of tradition, not of recorded history.",
+      "types": [
+        "dynasty",
+        "family"
+      ],
+      "icon": "scroll"
+    },
+    {
+      "key": "heroicHouse",
+      "label": "House of heroes",
+      "meaning": "A house of champions of a story.",
+      "types": [
+        "family"
+      ],
+      "icon": "hero"
+    },
+    {
+      "key": "council",
+      "label": "Council",
+      "meaning": "A body of people who deliberate and decide: a senate.",
+      "types": [
+        "organisation"
+      ],
+      "icon": "flag"
+    },
+    {
+      "key": "research",
+      "label": "Research",
+      "meaning": "A body that studies and discovers: an institute, a research society.",
+      "types": [
+        "organisation",
+        "university"
+      ],
+      "icon": "learning"
+    },
+    {
+      "key": "university",
+      "label": "University",
+      "meaning": "A university or a school of higher learning.",
+      "types": [
+        "university"
+      ],
+      "icon": "learning"
+    },
+    {
+      "key": "library",
+      "label": "Library",
+      "meaning": "A library that keeps books and manuscripts.",
+      "types": [
+        "organisation"
+      ],
+      "icon": "scroll"
+    },
+    {
+      "key": "museum",
+      "label": "Museum",
+      "meaning": "A museum that keeps and shows works of the past.",
+      "types": [
+        "organisation"
+      ],
+      "icon": "art"
+    },
+    {
+      "key": "idea",
+      "label": "Idea",
+      "meaning": "An idea of the state, of a faith or of thought.",
+      "types": [
+        "concept"
+      ],
+      "icon": "learning"
+    },
+    {
+      "key": "topic",
+      "label": "Topic",
+      "meaning": "A subject that brings the records of a collection together.",
+      "types": [
+        "concept"
+      ],
+      "icon": "overview"
+    },
+    {
+      "key": "manufacturer",
+      "label": "Manufacturer",
+      "meaning": "A company that makes goods in factories: cars, machines, tools.",
+      "types": [
+        "company"
+      ],
+      "icon": "building"
+    },
+    {
+      "key": "vehicle",
+      "label": "Vehicle",
+      "meaning": "A car, a truck, a tractor or another machine for travel or carriage, as a product.",
+      "types": [
+        "product"
+      ],
+      "icon": "globe"
+    },
+    {
+      "key": "businessPerson",
+      "label": "Businessperson",
+      "meaning": "A person known for founding, owning or running a business.",
+      "types": [
+        "person"
+      ],
+      "icon": "building"
+    },
+    {
+      "key": "engineer",
+      "label": "Engineer",
+      "meaning": "A person known for designing machines or the methods of making things.",
+      "types": [
+        "person"
+      ],
+      "icon": "learning"
+    },
+    {
+      "key": "factory",
+      "label": "Factory",
+      "meaning": "A plant or an industrial complex where goods are made.",
+      "types": [
+        "place"
+      ],
+      "icon": "building"
+    },
+    {
+      "key": "executiveOffice",
+      "label": "Executive office",
+      "meaning": "An office at the head of a company or another organisation: a president, a chair, a director.",
+      "types": [
+        "office"
+      ],
+      "icon": "flag"
+    },
+    {
+      "key": "innovation",
+      "label": "Innovation",
+      "meaning": "The introduction of a new technique, method or machine.",
+      "types": [
+        "event"
+      ],
+      "icon": "learning"
+    },
+    {
+      "key": "labourPolicy",
+      "label": "Labour policy",
+      "meaning": "A rule of an employer or a state about work: wages, hours, conditions.",
+      "types": [
+        "event"
+      ],
+      "icon": "scroll"
+    },
+    {
+      "key": "lawsuit",
+      "label": "Lawsuit",
+      "meaning": "A case brought before a court, with its ruling and appeals.",
+      "types": [
+        "event"
+      ],
+      "icon": "scroll"
+    }
+  ]
+}

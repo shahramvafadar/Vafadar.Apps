@@ -1937,7 +1937,12 @@
         "src-ganjoor-attar-mt-s29"
       ],
       "spoilerLevel": 2,
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
       "scope": {
         "kind": "relationship_revealed_in_beat",
         "storyId": "story-conference-of-the-birds",
@@ -1966,7 +1971,12 @@
         "calendarMapping": null,
         "duration": null
       },
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
       "entityAssociations": [
         {
           "entityId": "character-hoopoe",
@@ -1990,7 +2000,12 @@
         "calendarMapping": null,
         "duration": null
       },
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
       "entityAssociations": [
         {
           "entityId": "character-hoopoe",
@@ -2019,7 +2034,12 @@
         "calendarMapping": null,
         "duration": null
       },
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
       "entityAssociations": [
         {
           "entityId": "character-simorgh-of-attar",
@@ -2043,7 +2063,12 @@
         "calendarMapping": null,
         "duration": null
       },
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
       "entityAssociations": [
         {
           "entityId": "character-nightingale-of-attar",
@@ -2072,7 +2097,12 @@
         "calendarMapping": null,
         "duration": null
       },
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
       "entityAssociations": [
         {
           "entityId": "character-parrot-of-attar",
@@ -2101,7 +2131,12 @@
         "calendarMapping": null,
         "duration": null
       },
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
       "entityAssociations": [
         {
           "entityId": "character-peacock-of-attar",
@@ -2131,7 +2166,12 @@
         "calendarMapping": null,
         "duration": null
       },
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
       "entityAssociations": [
         {
           "entityId": "character-hoopoe",
@@ -2155,7 +2195,12 @@
         "calendarMapping": null,
         "duration": null
       },
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
       "entityAssociations": [
         {
           "entityId": "character-hoopoe",
@@ -2179,7 +2224,12 @@
         "calendarMapping": null,
         "duration": null
       },
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
       "entityAssociations": [
         {
           "entityId": "character-hoopoe",
@@ -2203,7 +2253,12 @@
         "calendarMapping": null,
         "duration": null
       },
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
       "entityAssociations": [
         {
           "entityId": "character-hoopoe",
@@ -2227,7 +2282,12 @@
         "calendarMapping": null,
         "duration": null
       },
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
       "entityAssociations": [
         {
           "entityId": "character-hoopoe",
@@ -2251,7 +2311,12 @@
         "calendarMapping": null,
         "duration": null
       },
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
       "entityAssociations": [
         {
           "entityId": "character-hoopoe",
@@ -2275,7 +2340,12 @@
         "calendarMapping": null,
         "duration": null
       },
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
       "entityAssociations": [
         {
           "entityId": "character-hoopoe",
@@ -2299,7 +2369,12 @@
         "calendarMapping": null,
         "duration": null
       },
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
       "entityAssociations": [
         {
           "entityId": "character-hoopoe",
@@ -2323,7 +2398,12 @@
         "calendarMapping": null,
         "duration": null
       },
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
       "entityAssociations": [
         {
           "entityId": "character-hoopoe",
@@ -2347,7 +2427,12 @@
         "calendarMapping": null,
         "duration": null
       },
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
       "entityAssociations": [
         {
           "entityId": "character-thirty-birds",
@@ -2376,7 +2461,12 @@
         "calendarMapping": null,
         "duration": null
       },
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
       "entityAssociations": [
         {
           "entityId": "character-thirty-birds",

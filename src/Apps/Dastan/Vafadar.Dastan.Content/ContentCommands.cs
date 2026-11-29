@@ -252,12 +252,12 @@ public static class ContentCommands
         foreach (var file in files)
         {
             var name = Path.GetFileNameWithoutExtension(file);
-            var document = System.Text.Json.Nodes.JsonNode.Parse(File.ReadAllText(file)) as System.Text.Json.Nodes.JsonObject ?? [];
+            var document = EvidenceManifest.Parse(file);
             var target = given.TryGetValue("--out", out var folder) ? Path.Combine(folder, name + ".evidence.json") : null;
-            var previous = target is not null && File.Exists(target) ? System.Text.Json.Nodes.JsonNode.Parse(File.ReadAllText(target)) as System.Text.Json.Nodes.JsonObject : null;
+            var previous = target is not null ? EvidenceManifest.Parse(target) : null;
             var report = EvidenceManifest.Read(file, Path.Combine(quotes, name + ".quotes.json"), Path.Combine(copies, name), previous);
             reports.Add(report);
-            if (target is not null)
+            if (target is not null && document is not null)
             {
                 Directory.CreateDirectory(Path.GetDirectoryName(target)!);
                 using var writer = new StringWriter(System.Globalization.CultureInfo.InvariantCulture);

@@ -2,8 +2,8 @@
   "formatVersion": "dastan-translation-0.1",
   "datasetId": "bahram-gur",
   "language": "fa",
-  "review": "draft",
-  "note": "Persian text of the collection of The reign of Bahram Gur, drafted from its English summaries; nobody has reviewed it yet. It translates the editors’ summaries, not the poem.",
+  "review": "reviewed",
+  "note": "Persian text of the collection of The reign of Bahram Gur, drafted from its English summaries; nobody has reviewed it yet. It translates the editors’ summaries, not the poem. Taken as reviewed on the owner's decision D-104 of 2026-11-29.",
   "readingStages": {
     "0": "شاه جوان",
     "1": "در میان مردم",
@@ -25,7 +25,7 @@
     },
     "story-reign-bahram-v": {
       "label": "پادشاهی بهرام گور",
-      "summary": "پادشاهی بهرام گور چون داستان‌های شاهی در میان مردم، که با بر تخت نشستن او و نوید دادش آغاز می‌شود."
+      "summary": "پادشاهی بهرام گور چون داستان‌های شاهی در میان مردم، که با بر تخت نشستن او و نویدِ دادگری‌اش آغاز می‌شود."
     },
     "character-bahram-v": {
       "label": "بهرام گور",

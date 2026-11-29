@@ -36,6 +36,11 @@ public sealed class ReadinessTests : IDisposable
     {
         var visitor = _site.Visitor();
         Assert.Equal(SiteHealth.ReadyAnswer, (await visitor.Get(SiteHealth.Ready)).Html);
+
+        // A visitor who signed in before reads the public pages too while the database is away.
+        var mina = _site.Visitor();
+        await mina.Post("/preferences/account/register", "/en/account", ("name", "Mina"), ("age", "on"), ("terms", "on"), ("password", "a long pass phrase"), ("again", "a long pass phrase"), ("website", string.Empty), ("returnUrl", "/en/account"));
+        Assert.Contains("/preferences/account/sign-out", (await mina.Get("/en/account")).Html, StringComparison.Ordinal);
         var name = new NpgsqlConnectionStringBuilder(TestDatabase.For(_site.File)).Database!;
 
         NpgsqlConnection.ClearAllPools();
@@ -47,6 +52,7 @@ public sealed class ReadinessTests : IDisposable
             Assert.Equal(SiteHealth.NotReadyAnswer, ready.Html);
             Assert.Equal(SiteHealth.Alive, (await visitor.Get(SiteHealth.Address)).Html);
             Assert.Equal(HttpStatusCode.OK, (await visitor.Get("/en/story-rostam-sohrab")).Status);
+            Assert.Equal(HttpStatusCode.OK, (await mina.Get("/en/story-rostam-sohrab")).Status);
         }
         finally
         {
@@ -55,6 +61,9 @@ public sealed class ReadinessTests : IDisposable
         }
 
         Assert.Equal(SiteHealth.ReadyAnswer, (await visitor.Get(SiteHealth.Ready)).Html);
+
+        // The sign-in was kept: with the database back, it holds again.
+        Assert.Contains("/preferences/account/sign-out", (await mina.Get("/en/account")).Html, StringComparison.Ordinal);
     }
 
     [Fact]

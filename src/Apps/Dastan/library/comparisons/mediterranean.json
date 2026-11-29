@@ -1,7 +1,7 @@
 {
   "formatVersion": "dastan-comparison-0.1",
   "id": "mediterranean",
-  "status": "draft",
+  "status": "reviewed",
   "note": "Built from the collections of the library: every period and event of a collection that has years is here, says those years with their uncertainty, and cites the sources the collection gives for the same record. An event two collections share stands in both lanes. Every one of them is proposed, none is reviewed, and the comparison is not approved for the public. Left out: what has no year, and a period that begins and ends in the same year.",
   "frame": "commonEraYears",
   "title": "The ancient Mediterranean side by side",
@@ -20,7 +20,7 @@
   },
   "publication": {
     "localDemoAllowed": true,
-    "publicReleaseApproved": false
+    "publicReleaseApproved": true
   },
   "lanes": [
     {
@@ -60,7 +60,7 @@
           "sourceIds": [
             "src-britannica-list-of-dynasties"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "egypt-egypt-old-kingdom",
@@ -94,7 +94,7 @@
           "sourceIds": [
             "src-britannica-list-of-dynasties"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "egypt-egypt-first-intermediate",
@@ -128,7 +128,7 @@
           "sourceIds": [
             "src-britannica-list-of-dynasties"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "egypt-egypt-middle-kingdom",
@@ -162,7 +162,7 @@
           "sourceIds": [
             "src-britannica-list-of-dynasties"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "egypt-egypt-second-intermediate",
@@ -196,7 +196,7 @@
           "sourceIds": [
             "src-britannica-list-of-dynasties"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "egypt-egypt-new-kingdom",
@@ -230,7 +230,7 @@
           "sourceIds": [
             "src-britannica-list-of-dynasties"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "egypt-egypt-third-intermediate",
@@ -264,7 +264,7 @@
           "sourceIds": [
             "src-britannica-list-of-dynasties"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "egypt-egypt-late",
@@ -296,7 +296,7 @@
           "sourceIds": [
             "src-britannica-list-of-dynasties"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "egypt-egypt-macedonian-ptolemaic",
@@ -328,7 +328,7 @@
           "sourceIds": [
             "src-britannica-list-of-dynasties"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "egypt-egypt-roman-byzantine",
@@ -361,7 +361,7 @@
             "src-britannica-roman-byzantine-egypt",
             "src-britannica-byzantine-egypt"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         }
       ],
       "events": [
@@ -384,7 +384,7 @@
             "src-britannica-list-of-pharaohs",
             "src-britannica-list-of-dynasties"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "egypt-reconquest-of-egypt",
@@ -404,7 +404,7 @@
           "sourceIds": [
             "src-britannica-list-of-pharaohs"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "egypt-alexander-takes-egypt",
@@ -424,7 +424,7 @@
           "sourceIds": [
             "src-britannica-list-of-pharaohs"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "egypt-ptolemy-i-king-of-egypt",
@@ -444,7 +444,7 @@
           "sourceIds": [
             "src-britannica-list-of-pharaohs"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "egypt-egypt-becomes-roman",
@@ -464,7 +464,7 @@
           "sourceIds": [
             "src-britannica-list-of-pharaohs"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "egypt-vespasian-proclaimed-at-alexandria",
@@ -484,7 +484,7 @@
           "sourceIds": [
             "src-britannica-roman-byzantine-egypt"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "egypt-edict-of-caracalla",
@@ -504,7 +504,7 @@
           "sourceIds": [
             "src-britannica-roman-byzantine-egypt"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "egypt-palmyrene-egypt",
@@ -529,7 +529,7 @@
           "sourceIds": [
             "src-britannica-roman-byzantine-egypt"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "egypt-diocletian-visits-egypt",
@@ -549,7 +549,7 @@
           "sourceIds": [
             "src-britannica-roman-byzantine-egypt"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "egypt-ban-of-polytheist-cults",
@@ -569,7 +569,7 @@
           "sourceIds": [
             "src-britannica-byzantine-egypt"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "egypt-persians-take-alexandria",
@@ -589,7 +589,7 @@
           "sourceIds": [
             "src-britannica-byzantine-egypt"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "egypt-battle-of-heliopolis-640",
@@ -609,7 +609,7 @@
           "sourceIds": [
             "src-britannica-byzantine-egypt"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "egypt-capture-of-babylon-fortress",
@@ -630,7 +630,7 @@
           "sourceIds": [
             "src-britannica-byzantine-egypt"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "egypt-treaty-of-alexandria-641",
@@ -650,7 +650,7 @@
           "sourceIds": [
             "src-britannica-byzantine-egypt"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "egypt-arabs-enter-alexandria",
@@ -671,7 +671,7 @@
             "src-britannica-byzantine-egypt",
             "src-britannica-alexandria"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         }
       ]
     },
@@ -710,7 +710,7 @@
           "sourceIds": [
             "src-livius-place-athens"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "greece-peloponnesian-war",
@@ -742,7 +742,7 @@
           "sourceIds": [
             "src-livius-concept-peloponnesian-war"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "greece-macedonian-hegemony",
@@ -775,7 +775,7 @@
             "src-livius-battle-chaeronea-338-bce",
             "src-livius-dynasty-antigonids"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         }
       ],
       "events": [
@@ -802,7 +802,7 @@
           "sourceIds": [
             "src-livius-person-solon"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "greece-expulsion-of-hippias",
@@ -822,7 +822,7 @@
           "sourceIds": [
             "src-livius-place-athens"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "greece-battle-of-marathon",
@@ -843,7 +843,7 @@
             "src-livius-battle-marathon-490-bce",
             "src-livius-place-athens"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "greece-thermopylae",
@@ -864,7 +864,7 @@
             "src-livius-battle-thermopylae-480-bce",
             "src-livius-person-leonidas"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "greece-salamis",
@@ -884,7 +884,7 @@
           "sourceIds": [
             "src-livius-battle-salamis-480-bce"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "greece-plataea",
@@ -905,7 +905,7 @@
             "src-livius-battle-plataea-479-bce",
             "src-livius-place-athens"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "greece-founding-of-delian-league",
@@ -925,7 +925,7 @@
           "sourceIds": [
             "src-livius-place-athens"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "greece-surrender-of-athens-404",
@@ -945,7 +945,7 @@
           "sourceIds": [
             "src-livius-concept-peloponnesian-war"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "greece-death-of-socrates",
@@ -965,7 +965,7 @@
           "sourceIds": [
             "src-livius-place-athens"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "greece-battle-of-chaeronea",
@@ -985,7 +985,7 @@
           "sourceIds": [
             "src-livius-battle-chaeronea-338-bce"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "greece-issus",
@@ -1005,7 +1005,7 @@
           "sourceIds": [
             "src-livius-person-alexander-the-great"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "greece-gaugamela",
@@ -1025,7 +1025,7 @@
           "sourceIds": [
             "src-livius-battle-gaugamela-331-bce"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "greece-battle-of-ipsus",
@@ -1045,7 +1045,7 @@
           "sourceIds": [
             "src-livius-dynasty-antigonids"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "greece-battle-of-pydna",
@@ -1066,7 +1066,7 @@
             "src-livius-battle-pydna-168-bce",
             "src-livius-dynasty-antigonids"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "greece-sack-of-corinth",
@@ -1087,7 +1087,7 @@
             "src-livius-place-corinth",
             "src-livius-place-sparta"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         }
       ]
     },
@@ -1137,7 +1137,7 @@
             "src-britannica-villanovan-culture",
             "src-livius-people-etruscans"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "rome-monarchy",
@@ -1170,7 +1170,7 @@
             "src-livius-eutropius-short-history-eutropius-short-history-1",
             "src-livius-person-junius-brutus-lucius"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "rome-republic",
@@ -1209,7 +1209,7 @@
             "src-livius-concept-varronian-chronology",
             "src-livius-caesar-caesar-09"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "rome-julio-claudian",
@@ -1241,7 +1241,7 @@
           "sourceIds": [
             "src-livius-dynasty-julio-claudians"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "rome-year-of-four-emperors",
@@ -1274,7 +1274,7 @@
             "src-livius-concept-batavian-revolt",
             "src-livius-batavian-revolt-batavian-revolt-chrono"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "rome-flavian",
@@ -1307,7 +1307,7 @@
             "src-livius-person-vespasian",
             "src-livius-person-domitian"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "rome-nerva-trajan",
@@ -1340,7 +1340,7 @@
             "src-livius-person-nerva",
             "src-livius-person-trajan"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "rome-antonine",
@@ -1373,7 +1373,7 @@
           "sourceIds": [
             "src-livius-dynasty-antonines"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "rome-severan",
@@ -1405,7 +1405,7 @@
           "sourceIds": [
             "src-livius-dynasty-severans"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "rome-tetrarchy",
@@ -1437,7 +1437,7 @@
           "sourceIds": [
             "src-livius-concept-tetrarchy"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "rome-constantinian",
@@ -1469,7 +1469,7 @@
           "sourceIds": [
             "src-livius-dynasty-constantinian-dynasty"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "rome-valentinian",
@@ -1501,7 +1501,7 @@
           "sourceIds": [
             "src-livius-dynasty-valentinian-dynasty"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "rome-theodosian",
@@ -1533,7 +1533,7 @@
           "sourceIds": [
             "src-livius-dynasty-theodosian-dynasty"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "rome-west-roman-empire",
@@ -1567,7 +1567,7 @@
             "src-livius-person-honorius",
             "src-livius-person-romulus-augustulus"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "rome-heraclian",
@@ -1601,7 +1601,7 @@
             "src-britannica-byzantine-emperors",
             "src-britannica-justinian-ii"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "rome-isaurian",
@@ -1634,7 +1634,7 @@
             "src-britannica-byzantine-empire-iconoclasm",
             "src-britannica-byzantine-emperors"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "rome-iconoclasm",
@@ -1667,7 +1667,7 @@
           "sourceIds": [
             "src-britannica-byzantine-empire-iconoclasm"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "rome-amorian",
@@ -1700,7 +1700,7 @@
             "src-britannica-byzantine-empire-iconoclasm",
             "src-britannica-byzantine-emperors"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "rome-macedonian",
@@ -1733,7 +1733,7 @@
             "src-britannica-byzantine-empire-macedonian-era",
             "src-britannica-byzantine-emperors"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         }
       ],
       "events": [
@@ -1756,7 +1756,7 @@
           "sourceIds": [
             "src-britannica-alba-longa"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "rome-founding-of-rome",
@@ -1778,7 +1778,7 @@
             "src-livius-concept-varronian-chronology",
             "src-livius-person-romulus"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "rome-first-greek-colonies-in-italy",
@@ -1799,7 +1799,7 @@
           "sourceIds": [
             "src-britannica-magna-graecia"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "rome-destruction-of-alba-longa",
@@ -1820,7 +1820,7 @@
           "sourceIds": [
             "src-britannica-alba-longa"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "rome-founding-of-republic",
@@ -1847,7 +1847,7 @@
             "src-livius-concept-varronian-chronology",
             "src-livius-concept-senate"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "rome-battle-of-cumae",
@@ -1868,7 +1868,7 @@
           "sourceIds": [
             "src-livius-place-cumae"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "rome-twelve-tables",
@@ -1895,7 +1895,7 @@
             "src-livius-livy-livy-periochae-1-5",
             "src-livius-concept-roman-law"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "rome-gallic-sack",
@@ -1922,7 +1922,7 @@
             "src-livius-concept-varronian-chronology",
             "src-livius-livy-livy-periochae-1-5"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "rome-licinian-sextian-laws",
@@ -1943,7 +1943,7 @@
             "src-livius-concept-plebs",
             "src-livius-concept-senate"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "rome-first-punic-war",
@@ -1968,7 +1968,7 @@
           "sourceIds": [
             "src-livius-concept-first-punic-war"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "rome-second-punic-war",
@@ -1993,7 +1993,7 @@
           "sourceIds": [
             "src-livius-person-hannibal-3-barca"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "rome-cannae",
@@ -2013,7 +2013,7 @@
           "sourceIds": [
             "src-livius-person-hannibal-3-barca"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "rome-zama",
@@ -2034,7 +2034,7 @@
             "src-livius-person-hannibal-3-barca",
             "src-livius-carthage-roman-wars"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "rome-third-punic-war",
@@ -2060,7 +2060,7 @@
             "src-livius-livy-livy-periochae-46-50",
             "src-livius-place-carthage"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "rome-destruction-of-carthage",
@@ -2081,7 +2081,7 @@
             "src-livius-place-carthage",
             "src-livius-place-corinth"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "rome-tribunate-of-tiberius-gracchus",
@@ -2101,7 +2101,7 @@
           "sourceIds": [
             "src-livius-livy-livy-periochae-56-60"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "rome-social-war",
@@ -2121,7 +2121,7 @@
           "sourceIds": [
             "src-livius-caesar-caesar-01"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "rome-revolt-of-spartacus",
@@ -2147,7 +2147,7 @@
             "src-livius-person-spartacus",
             "src-livius-caesar-caesar-03"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "rome-first-triumvirate",
@@ -2168,7 +2168,7 @@
             "src-livius-concept-triumvir",
             "src-livius-caesar-caesar-03"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "rome-conquest-of-gaul",
@@ -2193,7 +2193,7 @@
           "sourceIds": [
             "src-livius-caesar-caesar-05"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "rome-carrhae",
@@ -2214,7 +2214,7 @@
             "src-livius-battle-carrhae-53-bce",
             "src-livius-caesar-caesar-06"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "rome-rubicon",
@@ -2235,7 +2235,7 @@
             "src-livius-caesar-caesar-06",
             "src-livius-battle-rubico-49-bce"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "rome-pharsalus",
@@ -2257,7 +2257,7 @@
             "src-livius-place-pharsalus",
             "src-livius-caesar-caesar-06"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "rome-murder-of-caesar",
@@ -2277,7 +2277,7 @@
           "sourceIds": [
             "src-livius-caesar-caesar-08"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "rome-second-triumvirate",
@@ -2299,7 +2299,7 @@
             "src-livius-caesar-caesar-09",
             "src-livius-person-mark-antony"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "rome-philippi",
@@ -2320,7 +2320,7 @@
             "src-livius-battle-philippi-42-bce",
             "src-livius-place-philippi"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "rome-actium",
@@ -2341,7 +2341,7 @@
             "src-livius-battle-actium-31-bce",
             "src-livius-caesar-caesar-09"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "rome-augustan-settlement",
@@ -2362,7 +2362,7 @@
             "src-livius-caesar-caesar-09",
             "src-livius-person-augustus"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "rome-teutoburg",
@@ -2382,7 +2382,7 @@
           "sourceIds": [
             "src-livius-battle-teutoburg-forest-9-ce"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "rome-death-of-augustus",
@@ -2402,7 +2402,7 @@
           "sourceIds": [
             "src-livius-person-augustus"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "rome-great-fire",
@@ -2422,7 +2422,7 @@
           "sourceIds": [
             "src-livius-person-nero"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "rome-jewish-war",
@@ -2448,7 +2448,7 @@
             "src-livius-roman-jewish-wars-roman-jewish-wars-3",
             "src-livius-roman-jewish-wars-roman-jewish-wars-5"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "rome-death-of-nero",
@@ -2469,7 +2469,7 @@
             "src-livius-person-nero",
             "src-livius-concept-batavian-revolt"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "rome-event-year-of-four-emperors",
@@ -2490,7 +2490,7 @@
             "src-livius-concept-batavian-revolt",
             "src-livius-batavian-revolt-batavian-revolt-chrono"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "rome-siege-of-jerusalem",
@@ -2510,7 +2510,7 @@
           "sourceIds": [
             "src-livius-roman-jewish-wars-roman-jewish-wars-4"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "rome-vesuvius",
@@ -2531,7 +2531,7 @@
             "src-livius-person-titus",
             "src-livius-place-pompeii"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "rome-colosseum",
@@ -2552,7 +2552,7 @@
             "src-livius-person-titus",
             "src-livius-rome-photos-rome-amphitheatrum-flavium"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "rome-murder-of-domitian",
@@ -2573,7 +2573,7 @@
             "src-livius-person-domitian",
             "src-livius-person-nerva"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "rome-accession-of-trajan",
@@ -2593,7 +2593,7 @@
           "sourceIds": [
             "src-livius-person-trajan"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "rome-bar-kochba-revolt",
@@ -2618,7 +2618,7 @@
           "sourceIds": [
             "src-livius-person-hadrian"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "rome-antonine-plague",
@@ -2638,7 +2638,7 @@
           "sourceIds": [
             "src-livius-person-marcus-aurelius"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "rome-roman-envoys-166",
@@ -2658,7 +2658,7 @@
           "sourceIds": [
             "src-decrespigny-later-han"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "rome-year-of-five-emperors",
@@ -2679,7 +2679,7 @@
             "src-livius-person-pertinax",
             "src-livius-person-septimius-severus"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "rome-constitutio-antoniniana",
@@ -2700,7 +2700,7 @@
             "src-livius-person-caracalla",
             "src-livius-dynasty-severans"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "rome-capture-of-valerian",
@@ -2721,7 +2721,7 @@
             "src-livius-person-valerian",
             "src-livius-person-gallienus"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "rome-aurelian-wall",
@@ -2741,7 +2741,7 @@
           "sourceIds": [
             "src-livius-person-aurelian"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "rome-aurelian-takes-palmyra",
@@ -2762,7 +2762,7 @@
             "src-livius-person-aurelian",
             "src-livius-person-zenobia"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "rome-tetrarchy-founded",
@@ -2783,7 +2783,7 @@
             "src-livius-concept-tetrarchy",
             "src-livius-person-diocletian"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "rome-abdication-of-diocletian",
@@ -2804,7 +2804,7 @@
             "src-livius-concept-tetrarchy",
             "src-livius-person-diocletian"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "rome-milvian-bridge",
@@ -2825,7 +2825,7 @@
             "src-livius-person-constantine-the-great",
             "src-livius-person-maxentius"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "rome-edict-of-milan",
@@ -2846,7 +2846,7 @@
           "sourceIds": [
             "src-livius-person-constantine-the-great"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "rome-founding-of-constantinople",
@@ -2867,7 +2867,7 @@
             "src-livius-person-constantine-the-great",
             "src-livius-dynasty-constantinian-dynasty"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "rome-council-of-nicaea",
@@ -2887,7 +2887,7 @@
           "sourceIds": [
             "src-livius-person-constantine-the-great"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "rome-death-of-julian",
@@ -2909,7 +2909,7 @@
             "src-livius-person-julian-the-apostate",
             "src-livius-person-jovian"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "rome-battle-of-adrianople",
@@ -2931,7 +2931,7 @@
             "src-livius-person-valens",
             "src-livius-dynasty-valentinian-dynasty"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "rome-division-of-the-empire",
@@ -2953,7 +2953,7 @@
             "src-livius-person-honorius",
             "src-livius-person-theodosius-i"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "rome-sack-of-rome-410",
@@ -2973,7 +2973,7 @@
           "sourceIds": [
             "src-livius-person-honorius"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "rome-vandals-take-carthage",
@@ -2993,7 +2993,7 @@
           "sourceIds": [
             "src-livius-person-valentinian-iii"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "rome-attila-in-gaul",
@@ -3015,7 +3015,7 @@
             "src-britannica-attila-king-of-the-huns",
             "src-britannica-flavius-aetius"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "rome-vandal-sack-of-rome",
@@ -3036,7 +3036,7 @@
             "src-livius-person-avitus",
             "src-livius-person-petronius-maximus"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "rome-end-of-the-west",
@@ -3057,7 +3057,7 @@
             "src-livius-person-romulus-augustulus",
             "src-britannica-odoacer"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "rome-theodoric-conquers-italy",
@@ -3082,7 +3082,7 @@
           "sourceIds": [
             "src-britannica-theodoric-king-of-italy"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "rome-battle-of-dara",
@@ -3102,7 +3102,7 @@
           "sourceIds": [
             "src-britannica-belisarius"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "rome-nika-riots",
@@ -3123,7 +3123,7 @@
             "src-livius-person-justinian",
             "src-britannica-belisarius"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "rome-codification-of-roman-law",
@@ -3143,7 +3143,7 @@
           "sourceIds": [
             "src-livius-person-justinian"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "rome-belisarius-takes-carthage",
@@ -3164,7 +3164,7 @@
             "src-livius-person-justinian",
             "src-britannica-belisarius"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "rome-hagia-sophia",
@@ -3184,7 +3184,7 @@
           "sourceIds": [
             "src-livius-person-justinian"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "rome-narses-conquers-italy",
@@ -3204,7 +3204,7 @@
           "sourceIds": [
             "src-livius-person-justinian"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "rome-langobards-invade-italy",
@@ -3224,7 +3224,7 @@
           "sourceIds": [
             "src-livius-person-justin-ii"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "rome-siege-of-constantinople-626",
@@ -3244,7 +3244,7 @@
           "sourceIds": [
             "src-livius-person-heraclius"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "rome-battle-of-nineveh-627",
@@ -3264,7 +3264,7 @@
           "sourceIds": [
             "src-livius-person-heraclius"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "rome-arabs-take-alexandria",
@@ -3284,7 +3284,7 @@
           "sourceIds": [
             "src-britannica-byzantine-empire-heraclians"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "rome-arab-siege-of-constantinople-674",
@@ -3310,7 +3310,7 @@
             "src-britannica-byzantine-empire-heraclians",
             "src-britannica-constantine-iv"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "rome-sixth-ecumenical-council",
@@ -3336,7 +3336,7 @@
             "src-britannica-byzantine-empire-heraclians",
             "src-britannica-constantine-iv"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "rome-bulgar-kingdom-recognised",
@@ -3357,7 +3357,7 @@
             "src-britannica-byzantine-empire-heraclians",
             "src-britannica-constantine-iv"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "rome-justinian-ii-deposed",
@@ -3377,7 +3377,7 @@
           "sourceIds": [
             "src-britannica-byzantine-empire-heraclians"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "rome-fall-of-septem",
@@ -3397,7 +3397,7 @@
           "sourceIds": [
             "src-britannica-byzantine-empire-heraclians"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "rome-arab-siege-of-constantinople-717",
@@ -3423,7 +3423,7 @@
             "src-britannica-byzantine-empire-heraclians",
             "src-britannica-byzantine-empire-iconoclasm"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "rome-battle-of-akroinon",
@@ -3443,7 +3443,7 @@
           "sourceIds": [
             "src-britannica-byzantine-empire-iconoclasm"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "rome-second-council-of-nicaea",
@@ -3463,7 +3463,7 @@
           "sourceIds": [
             "src-britannica-byzantine-empire-iconoclasm"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "rome-irene-sole-ruler",
@@ -3483,7 +3483,7 @@
           "sourceIds": [
             "src-britannica-byzantine-empire-iconoclasm"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "rome-coronation-of-charlemagne",
@@ -3503,7 +3503,7 @@
           "sourceIds": [
             "src-britannica-byzantine-empire-iconoclasm"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "rome-death-of-nicephorus-i",
@@ -3524,7 +3524,7 @@
           "sourceIds": [
             "src-britannica-byzantine-empire-iconoclasm"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "rome-iconoclasm-renewed",
@@ -3544,7 +3544,7 @@
           "sourceIds": [
             "src-britannica-byzantine-empire-iconoclasm"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "rome-arabs-take-crete",
@@ -3569,7 +3569,7 @@
           "sourceIds": [
             "src-britannica-byzantine-empire-iconoclasm"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "rome-fall-of-amorium",
@@ -3590,7 +3590,7 @@
           "sourceIds": [
             "src-britannica-byzantine-empire-iconoclasm"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "rome-restoration-of-the-icons",
@@ -3610,7 +3610,7 @@
           "sourceIds": [
             "src-britannica-byzantine-empire-iconoclasm"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "rome-rus-attack-constantinople",
@@ -3630,7 +3630,7 @@
           "sourceIds": [
             "src-britannica-byzantine-empire-macedonian-era"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "rome-basil-i-takes-throne",
@@ -3650,7 +3650,7 @@
           "sourceIds": [
             "src-britannica-byzantine-empire-macedonian-era"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "rome-arabs-complete-sicily",
@@ -3670,7 +3670,7 @@
           "sourceIds": [
             "src-britannica-byzantine-empire-macedonian-era"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "rome-simeon-at-constantinople",
@@ -3690,7 +3690,7 @@
           "sourceIds": [
             "src-britannica-byzantine-empire-macedonian-era"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "rome-reconquest-of-crete",
@@ -3710,7 +3710,7 @@
           "sourceIds": [
             "src-britannica-byzantine-empire-macedonian-era"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "rome-recapture-of-antioch",
@@ -3730,7 +3730,7 @@
           "sourceIds": [
             "src-britannica-byzantine-empire-macedonian-era"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "rome-tzimisces-subdues-bulgaria",
@@ -3750,7 +3750,7 @@
           "sourceIds": [
             "src-britannica-byzantine-empire-macedonian-era"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "rome-baptism-of-vladimir",
@@ -3770,7 +3770,7 @@
           "sourceIds": [
             "src-britannica-byzantine-empire-macedonian-era"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "rome-bulgaria-subdued",
@@ -3790,7 +3790,7 @@
           "sourceIds": [
             "src-britannica-byzantine-empire-macedonian-era"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "rome-death-of-basil-ii",
@@ -3810,7 +3810,7 @@
           "sourceIds": [
             "src-britannica-byzantine-empire-macedonian-era"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         }
       ]
     },
@@ -3851,7 +3851,7 @@
             "src-livius-place-byblos",
             "src-livius-people-phoenicians"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "levant-carthaginian-empire",
@@ -3883,7 +3883,7 @@
           "sourceIds": [
             "src-livius-place-carthage"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         }
       ],
       "events": [
@@ -3906,7 +3906,7 @@
           "sourceIds": [
             "src-livius-people-sea-people"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "levant-sea-people-destroy-ugarit",
@@ -3927,7 +3927,7 @@
           "sourceIds": [
             "src-livius-place-ugarit-ras-shamra"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "levant-founding-of-kition",
@@ -3952,7 +3952,7 @@
           "sourceIds": [
             "src-livius-people-phoenicians"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "levant-battle-of-qarqar",
@@ -3973,7 +3973,7 @@
             "src-livius-place-damascus",
             "src-livius-place-tyre"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "levant-founding-of-carthage",
@@ -3998,7 +3998,7 @@
           "sourceIds": [
             "src-livius-place-carthage"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "levant-damascus-revolt-727",
@@ -4018,7 +4018,7 @@
           "sourceIds": [
             "src-livius-place-damascus"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "levant-sennacherib-in-the-levant",
@@ -4038,7 +4038,7 @@
           "sourceIds": [
             "src-livius-place-tyre"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "levant-fall-of-nineveh",
@@ -4059,7 +4059,7 @@
             "src-livius-person-cyaxares",
             "src-livius-people-medes"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "levant-babylonians-take-jerusalem",
@@ -4079,7 +4079,7 @@
           "sourceIds": [
             "src-livius-place-babylonian-empire"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "levant-nebuchadnezzar-takes-tyre",
@@ -4101,7 +4101,7 @@
             "src-livius-place-carthage",
             "src-livius-people-phoenicians"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "levant-cambyses-fleet",
@@ -4121,7 +4121,7 @@
           "sourceIds": [
             "src-livius-people-phoenicians"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "levant-battle-of-himera-480",
@@ -4141,7 +4141,7 @@
           "sourceIds": [
             "src-livius-place-carthage-carthaginian-empire"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "levant-revolt-of-sidon",
@@ -4166,7 +4166,7 @@
           "sourceIds": [
             "src-livius-people-phoenicians"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "levant-parmenio-takes-damascus",
@@ -4186,7 +4186,7 @@
           "sourceIds": [
             "src-livius-place-damascus"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "levant-alexander-besieges-tyre",
@@ -4206,7 +4206,7 @@
           "sourceIds": [
             "src-livius-people-phoenicians"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "levant-antigonus-besieges-tyre",
@@ -4226,7 +4226,7 @@
           "sourceIds": [
             "src-livius-place-tyre-3"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "levant-first-punic-war",
@@ -4251,7 +4251,7 @@
           "sourceIds": [
             "src-livius-concept-first-punic-war"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "levant-destruction-of-carthage",
@@ -4272,7 +4272,7 @@
             "src-livius-place-carthage",
             "src-livius-place-corinth"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "levant-aelia-capitolina",
@@ -4293,7 +4293,7 @@
           "sourceIds": [
             "src-livius-place-jerusalem"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         }
       ]
     }

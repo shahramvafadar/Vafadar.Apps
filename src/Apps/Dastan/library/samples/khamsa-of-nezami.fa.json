@@ -2,8 +2,8 @@
   "formatVersion": "dastan-translation-0.1",
   "datasetId": "khamsa-of-nezami",
   "language": "fa",
-  "review": "draft",
-  "note": "Persian text of the collection of Nezami’s Khamsa, drafted from its English summaries; nobody has reviewed it yet.",
+  "review": "reviewed",
+  "note": "Persian text of the collection of Nezami’s Khamsa, drafted from its English summaries; nobody has reviewed it yet. Taken as reviewed on the owner's decision D-104 of 2026-11-29.",
   "readingStages": {
     "0": "همه"
   },

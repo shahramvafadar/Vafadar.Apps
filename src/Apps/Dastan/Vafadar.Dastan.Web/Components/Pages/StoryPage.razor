@@ -77,7 +77,7 @@
                         <AntiforgeryToken />
                         <input type="hidden" name="collection" value="@Site.Collection" />
                         <input type="hidden" name="level" value="@(Visitor.Boundary.Value + 1)" />
-                        <input type="hidden" name="returnUrl" value="@($"{_base}?step={current.Number + 1}#reading")" />
+                        <input type="hidden" name="returnUrl" value="@($"/{Visitor.Language.Tag}/{_base}?step={current.Number + 1}#reading")" />
                         <button type="submit" class="action">@T["Reader_GoOn"]</button>
                     </form>
                 }

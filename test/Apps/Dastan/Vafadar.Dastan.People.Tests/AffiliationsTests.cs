@@ -157,6 +157,21 @@ public sealed class AffiliationsTests : IDisposable
     }
 
     [Fact]
+    public void Two_terms_at_one_place_are_two_rows_in_one_order_every_time()
+    {
+        // Review F11: the answer is read a page at a time, so its order must not move between two readings.
+        At(_sara, School, since: 2001, until: 2003, role: "teacher");
+        At(_mina, School, since: 1990, until: 1994, role: "student");
+        At(_mina, School, since: 2010, until: 2012, role: "teacher");
+
+        var first = _store.FindThrough(_dara, School).Select(found => (found.Person.Name, found.Role)).ToList();
+        var again = _store.FindThrough(_dara, School).Select(found => (found.Person.Name, found.Role)).ToList();
+
+        Assert.Equal([("Mina", "student"), ("Mina", "teacher"), ("Sara", "teacher")], first);
+        Assert.Equal(first, again);
+    }
+
+    [Fact]
     public void The_dates_are_never_shown_to_more_people_than_the_affiliation()
     {
         var number = _store.AddAffiliation(_mina, new(School, null, Year(1998), Year(2002)))!.Value;

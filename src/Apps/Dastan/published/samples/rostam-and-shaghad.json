@@ -1,0 +1,1465 @@
+{
+  "schemaVersion": "dastan-pilot-0.2",
+  "datasetId": "rostam-and-shaghad",
+  "worldId": "world-shahnameh",
+  "subjectId": "story-rostam-shaghad",
+  "documentVersion": "0.1",
+  "preparedAt": "2026-11-28",
+  "status": "source_backed_editorial_sample_complete_arc",
+  "editionContext": {
+    "id": "edition-ganjoor-shqad-2026-11-28",
+    "workId": "work-shahnameh",
+    "baseText": "Ganjoor online transcription of Ferdowsi’s Shahnameh: the story of Rostam and Shaghad, its eight sections.",
+    "baseUrl": "https://ganjoor.net/ferdousi/shahname/shqad",
+    "criticalPrintEdition": "Not independently established for this online transcription.",
+    "scope": "The story of Rostam and Shaghad as the poem tells it, from the birth of Shaghad to Rudabeh’s mourning (sections 2 to 7); the poet’s preface and Goshtasp’s testament, which open and close the section on Ganjoor, are outside the story.",
+    "evidencePolicy": "Use actual verse for narrative assertions. Site-generated summaries are not the selected base text.",
+    "calendarMapping": null,
+    "summaryLanguage": "English",
+    "translationPolicy": "Original English paraphrases prepared for this collection; not a quoted modern translation.",
+    "editorialReview": "A specialist edition and verse-locator check remains pending before release."
+  },
+  "spoilerPolicy": {
+    "kind": "minimum_reader_progress_level",
+    "levels": [
+      {
+        "level": 0,
+        "label": "Shaghad"
+      },
+      {
+        "level": 1,
+        "label": "The plot"
+      },
+      {
+        "level": 2,
+        "label": "The pits"
+      },
+      {
+        "level": 3,
+        "label": "The last arrow"
+      },
+      {
+        "level": 4,
+        "label": "Mourning and revenge"
+      }
+    ],
+    "defaultLevel": 0,
+    "rule": "Show a record only when spoilerLevel is at or below the selected boundary and all other publication/access checks pass. Recompute graph layout, labels, counts, media and recommendations after filtering."
+  },
+  "publication": {
+    "state": "published_revision",
+    "localDemoAllowed": true,
+    "publicReleaseApproved": true,
+    "revision": {
+      "number": 1,
+      "publishedAt": "2026-11-29"
+    },
+    "history": [
+      {
+        "number": 1,
+        "publishedAt": "2026-11-29",
+        "note": "The first publication, on the owner's decision D-104.",
+        "changes": []
+      }
+    ]
+  },
+  "inputContract": {
+    "rawDatasetPubliclyServable": false,
+    "reviewerFilesPubliclyServable": false
+  },
+  "sources": [
+    {
+      "id": "src-ganjoor-shqad-index",
+      "title": "Ganjoor: the story of Rostam and Shaghad, its sections",
+      "url": "https://ganjoor.net/ferdousi/shahname/shqad",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-ganjoor-shqad-s01",
+      "title": "Ganjoor: بخش ۱ - آزادسروِ مرو و نامهٔ خسروان، ستایش محمود و امید فردوسی به دینار و آمرزش",
+      "url": "https://ganjoor.net/ferdousi/shahname/shqad/sh1",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۱ - آزادسروِ مرو و نامهٔ خسروان، ستایش محمود و امید فردوسی به دینار و آمرزش"
+    },
+    {
+      "id": "src-ganjoor-shqad-s02",
+      "title": "Ganjoor: بخش ۲ - زادن شغاد و پیشگویی تباهی تخمهٔ سام، توطئهٔ چاه با شاه کابل و فریفتن رستم",
+      "url": "https://ganjoor.net/ferdousi/shahname/shqad/sh2",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۲ - زادن شغاد و پیشگویی تباهی تخمهٔ سام، توطئهٔ چاه با شاه کابل و فریفتن رستم"
+    },
+    {
+      "id": "src-ganjoor-shqad-s03",
+      "title": "Ganjoor: بخش ۳ - چاه‌های حربه‌دار نخچیرگاه کابل، پوزش ساختگی شاه و فرو افتادن رستم و رخش",
+      "url": "https://ganjoor.net/ferdousi/shahname/shqad/sh3",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۳ - چاه‌های حربه‌دار نخچیرگاه کابل، پوزش ساختگی شاه و فرو افتادن رستم و رخش"
+    },
+    {
+      "id": "src-ganjoor-shqad-s04",
+      "title": "Ganjoor: بخش ۴ - مرگ رستم: نکوهش شغاد، درخواست کمان، دوختن برادر به چنار و جان دادن تهمتن",
+      "url": "https://ganjoor.net/ferdousi/shahname/shqad/sh4",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۴ - مرگ رستم: نکوهش شغاد، درخواست کمان، دوختن برادر به چنار و جان دادن تهمتن"
+    },
+    {
+      "id": "src-ganjoor-shqad-s05",
+      "title": "Ganjoor: بخش ۵ - سوگ زال بر مرگ رستم، بازآوردن پیکر از چاه کابل و ساختن دخمه در زابلستان",
+      "url": "https://ganjoor.net/ferdousi/shahname/shqad/sh5",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۵ - سوگ زال بر مرگ رستم، بازآوردن پیکر از چاه کابل و ساختن دخمه در زابلستان"
+    },
+    {
+      "id": "src-ganjoor-shqad-s06",
+      "title": "Ganjoor: بخش ۶ - کین‌ستانی فرامرز از کابل: آویختن شاه در چاه و سوزاندن شغاد و چنار",
+      "url": "https://ganjoor.net/ferdousi/shahname/shqad/sh6",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۶ - کین‌ستانی فرامرز از کابل: آویختن شاه در چاه و سوزاندن شغاد و چنار"
+    },
+    {
+      "id": "src-ganjoor-shqad-s07",
+      "title": "Ganjoor: بخش ۷ - ناخوردن رودابه در سوگ تهمتن، خواستن مار مرده، بازگشت خرد و نیایش بهشت او",
+      "url": "https://ganjoor.net/ferdousi/shahname/shqad/sh7",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۷ - ناخوردن رودابه در سوگ تهمتن، خواستن مار مرده، بازگشت خرد و نیایش بهشت او"
+    },
+    {
+      "id": "src-ganjoor-shqad-s08",
+      "title": "Ganjoor: بخش ۸ - وصیت گشتاسپ نزد جاماسپ، سپردن تخت به بهمن و مرگ و دخمهٔ شاه",
+      "url": "https://ganjoor.net/ferdousi/shahname/shqad/sh8",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۸ - وصیت گشتاسپ نزد جاماسپ، سپردن تخت به بهمن و مرگ و دخمهٔ شاه"
+    },
+    {
+      "id": "src-iranica-ferdowsi-i",
+      "title": "Ferdowsi, Abu’l-Qasem i. Life – Encyclopaedia Iranica",
+      "url": "https://www.iranicaonline.org/articles/ferdowsi-i/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-23",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-golha-ferdowsi",
+      "title": "Firdawsi – Golha project, people/587",
+      "url": "https://www.golha.co.uk/en/people/587",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-23",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-agakhan-firdausi-court-poets",
+      "title": "Firdausi and the Three Poets of Ghazna, AKM156 – Aga Khan Museum",
+      "url": "https://collections.agakhanmuseum.org/collection/artifact/firdausi-and-the-three-poets-of-ghazna-akm156",
+      "kind": "museum_object_record",
+      "accessedAt": "2026-11-23",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-ganjoor-index",
+      "title": "Ganjoor, Ferdowsi’s Shahnameh: the table of contents",
+      "url": "https://ganjoor.net/ferdousi/shahname",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-23",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-met-open-access",
+      "title": "The Met Open Access policy",
+      "url": "https://www.metmuseum.org/hubs/open-access",
+      "kind": "institutional_rights_policy",
+      "accessedAt": "2026-11-28",
+      "passageLocator": "CC0 availability for eligible images and basic data.",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-met-452655",
+      "title": "Met object 452655",
+      "url": "https://www.metmuseum.org/art/collection/search/452655",
+      "kind": "museum_object_record",
+      "accessedAt": "2026-11-28",
+      "passageLocator": "Object metadata and Public Domain marker. Do not use the catalog narrative as the base text.",
+      "spoilerLevel": 4,
+      "reuseNote": "Reference and original paraphrase only; no complete page, modern translation, or AI-generated summary copied."
+    },
+    {
+      "id": "src-met-452656",
+      "title": "Met object 452656",
+      "url": "https://www.metmuseum.org/art/collection/search/452656",
+      "kind": "museum_object_record",
+      "accessedAt": "2026-11-28",
+      "passageLocator": "Object metadata and Public Domain marker. Do not use the catalog narrative as the base text.",
+      "spoilerLevel": 4,
+      "reuseNote": "Reference and original paraphrase only; no complete page, modern translation, or AI-generated summary copied."
+    },
+    {
+      "id": "src-met-452165",
+      "title": "Met object 452165",
+      "url": "https://www.metmuseum.org/art/collection/search/452165",
+      "kind": "museum_object_record",
+      "accessedAt": "2026-11-28",
+      "passageLocator": "Object metadata and Public Domain marker. Do not use the catalog narrative as the base text.",
+      "spoilerLevel": 4,
+      "reuseNote": "Reference and original paraphrase only; no complete page, modern translation, or AI-generated summary copied."
+    },
+    {
+      "id": "src-met-449688",
+      "title": "Met object 449688",
+      "url": "https://www.metmuseum.org/art/collection/search/449688",
+      "kind": "museum_object_record",
+      "accessedAt": "2026-11-28",
+      "passageLocator": "Object metadata and Public Domain marker. Do not use the catalog narrative as the base text.",
+      "spoilerLevel": 4,
+      "reuseNote": "Reference and original paraphrase only; no complete page, modern translation, or AI-generated summary copied."
+    }
+  ],
+  "entities": [
+    {
+      "id": "work-shahnameh",
+      "type": "Work",
+      "kinds": [
+        "poem"
+      ],
+      "label": "The Shahnameh",
+      "summary": "The literary work in which the story of Rostam and Shaghad is told.",
+      "sourceIds": [
+        "src-ganjoor-shqad-index",
+        "src-iranica-ferdowsi-i",
+        "src-agakhan-firdausi-court-poets",
+        "src-golha-ferdowsi",
+        "src-ganjoor-index"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "creator",
+          "entityId": "person-ferdowsi"
+        },
+        {
+          "fact": "created",
+          "time": {
+            "kind": "period",
+            "start": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "commonEra",
+                "year": 977,
+                "approximate": true
+              }
+            },
+            "end": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "commonEra",
+                "year": 1010
+              }
+            },
+            "continuity": "notAsserted"
+          }
+        }
+      ]
+    },
+    {
+      "id": "person-ferdowsi",
+      "type": "Person",
+      "kinds": [
+        "poet"
+      ],
+      "label": "Ferdowsi",
+      "summary": "The poet of the Shahnameh.",
+      "sourceIds": [
+        "src-ganjoor-shqad-index",
+        "src-iranica-ferdowsi-i",
+        "src-golha-ferdowsi",
+        "src-agakhan-firdausi-court-poets"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 939
+            },
+            "latest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 940
+            }
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1020
+            },
+            "latest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1025
+            }
+          }
+        },
+        {
+          "fact": "knownFor",
+          "text": "The poet of the Shahnameh."
+        }
+      ]
+    },
+    {
+      "id": "story-rostam-shaghad",
+      "type": "NarrativeArc",
+      "kinds": [
+        "tragedy"
+      ],
+      "label": "Rostam and Shaghad",
+      "summary": "The story of Shaghad, Zal’s son by a slave-girl, of whom the star-readers foretell that he will destroy the house of Sam and fill Sistan with mourning, and of his half-brother Rostam.",
+      "sourceIds": [
+        "src-ganjoor-shqad-index"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "partOf",
+          "entityId": "work-shahnameh"
+        }
+      ]
+    },
+    {
+      "id": "character-zal",
+      "type": "Character",
+      "kinds": [
+        "hero"
+      ],
+      "label": "Zal",
+      "summary": "Rostam’s father, to whom a slave-girl bears Shaghad; he names the child and sends him to the king of Kabul.",
+      "sourceIds": [
+        "src-ganjoor-shqad-s02"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Father of Rostam and Shaghad"
+        }
+      ]
+    },
+    {
+      "id": "character-shaghad",
+      "type": "Character",
+      "kinds": [
+        "hero"
+      ],
+      "label": "Shaghad",
+      "summary": "Zal’s son by a slave-girl, of whom the star-readers foretell that he will destroy the house of Sam; he is married to the daughter of the king of Kabul.",
+      "sourceIds": [
+        "src-ganjoor-shqad-s02"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Half-brother of Rostam"
+        }
+      ]
+    },
+    {
+      "id": "character-king-of-kabul",
+      "type": "Character",
+      "kinds": [
+        "king"
+      ],
+      "label": "The king of Kabul",
+      "summary": "Shaghad’s father-in-law, who gives him his daughter.",
+      "sourceIds": [
+        "src-ganjoor-shqad-s02"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "King of Kabul"
+        }
+      ]
+    },
+    {
+      "id": "character-rostam",
+      "type": "Character",
+      "kinds": [
+        "hero"
+      ],
+      "label": "Rostam",
+      "summary": "The champion, Shaghad’s half-brother, to whom Kabul pays a cowhide of tribute each year.",
+      "sourceIds": [
+        "src-ganjoor-shqad-s02"
+      ],
+      "spoilerLevel": 1,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Champion"
+        }
+      ]
+    },
+    {
+      "id": "character-rakhsh",
+      "type": "AnimalCharacter",
+      "kinds": [
+        "steed"
+      ],
+      "label": "Rakhsh",
+      "summary": "Rostam’s horse, which smells the fresh earth and shies, and is torn by the blades of the pit.",
+      "sourceIds": [
+        "src-ganjoor-shqad-s03"
+      ],
+      "spoilerLevel": 2,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Horse of Rostam"
+        }
+      ]
+    },
+    {
+      "id": "character-zavareh",
+      "type": "Character",
+      "kinds": [
+        "hero"
+      ],
+      "label": "Zavareh",
+      "summary": "Rostam’s brother, who rides with him to Kabul.",
+      "sourceIds": [
+        "src-ganjoor-shqad-s02"
+      ],
+      "spoilerLevel": 1,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Brother of Rostam"
+        }
+      ]
+    },
+    {
+      "id": "character-faramarz",
+      "type": "Character",
+      "kinds": [
+        "hero"
+      ],
+      "label": "Faramarz",
+      "summary": "Rostam’s son, whom Rostam names as the one who will avenge him.",
+      "sourceIds": [
+        "src-ganjoor-shqad-s04"
+      ],
+      "spoilerLevel": 3,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Son of Rostam"
+        }
+      ]
+    },
+    {
+      "id": "character-rudabeh",
+      "type": "Character",
+      "kinds": [
+        "royal"
+      ],
+      "label": "Rudabeh",
+      "summary": "Rostam’s mother, who refuses food in her mourning until her mind fails, then recovers.",
+      "sourceIds": [
+        "src-ganjoor-shqad-s07"
+      ],
+      "spoilerLevel": 4,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Mother of Rostam"
+        }
+      ]
+    },
+    {
+      "id": "place-kabul",
+      "type": "NarrativeRegion",
+      "kinds": [
+        "land",
+        "state"
+      ],
+      "label": "Kabul",
+      "summary": "The kingdom of Shaghad’s father-in-law.",
+      "sourceIds": [
+        "src-ganjoor-shqad-s02"
+      ],
+      "spoilerLevel": 0
+    },
+    {
+      "id": "place-zabulistan",
+      "type": "NarrativeRegion",
+      "kinds": [
+        "land"
+      ],
+      "label": "Zabulistan",
+      "summary": "The land of Zal and Rostam, where Shaghad goes to complain to Rostam.",
+      "sourceIds": [
+        "src-ganjoor-shqad-s02"
+      ],
+      "spoilerLevel": 1
+    },
+    {
+      "id": "place-kabul-hunting-ground",
+      "type": "NarrativePlace",
+      "kinds": [
+        "landscape"
+      ],
+      "label": "The hunting ground of Kabul",
+      "summary": "A plain by Kabul where pits are hidden under brushwood, with spears and swords set in their floors.",
+      "sourceIds": [
+        "src-ganjoor-shqad-s03"
+      ],
+      "spoilerLevel": 2
+    }
+  ],
+  "relations": [
+    {
+      "id": "relation-01",
+      "from": "character-zal",
+      "to": "character-shaghad",
+      "type": "parentOf",
+      "label": "Father of",
+      "sourceIds": [
+        "src-ganjoor-shqad-s02"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-rostam-shaghad",
+        "eventIds": [
+          "event-01"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "directed"
+    },
+    {
+      "id": "relation-02",
+      "from": "character-zal",
+      "to": "character-rostam",
+      "type": "parentOf",
+      "label": "Father of",
+      "sourceIds": [
+        "src-ganjoor-shqad-s02"
+      ],
+      "spoilerLevel": 1,
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-rostam-shaghad",
+        "eventIds": [
+          "event-03"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "directed"
+    },
+    {
+      "id": "relation-03",
+      "from": "character-shaghad",
+      "to": "character-rostam",
+      "type": "siblingOf",
+      "label": "Half-brothers",
+      "sourceIds": [
+        "src-ganjoor-shqad-s02"
+      ],
+      "spoilerLevel": 1,
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-rostam-shaghad",
+        "eventIds": [
+          "event-03"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "symmetric"
+    },
+    {
+      "id": "relation-04",
+      "from": "character-king-of-kabul",
+      "to": "place-kabul",
+      "type": "leaderOf",
+      "label": "King of",
+      "sourceIds": [
+        "src-ganjoor-shqad-s02"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-rostam-shaghad",
+        "eventIds": [
+          "event-01"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "directed"
+    },
+    {
+      "id": "relation-05",
+      "from": "character-rostam",
+      "to": "character-faramarz",
+      "type": "parentOf",
+      "label": "Father of",
+      "sourceIds": [
+        "src-ganjoor-shqad-s04"
+      ],
+      "spoilerLevel": 3,
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-rostam-shaghad",
+        "eventIds": [
+          "event-06"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "directed"
+    },
+    {
+      "id": "relation-06",
+      "from": "character-rudabeh",
+      "to": "character-rostam",
+      "type": "parentOf",
+      "label": "Mother of",
+      "sourceIds": [
+        "src-ganjoor-shqad-s07"
+      ],
+      "spoilerLevel": 4,
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-rostam-shaghad",
+        "eventIds": [
+          "event-10"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "directed"
+    },
+    {
+      "id": "relation-07",
+      "from": "character-zal",
+      "to": "character-rudabeh",
+      "type": "spouseOf",
+      "label": "Husband and wife",
+      "sourceIds": [
+        "src-ganjoor-shqad-s07"
+      ],
+      "spoilerLevel": 4,
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-rostam-shaghad",
+        "eventIds": [
+          "event-10"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "symmetric"
+    },
+    {
+      "id": "relation-08",
+      "from": "character-zavareh",
+      "to": "character-rostam",
+      "type": "siblingOf",
+      "label": "Brothers",
+      "sourceIds": [
+        "src-ganjoor-shqad-s04"
+      ],
+      "spoilerLevel": 3,
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-rostam-shaghad",
+        "eventIds": [
+          "event-07"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "symmetric"
+    },
+    {
+      "id": "relation-09",
+      "from": "character-rostam",
+      "to": "character-rakhsh",
+      "type": "rides",
+      "label": "Rides",
+      "sourceIds": [
+        "src-ganjoor-shqad-s03"
+      ],
+      "spoilerLevel": 2,
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-rostam-shaghad",
+        "eventIds": [
+          "event-05"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "directed"
+    },
+    {
+      "id": "relation-10",
+      "from": "character-rostam",
+      "to": "character-shaghad",
+      "type": "opponentOf",
+      "label": "Opponents",
+      "sourceIds": [
+        "src-ganjoor-shqad-s04"
+      ],
+      "spoilerLevel": 3,
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-rostam-shaghad",
+        "eventIds": [
+          "event-07"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "symmetric"
+    }
+  ],
+  "events": [
+    {
+      "id": "event-01",
+      "label": "The birth of Shaghad",
+      "summary": "A slave-girl of Zal’s household bears a son like Sam in stature. The star-readers of Kashmir and Kabul find that the sky does not love him: grown, he will destroy the house of Sam and fill Sistan with mourning. Zal prays, names him Shaghad and sends him to the king of Kabul, who gives him his daughter.",
+      "order": 1,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-shqad-s02"
+      ],
+      "spoilerLevel": 0,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "entityAssociations": [
+        {
+          "entityId": "character-shaghad",
+          "role": "newborn",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-zal",
+          "role": "father",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-king-of-kabul",
+          "role": "father-in-law",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "place-kabul",
+          "role": "land of his marriage",
+          "presence": "setting"
+        }
+      ]
+    },
+    {
+      "id": "event-02",
+      "label": "The plot",
+      "summary": "Kabul pays Rostam a cowhide of tribute each year, and the king expected it to stop once Shaghad became his son-in-law. When it is taken again, Shaghad tells the king he is weary of a brother who has no shame before him, and the two plan to trap Rostam: a quarrel at a feast, and pits dug in the hunting ground.",
+      "order": 2,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-shqad-s02"
+      ],
+      "spoilerLevel": 1,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "entityAssociations": [
+        {
+          "entityId": "character-shaghad",
+          "role": "plotter",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-king-of-kabul",
+          "role": "fellow plotter",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-rostam",
+          "role": "intended victim",
+          "presence": "mentioned_only"
+        }
+      ]
+    },
+    {
+      "id": "event-03",
+      "label": "Shaghad in Zabulistan",
+      "summary": "At the feast the king, as agreed, says Shaghad is no son of Sam and no brother of Rostam. Shaghad goes to Zabulistan and complains to Rostam, who swears to put him on the king’s throne – then Shaghad says the king already regrets it, and Rostam takes only Zavareh and a hundred riders.",
+      "order": 3,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-shqad-s02"
+      ],
+      "spoilerLevel": 1,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "entityAssociations": [
+        {
+          "entityId": "character-shaghad",
+          "role": "deceiver",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-king-of-kabul",
+          "role": "feigned insulter",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-rostam",
+          "role": "deceived brother",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-zavareh",
+          "role": "companion",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "place-zabulistan",
+          "role": "home of Rostam",
+          "presence": "setting"
+        }
+      ]
+    },
+    {
+      "id": "event-04",
+      "label": "The king’s false apology",
+      "summary": "The king comes barefoot and bareheaded, his face in the dust, and begs pardon for Shaghad’s quarrel; Rostam forgives him. At a feast by a spring the king invites him to a hunting ground full of wild asses and deer.",
+      "order": 4,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-shqad-s03"
+      ],
+      "spoilerLevel": 2,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "entityAssociations": [
+        {
+          "entityId": "character-king-of-kabul",
+          "role": "false penitent",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-rostam",
+          "role": "forgiving guest",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-05",
+      "label": "The fall into the pit",
+      "summary": "Rakhsh smells the fresh earth and shies; Rostam, angry, strikes him with the whip. Between two pits the horse’s legs go down; the blades below tear Rakhsh’s side and Rostam’s legs, and Rostam drags himself to the rim.",
+      "order": 5,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-shqad-s03"
+      ],
+      "spoilerLevel": 2,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "entityAssociations": [
+        {
+          "entityId": "character-rostam",
+          "role": "fallen champion",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-rakhsh",
+          "role": "horse that warns",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-shaghad",
+          "role": "companion of the hunt",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "place-kabul-hunting-ground",
+          "role": "place of the pits",
+          "presence": "setting"
+        }
+      ]
+    },
+    {
+      "id": "event-06",
+      "label": "Shaghad unmasked",
+      "summary": "Opening his eyes, Rostam sees Shaghad’s face and knows the trap is his. Shaghad answers that his time has come; the king arrives and offers doctors, and Rostam tells him that no one outlives his time, not even Jamshid, Fereydun or Siavash, and that Faramarz will avenge him.",
+      "order": 6,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-shqad-s04"
+      ],
+      "spoilerLevel": 3,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "entityAssociations": [
+        {
+          "entityId": "character-rostam",
+          "role": "dying champion",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-shaghad",
+          "role": "betrayer",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-king-of-kabul",
+          "role": "false helper",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-faramarz",
+          "role": "avenger to come",
+          "presence": "mentioned_only"
+        }
+      ]
+    },
+    {
+      "id": "event-07",
+      "label": "The last arrow",
+      "summary": "Rostam asks Shaghad to string his bow and lay two arrows before him, against a lion. Shaghad does it, laughing; afraid, he hides behind a hollow plane tree, but Rostam’s arrow pins tree and brother together. Rostam thanks God for his revenge and dies; Zavareh dies in another pit.",
+      "order": 7,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-shqad-s04"
+      ],
+      "spoilerLevel": 3,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "entityAssociations": [
+        {
+          "entityId": "character-rostam",
+          "role": "archer at death",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-shaghad",
+          "role": "killed by the arrow",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-zavareh",
+          "role": "brother who dies",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-08",
+      "label": "Zal’s mourning and the tomb",
+      "summary": "Zal pours dust on his head and tears his face for Rostam and Zavareh, sends Faramarz with an army, and has the bodies brought from Kabul; in a garden of Zabulistan a tomb is built whose top reaches the clouds.",
+      "order": 8,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-shqad-s05"
+      ],
+      "spoilerLevel": 4,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "entityAssociations": [
+        {
+          "entityId": "character-zal",
+          "role": "mourning father",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-faramarz",
+          "role": "son sent with an army",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "place-zabulistan",
+          "role": "place of the tomb",
+          "presence": "setting"
+        }
+      ]
+    },
+    {
+      "id": "event-09",
+      "label": "Faramarz’s revenge",
+      "summary": "Faramarz leads the army of Zabul to Kabul, breaks the king’s army, takes the king, hangs him head down in the pit and burns forty of his kin; then he burns Shaghad with the plane tree and puts another lord on the throne of Kabul. Sistan mourns for a year.",
+      "order": 9,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-shqad-s06"
+      ],
+      "spoilerLevel": 4,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "entityAssociations": [
+        {
+          "entityId": "character-faramarz",
+          "role": "avenger",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-king-of-kabul",
+          "role": "king punished",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-shaghad",
+          "role": "body burned",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "place-kabul",
+          "role": "land punished",
+          "presence": "setting"
+        }
+      ]
+    },
+    {
+      "id": "event-10",
+      "label": "Rudabeh’s grief",
+      "summary": "Rudabeh refuses to eat in her grief; Zal tells her the pain of hunger will pass. On the seventh day her mind fails and she tries to eat a dead snake from the water; her maid takes it away, and when her mind returns she tells Zal his words were wise, and prays for Rostam’s soul.",
+      "order": 10,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-shqad-s07"
+      ],
+      "spoilerLevel": 4,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "entityAssociations": [
+        {
+          "entityId": "character-rudabeh",
+          "role": "mourning mother",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-zal",
+          "role": "husband who counsels",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    }
+  ],
+  "media": [
+    {
+      "id": "media-met-452655",
+      "type": "image",
+      "label": "Rostam falls into the pit of spears",
+      "url": "https://images.metmuseum.org/CRDImages/is/original/sf1974-290-30a.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/452655",
+      "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
+      "rights": {
+        "status": "verified_open_access_metadata",
+        "license": "CC0-1.0",
+        "statement": "The Met collection API marks the object Public Domain; the Met Open Access policy applies CC0 to eligible images and basic data. This does not license all prose on the website.",
+        "sourceUrl": "https://www.metmuseum.org/hubs/open-access",
+        "checkedAt": "2026-11-28"
+      },
+      "depictedEntityIds": [
+        "character-rostam",
+        "character-rakhsh"
+      ],
+      "depictedEventIds": [],
+      "depictedContext": {
+        "kind": "later_artwork_of_literary_narrative",
+        "worldId": "world-shahnameh",
+        "scope": "A later manuscript painting of a scene of this story, catalogued by the museum as “Rustam Falls in the Spear-Lined Pit”.",
+        "calendarDate": null
+      },
+      "creationDate": {
+        "label": "ca. 1330–40",
+        "year": 1305,
+        "calendar": null,
+        "precision": "year",
+        "approximate": true,
+        "refersTo": "artwork_creation",
+        "uncertaintyBounds": null,
+        "era": "CE",
+        "calendarStatus": "not_specified_in_catalogue_metadata"
+      },
+      "spoilerLevel": 4,
+      "status": "external_reference_metadata_verified",
+      "sourceIds": [
+        "src-met-452655",
+        "src-met-open-access"
+      ],
+      "catalogTitle": "\"Rustam Falls in the Spear-Lined Pit\", Folio from a Shahnama (Book of Kings)",
+      "accessionNumber": "1974.290.30",
+      "creditLine": "Bequest of Monroe C. Gutman, 1974",
+      "caption": "A manuscript painting of rostam falls into the pit of spears, ca. 1330–40.",
+      "altText": "Manuscript painting catalogued as \"Rustam Falls in the Spear-Lined Pit\"; detailed visual description pending image review.",
+      "altTextStatus": "draft_pending_visual_review",
+      "deliveryStatus": "external_reference_only_not_bundled",
+      "digitalCaptureDate": null,
+      "uploadDate": null,
+      "publicationDate": null,
+      "sharedAt": null,
+      "demoRenderEligibility": {
+        "allowed": false,
+        "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      }
+    },
+    {
+      "id": "media-met-452656",
+      "type": "image",
+      "label": "Rostam avenges his own death",
+      "url": "https://images.metmuseum.org/CRDImages/is/original/DP108578.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/452656",
+      "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
+      "rights": {
+        "status": "verified_open_access_metadata",
+        "license": "CC0-1.0",
+        "statement": "The Met collection API marks the object Public Domain; the Met Open Access policy applies CC0 to eligible images and basic data. This does not license all prose on the website.",
+        "sourceUrl": "https://www.metmuseum.org/hubs/open-access",
+        "checkedAt": "2026-11-28"
+      },
+      "depictedEntityIds": [
+        "character-rostam",
+        "character-shaghad"
+      ],
+      "depictedEventIds": [],
+      "depictedContext": {
+        "kind": "later_artwork_of_literary_narrative",
+        "worldId": "world-shahnameh",
+        "scope": "A later manuscript painting of a scene of this story, catalogued by the museum as “Rustam Avenges his Own Impending Death”.",
+        "calendarDate": null
+      },
+      "creationDate": {
+        "label": "ca. 1330–40",
+        "year": 1305,
+        "calendar": null,
+        "precision": "year",
+        "approximate": true,
+        "refersTo": "artwork_creation",
+        "uncertaintyBounds": null,
+        "era": "CE",
+        "calendarStatus": "not_specified_in_catalogue_metadata"
+      },
+      "spoilerLevel": 4,
+      "status": "external_reference_metadata_verified",
+      "sourceIds": [
+        "src-met-452656",
+        "src-met-open-access"
+      ],
+      "catalogTitle": "\"Rustam Avenges his Own Impending Death\", Folio from a Shahnama (Book of Kings)",
+      "accessionNumber": "1974.290.31",
+      "creditLine": "Bequest of Monroe C. Gutman, 1974",
+      "caption": "A manuscript painting of rostam avenges his own death, ca. 1330–40.",
+      "altText": "Manuscript painting catalogued as \"Rustam Avenges his Own Impending Death\"; detailed visual description pending image review.",
+      "altTextStatus": "draft_pending_visual_review",
+      "deliveryStatus": "external_reference_only_not_bundled",
+      "digitalCaptureDate": null,
+      "uploadDate": null,
+      "publicationDate": null,
+      "sharedAt": null,
+      "demoRenderEligibility": {
+        "allowed": false,
+        "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      }
+    },
+    {
+      "id": "media-met-452165",
+      "type": "image",
+      "label": "Rostam avenges his own death",
+      "url": "https://images.metmuseum.org/CRDImages/is/original/DP107171.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/452165",
+      "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
+      "rights": {
+        "status": "verified_open_access_metadata",
+        "license": "CC0-1.0",
+        "statement": "The Met collection API marks the object Public Domain; the Met Open Access policy applies CC0 to eligible images and basic data. This does not license all prose on the website.",
+        "sourceUrl": "https://www.metmuseum.org/hubs/open-access",
+        "checkedAt": "2026-11-28"
+      },
+      "depictedEntityIds": [
+        "character-rostam",
+        "character-shaghad"
+      ],
+      "depictedEventIds": [],
+      "depictedContext": {
+        "kind": "later_artwork_of_literary_narrative",
+        "worldId": "world-shahnameh",
+        "scope": "A later manuscript painting of a scene of this story, catalogued by the museum as “Rustam Avenges His Own Impending Death”.",
+        "calendarDate": null
+      },
+      "creationDate": {
+        "label": "ca. 1525–30",
+        "year": 1500,
+        "calendar": null,
+        "precision": "year",
+        "approximate": true,
+        "refersTo": "artwork_creation",
+        "uncertaintyBounds": null,
+        "era": "CE",
+        "calendarStatus": "not_specified_in_catalogue_metadata"
+      },
+      "spoilerLevel": 4,
+      "status": "external_reference_metadata_verified",
+      "sourceIds": [
+        "src-met-452165",
+        "src-met-open-access"
+      ],
+      "catalogTitle": "\"Rustam Avenges His Own Impending Death\", Folio 472r from the Shahnama (Book of Kings) of Shah Tahmasp",
+      "accessionNumber": "1970.301.56",
+      "creditLine": "Gift of Arthur A. Houghton Jr., 1970",
+      "caption": "A manuscript painting of rostam avenges his own death, ca. 1525–30.",
+      "altText": "Manuscript painting catalogued as \"Rustam Avenges His Own Impending Death\"; detailed visual description pending image review.",
+      "altTextStatus": "draft_pending_visual_review",
+      "deliveryStatus": "external_reference_only_not_bundled",
+      "digitalCaptureDate": null,
+      "uploadDate": null,
+      "publicationDate": null,
+      "sharedAt": null,
+      "demoRenderEligibility": {
+        "allowed": false,
+        "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      }
+    },
+    {
+      "id": "media-met-449688",
+      "type": "image",
+      "label": "Rostam shoots Shaghad through a plane tree",
+      "url": "https://images.metmuseum.org/CRDImages/is/original/DP215676.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/449688",
+      "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
+      "rights": {
+        "status": "verified_open_access_metadata",
+        "license": "CC0-1.0",
+        "statement": "The Met collection API marks the object Public Domain; the Met Open Access policy applies CC0 to eligible images and basic data. This does not license all prose on the website.",
+        "sourceUrl": "https://www.metmuseum.org/hubs/open-access",
+        "checkedAt": "2026-11-28"
+      },
+      "depictedEntityIds": [
+        "character-rostam",
+        "character-shaghad"
+      ],
+      "depictedEventIds": [],
+      "depictedContext": {
+        "kind": "later_artwork_of_literary_narrative",
+        "worldId": "world-shahnameh",
+        "scope": "A later manuscript painting of a scene of this story, catalogued by the museum as “Rustam Shoots His Half-brother Shaghad through a Plane Tree”.",
+        "calendarDate": null
+      },
+      "creationDate": {
+        "label": "dated 887 AH/1482 CE",
+        "year": 1482,
+        "calendar": null,
+        "precision": "year",
+        "approximate": false,
+        "refersTo": "artwork_creation",
+        "uncertaintyBounds": null,
+        "era": "CE",
+        "calendarStatus": "not_specified_in_catalogue_metadata"
+      },
+      "spoilerLevel": 4,
+      "status": "external_reference_metadata_verified",
+      "sourceIds": [
+        "src-met-449688",
+        "src-met-open-access"
+      ],
+      "catalogTitle": "\"Rustam Shoots His Half-brother Shaghad through a Plane Tree\", Folio from a Shahnama (Book of Kings) of Firdausi",
+      "accessionNumber": "40.38.2",
+      "creditLine": "Samuel D. Lee Fund, 1940",
+      "caption": "A manuscript painting of rostam shoots Shaghad through a plane tree, dated 887 AH/1482 CE.",
+      "altText": "Manuscript painting catalogued as \"Rustam Shoots His Half-brother Shaghad through a Plane Tree\"; detailed visual description pending image review.",
+      "altTextStatus": "draft_pending_visual_review",
+      "deliveryStatus": "external_reference_only_not_bundled",
+      "digitalCaptureDate": null,
+      "uploadDate": null,
+      "publicationDate": null,
+      "sharedAt": null,
+      "demoRenderEligibility": {
+        "allowed": false,
+        "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      }
+    }
+  ]
+}

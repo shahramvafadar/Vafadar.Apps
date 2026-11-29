@@ -223,12 +223,18 @@ public static class EvidenceManifest
     {
         ArgumentNullException.ThrowIfNull(path);
         var check = ContentCheck.File(path);
-        var file = JsonNode.Parse(File.ReadAllText(path)) as JsonObject ?? [];
+        if (Parse(path) is not { } file)
+        {
+            // A file that is not JSON has no claims to report; it is named as not usable, never a crash.
+            var problems = check.Problems.IsEmpty ? ["The file is not a JSON object."] : check.Problems;
+            return new(Path.GetFileNameWithoutExtension(path), CandidateHash(path), problems, []);
+        }
+
         var dataset = Text(file["datasetId"]) ?? Text(file["id"]) ?? Path.GetFileNameWithoutExtension(path);
 
         // The evidence entries, by the record they name.
         var entries = new Dictionary<string, List<(string Source, string Words, string Support)>>(StringComparer.Ordinal);
-        if (quotes is not null && File.Exists(quotes) && JsonNode.Parse(File.ReadAllText(quotes)) is JsonObject stated)
+        if (quotes is not null && Parse(quotes) is { } stated)
         {
             foreach (var entry in stated["quotes"] as JsonArray ?? [])
             {
@@ -243,7 +249,9 @@ public static class EvidenceManifest
         var approved = (previous?["claims"] as JsonArray ?? [])
             .Select(claim => (Id: Text(claim?["id"]), Approved: Text(claim?["approvedHash"])))
             .Where(claim => claim.Id is not null && claim.Approved is not null)
-            .ToDictionary(claim => claim.Id!, claim => claim.Approved!, StringComparer.Ordinal);
+            .GroupBy(claim => claim.Id!, StringComparer.Ordinal)
+            .Where(same => same.Select(claim => claim.Approved).Distinct(StringComparer.Ordinal).Count() == 1) // a claim named twice with two approvals carries none over
+            .ToDictionary(same => same.Key, same => same.First().Approved!, StringComparer.Ordinal);
 
         var saved = new Dictionary<string, string?>(StringComparer.Ordinal);
         string? Copy(string source)
@@ -341,6 +349,29 @@ public static class EvidenceManifest
     }
 
     private static string Review(JsonNode record, string? inherited = null) => Text(record["reviewStatus"]) ?? inherited ?? "unstated";
+
+    /// <summary>
+    /// Reads a file as a JSON object, or returns nothing when it is missing, not JSON or not an object – a broken
+    /// file of quotes or an earlier manifest is then simply not there, and a broken collection is reported unusable.
+    /// </summary>
+    /// <param name="path">The file.</param>
+    public static JsonObject? Parse(string path)
+    {
+        ArgumentNullException.ThrowIfNull(path);
+        if (!File.Exists(path))
+        {
+            return null;
+        }
+
+        try
+        {
+            return JsonNode.Parse(File.ReadAllText(path)) as JsonObject;
+        }
+        catch (System.Text.Json.JsonException)
+        {
+            return null;
+        }
+    }
 
     private static string? Text(JsonNode? node) => node is JsonValue value && value.TryGetValue<string>(out var text) ? text : null;
 

@@ -1,0 +1,1177 @@
+{
+  "schemaVersion": "dastan-pilot-0.2",
+  "datasetId": "ramayana",
+  "worldId": "world-ramayana",
+  "subjectId": "story-ramayana",
+  "documentVersion": "0.1",
+  "preparedAt": "2026-11-28",
+  "status": "source_backed_editorial_sample_complete_arc",
+  "editionContext": {
+    "id": "edition-archive-ramayana-2026-11-28",
+    "workId": "work-ramayana",
+    "baseText": "Ralph T. H. Griffith, The Rámáyan of Válmíki, translated into English verse (1870–74), Project Gutenberg text at the Internet Archive.",
+    "baseUrl": "https://archive.org/details/thermyanofvlmkit24869gut",
+    "criticalPrintEdition": "Not independently established for this online transcription.",
+    "scope": "The six books of Valmiki’s Ramayana in Griffith’s translation, one scene for each chosen canto; the many episodes between are left out.",
+    "evidencePolicy": "Use the words of Griffith’s public-domain translation; every scene quotes the title of its canto with its first lines.",
+    "calendarMapping": null,
+    "summaryLanguage": "English",
+    "translationPolicy": "Original English paraphrases prepared for this collection; not a quoted modern translation.",
+    "editorialReview": "A specialist edition and verse-locator check remains pending before release."
+  },
+  "spoilerPolicy": {
+    "kind": "minimum_reader_progress_level",
+    "levels": [
+      {
+        "level": 0,
+        "label": "Rama and Sita"
+      },
+      {
+        "level": 1,
+        "label": "The exile"
+      },
+      {
+        "level": 2,
+        "label": "The abduction"
+      },
+      {
+        "level": 3,
+        "label": "Hanuman"
+      },
+      {
+        "level": 4,
+        "label": "The war of Lanka"
+      }
+    ],
+    "defaultLevel": 0,
+    "rule": "Show a record only when spoilerLevel is at or below the selected boundary and all other publication/access checks pass. Recompute graph layout, labels, counts, media and recommendations after filtering."
+  },
+  "publication": {
+    "state": "published_revision",
+    "localDemoAllowed": true,
+    "publicReleaseApproved": true,
+    "revision": {
+      "number": 1,
+      "publishedAt": "2026-11-29"
+    },
+    "history": [
+      {
+        "number": 1,
+        "publishedAt": "2026-11-29",
+        "note": "The first publication, on the owner's decision D-104.",
+        "changes": []
+      }
+    ]
+  },
+  "inputContract": {
+    "rawDatasetPubliclyServable": false,
+    "reviewerFilesPubliclyServable": false
+  },
+  "sources": [
+    {
+      "id": "src-archive-ramayana-index",
+      "title": "Internet Archive: Griffith, The Rámáyan of Válmíki, its sections",
+      "url": "https://archive.org/details/thermyanofvlmkit24869gut",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-archive-ramayana-s01",
+      "title": "Internet Archive: Griffith, The Rámáyan of Válmíki, Book I",
+      "url": "https://archive.org/details/thermyanofvlmkit24869gut",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "Griffith, The Rámáyan of Válmíki, Book I"
+    },
+    {
+      "id": "src-archive-ramayana-s02",
+      "title": "Internet Archive: Griffith, The Rámáyan of Válmíki, Book II",
+      "url": "https://archive.org/details/thermyanofvlmkit24869gut",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "Griffith, The Rámáyan of Válmíki, Book II"
+    },
+    {
+      "id": "src-archive-ramayana-s03",
+      "title": "Internet Archive: Griffith, The Rámáyan of Válmíki, Book III",
+      "url": "https://archive.org/details/thermyanofvlmkit24869gut",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "Griffith, The Rámáyan of Válmíki, Book III"
+    },
+    {
+      "id": "src-archive-ramayana-s04",
+      "title": "Internet Archive: Griffith, The Rámáyan of Válmíki, Book IV",
+      "url": "https://archive.org/details/thermyanofvlmkit24869gut",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "Griffith, The Rámáyan of Válmíki, Book IV"
+    },
+    {
+      "id": "src-archive-ramayana-s05",
+      "title": "Internet Archive: Griffith, The Rámáyan of Válmíki, Book V",
+      "url": "https://archive.org/details/thermyanofvlmkit24869gut",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "Griffith, The Rámáyan of Válmíki, Book V"
+    },
+    {
+      "id": "src-archive-ramayana-s06",
+      "title": "Internet Archive: Griffith, The Rámáyan of Válmíki, Book VI",
+      "url": "https://archive.org/details/thermyanofvlmkit24869gut",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "Griffith, The Rámáyan of Válmíki, Book VI"
+    }
+  ],
+  "entities": [
+    {
+      "id": "work-ramayana",
+      "type": "Work",
+      "kinds": [
+        "poem"
+      ],
+      "label": "The Ramayana",
+      "summary": "Valmiki’s Sanskrit epic of Rama, prince of Ayodhya, and his wife Sita; in Ralph T. H. Griffith’s English verse translation (1870–74).",
+      "sourceIds": [
+        "src-archive-ramayana-index",
+        "src-archive-ramayana-s01"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "creator",
+          "entityId": "person-valmiki"
+        }
+      ]
+    },
+    {
+      "id": "person-valmiki",
+      "type": "Person",
+      "kinds": [
+        "poet"
+      ],
+      "label": "Valmiki",
+      "summary": "The sage to whom tradition ascribes the Ramayana; the first canto of the poem tells how Narad told him its story.",
+      "sourceIds": [
+        "src-archive-ramayana-index",
+        "src-archive-ramayana-s01"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "knownFor",
+          "text": "The poet of the Ramayana."
+        }
+      ]
+    },
+    {
+      "id": "story-ramayana",
+      "type": "NarrativeArc",
+      "kinds": [
+        "heroicTale"
+      ],
+      "label": "The story of Rama",
+      "summary": "Rama, son of king Dasaratha of Ayodhya, wins Sita by breaking the bow of Shiva at the court of king Janak.",
+      "sourceIds": [
+        "src-archive-ramayana-index"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "partOf",
+          "entityId": "work-ramayana"
+        }
+      ]
+    },
+    {
+      "id": "character-rama",
+      "type": "Character",
+      "kinds": [
+        "hero"
+      ],
+      "label": "Rama",
+      "summary": "The prince of Ayodhya, son of king Dasaratha, who wins Sita by breaking the great bow.",
+      "sourceIds": [
+        "src-archive-ramayana-s01"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Prince of Ayodhya"
+        }
+      ]
+    },
+    {
+      "id": "character-sita",
+      "type": "Character",
+      "kinds": [
+        "royal"
+      ],
+      "label": "Sita",
+      "summary": "The daughter of king Janak, whom Rama wins as his wife by breaking the great bow.",
+      "sourceIds": [
+        "src-archive-ramayana-s01"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Wife of Rama"
+        }
+      ]
+    },
+    {
+      "id": "character-lakshman",
+      "type": "Character",
+      "kinds": [
+        "hero"
+      ],
+      "label": "Lakshman",
+      "summary": "Rama’s brother, who follows him into exile.",
+      "sourceIds": [
+        "src-archive-ramayana-s02"
+      ],
+      "spoilerLevel": 1,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Brother of Rama"
+        }
+      ]
+    },
+    {
+      "id": "character-dasaratha",
+      "type": "Character",
+      "kinds": [
+        "king"
+      ],
+      "label": "Dasaratha",
+      "summary": "The king of Ayodhya, father of Rama and his three brothers.",
+      "sourceIds": [
+        "src-archive-ramayana-s01"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "King of Ayodhya"
+        }
+      ]
+    },
+    {
+      "id": "character-kaikeyi",
+      "type": "Character",
+      "kinds": [
+        "royal"
+      ],
+      "label": "Kaikeyi",
+      "summary": "The queen who demands Rama’s exile and her son Bharat’s succession.",
+      "sourceIds": [
+        "src-archive-ramayana-s02"
+      ],
+      "spoilerLevel": 1,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Queen"
+        }
+      ]
+    },
+    {
+      "id": "character-bharat",
+      "type": "Character",
+      "kinds": [
+        "royal"
+      ],
+      "label": "Bharat",
+      "summary": "Rama’s brother, who refuses the throne and rules in his name with his sandals.",
+      "sourceIds": [
+        "src-archive-ramayana-s02"
+      ],
+      "spoilerLevel": 1,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Brother of Rama"
+        }
+      ]
+    },
+    {
+      "id": "character-janak",
+      "type": "Character",
+      "kinds": [
+        "king"
+      ],
+      "label": "Janak",
+      "summary": "The king of Videha, father of Sita, keeper of the great bow.",
+      "sourceIds": [
+        "src-archive-ramayana-s01"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "King of Videha"
+        }
+      ]
+    },
+    {
+      "id": "character-ravana",
+      "type": "Character",
+      "kinds": [
+        "demon"
+      ],
+      "label": "Ravana",
+      "summary": "The ten-headed Rakshas king of Lanka, who carries off Sita.",
+      "sourceIds": [
+        "src-archive-ramayana-s03"
+      ],
+      "spoilerLevel": 2,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "King of Lanka"
+        }
+      ]
+    },
+    {
+      "id": "character-jatayus",
+      "type": "AnimalCharacter",
+      "kinds": [
+        "creature"
+      ],
+      "label": "Jatayus",
+      "summary": "The old vulture king who fights Ravana to save Sita.",
+      "sourceIds": [
+        "src-archive-ramayana-s03"
+      ],
+      "spoilerLevel": 2,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Vulture king"
+        }
+      ]
+    },
+    {
+      "id": "character-sugriva",
+      "type": "AnimalCharacter",
+      "kinds": [
+        "creature"
+      ],
+      "label": "Sugriva",
+      "summary": "The exiled monkey king, Rama’s ally against his brother Bali and against Ravana.",
+      "sourceIds": [
+        "src-archive-ramayana-s04"
+      ],
+      "spoilerLevel": 3,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Monkey king"
+        }
+      ]
+    },
+    {
+      "id": "character-bali",
+      "type": "AnimalCharacter",
+      "kinds": [
+        "creature"
+      ],
+      "label": "Bali",
+      "summary": "Sugriva’s brother and rival, killed by Rama.",
+      "sourceIds": [
+        "src-archive-ramayana-s04"
+      ],
+      "spoilerLevel": 3,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Monkey king"
+        }
+      ]
+    },
+    {
+      "id": "character-hanuman",
+      "type": "AnimalCharacter",
+      "kinds": [
+        "creature"
+      ],
+      "label": "Hanuman",
+      "summary": "The monkey hero who leaps the sea, finds Sita and burns Lanka.",
+      "sourceIds": [
+        "src-archive-ramayana-s05"
+      ],
+      "spoilerLevel": 3,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Monkey hero"
+        }
+      ]
+    },
+    {
+      "id": "character-kumbhakarna",
+      "type": "Character",
+      "kinds": [
+        "demon"
+      ],
+      "label": "Kumbhakarna",
+      "summary": "Ravana’s giant brother, woken to fight and killed.",
+      "sourceIds": [
+        "src-archive-ramayana-s06"
+      ],
+      "spoilerLevel": 4,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Brother of Ravana"
+        }
+      ]
+    },
+    {
+      "id": "place-ayodhya",
+      "type": "NarrativePlace",
+      "kinds": [
+        "capital"
+      ],
+      "label": "Ayodhya",
+      "summary": "The royal city of Dasaratha and Rama.",
+      "sourceIds": [
+        "src-archive-ramayana-s01"
+      ],
+      "spoilerLevel": 0
+    },
+    {
+      "id": "place-lanka",
+      "type": "NarrativePlace",
+      "kinds": [
+        "city"
+      ],
+      "label": "Lanka",
+      "summary": "Ravana’s city across the sea.",
+      "sourceIds": [
+        "src-archive-ramayana-s05"
+      ],
+      "spoilerLevel": 3
+    }
+  ],
+  "relations": [
+    {
+      "id": "relation-01",
+      "from": "character-dasaratha",
+      "to": "character-rama",
+      "type": "parentOf",
+      "label": "Father of",
+      "sourceIds": [
+        "src-archive-ramayana-s01"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-ramayana",
+        "eventIds": [
+          "event-01"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "directed"
+    },
+    {
+      "id": "relation-02",
+      "from": "character-rama",
+      "to": "character-sita",
+      "type": "spouseOf",
+      "label": "Husband and wife",
+      "sourceIds": [
+        "src-archive-ramayana-s01"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-ramayana",
+        "eventIds": [
+          "event-02"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "symmetric"
+    },
+    {
+      "id": "relation-03",
+      "from": "character-janak",
+      "to": "character-sita",
+      "type": "parentOf",
+      "label": "Father of",
+      "sourceIds": [
+        "src-archive-ramayana-s01"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-ramayana",
+        "eventIds": [
+          "event-02"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "directed"
+    },
+    {
+      "id": "relation-04",
+      "from": "character-rama",
+      "to": "character-ravana",
+      "type": "opponentOf",
+      "label": "Foes",
+      "sourceIds": [
+        "src-archive-ramayana-s03"
+      ],
+      "spoilerLevel": 2,
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-ramayana",
+        "eventIds": [
+          "event-07"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "symmetric"
+    },
+    {
+      "id": "relation-05",
+      "from": "character-sugriva",
+      "to": "character-bali",
+      "type": "siblingOf",
+      "label": "Brothers",
+      "sourceIds": [
+        "src-archive-ramayana-s04"
+      ],
+      "spoilerLevel": 3,
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-ramayana",
+        "eventIds": [
+          "event-09"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "symmetric"
+    }
+  ],
+  "events": [
+    {
+      "id": "event-01",
+      "label": "The birth of the princes",
+      "summary": "King Dasaratha’s sacrifice is rewarded with four sons: Rama, Bharat, Lakshman and Satrughna.",
+      "order": 1,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-archive-ramayana-s01"
+      ],
+      "spoilerLevel": 0,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "entityAssociations": [
+        {
+          "entityId": "character-dasaratha",
+          "role": "father",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-rama",
+          "role": "son",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "place-ayodhya",
+          "role": "city",
+          "presence": "setting"
+        }
+      ]
+    },
+    {
+      "id": "event-02",
+      "label": "The breaking of the bow",
+      "summary": "At the court of king Janak, Rama bends and breaks the great bow, and wins Sita.",
+      "order": 2,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-archive-ramayana-s01"
+      ],
+      "spoilerLevel": 0,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "entityAssociations": [
+        {
+          "entityId": "character-rama",
+          "role": "hero",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-janak",
+          "role": "king",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-sita",
+          "role": "bride",
+          "presence": "mentioned_only"
+        }
+      ]
+    },
+    {
+      "id": "event-03",
+      "label": "The queen’s demand",
+      "summary": "On the eve of Rama’s consecration, queen Kaikeyi, stirred by her maid, demands the two boons the king once promised: Rama’s exile and Bharat’s rule.",
+      "order": 3,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-archive-ramayana-s02"
+      ],
+      "spoilerLevel": 1,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "entityAssociations": [
+        {
+          "entityId": "character-kaikeyi",
+          "role": "queen",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-dasaratha",
+          "role": "king bound by his word",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-04",
+      "label": "Rama’s departure",
+      "summary": "Rama, Sita and Lakshman bow at the king’s feet and go into exile.",
+      "order": 4,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-archive-ramayana-s02"
+      ],
+      "spoilerLevel": 1,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "entityAssociations": [
+        {
+          "entityId": "character-rama",
+          "role": "exile",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-sita",
+          "role": "wife",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-lakshman",
+          "role": "brother",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-dasaratha",
+          "role": "father",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-05",
+      "label": "The sandals",
+      "summary": "Bharat refuses the throne, finds Rama in the forest and goes back to rule in his name with his sandals.",
+      "order": 5,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-archive-ramayana-s02"
+      ],
+      "spoilerLevel": 1,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "entityAssociations": [
+        {
+          "entityId": "character-bharat",
+          "role": "brother",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-rama",
+          "role": "exile",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-06",
+      "label": "The wondrous deer",
+      "summary": "A golden deer appears near the hermitage; Sita gazes on it and longs for it.",
+      "order": 6,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-archive-ramayana-s03"
+      ],
+      "spoilerLevel": 2,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "entityAssociations": [
+        {
+          "entityId": "character-sita",
+          "role": "wife",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-rama",
+          "role": "husband",
+          "presence": "mentioned_only"
+        }
+      ]
+    },
+    {
+      "id": "event-07",
+      "label": "Sita carried off",
+      "summary": "With Rama and Lakshman drawn away, Ravana stands before Sita in his giant form and carries her off.",
+      "order": 7,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-archive-ramayana-s03"
+      ],
+      "spoilerLevel": 2,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "entityAssociations": [
+        {
+          "entityId": "character-ravana",
+          "role": "abductor",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-sita",
+          "role": "wife carried off",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-08",
+      "label": "Jatayus",
+      "summary": "The vulture Jatayus wakes and fights the ravisher; he falls, and dies telling Rama what he saw.",
+      "order": 8,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-archive-ramayana-s03"
+      ],
+      "spoilerLevel": 2,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "entityAssociations": [
+        {
+          "entityId": "character-jatayus",
+          "role": "defender",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-ravana",
+          "role": "abductor",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-09",
+      "label": "The fall of Bali",
+      "summary": "Rama allies with the exiled monkey king Sugriva and kills his brother Bali.",
+      "order": 9,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-archive-ramayana-s04"
+      ],
+      "spoilerLevel": 3,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "entityAssociations": [
+        {
+          "entityId": "character-rama",
+          "role": "ally",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-sugriva",
+          "role": "monkey king",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-bali",
+          "role": "rival killed",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-10",
+      "label": "Hanuman’s leap",
+      "summary": "Hanuman leaps across the sea to Lanka to find the captive.",
+      "order": 10,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-archive-ramayana-s05"
+      ],
+      "spoilerLevel": 3,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "entityAssociations": [
+        {
+          "entityId": "character-hanuman",
+          "role": "messenger",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "place-lanka",
+          "role": "city",
+          "presence": "setting"
+        }
+      ]
+    },
+    {
+      "id": "event-11",
+      "label": "Rama’s ring",
+      "summary": "Hanuman finds Sita in Ravana’s grove and gives her Rama’s ring as a token.",
+      "order": 11,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-archive-ramayana-s05"
+      ],
+      "spoilerLevel": 3,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "entityAssociations": [
+        {
+          "entityId": "character-hanuman",
+          "role": "messenger",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-sita",
+          "role": "captive",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-12",
+      "label": "The burning of Lanka",
+      "summary": "With his tail set on fire, Hanuman burns the city of Lanka.",
+      "order": 12,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-archive-ramayana-s05"
+      ],
+      "spoilerLevel": 3,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "entityAssociations": [
+        {
+          "entityId": "character-hanuman",
+          "role": "monkey hero",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "place-lanka",
+          "role": "city",
+          "presence": "setting"
+        }
+      ]
+    },
+    {
+      "id": "event-13",
+      "label": "The ocean threatened",
+      "summary": "Rama threatens the ocean with his arrows until it lets the army build a bridge.",
+      "order": 13,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-archive-ramayana-s06"
+      ],
+      "spoilerLevel": 4,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "entityAssociations": [
+        {
+          "entityId": "character-rama",
+          "role": "hero",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-14",
+      "label": "Kumbhakarna’s death",
+      "summary": "Ravana’s giant brother is woken to fight and is killed.",
+      "order": 14,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-archive-ramayana-s06"
+      ],
+      "spoilerLevel": 4,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "entityAssociations": [
+        {
+          "entityId": "character-kumbhakarna",
+          "role": "giant killed",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-rama",
+          "role": "hero",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-15",
+      "label": "Ravana’s death",
+      "summary": "In the last battle Rama kills Ravana.",
+      "order": 15,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-archive-ramayana-s06"
+      ],
+      "spoilerLevel": 4,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "entityAssociations": [
+        {
+          "entityId": "character-rama",
+          "role": "victor",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-ravana",
+          "role": "king killed",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-16",
+      "label": "The consecration",
+      "summary": "Rama returns to Ayodhya, meets Bharat, and is consecrated king.",
+      "order": 16,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-archive-ramayana-s06"
+      ],
+      "spoilerLevel": 4,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "entityAssociations": [
+        {
+          "entityId": "character-rama",
+          "role": "king",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-bharat",
+          "role": "brother",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "place-ayodhya",
+          "role": "city",
+          "presence": "setting"
+        }
+      ]
+    }
+  ],
+  "media": []
+}

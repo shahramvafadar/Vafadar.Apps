@@ -1,8 +1,8 @@
 {
   "formatVersion": "dastan-kinds-translation-0.1",
   "language": "fa",
-  "review": "draft",
-  "note": "Persian names and meanings of the kinds; nobody has reviewed them yet.",
+  "review": "reviewed",
+  "note": "Persian names and meanings of the kinds; nobody has reviewed them yet. Taken as reviewed on the owner's decision D-104 of 2026-11-29.",
   "kinds": {
     "war": {
       "label": "جنگ",
@@ -439,6 +439,14 @@
     "lawsuit": {
       "label": "دعوای حقوقی",
       "meaning": "پرونده‌ای که به دادگاه برده می‌شود، با رأی و فرجام‌خواهی‌اش."
+    },
+    "geologicPeriod": {
+      "label": "دورهٔ زمین‌شناختی",
+      "meaning": "بازه‌ای از تاریخ زمین که زمین‌شناسان با سنگ‌هایش نام می‌نهند و تاریخ‌گذاری می‌کنند: کرتاسه، پالئوژن."
+    },
+    "geologicFeature": {
+      "label": "پدیدهٔ زمین‌شناختی",
+      "meaning": "شکلی از زمین که نیروهای زمین یا یک برخورد ساخته‌اند: دهانه، انبوه گدازه‌ها، گسل."
     }
   }
 }

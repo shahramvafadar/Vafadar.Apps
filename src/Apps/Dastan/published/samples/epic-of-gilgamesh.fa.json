@@ -1,0 +1,253 @@
+{
+  "formatVersion": "dastan-translation-0.1",
+  "datasetId": "epic-of-gilgamesh",
+  "language": "fa",
+  "review": "reviewed",
+  "note": "Persian text of the collection of The Epic of Gilgamesh, drafted from its English summaries; nobody has reviewed it yet. It translates the editors’ summaries, not the poem. Taken as reviewed on the owner's decision D-104 of 2026-11-29.",
+  "readingStages": {
+    "0": "گیلگمش و انکیدو",
+    "1": "خومبابا و گاو آسمان",
+    "2": "مرگ انکیدو",
+    "3": "اوتانپیشتیم و گیاه"
+  },
+  "entities": {
+    "work-epic-of-gilgamesh": {
+      "label": "حماسهٔ گیلگمش",
+      "summary": "حماسهٔ بابلی گیلگمش در دوازده لوح، شناخته از پاره‌های کتابخانه‌های نبو و آشوربانیپال در نینوا که اکنون در موزهٔ بریتانیاست."
+    },
+    "person-wallis-budge": {
+      "label": "ای. ای. والیس باج",
+      "summary": "نگهبان آثار مصری و آشوری موزهٔ بریتانیا که دوازده لوح را در ۱۹۲۰ شرح داد؛ سرایندگان حماسه شناخته نیستند."
+    },
+    "story-epic-of-gilgamesh": {
+      "label": "حماسهٔ گیلگمش",
+      "summary": "گیلگمش، شاه اِرِک، که دو سوم خداست، بر مردمش ستم می‌کند؛ خدایان مرد وحشی، انکیدو، را می‌سازند که دوست او می‌شود."
+    },
+    "character-gilgamesh-of-the-epic": {
+      "label": "گیلگمش",
+      "summary": "شاه اِرِک در حماسه، دو سوم خدا و یک سوم آدمی، که باروی آن را می‌سازد.",
+      "facts": {
+        "role": "شاه اِرِک"
+      }
+    },
+    "character-enkidu-of-the-epic": {
+      "label": "انکیدو",
+      "summary": "مرد وحشی که ایزدبانو آرورو از گل می‌سازد و دوست گیلگمش می‌شود.",
+      "facts": {
+        "role": "دوست گیلگمش"
+      }
+    },
+    "character-hunter-of-the-epic": {
+      "label": "شکارچی",
+      "summary": "انکیدو را می‌یابد که جانوران را از دام‌هایش می‌رهاند و زنی را می‌آورد که او را از بیابان بیرون می‌کشد.",
+      "facts": {
+        "role": "شکارچی"
+      }
+    },
+    "character-khumbaba": {
+      "label": "خومبابا",
+      "summary": "نگهبان جنگل سدر، با صدایی چون غرش توفان، که گیلگمش و انکیدو بر او چیره می‌شوند.",
+      "facts": {
+        "role": "نگهبان سدرها"
+      }
+    },
+    "character-ishtar-of-the-epic": {
+      "label": "ایشتر",
+      "summary": "ایزدبانویی که از گیلگمش می‌خواهد دلدارش باشد و چون پاسخ نمی‌شنود، گاو آسمان را بر او برمی‌انگیزد.",
+      "facts": {
+        "role": "ایزدبانو"
+      }
+    },
+    "character-bull-of-heaven": {
+      "label": "گاو آسمان",
+      "summary": "گاوی که آنو به خواست ایشتر می‌سازد و گیلگمش و انکیدو آن را می‌کشند.",
+      "facts": {
+        "role": "گاو خدایان"
+      }
+    },
+    "character-siduri": {
+      "label": "سیدوری",
+      "summary": "ایزدبانویی در کاخش کنار دریا که از گیلگمشِ راه‌فرسوده می‌پرسد.",
+      "facts": {
+        "role": "ایزدبانوی کنار دریا"
+      }
+    },
+    "character-ur-shanabi": {
+      "label": "اورشنابی",
+      "summary": "قایقران اوتانپیشتیم که گیلگمش را از آب‌های مرگ می‌گذراند.",
+      "facts": {
+        "role": "قایقران"
+      }
+    },
+    "character-uta-napishtim": {
+      "label": "اوتانپیشتیم",
+      "summary": "نیای گیلگمش که گیلگمش هراسان از مرگ به جست‌وجوی او می‌رود.",
+      "facts": {
+        "role": "نیای گیلگمش"
+      }
+    },
+    "character-serpent-of-the-epic": {
+      "label": "مار",
+      "summary": "گیاه جوانی را می‌بوید و هنگامی که گیلگمش آب‌تنی می‌کند آن را می‌بلعد.",
+      "facts": {
+        "role": "ربایندهٔ گیاه"
+      }
+    },
+    "place-erech-of-the-epic": {
+      "label": "اِرِک حماسه",
+      "summary": "شهر گیلگمش که باروی آن را ساخت."
+    },
+    "place-cedar-forest": {
+      "label": "جنگل سدر",
+      "summary": "جنگل سدرها زیر نگهبانی خومبابا."
+    },
+    "place-uruk": {
+      "label": "اوروک",
+      "summary": "شهری که در هزارهٔ چهارم پیش از میلاد مهم بود و حدود ۳۲۰۰ پیش از میلاد نزدیک ۲۵۰ هکتار وسعت داشت."
+    }
+  },
+  "relations": {
+    "relation-01": {
+      "label": "دوستان"
+    },
+    "relation-place-erech-of-the-epic-possibly-same-as-place-uruk": {
+      "label": "همسان‌پنداشته با"
+    }
+  },
+  "events": {
+    "event-01": {
+      "label": "شاه اِرِک",
+      "summary": "گیلگمش که همه چیز را می‌دانست و دور سفر کرده بود، باروی اِرِک و پرستشگاه اِانا را ساخت؛ دو سوم او خدا بود. چنان مردمش را به رنج کشید که به خدایان زاری کردند.",
+      "roles": {
+        "character-gilgamesh-of-the-epic": "شاه",
+        "place-erech-of-the-epic": "شهر"
+      }
+    },
+    "event-02": {
+      "label": "آفرینش انکیدو",
+      "summary": "به فرمان خدایان، ایزدبانو آرورو هماوردی از گل می‌سازد: انکیدو، پوشیده از مو، که با غزالان گیاه می‌خورد و با گاوان وحشی آب می‌نوشد.",
+      "roles": {
+        "character-enkidu-of-the-epic": "مرد وحشی"
+      }
+    },
+    "event-03": {
+      "label": "شکارچی و زن",
+      "summary": "شکارچی انکیدو را می‌یابد که جانوران را از دام‌هایش می‌رهاند؛ به پند گیلگمش زنی را به آبشخور می‌برد، و انکیدو جانوران را برای او رها می‌کند.",
+      "roles": {
+        "character-hunter-of-the-epic": "شکارچی",
+        "character-enkidu-of-the-epic": "مرد وحشی",
+        "character-gilgamesh-of-the-epic": "شاه پنددهنده"
+      }
+    },
+    "event-04": {
+      "label": "دوستان",
+      "summary": "انکیدو به اِرِک می‌آید؛ گیلگمش او را در خواب دیده است، و دو پهلوان نیرومند دوستان بزرگ می‌شوند.",
+      "roles": {
+        "character-gilgamesh-of-the-epic": "دوست",
+        "character-enkidu-of-the-epic": "دوست"
+      }
+    },
+    "event-05": {
+      "label": "چیرگی بر خومبابا",
+      "summary": "دو پهلوان به جنگ خومبابا، نگهبان جنگل سدر، می‌روند؛ به رغم خواب‌های انکیدو بر او چیره می‌شوند و پیروز به اِرِک بازمی‌گردند.",
+      "roles": {
+        "character-gilgamesh-of-the-epic": "پهلوان",
+        "character-enkidu-of-the-epic": "پهلوان",
+        "character-khumbaba": "نگهبان شکست‌خورده",
+        "place-cedar-forest": "جنگل"
+      }
+    },
+    "event-06": {
+      "label": "نپذیرفتن ایشتر",
+      "summary": "ایشتر از گیلگمش می‌خواهد دلدارش باشد؛ او با سخنی دراز از سرنوشت دلدادگان او پاسخ می‌دهد.",
+      "roles": {
+        "character-ishtar-of-the-epic": "ایزدبانوی نپذیرفته",
+        "character-gilgamesh-of-the-epic": "شاهی که نمی‌پذیرد"
+      }
+    },
+    "event-07": {
+      "label": "گاو آسمان",
+      "summary": "به خواست ایشتر، آنو گاو آسمان را می‌سازد که مردم را می‌کشد؛ انکیدو دم آن را می‌گیرد و با هم آن را می‌کشند.",
+      "roles": {
+        "character-enkidu-of-the-epic": "پهلوان",
+        "character-gilgamesh-of-the-epic": "پهلوان",
+        "character-bull-of-heaven": "گاو کشته",
+        "character-ishtar-of-the-epic": "ایزدبانو"
+      }
+    },
+    "event-08": {
+      "label": "مرگ انکیدو",
+      "summary": "انکیدو پس از خوابی شوم ده روز بستری می‌شود و می‌میرد؛ گیلگمش باور نمی‌کند.",
+      "roles": {
+        "character-enkidu-of-the-epic": "دوستی که می‌میرد",
+        "character-gilgamesh-of-the-epic": "سوگوار"
+      }
+    },
+    "event-09": {
+      "label": "سرگردانی گیلگمش",
+      "summary": "گیلگمش در اندوه تلخ و هراسان از مرگ در کشور سرگردان می‌شود و به جست‌وجوی نیایش اوتانپیشتیم راه می‌افتد.",
+      "roles": {
+        "character-gilgamesh-of-the-epic": "سرگردان",
+        "character-uta-napishtim": "نیای جسته"
+      }
+    },
+    "event-10": {
+      "label": "سیدوری",
+      "summary": "از کوه تاریک و باغی با درختان گوهرین به کاخ ایزدبانو سیدوری کنار دریا می‌رسد که در را به روی مسافر ژنده‌پوش می‌بندد و سپس می‌پرسد چرا اندوهگین است.",
+      "roles": {
+        "character-gilgamesh-of-the-epic": "مسافر",
+        "character-siduri": "ایزدبانو"
+      }
+    },
+    "event-11": {
+      "label": "گذر از آب‌های مرگ",
+      "summary": "سیدوری او را نزد اورشنابی، قایقران اوتانپیشتیم، می‌فرستد؛ یک ماه و پانزده روز می‌رانند و از آب‌های مرگ می‌گذرند.",
+      "roles": {
+        "character-gilgamesh-of-the-epic": "مسافر",
+        "character-ur-shanabi": "قایقران"
+      }
+    },
+    "event-12": {
+      "label": "داستان توفان",
+      "summary": "اوتانپیشتیم داستان توفان را برای گیلگمش می‌گوید و اینکه چگونه خدایان او را جاودانه کردند.",
+      "roles": {
+        "character-uta-napishtim": "گوینده",
+        "character-gilgamesh-of-the-epic": "شنونده"
+      }
+    },
+    "event-13": {
+      "label": "خواب",
+      "summary": "گیلگمش باید بیدار بماند، اما خواب در دم بر او چیره می‌شود؛ اوتانپیشتیم او را لمس می‌کند و بیدار می‌شود.",
+      "roles": {
+        "character-gilgamesh-of-the-epic": "خفته",
+        "character-uta-napishtim": "آزماینده"
+      }
+    },
+    "event-14": {
+      "label": "گیاه و مار",
+      "summary": "اوتانپیشتیم از گیاهی در ژرفای دریا با او می‌گوید؛ گیلگمش آن را برمی‌آورد، اما در راه بازگشت هنگامی که آب‌تنی می‌کند ماری بوی آن را می‌برد و آن را می‌بلعد.",
+      "roles": {
+        "character-gilgamesh-of-the-epic": "جوینده",
+        "character-serpent-of-the-epic": "رباینده",
+        "character-ur-shanabi": "همراه"
+      }
+    },
+    "event-15": {
+      "label": "بازگشت به باروی اِرِک",
+      "summary": "گیلگمش و اورشنابی به شهر باروبند اِرِک می‌رسند، و گیلگمش از قایقران می‌خواهد بر باروی آن برآید.",
+      "roles": {
+        "character-gilgamesh-of-the-epic": "شاه بازگشته",
+        "character-ur-shanabi": "همراه",
+        "place-erech-of-the-epic": "شهر"
+      }
+    },
+    "event-16": {
+      "label": "روان انکیدو",
+      "summary": "گیلگمش در جست‌وجوی راز جاودانگی میان مردگان، از خدایان می‌خواهد انکیدو را برآورند؛ اِآ از نرگال می‌خواهد سوراخی در زمین بگشاید، و روان او چون دمی از باد برمی‌آید.",
+      "roles": {
+        "character-gilgamesh-of-the-epic": "جوینده",
+        "character-enkidu-of-the-epic": "روان برآمده"
+      }
+    }
+  }
+}

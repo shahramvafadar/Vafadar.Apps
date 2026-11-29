@@ -2,8 +2,8 @@
   "formatVersion": "dastan-translation-0.1",
   "datasetId": "rostam-and-sohrab",
   "language": "fa",
-  "review": "draft",
-  "note": "Persian text of the collection of Rostam and Sohrab, drafted from its English summaries; nobody has reviewed it yet. The Persian names of the entities taken over from the pilot are in the sample itself (labelFa). It translates the editors’ summaries, not the poem.",
+  "review": "reviewed",
+  "note": "Persian text of the collection of Rostam and Sohrab, drafted from its English summaries; nobody has reviewed it yet. The Persian names of the entities taken over from the pilot are in the sample itself (labelFa). It translates the editors’ summaries, not the poem. Taken as reviewed on the owner's decision D-104 of 2026-11-29.",
   "readingStages": {
     "0": "آغاز و آشنایی",
     "1": "دیدار در سمنگان",
@@ -680,7 +680,7 @@
       "label": "راه سهراب به سوی پدر",
       "summary": "سهراب چگونه درمی‌یابد پدرش کیست، و این دانستن چگونه به لشکرکشی به ایران می‌انجامد.",
       "notes": {
-        "event-09": "هرچه پس از این می‌آید از همین پرسش می‌روید: اینجا سهراب درمی‌یابد پدرش کیست.",
+        "event-09": "هرچه پس از این می‌آید از همین پرسش سرچشمه می‌گیرد: اینجا سهراب درمی‌یابد پدرش کیست.",
         "event-10": "سهراب که نام پدر را می‌داند، بر آن می‌شود که به ایران لشکر بکشد و رستم را بر تخت بنشاند.",
         "event-11": "افراسیاب پشتیبان این لشکرکشی می‌شود و پنهانی فرمان می‌دهد که پدر و پسر از یکدیگر آگاه نشوند.",
         "event-15": "در سوی دیگر، شاه ایران به دنبال رستم می‌فرستد.",

@@ -1,7 +1,7 @@
 {
   "formatVersion": "dastan-comparison-0.1",
   "id": "thinkers",
-  "status": "draft",
+  "status": "reviewed",
   "note": "Built from the collections of the library: every person classed as a philosopher, historian, poet, writer, scientist or religious teacher whose birth and death the collection dates is the span of a life here, with the sources the collection gives for the person. A life is no period of history; it stands beside others to show who lived when. Every one of them is proposed, none is reviewed, and the comparison is not approved for the public. Left out: whoever the collections give no birth or no death, and Zarathustra, whose dates are hypotheses, not years.",
   "frame": "commonEraYears",
   "title": "Thinkers and writers side by side",
@@ -20,7 +20,7 @@
   },
   "publication": {
     "localDemoAllowed": true,
-    "publicReleaseApproved": false
+    "publicReleaseApproved": true
   },
   "lanes": [
     {
@@ -59,7 +59,7 @@
           "sourceIds": [
             "src-livius-person-solon"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "greece-pythagoras",
@@ -93,7 +93,7 @@
           "sourceIds": [
             "src-livius-person-pythagoras"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "greece-herodotus",
@@ -127,7 +127,7 @@
           "sourceIds": [
             "src-livius-person-herodotus"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "greece-socrates",
@@ -159,7 +159,7 @@
           "sourceIds": [
             "src-livius-person-socrates"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "greece-xenophon",
@@ -193,7 +193,7 @@
           "sourceIds": [
             "src-livius-person-xenophon"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         }
       ],
       "events": []
@@ -235,7 +235,7 @@
           "sourceIds": [
             "src-britannica-polybius"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "rome-cicero",
@@ -270,7 +270,7 @@
             "src-livius-livy-livy-periochae-116-120",
             "src-britannica-cicero"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "rome-virgil",
@@ -302,7 +302,7 @@
           "sourceIds": [
             "src-livius-person-virgil"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "rome-livy",
@@ -334,7 +334,7 @@
           "sourceIds": [
             "src-livius-person-livy"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "rome-ovid",
@@ -366,7 +366,7 @@
           "sourceIds": [
             "src-britannica-ovid"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "rome-tacitus-historian",
@@ -399,7 +399,7 @@
           "sourceIds": [
             "src-britannica-tacitus"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         }
       ],
       "events": []
@@ -440,7 +440,7 @@
             "src-livius-dynasty-sasanians",
             "src-livius-person-bahram-i"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-rudaki",
@@ -479,7 +479,7 @@
             "src-britannica-rudaki",
             "src-britannica-samanid-dynasty"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-ferdowsi",
@@ -523,7 +523,7 @@
             "src-golha-ferdowsi",
             "src-agakhan-firdausi-court-poets"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-avicenna",
@@ -555,7 +555,7 @@
           "sourceIds": [
             "src-britannica-avicenna"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         }
       ],
       "events": []
@@ -598,7 +598,7 @@
             "src-afe-keypoints",
             "src-hawaii-early-china"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "china-mencius",
@@ -630,7 +630,7 @@
           "sourceIds": [
             "src-afe-keypoints"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "china-zhuangzi",
@@ -664,7 +664,7 @@
           "sourceIds": [
             "src-afe-keypoints"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "china-xunzi",
@@ -696,7 +696,7 @@
           "sourceIds": [
             "src-afe-keypoints"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "china-sima-qian",
@@ -729,7 +729,7 @@
           "sourceIds": [
             "src-major-cook-10"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "china-ban-zhao",
@@ -763,7 +763,7 @@
           "sourceIds": [
             "src-ucla-ban-zhao"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "china-gu-kaizhi",
@@ -806,7 +806,7 @@
             "src-britannica-gu-kaizhi",
             "src-britannica-jin-dynasty"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "china-xuanzang",
@@ -839,7 +839,7 @@
             "src-britannica-xuanzang",
             "src-afe-keypoints"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "china-li-bai",
@@ -871,7 +871,7 @@
           "sourceIds": [
             "src-britannica-li-bai"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "china-du-fu",
@@ -903,7 +903,7 @@
           "sourceIds": [
             "src-britannica-du-fu"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "china-bai-juyi",
@@ -935,7 +935,7 @@
           "sourceIds": [
             "src-britannica-history-of-china-tang"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         }
       ],
       "events": []

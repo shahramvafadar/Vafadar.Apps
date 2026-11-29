@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="995" viewBox="0 0 1500 995" role="img" aria-label="The places of the history of India">
+<rect width="1500" height="995" fill="#ffffff"/>
+<text x="750" y="34" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="20" fill="#173344">The places of the history of India</text>
+<text x="750" y="58" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#5A6870">Original explanatory diagram · positions of the collection (Pleiades), equirectangular, no coastlines</text>
+<line x1="252.20654788396456" y1="80" x2="252.20654788396456" y2="985" stroke="#E3ECEA"/><text x="255.20654788396456" y="981" font-family="DejaVu Sans, sans-serif" font-size="11" fill="#8A989E">70°E</text>
+<line x1="627.2571797192621" y1="80" x2="627.2571797192621" y2="985" stroke="#E3ECEA"/><text x="630.2571797192621" y="981" font-family="DejaVu Sans, sans-serif" font-size="11" fill="#8A989E">75°E</text>
+<line x1="1002.3078115545596" y1="80" x2="1002.3078115545596" y2="985" stroke="#E3ECEA"/><text x="1005.3078115545596" y="981" font-family="DejaVu Sans, sans-serif" font-size="11" fill="#8A989E">80°E</text>
+<line x1="1377.3584433898573" y1="80" x2="1377.3584433898573" y2="985" stroke="#E3ECEA"/><text x="1380.3584433898573" y="981" font-family="DejaVu Sans, sans-serif" font-size="11" fill="#8A989E">85°E</text>
+<line x1="0" y1="848.3812314662473" x2="1500" y2="848.3812314662473" stroke="#E3ECEA"/><text x="4" y="845.3812314662473" font-family="DejaVu Sans, sans-serif" font-size="11" fill="#8A989E">25°N</text>
+<line x1="0" y1="473.33059963094973" x2="1500" y2="473.33059963094973" stroke="#E3ECEA"/><text x="4" y="470.33059963094973" font-family="DejaVu Sans, sans-serif" font-size="11" fill="#8A989E">30°N</text>
+<line x1="0" y1="98.27996779565217" x2="1500" y2="98.27996779565217" stroke="#E3ECEA"/><text x="4" y="95.27996779565217" font-family="DejaVu Sans, sans-serif" font-size="11" fill="#8A989E">35°N</text>
+<circle cx="463.8" cy="192.5" r="4" fill="#37756B"/><text x="471.8" y="196.5" font-family="DejaVu Sans, sans-serif" font-size="12" fill="#173344">Taxila</text>
+<circle cx="112.5" cy="674.0" r="4" fill="#37756B"/><text x="120.5" y="678.0" font-family="DejaVu Sans, sans-serif" font-size="12" fill="#173344">Mohenjo-daro</text>
+<circle cx="1387.5" cy="802.3" r="4" fill="#37756B"/><text x="1395.5" y="806.3" font-family="DejaVu Sans, sans-serif" font-size="12" fill="#173344">Pataliputra</text>
+</svg>

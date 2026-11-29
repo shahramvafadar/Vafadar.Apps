@@ -1,0 +1,1591 @@
+{
+  "schemaVersion": "dastan-pilot-0.2",
+  "datasetId": "odyssey",
+  "worldId": "world-iliad",
+  "subjectId": "story-odyssey",
+  "documentVersion": "0.1",
+  "preparedAt": "2026-11-28",
+  "status": "source_backed_editorial_sample_complete_arc",
+  "editionContext": {
+    "id": "edition-perseus-odyssey-2026-11-28",
+    "workId": "work-odyssey",
+    "baseText": "Samuel Butler’s translation of the Odyssey, based on the public-domain edition and revised by Timothy Power and Gregory Nagy, Perseus Digital Library.",
+    "baseUrl": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0218",
+    "criticalPrintEdition": "Not independently established for this online transcription.",
+    "scope": "The twenty-four books of Homer’s Odyssey, one scene from each, in Samuel Butler’s translation as the Perseus Digital Library publishes it.",
+    "evidencePolicy": "Use the words of Samuel Butler’s translation as Perseus publishes it (based on the public-domain edition, revised by Timothy Power and Gregory Nagy); every scene quotes a sentence of its book.",
+    "calendarMapping": null,
+    "summaryLanguage": "English",
+    "translationPolicy": "Original English paraphrases prepared for this collection; not a quoted modern translation.",
+    "editorialReview": "A specialist edition and verse-locator check remains pending before release."
+  },
+  "spoilerPolicy": {
+    "kind": "minimum_reader_progress_level",
+    "levels": [
+      {
+        "level": 0,
+        "label": "Telemachus and Calypso"
+      },
+      {
+        "level": 1,
+        "label": "The wanderings"
+      },
+      {
+        "level": 2,
+        "label": "Ithaca"
+      },
+      {
+        "level": 3,
+        "label": "The return"
+      }
+    ],
+    "defaultLevel": 0,
+    "rule": "Show a record only when spoilerLevel is at or below the selected boundary and all other publication/access checks pass. Recompute graph layout, labels, counts, media and recommendations after filtering."
+  },
+  "publication": {
+    "state": "published_revision",
+    "localDemoAllowed": true,
+    "publicReleaseApproved": true,
+    "revision": {
+      "number": 1,
+      "publishedAt": "2026-11-29"
+    },
+    "history": [
+      {
+        "number": 1,
+        "publishedAt": "2026-11-29",
+        "note": "The first publication, on the owner's decision D-104.",
+        "changes": []
+      }
+    ]
+  },
+  "inputContract": {
+    "rawDatasetPubliclyServable": false,
+    "reviewerFilesPubliclyServable": false
+  },
+  "sources": [
+    {
+      "id": "src-perseus-odyssey-index",
+      "title": "Perseus: Homer, the Odyssey, translated by Samuel Butler, its sections",
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0218",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-perseus-odyssey-s01",
+      "title": "Perseus: Odyssey, book 1 (Butler)",
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0218:book=1",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "Odyssey, book 1 (Butler)"
+    },
+    {
+      "id": "src-perseus-odyssey-s02",
+      "title": "Perseus: Odyssey, book 2 (Butler)",
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0218:book=2",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "Odyssey, book 2 (Butler)"
+    },
+    {
+      "id": "src-perseus-odyssey-s03",
+      "title": "Perseus: Odyssey, book 3 (Butler)",
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0218:book=3",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "Odyssey, book 3 (Butler)"
+    },
+    {
+      "id": "src-perseus-odyssey-s04",
+      "title": "Perseus: Odyssey, book 4 (Butler)",
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0218:book=4",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "Odyssey, book 4 (Butler)"
+    },
+    {
+      "id": "src-perseus-odyssey-s05",
+      "title": "Perseus: Odyssey, book 5 (Butler)",
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0218:book=5",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "Odyssey, book 5 (Butler)"
+    },
+    {
+      "id": "src-perseus-odyssey-s06",
+      "title": "Perseus: Odyssey, book 6 (Butler)",
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0218:book=6",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "Odyssey, book 6 (Butler)"
+    },
+    {
+      "id": "src-perseus-odyssey-s07",
+      "title": "Perseus: Odyssey, book 7 (Butler)",
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0218:book=7",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "Odyssey, book 7 (Butler)"
+    },
+    {
+      "id": "src-perseus-odyssey-s08",
+      "title": "Perseus: Odyssey, book 8 (Butler)",
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0218:book=8",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "Odyssey, book 8 (Butler)"
+    },
+    {
+      "id": "src-perseus-odyssey-s09",
+      "title": "Perseus: Odyssey, book 9 (Butler)",
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0218:book=9",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "Odyssey, book 9 (Butler)"
+    },
+    {
+      "id": "src-perseus-odyssey-s10",
+      "title": "Perseus: Odyssey, book 10 (Butler)",
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0218:book=10",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "Odyssey, book 10 (Butler)"
+    },
+    {
+      "id": "src-perseus-odyssey-s11",
+      "title": "Perseus: Odyssey, book 11 (Butler)",
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0218:book=11",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "Odyssey, book 11 (Butler)"
+    },
+    {
+      "id": "src-perseus-odyssey-s12",
+      "title": "Perseus: Odyssey, book 12 (Butler)",
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0218:book=12",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "Odyssey, book 12 (Butler)"
+    },
+    {
+      "id": "src-perseus-odyssey-s13",
+      "title": "Perseus: Odyssey, book 13 (Butler)",
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0218:book=13",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "Odyssey, book 13 (Butler)"
+    },
+    {
+      "id": "src-perseus-odyssey-s14",
+      "title": "Perseus: Odyssey, book 14 (Butler)",
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0218:book=14",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "Odyssey, book 14 (Butler)"
+    },
+    {
+      "id": "src-perseus-odyssey-s15",
+      "title": "Perseus: Odyssey, book 15 (Butler)",
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0218:book=15",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "Odyssey, book 15 (Butler)"
+    },
+    {
+      "id": "src-perseus-odyssey-s16",
+      "title": "Perseus: Odyssey, book 16 (Butler)",
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0218:book=16",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "Odyssey, book 16 (Butler)"
+    },
+    {
+      "id": "src-perseus-odyssey-s17",
+      "title": "Perseus: Odyssey, book 17 (Butler)",
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0218:book=17",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "Odyssey, book 17 (Butler)"
+    },
+    {
+      "id": "src-perseus-odyssey-s18",
+      "title": "Perseus: Odyssey, book 18 (Butler)",
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0218:book=18",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "Odyssey, book 18 (Butler)"
+    },
+    {
+      "id": "src-perseus-odyssey-s19",
+      "title": "Perseus: Odyssey, book 19 (Butler)",
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0218:book=19",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "Odyssey, book 19 (Butler)"
+    },
+    {
+      "id": "src-perseus-odyssey-s20",
+      "title": "Perseus: Odyssey, book 20 (Butler)",
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0218:book=20",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "Odyssey, book 20 (Butler)"
+    },
+    {
+      "id": "src-perseus-odyssey-s21",
+      "title": "Perseus: Odyssey, book 21 (Butler)",
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0218:book=21",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "Odyssey, book 21 (Butler)"
+    },
+    {
+      "id": "src-perseus-odyssey-s22",
+      "title": "Perseus: Odyssey, book 22 (Butler)",
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0218:book=22",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "Odyssey, book 22 (Butler)"
+    },
+    {
+      "id": "src-perseus-odyssey-s23",
+      "title": "Perseus: Odyssey, book 23 (Butler)",
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0218:book=23",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "Odyssey, book 23 (Butler)"
+    },
+    {
+      "id": "src-perseus-odyssey-s24",
+      "title": "Perseus: Odyssey, book 24 (Butler)",
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0218:book=24",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "Odyssey, book 24 (Butler)"
+    },
+    {
+      "id": "src-livius-place-troy",
+      "title": "Troy – Livius",
+      "url": "https://www.livius.org/articles/place/troy/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    }
+  ],
+  "entities": [
+    {
+      "id": "work-odyssey",
+      "type": "Work",
+      "kinds": [
+        "poem"
+      ],
+      "label": "The Odyssey",
+      "summary": "Homer’s epic of the return of Odysseus from Troy to Ithaca, ten years after the war.",
+      "sourceIds": [
+        "src-perseus-odyssey-index",
+        "src-perseus-odyssey-s01"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "creator",
+          "entityId": "person-homer"
+        }
+      ]
+    },
+    {
+      "id": "person-homer",
+      "type": "Person",
+      "kinds": [
+        "poet"
+      ],
+      "label": "Homer",
+      "summary": "The poet to whom the Iliad and the Odyssey are ascribed; nothing certain is known of his life.",
+      "sourceIds": [
+        "src-livius-place-troy"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "knownFor",
+          "text": "The poet of the Iliad."
+        }
+      ]
+    },
+    {
+      "id": "story-odyssey",
+      "type": "NarrativeArc",
+      "kinds": [
+        "heroicTale"
+      ],
+      "label": "The return of Odysseus",
+      "summary": "Odysseus, ten years on his way home from Troy, is kept by the nymph Calypso, while in Ithaca suitors eat up his house and his son Telemachus goes in search of news of him.",
+      "sourceIds": [
+        "src-perseus-odyssey-index"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "partOf",
+          "entityId": "work-odyssey"
+        }
+      ]
+    },
+    {
+      "id": "character-odysseus-of-the-odyssey",
+      "type": "Character",
+      "kinds": [
+        "hero"
+      ],
+      "label": "Odysseus",
+      "summary": "The king of Ithaca, ten years on his way home from Troy.",
+      "sourceIds": [
+        "src-perseus-odyssey-s01"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "King of Ithaca"
+        }
+      ]
+    },
+    {
+      "id": "character-telemachus",
+      "type": "Character",
+      "kinds": [
+        "royal"
+      ],
+      "label": "Telemachus",
+      "summary": "Odysseus’ son, who calls the assembly and goes in search of news of his father.",
+      "sourceIds": [
+        "src-perseus-odyssey-s02"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Son of Odysseus"
+        }
+      ]
+    },
+    {
+      "id": "character-penelope",
+      "type": "Character",
+      "kinds": [
+        "royal"
+      ],
+      "label": "Penelope",
+      "summary": "Odysseus’ wife, beset by suitors, who sets them the contest of the bow.",
+      "sourceIds": [
+        "src-perseus-odyssey-s21"
+      ],
+      "spoilerLevel": 3,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Wife of Odysseus"
+        }
+      ]
+    },
+    {
+      "id": "character-calypso",
+      "type": "Character",
+      "kinds": [
+        "divineBeing"
+      ],
+      "label": "Calypso",
+      "summary": "The nymph who keeps Odysseus on her island.",
+      "sourceIds": [
+        "src-perseus-odyssey-s01"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Nymph"
+        }
+      ]
+    },
+    {
+      "id": "character-nestor",
+      "type": "Character",
+      "kinds": [
+        "king"
+      ],
+      "label": "Nestor",
+      "summary": "The old king of Pylos, whom Telemachus visits.",
+      "sourceIds": [
+        "src-perseus-odyssey-s03"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "King of Pylos"
+        }
+      ]
+    },
+    {
+      "id": "character-menelaos-of-the-odyssey",
+      "type": "Character",
+      "kinds": [
+        "king"
+      ],
+      "label": "Menelaos",
+      "summary": "The king of Lacedaemon, home again with Helen, whom Telemachus visits.",
+      "sourceIds": [
+        "src-perseus-odyssey-s04"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "King of Lacedaemon"
+        }
+      ]
+    },
+    {
+      "id": "character-nausicaa",
+      "type": "Character",
+      "kinds": [
+        "royal"
+      ],
+      "label": "Nausicaa",
+      "summary": "The daughter of king Alcinous, who finds Odysseus on the shore.",
+      "sourceIds": [
+        "src-perseus-odyssey-s06"
+      ],
+      "spoilerLevel": 1,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Princess of the Phaeacians"
+        }
+      ]
+    },
+    {
+      "id": "character-alcinous",
+      "type": "Character",
+      "kinds": [
+        "king"
+      ],
+      "label": "Alcinous",
+      "summary": "The king of the Phaeacians, who receives Odysseus and hears his story.",
+      "sourceIds": [
+        "src-perseus-odyssey-s07"
+      ],
+      "spoilerLevel": 1,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "King of the Phaeacians"
+        }
+      ]
+    },
+    {
+      "id": "character-demodocus",
+      "type": "Character",
+      "kinds": [
+        "commoner"
+      ],
+      "label": "Demodocus",
+      "summary": "The blind bard of the Phaeacians, whose songs of Troy make Odysseus weep.",
+      "sourceIds": [
+        "src-perseus-odyssey-s08"
+      ],
+      "spoilerLevel": 1,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Bard"
+        }
+      ]
+    },
+    {
+      "id": "character-polyphemus",
+      "type": "Character",
+      "kinds": [
+        "creature"
+      ],
+      "label": "The Cyclops",
+      "summary": "The one-eyed giant who eats Odysseus’ men and is blinded by him.",
+      "sourceIds": [
+        "src-perseus-odyssey-s09"
+      ],
+      "spoilerLevel": 1,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Cyclops"
+        }
+      ]
+    },
+    {
+      "id": "character-circe",
+      "type": "Character",
+      "kinds": [
+        "sorcerer"
+      ],
+      "label": "Circe",
+      "summary": "The goddess of Aeaea, who turns Odysseus’ men into pigs.",
+      "sourceIds": [
+        "src-perseus-odyssey-s10"
+      ],
+      "spoilerLevel": 1,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Enchantress"
+        }
+      ]
+    },
+    {
+      "id": "character-teiresias",
+      "type": "Character",
+      "kinds": [
+        "sage"
+      ],
+      "label": "Teiresias",
+      "summary": "The seer among the dead, whom Odysseus questions.",
+      "sourceIds": [
+        "src-perseus-odyssey-s11"
+      ],
+      "spoilerLevel": 1,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Seer"
+        }
+      ]
+    },
+    {
+      "id": "character-eumaeus",
+      "type": "Character",
+      "kinds": [
+        "commoner"
+      ],
+      "label": "Eumaeus",
+      "summary": "Odysseus’ faithful swineherd, who takes in the disguised king.",
+      "sourceIds": [
+        "src-perseus-odyssey-s14"
+      ],
+      "spoilerLevel": 2,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Swineherd"
+        }
+      ]
+    },
+    {
+      "id": "character-eurycleia",
+      "type": "Character",
+      "kinds": [
+        "commoner"
+      ],
+      "label": "Eurycleia",
+      "summary": "Odysseus’ old nurse, who knows him by his scar.",
+      "sourceIds": [
+        "src-perseus-odyssey-s19"
+      ],
+      "spoilerLevel": 3,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Nurse"
+        }
+      ]
+    },
+    {
+      "id": "character-laertes",
+      "type": "Character",
+      "kinds": [
+        "king"
+      ],
+      "label": "Laertes",
+      "summary": "Odysseus’ old father on his farm.",
+      "sourceIds": [
+        "src-perseus-odyssey-s24"
+      ],
+      "spoilerLevel": 3,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Father of Odysseus"
+        }
+      ]
+    },
+    {
+      "id": "character-argos",
+      "type": "AnimalCharacter",
+      "kinds": [
+        "creature"
+      ],
+      "label": "Argos",
+      "summary": "The dog Odysseus bred before he left for Troy.",
+      "sourceIds": [
+        "src-perseus-odyssey-s17"
+      ],
+      "spoilerLevel": 2,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Odysseus’ dog"
+        }
+      ]
+    },
+    {
+      "id": "place-ithaca",
+      "type": "NarrativePlace",
+      "kinds": [
+        "city"
+      ],
+      "label": "Ithaca",
+      "summary": "The island kingdom of Odysseus.",
+      "sourceIds": [
+        "src-perseus-odyssey-s02"
+      ],
+      "spoilerLevel": 0
+    }
+  ],
+  "relations": [
+    {
+      "id": "relation-01",
+      "from": "character-odysseus-of-the-odyssey",
+      "to": "character-penelope",
+      "type": "spouseOf",
+      "label": "Husband and wife",
+      "sourceIds": [
+        "src-perseus-odyssey-s21"
+      ],
+      "spoilerLevel": 3,
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-odyssey",
+        "eventIds": [
+          "event-21"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "symmetric"
+    },
+    {
+      "id": "relation-02",
+      "from": "character-odysseus-of-the-odyssey",
+      "to": "character-telemachus",
+      "type": "parentOf",
+      "label": "Father of",
+      "sourceIds": [
+        "src-perseus-odyssey-s16"
+      ],
+      "spoilerLevel": 2,
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-odyssey",
+        "eventIds": [
+          "event-16"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "directed"
+    },
+    {
+      "id": "relation-03",
+      "from": "character-laertes",
+      "to": "character-odysseus-of-the-odyssey",
+      "type": "parentOf",
+      "label": "Father of",
+      "sourceIds": [
+        "src-perseus-odyssey-s24"
+      ],
+      "spoilerLevel": 3,
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-odyssey",
+        "eventIds": [
+          "event-24"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "directed"
+    },
+    {
+      "id": "relation-04",
+      "from": "character-alcinous",
+      "to": "character-nausicaa",
+      "type": "parentOf",
+      "label": "Father of",
+      "sourceIds": [
+        "src-perseus-odyssey-s06"
+      ],
+      "spoilerLevel": 1,
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-odyssey",
+        "eventIds": [
+          "event-06"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "directed"
+    }
+  ],
+  "events": [
+    {
+      "id": "event-01",
+      "label": "Odysseus kept by Calypso",
+      "summary": "All the others are home from Troy; Odysseus, longing for his wife and country, is kept by the goddess Calypso.",
+      "order": 1,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-perseus-odyssey-s01"
+      ],
+      "spoilerLevel": 0,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "entityAssociations": [
+        {
+          "entityId": "character-odysseus-of-the-odyssey",
+          "role": "hero kept",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-calypso",
+          "role": "nymph",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-02",
+      "label": "The assembly of Ithaca",
+      "summary": "Telemachus calls the people of Ithaca to assembly against the suitors who eat up his father’s house.",
+      "order": 2,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-perseus-odyssey-s02"
+      ],
+      "spoilerLevel": 0,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "entityAssociations": [
+        {
+          "entityId": "character-telemachus",
+          "role": "son",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "place-ithaca",
+          "role": "island",
+          "presence": "setting"
+        }
+      ]
+    },
+    {
+      "id": "event-03",
+      "label": "Telemachus and Nestor",
+      "summary": "Telemachus sails to Pylos to ask old Nestor for news of his father.",
+      "order": 3,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-perseus-odyssey-s03"
+      ],
+      "spoilerLevel": 0,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "entityAssociations": [
+        {
+          "entityId": "character-telemachus",
+          "role": "seeker",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-nestor",
+          "role": "old king",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-04",
+      "label": "At the halls of Menelaos",
+      "summary": "Telemachus drives to Lacedaemon, to the halls of Menelaos and Helen.",
+      "order": 4,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-perseus-odyssey-s04"
+      ],
+      "spoilerLevel": 0,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "entityAssociations": [
+        {
+          "entityId": "character-telemachus",
+          "role": "guest",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-menelaos-of-the-odyssey",
+          "role": "host",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-05",
+      "label": "The raft",
+      "summary": "At the gods’ word Calypso lets Odysseus go; he builds a raft and sets out over the sea.",
+      "order": 5,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-perseus-odyssey-s05"
+      ],
+      "spoilerLevel": 0,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "entityAssociations": [
+        {
+          "entityId": "character-odysseus-of-the-odyssey",
+          "role": "sailor",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-calypso",
+          "role": "nymph",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-06",
+      "label": "Nausicaa",
+      "summary": "Shipwrecked on Scheria, Odysseus is found by Nausicaa, daughter of king Alcinous.",
+      "order": 6,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-perseus-odyssey-s06"
+      ],
+      "spoilerLevel": 1,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "entityAssociations": [
+        {
+          "entityId": "character-nausicaa",
+          "role": "princess",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-odysseus-of-the-odyssey",
+          "role": "castaway",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-07",
+      "label": "The house of Alcinous",
+      "summary": "Odysseus comes to the house of Alcinous, king of the Phaeacians.",
+      "order": 7,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-perseus-odyssey-s07"
+      ],
+      "spoilerLevel": 1,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "entityAssociations": [
+        {
+          "entityId": "character-odysseus-of-the-odyssey",
+          "role": "guest",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-alcinous",
+          "role": "king",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-08",
+      "label": "The song of Demodocus",
+      "summary": "When the blind bard Demodocus sings of Troy, Odysseus draws his mantle over his head and weeps.",
+      "order": 8,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-perseus-odyssey-s08"
+      ],
+      "spoilerLevel": 1,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "entityAssociations": [
+        {
+          "entityId": "character-demodocus",
+          "role": "bard",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-odysseus-of-the-odyssey",
+          "role": "listener who weeps",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-09",
+      "label": "The Cyclops",
+      "summary": "Odysseus tells how the Cyclops shut his men in his cave and ate them; calling himself Noman, he blinds the giant with a burning stake and escapes.",
+      "order": 9,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-perseus-odyssey-s09"
+      ],
+      "spoilerLevel": 1,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "entityAssociations": [
+        {
+          "entityId": "character-odysseus-of-the-odyssey",
+          "role": "teller",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-polyphemus",
+          "role": "giant blinded",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-10",
+      "label": "Circe",
+      "summary": "On Aeaea the goddess Circe turns his men into pigs; with the help of the gods Odysseus brings them back.",
+      "order": 10,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-perseus-odyssey-s10"
+      ],
+      "spoilerLevel": 1,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "entityAssociations": [
+        {
+          "entityId": "character-circe",
+          "role": "enchantress",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-odysseus-of-the-odyssey",
+          "role": "hero",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-11",
+      "label": "Among the dead",
+      "summary": "Odysseus calls up the dead to question the seer Teiresias, and sees the ghost of his mother.",
+      "order": 11,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-perseus-odyssey-s11"
+      ],
+      "spoilerLevel": 1,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "entityAssociations": [
+        {
+          "entityId": "character-odysseus-of-the-odyssey",
+          "role": "visitor of the dead",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-teiresias",
+          "role": "seer",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-12",
+      "label": "The Sirens and the cattle of the sun",
+      "summary": "He passes the Sirens and Scylla; his men kill the cattle of the sun, and all but he are lost.",
+      "order": 12,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-perseus-odyssey-s12"
+      ],
+      "spoilerLevel": 1,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "entityAssociations": [
+        {
+          "entityId": "character-odysseus-of-the-odyssey",
+          "role": "survivor",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-13",
+      "label": "Home to Ithaca",
+      "summary": "The Phaeacians carry Odysseus home asleep and set him down on Ithaca.",
+      "order": 13,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-perseus-odyssey-s13"
+      ],
+      "spoilerLevel": 2,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "entityAssociations": [
+        {
+          "entityId": "character-odysseus-of-the-odyssey",
+          "role": "sleeper",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "place-ithaca",
+          "role": "island",
+          "presence": "setting"
+        }
+      ]
+    },
+    {
+      "id": "event-14",
+      "label": "The swineherd",
+      "summary": "Odysseus goes up to the hut of his faithful swineherd, who takes in the stranger.",
+      "order": 14,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-perseus-odyssey-s14"
+      ],
+      "spoilerLevel": 2,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "entityAssociations": [
+        {
+          "entityId": "character-odysseus-of-the-odyssey",
+          "role": "beggar",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-eumaeus",
+          "role": "swineherd",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-15",
+      "label": "Telemachus sets off home",
+      "summary": "Telemachus rouses his companion to set off home from Lacedaemon.",
+      "order": 15,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-perseus-odyssey-s15"
+      ],
+      "spoilerLevel": 2,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "entityAssociations": [
+        {
+          "entityId": "character-telemachus",
+          "role": "son",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-16",
+      "label": "Father and son",
+      "summary": "In the swineherd’s hut Odysseus makes himself known to Telemachus and kisses him.",
+      "order": 16,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-perseus-odyssey-s16"
+      ],
+      "spoilerLevel": 2,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "entityAssociations": [
+        {
+          "entityId": "character-odysseus-of-the-odyssey",
+          "role": "father",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-telemachus",
+          "role": "son",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-17",
+      "label": "The dog Argos",
+      "summary": "At the gate of his house lies Argos, the dog he bred before he left for Troy.",
+      "order": 17,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-perseus-odyssey-s17"
+      ],
+      "spoilerLevel": 2,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "entityAssociations": [
+        {
+          "entityId": "character-argos",
+          "role": "old dog",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-odysseus-of-the-odyssey",
+          "role": "master",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-18",
+      "label": "The beggar Iros",
+      "summary": "The beggar Iros picks a quarrel with the disguised Odysseus, who knocks him down.",
+      "order": 18,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-perseus-odyssey-s18"
+      ],
+      "spoilerLevel": 2,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "entityAssociations": [
+        {
+          "entityId": "character-odysseus-of-the-odyssey",
+          "role": "beggar",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-19",
+      "label": "The scar",
+      "summary": "Washing his feet, the old nurse knows him by the scar on his leg.",
+      "order": 19,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-perseus-odyssey-s19"
+      ],
+      "spoilerLevel": 3,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "entityAssociations": [
+        {
+          "entityId": "character-eurycleia",
+          "role": "nurse",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-odysseus-of-the-odyssey",
+          "role": "master known",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-20",
+      "label": "The last night",
+      "summary": "Odysseus sleeps in his own house on a bullock’s hide, among the skins of the sheep the suitors have eaten.",
+      "order": 20,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-perseus-odyssey-s20"
+      ],
+      "spoilerLevel": 3,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "entityAssociations": [
+        {
+          "entityId": "character-odysseus-of-the-odyssey",
+          "role": "sleeper",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-21",
+      "label": "The contest of the bow",
+      "summary": "Penelope sets the suitors the contest of the bow and the axes; none of them can string it.",
+      "order": 21,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-perseus-odyssey-s21"
+      ],
+      "spoilerLevel": 3,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "entityAssociations": [
+        {
+          "entityId": "character-penelope",
+          "role": "queen",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-odysseus-of-the-odyssey",
+          "role": "beggar",
+          "presence": "mentioned_only"
+        }
+      ]
+    },
+    {
+      "id": "event-22",
+      "label": "The suitors killed",
+      "summary": "Odysseus throws off his rags, springs to the threshold with his bow and kills the suitors.",
+      "order": 22,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-perseus-odyssey-s22"
+      ],
+      "spoilerLevel": 3,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "entityAssociations": [
+        {
+          "entityId": "character-odysseus-of-the-odyssey",
+          "role": "avenger",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-telemachus",
+          "role": "son",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-23",
+      "label": "Penelope",
+      "summary": "The nurse wakes Penelope with the news; she tests him by the secret of the bed he built, and knows him.",
+      "order": 23,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-perseus-odyssey-s23"
+      ],
+      "spoilerLevel": 3,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "entityAssociations": [
+        {
+          "entityId": "character-penelope",
+          "role": "wife",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-odysseus-of-the-odyssey",
+          "role": "husband",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-eurycleia",
+          "role": "nurse",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-24",
+      "label": "Laertes",
+      "summary": "Odysseus goes out to the farm of his old father Laertes.",
+      "order": 24,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-perseus-odyssey-s24"
+      ],
+      "spoilerLevel": 3,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "entityAssociations": [
+        {
+          "entityId": "character-odysseus-of-the-odyssey",
+          "role": "son",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-laertes",
+          "role": "father",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    }
+  ],
+  "media": []
+}

@@ -1,0 +1,1074 @@
+{
+  "schemaVersion": "dastan-pilot-0.2",
+  "datasetId": "ardashir-and-his-sons",
+  "worldId": "world-shahnameh",
+  "subjectId": "story-reign-ardashir-i",
+  "documentVersion": "0.1",
+  "preparedAt": "2026-11-28",
+  "status": "source_backed_editorial_sample_complete_arc",
+  "editionContext": {
+    "id": "edition-ganjoor-ardeshir-2026-11-28",
+    "workId": "work-shahnameh",
+    "baseText": "Ganjoor online transcription of Ferdowsi’s Shahnameh: the reign of Ardashir, its fourteen sections.",
+    "baseUrl": "https://ganjoor.net/ferdousi/shahname/ardeshir",
+    "criticalPrintEdition": "Not independently established for this online transcription.",
+    "scope": "The reign of Ardashir as the poem tells it in its fourteen sections, from his crowning in Baghdad to his death.",
+    "evidencePolicy": "Use actual verse for narrative assertions. Site-generated summaries are not the selected base text.",
+    "calendarMapping": null,
+    "summaryLanguage": "English",
+    "translationPolicy": "Original English paraphrases prepared for this collection; not a quoted modern translation.",
+    "editorialReview": "A specialist edition and verse-locator check remains pending before release."
+  },
+  "spoilerPolicy": {
+    "kind": "minimum_reader_progress_level",
+    "levels": [
+      {
+        "level": 0,
+        "label": "The poison"
+      },
+      {
+        "level": 1,
+        "label": "Shapur"
+      },
+      {
+        "level": 2,
+        "label": "The daughter of Mehrak"
+      },
+      {
+        "level": 3,
+        "label": "The order of the realm"
+      }
+    ],
+    "defaultLevel": 0,
+    "rule": "Show a record only when spoilerLevel is at or below the selected boundary and all other publication/access checks pass. Recompute graph layout, labels, counts, media and recommendations after filtering."
+  },
+  "publication": {
+    "state": "published_revision",
+    "localDemoAllowed": true,
+    "publicReleaseApproved": true,
+    "revision": {
+      "number": 1,
+      "publishedAt": "2026-11-29"
+    },
+    "history": [
+      {
+        "number": 1,
+        "publishedAt": "2026-11-29",
+        "note": "The first publication, on the owner's decision D-104.",
+        "changes": []
+      }
+    ]
+  },
+  "inputContract": {
+    "rawDatasetPubliclyServable": false,
+    "reviewerFilesPubliclyServable": false
+  },
+  "sources": [
+    {
+      "id": "src-ganjoor-ardeshir-index",
+      "title": "Ganjoor: the reign of Ardashir, its sections",
+      "url": "https://ganjoor.net/ferdousi/shahname/ardeshir",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-ganjoor-ardeshir-s01",
+      "title": "Ganjoor: بخش ۱ - نشستن بر تخت عاج بغداد و تاج‌گذاری، خطبهٔ داد و گشودن بارگاه و فرستادن لشکر بر دشمنان",
+      "url": "https://ganjoor.net/ferdousi/shahname/ardeshir/sh1",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۱ - نشستن بر تخت عاج بغداد و تاج‌گذاری، خطبهٔ داد و گشودن بارگاه و فرستادن لشکر بر دشمنان"
+    },
+    {
+      "id": "src-ganjoor-ardeshir-s02",
+      "title": "Ganjoor: بخش ۲ - زهر فرستادن بهمن از هند، سوءقصد دختر اردوان به جان اردشیر و فرمان کشتن او",
+      "url": "https://ganjoor.net/ferdousi/shahname/ardeshir/sh2",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۲ - زهر فرستادن بهمن از هند، سوءقصد دختر اردوان به جان اردشیر و فرمان کشتن او"
+    },
+    {
+      "id": "src-ganjoor-ardeshir-s03",
+      "title": "Ganjoor: بخش ۳ - چارهٔ موبد در رهانیدن ماهروی از کشتن، بریدن خایه و سپردن حقهٔ زینهار به اردشیر",
+      "url": "https://ganjoor.net/ferdousi/shahname/ardeshir/sh3",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۳ - چارهٔ موبد در رهانیدن ماهروی از کشتن، بریدن خایه و سپردن حقهٔ زینهار به اردشیر"
+    },
+    {
+      "id": "src-ganjoor-ardeshir-s04",
+      "title": "Ganjoor: بخش ۴ - اندوه بی‌پسری اردشیر، اعتراف دستور با حقهٔ خون و آزمون شناخت شاپور",
+      "url": "https://ganjoor.net/ferdousi/shahname/ardeshir/sh4",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۴ - اندوه بی‌پسری اردشیر، اعتراف دستور با حقهٔ خون و آزمون شناخت شاپور"
+    },
+    {
+      "id": "src-ganjoor-ardeshir-s05",
+      "title": "Ganjoor: بخش ۵ - آزمون چوگان اردشیر: شناختن شاپور، بخشایش دختر اردوان و بنیاد گندشاپور",
+      "url": "https://ganjoor.net/ferdousi/shahname/ardeshir/sh5",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۵ - آزمون چوگان اردشیر: شناختن شاپور، بخشایش دختر اردوان و بنیاد گندشاپور"
+    },
+    {
+      "id": "src-ganjoor-ardeshir-s06",
+      "title": "Ganjoor: بخش ۶ - پیام اردشیر به کید هندی، پیشگویی آمیختن نژاد مهرک و نهان شدن دخترش در جهرم",
+      "url": "https://ganjoor.net/ferdousi/shahname/ardeshir/sh6",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۶ - پیام اردشیر به کید هندی، پیشگویی آمیختن نژاد مهرک و نهان شدن دخترش در جهرم"
+    },
+    {
+      "id": "src-ganjoor-ardeshir-s07",
+      "title": "Ganjoor: بخش ۷ - دیدار شاپور با دختر مهرک بر سر چاه، آشکار شدن نژاد و پیمان ازدواج",
+      "url": "https://ganjoor.net/ferdousi/shahname/ardeshir/sh7",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۷ - دیدار شاپور با دختر مهرک بر سر چاه، آشکار شدن نژاد و پیمان ازدواج"
+    },
+    {
+      "id": "src-ganjoor-ardeshir-s08",
+      "title": "Ganjoor: بخش ۸ - تولد و نهفت اورمزد، بازی چوگان و آشکار شدن نژادش، شادی اردشیر از آمیزش تخمهٔ مهرک",
+      "url": "https://ganjoor.net/ferdousi/shahname/ardeshir/sh8",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۸ - تولد و نهفت اورمزد، بازی چوگان و آشکار شدن نژادش، شادی اردشیر از آمیزش تخمهٔ مهرک"
+    },
+    {
+      "id": "src-ganjoor-ardeshir-s09",
+      "title": "Ganjoor: بخش ۹ - خردمندی اردشیر: نهادن آیین سپاه و دیوان، گستردن داد و آبادانی کشور",
+      "url": "https://ganjoor.net/ferdousi/shahname/ardeshir/sh9",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۹ - خردمندی اردشیر: نهادن آیین سپاه و دیوان، گستردن داد و آبادانی کشور"
+    },
+    {
+      "id": "src-ganjoor-ardeshir-s10",
+      "title": "Ganjoor: بخش ۱۰ - انجمن مهتران و خطابهٔ شاه در ناپایداری بخت، دادِ ده یک و راه پنج",
+      "url": "https://ganjoor.net/ferdousi/shahname/ardeshir/sh10",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۱۰ - انجمن مهتران و خطابهٔ شاه در ناپایداری بخت، دادِ ده یک و راه پنج"
+    },
+    {
+      "id": "src-ganjoor-ardeshir-s11",
+      "title": "Ganjoor: بخش ۱۱ - اندرز اردشیر به برنا و پیر: خداپرستی، خرد، میانه روی، فرهنگ فرزند و داد شاهی",
+      "url": "https://ganjoor.net/ferdousi/shahname/ardeshir/sh11",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۱۱ - اندرز اردشیر به برنا و پیر: خداپرستی، خرد، میانه روی، فرهنگ فرزند و داد شاهی"
+    },
+    {
+      "id": "src-ganjoor-ardeshir-s12",
+      "title": "Ganjoor: بخش ۱۲ - نشستن اردشیر بر تخت و ستایش خراد از داد، آشتی و راندن دشمنان",
+      "url": "https://ganjoor.net/ferdousi/shahname/ardeshir/sh12",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۱۲ - نشستن اردشیر بر تخت و ستایش خراد از داد، آشتی و راندن دشمنان"
+    },
+    {
+      "id": "src-ganjoor-ardeshir-s13",
+      "title": "Ganjoor: بخش ۱۳ - تأمل در ناپایداری سرای کهن و سرانجام خاکی شاهان و بزرگان، با نشان اردشیر",
+      "url": "https://ganjoor.net/ferdousi/shahname/ardeshir/sh13",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۱۳ - تأمل در ناپایداری سرای کهن و سرانجام خاکی شاهان و بزرگان، با نشان اردشیر"
+    },
+    {
+      "id": "src-ganjoor-ardeshir-s14",
+      "title": "Ganjoor: بخش ۱۴ - بیماری و مرگ اردشیر، اندرز به شاپور در پیوند دین و شهریاری",
+      "url": "https://ganjoor.net/ferdousi/shahname/ardeshir/sh14",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۱۴ - بیماری و مرگ اردشیر، اندرز به شاپور در پیوند دین و شهریاری"
+    },
+    {
+      "id": "src-iranica-ferdowsi-i",
+      "title": "Ferdowsi, Abu’l-Qasem i. Life – Encyclopaedia Iranica",
+      "url": "https://www.iranicaonline.org/articles/ferdowsi-i/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-23",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-golha-ferdowsi",
+      "title": "Firdawsi – Golha project, people/587",
+      "url": "https://www.golha.co.uk/en/people/587",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-23",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-agakhan-firdausi-court-poets",
+      "title": "Firdausi and the Three Poets of Ghazna, AKM156 – Aga Khan Museum",
+      "url": "https://collections.agakhanmuseum.org/collection/artifact/firdausi-and-the-three-poets-of-ghazna-akm156",
+      "kind": "museum_object_record",
+      "accessedAt": "2026-11-23",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-ganjoor-index",
+      "title": "Ganjoor, Ferdowsi’s Shahnameh: the table of contents",
+      "url": "https://ganjoor.net/ferdousi/shahname",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-23",
+      "spoilerLevel": 0
+    }
+  ],
+  "entities": [
+    {
+      "id": "work-shahnameh",
+      "type": "Work",
+      "kinds": [
+        "poem"
+      ],
+      "label": "The Shahnameh",
+      "summary": "The literary work in which the story of The reign of Ardashir is told.",
+      "sourceIds": [
+        "src-ganjoor-ardeshir-index",
+        "src-iranica-ferdowsi-i",
+        "src-agakhan-firdausi-court-poets",
+        "src-golha-ferdowsi",
+        "src-ganjoor-index"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "creator",
+          "entityId": "person-ferdowsi"
+        },
+        {
+          "fact": "created",
+          "time": {
+            "kind": "period",
+            "start": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "commonEra",
+                "year": 977,
+                "approximate": true
+              }
+            },
+            "end": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "commonEra",
+                "year": 1010
+              }
+            },
+            "continuity": "notAsserted"
+          }
+        }
+      ]
+    },
+    {
+      "id": "person-ferdowsi",
+      "type": "Person",
+      "kinds": [
+        "poet"
+      ],
+      "label": "Ferdowsi",
+      "summary": "The poet of the Shahnameh.",
+      "sourceIds": [
+        "src-ganjoor-ardeshir-index",
+        "src-iranica-ferdowsi-i",
+        "src-golha-ferdowsi",
+        "src-agakhan-firdausi-court-poets"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 939
+            },
+            "latest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 940
+            }
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1020
+            },
+            "latest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1025
+            }
+          }
+        },
+        {
+          "fact": "knownFor",
+          "text": "The poet of the Shahnameh."
+        }
+      ]
+    },
+    {
+      "id": "story-reign-ardashir-i",
+      "type": "NarrativeArc",
+      "kinds": [
+        "reignStory"
+      ],
+      "label": "The reign of Ardashir",
+      "summary": "The reign of Ardashir in the poem: crowned in Baghdad, he promises justice, and his wife, the daughter of Ardavan, offers him a cup of poison.",
+      "sourceIds": [
+        "src-ganjoor-ardeshir-index"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "partOf",
+          "entityId": "work-shahnameh"
+        }
+      ]
+    },
+    {
+      "id": "character-ardashir-i",
+      "type": "Character",
+      "kinds": [
+        "king"
+      ],
+      "label": "Ardashir",
+      "summary": "The first king of the Sasanians in the poem, crowned in Baghdad, who orders the death of the wife who tried to poison him.",
+      "sourceIds": [
+        "src-ganjoor-ardeshir-s01"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "King of Iran"
+        }
+      ]
+    },
+    {
+      "id": "character-daughter-of-ardavan",
+      "type": "Character",
+      "kinds": [
+        "royal"
+      ],
+      "label": "The daughter of Ardavan",
+      "summary": "Ardashir’s wife, daughter of the king he killed, who tries to poison him and is saved with her unborn child.",
+      "sourceIds": [
+        "src-ganjoor-ardeshir-s02"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Wife of Ardashir"
+        }
+      ]
+    },
+    {
+      "id": "character-ardashir-minister",
+      "type": "Character",
+      "kinds": [
+        "sage"
+      ],
+      "label": "The priest and minister",
+      "summary": "Ardashir’s minister, who hides the condemned queen and the child she carries, and gelds himself to prove his loyalty.",
+      "sourceIds": [
+        "src-ganjoor-ardeshir-s03"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Minister of Ardashir"
+        }
+      ]
+    },
+    {
+      "id": "character-shapur-i",
+      "type": "Character",
+      "kinds": [
+        "king"
+      ],
+      "label": "Shapur",
+      "summary": "Ardashir’s son, hidden at birth and recognised at polo.",
+      "sourceIds": [
+        "src-ganjoor-ardeshir-s04"
+      ],
+      "spoilerLevel": 1,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Son of Ardashir"
+        }
+      ]
+    },
+    {
+      "id": "character-kayd-of-india",
+      "type": "Character",
+      "kinds": [
+        "sage"
+      ],
+      "label": "Kayd of India",
+      "summary": "An Indian sage who foretells that Ardashir’s line will rule only when it is joined with Mehrak’s.",
+      "sourceIds": [
+        "src-ganjoor-ardeshir-s06"
+      ],
+      "spoilerLevel": 2,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Sage"
+        }
+      ]
+    },
+    {
+      "id": "character-daughter-of-mehrak",
+      "type": "Character",
+      "kinds": [
+        "royal"
+      ],
+      "label": "The daughter of Mehrak",
+      "summary": "The surviving daughter of Ardashir’s enemy Mehrak, hidden in a village, whom Shapur meets at a well.",
+      "sourceIds": [
+        "src-ganjoor-ardeshir-s06"
+      ],
+      "spoilerLevel": 2,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Wife of Shapur"
+        }
+      ]
+    },
+    {
+      "id": "character-ormazd-i",
+      "type": "Character",
+      "kinds": [
+        "king"
+      ],
+      "label": "Ormazd",
+      "summary": "Son of Shapur and the daughter of Mehrak, hidden seven years and recognised by his grandfather at polo.",
+      "sourceIds": [
+        "src-ganjoor-ardeshir-s08"
+      ],
+      "spoilerLevel": 2,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Grandson of Ardashir"
+        }
+      ]
+    },
+    {
+      "id": "place-baghdad-of-the-poem",
+      "type": "NarrativePlace",
+      "kinds": [
+        "city"
+      ],
+      "label": "Baghdad",
+      "summary": "Where Ardashir sits on his ivory throne.",
+      "sourceIds": [
+        "src-ganjoor-ardeshir-s01"
+      ],
+      "spoilerLevel": 0
+    },
+    {
+      "id": "place-iran",
+      "type": "NarrativeRegion",
+      "kinds": [
+        "land",
+        "state"
+      ],
+      "label": "Iran",
+      "summary": "The kingdom of Ardashir.",
+      "sourceIds": [
+        "src-ganjoor-ardeshir-s01"
+      ],
+      "spoilerLevel": 0
+    }
+  ],
+  "relations": [
+    {
+      "id": "relation-01",
+      "from": "character-ardashir-i",
+      "to": "place-iran",
+      "type": "leaderOf",
+      "label": "King of",
+      "sourceIds": [
+        "src-ganjoor-ardeshir-s01"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-ardashir-i",
+        "eventIds": [
+          "event-01"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "directed"
+    },
+    {
+      "id": "relation-02",
+      "from": "character-ardashir-i",
+      "to": "character-daughter-of-ardavan",
+      "type": "spouseOf",
+      "label": "Husband and wife",
+      "sourceIds": [
+        "src-ganjoor-ardeshir-s02"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-ardashir-i",
+        "eventIds": [
+          "event-02"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "symmetric"
+    },
+    {
+      "id": "relation-03",
+      "from": "character-ardashir-i",
+      "to": "character-shapur-i",
+      "type": "parentOf",
+      "label": "Father of",
+      "sourceIds": [
+        "src-ganjoor-ardeshir-s04"
+      ],
+      "spoilerLevel": 1,
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-ardashir-i",
+        "eventIds": [
+          "event-04"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "directed"
+    },
+    {
+      "id": "relation-04",
+      "from": "character-daughter-of-ardavan",
+      "to": "character-shapur-i",
+      "type": "parentOf",
+      "label": "Mother of",
+      "sourceIds": [
+        "src-ganjoor-ardeshir-s04"
+      ],
+      "spoilerLevel": 1,
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-ardashir-i",
+        "eventIds": [
+          "event-04"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "directed"
+    },
+    {
+      "id": "relation-05",
+      "from": "character-shapur-i",
+      "to": "character-daughter-of-mehrak",
+      "type": "spouseOf",
+      "label": "Husband and wife",
+      "sourceIds": [
+        "src-ganjoor-ardeshir-s07"
+      ],
+      "spoilerLevel": 2,
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-ardashir-i",
+        "eventIds": [
+          "event-07"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "symmetric"
+    },
+    {
+      "id": "relation-06",
+      "from": "character-shapur-i",
+      "to": "character-ormazd-i",
+      "type": "parentOf",
+      "label": "Father of",
+      "sourceIds": [
+        "src-ganjoor-ardeshir-s08"
+      ],
+      "spoilerLevel": 2,
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-ardashir-i",
+        "eventIds": [
+          "event-08"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "directed"
+    },
+    {
+      "id": "relation-07",
+      "from": "character-daughter-of-mehrak",
+      "to": "character-ormazd-i",
+      "type": "parentOf",
+      "label": "Mother of",
+      "sourceIds": [
+        "src-ganjoor-ardeshir-s08"
+      ],
+      "spoilerLevel": 2,
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-ardashir-i",
+        "eventIds": [
+          "event-08"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "directed"
+    }
+  ],
+  "events": [
+    {
+      "id": "event-01",
+      "label": "Crowned in Baghdad",
+      "summary": "Ardashir sits on the ivory throne in Baghdad, puts on the crown and promises justice.",
+      "order": 1,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-ardeshir-s01"
+      ],
+      "spoilerLevel": 0,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "entityAssociations": [
+        {
+          "entityId": "character-ardashir-i",
+          "role": "king",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "place-baghdad-of-the-poem",
+          "role": "city of the throne",
+          "presence": "setting"
+        },
+        {
+          "entityId": "place-iran",
+          "role": "kingdom",
+          "presence": "setting"
+        }
+      ]
+    },
+    {
+      "id": "event-02",
+      "label": "The poisoned cup",
+      "summary": "Ardashir has married the daughter of Ardavan, whom he killed. Urged by her brothers she offers him poison; the cup falls, the plot is found out and the king orders his minister to kill her.",
+      "order": 2,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-ardeshir-s02"
+      ],
+      "spoilerLevel": 0,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "entityAssociations": [
+        {
+          "entityId": "character-daughter-of-ardavan",
+          "role": "poisoner",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-ardashir-i",
+          "role": "king",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-03",
+      "label": "The minister’s sacrifice",
+      "summary": "Learning she is with child, the minister hides her instead; to prove his innocence later he gelds himself, salts the parts and seals them in a casket which he gives to the king to keep.",
+      "order": 3,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-ardeshir-s03"
+      ],
+      "spoilerLevel": 0,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "entityAssociations": [
+        {
+          "entityId": "character-ardashir-minister",
+          "role": "saviour",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-daughter-of-ardavan",
+          "role": "woman saved",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-04",
+      "label": "A son named Shapur",
+      "summary": "The daughter of Ardavan bears a son, whom the minister names Shapur. Years later, seeing the king grieve that he has no son, the minister opens the casket and tells the truth.",
+      "order": 4,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-ardeshir-s04"
+      ],
+      "spoilerLevel": 1,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "entityAssociations": [
+        {
+          "entityId": "character-daughter-of-ardavan",
+          "role": "mother",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-shapur-i",
+          "role": "hidden son",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-ardashir-minister",
+          "role": "keeper of the secret",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-ardashir-i",
+          "role": "king without a son",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-05",
+      "label": "Shapur at polo",
+      "summary": "To test the boy the king has a hundred boys play polo and a ball sent to his feet; only Shapur rides boldly up and takes the ball from before his father, and Ardashir knows his son, forgives his mother and founds Gondishapur.",
+      "order": 5,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-ardeshir-s05"
+      ],
+      "spoilerLevel": 1,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "entityAssociations": [
+        {
+          "entityId": "character-shapur-i",
+          "role": "boy who takes the ball",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-ardashir-i",
+          "role": "father",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-06",
+      "label": "The prophecy of Kayd",
+      "summary": "Ardashir asks the Indian sage Kayd about his fortune; Kayd answers that his line will rule only when it is joined with the seed of Mehrak, his enemy. Ardashir swears it will never be, and Mehrak’s only daughter hides in a village of Jahrom.",
+      "order": 6,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-ardeshir-s06"
+      ],
+      "spoilerLevel": 2,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "entityAssociations": [
+        {
+          "entityId": "character-kayd-of-india",
+          "role": "prophet",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-ardashir-i",
+          "role": "king who refuses",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-daughter-of-mehrak",
+          "role": "hidden daughter",
+          "presence": "mentioned_only"
+        }
+      ]
+    },
+    {
+      "id": "event-07",
+      "label": "The girl at the well",
+      "summary": "Out hunting, Shapur stops at a village and sees a girl like the moon drawing water from a well; she draws the bucket he cannot lift, tells him she is Mehrak’s daughter, and they marry.",
+      "order": 7,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-ardeshir-s07"
+      ],
+      "spoilerLevel": 2,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "entityAssociations": [
+        {
+          "entityId": "character-shapur-i",
+          "role": "prince",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-daughter-of-mehrak",
+          "role": "girl at the well",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-08",
+      "label": "Ormazd at polo",
+      "summary": "Their son Ormazd is hidden seven years; then, as boys play polo before Ardashir, the ball rolls to the king and only Ormazd runs to snatch it. Ardashir learns whose son he is and rejoices that the two lines are joined.",
+      "order": 8,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-ardeshir-s08"
+      ],
+      "spoilerLevel": 2,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "entityAssociations": [
+        {
+          "entityId": "character-ormazd-i",
+          "role": "grandson",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-ardashir-i",
+          "role": "grandfather",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-shapur-i",
+          "role": "father",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-09",
+      "label": "The order of the realm",
+      "summary": "Ardashir orders the army and the offices, spreads justice and builds; to his assembly of lords he speaks of the changing fortune of kings and counsels the young and the old.",
+      "order": 9,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-ardeshir-s09",
+        "src-ganjoor-ardeshir-s10",
+        "src-ganjoor-ardeshir-s11",
+        "src-ganjoor-ardeshir-s12",
+        "src-ganjoor-ardeshir-s13"
+      ],
+      "spoilerLevel": 3,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "entityAssociations": [
+        {
+          "entityId": "character-ardashir-i",
+          "role": "lawgiver",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-10",
+      "label": "The death of Ardashir",
+      "summary": "In his seventy-eighth year Ardashir falls ill; he tells Shapur that forty years and two months have passed since he took the crown, counsels him to keep faith and kingship together, and dies.",
+      "order": 10,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-ardeshir-s14"
+      ],
+      "spoilerLevel": 3,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "entityAssociations": [
+        {
+          "entityId": "character-ardashir-i",
+          "role": "dying king",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-shapur-i",
+          "role": "heir",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    }
+  ],
+  "media": []
+}

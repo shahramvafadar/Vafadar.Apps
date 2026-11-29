@@ -1,0 +1,2991 @@
+{
+  "schemaVersion": "dastan-pilot-0.2",
+  "datasetId": "the-twelve-combats",
+  "worldId": "world-shahnameh",
+  "subjectId": "story-davazdah-rokh",
+  "documentVersion": "0.1",
+  "preparedAt": "2026-11-28",
+  "status": "source_backed_editorial_sample_complete_arc",
+  "editionContext": {
+    "id": "edition-ganjoor-12rokh-2026-11-28",
+    "workId": "work-shahnameh",
+    "baseText": "Ganjoor online transcription of Ferdowsi’s Shahnameh: the story of the twelve combats, its thirty-eight sections.",
+    "baseUrl": "https://ganjoor.net/ferdousi/shahname/12rokh",
+    "criticalPrintEdition": "Not independently established for this online transcription.",
+    "scope": "The story of the twelve combats as the poem tells it, from Afrasiab’s return to Kholkh to Bizhan’s return with the wounded Gostaham (sections 2 to 38); the poet’s reflection of section 1 is outside the story.",
+    "evidencePolicy": "Use actual verse for narrative assertions. Site-generated summaries are not the selected base text.",
+    "calendarMapping": null,
+    "summaryLanguage": "English",
+    "translationPolicy": "Original English paraphrases prepared for this collection; not a quoted modern translation.",
+    "editorialReview": "A specialist edition and verse-locator check remains pending before release."
+  },
+  "spoilerPolicy": {
+    "kind": "minimum_reader_progress_level",
+    "levels": [
+      {
+        "level": 0,
+        "label": "Four armies"
+      },
+      {
+        "level": 1,
+        "label": "Bizhan and Human"
+      },
+      {
+        "level": 2,
+        "label": "Letters of peace and vengeance"
+      },
+      {
+        "level": 3,
+        "label": "The pact of combat"
+      },
+      {
+        "level": 4,
+        "label": "The eleven combats"
+      },
+      {
+        "level": 5,
+        "label": "Gostaham"
+      },
+      {
+        "level": 6,
+        "label": "The king on the field"
+      }
+    ],
+    "defaultLevel": 0,
+    "rule": "Show a record only when spoilerLevel is at or below the selected boundary and all other publication/access checks pass. Recompute graph layout, labels, counts, media and recommendations after filtering."
+  },
+  "publication": {
+    "state": "published_revision",
+    "localDemoAllowed": true,
+    "publicReleaseApproved": true,
+    "revision": {
+      "number": 1,
+      "publishedAt": "2026-11-29"
+    },
+    "history": [
+      {
+        "number": 1,
+        "publishedAt": "2026-11-29",
+        "note": "The first publication, on the owner's decision D-104.",
+        "changes": []
+      }
+    ]
+  },
+  "inputContract": {
+    "rawDatasetPubliclyServable": false,
+    "reviewerFilesPubliclyServable": false
+  },
+  "sources": [
+    {
+      "id": "src-ganjoor-12rokh-index",
+      "title": "Ganjoor: the story of the twelve combats, its sections",
+      "url": "https://ganjoor.net/ferdousi/shahname/12rokh",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-ganjoor-12rokh-s01",
+      "title": "Ganjoor: بخش ۱ - پند ناپایداری جهان و نکوهش آز: بسندگی به خوردن و پوشیدن و گستردن",
+      "url": "https://ganjoor.net/ferdousi/shahname/12rokh/sh1",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۱ - پند ناپایداری جهان و نکوهش آز: بسندگی به خوردن و پوشیدن و گستردن"
+    },
+    {
+      "id": "src-ganjoor-12rokh-s02",
+      "title": "Ganjoor: بخش ۲ - بازگشت ننگین افراسیاب به خلخ، شورای جنگ و گسیل شیده به خوارزم و پیران به ایران",
+      "url": "https://ganjoor.net/ferdousi/shahname/12rokh/sh2",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۲ - بازگشت ننگین افراسیاب به خلخ، شورای جنگ و گسیل شیده به خوارزم و پیران به ایران"
+    },
+    {
+      "id": "src-ganjoor-12rokh-s03",
+      "title": "Ganjoor: بخش ۳ - آگاهی از لشکر افراسیاب، بسیج کیخسرو و گسیل چهار سپاه به جنگ توران",
+      "url": "https://ganjoor.net/ferdousi/shahname/12rokh/sh3",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۳ - آگاهی از لشکر افراسیاب، بسیج کیخسرو و گسیل چهار سپاه به جنگ توران"
+    },
+    {
+      "id": "src-ganjoor-12rokh-s04",
+      "title": "Ganjoor: بخش ۴ - پیام گودرز به پیران از زبان گیو، رد شرط‌ها به فرمان افراسیاب و صف‌آرایی در کنابد",
+      "url": "https://ganjoor.net/ferdousi/shahname/12rokh/sh4",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۴ - پیام گودرز به پیران از زبان گیو، رد شرط‌ها به فرمان افراسیاب و صف‌آرایی در کنابد"
+    },
+    {
+      "id": "src-ganjoor-12rokh-s05",
+      "title": "Ganjoor: بخش ۵ - گزارش گیو از بی‌آشتی پیران، آرایش دو سپاه و سه شبانه‌روز ایستادن بی‌نبرد",
+      "url": "https://ganjoor.net/ferdousi/shahname/12rokh/sh5",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۵ - گزارش گیو از بی‌آشتی پیران، آرایش دو سپاه و سه شبانه‌روز ایستادن بی‌نبرد"
+    },
+    {
+      "id": "src-ganjoor-12rokh-s06",
+      "title": "Ganjoor: بخش ۶ - شکایت بیژن از درنگ گودرز، اندرز گیو به پسر و پذیرش رای نیا",
+      "url": "https://ganjoor.net/ferdousi/shahname/12rokh/sh6",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۶ - شکایت بیژن از درنگ گودرز، اندرز گیو به پسر و پذیرش رای نیا"
+    },
+    {
+      "id": "src-ganjoor-12rokh-s07",
+      "title": "Ganjoor: بخش ۷ - گفتگوی هومان و پیران: شتاب جنگ، هشدار از گودرز و کوه، و پیمان رزم سپیده‌دم",
+      "url": "https://ganjoor.net/ferdousi/shahname/12rokh/sh7",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۷ - گفتگوی هومان و پیران: شتاب جنگ، هشدار از گودرز و کوه، و پیمان رزم سپیده‌دم"
+    },
+    {
+      "id": "src-ganjoor-12rokh-s08",
+      "title": "Ganjoor: بخش ۸ - رجزخوانی هومان با رهام و فریبرز و گودرز، افکندن چهار روزبان و شرمساری سپهبد",
+      "url": "https://ganjoor.net/ferdousi/shahname/12rokh/sh8",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۸ - رجزخوانی هومان با رهام و فریبرز و گودرز، افکندن چهار روزبان و شرمساری سپهبد"
+    },
+    {
+      "id": "src-ganjoor-12rokh-s09",
+      "title": "Ganjoor: بخش ۹ - پافشاری بیژن بر نبرد با هومان، ستاندن درع سیاوش و پیمان جنگ بامدادی",
+      "url": "https://ganjoor.net/ferdousi/shahname/12rokh/sh9",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۹ - پافشاری بیژن بر نبرد با هومان، ستاندن درع سیاوش و پیمان جنگ بامدادی"
+    },
+    {
+      "id": "src-ganjoor-12rokh-s10",
+      "title": "Ganjoor: بخش ۱۰ - نبرد تن‌به‌تن بیژن و هومان، کشتن هومان و آوردن سر و سلیح او به پیش گودرز",
+      "url": "https://ganjoor.net/ferdousi/shahname/12rokh/sh10",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۱۰ - نبرد تن‌به‌تن بیژن و هومان، کشتن هومان و آوردن سر و سلیح او به پیش گودرز"
+    },
+    {
+      "id": "src-ganjoor-12rokh-s11",
+      "title": "Ganjoor: بخش ۱۱ - شبیخون سپیده‌دم نستیهن، کشته شدنش به گرز بیژن و سوگ پیران بر برادر",
+      "url": "https://ganjoor.net/ferdousi/shahname/12rokh/sh11",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۱۱ - شبیخون سپیده‌دم نستیهن، کشته شدنش به گرز بیژن و سوگ پیران بر برادر"
+    },
+    {
+      "id": "src-ganjoor-12rokh-s12",
+      "title": "Ganjoor: بخش ۱۲ - نامهٔ گودرز به کیخسرو از حال سپاه و تهدید افراسیاب، رسیدن هجیر، نواخت و نیایش شاه",
+      "url": "https://ganjoor.net/ferdousi/shahname/12rokh/sh12",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۱۲ - نامهٔ گودرز به کیخسرو از حال سپاه و تهدید افراسیاب، رسیدن هجیر، نواخت و نیایش شاه"
+    },
+    {
+      "id": "src-ganjoor-12rokh-s13",
+      "title": "Ganjoor: بخش ۱۳ - پاسخ نامهٔ کیخسرو به گودرز، گسیل طوس و آراستن سپاه و چاره‌جویی پیران",
+      "url": "https://ganjoor.net/ferdousi/shahname/12rokh/sh13",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۱۳ - پاسخ نامهٔ کیخسرو به گودرز، گسیل طوس و آراستن سپاه و چاره‌جویی پیران"
+    },
+    {
+      "id": "src-ganjoor-12rokh-s14",
+      "title": "Ganjoor: بخش ۱۴ - نامهٔ آشتی‌جوی پیران به گودرز، پیشنهاد بخشش مرزها و پاسخ کینه‌توز گودرز",
+      "url": "https://ganjoor.net/ferdousi/shahname/12rokh/sh14",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۱۴ - نامهٔ آشتی‌جوی پیران به گودرز، پیشنهاد بخشش مرزها و پاسخ کینه‌توز گودرز"
+    },
+    {
+      "id": "src-ganjoor-12rokh-s15",
+      "title": "Ganjoor: بخش ۱۵ - پاسخ نامهٔ گودرز به پیران: نکوهش فریب، رد آشتی و استوار کردن کین سیاوش",
+      "url": "https://ganjoor.net/ferdousi/shahname/12rokh/sh15",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۱۵ - پاسخ نامهٔ گودرز به پیران: نکوهش فریب، رد آشتی و استوار کردن کین سیاوش"
+    },
+    {
+      "id": "src-ganjoor-12rokh-s16",
+      "title": "Ganjoor: بخش ۱۶ - پیام پیران به افراسیاب: گزارش مرگ هومان و نستیهن و درخواست آمدن شاه به کین",
+      "url": "https://ganjoor.net/ferdousi/shahname/12rokh/sh16",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۱۶ - پیام پیران به افراسیاب: گزارش مرگ هومان و نستیهن و درخواست آمدن شاه به کین"
+    },
+    {
+      "id": "src-ganjoor-12rokh-s17",
+      "title": "Ganjoor: بخش ۱۷ - پیغام افراسیاب به پیران: سوگند کشتن کیخسرو، فرمان کشتار گودرز و زاری نهانی پیران",
+      "url": "https://ganjoor.net/ferdousi/shahname/12rokh/sh17",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۱۷ - پیغام افراسیاب به پیران: سوگند کشتن کیخسرو، فرمان کشتار گودرز و زاری نهانی پیران"
+    },
+    {
+      "id": "src-ganjoor-12rokh-s18",
+      "title": "Ganjoor: بخش ۱۸ - نبرد خونین گودرز و پیران، پیمان شبانهٔ رزم تن‌به‌تن و آرایش دوبارهٔ دو سپاه",
+      "url": "https://ganjoor.net/ferdousi/shahname/12rokh/sh18",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۱۸ - نبرد خونین گودرز و پیران، پیمان شبانهٔ رزم تن‌به‌تن و آرایش دوبارهٔ دو سپاه"
+    },
+    {
+      "id": "src-ganjoor-12rokh-s19",
+      "title": "Ganjoor: بخش ۱۹ - پیشنهاد پیران به گودرز برای نبرد تن‌به‌تن، یاد کین سیاوش و پذیرش جنگ بی‌سپاه",
+      "url": "https://ganjoor.net/ferdousi/shahname/12rokh/sh19",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۱۹ - پیشنهاد پیران به گودرز برای نبرد تن‌به‌تن، یاد کین سیاوش و پذیرش جنگ بی‌سپاه"
+    },
+    {
+      "id": "src-ganjoor-12rokh-s20",
+      "title": "Ganjoor: بخش ۲۰ - گزینش ده سوار ایران و توران، جفت شدن رزم‌خواهان، سوگند کین و آغاز کارزار خونین",
+      "url": "https://ganjoor.net/ferdousi/shahname/12rokh/sh20",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۲۰ - گزینش ده سوار ایران و توران، جفت شدن رزم‌خواهان، سوگند کین و آغاز کارزار خونین"
+    },
+    {
+      "id": "src-ganjoor-12rokh-s21",
+      "title": "Ganjoor: بخش ۲۱ - نبرد فریبرز با کلباد ویسه: ناکامی تیر، دو نیم کردن تن و بستن او بر باره",
+      "url": "https://ganjoor.net/ferdousi/shahname/12rokh/sh21",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۲۱ - نبرد فریبرز با کلباد ویسه: ناکامی تیر، دو نیم کردن تن و بستن او بر باره"
+    },
+    {
+      "id": "src-ganjoor-12rokh-s22",
+      "title": "Ganjoor: بخش ۲۲ - نبرد گیو با گروی زره: فروکوفتن، دست‌بستن و بردن او زنده به پیش خسرو",
+      "url": "https://ganjoor.net/ferdousi/shahname/12rokh/sh22",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۲۲ - نبرد گیو با گروی زره: فروکوفتن، دست‌بستن و بردن او زنده به پیش خسرو"
+    },
+    {
+      "id": "src-ganjoor-12rokh-s23",
+      "title": "Ganjoor: بخش ۲۳ - هماوردی گرازه و سیامک تورانی، کشتن سیامک و بازگشت پیروزمند با درفش",
+      "url": "https://ganjoor.net/ferdousi/shahname/12rokh/sh23",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۲۳ - هماوردی گرازه و سیامک تورانی، کشتن سیامک و بازگشت پیروزمند با درفش"
+    },
+    {
+      "id": "src-ganjoor-12rokh-s24",
+      "title": "Ganjoor: بخش ۲۴ - نبرد چهارم: کشتن زنگله به تیر فروهل، بریدن سر و افراشتن درفش پیروزی",
+      "url": "https://ganjoor.net/ferdousi/shahname/12rokh/sh24",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۲۴ - نبرد چهارم: کشتن زنگله به تیر فروهل، بریدن سر و افراشتن درفش پیروزی"
+    },
+    {
+      "id": "src-ganjoor-12rokh-s25",
+      "title": "Ganjoor: بخش ۲۵ - رخ پنجم: نبرد رهام با بارمان، کشتن او به نیزه و بردنش به کین سیاوش",
+      "url": "https://ganjoor.net/ferdousi/shahname/12rokh/sh25",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۲۵ - رخ پنجم: نبرد رهام با بارمان، کشتن او به نیزه و بردنش به کین سیاوش"
+    },
+    {
+      "id": "src-ganjoor-12rokh-s26",
+      "title": "Ganjoor: بخش ۲۶ - نبرد ششم: کشتن رویین به عمود بیژن، بستن پیکرش بر اسب و بازگشت پیروزمند",
+      "url": "https://ganjoor.net/ferdousi/shahname/12rokh/sh26",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۲۶ - نبرد ششم: کشتن رویین به عمود بیژن، بستن پیکرش بر اسب و بازگشت پیروزمند"
+    },
+    {
+      "id": "src-ganjoor-12rokh-s27",
+      "title": "Ganjoor: بخش ۲۷ - رخ هفتم: نبرد هجیر با سپهرم، کشتن او به تیغ و بستن پیکرش بر زین",
+      "url": "https://ganjoor.net/ferdousi/shahname/12rokh/sh27",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۲۷ - رخ هفتم: نبرد هجیر با سپهرم، کشتن او به تیغ و بستن پیکرش بر زین"
+    },
+    {
+      "id": "src-ganjoor-12rokh-s28",
+      "title": "Ganjoor: بخش ۲۸ - رزم هشتم گردان: نبرد زنگهٔ شاوران با اوخواست، آسودن از تف دشت و اسیر کردن حریف",
+      "url": "https://ganjoor.net/ferdousi/shahname/12rokh/sh28",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۲۸ - رزم هشتم گردان: نبرد زنگهٔ شاوران با اوخواست، آسودن از تف دشت و اسیر کردن حریف"
+    },
+    {
+      "id": "src-ganjoor-12rokh-s29",
+      "title": "Ganjoor: بخش ۲۹ - نبرد گرگین و اندریمان: شکستن نیزه، باریدن تیر، بریدن سر و برافراشتن درفش",
+      "url": "https://ganjoor.net/ferdousi/shahname/12rokh/sh29",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۲۹ - نبرد گرگین و اندریمان: شکستن نیزه، باریدن تیر، بریدن سر و برافراشتن درفش"
+    },
+    {
+      "id": "src-ganjoor-12rokh-s30",
+      "title": "Ganjoor: بخش ۳۰ - نبرد برته با کهرم، دو نیم گشتن او تا سینه و خالی ماندن پهن‌دشت از ترکان",
+      "url": "https://ganjoor.net/ferdousi/shahname/12rokh/sh30",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۳۰ - نبرد برته با کهرم، دو نیم گشتن او تا سینه و خالی ماندن پهن‌دشت از ترکان"
+    },
+    {
+      "id": "src-ganjoor-12rokh-s31",
+      "title": "Ganjoor: بخش ۳۱ - نبرد گودرز و پیران، گریز پیران به کوه، کشته شدنش و بازگشت با پیکر او",
+      "url": "https://ganjoor.net/ferdousi/shahname/12rokh/sh31",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۳۱ - نبرد گودرز و پیران، گریز پیران به کوه، کشته شدنش و بازگشت با پیکر او"
+    },
+    {
+      "id": "src-ganjoor-12rokh-s32",
+      "title": "Ganjoor: بخش ۳۲ - خبر کشته‌شدن پیران و ده دلاور، سوگ لهاک و فرشیدورد و رای سپاه توران به زنهار",
+      "url": "https://ganjoor.net/ferdousi/shahname/12rokh/sh32",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۳۲ - خبر کشته‌شدن پیران و ده دلاور، سوگ لهاک و فرشیدورد و رای سپاه توران به زنهار"
+    },
+    {
+      "id": "src-ganjoor-12rokh-s33",
+      "title": "Ganjoor: بخش ۳۳ - گریز لهاک و فرشیدورد از چنگ طلایه، داوطلبی گستهم و پافشاری بیژن بر یاری او",
+      "url": "https://ganjoor.net/ferdousi/shahname/12rokh/sh33",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۳۳ - گریز لهاک و فرشیدورد از چنگ طلایه، داوطلبی گستهم و پافشاری بیژن بر یاری او"
+    },
+    {
+      "id": "src-ganjoor-12rokh-s34",
+      "title": "Ganjoor: بخش ۳۴ - خفتن لهاک و فرشیدورد در بیشه، کشته شدنشان به دست گستهم و نیایش زخمی بر سر چشمه",
+      "url": "https://ganjoor.net/ferdousi/shahname/12rokh/sh34",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۳۴ - خفتن لهاک و فرشیدورد در بیشه، کشته شدنشان به دست گستهم و نیایش زخمی بر سر چشمه"
+    },
+    {
+      "id": "src-ganjoor-12rokh-s35",
+      "title": "Ganjoor: بخش ۳۵ - یافتن گستهم خسته در مرغزار، بستن زخم‌ها و بردن او با پیکر لهاک و فرشیدورد نزد شاه",
+      "url": "https://ganjoor.net/ferdousi/shahname/12rokh/sh35",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۳۵ - یافتن گستهم خسته در مرغزار، بستن زخم‌ها و بردن او با پیکر لهاک و فرشیدورد نزد شاه"
+    },
+    {
+      "id": "src-ganjoor-12rokh-s36",
+      "title": "Ganjoor: بخش ۳۶ - دیدار خسرو با سپاه پس از پیروزی، سوگ بر پیران و کشتن گروی زره",
+      "url": "https://ganjoor.net/ferdousi/shahname/12rokh/sh36",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۳۶ - دیدار خسرو با سپاه پس از پیروزی، سوگ بر پیران و کشتن گروی زره"
+    },
+    {
+      "id": "src-ganjoor-12rokh-s37",
+      "title": "Ganjoor: بخش ۳۷ - پوزش و زنهارخواهی سپاه توران نزد کیخسرو، بخشایش شاه و سوگند ترکان به بندگی",
+      "url": "https://ganjoor.net/ferdousi/shahname/12rokh/sh37",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۳۷ - پوزش و زنهارخواهی سپاه توران نزد کیخسرو، بخشایش شاه و سوگند ترکان به بندگی"
+    },
+    {
+      "id": "src-ganjoor-12rokh-s38",
+      "title": "Ganjoor: بخش ۳۸ - بازگشت بیژن با کشتهٔ لهاک و فرشیدورد و خستهٔ گستهم، درمان او به مهرهٔ شاه",
+      "url": "https://ganjoor.net/ferdousi/shahname/12rokh/sh38",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۳۸ - بازگشت بیژن با کشتهٔ لهاک و فرشیدورد و خستهٔ گستهم، درمان او به مهرهٔ شاه"
+    },
+    {
+      "id": "src-iranica-ferdowsi-i",
+      "title": "Ferdowsi, Abu’l-Qasem i. Life – Encyclopaedia Iranica",
+      "url": "https://www.iranicaonline.org/articles/ferdowsi-i/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-23",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-golha-ferdowsi",
+      "title": "Firdawsi – Golha project, people/587",
+      "url": "https://www.golha.co.uk/en/people/587",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-23",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-agakhan-firdausi-court-poets",
+      "title": "Firdausi and the Three Poets of Ghazna, AKM156 – Aga Khan Museum",
+      "url": "https://collections.agakhanmuseum.org/collection/artifact/firdausi-and-the-three-poets-of-ghazna-akm156",
+      "kind": "museum_object_record",
+      "accessedAt": "2026-11-23",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-ganjoor-index",
+      "title": "Ganjoor, Ferdowsi’s Shahnameh: the table of contents",
+      "url": "https://ganjoor.net/ferdousi/shahname",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-23",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-met-open-access",
+      "title": "The Met Open Access policy",
+      "url": "https://www.metmuseum.org/hubs/open-access",
+      "kind": "institutional_rights_policy",
+      "accessedAt": "2026-11-28",
+      "passageLocator": "CC0 availability for eligible images and basic data.",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-met-452152",
+      "title": "Met object 452152",
+      "url": "https://www.metmuseum.org/art/collection/search/452152",
+      "kind": "museum_object_record",
+      "accessedAt": "2026-11-28",
+      "passageLocator": "Object metadata and Public Domain marker. Do not use the catalog narrative as the base text.",
+      "spoilerLevel": 6,
+      "reuseNote": "Reference and original paraphrase only; no complete page, modern translation, or AI-generated summary copied."
+    },
+    {
+      "id": "src-met-452153",
+      "title": "Met object 452153",
+      "url": "https://www.metmuseum.org/art/collection/search/452153",
+      "kind": "museum_object_record",
+      "accessedAt": "2026-11-28",
+      "passageLocator": "Object metadata and Public Domain marker. Do not use the catalog narrative as the base text.",
+      "spoilerLevel": 6,
+      "reuseNote": "Reference and original paraphrase only; no complete page, modern translation, or AI-generated summary copied."
+    },
+    {
+      "id": "src-met-452154",
+      "title": "Met object 452154",
+      "url": "https://www.metmuseum.org/art/collection/search/452154",
+      "kind": "museum_object_record",
+      "accessedAt": "2026-11-28",
+      "passageLocator": "Object metadata and Public Domain marker. Do not use the catalog narrative as the base text.",
+      "spoilerLevel": 6,
+      "reuseNote": "Reference and original paraphrase only; no complete page, modern translation, or AI-generated summary copied."
+    },
+    {
+      "id": "src-met-452155",
+      "title": "Met object 452155",
+      "url": "https://www.metmuseum.org/art/collection/search/452155",
+      "kind": "museum_object_record",
+      "accessedAt": "2026-11-28",
+      "passageLocator": "Object metadata and Public Domain marker. Do not use the catalog narrative as the base text.",
+      "spoilerLevel": 6,
+      "reuseNote": "Reference and original paraphrase only; no complete page, modern translation, or AI-generated summary copied."
+    },
+    {
+      "id": "src-met-452644",
+      "title": "Met object 452644",
+      "url": "https://www.metmuseum.org/art/collection/search/452644",
+      "kind": "museum_object_record",
+      "accessedAt": "2026-11-28",
+      "passageLocator": "Object metadata and Public Domain marker. Do not use the catalog narrative as the base text.",
+      "spoilerLevel": 6,
+      "reuseNote": "Reference and original paraphrase only; no complete page, modern translation, or AI-generated summary copied."
+    },
+    {
+      "id": "src-met-452156",
+      "title": "Met object 452156",
+      "url": "https://www.metmuseum.org/art/collection/search/452156",
+      "kind": "museum_object_record",
+      "accessedAt": "2026-11-28",
+      "passageLocator": "Object metadata and Public Domain marker. Do not use the catalog narrative as the base text.",
+      "spoilerLevel": 6,
+      "reuseNote": "Reference and original paraphrase only; no complete page, modern translation, or AI-generated summary copied."
+    },
+    {
+      "id": "src-agakhan-akm497",
+      "title": "Aga Khan Museum, AKM497",
+      "url": "https://collections.agakhanmuseum.org/collection/artifact/the-first-joust-of-the-rooks-fariburz-versus-kalbad-akm497",
+      "kind": "museum_object_record",
+      "accessedAt": "2026-11-28",
+      "passageLocator": "Object record and its copyright statement. Do not use the catalogue text as the base text.",
+      "spoilerLevel": 6,
+      "reuseNote": "Reference and original paraphrase only."
+    },
+    {
+      "id": "src-web-sh2",
+      "title": "Ganjoor: بخش ۲ - آغاز داستان بیژن و منیژه: کشتن گرازان ارمان فریب گرگین و بردن بیژن به ایوان افراسیاب",
+      "url": "https://ganjoor.net/ferdousi/shahname/bizhan/sh2",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    }
+  ],
+  "entities": [
+    {
+      "id": "work-shahnameh",
+      "type": "Work",
+      "kinds": [
+        "poem"
+      ],
+      "label": "The Shahnameh",
+      "summary": "The literary work in which the story of The twelve combats is told.",
+      "sourceIds": [
+        "src-ganjoor-12rokh-index",
+        "src-iranica-ferdowsi-i",
+        "src-agakhan-firdausi-court-poets",
+        "src-golha-ferdowsi",
+        "src-ganjoor-index"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "creator",
+          "entityId": "person-ferdowsi"
+        },
+        {
+          "fact": "created",
+          "time": {
+            "kind": "period",
+            "start": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "commonEra",
+                "year": 977,
+                "approximate": true
+              }
+            },
+            "end": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "commonEra",
+                "year": 1010
+              }
+            },
+            "continuity": "notAsserted"
+          }
+        }
+      ]
+    },
+    {
+      "id": "person-ferdowsi",
+      "type": "Person",
+      "kinds": [
+        "poet"
+      ],
+      "label": "Ferdowsi",
+      "summary": "The poet of the Shahnameh.",
+      "sourceIds": [
+        "src-ganjoor-12rokh-index",
+        "src-iranica-ferdowsi-i",
+        "src-golha-ferdowsi",
+        "src-agakhan-firdausi-court-poets"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 939
+            },
+            "latest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 940
+            }
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1020
+            },
+            "latest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1025
+            }
+          }
+        },
+        {
+          "fact": "knownFor",
+          "text": "The poet of the Shahnameh."
+        }
+      ]
+    },
+    {
+      "id": "story-davazdah-rokh",
+      "type": "NarrativeArc",
+      "kinds": [
+        "warStory"
+      ],
+      "label": "The twelve combats",
+      "summary": "The war of Gudarz and Piran: after Bizhan’s rescue the two kings gather armies, and Gudarz, sent against Piran, demands the men guilty of Siavash’s blood.",
+      "sourceIds": [
+        "src-ganjoor-12rokh-index"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "partOf",
+          "entityId": "work-shahnameh"
+        }
+      ]
+    },
+    {
+      "id": "character-afrasiab",
+      "type": "Character",
+      "kinds": [
+        "king"
+      ],
+      "label": "Afrasiab",
+      "summary": "The king of Turan, who gathers new armies and sends Shideh to Khwarazm and Piran against Iran.",
+      "sourceIds": [
+        "src-ganjoor-12rokh-s02"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "King of Turan"
+        }
+      ]
+    },
+    {
+      "id": "character-kay-khosrow",
+      "type": "Character",
+      "kinds": [
+        "king"
+      ],
+      "label": "Kay Khosrow",
+      "summary": "The king of Iran, who answers Afrasiab with four armies.",
+      "sourceIds": [
+        "src-ganjoor-12rokh-s02"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "King of Iran"
+        }
+      ]
+    },
+    {
+      "id": "character-gudarz",
+      "type": "Character",
+      "kinds": [
+        "hero"
+      ],
+      "label": "Gudarz",
+      "summary": "The commander of Iran against Piran, who demands the men guilty of Siavash’s blood and the treasures, or battle.",
+      "sourceIds": [
+        "src-ganjoor-12rokh-s02"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Commander of Iran"
+        }
+      ]
+    },
+    {
+      "id": "character-piran",
+      "type": "Character",
+      "kinds": [
+        "hero"
+      ],
+      "label": "Piran",
+      "summary": "Afrasiab’s commander, sent against Iran, who refuses Gudarz’s terms at Afrasiab’s command.",
+      "sourceIds": [
+        "src-ganjoor-12rokh-s02"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Commander of Turan"
+        }
+      ]
+    },
+    {
+      "id": "character-giv",
+      "type": "Character",
+      "kinds": [
+        "hero"
+      ],
+      "label": "Giv",
+      "summary": "Son of Gudarz, who carries his father’s message to Piran.",
+      "sourceIds": [
+        "src-ganjoor-12rokh-s04"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Iranian champion"
+        }
+      ]
+    },
+    {
+      "id": "character-bizhan",
+      "type": "Character",
+      "kinds": [
+        "hero"
+      ],
+      "label": "Bizhan",
+      "summary": "Son of Giv, who complains of delay, puts on the armour of Siavash and kills Human and Nastihan.",
+      "sourceIds": [
+        "src-ganjoor-12rokh-s06"
+      ],
+      "spoilerLevel": 1,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Iranian champion"
+        }
+      ]
+    },
+    {
+      "id": "character-human",
+      "type": "Character",
+      "kinds": [
+        "hero"
+      ],
+      "label": "Human",
+      "summary": "Piran’s brother, the head of the house of Viseh, who challenges the Iranians and is killed by Bizhan.",
+      "sourceIds": [
+        "src-ganjoor-12rokh-s06"
+      ],
+      "spoilerLevel": 1,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Champion of Turan"
+        }
+      ]
+    },
+    {
+      "id": "character-nastihan",
+      "type": "Character",
+      "kinds": [
+        "hero"
+      ],
+      "label": "Nastihan",
+      "summary": "Another brother of Piran, who leads a night attack and is killed by Bizhan’s mace.",
+      "sourceIds": [
+        "src-ganjoor-12rokh-s11"
+      ],
+      "spoilerLevel": 1,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Champion of Turan"
+        }
+      ]
+    },
+    {
+      "id": "character-hajir",
+      "type": "Character",
+      "kinds": [
+        "hero"
+      ],
+      "label": "Hajir",
+      "summary": "Son of Gudarz, who carries his father’s letter to the king.",
+      "sourceIds": [
+        "src-ganjoor-12rokh-s12"
+      ],
+      "spoilerLevel": 2,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Iranian champion"
+        }
+      ]
+    },
+    {
+      "id": "character-fariborz",
+      "type": "Character",
+      "kinds": [
+        "royal"
+      ],
+      "label": "Fariborz",
+      "summary": "Son of Kay Kavus, who cuts Kalbad in two.",
+      "sourceIds": [
+        "src-ganjoor-12rokh-s21"
+      ],
+      "spoilerLevel": 4,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Son of Kay Kavus"
+        }
+      ]
+    },
+    {
+      "id": "character-kalbad",
+      "type": "Character",
+      "kinds": [
+        "hero"
+      ],
+      "label": "Kalbad",
+      "summary": "A champion of the house of Viseh, killed by Fariborz.",
+      "sourceIds": [
+        "src-ganjoor-12rokh-s21"
+      ],
+      "spoilerLevel": 4,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Champion of Turan"
+        }
+      ]
+    },
+    {
+      "id": "character-gorui",
+      "type": "Character",
+      "kinds": [
+        "hero"
+      ],
+      "label": "Gorui son of Zereh",
+      "summary": "The man who seized Siavash by the beard and cut off his head, set against Giv in the combats.",
+      "sourceIds": [
+        "src-ganjoor-12rokh-s18"
+      ],
+      "spoilerLevel": 3,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Slayer of Siavash"
+        }
+      ]
+    },
+    {
+      "id": "character-gorazeh",
+      "type": "Character",
+      "kinds": [
+        "hero"
+      ],
+      "label": "Gorazeh",
+      "summary": "Iranian champion, who kills Siamak of Turan.",
+      "sourceIds": [
+        "src-ganjoor-12rokh-s21"
+      ],
+      "spoilerLevel": 4,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Iranian champion"
+        }
+      ]
+    },
+    {
+      "id": "character-siamak-of-turan",
+      "type": "Character",
+      "kinds": [
+        "hero"
+      ],
+      "label": "Siamak of Turan",
+      "summary": "A Turanian champion, killed by Gorazeh; not Siamak son of Kayumars.",
+      "sourceIds": [
+        "src-ganjoor-12rokh-s21"
+      ],
+      "spoilerLevel": 4,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Champion of Turan"
+        }
+      ]
+    },
+    {
+      "id": "character-foruhel",
+      "type": "Character",
+      "kinds": [
+        "hero"
+      ],
+      "label": "Foruhel",
+      "summary": "Iranian champion, who kills Zangaleh with an arrow.",
+      "sourceIds": [
+        "src-ganjoor-12rokh-s24"
+      ],
+      "spoilerLevel": 4,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Iranian champion"
+        }
+      ]
+    },
+    {
+      "id": "character-zangaleh",
+      "type": "Character",
+      "kinds": [
+        "hero"
+      ],
+      "label": "Zangaleh",
+      "summary": "A Turanian champion, killed by Foruhel.",
+      "sourceIds": [
+        "src-ganjoor-12rokh-s24"
+      ],
+      "spoilerLevel": 4,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Champion of Turan"
+        }
+      ]
+    },
+    {
+      "id": "character-rohham",
+      "type": "Character",
+      "kinds": [
+        "hero"
+      ],
+      "label": "Rohham",
+      "summary": "Son of Gudarz, who kills Barman with his spear.",
+      "sourceIds": [
+        "src-ganjoor-12rokh-s24"
+      ],
+      "spoilerLevel": 4,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Iranian champion"
+        }
+      ]
+    },
+    {
+      "id": "character-barman",
+      "type": "Character",
+      "kinds": [
+        "hero"
+      ],
+      "label": "Barman",
+      "summary": "A Turanian captain, killed by Rohham.",
+      "sourceIds": [
+        "src-ganjoor-12rokh-s24"
+      ],
+      "spoilerLevel": 4,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Champion of Turan"
+        }
+      ]
+    },
+    {
+      "id": "character-ruyin",
+      "type": "Character",
+      "kinds": [
+        "hero"
+      ],
+      "label": "Ruyin",
+      "summary": "A son of Piran, killed by Bizhan’s mace.",
+      "sourceIds": [
+        "src-ganjoor-12rokh-s24"
+      ],
+      "spoilerLevel": 4,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Son of Piran"
+        }
+      ]
+    },
+    {
+      "id": "character-sepahram",
+      "type": "Character",
+      "kinds": [
+        "hero"
+      ],
+      "label": "Sepahram",
+      "summary": "A Turanian commander, killed by Hajir.",
+      "sourceIds": [
+        "src-ganjoor-12rokh-s27"
+      ],
+      "spoilerLevel": 4,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Champion of Turan"
+        }
+      ]
+    },
+    {
+      "id": "character-zangeh",
+      "type": "Character",
+      "kinds": [
+        "hero"
+      ],
+      "label": "Zangeh-ye Shavaran",
+      "summary": "Iranian champion, who takes Akhast captive.",
+      "sourceIds": [
+        "src-ganjoor-12rokh-s27"
+      ],
+      "spoilerLevel": 4,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Iranian champion"
+        }
+      ]
+    },
+    {
+      "id": "character-akhast",
+      "type": "Character",
+      "kinds": [
+        "hero"
+      ],
+      "label": "Akhast",
+      "summary": "A Turanian champion, overcome by Zangeh.",
+      "sourceIds": [
+        "src-ganjoor-12rokh-s27"
+      ],
+      "spoilerLevel": 4,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Champion of Turan"
+        }
+      ]
+    },
+    {
+      "id": "character-gorgin",
+      "type": "Character",
+      "kinds": [
+        "hero"
+      ],
+      "label": "Gorgin",
+      "summary": "Iranian champion, who kills Andariman of Turan.",
+      "sourceIds": [
+        "src-ganjoor-12rokh-s27"
+      ],
+      "spoilerLevel": 4,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Iranian champion"
+        }
+      ]
+    },
+    {
+      "id": "character-andariman-of-turan",
+      "type": "Character",
+      "kinds": [
+        "hero"
+      ],
+      "label": "Andariman of the twelve combats",
+      "summary": "A Turanian champion, killed by Gorgin; not Arjasp’s brother of the same name.",
+      "sourceIds": [
+        "src-ganjoor-12rokh-s27"
+      ],
+      "spoilerLevel": 4,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Champion of Turan"
+        }
+      ]
+    },
+    {
+      "id": "character-borteh",
+      "type": "Character",
+      "kinds": [
+        "hero"
+      ],
+      "label": "Borteh",
+      "summary": "Iranian champion, who cleaves Kohram to the chest.",
+      "sourceIds": [
+        "src-ganjoor-12rokh-s27"
+      ],
+      "spoilerLevel": 4,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Iranian champion"
+        }
+      ]
+    },
+    {
+      "id": "character-kohram",
+      "type": "Character",
+      "kinds": [
+        "hero"
+      ],
+      "label": "Kohram",
+      "summary": "A Turanian champion, killed by Borteh.",
+      "sourceIds": [
+        "src-ganjoor-12rokh-s27"
+      ],
+      "spoilerLevel": 4,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Champion of Turan"
+        }
+      ]
+    },
+    {
+      "id": "character-gostaham",
+      "type": "Character",
+      "kinds": [
+        "hero"
+      ],
+      "label": "Gostaham",
+      "summary": "Iranian champion, who rides alone after Lahhak and Farshidvard, kills both in a forest and is found wounded by Bizhan.",
+      "sourceIds": [
+        "src-ganjoor-12rokh-s32"
+      ],
+      "spoilerLevel": 5,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Iranian champion"
+        }
+      ]
+    },
+    {
+      "id": "character-lahhak",
+      "type": "Character",
+      "kinds": [
+        "hero"
+      ],
+      "label": "Lahhak",
+      "summary": "A brother of Piran, who flees after his death and is killed by Gostaham.",
+      "sourceIds": [
+        "src-ganjoor-12rokh-s32"
+      ],
+      "spoilerLevel": 5,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Brother of Piran"
+        }
+      ]
+    },
+    {
+      "id": "character-farshidvard",
+      "type": "Character",
+      "kinds": [
+        "hero"
+      ],
+      "label": "Farshidvard",
+      "summary": "A brother of Piran, who flees with Lahhak and is killed by Gostaham.",
+      "sourceIds": [
+        "src-ganjoor-12rokh-s32"
+      ],
+      "spoilerLevel": 5,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Brother of Piran"
+        }
+      ]
+    },
+    {
+      "id": "place-kanabad",
+      "type": "NarrativePlace",
+      "kinds": [
+        "battlefield"
+      ],
+      "label": "Kanabad",
+      "summary": "Where Piran draws up his army against Gudarz.",
+      "sourceIds": [
+        "src-ganjoor-12rokh-s04"
+      ],
+      "spoilerLevel": 0
+    },
+    {
+      "id": "place-iran",
+      "type": "NarrativeRegion",
+      "kinds": [
+        "land",
+        "state"
+      ],
+      "label": "Iran",
+      "summary": "The kingdom of Kay Khosrow.",
+      "sourceIds": [
+        "src-ganjoor-12rokh-s02"
+      ],
+      "spoilerLevel": 0
+    },
+    {
+      "id": "place-turan",
+      "type": "NarrativeRegion",
+      "kinds": [
+        "land",
+        "state"
+      ],
+      "label": "Turan",
+      "summary": "The kingdom of Afrasiab.",
+      "sourceIds": [
+        "src-ganjoor-12rokh-s02"
+      ],
+      "spoilerLevel": 0
+    }
+  ],
+  "relations": [
+    {
+      "id": "relation-01",
+      "from": "character-gudarz",
+      "to": "character-giv",
+      "type": "parentOf",
+      "label": "Father of",
+      "sourceIds": [
+        "src-ganjoor-12rokh-s04"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-davazdah-rokh",
+        "eventIds": [
+          "event-02"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "directed"
+    },
+    {
+      "id": "relation-02",
+      "from": "character-giv",
+      "to": "character-bizhan",
+      "type": "parentOf",
+      "label": "Father of",
+      "sourceIds": [
+        "src-ganjoor-12rokh-s06",
+        "src-web-sh2"
+      ],
+      "spoilerLevel": 1,
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-davazdah-rokh",
+        "eventIds": [
+          "event-03"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "directed"
+    },
+    {
+      "id": "relation-03",
+      "from": "character-human",
+      "to": "character-piran",
+      "type": "siblingOf",
+      "label": "Brothers",
+      "sourceIds": [
+        "src-ganjoor-12rokh-s11"
+      ],
+      "spoilerLevel": 1,
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-davazdah-rokh",
+        "eventIds": [
+          "event-05"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "symmetric"
+    },
+    {
+      "id": "relation-04",
+      "from": "character-nastihan",
+      "to": "character-piran",
+      "type": "siblingOf",
+      "label": "Brothers",
+      "sourceIds": [
+        "src-ganjoor-12rokh-s11"
+      ],
+      "spoilerLevel": 1,
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-davazdah-rokh",
+        "eventIds": [
+          "event-05"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "symmetric"
+    },
+    {
+      "id": "relation-05",
+      "from": "character-lahhak",
+      "to": "character-piran",
+      "type": "siblingOf",
+      "label": "Brothers",
+      "sourceIds": [
+        "src-ganjoor-12rokh-s32"
+      ],
+      "spoilerLevel": 5,
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-davazdah-rokh",
+        "eventIds": [
+          "event-14"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "symmetric"
+    },
+    {
+      "id": "relation-06",
+      "from": "character-farshidvard",
+      "to": "character-piran",
+      "type": "siblingOf",
+      "label": "Brothers",
+      "sourceIds": [
+        "src-ganjoor-12rokh-s32"
+      ],
+      "spoilerLevel": 5,
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-davazdah-rokh",
+        "eventIds": [
+          "event-14"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "symmetric"
+    },
+    {
+      "id": "relation-07",
+      "from": "character-piran",
+      "to": "character-ruyin",
+      "type": "parentOf",
+      "label": "Father of",
+      "sourceIds": [
+        "src-ganjoor-12rokh-s24"
+      ],
+      "spoilerLevel": 4,
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-davazdah-rokh",
+        "eventIds": [
+          "event-11"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "directed"
+    },
+    {
+      "id": "relation-08",
+      "from": "character-afrasiab",
+      "to": "place-turan",
+      "type": "leaderOf",
+      "label": "King of",
+      "sourceIds": [
+        "src-ganjoor-12rokh-s02"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-davazdah-rokh",
+        "eventIds": [
+          "event-01"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "directed"
+    },
+    {
+      "id": "relation-09",
+      "from": "character-kay-khosrow",
+      "to": "place-iran",
+      "type": "leaderOf",
+      "label": "King of",
+      "sourceIds": [
+        "src-ganjoor-12rokh-s02"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-davazdah-rokh",
+        "eventIds": [
+          "event-01"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "directed"
+    },
+    {
+      "id": "relation-10",
+      "from": "character-bizhan",
+      "to": "character-human",
+      "type": "opponentOf",
+      "label": "Opponents",
+      "sourceIds": [
+        "src-ganjoor-12rokh-s09"
+      ],
+      "spoilerLevel": 1,
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-davazdah-rokh",
+        "eventIds": [
+          "event-04"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "symmetric"
+    },
+    {
+      "id": "relation-11",
+      "from": "character-fariborz",
+      "to": "character-kalbad",
+      "type": "opponentOf",
+      "label": "Opponents",
+      "sourceIds": [
+        "src-ganjoor-12rokh-s21"
+      ],
+      "spoilerLevel": 4,
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-davazdah-rokh",
+        "eventIds": [
+          "event-10"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "symmetric"
+    },
+    {
+      "id": "relation-12",
+      "from": "character-giv",
+      "to": "character-gorui",
+      "type": "opponentOf",
+      "label": "Opponents",
+      "sourceIds": [
+        "src-ganjoor-12rokh-s21"
+      ],
+      "spoilerLevel": 4,
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-davazdah-rokh",
+        "eventIds": [
+          "event-10"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "symmetric"
+    },
+    {
+      "id": "relation-13",
+      "from": "character-gorazeh",
+      "to": "character-siamak-of-turan",
+      "type": "opponentOf",
+      "label": "Opponents",
+      "sourceIds": [
+        "src-ganjoor-12rokh-s21"
+      ],
+      "spoilerLevel": 4,
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-davazdah-rokh",
+        "eventIds": [
+          "event-10"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "symmetric"
+    },
+    {
+      "id": "relation-14",
+      "from": "character-foruhel",
+      "to": "character-zangaleh",
+      "type": "opponentOf",
+      "label": "Opponents",
+      "sourceIds": [
+        "src-ganjoor-12rokh-s24"
+      ],
+      "spoilerLevel": 4,
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-davazdah-rokh",
+        "eventIds": [
+          "event-11"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "symmetric"
+    },
+    {
+      "id": "relation-15",
+      "from": "character-rohham",
+      "to": "character-barman",
+      "type": "opponentOf",
+      "label": "Opponents",
+      "sourceIds": [
+        "src-ganjoor-12rokh-s24"
+      ],
+      "spoilerLevel": 4,
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-davazdah-rokh",
+        "eventIds": [
+          "event-11"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "symmetric"
+    },
+    {
+      "id": "relation-16",
+      "from": "character-bizhan",
+      "to": "character-ruyin",
+      "type": "opponentOf",
+      "label": "Opponents",
+      "sourceIds": [
+        "src-ganjoor-12rokh-s24"
+      ],
+      "spoilerLevel": 4,
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-davazdah-rokh",
+        "eventIds": [
+          "event-11"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "symmetric"
+    },
+    {
+      "id": "relation-17",
+      "from": "character-hajir",
+      "to": "character-sepahram",
+      "type": "opponentOf",
+      "label": "Opponents",
+      "sourceIds": [
+        "src-ganjoor-12rokh-s27"
+      ],
+      "spoilerLevel": 4,
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-davazdah-rokh",
+        "eventIds": [
+          "event-12"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "symmetric"
+    },
+    {
+      "id": "relation-18",
+      "from": "character-zangeh",
+      "to": "character-akhast",
+      "type": "opponentOf",
+      "label": "Opponents",
+      "sourceIds": [
+        "src-ganjoor-12rokh-s27"
+      ],
+      "spoilerLevel": 4,
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-davazdah-rokh",
+        "eventIds": [
+          "event-12"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "symmetric"
+    },
+    {
+      "id": "relation-19",
+      "from": "character-gorgin",
+      "to": "character-andariman-of-turan",
+      "type": "opponentOf",
+      "label": "Opponents",
+      "sourceIds": [
+        "src-ganjoor-12rokh-s27"
+      ],
+      "spoilerLevel": 4,
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-davazdah-rokh",
+        "eventIds": [
+          "event-12"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "symmetric"
+    },
+    {
+      "id": "relation-20",
+      "from": "character-borteh",
+      "to": "character-kohram",
+      "type": "opponentOf",
+      "label": "Opponents",
+      "sourceIds": [
+        "src-ganjoor-12rokh-s27"
+      ],
+      "spoilerLevel": 4,
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-davazdah-rokh",
+        "eventIds": [
+          "event-12"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "symmetric"
+    },
+    {
+      "id": "relation-21",
+      "from": "character-gudarz",
+      "to": "character-piran",
+      "type": "opponentOf",
+      "label": "Opponents",
+      "sourceIds": [
+        "src-ganjoor-12rokh-s31"
+      ],
+      "spoilerLevel": 4,
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-davazdah-rokh",
+        "eventIds": [
+          "event-13"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "symmetric"
+    }
+  ],
+  "events": [
+    {
+      "id": "event-01",
+      "label": "Two kings gather armies",
+      "summary": "Ashamed after Bizhan’s rescue, Afrasiab returns to Kholkh, sends letters for armies, gives Khwarazm to Shideh and Iran to Piran. Kay Khosrow answers with four armies: Rostam to India, Lohrasp to the Alans, Ashkash to Khwarazm and Gudarz against Piran.",
+      "order": 1,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-12rokh-s02",
+        "src-ganjoor-12rokh-s03"
+      ],
+      "spoilerLevel": 0,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "entityAssociations": [
+        {
+          "entityId": "character-afrasiab",
+          "role": "king who gathers",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-kay-khosrow",
+          "role": "king who answers",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-piran",
+          "role": "commander sent",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-gudarz",
+          "role": "commander sent",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "place-turan",
+          "role": "land of Afrasiab",
+          "presence": "setting"
+        },
+        {
+          "entityId": "place-iran",
+          "role": "land of Kay Khosrow",
+          "presence": "setting"
+        }
+      ]
+    },
+    {
+      "id": "event-02",
+      "label": "Gudarz’s terms",
+      "summary": "Gudarz sends Giv to Piran: give up the men guilty of Siavash’s blood and the treasures, or fight. After two weeks of talk Piran refuses at Afrasiab’s command, and the armies stand three days and nights at Kanabad without fighting.",
+      "order": 2,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-12rokh-s04",
+        "src-ganjoor-12rokh-s05"
+      ],
+      "spoilerLevel": 0,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "entityAssociations": [
+        {
+          "entityId": "character-gudarz",
+          "role": "who sets terms",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-giv",
+          "role": "messenger",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-piran",
+          "role": "who refuses",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "place-kanabad",
+          "role": "field",
+          "presence": "setting"
+        }
+      ]
+    },
+    {
+      "id": "event-03",
+      "label": "Human’s challenge",
+      "summary": "Bizhan complains of Gudarz’s delay, and Giv counsels him to obey his grandfather. Human, eager for battle against Piran’s advice, rides before the Iranian line, taunts Rohham, Fariborz and Gudarz and kills four sentinels; Gudarz will not give battle.",
+      "order": 3,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-12rokh-s06",
+        "src-ganjoor-12rokh-s07",
+        "src-ganjoor-12rokh-s08"
+      ],
+      "spoilerLevel": 1,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "entityAssociations": [
+        {
+          "entityId": "character-bizhan",
+          "role": "impatient grandson",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-giv",
+          "role": "father who counsels",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-human",
+          "role": "challenger",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-gudarz",
+          "role": "commander who waits",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-04",
+      "label": "Bizhan kills Human",
+      "summary": "Bizhan insists on fighting Human and has his father dress him in the armour of Siavash. At dawn they fight alone between the armies; Bizhan throws Human down, cuts off his head and brings it with his arms to Gudarz.",
+      "order": 4,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-12rokh-s09",
+        "src-ganjoor-12rokh-s10"
+      ],
+      "spoilerLevel": 1,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "entityAssociations": [
+        {
+          "entityId": "character-bizhan",
+          "role": "victor",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-human",
+          "role": "champion killed",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-giv",
+          "role": "father",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-05",
+      "label": "Nastihan’s night attack",
+      "summary": "Nastihan brings a night attack to avenge his brother; Bizhan meets him with a thousand riders, kills him with his mace, and Piran mourns his two brothers.",
+      "order": 5,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-12rokh-s11"
+      ],
+      "spoilerLevel": 1,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "entityAssociations": [
+        {
+          "entityId": "character-nastihan",
+          "role": "attacker killed",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-bizhan",
+          "role": "defender",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-piran",
+          "role": "mourning brother",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-06",
+      "label": "Letters to the king",
+      "summary": "Gudarz writes to Kay Khosrow of the armies, of Human and Nastihan and of Bizhan’s deeds, and Hajir takes the letter; the king answers that Ashkash has driven Shideh from Khwarazm and sends Tus with an army.",
+      "order": 6,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-12rokh-s12",
+        "src-ganjoor-12rokh-s13"
+      ],
+      "spoilerLevel": 2,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "entityAssociations": [
+        {
+          "entityId": "character-gudarz",
+          "role": "writer",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-hajir",
+          "role": "messenger",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-kay-khosrow",
+          "role": "king who answers",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-07",
+      "label": "Piran’s offer, Gudarz’s refusal",
+      "summary": "Piran writes to Gudarz offering lands and an end to the vengeance; Gudarz answers that between them there is only hatred, since the time of Tur and Salm, and that the blood of Siavash is not yet paid.",
+      "order": 7,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-12rokh-s14",
+        "src-ganjoor-12rokh-s15"
+      ],
+      "spoilerLevel": 2,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "entityAssociations": [
+        {
+          "entityId": "character-piran",
+          "role": "who offers peace",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-gudarz",
+          "role": "who refuses",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-08",
+      "label": "Afrasiab’s command",
+      "summary": "Piran asks Afrasiab to come to avenge Human and Nastihan; Afrasiab swears to kill Kay Khosrow, whom he will not call his grandson, and orders Piran to destroy Gudarz; Piran weeps in secret.",
+      "order": 8,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-12rokh-s16",
+        "src-ganjoor-12rokh-s17"
+      ],
+      "spoilerLevel": 2,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "entityAssociations": [
+        {
+          "entityId": "character-afrasiab",
+          "role": "commanding king",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-piran",
+          "role": "commander",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-kay-khosrow",
+          "role": "grandson disowned",
+          "presence": "mentioned_only"
+        }
+      ]
+    },
+    {
+      "id": "event-09",
+      "label": "The pact of eleven combats",
+      "summary": "After a bloody battle the two commanders agree that champions should fight one against one, without their armies: Piran chooses ten riders and Gudarz ten, and Gorui, who cut off Siavash’s head, is set against Giv.",
+      "order": 9,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-12rokh-s18",
+        "src-ganjoor-12rokh-s19",
+        "src-ganjoor-12rokh-s20"
+      ],
+      "spoilerLevel": 3,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "entityAssociations": [
+        {
+          "entityId": "character-piran",
+          "role": "commander",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-gudarz",
+          "role": "commander",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-gorui",
+          "role": "slayer of Siavash",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-giv",
+          "role": "his opponent",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-10",
+      "label": "Fariborz, Giv and Gorazeh",
+      "summary": "Fariborz cuts Kalbad in two and ties him on his horse; Giv strikes Gorui down, binds his hands and brings him alive for the king; Gorazeh kills Siamak and returns with his banner.",
+      "order": 10,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-12rokh-s21",
+        "src-ganjoor-12rokh-s22",
+        "src-ganjoor-12rokh-s23"
+      ],
+      "spoilerLevel": 4,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "entityAssociations": [
+        {
+          "entityId": "character-fariborz",
+          "role": "victor",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-kalbad",
+          "role": "killed",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-giv",
+          "role": "victor",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-gorui",
+          "role": "taken alive",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-gorazeh",
+          "role": "victor",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-siamak-of-turan",
+          "role": "killed",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-11",
+      "label": "Foruhel, Rohham and Bizhan",
+      "summary": "Foruhel kills Zangaleh with an arrow and raises his banner; Rohham kills Barman with his spear in revenge for Siavash; Bizhan kills Ruyin son of Piran with his mace and ties his body on his horse.",
+      "order": 11,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-12rokh-s24",
+        "src-ganjoor-12rokh-s25",
+        "src-ganjoor-12rokh-s26"
+      ],
+      "spoilerLevel": 4,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "entityAssociations": [
+        {
+          "entityId": "character-foruhel",
+          "role": "victor",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-zangaleh",
+          "role": "killed",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-rohham",
+          "role": "victor",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-barman",
+          "role": "killed",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-bizhan",
+          "role": "victor",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-ruyin",
+          "role": "killed",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-12",
+      "label": "Hajir, Zangeh, Gorgin and Borteh",
+      "summary": "Hajir kills Sepahram with his sword; Zangeh-ye Shavaran takes Akhast captive; Gorgin kills Andariman with arrows and his sword; Borteh cleaves Kohram to the chest, and Piran sees no Turanian rider left on the field.",
+      "order": 12,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-12rokh-s27",
+        "src-ganjoor-12rokh-s28",
+        "src-ganjoor-12rokh-s29",
+        "src-ganjoor-12rokh-s30"
+      ],
+      "spoilerLevel": 4,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "entityAssociations": [
+        {
+          "entityId": "character-hajir",
+          "role": "victor",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-sepahram",
+          "role": "killed",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-zangeh",
+          "role": "victor",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-akhast",
+          "role": "taken",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-gorgin",
+          "role": "victor",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-andariman-of-turan",
+          "role": "killed",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-borteh",
+          "role": "victor",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-kohram",
+          "role": "killed",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-piran",
+          "role": "commander who sees",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-13",
+      "label": "Gudarz and Piran",
+      "summary": "The two commanders fight; Piran flees up a mountain where Gudarz cannot follow, but Gudarz’s spear strikes him as he leaps from a rock, and he dies on the stone; Gudarz grieves at his body and brings it back.",
+      "order": 13,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-12rokh-s31"
+      ],
+      "spoilerLevel": 4,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "entityAssociations": [
+        {
+          "entityId": "character-gudarz",
+          "role": "victor",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-piran",
+          "role": "commander killed",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-14",
+      "label": "Gostaham rides after them",
+      "summary": "Lahhak and Farshidvard, Piran’s brothers, mourn him and flee; Gudarz asks who will follow them, and only Gostaham answers. Bizhan presses to go after him.",
+      "order": 14,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-12rokh-s32",
+        "src-ganjoor-12rokh-s33"
+      ],
+      "spoilerLevel": 5,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "entityAssociations": [
+        {
+          "entityId": "character-lahhak",
+          "role": "fugitive",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-farshidvard",
+          "role": "fugitive",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-gudarz",
+          "role": "commander",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-gostaham",
+          "role": "pursuer",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-bizhan",
+          "role": "who follows him",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-15",
+      "label": "The forest and the spring",
+      "summary": "The brothers rest in a forest by running water; Gostaham comes on them and kills Lahhak with an arrow to the head and Farshidvard after him, then lies wounded by a spring, where Bizhan finds him, embraces him and binds his wounds.",
+      "order": 15,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-12rokh-s34",
+        "src-ganjoor-12rokh-s35"
+      ],
+      "spoilerLevel": 5,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "entityAssociations": [
+        {
+          "entityId": "character-gostaham",
+          "role": "slayer, wounded",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-lahhak",
+          "role": "killed",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-farshidvard",
+          "role": "killed",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-bizhan",
+          "role": "rescuer",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-16",
+      "label": "The king on the field",
+      "summary": "Kay Khosrow comes to the field, sees the dead and the face of Piran, and mourns him; he has Gorui put to death, pardons the Turanian army, which swears to serve him, and heals Gostaham with the healing bead of Hushang, Tahmuras and Jamshid.",
+      "order": 16,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-12rokh-s36",
+        "src-ganjoor-12rokh-s37",
+        "src-ganjoor-12rokh-s38"
+      ],
+      "spoilerLevel": 6,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "entityAssociations": [
+        {
+          "entityId": "character-kay-khosrow",
+          "role": "king",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-piran",
+          "role": "mourned dead",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-gorui",
+          "role": "put to death",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-gostaham",
+          "role": "healed",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-bizhan",
+          "role": "who brings him",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    }
+  ],
+  "media": [
+    {
+      "id": "media-met-452152",
+      "type": "image",
+      "label": "The fifth combat: Rohham against Barman",
+      "url": "https://images.metmuseum.org/CRDImages/is/original/DP107158.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/452152",
+      "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
+      "rights": {
+        "status": "verified_open_access_metadata",
+        "license": "CC0-1.0",
+        "statement": "The Met collection API marks the object Public Domain; the Met Open Access policy applies CC0 to eligible images and basic data. This does not license all prose on the website.",
+        "sourceUrl": "https://www.metmuseum.org/hubs/open-access",
+        "checkedAt": "2026-11-28"
+      },
+      "depictedEntityIds": [
+        "character-rohham",
+        "character-barman"
+      ],
+      "depictedEventIds": [],
+      "depictedContext": {
+        "kind": "later_artwork_of_literary_narrative",
+        "worldId": "world-shahnameh",
+        "scope": "A later manuscript painting of a scene of this story, catalogued by the museum as “The Fifth Joust of the Rooks: Ruhham Versus Barman”.",
+        "calendarDate": null
+      },
+      "creationDate": {
+        "label": "1525–30",
+        "year": 1500,
+        "calendar": null,
+        "precision": "year",
+        "approximate": true,
+        "refersTo": "artwork_creation",
+        "uncertaintyBounds": null,
+        "era": "CE",
+        "calendarStatus": "not_specified_in_catalogue_metadata"
+      },
+      "spoilerLevel": 6,
+      "status": "external_reference_metadata_verified",
+      "sourceIds": [
+        "src-met-452152",
+        "src-met-open-access"
+      ],
+      "catalogTitle": "\"The Fifth Joust of the Rooks: Ruhham Versus Barman\", Folio 342v from the Shahnama (Book of Kings) of Shah Tahmasp",
+      "accessionNumber": "1970.301.43",
+      "creditLine": "Gift of Arthur A. Houghton Jr., 1970",
+      "caption": "A manuscript painting of the fifth combat: Rohham against Barman, 1525–30.",
+      "altText": "Manuscript painting catalogued as \"The Fifth Joust of the Rooks: Ruhham Versus Barman\"; detailed visual description pending image review.",
+      "altTextStatus": "draft_pending_visual_review",
+      "deliveryStatus": "external_reference_only_not_bundled",
+      "digitalCaptureDate": null,
+      "uploadDate": null,
+      "publicationDate": null,
+      "sharedAt": null,
+      "demoRenderEligibility": {
+        "allowed": false,
+        "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      }
+    },
+    {
+      "id": "media-met-452153",
+      "type": "image",
+      "label": "The sixth combat: Bizhan against Ruyin",
+      "url": "https://images.metmuseum.org/CRDImages/is/original/DP245148.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/452153",
+      "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
+      "rights": {
+        "status": "verified_open_access_metadata",
+        "license": "CC0-1.0",
+        "statement": "The Met collection API marks the object Public Domain; the Met Open Access policy applies CC0 to eligible images and basic data. This does not license all prose on the website.",
+        "sourceUrl": "https://www.metmuseum.org/hubs/open-access",
+        "checkedAt": "2026-11-28"
+      },
+      "depictedEntityIds": [
+        "character-bizhan",
+        "character-ruyin"
+      ],
+      "depictedEventIds": [],
+      "depictedContext": {
+        "kind": "later_artwork_of_literary_narrative",
+        "worldId": "world-shahnameh",
+        "scope": "A later manuscript painting of a scene of this story, catalogued by the museum as “The Sixth Joust of the Rooks: Bizhan Versus Ruyyin”.",
+        "calendarDate": null
+      },
+      "creationDate": {
+        "label": "ca. 1525–30",
+        "year": 1500,
+        "calendar": null,
+        "precision": "year",
+        "approximate": true,
+        "refersTo": "artwork_creation",
+        "uncertaintyBounds": null,
+        "era": "CE",
+        "calendarStatus": "not_specified_in_catalogue_metadata"
+      },
+      "spoilerLevel": 6,
+      "status": "external_reference_metadata_verified",
+      "sourceIds": [
+        "src-met-452153",
+        "src-met-open-access"
+      ],
+      "catalogTitle": "\"The Sixth Joust of the Rooks: Bizhan Versus Ruyyin\", Folio 343r from the Shahnama (Book of Kings) of Shah Tahmasp",
+      "accessionNumber": "1970.301.44",
+      "creditLine": "Gift of Arthur A. Houghton Jr., 1970",
+      "caption": "A manuscript painting of the sixth combat: Bizhan against Ruyin, ca. 1525–30.",
+      "altText": "Manuscript painting catalogued as \"The Sixth Joust of the Rooks: Bizhan Versus Ruyyin\"; detailed visual description pending image review.",
+      "altTextStatus": "draft_pending_visual_review",
+      "deliveryStatus": "external_reference_only_not_bundled",
+      "digitalCaptureDate": null,
+      "uploadDate": null,
+      "publicationDate": null,
+      "sharedAt": null,
+      "demoRenderEligibility": {
+        "allowed": false,
+        "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      }
+    },
+    {
+      "id": "media-met-452154",
+      "type": "image",
+      "label": "The tenth combat: Borteh against Kohram",
+      "url": "https://images.metmuseum.org/CRDImages/is/original/DP107160.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/452154",
+      "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
+      "rights": {
+        "status": "verified_open_access_metadata",
+        "license": "CC0-1.0",
+        "statement": "The Met collection API marks the object Public Domain; the Met Open Access policy applies CC0 to eligible images and basic data. This does not license all prose on the website.",
+        "sourceUrl": "https://www.metmuseum.org/hubs/open-access",
+        "checkedAt": "2026-11-28"
+      },
+      "depictedEntityIds": [
+        "character-borteh",
+        "character-kohram"
+      ],
+      "depictedEventIds": [],
+      "depictedContext": {
+        "kind": "later_artwork_of_literary_narrative",
+        "worldId": "world-shahnameh",
+        "scope": "A later manuscript painting of a scene of this story, catalogued by the museum as “The Tenth Joust of the Rooks: Barta versus Kuhram”.",
+        "calendarDate": null
+      },
+      "creationDate": {
+        "label": "ca. 1525–30",
+        "year": 1500,
+        "calendar": null,
+        "precision": "year",
+        "approximate": true,
+        "refersTo": "artwork_creation",
+        "uncertaintyBounds": null,
+        "era": "CE",
+        "calendarStatus": "not_specified_in_catalogue_metadata"
+      },
+      "spoilerLevel": 6,
+      "status": "external_reference_metadata_verified",
+      "sourceIds": [
+        "src-met-452154",
+        "src-met-open-access"
+      ],
+      "catalogTitle": "\"The Tenth Joust of the Rooks: Barta versus Kuhram,\" Folio 345r from the Shahnama (Book of Kings) of Shah Tahmasp",
+      "accessionNumber": "1970.301.45",
+      "creditLine": "Gift of Arthur A. Houghton Jr., 1970",
+      "caption": "A manuscript painting of the tenth combat: Borteh against Kohram, ca. 1525–30.",
+      "altText": "Manuscript painting catalogued as \"The Tenth Joust of the Rooks: Barta versus Kuhram,\" Folio 345r from the Shahnama (Book of Kings) of Shah Tahmasp; detailed visual description pending image review.",
+      "altTextStatus": "draft_pending_visual_review",
+      "deliveryStatus": "external_reference_only_not_bundled",
+      "digitalCaptureDate": null,
+      "uploadDate": null,
+      "publicationDate": null,
+      "sharedAt": null,
+      "demoRenderEligibility": {
+        "allowed": false,
+        "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      }
+    },
+    {
+      "id": "media-met-452155",
+      "type": "image",
+      "label": "The last combat: Gudarz against Piran",
+      "url": "https://images.metmuseum.org/CRDImages/is/original/DP107161.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/452155",
+      "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
+      "rights": {
+        "status": "verified_open_access_metadata",
+        "license": "CC0-1.0",
+        "statement": "The Met collection API marks the object Public Domain; the Met Open Access policy applies CC0 to eligible images and basic data. This does not license all prose on the website.",
+        "sourceUrl": "https://www.metmuseum.org/hubs/open-access",
+        "checkedAt": "2026-11-28"
+      },
+      "depictedEntityIds": [
+        "character-gudarz",
+        "character-piran"
+      ],
+      "depictedEventIds": [],
+      "depictedContext": {
+        "kind": "later_artwork_of_literary_narrative",
+        "worldId": "world-shahnameh",
+        "scope": "A later manuscript painting of a scene of this story, catalogued by the museum as “The Final Joust of the Rooks: Gudarz Versus Piran”.",
+        "calendarDate": null
+      },
+      "creationDate": {
+        "label": "ca. 1525–30",
+        "year": 1500,
+        "calendar": null,
+        "precision": "year",
+        "approximate": true,
+        "refersTo": "artwork_creation",
+        "uncertaintyBounds": null,
+        "era": "CE",
+        "calendarStatus": "not_specified_in_catalogue_metadata"
+      },
+      "spoilerLevel": 6,
+      "status": "external_reference_metadata_verified",
+      "sourceIds": [
+        "src-met-452155",
+        "src-met-open-access"
+      ],
+      "catalogTitle": "\"The Final Joust of the Rooks: Gudarz Versus Piran\", Folio 346r from the Shahnama (Book of Kings) of Shah Tahmasp",
+      "accessionNumber": "1970.301.46",
+      "creditLine": "Gift of Arthur A. Houghton Jr., 1970",
+      "caption": "A manuscript painting of the last combat: Gudarz against Piran, ca. 1525–30.",
+      "altText": "Manuscript painting catalogued as \"The Final Joust of the Rooks: Gudarz Versus Piran\"; detailed visual description pending image review.",
+      "altTextStatus": "draft_pending_visual_review",
+      "deliveryStatus": "external_reference_only_not_bundled",
+      "digitalCaptureDate": null,
+      "uploadDate": null,
+      "publicationDate": null,
+      "sharedAt": null,
+      "demoRenderEligibility": {
+        "allowed": false,
+        "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      }
+    },
+    {
+      "id": "media-met-452644",
+      "type": "image",
+      "label": "Gostaham slays Lahhak and Farshidvard",
+      "url": "https://images.metmuseum.org/CRDImages/is/original/DP108568.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/452644",
+      "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
+      "rights": {
+        "status": "verified_open_access_metadata",
+        "license": "CC0-1.0",
+        "statement": "The Met collection API marks the object Public Domain; the Met Open Access policy applies CC0 to eligible images and basic data. This does not license all prose on the website.",
+        "sourceUrl": "https://www.metmuseum.org/hubs/open-access",
+        "checkedAt": "2026-11-28"
+      },
+      "depictedEntityIds": [
+        "character-gostaham",
+        "character-lahhak",
+        "character-farshidvard"
+      ],
+      "depictedEventIds": [],
+      "depictedContext": {
+        "kind": "later_artwork_of_literary_narrative",
+        "worldId": "world-shahnameh",
+        "scope": "A later manuscript painting of a scene of this story, catalogued by the museum as “Gustaham Slays Lahhak and Farshidvard”.",
+        "calendarDate": null
+      },
+      "creationDate": {
+        "label": "ca. 1330–40",
+        "year": 1305,
+        "calendar": null,
+        "precision": "year",
+        "approximate": true,
+        "refersTo": "artwork_creation",
+        "uncertaintyBounds": null,
+        "era": "CE",
+        "calendarStatus": "not_specified_in_catalogue_metadata"
+      },
+      "spoilerLevel": 6,
+      "status": "external_reference_metadata_verified",
+      "sourceIds": [
+        "src-met-452644",
+        "src-met-open-access"
+      ],
+      "catalogTitle": "\"Gustaham Slays Lahhak and Farshidvard\", Folio from a Shahnama (Book of Kings)",
+      "accessionNumber": "1974.290.19",
+      "creditLine": "Bequest of Monroe C. Gutman, 1974",
+      "caption": "A manuscript painting of gostaham slays Lahhak and Farshidvard, ca. 1330–40.",
+      "altText": "Manuscript painting catalogued as \"Gustaham Slays Lahhak and Farshidvard\"; detailed visual description pending image review.",
+      "altTextStatus": "draft_pending_visual_review",
+      "deliveryStatus": "external_reference_only_not_bundled",
+      "digitalCaptureDate": null,
+      "uploadDate": null,
+      "publicationDate": null,
+      "sharedAt": null,
+      "demoRenderEligibility": {
+        "allowed": false,
+        "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      }
+    },
+    {
+      "id": "media-met-452156",
+      "type": "image",
+      "label": "Gostaham slays Lahhak and Farshidvard",
+      "url": "https://images.metmuseum.org/CRDImages/is/original/DP107162.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/452156",
+      "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
+      "rights": {
+        "status": "verified_open_access_metadata",
+        "license": "CC0-1.0",
+        "statement": "The Met collection API marks the object Public Domain; the Met Open Access policy applies CC0 to eligible images and basic data. This does not license all prose on the website.",
+        "sourceUrl": "https://www.metmuseum.org/hubs/open-access",
+        "checkedAt": "2026-11-28"
+      },
+      "depictedEntityIds": [
+        "character-gostaham",
+        "character-lahhak",
+        "character-farshidvard"
+      ],
+      "depictedEventIds": [],
+      "depictedContext": {
+        "kind": "later_artwork_of_literary_narrative",
+        "worldId": "world-shahnameh",
+        "scope": "A later manuscript painting of a scene of this story, catalogued by the museum as “Gustaham Slays Lahhak and Farshidvard”.",
+        "calendarDate": null
+      },
+      "creationDate": {
+        "label": "ca. 1525–30",
+        "year": 1500,
+        "calendar": null,
+        "precision": "year",
+        "approximate": true,
+        "refersTo": "artwork_creation",
+        "uncertaintyBounds": null,
+        "era": "CE",
+        "calendarStatus": "not_specified_in_catalogue_metadata"
+      },
+      "spoilerLevel": 6,
+      "status": "external_reference_metadata_verified",
+      "sourceIds": [
+        "src-met-452156",
+        "src-met-open-access"
+      ],
+      "catalogTitle": "\"Gustaham Slays Lahhak and Farshidvard\", Folio 349v from the Shahnama (Book of Kings) of Shah Tahmasp",
+      "accessionNumber": "1970.301.47",
+      "creditLine": "Gift of Arthur A. Houghton Jr., 1970",
+      "caption": "A manuscript painting of gostaham slays Lahhak and Farshidvard, ca. 1525–30.",
+      "altText": "Manuscript painting catalogued as \"Gustaham Slays Lahhak and Farshidvard\"; detailed visual description pending image review.",
+      "altTextStatus": "draft_pending_visual_review",
+      "deliveryStatus": "external_reference_only_not_bundled",
+      "digitalCaptureDate": null,
+      "uploadDate": null,
+      "publicationDate": null,
+      "sharedAt": null,
+      "demoRenderEligibility": {
+        "allowed": false,
+        "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      }
+    },
+    {
+      "id": "media-agakhan-akm497",
+      "type": "image",
+      "label": "The first combat: Fariborz against Kalbad",
+      "sourceUrl": "https://collections.agakhanmuseum.org/collection/artifact/the-first-joust-of-the-rooks-fariburz-versus-kalbad-akm497",
+      "creator": "Painter of the Shahnameh of Shah Tahmasp, as the museum catalogues it; Ferdowsi is credited as author of the underlying literary work.",
+      "rights": {
+        "status": "permission_not_verified",
+        "license": null,
+        "statement": "The museum page states Creative Commons CC BY-NC 4.0; a non-commercial licence is not an established permission for this project. The owner decides (D2).",
+        "sourceUrl": "https://collections.agakhanmuseum.org/collection/artifact/the-first-joust-of-the-rooks-fariburz-versus-kalbad-akm497",
+        "checkedAt": "2026-11-28"
+      },
+      "depictedEntityIds": [
+        "character-fariborz",
+        "character-kalbad"
+      ],
+      "depictedEventIds": [],
+      "depictedContext": {
+        "kind": "later_artwork_of_literary_narrative",
+        "worldId": "world-shahnameh",
+        "scope": "A folio of the Shahnameh of Shah Tahmasp showing a scene of this story.",
+        "calendarDate": null
+      },
+      "creationDate": {
+        "label": "ca. 1540",
+        "year": 1540,
+        "precision": "year",
+        "approximate": true,
+        "refersTo": "artwork_creation",
+        "era": "CE",
+        "calendarStatus": "not_specified_in_catalogue_metadata"
+      },
+      "spoilerLevel": 6,
+      "status": "external_reference_metadata_verified",
+      "sourceIds": [
+        "src-agakhan-akm497"
+      ],
+      "catalogTitle": "The first combat: Fariborz against Kalbad",
+      "accessionNumber": "AKM497",
+      "creditLine": "The Aga Khan Museum, Toronto.",
+      "caption": "A folio of the Shahnameh of Shah Tahmasp: the first combat: Fariborz against Kalbad, ca. 1540.",
+      "altText": "Manuscript painting catalogued by the Aga Khan Museum; not described until its rights are settled.",
+      "altTextStatus": "not_prepared_image_not_cleared",
+      "deliveryStatus": "external_reference_only_not_bundled",
+      "digitalCaptureDate": null,
+      "uploadDate": null,
+      "publicationDate": null,
+      "sharedAt": null,
+      "demoRenderEligibility": {
+        "allowed": false,
+        "reason": "Non-commercial licence; the rights decision is the owner’s (D2)."
+      }
+    }
+  ]
+}

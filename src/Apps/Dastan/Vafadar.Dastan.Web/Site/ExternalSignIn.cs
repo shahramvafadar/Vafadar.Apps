@@ -291,6 +291,12 @@ public static class ExternalSignIn
                     return AccountEndpoints.Back(returnUrl, "providers", "external-failed");
                 }
 
+                // The recent sign-in that allowed the start has to hold still when the provider answers.
+                if (!AccountDesk.SignedInLately(context))
+                {
+                    return AccountEndpoints.Back(returnUrl, "providers", "sign-in-again");
+                }
+
                 return store.Accounts.Link(signedIn.Id, provider, subject)
                     ? AccountEndpoints.Said(returnUrl, "linked")
                     : AccountEndpoints.Back(returnUrl, "providers", "login-taken");
@@ -427,7 +433,8 @@ public static class ExternalSignIn
                 return set.Problems.Contains("wrong") ? Results.BadRequest() : AccountEndpoints.Back(returnUrl, "password", [.. set.Problems]);
             }
 
-            await AccountDesk.SignIn(context, set.Session!).ConfigureAwait(false);
+            // A recent sign-in allowed this; it does not make the sign-in recent again.
+            await AccountDesk.Reissue(context, set.Session!).ConfigureAwait(false);
             return AccountEndpoints.Said(returnUrl, "password");
         });
     }

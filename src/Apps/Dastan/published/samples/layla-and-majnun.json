@@ -1,0 +1,1424 @@
+{
+  "schemaVersion": "dastan-pilot-0.2",
+  "datasetId": "layla-and-majnun",
+  "worldId": "world-khamsa",
+  "subjectId": "story-layla-majnun",
+  "documentVersion": "0.1",
+  "preparedAt": "2026-11-28",
+  "status": "source_backed_editorial_sample_complete_arc",
+  "editionContext": {
+    "id": "edition-ganjoor-nezami-lm-2026-11-28",
+    "workId": "work-layli-o-majnun",
+    "baseText": "Ganjoor online transcription of Nezami’s Layla and Majnun, sections 11 to 45.",
+    "baseUrl": "https://ganjoor.net/nezami/5ganj/leyli-majnoon",
+    "criticalPrintEdition": "Not independently established for this online transcription.",
+    "scope": "The story of Layla and Majnun from the poem of Nezami, sections 11 to 45 of Ganjoor; the prologue, the eulogies and the close are left out.",
+    "evidencePolicy": "Use actual verse for narrative assertions. Site-generated summaries are not the selected base text.",
+    "calendarMapping": null,
+    "summaryLanguage": "English",
+    "translationPolicy": "Original English paraphrases prepared for this collection; not a quoted modern translation.",
+    "editorialReview": "A specialist edition and verse-locator check remains pending before release."
+  },
+  "spoilerPolicy": {
+    "kind": "minimum_reader_progress_level",
+    "levels": [
+      {
+        "level": 0,
+        "label": "Love and refusal"
+      },
+      {
+        "level": 1,
+        "label": "Nowfal’s war"
+      },
+      {
+        "level": 2,
+        "label": "Layla’s marriage and the desert"
+      },
+      {
+        "level": 3,
+        "label": "The two deaths"
+      }
+    ],
+    "defaultLevel": 0,
+    "rule": "Show a record only when spoilerLevel is at or below the selected boundary and all other publication/access checks pass. Recompute graph layout, labels, counts, media and recommendations after filtering."
+  },
+  "publication": {
+    "state": "published_revision",
+    "localDemoAllowed": true,
+    "publicReleaseApproved": true,
+    "revision": {
+      "number": 1,
+      "publishedAt": "2026-11-29"
+    },
+    "history": [
+      {
+        "number": 1,
+        "publishedAt": "2026-11-29",
+        "note": "The first publication, on the owner's decision D-104.",
+        "changes": []
+      }
+    ]
+  },
+  "inputContract": {
+    "rawDatasetPubliclyServable": false,
+    "reviewerFilesPubliclyServable": false
+  },
+  "sources": [
+    {
+      "id": "src-ganjoor-nezami-lm-index",
+      "title": "Ganjoor: Nezami, Layla and Majnun, its sections",
+      "url": "https://ganjoor.net/nezami/5ganj/leyli-majnoon",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-ganjoor-nezami-lm-s11",
+      "title": "Ganjoor: بخش ۱۱ - آغاز داستان",
+      "url": "https://ganjoor.net/nezami/5ganj/leyli-majnoon/sh11",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۱۱ - آغاز داستان"
+    },
+    {
+      "id": "src-ganjoor-nezami-lm-s12",
+      "title": "Ganjoor: بخش ۱۲ - عاشق شدن لیلی و مجنون به یکدیگر",
+      "url": "https://ganjoor.net/nezami/5ganj/leyli-majnoon/sh12",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۱۲ - عاشق شدن لیلی و مجنون به یکدیگر"
+    },
+    {
+      "id": "src-ganjoor-nezami-lm-s13",
+      "title": "Ganjoor: بخش ۱۳ - در صفت عشق مجنون",
+      "url": "https://ganjoor.net/nezami/5ganj/leyli-majnoon/sh13",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۱۳ - در صفت عشق مجنون"
+    },
+    {
+      "id": "src-ganjoor-nezami-lm-s14",
+      "title": "Ganjoor: بخش ۱۴ - رفتن پدر مجنون به خواستاری لیلی",
+      "url": "https://ganjoor.net/nezami/5ganj/leyli-majnoon/sh14",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۱۴ - رفتن پدر مجنون به خواستاری لیلی"
+    },
+    {
+      "id": "src-ganjoor-nezami-lm-s15",
+      "title": "Ganjoor: بخش ۱۵ - زاری کردن مجنون در عشق لیلی",
+      "url": "https://ganjoor.net/nezami/5ganj/leyli-majnoon/sh15",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۱۵ - زاری کردن مجنون در عشق لیلی"
+    },
+    {
+      "id": "src-ganjoor-nezami-lm-s16",
+      "title": "Ganjoor: بخش ۱۶ - بردن پدر مجنون را به خانهٔ کعبه",
+      "url": "https://ganjoor.net/nezami/5ganj/leyli-majnoon/sh16",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۱۶ - بردن پدر مجنون را به خانهٔ کعبه"
+    },
+    {
+      "id": "src-ganjoor-nezami-lm-s17",
+      "title": "Ganjoor: بخش ۱۷ - پند دادن پدر مجنون را",
+      "url": "https://ganjoor.net/nezami/5ganj/leyli-majnoon/sh17",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۱۷ - پند دادن پدر مجنون را"
+    },
+    {
+      "id": "src-ganjoor-nezami-lm-s18",
+      "title": "Ganjoor: بخش ۱۸ - حکایت",
+      "url": "https://ganjoor.net/nezami/5ganj/leyli-majnoon/sh18",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۱۸ - حکایت"
+    },
+    {
+      "id": "src-ganjoor-nezami-lm-s19",
+      "title": "Ganjoor: بخش ۱۹ - در احوال لیلی",
+      "url": "https://ganjoor.net/nezami/5ganj/leyli-majnoon/sh19",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۱۹ - در احوال لیلی"
+    },
+    {
+      "id": "src-ganjoor-nezami-lm-s20",
+      "title": "Ganjoor: بخش ۲۰ - خواستاری ابن‌سلام لیلی را",
+      "url": "https://ganjoor.net/nezami/5ganj/leyli-majnoon/sh20",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۲۰ - خواستاری ابن‌سلام لیلی را"
+    },
+    {
+      "id": "src-ganjoor-nezami-lm-s21",
+      "title": "Ganjoor: بخش ۲۱ - رسیدن نوفل به مجنون",
+      "url": "https://ganjoor.net/nezami/5ganj/leyli-majnoon/sh21",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۲۱ - رسیدن نوفل به مجنون"
+    },
+    {
+      "id": "src-ganjoor-nezami-lm-s22",
+      "title": "Ganjoor: بخش ۲۲ - جنگ کردن نوفل با قبیلهٔ لیلی",
+      "url": "https://ganjoor.net/nezami/5ganj/leyli-majnoon/sh22",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۲۲ - جنگ کردن نوفل با قبیلهٔ لیلی"
+    },
+    {
+      "id": "src-ganjoor-nezami-lm-s23",
+      "title": "Ganjoor: بخش ۲۳ - عتاب کردن مجنون با نوفل",
+      "url": "https://ganjoor.net/nezami/5ganj/leyli-majnoon/sh23",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۲۳ - عتاب کردن مجنون با نوفل"
+    },
+    {
+      "id": "src-ganjoor-nezami-lm-s24",
+      "title": "Ganjoor: بخش ۲۴ - مصاف کردن نوفل بار دوم",
+      "url": "https://ganjoor.net/nezami/5ganj/leyli-majnoon/sh24",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۲۴ - مصاف کردن نوفل بار دوم"
+    },
+    {
+      "id": "src-ganjoor-nezami-lm-s25",
+      "title": "Ganjoor: بخش ۲۵ - رهانیدن مجنون آهوان را",
+      "url": "https://ganjoor.net/nezami/5ganj/leyli-majnoon/sh25",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۲۵ - رهانیدن مجنون آهوان را"
+    },
+    {
+      "id": "src-ganjoor-nezami-lm-s26",
+      "title": "Ganjoor: بخش ۲۶ - سخن گفتن مجنون با زاغ",
+      "url": "https://ganjoor.net/nezami/5ganj/leyli-majnoon/sh26",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۲۶ - سخن گفتن مجنون با زاغ"
+    },
+    {
+      "id": "src-ganjoor-nezami-lm-s27",
+      "title": "Ganjoor: بخش ۲۷ - بردن پیرزن مجنون را در خرگاه لیلی",
+      "url": "https://ganjoor.net/nezami/5ganj/leyli-majnoon/sh27",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۲۷ - بردن پیرزن مجنون را در خرگاه لیلی"
+    },
+    {
+      "id": "src-ganjoor-nezami-lm-s28",
+      "title": "Ganjoor: بخش ۲۸ - دادن پدر لیلی را به ابن‌سلام",
+      "url": "https://ganjoor.net/nezami/5ganj/leyli-majnoon/sh28",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۲۸ - دادن پدر لیلی را به ابن‌سلام"
+    },
+    {
+      "id": "src-ganjoor-nezami-lm-s29",
+      "title": "Ganjoor: بخش ۲۹ - آگاهی مجنون از شوهر کردن لیلی",
+      "url": "https://ganjoor.net/nezami/5ganj/leyli-majnoon/sh29",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۲۹ - آگاهی مجنون از شوهر کردن لیلی"
+    },
+    {
+      "id": "src-ganjoor-nezami-lm-s30",
+      "title": "Ganjoor: بخش ۳۰ - رفتن پدر مجنون به دیدن فرزند",
+      "url": "https://ganjoor.net/nezami/5ganj/leyli-majnoon/sh30",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۳۰ - رفتن پدر مجنون به دیدن فرزند"
+    },
+    {
+      "id": "src-ganjoor-nezami-lm-s31",
+      "title": "Ganjoor: بخش ۳۱ - وداع کردن پدر مجنون را",
+      "url": "https://ganjoor.net/nezami/5ganj/leyli-majnoon/sh31",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۳۱ - وداع کردن پدر مجنون را"
+    },
+    {
+      "id": "src-ganjoor-nezami-lm-s32",
+      "title": "Ganjoor: بخش ۳۲ - آگاهی مجنون از مرگ پدر",
+      "url": "https://ganjoor.net/nezami/5ganj/leyli-majnoon/sh32",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۳۲ - آگاهی مجنون از مرگ پدر"
+    },
+    {
+      "id": "src-ganjoor-nezami-lm-s33",
+      "title": "Ganjoor: بخش ۳۳ - انس مجنون با وحوش و سباع",
+      "url": "https://ganjoor.net/nezami/5ganj/leyli-majnoon/sh33",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۳۳ - انس مجنون با وحوش و سباع"
+    },
+    {
+      "id": "src-ganjoor-nezami-lm-s34",
+      "title": "Ganjoor: بخش ۳۴ - نیایش کردن مجنون به درگاه خدای تعالی",
+      "url": "https://ganjoor.net/nezami/5ganj/leyli-majnoon/sh34",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۳۴ - نیایش کردن مجنون به درگاه خدای تعالی"
+    },
+    {
+      "id": "src-ganjoor-nezami-lm-s35",
+      "title": "Ganjoor: بخش ۳۵ - رسیدن نامهٔ لیلی به مجنون",
+      "url": "https://ganjoor.net/nezami/5ganj/leyli-majnoon/sh35",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۳۵ - رسیدن نامهٔ لیلی به مجنون"
+    },
+    {
+      "id": "src-ganjoor-nezami-lm-s36",
+      "title": "Ganjoor: بخش ۳۶ - نامهٔ مجنون در پاسخ لیلی",
+      "url": "https://ganjoor.net/nezami/5ganj/leyli-majnoon/sh36",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۳۶ - نامهٔ مجنون در پاسخ لیلی"
+    },
+    {
+      "id": "src-ganjoor-nezami-lm-s37",
+      "title": "Ganjoor: بخش ۳۷ - آمدن سلیم عامری خال مجنون به دیدن او",
+      "url": "https://ganjoor.net/nezami/5ganj/leyli-majnoon/sh37",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۳۷ - آمدن سلیم عامری خال مجنون به دیدن او"
+    },
+    {
+      "id": "src-ganjoor-nezami-lm-s38",
+      "title": "Ganjoor: بخش ۳۸ - دیدن مادر مجنون را",
+      "url": "https://ganjoor.net/nezami/5ganj/leyli-majnoon/sh38",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۳۸ - دیدن مادر مجنون را"
+    },
+    {
+      "id": "src-ganjoor-nezami-lm-s39",
+      "title": "Ganjoor: بخش ۳۹ - آگاهی مجنون از وفات مادر",
+      "url": "https://ganjoor.net/nezami/5ganj/leyli-majnoon/sh39",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۳۹ - آگاهی مجنون از وفات مادر"
+    },
+    {
+      "id": "src-ganjoor-nezami-lm-s40",
+      "title": "Ganjoor: بخش ۴۰ - خواندن لیلی مجنون را",
+      "url": "https://ganjoor.net/nezami/5ganj/leyli-majnoon/sh40",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۴۰ - خواندن لیلی مجنون را"
+    },
+    {
+      "id": "src-ganjoor-nezami-lm-s41",
+      "title": "Ganjoor: بخش ۴۱ - غزل خواندن مجنون نزد لیلی",
+      "url": "https://ganjoor.net/nezami/5ganj/leyli-majnoon/sh41",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۴۱ - غزل خواندن مجنون نزد لیلی"
+    },
+    {
+      "id": "src-ganjoor-nezami-lm-s42",
+      "title": "Ganjoor: بخش ۴۲ - آشنا شدن سلام بغدادی با مجنون",
+      "url": "https://ganjoor.net/nezami/5ganj/leyli-majnoon/sh42",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۴۲ - آشنا شدن سلام بغدادی با مجنون"
+    },
+    {
+      "id": "src-ganjoor-nezami-lm-s43",
+      "title": "Ganjoor: بخش ۴۳ - وفات یافتن ابن سلام شوهر لیلی",
+      "url": "https://ganjoor.net/nezami/5ganj/leyli-majnoon/sh43",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۴۳ - وفات یافتن ابن سلام شوهر لیلی"
+    },
+    {
+      "id": "src-ganjoor-nezami-lm-s44",
+      "title": "Ganjoor: بخش ۴۴ - صفت رسیدن خزان و در گذشتن لیلی",
+      "url": "https://ganjoor.net/nezami/5ganj/leyli-majnoon/sh44",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۴۴ - صفت رسیدن خزان و در گذشتن لیلی"
+    },
+    {
+      "id": "src-ganjoor-nezami-lm-s45",
+      "title": "Ganjoor: بخش ۴۵ - وفات مجنون بر روضه لیلی",
+      "url": "https://ganjoor.net/nezami/5ganj/leyli-majnoon/sh45",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۴۵ - وفات مجنون بر روضه لیلی"
+    },
+    {
+      "id": "src-iranica-kamsa-of-nezami",
+      "title": "Ḵamsa of Neẓāmi – Encyclopaedia Iranica",
+      "url": "https://www.iranicaonline.org/articles/kamsa-of-nezami/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-iranica-leyli-o-majnun",
+      "title": "Leyli o Majnun – Encyclopaedia Iranica",
+      "url": "https://www.iranicaonline.org/articles/leyli-o-majnun-narrative-poem/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    }
+  ],
+  "entities": [
+    {
+      "id": "work-layli-o-majnun",
+      "type": "Work",
+      "kinds": [
+        "poem"
+      ],
+      "label": "Layla and Majnun",
+      "summary": "The epic romance of Layla and Majnun, in about 4,600 couplets, finished in 1188.",
+      "sourceIds": [
+        "src-ganjoor-nezami-lm-index",
+        "src-iranica-kamsa-of-nezami",
+        "src-iranica-leyli-o-majnun"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "Leyli o Majnun",
+          "language": "en",
+          "kind": "alternative"
+        }
+      ],
+      "facts": [
+        {
+          "fact": "creator",
+          "entityId": "person-nezami"
+        },
+        {
+          "fact": "partOf",
+          "entityId": "work-khamsa"
+        },
+        {
+          "fact": "created",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1188
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "person-nezami",
+      "type": "Person",
+      "kinds": [
+        "poet"
+      ],
+      "label": "Nezami Ganjavi",
+      "summary": "The poet of Ganja, 1141 to 1209, acclaimed for the Khamsa, his quintet of narrative poems.",
+      "sourceIds": [
+        "src-iranica-kamsa-of-nezami"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1141
+            }
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1209
+            }
+          }
+        },
+        {
+          "fact": "knownFor",
+          "text": "The poet of the Khamsa."
+        }
+      ]
+    },
+    {
+      "id": "story-layla-majnun",
+      "type": "NarrativeArc",
+      "kinds": [
+        "loveStory"
+      ],
+      "label": "Layla and Majnun",
+      "summary": "Nezami’s romance of Qays, called Majnun, “the possessed”, and Layla: they fall in love as children, and her father refuses him as a madman.",
+      "sourceIds": [
+        "src-ganjoor-nezami-lm-index",
+        "src-iranica-leyli-o-majnun"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "partOf",
+          "entityId": "work-layli-o-majnun"
+        }
+      ]
+    },
+    {
+      "id": "character-majnun",
+      "type": "Character",
+      "kinds": [
+        "noble"
+      ],
+      "label": "Majnun",
+      "summary": "Qays, the son of an Arab chief, who loves Layla from childhood and is called Majnun, “the possessed”, for his love.",
+      "sourceIds": [
+        "src-ganjoor-nezami-lm-s11"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Lover of Layla"
+        }
+      ]
+    },
+    {
+      "id": "character-layla",
+      "type": "Character",
+      "kinds": [
+        "noble"
+      ],
+      "label": "Layla",
+      "summary": "The girl Majnun loves from their schooldays, whom her father keeps from him.",
+      "sourceIds": [
+        "src-ganjoor-nezami-lm-s12"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Beloved of Majnun"
+        }
+      ]
+    },
+    {
+      "id": "character-father-of-majnun",
+      "type": "Character",
+      "kinds": [
+        "noble"
+      ],
+      "label": "Majnun’s father",
+      "summary": "A great man among the Arabs, long childless, who asks for Layla for his son and takes him to the Kaaba.",
+      "sourceIds": [
+        "src-ganjoor-nezami-lm-s11"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Father of Majnun"
+        }
+      ]
+    },
+    {
+      "id": "character-father-of-layla",
+      "type": "Character",
+      "kinds": [
+        "noble"
+      ],
+      "label": "Layla’s father",
+      "summary": "He refuses Majnun as a madman.",
+      "sourceIds": [
+        "src-ganjoor-nezami-lm-s14"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Father of Layla"
+        }
+      ]
+    },
+    {
+      "id": "character-nowfal",
+      "type": "Character",
+      "kinds": [
+        "noble"
+      ],
+      "label": "Nowfal",
+      "summary": "A chivalrous chief who takes up Majnun’s cause and twice makes war on Layla’s tribe.",
+      "sourceIds": [
+        "src-ganjoor-nezami-lm-s21"
+      ],
+      "spoilerLevel": 1,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Chief who fights for Majnun"
+        }
+      ]
+    },
+    {
+      "id": "character-ibn-salam",
+      "type": "Character",
+      "kinds": [
+        "noble"
+      ],
+      "label": "Ibn Salam",
+      "summary": "The suitor who marries Layla but does not win her love.",
+      "sourceIds": [
+        "src-ganjoor-nezami-lm-s28"
+      ],
+      "spoilerLevel": 2,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Husband of Layla"
+        }
+      ]
+    },
+    {
+      "id": "character-raven-of-majnun",
+      "type": "AnimalCharacter",
+      "kinds": [
+        "creature"
+      ],
+      "label": "The raven",
+      "summary": "A raven on a branch to which Majnun pours out his grief.",
+      "sourceIds": [
+        "src-ganjoor-nezami-lm-s26"
+      ],
+      "spoilerLevel": 1,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Raven Majnun speaks to"
+        }
+      ]
+    },
+    {
+      "id": "character-mother-of-majnun",
+      "type": "Character",
+      "kinds": [
+        "noble"
+      ],
+      "label": "Majnun’s mother",
+      "summary": "She comes to see her son in the desert; her death grieves him.",
+      "sourceIds": [
+        "src-ganjoor-nezami-lm-s39"
+      ],
+      "spoilerLevel": 2,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Mother of Majnun"
+        }
+      ]
+    },
+    {
+      "id": "place-kaaba-of-nezami",
+      "type": "NarrativePlace",
+      "kinds": [
+        "sanctuary"
+      ],
+      "label": "The Kaaba",
+      "summary": "The shrine to which Majnun’s father brings his son to be cured of his love.",
+      "sourceIds": [
+        "src-ganjoor-nezami-lm-s16"
+      ],
+      "spoilerLevel": 0
+    },
+    {
+      "id": "place-desert-of-majnun",
+      "type": "NarrativePlace",
+      "kinds": [
+        "landscape"
+      ],
+      "label": "The desert",
+      "summary": "The wilderness where Majnun lives among the wild beasts.",
+      "sourceIds": [
+        "src-ganjoor-nezami-lm-s30"
+      ],
+      "spoilerLevel": 2
+    },
+    {
+      "id": "work-khamsa",
+      "type": "Work",
+      "kinds": [
+        "poem"
+      ],
+      "label": "The Khamsa",
+      "summary": "Nezami’s quintet of narrative poems – one didactic poem, three epic romances and the Eskandar-nama –, gathered after his death in codices called the Khamsa or the Five Treasures.",
+      "sourceIds": [
+        "src-iranica-kamsa-of-nezami"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "Panj Ganj",
+          "language": "en",
+          "kind": "alternative"
+        },
+        {
+          "name": "The Five Treasures",
+          "language": "en",
+          "kind": "alternative"
+        }
+      ],
+      "facts": [
+        {
+          "fact": "creator",
+          "entityId": "person-nezami"
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "id": "relation-01",
+      "from": "character-father-of-majnun",
+      "to": "character-majnun",
+      "type": "parentOf",
+      "label": "Father of",
+      "sourceIds": [
+        "src-ganjoor-nezami-lm-s11"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-layla-majnun",
+        "eventIds": [
+          "event-01"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "directed"
+    },
+    {
+      "id": "relation-02",
+      "from": "character-mother-of-majnun",
+      "to": "character-majnun",
+      "type": "parentOf",
+      "label": "Mother of",
+      "sourceIds": [
+        "src-ganjoor-nezami-lm-s39"
+      ],
+      "spoilerLevel": 2,
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-layla-majnun",
+        "eventIds": [
+          "event-13"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "directed"
+    },
+    {
+      "id": "relation-03",
+      "from": "character-father-of-layla",
+      "to": "character-layla",
+      "type": "parentOf",
+      "label": "Father of",
+      "sourceIds": [
+        "src-ganjoor-nezami-lm-s14"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-layla-majnun",
+        "eventIds": [
+          "event-03"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "directed"
+    },
+    {
+      "id": "relation-04",
+      "from": "character-nowfal",
+      "to": "character-father-of-layla",
+      "type": "opponentOf",
+      "label": "Makes war on",
+      "sourceIds": [
+        "src-ganjoor-nezami-lm-s22"
+      ],
+      "spoilerLevel": 1,
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-layla-majnun",
+        "eventIds": [
+          "event-06"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "symmetric"
+    },
+    {
+      "id": "relation-05",
+      "from": "character-ibn-salam",
+      "to": "character-layla",
+      "type": "spouseOf",
+      "label": "Husband and wife",
+      "sourceIds": [
+        "src-ganjoor-nezami-lm-s28"
+      ],
+      "spoilerLevel": 2,
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-layla-majnun",
+        "eventIds": [
+          "event-09"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "symmetric"
+    }
+  ],
+  "events": [
+    {
+      "id": "event-01",
+      "label": "A son is given",
+      "summary": "A great man among the Arabs, longing for a son as the shell for a pearl, prays, and God gives him a son as he should be: Qays.",
+      "order": 1,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-nezami-lm-s11"
+      ],
+      "spoilerLevel": 0,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "entityAssociations": [
+        {
+          "entityId": "character-father-of-majnun",
+          "role": "father",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-majnun",
+          "role": "son",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-02",
+      "label": "Qays falls in love",
+      "summary": "At school Qays and Layla fall in love; caught in the hoop of love, he grows distraught, and when they are parted both weep.",
+      "order": 2,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-nezami-lm-s12"
+      ],
+      "spoilerLevel": 0,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "entityAssociations": [
+        {
+          "entityId": "character-majnun",
+          "role": "lover",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-layla",
+          "role": "beloved",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-03",
+      "label": "The proposal refused",
+      "summary": "Majnun’s father goes to ask for Layla; her father answers that the young man shows madness, and a madman is no match for them.",
+      "order": 3,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-nezami-lm-s14"
+      ],
+      "spoilerLevel": 0,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "entityAssociations": [
+        {
+          "entityId": "character-father-of-majnun",
+          "role": "suitor’s father",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-father-of-layla",
+          "role": "father who refuses",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-majnun",
+          "role": "son",
+          "presence": "mentioned_only"
+        }
+      ]
+    },
+    {
+      "id": "event-04",
+      "label": "At the Kaaba",
+      "summary": "All agree that the Kaaba will open this door; the father brings his son there, but Majnun prays not to be cured but to love more.",
+      "order": 4,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-nezami-lm-s16"
+      ],
+      "spoilerLevel": 0,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "entityAssociations": [
+        {
+          "entityId": "character-father-of-majnun",
+          "role": "father",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-majnun",
+          "role": "pilgrim",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "place-kaaba-of-nezami",
+          "role": "shrine",
+          "presence": "setting"
+        }
+      ]
+    },
+    {
+      "id": "event-05",
+      "label": "Nowfal takes up his cause",
+      "summary": "Nowfal, a chief obeyed by his country for his courage, hears Majnun’s state and his lament and rides out to help him.",
+      "order": 5,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-nezami-lm-s21"
+      ],
+      "spoilerLevel": 1,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "entityAssociations": [
+        {
+          "entityId": "character-nowfal",
+          "role": "champion",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-majnun",
+          "role": "lover",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-06",
+      "label": "War on Layla’s tribe",
+      "summary": "Nowfal falls on Layla’s tribe with his army like a lion; but Layla’s father would rather see her dead than given to a madman, and Nowfal turns back.",
+      "order": 6,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-nezami-lm-s22",
+        "src-ganjoor-nezami-lm-s24"
+      ],
+      "spoilerLevel": 1,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "entityAssociations": [
+        {
+          "entityId": "character-nowfal",
+          "role": "warrior",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-father-of-layla",
+          "role": "father who resists",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-majnun",
+          "role": "lover",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-07",
+      "label": "The gazelles set free",
+      "summary": "Majnun finds gazelles caught in a hunter’s net and buys their freedom: take the net from them, he says, let these frightened ones go.",
+      "order": 7,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-nezami-lm-s25"
+      ],
+      "spoilerLevel": 1,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "entityAssociations": [
+        {
+          "entityId": "character-majnun",
+          "role": "rescuer",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-08",
+      "label": "The raven",
+      "summary": "Majnun sees a raven on a branch and speaks to it at length; the raven flies off from branch to branch and leaves a wound on his heart.",
+      "order": 8,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-nezami-lm-s26"
+      ],
+      "spoilerLevel": 1,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "entityAssociations": [
+        {
+          "entityId": "character-majnun",
+          "role": "speaker",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-raven-of-majnun",
+          "role": "raven",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-09",
+      "label": "Layla married to Ibn Salam",
+      "summary": "Ibn Salam hastens to claim his promised bride and Layla is given to him; but she keeps him from her, and he contents himself with a greeting.",
+      "order": 9,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-nezami-lm-s28"
+      ],
+      "spoilerLevel": 2,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "entityAssociations": [
+        {
+          "entityId": "character-ibn-salam",
+          "role": "husband",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-layla",
+          "role": "bride",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-father-of-layla",
+          "role": "father",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-10",
+      "label": "The father’s farewell",
+      "summary": "The old father searches the desert for his son and pleads with him to come home; seeing him bound in the world of love, he bids him farewell.",
+      "order": 10,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-nezami-lm-s30",
+        "src-ganjoor-nezami-lm-s31"
+      ],
+      "spoilerLevel": 2,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "entityAssociations": [
+        {
+          "entityId": "character-father-of-majnun",
+          "role": "father",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-majnun",
+          "role": "son",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "place-desert-of-majnun",
+          "role": "desert",
+          "presence": "setting"
+        }
+      ]
+    },
+    {
+      "id": "event-11",
+      "label": "Among the wild beasts",
+      "summary": "Majnun lives like the wild things of the plain, far from people’s blame, on the roots of green plants, at peace with beast and game.",
+      "order": 11,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-nezami-lm-s33"
+      ],
+      "spoilerLevel": 2,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "entityAssociations": [
+        {
+          "entityId": "character-majnun",
+          "role": "man of the wild",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "place-desert-of-majnun",
+          "role": "desert",
+          "presence": "setting"
+        }
+      ]
+    },
+    {
+      "id": "event-12",
+      "label": "Letters between them",
+      "summary": "Layla writes to Majnun in secret and a messenger carries the letter; he answers her in a letter of his own.",
+      "order": 12,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-nezami-lm-s35",
+        "src-ganjoor-nezami-lm-s36"
+      ],
+      "spoilerLevel": 2,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "entityAssociations": [
+        {
+          "entityId": "character-layla",
+          "role": "writer",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-majnun",
+          "role": "reader",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-13",
+      "label": "The mother’s death",
+      "summary": "Majnun learns that death has taken his mother, and beats his head in sorrow.",
+      "order": 13,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-nezami-lm-s39"
+      ],
+      "spoilerLevel": 2,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "entityAssociations": [
+        {
+          "entityId": "character-majnun",
+          "role": "son",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-mother-of-majnun",
+          "role": "mother who dies",
+          "presence": "mentioned_only"
+        }
+      ]
+    },
+    {
+      "id": "event-14",
+      "label": "Ibn Salam dies",
+      "summary": "Ibn Salam falls ill and his health leaves him.",
+      "order": 14,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-nezami-lm-s43"
+      ],
+      "spoilerLevel": 3,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "entityAssociations": [
+        {
+          "entityId": "character-ibn-salam",
+          "role": "husband who dies",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-15",
+      "label": "Layla dies",
+      "summary": "In the autumn Layla falls from her height into sickness; dying, she gives her mother her last words for Majnun.",
+      "order": 15,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-nezami-lm-s44"
+      ],
+      "spoilerLevel": 3,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "entityAssociations": [
+        {
+          "entityId": "character-layla",
+          "role": "woman who dies",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-majnun",
+          "role": "beloved",
+          "presence": "mentioned_only"
+        }
+      ]
+    },
+    {
+      "id": "event-16",
+      "label": "Majnun dies on her grave",
+      "summary": "Majnun comes lamenting to Layla’s grave, takes the earth of his beloved in his arms, says “O friend” and gives up his soul.",
+      "order": 16,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-nezami-lm-s45"
+      ],
+      "spoilerLevel": 3,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "entityAssociations": [
+        {
+          "entityId": "character-majnun",
+          "role": "lover who dies",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-layla",
+          "role": "beloved in the grave",
+          "presence": "mentioned_only"
+        }
+      ]
+    }
+  ],
+  "media": []
+}

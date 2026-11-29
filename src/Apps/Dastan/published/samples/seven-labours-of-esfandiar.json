@@ -1,0 +1,1989 @@
+{
+  "schemaVersion": "dastan-pilot-0.2",
+  "datasetId": "seven-labours-of-esfandiar",
+  "worldId": "world-shahnameh",
+  "subjectId": "story-haft-khan-esfandiar",
+  "documentVersion": "0.1",
+  "preparedAt": "2026-11-28",
+  "status": "source_backed_editorial_sample_complete_arc",
+  "editionContext": {
+    "id": "edition-ganjoor-7esfandyar-2026-11-28",
+    "workId": "work-shahnameh",
+    "baseText": "Ganjoor online transcription of Ferdowsi’s Shahnameh: the seven labours of Esfandiar, its fifteen sections.",
+    "baseUrl": "https://ganjoor.net/ferdousi/shahname/7esfandyar",
+    "criticalPrintEdition": "Not independently established for this online transcription.",
+    "scope": "The seven labours of Esfandiar as the poem tells them, from Gorgsar’s first warning to Esfandiar’s return to Goshtasp (sections 2 to 15); the poet’s preface of section 1 is outside the story.",
+    "evidencePolicy": "Use actual verse for narrative assertions. Site-generated summaries are not the selected base text.",
+    "calendarMapping": null,
+    "summaryLanguage": "English",
+    "translationPolicy": "Original English paraphrases prepared for this collection; not a quoted modern translation.",
+    "editorialReview": "A specialist edition and verse-locator check remains pending before release."
+  },
+  "spoilerPolicy": {
+    "kind": "minimum_reader_progress_level",
+    "levels": [
+      {
+        "level": 0,
+        "label": "Wolves and lions"
+      },
+      {
+        "level": 1,
+        "label": "The dragon and the witch"
+      },
+      {
+        "level": 2,
+        "label": "The Simorgh"
+      },
+      {
+        "level": 3,
+        "label": "Snow and the deep water"
+      },
+      {
+        "level": 4,
+        "label": "The merchant"
+      },
+      {
+        "level": 5,
+        "label": "The fall of the Brazen Fortress"
+      }
+    ],
+    "defaultLevel": 0,
+    "rule": "Show a record only when spoilerLevel is at or below the selected boundary and all other publication/access checks pass. Recompute graph layout, labels, counts, media and recommendations after filtering."
+  },
+  "publication": {
+    "state": "published_revision",
+    "localDemoAllowed": true,
+    "publicReleaseApproved": true,
+    "revision": {
+      "number": 1,
+      "publishedAt": "2026-11-29"
+    },
+    "history": [
+      {
+        "number": 1,
+        "publishedAt": "2026-11-29",
+        "note": "The first publication, on the owner's decision D-104.",
+        "changes": []
+      }
+    ]
+  },
+  "inputContract": {
+    "rawDatasetPubliclyServable": false,
+    "reviewerFilesPubliclyServable": false
+  },
+  "sources": [
+    {
+      "id": "src-ganjoor-7esfandyar-index",
+      "title": "Ganjoor: the seven labours of Esfandiar, its sections",
+      "url": "https://ganjoor.net/ferdousi/shahname/7esfandyar",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-ganjoor-7esfandyar-s01",
+      "title": "Ganjoor: بخش ۱ - داستان هفتخوان اسفندیار",
+      "url": "https://ganjoor.net/ferdousi/shahname/7esfandyar/sh1",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۱ - داستان هفتخوان اسفندیار"
+    },
+    {
+      "id": "src-ganjoor-7esfandyar-s02",
+      "title": "Ganjoor: بخش ۲ - آغاز هفت‌خوان اسفندیار: پرسش راه از گرگسار و کشتن دو گرگ در خان نخست",
+      "url": "https://ganjoor.net/ferdousi/shahname/7esfandyar/sh2",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۲ - آغاز هفت‌خوان اسفندیار: پرسش راه از گرگسار و کشتن دو گرگ در خان نخست"
+    },
+    {
+      "id": "src-ganjoor-7esfandyar-s03",
+      "title": "Ganjoor: بخش ۳ - خان دوم اسفندیار: هشدار گرگسار از شیر و کشتن شیر نر و ماده",
+      "url": "https://ganjoor.net/ferdousi/shahname/7esfandyar/sh3",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۳ - خان دوم اسفندیار: هشدار گرگسار از شیر و کشتن شیر نر و ماده"
+    },
+    {
+      "id": "src-ganjoor-7esfandyar-s04",
+      "title": "Ganjoor: بخش ۴ - خان سوم اسفندیار: هشدار گرگسار، کشتن اژدها با گردون تیغ‌دار و بیهوشی از دود زهر",
+      "url": "https://ganjoor.net/ferdousi/shahname/7esfandyar/sh4",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۴ - خان سوم اسفندیار: هشدار گرگسار، کشتن اژدها با گردون تیغ‌دار و بیهوشی از دود زهر"
+    },
+    {
+      "id": "src-ganjoor-7esfandyar-s05",
+      "title": "Ganjoor: بخش ۵ - خان چهارم اسفندیار: هشدار گرگسار، فریب زن جادو و کشتن او با زنجیر زردشت",
+      "url": "https://ganjoor.net/ferdousi/shahname/7esfandyar/sh5",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۵ - خان چهارم اسفندیار: هشدار گرگسار، فریب زن جادو و کشتن او با زنجیر زردشت"
+    },
+    {
+      "id": "src-ganjoor-7esfandyar-s06",
+      "title": "Ganjoor: بخش ۶ - خان پنجم اسفندیار: هشدار گرگسار، کشتن سیمرغ و جشن پیروزی",
+      "url": "https://ganjoor.net/ferdousi/shahname/7esfandyar/sh6",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۶ - خان پنجم اسفندیار: هشدار گرگسار، کشتن سیمرغ و جشن پیروزی"
+    },
+    {
+      "id": "src-ganjoor-7esfandyar-s07",
+      "title": "Ganjoor: بخش ۷ - هشدار گرگسار از راه رویین‌دژ، خشم اسفندیار بر پند بازگشت، و رهایی سپاه از برف سه روزه",
+      "url": "https://ganjoor.net/ferdousi/shahname/7esfandyar/sh7",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۷ - هشدار گرگسار از راه رویین‌دژ، خشم اسفندیار بر پند بازگشت، و رهایی سپاه از برف سه روزه"
+    },
+    {
+      "id": "src-ganjoor-7esfandyar-s08",
+      "title": "Ganjoor: بخش ۸ - گذر شبانهٔ اسفندیار از دریای بی‌بن، کشتن گرگسار و دو ترک و نومیدی از رویین دژ",
+      "url": "https://ganjoor.net/ferdousi/shahname/7esfandyar/sh8",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۸ - گذر شبانهٔ اسفندیار از دریای بی‌بن، کشتن گرگسار و دو ترک و نومیدی از رویین دژ"
+    },
+    {
+      "id": "src-ganjoor-7esfandyar-s09",
+      "title": "Ganjoor: بخش ۹ - چارهٔ اسفندیار: درآمدن به رویین‌دژ در جامهٔ خرادِ بازارگان و فریفتن ارجاسپ",
+      "url": "https://ganjoor.net/ferdousi/shahname/7esfandyar/sh9",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۹ - چارهٔ اسفندیار: درآمدن به رویین‌دژ در جامهٔ خرادِ بازارگان و فریفتن ارجاسپ"
+    },
+    {
+      "id": "src-ganjoor-7esfandyar-s10",
+      "title": "Ganjoor: بخش ۱۰ - خواهش دو خواهر آبکش از بازرگان، شناختن آواز اسفندیار و بزم مستی بر بارهٔ دژ",
+      "url": "https://ganjoor.net/ferdousi/shahname/7esfandyar/sh10",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۱۰ - خواهش دو خواهر آبکش از بازرگان، شناختن آواز اسفندیار و بزم مستی بر بارهٔ دژ"
+    },
+    {
+      "id": "src-ganjoor-7esfandyar-s11",
+      "title": "Ganjoor: بخش ۱۱ - گزارش آتش به پشوتن، تاختن سپاه بر دژ، کشتن طرخان به دست نوش‌آذر و فرمان ارجاسپ به جنگ",
+      "url": "https://ganjoor.net/ferdousi/shahname/7esfandyar/sh11",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۱۱ - گزارش آتش به پشوتن، تاختن سپاه بر دژ، کشتن طرخان به دست نوش‌آذر و فرمان ارجاسپ به جنگ"
+    },
+    {
+      "id": "src-ganjoor-7esfandyar-s12",
+      "title": "Ganjoor: بخش ۱۲ - شب یورش اسفندیار به درگاه ارجاسپ: کشتن شاه ترکان، رهانیدن خواهران و پیوستن به پشوتن",
+      "url": "https://ganjoor.net/ferdousi/shahname/7esfandyar/sh12",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۱۲ - شب یورش اسفندیار به درگاه ارجاسپ: کشتن شاه ترکان، رهانیدن خواهران و پیوستن به پشوتن"
+    },
+    {
+      "id": "src-ganjoor-7esfandyar-s13",
+      "title": "Ganjoor: بخش ۱۳ - شب خروش پاسبان و نبرد اسفندیار، کشتن ارجاسپ، بر دار کردن اندریمان و سوزاندن توران",
+      "url": "https://ganjoor.net/ferdousi/shahname/7esfandyar/sh13",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۱۳ - شب خروش پاسبان و نبرد اسفندیار، کشتن ارجاسپ، بر دار کردن اندریمان و سوزاندن توران"
+    },
+    {
+      "id": "src-ganjoor-7esfandyar-s14",
+      "title": "Ganjoor: بخش ۱۴ - نامهٔ اسفندیار به گشتاسپ پس از پیروزی و پاسخ شاه",
+      "url": "https://ganjoor.net/ferdousi/shahname/7esfandyar/sh14",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۱۴ - نامهٔ اسفندیار به گشتاسپ پس از پیروزی و پاسخ شاه"
+    },
+    {
+      "id": "src-ganjoor-7esfandyar-s15",
+      "title": "Ganjoor: بخش ۱۵ - سوزاندن رویین‌دژ، آوردن گنج و اسیران ارجاسپ و جشن بازگشت اسفندیار نزد گشتاسپ",
+      "url": "https://ganjoor.net/ferdousi/shahname/7esfandyar/sh15",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۱۵ - سوزاندن رویین‌دژ، آوردن گنج و اسیران ارجاسپ و جشن بازگشت اسفندیار نزد گشتاسپ"
+    },
+    {
+      "id": "src-iranica-ferdowsi-i",
+      "title": "Ferdowsi, Abu’l-Qasem i. Life – Encyclopaedia Iranica",
+      "url": "https://www.iranicaonline.org/articles/ferdowsi-i/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-23",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-golha-ferdowsi",
+      "title": "Firdawsi – Golha project, people/587",
+      "url": "https://www.golha.co.uk/en/people/587",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-23",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-agakhan-firdausi-court-poets",
+      "title": "Firdausi and the Three Poets of Ghazna, AKM156 – Aga Khan Museum",
+      "url": "https://collections.agakhanmuseum.org/collection/artifact/firdausi-and-the-three-poets-of-ghazna-akm156",
+      "kind": "museum_object_record",
+      "accessedAt": "2026-11-23",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-ganjoor-index",
+      "title": "Ganjoor, Ferdowsi’s Shahnameh: the table of contents",
+      "url": "https://ganjoor.net/ferdousi/shahname",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-23",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-met-open-access",
+      "title": "The Met Open Access policy",
+      "url": "https://www.metmuseum.org/hubs/open-access",
+      "kind": "institutional_rights_policy",
+      "accessedAt": "2026-11-28",
+      "passageLocator": "CC0 availability for eligible images and basic data.",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-met-452650",
+      "title": "Met object 452650",
+      "url": "https://www.metmuseum.org/art/collection/search/452650",
+      "kind": "museum_object_record",
+      "accessedAt": "2026-11-28",
+      "passageLocator": "Object metadata and Public Domain marker. Do not use the catalog narrative as the base text.",
+      "spoilerLevel": 5,
+      "reuseNote": "Reference and original paraphrase only; no complete page, modern translation, or AI-generated summary copied."
+    },
+    {
+      "id": "src-met-452651",
+      "title": "Met object 452651",
+      "url": "https://www.metmuseum.org/art/collection/search/452651",
+      "kind": "museum_object_record",
+      "accessedAt": "2026-11-28",
+      "passageLocator": "Object metadata and Public Domain marker. Do not use the catalog narrative as the base text.",
+      "spoilerLevel": 5,
+      "reuseNote": "Reference and original paraphrase only; no complete page, modern translation, or AI-generated summary copied."
+    },
+    {
+      "id": "src-met-452160",
+      "title": "Met object 452160",
+      "url": "https://www.metmuseum.org/art/collection/search/452160",
+      "kind": "museum_object_record",
+      "accessedAt": "2026-11-28",
+      "passageLocator": "Object metadata and Public Domain marker. Do not use the catalog narrative as the base text.",
+      "spoilerLevel": 5,
+      "reuseNote": "Reference and original paraphrase only; no complete page, modern translation, or AI-generated summary copied."
+    },
+    {
+      "id": "src-met-452652",
+      "title": "Met object 452652",
+      "url": "https://www.metmuseum.org/art/collection/search/452652",
+      "kind": "museum_object_record",
+      "accessedAt": "2026-11-28",
+      "passageLocator": "Object metadata and Public Domain marker. Do not use the catalog narrative as the base text.",
+      "spoilerLevel": 5,
+      "reuseNote": "Reference and original paraphrase only; no complete page, modern translation, or AI-generated summary copied."
+    },
+    {
+      "id": "src-met-452161",
+      "title": "Met object 452161",
+      "url": "https://www.metmuseum.org/art/collection/search/452161",
+      "kind": "museum_object_record",
+      "accessedAt": "2026-11-28",
+      "passageLocator": "Object metadata and Public Domain marker. Do not use the catalog narrative as the base text.",
+      "spoilerLevel": 5,
+      "reuseNote": "Reference and original paraphrase only; no complete page, modern translation, or AI-generated summary copied."
+    },
+    {
+      "id": "src-met-452653",
+      "title": "Met object 452653",
+      "url": "https://www.metmuseum.org/art/collection/search/452653",
+      "kind": "museum_object_record",
+      "accessedAt": "2026-11-28",
+      "passageLocator": "Object metadata and Public Domain marker. Do not use the catalog narrative as the base text.",
+      "spoilerLevel": 5,
+      "reuseNote": "Reference and original paraphrase only; no complete page, modern translation, or AI-generated summary copied."
+    },
+    {
+      "id": "src-met-699516",
+      "title": "Met object 699516",
+      "url": "https://www.metmuseum.org/art/collection/search/699516",
+      "kind": "museum_object_record",
+      "accessedAt": "2026-11-28",
+      "passageLocator": "Object metadata and Public Domain marker. Do not use the catalog narrative as the base text.",
+      "spoilerLevel": 5,
+      "reuseNote": "Reference and original paraphrase only; no complete page, modern translation, or AI-generated summary copied."
+    },
+    {
+      "id": "src-met-452162",
+      "title": "Met object 452162",
+      "url": "https://www.metmuseum.org/art/collection/search/452162",
+      "kind": "museum_object_record",
+      "accessedAt": "2026-11-28",
+      "passageLocator": "Object metadata and Public Domain marker. Do not use the catalog narrative as the base text.",
+      "spoilerLevel": 5,
+      "reuseNote": "Reference and original paraphrase only; no complete page, modern translation, or AI-generated summary copied."
+    }
+  ],
+  "entities": [
+    {
+      "id": "work-shahnameh",
+      "type": "Work",
+      "kinds": [
+        "poem"
+      ],
+      "label": "The Shahnameh",
+      "summary": "The literary work in which the story of The seven labours of Esfandiar is told.",
+      "sourceIds": [
+        "src-ganjoor-7esfandyar-index",
+        "src-iranica-ferdowsi-i",
+        "src-agakhan-firdausi-court-poets",
+        "src-golha-ferdowsi",
+        "src-ganjoor-index"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "creator",
+          "entityId": "person-ferdowsi"
+        },
+        {
+          "fact": "created",
+          "time": {
+            "kind": "period",
+            "start": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "commonEra",
+                "year": 977,
+                "approximate": true
+              }
+            },
+            "end": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "commonEra",
+                "year": 1010
+              }
+            },
+            "continuity": "notAsserted"
+          }
+        }
+      ]
+    },
+    {
+      "id": "person-ferdowsi",
+      "type": "Person",
+      "kinds": [
+        "poet"
+      ],
+      "label": "Ferdowsi",
+      "summary": "The poet of the Shahnameh.",
+      "sourceIds": [
+        "src-ganjoor-7esfandyar-index",
+        "src-iranica-ferdowsi-i",
+        "src-golha-ferdowsi",
+        "src-agakhan-firdausi-court-poets"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 939
+            },
+            "latest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 940
+            }
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1020
+            },
+            "latest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1025
+            }
+          }
+        },
+        {
+          "fact": "knownFor",
+          "text": "The poet of the Shahnameh."
+        }
+      ]
+    },
+    {
+      "id": "story-haft-khan-esfandiar",
+      "type": "NarrativeArc",
+      "kinds": [
+        "heroicTale"
+      ],
+      "label": "The seven labours of Esfandiar",
+      "summary": "Esfandiar’s road of seven stages to the Brazen Fortress to free his sisters, guided by the captive Gorgsar, who tells him each night what the next stage holds.",
+      "sourceIds": [
+        "src-ganjoor-7esfandyar-index"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "partOf",
+          "entityId": "work-shahnameh"
+        }
+      ]
+    },
+    {
+      "id": "character-esfandiar",
+      "type": "Character",
+      "kinds": [
+        "hero"
+      ],
+      "label": "Esfandiar",
+      "summary": "Goshtasp’s son, who takes the road of seven stages to the Brazen Fortress to free his sisters.",
+      "sourceIds": [
+        "src-ganjoor-7esfandyar-s02"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Prince of Iran"
+        }
+      ]
+    },
+    {
+      "id": "character-gorgsar",
+      "type": "Character",
+      "kinds": [
+        "hero"
+      ],
+      "label": "Gorgsar",
+      "summary": "A captive Turk who, plied with wine, tells Esfandiar each night what the next stage holds.",
+      "sourceIds": [
+        "src-ganjoor-7esfandyar-s02"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Captive guide"
+        }
+      ]
+    },
+    {
+      "id": "character-pashutan",
+      "type": "Character",
+      "kinds": [
+        "royal"
+      ],
+      "label": "Pashutan",
+      "summary": "Esfandiar’s brother, who rides with him on the road of seven stages and leads the army behind him.",
+      "sourceIds": [
+        "src-ganjoor-7esfandyar-s03"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Brother of Esfandiar"
+        }
+      ]
+    },
+    {
+      "id": "character-dragon-of-the-third-stage",
+      "type": "Character",
+      "kinds": [
+        "creature"
+      ],
+      "label": "The dragon",
+      "summary": "A dragon that swallows Esfandiar’s horses and the bladed chest, and dies of the blades.",
+      "sourceIds": [
+        "src-ganjoor-7esfandyar-s04"
+      ],
+      "spoilerLevel": 1,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Monster"
+        }
+      ]
+    },
+    {
+      "id": "character-witch-of-the-fourth-stage",
+      "type": "Character",
+      "kinds": [
+        "sorcerer"
+      ],
+      "label": "The witch",
+      "summary": "A witch who appears as a beautiful woman and is caught with a chain of steel.",
+      "sourceIds": [
+        "src-ganjoor-7esfandyar-s05"
+      ],
+      "spoilerLevel": 1,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Witch"
+        }
+      ]
+    },
+    {
+      "id": "character-simorgh-of-the-fifth-stage",
+      "type": "AnimalCharacter",
+      "kinds": [
+        "creature"
+      ],
+      "label": "The Simorgh of the fifth stage",
+      "summary": "A bird like a mountain, which seizes the bladed chest and is cut to pieces.",
+      "sourceIds": [
+        "src-ganjoor-7esfandyar-s06"
+      ],
+      "spoilerLevel": 2,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Monster"
+        }
+      ]
+    },
+    {
+      "id": "character-arjasp",
+      "type": "Character",
+      "kinds": [
+        "king"
+      ],
+      "label": "Arjasp",
+      "summary": "The king of Turan, who holds Esfandiar’s sisters in the Brazen Fortress.",
+      "sourceIds": [
+        "src-ganjoor-7esfandyar-s09"
+      ],
+      "spoilerLevel": 4,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "King of Turan"
+        }
+      ]
+    },
+    {
+      "id": "character-homay",
+      "type": "Character",
+      "kinds": [
+        "royal"
+      ],
+      "label": "Homay",
+      "summary": "Esfandiar’s sister, a captive carrying water in the fortress, who knows her brother by his voice.",
+      "sourceIds": [
+        "src-ganjoor-7esfandyar-s10"
+      ],
+      "spoilerLevel": 4,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Sister of Esfandiar"
+        }
+      ]
+    },
+    {
+      "id": "character-behafarid",
+      "type": "Character",
+      "kinds": [
+        "royal"
+      ],
+      "label": "Behafarid",
+      "summary": "Esfandiar’s other sister, held captive with Homay in the fortress.",
+      "sourceIds": [
+        "src-ganjoor-7esfandyar-s10"
+      ],
+      "spoilerLevel": 4,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Sister of Esfandiar"
+        }
+      ]
+    },
+    {
+      "id": "character-tarkhan",
+      "type": "Character",
+      "kinds": [
+        "hero"
+      ],
+      "label": "Tarkhan",
+      "summary": "A Turanian commander, killed by Nushazar outside the fortress.",
+      "sourceIds": [
+        "src-ganjoor-7esfandyar-s11"
+      ],
+      "spoilerLevel": 5,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Commander of Turan"
+        }
+      ]
+    },
+    {
+      "id": "character-nushazar",
+      "type": "Character",
+      "kinds": [
+        "royal"
+      ],
+      "label": "Nushazar",
+      "summary": "Esfandiar’s son, who kills Tarkhan.",
+      "sourceIds": [
+        "src-ganjoor-7esfandyar-s11"
+      ],
+      "spoilerLevel": 5,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Son of Esfandiar"
+        }
+      ]
+    },
+    {
+      "id": "character-andariman",
+      "type": "Character",
+      "kinds": [
+        "hero"
+      ],
+      "label": "Andariman",
+      "summary": "Arjasp’s brother, hanged with another brother at the gate of the fortress.",
+      "sourceIds": [
+        "src-ganjoor-7esfandyar-s13"
+      ],
+      "spoilerLevel": 5,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Brother of Arjasp"
+        }
+      ]
+    },
+    {
+      "id": "character-goshtasp",
+      "type": "Character",
+      "kinds": [
+        "king"
+      ],
+      "label": "Goshtasp",
+      "summary": "The king of Iran, father of Esfandiar and of the captive sisters.",
+      "sourceIds": [
+        "src-ganjoor-7esfandyar-s10"
+      ],
+      "spoilerLevel": 4,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "King of Iran"
+        }
+      ]
+    },
+    {
+      "id": "place-ruyin-dezh",
+      "type": "NarrativePlace",
+      "kinds": [
+        "fortress"
+      ],
+      "label": "The Brazen Fortress",
+      "summary": "Arjasp’s fortress of iron walls, where Esfandiar’s sisters are held.",
+      "sourceIds": [
+        "src-ganjoor-7esfandyar-s08"
+      ],
+      "spoilerLevel": 3
+    },
+    {
+      "id": "place-turan",
+      "type": "NarrativeRegion",
+      "kinds": [
+        "land",
+        "state"
+      ],
+      "label": "Turan",
+      "summary": "Arjasp’s kingdom, burnt by Esfandiar.",
+      "sourceIds": [
+        "src-ganjoor-7esfandyar-s13"
+      ],
+      "spoilerLevel": 5
+    },
+    {
+      "id": "place-iran",
+      "type": "NarrativeRegion",
+      "kinds": [
+        "land",
+        "state"
+      ],
+      "label": "Iran",
+      "summary": "The kingdom of Goshtasp.",
+      "sourceIds": [
+        "src-ganjoor-7esfandyar-s02"
+      ],
+      "spoilerLevel": 0
+    }
+  ],
+  "relations": [
+    {
+      "id": "relation-01",
+      "from": "character-goshtasp",
+      "to": "character-esfandiar",
+      "type": "parentOf",
+      "label": "Father of",
+      "sourceIds": [
+        "src-ganjoor-7esfandyar-s10"
+      ],
+      "spoilerLevel": 4,
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-haft-khan-esfandiar",
+        "eventIds": [
+          "event-09"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "directed"
+    },
+    {
+      "id": "relation-02",
+      "from": "character-esfandiar",
+      "to": "character-pashutan",
+      "type": "siblingOf",
+      "label": "Brothers",
+      "sourceIds": [
+        "src-ganjoor-7esfandyar-s09"
+      ],
+      "spoilerLevel": 4,
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-haft-khan-esfandiar",
+        "eventIds": [
+          "event-08"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "symmetric"
+    },
+    {
+      "id": "relation-03",
+      "from": "character-esfandiar",
+      "to": "character-homay",
+      "type": "siblingOf",
+      "label": "Brother and sister",
+      "sourceIds": [
+        "src-ganjoor-7esfandyar-s10"
+      ],
+      "spoilerLevel": 4,
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-haft-khan-esfandiar",
+        "eventIds": [
+          "event-09"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "symmetric"
+    },
+    {
+      "id": "relation-04",
+      "from": "character-esfandiar",
+      "to": "character-behafarid",
+      "type": "siblingOf",
+      "label": "Brother and sister",
+      "sourceIds": [
+        "src-ganjoor-7esfandyar-s10"
+      ],
+      "spoilerLevel": 4,
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-haft-khan-esfandiar",
+        "eventIds": [
+          "event-09"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "symmetric"
+    },
+    {
+      "id": "relation-05",
+      "from": "character-esfandiar",
+      "to": "character-nushazar",
+      "type": "parentOf",
+      "label": "Father of",
+      "sourceIds": [
+        "src-ganjoor-7esfandyar-s11"
+      ],
+      "spoilerLevel": 5,
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-haft-khan-esfandiar",
+        "eventIds": [
+          "event-10"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "directed"
+    },
+    {
+      "id": "relation-06",
+      "from": "character-arjasp",
+      "to": "place-turan",
+      "type": "leaderOf",
+      "label": "King of",
+      "sourceIds": [
+        "src-ganjoor-7esfandyar-s09"
+      ],
+      "spoilerLevel": 5,
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-haft-khan-esfandiar",
+        "eventIds": [
+          "event-08"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "directed"
+    },
+    {
+      "id": "relation-07",
+      "from": "character-arjasp",
+      "to": "character-andariman",
+      "type": "siblingOf",
+      "label": "Brothers",
+      "sourceIds": [
+        "src-ganjoor-7esfandyar-s13"
+      ],
+      "spoilerLevel": 5,
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-haft-khan-esfandiar",
+        "eventIds": [
+          "event-12"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "symmetric"
+    },
+    {
+      "id": "relation-08",
+      "from": "character-goshtasp",
+      "to": "place-iran",
+      "type": "leaderOf",
+      "label": "King of",
+      "sourceIds": [
+        "src-ganjoor-7esfandyar-s14"
+      ],
+      "spoilerLevel": 5,
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-haft-khan-esfandiar",
+        "eventIds": [
+          "event-13"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "directed"
+    },
+    {
+      "id": "relation-09",
+      "from": "character-esfandiar",
+      "to": "character-arjasp",
+      "type": "opponentOf",
+      "label": "Opponents",
+      "sourceIds": [
+        "src-ganjoor-7esfandyar-s12"
+      ],
+      "spoilerLevel": 5,
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-haft-khan-esfandiar",
+        "eventIds": [
+          "event-11"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "symmetric"
+    }
+  ],
+  "events": [
+    {
+      "id": "event-01",
+      "label": "The first stage: two wolves",
+      "summary": "At a feast Esfandiar has the captive Gorgsar brought and plies him with four golden cups: the road to the Brazen Fortress is seven stages full of wolves, lions, dragons and a witch. On the first, two wolves as big as elephants come at him, and he kills them.",
+      "order": 1,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-7esfandyar-s02"
+      ],
+      "spoilerLevel": 0,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "entityAssociations": [
+        {
+          "entityId": "character-esfandiar",
+          "role": "hero",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-gorgsar",
+          "role": "captive guide",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "place-iran",
+          "role": "land he sets out from",
+          "presence": "setting"
+        }
+      ]
+    },
+    {
+      "id": "event-02",
+      "label": "The second stage: two lions",
+      "summary": "Gorgsar warns of a lion that even the eagle will not fly over. Esfandiar cuts the male lion in two from head to waist, kills the lioness, and Pashutan finds their heads and manes.",
+      "order": 2,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-7esfandyar-s03"
+      ],
+      "spoilerLevel": 0,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "entityAssociations": [
+        {
+          "entityId": "character-esfandiar",
+          "role": "lion-slayer",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-gorgsar",
+          "role": "guide",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-pashutan",
+          "role": "brother with the army",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-03",
+      "label": "The third stage: the dragon",
+      "summary": "For a dragon that draws fish from the sea with its breath, Esfandiar builds a wooden chest on wheels set with blades and sits in it. The dragon swallows the horses and the chest; Esfandiar cuts its brain with his sword and falls senseless from the smoke of its poison, but lives.",
+      "order": 3,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-7esfandyar-s04"
+      ],
+      "spoilerLevel": 1,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "entityAssociations": [
+        {
+          "entityId": "character-esfandiar",
+          "role": "dragon-slayer",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-dragon-of-the-third-stage",
+          "role": "monster killed",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-pashutan",
+          "role": "brother",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-04",
+      "label": "The fourth stage: the witch",
+      "summary": "Gorgsar warns of a witch who can turn the desert into a sea. She comes as a beautiful woman; Esfandiar throws a hidden chain of steel around her neck, and she becomes an old hag with hair white as snow; he kills her and the sky darkens.",
+      "order": 4,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-7esfandyar-s05"
+      ],
+      "spoilerLevel": 1,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "entityAssociations": [
+        {
+          "entityId": "character-esfandiar",
+          "role": "hero",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-witch-of-the-fourth-stage",
+          "role": "witch killed",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-gorgsar",
+          "role": "guide",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-05",
+      "label": "The fifth stage: the Simorgh",
+      "summary": "Gorgsar warns of the Simorgh, a fighting bird like a mountain that lifts elephants into the clouds. Esfandiar comes again in the bladed chest; the Simorgh seizes it, wounds its feet and wings on the blades and falls, and Esfandiar cuts it to pieces.",
+      "order": 5,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-7esfandyar-s06"
+      ],
+      "spoilerLevel": 2,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "entityAssociations": [
+        {
+          "entityId": "character-esfandiar",
+          "role": "hero",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-simorgh-of-the-fifth-stage",
+          "role": "bird killed",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-gorgsar",
+          "role": "guide",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-06",
+      "label": "The sixth stage: the snow",
+      "summary": "Gorgsar warns of snow a spear deep and a waterless desert. The army asks to turn back, and Esfandiar angrily refuses; snow falls for three days and nights, and only when they all pray to God does the wind clear the mountain.",
+      "order": 6,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-7esfandyar-s07"
+      ],
+      "spoilerLevel": 3,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "entityAssociations": [
+        {
+          "entityId": "character-esfandiar",
+          "role": "leader",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-gorgsar",
+          "role": "guide",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-07",
+      "label": "The seventh stage: the deep water",
+      "summary": "They come to a water without bottom; Gorgsar, promised the rule of the fortress, shows the ford, leading a camel by its rein. Then he speaks with spite, and Esfandiar splits him with his sword and throws him into the water; from a height he sees the iron walls of the fortress.",
+      "order": 7,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-7esfandyar-s08"
+      ],
+      "spoilerLevel": 3,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "entityAssociations": [
+        {
+          "entityId": "character-esfandiar",
+          "role": "hero",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-gorgsar",
+          "role": "guide killed",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "place-ruyin-dezh",
+          "role": "fortress seen",
+          "presence": "setting"
+        }
+      ]
+    },
+    {
+      "id": "event-08",
+      "label": "The merchant’s disguise",
+      "summary": "Esfandiar leaves the army with Pashutan, to come at the sign of smoke by day or fire by night, and enters the fortress disguised as a merchant with a caravan, twenty champions hidden among its loads.",
+      "order": 8,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-7esfandyar-s09"
+      ],
+      "spoilerLevel": 4,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "entityAssociations": [
+        {
+          "entityId": "character-esfandiar",
+          "role": "merchant in disguise",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-pashutan",
+          "role": "keeper of the army",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-arjasp",
+          "role": "king deceived",
+          "presence": "mentioned_only"
+        }
+      ]
+    },
+    {
+      "id": "event-09",
+      "label": "The sisters at the well",
+      "summary": "His two sisters come carrying water, weeping, and ask the merchant for news of Iran, Goshtasp and Esfandiar, cursing their father. Homay knows her brother by his voice; at night he feasts the guards on the walls until they are drunk.",
+      "order": 9,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-7esfandyar-s10"
+      ],
+      "spoilerLevel": 4,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "entityAssociations": [
+        {
+          "entityId": "character-homay",
+          "role": "sister who knows him",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-behafarid",
+          "role": "sister",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-esfandiar",
+          "role": "disguised brother",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-goshtasp",
+          "role": "father cursed",
+          "presence": "mentioned_only"
+        }
+      ]
+    },
+    {
+      "id": "event-10",
+      "label": "The fire on the walls",
+      "summary": "Esfandiar lights a fire whose heat reaches the sky; the watchman tells Pashutan, who attacks. Arjasp sends Kohram and Tarkhan out; Nushazar kills Tarkhan.",
+      "order": 10,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-7esfandyar-s11"
+      ],
+      "spoilerLevel": 5,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "entityAssociations": [
+        {
+          "entityId": "character-esfandiar",
+          "role": "who lights the fire",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-pashutan",
+          "role": "attacker",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-arjasp",
+          "role": "king",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-tarkhan",
+          "role": "commander killed",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-nushazar",
+          "role": "slayer",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-11",
+      "label": "The death of Arjasp",
+      "summary": "Esfandiar storms Arjasp’s hall at night; Homay and Behafarid run to him. Arjasp wakes, arms and fights, and Esfandiar kills him; the women of the palace cry out, and he puts his sisters on horses and leaves the fortress.",
+      "order": 11,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-7esfandyar-s12"
+      ],
+      "spoilerLevel": 5,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "entityAssociations": [
+        {
+          "entityId": "character-esfandiar",
+          "role": "slayer",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-arjasp",
+          "role": "king killed",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-homay",
+          "role": "freed sister",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-behafarid",
+          "role": "freed sister",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-12",
+      "label": "Andariman hanged, Turan burned",
+      "summary": "A watchman’s cry that Goshtasp has won breaks the heart of Kohram; Esfandiar comes behind with his mace, hangs Andariman and another brother of Arjasp at the gate, and burns Turan until no lord is left in Chin or Turan.",
+      "order": 12,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-7esfandyar-s13"
+      ],
+      "spoilerLevel": 5,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "entityAssociations": [
+        {
+          "entityId": "character-esfandiar",
+          "role": "conqueror",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-andariman",
+          "role": "hanged",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "place-turan",
+          "role": "land burned",
+          "presence": "setting"
+        }
+      ]
+    },
+    {
+      "id": "event-13",
+      "label": "Return to Goshtasp",
+      "summary": "Esfandiar writes to Goshtasp that nothing is left in the fortress but mourning; he shares out Arjasp’s treasure, burns the fortress and returns with his sisters and the captives. Goshtasp adorns his hall and asks his son to read him the tale of the seven labours.",
+      "order": 13,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-7esfandyar-s14",
+        "src-ganjoor-7esfandyar-s15"
+      ],
+      "spoilerLevel": 5,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "entityAssociations": [
+        {
+          "entityId": "character-esfandiar",
+          "role": "returning hero",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-goshtasp",
+          "role": "king",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-homay",
+          "role": "sister brought home",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-behafarid",
+          "role": "sister brought home",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    }
+  ],
+  "media": [
+    {
+      "id": "media-met-452650",
+      "type": "image",
+      "label": "Esfandiar’s second labour: the lions",
+      "url": "https://images.metmuseum.org/CRDImages/is/original/DP112110.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/452650",
+      "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
+      "rights": {
+        "status": "verified_open_access_metadata",
+        "license": "CC0-1.0",
+        "statement": "The Met collection API marks the object Public Domain; the Met Open Access policy applies CC0 to eligible images and basic data. This does not license all prose on the website.",
+        "sourceUrl": "https://www.metmuseum.org/hubs/open-access",
+        "checkedAt": "2026-11-28"
+      },
+      "depictedEntityIds": [
+        "character-esfandiar"
+      ],
+      "depictedEventIds": [],
+      "depictedContext": {
+        "kind": "later_artwork_of_literary_narrative",
+        "worldId": "world-shahnameh",
+        "scope": "A later manuscript painting of a scene of this story, catalogued by the museum as “Isfandiyar's Second Course: He Slays the Lions”.",
+        "calendarDate": null
+      },
+      "creationDate": {
+        "label": "ca. 1330–40",
+        "year": 1305,
+        "calendar": null,
+        "precision": "year",
+        "approximate": true,
+        "refersTo": "artwork_creation",
+        "uncertaintyBounds": null,
+        "era": "CE",
+        "calendarStatus": "not_specified_in_catalogue_metadata"
+      },
+      "spoilerLevel": 5,
+      "status": "external_reference_metadata_verified",
+      "sourceIds": [
+        "src-met-452650",
+        "src-met-open-access"
+      ],
+      "catalogTitle": "\"Isfandiyar's Second Course: He Slays the Lions\", Folio from a Shahnama (Book of Kings)",
+      "accessionNumber": "1974.290.25",
+      "creditLine": "Bequest of Monroe C. Gutman, 1974",
+      "caption": "A manuscript painting of esfandiar’s second labour: the lions, ca. 1330–40.",
+      "altText": "Manuscript painting catalogued as \"Isfandiyar's Second Course: He Slays the Lions\"; detailed visual description pending image review.",
+      "altTextStatus": "draft_pending_visual_review",
+      "deliveryStatus": "external_reference_only_not_bundled",
+      "digitalCaptureDate": null,
+      "uploadDate": null,
+      "publicationDate": null,
+      "sharedAt": null,
+      "demoRenderEligibility": {
+        "allowed": false,
+        "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      }
+    },
+    {
+      "id": "media-met-452651",
+      "type": "image",
+      "label": "Esfandiar’s third labour: the dragon",
+      "url": "https://images.metmuseum.org/CRDImages/is/original/DP108574.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/452651",
+      "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
+      "rights": {
+        "status": "verified_open_access_metadata",
+        "license": "CC0-1.0",
+        "statement": "The Met collection API marks the object Public Domain; the Met Open Access policy applies CC0 to eligible images and basic data. This does not license all prose on the website.",
+        "sourceUrl": "https://www.metmuseum.org/hubs/open-access",
+        "checkedAt": "2026-11-28"
+      },
+      "depictedEntityIds": [
+        "character-esfandiar",
+        "character-dragon-of-the-third-stage"
+      ],
+      "depictedEventIds": [],
+      "depictedContext": {
+        "kind": "later_artwork_of_literary_narrative",
+        "worldId": "world-shahnameh",
+        "scope": "A later manuscript painting of a scene of this story, catalogued by the museum as “Isfandiyar's Third Course: He Slays a Dragon”.",
+        "calendarDate": null
+      },
+      "creationDate": {
+        "label": "ca. 1330–40",
+        "year": 1305,
+        "calendar": null,
+        "precision": "year",
+        "approximate": true,
+        "refersTo": "artwork_creation",
+        "uncertaintyBounds": null,
+        "era": "CE",
+        "calendarStatus": "not_specified_in_catalogue_metadata"
+      },
+      "spoilerLevel": 5,
+      "status": "external_reference_metadata_verified",
+      "sourceIds": [
+        "src-met-452651",
+        "src-met-open-access"
+      ],
+      "catalogTitle": "\"Isfandiyar's Third Course: He Slays a Dragon\", Folio from a Shahnama (Book of Kings)",
+      "accessionNumber": "1974.290.26",
+      "creditLine": "Bequest of Monroe C. Gutman, 1974",
+      "caption": "A manuscript painting of esfandiar’s third labour: the dragon, ca. 1330–40.",
+      "altText": "Manuscript painting catalogued as \"Isfandiyar's Third Course: He Slays a Dragon\"; detailed visual description pending image review.",
+      "altTextStatus": "draft_pending_visual_review",
+      "deliveryStatus": "external_reference_only_not_bundled",
+      "digitalCaptureDate": null,
+      "uploadDate": null,
+      "publicationDate": null,
+      "sharedAt": null,
+      "demoRenderEligibility": {
+        "allowed": false,
+        "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      }
+    },
+    {
+      "id": "media-met-452160",
+      "type": "image",
+      "label": "Esfandiar’s third labour: the dragon",
+      "url": "https://images.metmuseum.org/CRDImages/is/original/DP107166.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/452160",
+      "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
+      "rights": {
+        "status": "verified_open_access_metadata",
+        "license": "CC0-1.0",
+        "statement": "The Met collection API marks the object Public Domain; the Met Open Access policy applies CC0 to eligible images and basic data. This does not license all prose on the website.",
+        "sourceUrl": "https://www.metmuseum.org/hubs/open-access",
+        "checkedAt": "2026-11-28"
+      },
+      "depictedEntityIds": [
+        "character-esfandiar",
+        "character-dragon-of-the-third-stage"
+      ],
+      "depictedEventIds": [],
+      "depictedContext": {
+        "kind": "later_artwork_of_literary_narrative",
+        "worldId": "world-shahnameh",
+        "scope": "A later manuscript painting of a scene of this story, catalogued by the museum as “Isfandiyar's Third Course: He Slays a Dragon”.",
+        "calendarDate": null
+      },
+      "creationDate": {
+        "label": "ca. 1530",
+        "year": 1505,
+        "calendar": null,
+        "precision": "year",
+        "approximate": true,
+        "refersTo": "artwork_creation",
+        "uncertaintyBounds": null,
+        "era": "CE",
+        "calendarStatus": "not_specified_in_catalogue_metadata"
+      },
+      "spoilerLevel": 5,
+      "status": "external_reference_metadata_verified",
+      "sourceIds": [
+        "src-met-452160",
+        "src-met-open-access"
+      ],
+      "catalogTitle": "\"Isfandiyar's Third Course: He Slays a Dragon\", Folio 434v from the Shahnama (Book of Kings) of Shah Tahmasp",
+      "accessionNumber": "1970.301.51",
+      "creditLine": "Gift of Arthur A. Houghton Jr., 1970",
+      "caption": "A manuscript painting of esfandiar’s third labour: the dragon, ca. 1530.",
+      "altText": "Manuscript painting catalogued as \"Isfandiyar's Third Course: He Slays a Dragon\"; detailed visual description pending image review.",
+      "altTextStatus": "draft_pending_visual_review",
+      "deliveryStatus": "external_reference_only_not_bundled",
+      "digitalCaptureDate": null,
+      "uploadDate": null,
+      "publicationDate": null,
+      "sharedAt": null,
+      "demoRenderEligibility": {
+        "allowed": false,
+        "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      }
+    },
+    {
+      "id": "media-met-452652",
+      "type": "image",
+      "label": "Esfandiar’s fourth labour: the sorceress",
+      "url": "https://images.metmuseum.org/CRDImages/is/original/DP108575.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/452652",
+      "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
+      "rights": {
+        "status": "verified_open_access_metadata",
+        "license": "CC0-1.0",
+        "statement": "The Met collection API marks the object Public Domain; the Met Open Access policy applies CC0 to eligible images and basic data. This does not license all prose on the website.",
+        "sourceUrl": "https://www.metmuseum.org/hubs/open-access",
+        "checkedAt": "2026-11-28"
+      },
+      "depictedEntityIds": [
+        "character-esfandiar",
+        "character-witch-of-the-fourth-stage"
+      ],
+      "depictedEventIds": [],
+      "depictedContext": {
+        "kind": "later_artwork_of_literary_narrative",
+        "worldId": "world-shahnameh",
+        "scope": "A later manuscript painting of a scene of this story, catalogued by the museum as “Isfandiyar's Fourth Course: He Slays a Sorceress”.",
+        "calendarDate": null
+      },
+      "creationDate": {
+        "label": "ca. 1330–40",
+        "year": 1305,
+        "calendar": null,
+        "precision": "year",
+        "approximate": true,
+        "refersTo": "artwork_creation",
+        "uncertaintyBounds": null,
+        "era": "CE",
+        "calendarStatus": "not_specified_in_catalogue_metadata"
+      },
+      "spoilerLevel": 5,
+      "status": "external_reference_metadata_verified",
+      "sourceIds": [
+        "src-met-452652",
+        "src-met-open-access"
+      ],
+      "catalogTitle": "\"Isfandiyar's Fourth Course: He Slays a Sorceress\", Folio from a Shahnama (Book of Kings) of Firdausi",
+      "accessionNumber": "1974.290.27",
+      "creditLine": "Bequest of Monroe C. Gutman, 1974",
+      "caption": "A manuscript painting of esfandiar’s fourth labour: the sorceress, ca. 1330–40.",
+      "altText": "Manuscript painting catalogued as \"Isfandiyar's Fourth Course: He Slays a Sorceress\"; detailed visual description pending image review.",
+      "altTextStatus": "draft_pending_visual_review",
+      "deliveryStatus": "external_reference_only_not_bundled",
+      "digitalCaptureDate": null,
+      "uploadDate": null,
+      "publicationDate": null,
+      "sharedAt": null,
+      "demoRenderEligibility": {
+        "allowed": false,
+        "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      }
+    },
+    {
+      "id": "media-met-452161",
+      "type": "image",
+      "label": "Esfandiar’s fourth labour: the sorceress",
+      "url": "https://images.metmuseum.org/CRDImages/is/original/DP107167.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/452161",
+      "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
+      "rights": {
+        "status": "verified_open_access_metadata",
+        "license": "CC0-1.0",
+        "statement": "The Met collection API marks the object Public Domain; the Met Open Access policy applies CC0 to eligible images and basic data. This does not license all prose on the website.",
+        "sourceUrl": "https://www.metmuseum.org/hubs/open-access",
+        "checkedAt": "2026-11-28"
+      },
+      "depictedEntityIds": [
+        "character-esfandiar",
+        "character-witch-of-the-fourth-stage"
+      ],
+      "depictedEventIds": [],
+      "depictedContext": {
+        "kind": "later_artwork_of_literary_narrative",
+        "worldId": "world-shahnameh",
+        "scope": "A later manuscript painting of a scene of this story, catalogued by the museum as “Isfandiyar's Fourth Course: He Slays a Sorceress”.",
+        "calendarDate": null
+      },
+      "creationDate": {
+        "label": "ca. 1525–30",
+        "year": 1500,
+        "calendar": null,
+        "precision": "year",
+        "approximate": true,
+        "refersTo": "artwork_creation",
+        "uncertaintyBounds": null,
+        "era": "CE",
+        "calendarStatus": "not_specified_in_catalogue_metadata"
+      },
+      "spoilerLevel": 5,
+      "status": "external_reference_metadata_verified",
+      "sourceIds": [
+        "src-met-452161",
+        "src-met-open-access"
+      ],
+      "catalogTitle": "\"Isfandiyar's Fourth Course: He Slays a Sorceress\", Folio 435v from the Shahnama (Book of Kings) of Shah Tahmasp",
+      "accessionNumber": "1970.301.52",
+      "creditLine": "Gift of Arthur A. Houghton Jr., 1970",
+      "caption": "A manuscript painting of esfandiar’s fourth labour: the sorceress, ca. 1525–30.",
+      "altText": "Manuscript painting catalogued as \"Isfandiyar's Fourth Course: He Slays a Sorceress\"; detailed visual description pending image review.",
+      "altTextStatus": "draft_pending_visual_review",
+      "deliveryStatus": "external_reference_only_not_bundled",
+      "digitalCaptureDate": null,
+      "uploadDate": null,
+      "publicationDate": null,
+      "sharedAt": null,
+      "demoRenderEligibility": {
+        "allowed": false,
+        "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      }
+    },
+    {
+      "id": "media-met-452653",
+      "type": "image",
+      "label": "Esfandiar’s fifth labour: the Simorgh",
+      "url": "https://images.metmuseum.org/CRDImages/is/original/DP108576.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/452653",
+      "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
+      "rights": {
+        "status": "verified_open_access_metadata",
+        "license": "CC0-1.0",
+        "statement": "The Met collection API marks the object Public Domain; the Met Open Access policy applies CC0 to eligible images and basic data. This does not license all prose on the website.",
+        "sourceUrl": "https://www.metmuseum.org/hubs/open-access",
+        "checkedAt": "2026-11-28"
+      },
+      "depictedEntityIds": [
+        "character-esfandiar",
+        "character-simorgh-of-the-fifth-stage"
+      ],
+      "depictedEventIds": [],
+      "depictedContext": {
+        "kind": "later_artwork_of_literary_narrative",
+        "worldId": "world-shahnameh",
+        "scope": "A later manuscript painting of a scene of this story, catalogued by the museum as “Isfandiyar's Fifth Course: He Slays the Simurgh”.",
+        "calendarDate": null
+      },
+      "creationDate": {
+        "label": "ca. 1330–40",
+        "year": 1305,
+        "calendar": null,
+        "precision": "year",
+        "approximate": true,
+        "refersTo": "artwork_creation",
+        "uncertaintyBounds": null,
+        "era": "CE",
+        "calendarStatus": "not_specified_in_catalogue_metadata"
+      },
+      "spoilerLevel": 5,
+      "status": "external_reference_metadata_verified",
+      "sourceIds": [
+        "src-met-452653",
+        "src-met-open-access"
+      ],
+      "catalogTitle": "\"Isfandiyar's Fifth Course: He Slays the Simurgh\", Folio from a Shahnama (Book of Kings)",
+      "accessionNumber": "1974.290.28",
+      "creditLine": "Bequest of Monroe C. Gutman, 1974",
+      "caption": "A manuscript painting of esfandiar’s fifth labour: the Simorgh, ca. 1330–40.",
+      "altText": "Manuscript painting catalogued as \"Isfandiyar's Fifth Course: He Slays the Simurgh\"; detailed visual description pending image review.",
+      "altTextStatus": "draft_pending_visual_review",
+      "deliveryStatus": "external_reference_only_not_bundled",
+      "digitalCaptureDate": null,
+      "uploadDate": null,
+      "publicationDate": null,
+      "sharedAt": null,
+      "demoRenderEligibility": {
+        "allowed": false,
+        "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      }
+    },
+    {
+      "id": "media-met-699516",
+      "type": "image",
+      "label": "Esfandiar’s fifth labour: the death of the Simorgh",
+      "url": "https://images.metmuseum.org/CRDImages/is/original/DP-13133-014.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/699516",
+      "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
+      "rights": {
+        "status": "verified_open_access_metadata",
+        "license": "CC0-1.0",
+        "statement": "The Met collection API marks the object Public Domain; the Met Open Access policy applies CC0 to eligible images and basic data. This does not license all prose on the website.",
+        "sourceUrl": "https://www.metmuseum.org/hubs/open-access",
+        "checkedAt": "2026-11-28"
+      },
+      "depictedEntityIds": [
+        "character-esfandiar",
+        "character-simorgh-of-the-fifth-stage"
+      ],
+      "depictedEventIds": [],
+      "depictedContext": {
+        "kind": "later_artwork_of_literary_narrative",
+        "worldId": "world-shahnameh",
+        "scope": "A later manuscript painting of a scene of this story, catalogued by the museum as “Fifth Joust, The Death of Simurgh by the Hands of Isfandiyar”.",
+        "calendarDate": null
+      },
+      "creationDate": {
+        "label": "16th century",
+        "year": 1500,
+        "calendar": null,
+        "precision": "year",
+        "approximate": true,
+        "refersTo": "artwork_creation",
+        "uncertaintyBounds": null,
+        "era": "CE",
+        "calendarStatus": "not_specified_in_catalogue_metadata"
+      },
+      "spoilerLevel": 5,
+      "status": "external_reference_metadata_verified",
+      "sourceIds": [
+        "src-met-699516",
+        "src-met-open-access"
+      ],
+      "catalogTitle": "\"Fifth Joust, The Death of Simurgh by the Hands of Isfandiyar,\" Folio from a Shahnama (Book of Kings)",
+      "accessionNumber": "2015.796.54",
+      "creditLine": "Bequest of Carolyn Kane, 2015",
+      "caption": "A manuscript painting of esfandiar’s fifth labour: the death of the Simorgh, 16th century.",
+      "altText": "Manuscript painting catalogued as \"Fifth Joust, The Death of Simurgh by the Hands of Isfandiyar,\" Folio from a Shahnama (Book of Kings); detailed visual description pending image review.",
+      "altTextStatus": "draft_pending_visual_review",
+      "deliveryStatus": "external_reference_only_not_bundled",
+      "digitalCaptureDate": null,
+      "uploadDate": null,
+      "publicationDate": null,
+      "sharedAt": null,
+      "demoRenderEligibility": {
+        "allowed": false,
+        "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      }
+    },
+    {
+      "id": "media-met-452162",
+      "type": "image",
+      "label": "Esfandiar’s sixth labour: through the snow",
+      "url": "https://images.metmuseum.org/CRDImages/is/original/DP107168.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/452162",
+      "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
+      "rights": {
+        "status": "verified_open_access_metadata",
+        "license": "CC0-1.0",
+        "statement": "The Met collection API marks the object Public Domain; the Met Open Access policy applies CC0 to eligible images and basic data. This does not license all prose on the website.",
+        "sourceUrl": "https://www.metmuseum.org/hubs/open-access",
+        "checkedAt": "2026-11-28"
+      },
+      "depictedEntityIds": [
+        "character-esfandiar"
+      ],
+      "depictedEventIds": [],
+      "depictedContext": {
+        "kind": "later_artwork_of_literary_narrative",
+        "worldId": "world-shahnameh",
+        "scope": "A later manuscript painting of a scene of this story, catalogued by the museum as “Isfandiyar's Sixth Course: He Comes Through the Snow”.",
+        "calendarDate": null
+      },
+      "creationDate": {
+        "label": "ca. 1525–30",
+        "year": 1500,
+        "calendar": null,
+        "precision": "year",
+        "approximate": true,
+        "refersTo": "artwork_creation",
+        "uncertaintyBounds": null,
+        "era": "CE",
+        "calendarStatus": "not_specified_in_catalogue_metadata"
+      },
+      "spoilerLevel": 5,
+      "status": "external_reference_metadata_verified",
+      "sourceIds": [
+        "src-met-452162",
+        "src-met-open-access"
+      ],
+      "catalogTitle": "\"Isfandiyar's Sixth Course: He Comes Through the Snow\", Folio 438r from the Shahnama (Book of Kings) of Shah Tahmasp",
+      "accessionNumber": "1970.301.53",
+      "creditLine": "Gift of Arthur A. Houghton Jr., 1970",
+      "caption": "A manuscript painting of esfandiar’s sixth labour: through the snow, ca. 1525–30.",
+      "altText": "Manuscript painting catalogued as \"Isfandiyar's Sixth Course: He Comes Through the Snow\"; detailed visual description pending image review.",
+      "altTextStatus": "draft_pending_visual_review",
+      "deliveryStatus": "external_reference_only_not_bundled",
+      "digitalCaptureDate": null,
+      "uploadDate": null,
+      "publicationDate": null,
+      "sharedAt": null,
+      "demoRenderEligibility": {
+        "allowed": false,
+        "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      }
+    }
+  ]
+}

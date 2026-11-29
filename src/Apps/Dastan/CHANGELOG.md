@@ -4,6 +4,18 @@ Changes a visitor or the owner can notice, newest first. Technical decisions are
 
 ## Unreleased
 
+- Everything in the library is now released to everybody as revision 1: 51 collections and 7 comparisons in
+  English and Persian, with the project's own pictures and video. Museum images stay links to their holders.
+- “Go on to the next part” now brings the reader back to the next step of the story instead of the start page.
+- People found through a place are shown twenty at a time, in the same order every time; somebody who was there
+  twice is shown twice, each time with its own dates.
+- Signing out everywhere, setting a password or confirming a new address no longer counts as signing in again: adding
+  a way into the account still asks for a sign-in within the last 15 minutes, also when the provider answers.
+- A visitor who is signed in can read the public pages while the database of the accounts is away.
+- Corrections of content: the end of the Cretaceous (the dinosaurs that died out, the dating of the Deccan
+  eruptions, two kinds of their own for geological periods and features, and the Persian name Chicxulub), the
+  first presidency of Ford, and four Persian phrases.
+
 - The start page is a start, not the inventory: three ways in – a story to read from its first step, what happened at
   the same time, and a picture –, a few comparisons and collections, and the whole library on a page of its own.
 - Cards of another collection now show that collection’s own picture where this visitor may see it.

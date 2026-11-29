@@ -1,7 +1,7 @@
 {
   "formatVersion": "dastan-comparison-0.1",
   "id": "near-east",
-  "status": "draft",
+  "status": "reviewed",
   "note": "Built from the collections of the library: every period and event of a collection that has years is here, says those years with their uncertainty, and cites the sources the collection gives for the same record. An event two collections share stands in both lanes. Every one of them is proposed, none is reviewed, and the comparison is not approved for the public. Left out: what has no year, and a period that begins and ends in the same year. The lane of the Shahnameh is no history: it holds what Dastan places in time from the poem, a hypothesis with its basis and its confidence (ADR 0028), never a date.",
   "frame": "commonEraYears",
   "title": "The ancient Near East side by side",
@@ -20,7 +20,7 @@
   },
   "publication": {
     "localDemoAllowed": true,
-    "publicReleaseApproved": false
+    "publicReleaseApproved": true
   },
   "lanes": [
     {
@@ -59,7 +59,7 @@
           "sourceIds": [
             "src-unesco-shahr-i-sokhta"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-proto-elamite",
@@ -93,7 +93,7 @@
           "sourceIds": [
             "src-iranica-elam-i"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-awan-shimashki",
@@ -129,7 +129,7 @@
             "src-livius-place-susa",
             "src-iranica-elam-i"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-old-elamite",
@@ -163,7 +163,7 @@
           "sourceIds": [
             "src-iranica-elam-i"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-awan-dynasty",
@@ -198,7 +198,7 @@
             "src-iranica-elam-i",
             "src-iranica-awan"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-simashki-dynasty",
@@ -232,7 +232,7 @@
           "sourceIds": [
             "src-iranica-elam-i"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-epartid-dynasty",
@@ -266,7 +266,7 @@
           "sourceIds": [
             "src-iranica-elam-i"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-middle-elamite",
@@ -301,7 +301,7 @@
             "src-livius-place-ansan-tell-malyan",
             "src-livius-place-susa"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-neo-elamite",
@@ -333,7 +333,7 @@
           "sourceIds": [
             "src-iranica-elam-i"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-median-kingdom",
@@ -376,7 +376,7 @@
             "src-livius-people-medes",
             "src-livius-medes-medes-2"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-achaemenid",
@@ -408,7 +408,7 @@
           "sourceIds": [
             "src-livius-dynasty-achaemenids"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-seleucid-iran",
@@ -442,7 +442,7 @@
             "src-livius-person-demetrius-ii-nicator",
             "src-livius-person-antiochus-vii-sidetes"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-arsacid",
@@ -475,7 +475,7 @@
             "src-livius-person-arsaces-i",
             "src-livius-place-parthia"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-sasanian",
@@ -509,7 +509,7 @@
             "src-livius-dynasty-sasanians",
             "src-livius-person-yazdgard-iii"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-umayyad-caliphate",
@@ -541,7 +541,7 @@
           "sourceIds": [
             "src-britannica-umayyad-dynasty"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-abbasid-caliphate",
@@ -573,7 +573,7 @@
           "sourceIds": [
             "src-iranica-abbasid-caliphate"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         }
       ],
       "events": [
@@ -595,7 +595,7 @@
           "sourceIds": [
             "src-livius-place-susa"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-elamites-conquer-ur",
@@ -615,7 +615,7 @@
           "sourceIds": [
             "src-iranica-elam-i"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-sack-of-susa",
@@ -642,7 +642,7 @@
             "src-livius-place-susa",
             "src-livius-place-elam"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-fall-of-nineveh",
@@ -663,7 +663,7 @@
             "src-livius-person-cyaxares",
             "src-livius-people-medes"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-cyrus-defeats-astyages",
@@ -685,7 +685,7 @@
             "src-livius-person-cyrus-the-great",
             "src-livius-person-astyages"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-conquest-of-lydia",
@@ -708,7 +708,7 @@
             "src-livius-person-croesus",
             "src-livius-place-sardes"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-capture-of-babylon",
@@ -729,7 +729,7 @@
             "src-livius-cyrus-the-great-cyrus-takes-babylon",
             "src-livius-place-babylon"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-conquest-of-egypt",
@@ -749,7 +749,7 @@
           "sourceIds": [
             "src-livius-person-cambyses-ii"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-darius-seizes-power",
@@ -771,7 +771,7 @@
             "src-livius-person-darius-the-great",
             "src-livius-darius-the-great-5-civil-war"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-thermopylae",
@@ -791,7 +791,7 @@
           "sourceIds": [
             "src-livius-battle-thermopylae-480-bce"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-salamis",
@@ -811,7 +811,7 @@
           "sourceIds": [
             "src-livius-battle-salamis-480-bce"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-plataea",
@@ -831,7 +831,7 @@
           "sourceIds": [
             "src-livius-battle-plataea-479-bce"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-cunaxa",
@@ -852,7 +852,7 @@
             "src-livius-person-cyrus-the-younger",
             "src-livius-dynasty-achaemenids"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-reconquest-of-egypt",
@@ -873,7 +873,7 @@
             "src-livius-person-artaxerxes-iii-ochus",
             "src-livius-dynasty-achaemenids"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-issus",
@@ -894,7 +894,7 @@
             "src-livius-battle-issus",
             "src-livius-person-darius-iii-codomannus"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-gaugamela",
@@ -914,7 +914,7 @@
           "sourceIds": [
             "src-livius-battle-gaugamela-331-bce"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-burning-of-persepolis",
@@ -935,7 +935,7 @@
             "src-livius-place-persepolis",
             "src-livius-alexander-the-great-alexander-2-10"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-death-of-darius-iii",
@@ -956,7 +956,7 @@
             "src-livius-alexander-the-great-alexander-2-10",
             "src-livius-person-darius-iii-codomannus"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-susa-weddings",
@@ -977,7 +977,7 @@
             "src-livius-alexander-the-great-alexander-2-15",
             "src-livius-person-seleucus-i-nicator"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-eastern-campaign-antiochus-iii",
@@ -1004,7 +1004,7 @@
             "src-livius-dynasty-seleucids",
             "src-livius-person-arsaces-iii-phriapatius"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-parthians-take-babylonia",
@@ -1026,7 +1026,7 @@
             "src-livius-dynasty-seleucids",
             "src-livius-person-arsaces-vi-mithradates-i-the-great"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-defeat-of-antiochus-vii",
@@ -1047,7 +1047,7 @@
             "src-livius-person-antiochus-vii-sidetes",
             "src-livius-person-arsaces-vii-phraates-ii"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-carrhae",
@@ -1068,7 +1068,7 @@
             "src-livius-battle-carrhae-53-bce",
             "src-livius-person-arsaces-xix-orodes-ii"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-antony-parthian-war",
@@ -1089,7 +1089,7 @@
             "src-livius-person-mark-antony",
             "src-livius-misc-parthian-empire"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-return-of-standards",
@@ -1110,7 +1110,7 @@
             "src-livius-battle-carrhae-53-bce",
             "src-livius-content-augustus-res-gestae"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-armenia-settlement",
@@ -1131,7 +1131,7 @@
             "src-livius-person-vologases-i",
             "src-livius-domitius-corbulo-domitius-corbulo-2"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-trajan-takes-ctesiphon",
@@ -1152,7 +1152,7 @@
             "src-livius-person-osroes-i",
             "src-livius-place-ctesiphon"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-ctesiphon-taken-164",
@@ -1178,7 +1178,7 @@
             "src-livius-person-vologases-iv",
             "src-livius-place-ctesiphon"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-severus-takes-ctesiphon",
@@ -1204,7 +1204,7 @@
             "src-livius-person-vologases-v",
             "src-livius-place-ctesiphon"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-artabanus-defeats-macrinus",
@@ -1225,7 +1225,7 @@
             "src-livius-person-artabanus-iv",
             "src-livius-person-vologases-vi"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-ardashir-defeats-artabanus",
@@ -1247,7 +1247,7 @@
             "src-livius-person-vologases-vi",
             "src-livius-place-istakhr"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-ardashir-takes-ctesiphon",
@@ -1270,7 +1270,7 @@
             "src-livius-dynasty-sasanians",
             "src-livius-place-ardasir-khureh-firuzabad"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-war-with-rome-230",
@@ -1296,7 +1296,7 @@
             "src-livius-person-ardasir-i",
             "src-livius-dynasty-sasanians"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-defeat-of-gordian-iii",
@@ -1319,7 +1319,7 @@
             "src-livius-person-shapur-i",
             "src-livius-person-gordian-iii"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-capture-of-valerian",
@@ -1342,7 +1342,7 @@
             "src-livius-person-shapur-i",
             "src-livius-place-bishapur"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-carus-takes-ctesiphon",
@@ -1363,7 +1363,7 @@
             "src-livius-place-ctesiphon",
             "src-livius-person-bahram-ii"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-treaty-of-nisibis-298",
@@ -1384,7 +1384,7 @@
             "src-livius-dynasty-sasanians",
             "src-livius-person-galerius"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-shapur-ii-takes-amida",
@@ -1404,7 +1404,7 @@
           "sourceIds": [
             "src-livius-person-julian-the-apostate"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-death-of-julian",
@@ -1428,7 +1428,7 @@
             "src-livius-dynasty-sasanians",
             "src-livius-person-shapur-ii"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-division-of-armenia",
@@ -1449,7 +1449,7 @@
             "src-livius-person-shapur-iii",
             "src-livius-person-bahram-iv"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-bahram-v-takes-throne",
@@ -1469,7 +1469,7 @@
           "sourceIds": [
             "src-iranica-lakhmids"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-war-of-421",
@@ -1494,7 +1494,7 @@
           "sourceIds": [
             "src-livius-person-bahram-v"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-yazdgard-ii-invades-armenia",
@@ -1514,7 +1514,7 @@
           "sourceIds": [
             "src-livius-dynasty-sasanians"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-death-of-peroz",
@@ -1536,7 +1536,7 @@
             "src-livius-person-peroz-i",
             "src-livius-person-kavad-i"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-peroz-against-the-hephthalites",
@@ -1557,7 +1557,7 @@
             "src-iranica-hephthalites",
             "src-livius-person-peroz-i"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-kavad-takes-amida",
@@ -1582,7 +1582,7 @@
           "sourceIds": [
             "src-livius-person-kavad-i"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-suppression-of-mazdakism",
@@ -1607,7 +1607,7 @@
           "sourceIds": [
             "src-livius-dynasty-sasanians"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-khusrau-i-takes-antioch",
@@ -1627,7 +1627,7 @@
           "sourceIds": [
             "src-livius-place-ctesiphon"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-defeat-of-the-hephthalites",
@@ -1652,7 +1652,7 @@
           "sourceIds": [
             "src-iranica-hephthalites"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-revolt-of-bahram-vi",
@@ -1672,7 +1672,7 @@
           "sourceIds": [
             "src-livius-person-bahram-vi"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-end-of-the-lakhmids",
@@ -1692,7 +1692,7 @@
           "sourceIds": [
             "src-iranica-lakhmids"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-battle-of-dhu-qar",
@@ -1712,7 +1712,7 @@
           "sourceIds": [
             "src-iranica-lakhmids"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-sui-embassy-to-khusrau-ii",
@@ -1737,7 +1737,7 @@
           "sourceIds": [
             "src-iranica-chinese-iranian-i"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-persians-take-jerusalem",
@@ -1758,7 +1758,7 @@
             "src-livius-dynasty-sasanians",
             "src-livius-person-heraclius"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-persians-take-alexandria",
@@ -1779,7 +1779,7 @@
             "src-livius-dynasty-sasanians",
             "src-livius-person-heraclius"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-siege-of-constantinople-626",
@@ -1801,7 +1801,7 @@
             "src-livius-person-shahrbaraz",
             "src-livius-person-heraclius"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-battle-of-nineveh-627",
@@ -1822,7 +1822,7 @@
             "src-livius-person-heraclius",
             "src-livius-dynasty-sasanians"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-fall-of-khusrau-ii",
@@ -1844,7 +1844,7 @@
             "src-livius-person-kavad-ii",
             "src-livius-person-heraclius"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-return-of-the-true-cross",
@@ -1865,7 +1865,7 @@
             "src-livius-person-heraclius",
             "src-livius-dynasty-sasanians"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-arabs-invade-mesopotamia",
@@ -1885,7 +1885,7 @@
           "sourceIds": [
             "src-livius-person-yazdgard-iii"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-arabs-take-ctesiphon",
@@ -1911,7 +1911,7 @@
             "src-livius-dynasty-sasanians",
             "src-livius-place-ctesiphon"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-yazdgard-iii-embassy-to-china",
@@ -1931,7 +1931,7 @@
           "sourceIds": [
             "src-iranica-chinese-iranian-i"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-battle-of-nehavand",
@@ -1957,7 +1957,7 @@
             "src-livius-dynasty-sasanians",
             "src-livius-person-yazdgard-iii"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-fall-of-istakhr",
@@ -1978,7 +1978,7 @@
           "sourceIds": [
             "src-livius-place-istakhr"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-death-of-yazdgard-iii",
@@ -1999,7 +1999,7 @@
             "src-livius-dynasty-sasanians",
             "src-livius-person-yazdgard-iii"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-peroz-iii-at-the-tang-court",
@@ -2024,7 +2024,7 @@
           "sourceIds": [
             "src-iranica-chinese-iranian-i"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-abbasid-revolution",
@@ -2050,7 +2050,7 @@
             "src-britannica-abu-muslim",
             "src-iranica-abbasid-caliphate"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-battle-of-talas",
@@ -2071,7 +2071,7 @@
             "src-iranica-chinese-iranian-i",
             "src-britannica-history-of-china-tang"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-death-of-abu-muslim",
@@ -2091,7 +2091,7 @@
           "sourceIds": [
             "src-britannica-abu-muslim"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-founding-of-baghdad",
@@ -2111,7 +2111,7 @@
           "sourceIds": [
             "src-britannica-baghdad"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-mamun-defeats-amin",
@@ -2131,7 +2131,7 @@
           "sourceIds": [
             "src-iranica-abbasid-caliphate"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-yaqub-hailed-amir",
@@ -2151,7 +2151,7 @@
           "sourceIds": [
             "src-iranica-saffarids"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-yaqub-at-nishapur",
@@ -2173,7 +2173,7 @@
             "src-iranica-abbasid-caliphate",
             "src-iranica-taherids"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-battle-of-dayr-al-aqul",
@@ -2193,7 +2193,7 @@
           "sourceIds": [
             "src-iranica-saffarids"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-battle-of-balkh",
@@ -2214,7 +2214,7 @@
             "src-iranica-saffarids",
             "src-britannica-samanid-dynasty"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-death-of-mardavij",
@@ -2235,7 +2235,7 @@
             "src-iranica-ziyarids",
             "src-iranica-buyids"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-buyids-enter-baghdad",
@@ -2255,7 +2255,7 @@
           "sourceIds": [
             "src-iranica-buyids"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-adud-al-dawla-shahanshah",
@@ -2275,7 +2275,7 @@
           "sourceIds": [
             "src-iranica-buyids"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-ferdowsi-begins-the-shahnameh",
@@ -2296,7 +2296,7 @@
           "sourceIds": [
             "src-iranica-ferdowsi-i"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-mahmud-throws-off-samanid-authority",
@@ -2317,7 +2317,7 @@
             "src-iranica-ghaznavids",
             "src-britannica-samanid-dynasty"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-completion-of-the-shahnameh",
@@ -2337,7 +2337,7 @@
           "sourceIds": [
             "src-iranica-ferdowsi-i"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-mahmud-takes-ray",
@@ -2357,7 +2357,7 @@
           "sourceIds": [
             "src-iranica-ziyarids"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-biruni-completes-india",
@@ -2377,7 +2377,7 @@
           "sourceIds": [
             "src-iranica-biruni-i"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         }
       ]
     },
@@ -2418,7 +2418,7 @@
           "sourceIds": [
             "src-britannica-list-of-dynasties"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "egypt-egypt-old-kingdom",
@@ -2452,7 +2452,7 @@
           "sourceIds": [
             "src-britannica-list-of-dynasties"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "egypt-egypt-first-intermediate",
@@ -2486,7 +2486,7 @@
           "sourceIds": [
             "src-britannica-list-of-dynasties"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "egypt-egypt-middle-kingdom",
@@ -2520,7 +2520,7 @@
           "sourceIds": [
             "src-britannica-list-of-dynasties"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "egypt-egypt-second-intermediate",
@@ -2554,7 +2554,7 @@
           "sourceIds": [
             "src-britannica-list-of-dynasties"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "egypt-egypt-new-kingdom",
@@ -2588,7 +2588,7 @@
           "sourceIds": [
             "src-britannica-list-of-dynasties"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "egypt-egypt-third-intermediate",
@@ -2622,7 +2622,7 @@
           "sourceIds": [
             "src-britannica-list-of-dynasties"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "egypt-egypt-late",
@@ -2654,7 +2654,7 @@
           "sourceIds": [
             "src-britannica-list-of-dynasties"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "egypt-egypt-macedonian-ptolemaic",
@@ -2686,7 +2686,7 @@
           "sourceIds": [
             "src-britannica-list-of-dynasties"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "egypt-egypt-roman-byzantine",
@@ -2719,7 +2719,7 @@
             "src-britannica-roman-byzantine-egypt",
             "src-britannica-byzantine-egypt"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         }
       ],
       "events": [
@@ -2742,7 +2742,7 @@
             "src-britannica-list-of-pharaohs",
             "src-britannica-list-of-dynasties"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "egypt-reconquest-of-egypt",
@@ -2762,7 +2762,7 @@
           "sourceIds": [
             "src-britannica-list-of-pharaohs"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "egypt-alexander-takes-egypt",
@@ -2782,7 +2782,7 @@
           "sourceIds": [
             "src-britannica-list-of-pharaohs"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "egypt-ptolemy-i-king-of-egypt",
@@ -2802,7 +2802,7 @@
           "sourceIds": [
             "src-britannica-list-of-pharaohs"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "egypt-egypt-becomes-roman",
@@ -2822,7 +2822,7 @@
           "sourceIds": [
             "src-britannica-list-of-pharaohs"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "egypt-vespasian-proclaimed-at-alexandria",
@@ -2842,7 +2842,7 @@
           "sourceIds": [
             "src-britannica-roman-byzantine-egypt"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "egypt-edict-of-caracalla",
@@ -2862,7 +2862,7 @@
           "sourceIds": [
             "src-britannica-roman-byzantine-egypt"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "egypt-palmyrene-egypt",
@@ -2887,7 +2887,7 @@
           "sourceIds": [
             "src-britannica-roman-byzantine-egypt"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "egypt-diocletian-visits-egypt",
@@ -2907,7 +2907,7 @@
           "sourceIds": [
             "src-britannica-roman-byzantine-egypt"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "egypt-ban-of-polytheist-cults",
@@ -2927,7 +2927,7 @@
           "sourceIds": [
             "src-britannica-byzantine-egypt"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "egypt-persians-take-alexandria",
@@ -2947,7 +2947,7 @@
           "sourceIds": [
             "src-britannica-byzantine-egypt"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "egypt-battle-of-heliopolis-640",
@@ -2967,7 +2967,7 @@
           "sourceIds": [
             "src-britannica-byzantine-egypt"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "egypt-capture-of-babylon-fortress",
@@ -2988,7 +2988,7 @@
           "sourceIds": [
             "src-britannica-byzantine-egypt"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "egypt-treaty-of-alexandria-641",
@@ -3008,7 +3008,7 @@
           "sourceIds": [
             "src-britannica-byzantine-egypt"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "egypt-arabs-enter-alexandria",
@@ -3029,7 +3029,7 @@
             "src-britannica-byzantine-egypt",
             "src-britannica-alexandria"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         }
       ]
     },
@@ -3070,7 +3070,7 @@
             "src-livius-place-babylonian-empire",
             "src-livius-place-ur"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "mesopotamia-old-babylonian",
@@ -3103,7 +3103,7 @@
           "sourceIds": [
             "src-livius-place-babylonian-empire"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "mesopotamia-middle-assyrian",
@@ -3137,7 +3137,7 @@
           "sourceIds": [
             "src-livius-place-assyria"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "mesopotamia-neo-assyrian",
@@ -3169,7 +3169,7 @@
           "sourceIds": [
             "src-livius-place-assyria"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "mesopotamia-neo-babylonian",
@@ -3201,7 +3201,7 @@
           "sourceIds": [
             "src-livius-place-babylonian-empire"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         }
       ],
       "events": [
@@ -3230,7 +3230,7 @@
           "sourceIds": [
             "src-livius-place-babylonian-empire"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "mesopotamia-sennacherib-sacks-babylon",
@@ -3256,7 +3256,7 @@
             "src-livius-place-babylon",
             "src-livius-place-assyria"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "mesopotamia-assyrians-sack-thebes",
@@ -3281,7 +3281,7 @@
           "sourceIds": [
             "src-livius-person-assurbanipal"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "mesopotamia-nabopolassar-king",
@@ -3301,7 +3301,7 @@
           "sourceIds": [
             "src-livius-place-babylonian-empire"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "mesopotamia-medes-take-ashur",
@@ -3322,7 +3322,7 @@
             "src-livius-place-assyria",
             "src-livius-place-babylonian-empire"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "mesopotamia-fall-of-nineveh",
@@ -3343,7 +3343,7 @@
             "src-livius-place-assyria",
             "src-livius-place-babylonian-empire"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "mesopotamia-battle-of-carchemish",
@@ -3363,7 +3363,7 @@
           "sourceIds": [
             "src-livius-place-babylonian-empire"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "mesopotamia-babylonians-take-jerusalem",
@@ -3383,7 +3383,7 @@
           "sourceIds": [
             "src-livius-place-babylonian-empire"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "mesopotamia-capture-of-babylon",
@@ -3404,7 +3404,7 @@
             "src-livius-place-babylon",
             "src-livius-place-babylonian-empire"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "mesopotamia-alexander-takes-babylon",
@@ -3424,7 +3424,7 @@
           "sourceIds": [
             "src-livius-place-babylon"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "mesopotamia-parthians-take-babylonia",
@@ -3444,7 +3444,7 @@
           "sourceIds": [
             "src-livius-place-babylon"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         }
       ]
     },
@@ -3485,7 +3485,7 @@
           "sourceIds": [
             "src-livius-people-hittites"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "anatolia-hittite-new-kingdom",
@@ -3519,7 +3519,7 @@
           "sourceIds": [
             "src-livius-people-hittites"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         }
       ],
       "events": [
@@ -3548,7 +3548,7 @@
           "sourceIds": [
             "src-livius-people-hittites"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "anatolia-battle-on-the-orontes",
@@ -3568,7 +3568,7 @@
           "sourceIds": [
             "src-livius-people-hittites"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "anatolia-hittite-egyptian-treaty",
@@ -3588,7 +3588,7 @@
           "sourceIds": [
             "src-livius-people-hittites"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "anatolia-collapse-of-hittite-empire",
@@ -3609,7 +3609,7 @@
           "sourceIds": [
             "src-livius-people-hittites"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "anatolia-sargon-defeats-rusa",
@@ -3629,7 +3629,7 @@
           "sourceIds": [
             "src-livius-place-urartu"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "anatolia-cimmerians-sack-sardis",
@@ -3649,7 +3649,7 @@
           "sourceIds": [
             "src-livius-place-lydia"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "anatolia-battle-of-the-eclipse",
@@ -3669,7 +3669,7 @@
           "sourceIds": [
             "src-livius-place-lydia"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "anatolia-conquest-of-lydia",
@@ -3690,7 +3690,7 @@
           "sourceIds": [
             "src-livius-place-lydia"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         }
       ]
     },
@@ -3731,7 +3731,7 @@
           "sourceIds": [
             "src-livius-place-armenia"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "armenia-orontid-armenia",
@@ -3765,7 +3765,7 @@
           "sourceIds": [
             "src-livius-dynasty-orontids"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "armenia-artaxiad-armenia",
@@ -3804,7 +3804,7 @@
             "src-livius-place-armenia",
             "src-livius-place-armenia-2"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "armenia-armenia-between-rome-and-persia",
@@ -3836,7 +3836,7 @@
           "sourceIds": [
             "src-livius-place-armenia-2"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         }
       ],
       "events": [
@@ -3863,7 +3863,7 @@
           "sourceIds": [
             "src-livius-place-armenia"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "armenia-xenophon-crosses-armenia",
@@ -3888,7 +3888,7 @@
           "sourceIds": [
             "src-livius-place-armenia"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "armenia-lucullus-and-pompey-defeat-tigranes",
@@ -3913,7 +3913,7 @@
           "sourceIds": [
             "src-livius-place-armenia"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "armenia-corbulo-sacks-artaxata",
@@ -3933,7 +3933,7 @@
           "sourceIds": [
             "src-livius-place-armenia-2"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "armenia-armenia-settlement",
@@ -3954,7 +3954,7 @@
             "src-livius-person-vologases-i",
             "src-livius-domitius-corbulo-domitius-corbulo-2"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "armenia-trajan-armenian-province",
@@ -3979,7 +3979,7 @@
           "sourceIds": [
             "src-livius-place-armenia-2"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "armenia-conversion-of-armenia",
@@ -3999,7 +3999,7 @@
           "sourceIds": [
             "src-livius-place-armenia-2"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "armenia-treaty-of-384",
@@ -4019,7 +4019,7 @@
           "sourceIds": [
             "src-livius-place-armenia-2"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "armenia-division-of-armenia",
@@ -4040,7 +4040,7 @@
             "src-livius-person-shapur-iii",
             "src-livius-person-bahram-iv"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "armenia-end-of-armenian-kingdom",
@@ -4060,7 +4060,7 @@
           "sourceIds": [
             "src-livius-place-armenia-2"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         }
       ]
     },
@@ -4101,7 +4101,7 @@
             "src-livius-place-byblos",
             "src-livius-people-phoenicians"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "levant-carthaginian-empire",
@@ -4133,7 +4133,7 @@
           "sourceIds": [
             "src-livius-place-carthage"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         }
       ],
       "events": [
@@ -4156,7 +4156,7 @@
           "sourceIds": [
             "src-livius-people-sea-people"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "levant-sea-people-destroy-ugarit",
@@ -4177,7 +4177,7 @@
           "sourceIds": [
             "src-livius-place-ugarit-ras-shamra"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "levant-founding-of-kition",
@@ -4202,7 +4202,7 @@
           "sourceIds": [
             "src-livius-people-phoenicians"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "levant-battle-of-qarqar",
@@ -4223,7 +4223,7 @@
             "src-livius-place-damascus",
             "src-livius-place-tyre"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "levant-founding-of-carthage",
@@ -4248,7 +4248,7 @@
           "sourceIds": [
             "src-livius-place-carthage"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "levant-damascus-revolt-727",
@@ -4268,7 +4268,7 @@
           "sourceIds": [
             "src-livius-place-damascus"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "levant-sennacherib-in-the-levant",
@@ -4288,7 +4288,7 @@
           "sourceIds": [
             "src-livius-place-tyre"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "levant-fall-of-nineveh",
@@ -4309,7 +4309,7 @@
             "src-livius-person-cyaxares",
             "src-livius-people-medes"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "levant-babylonians-take-jerusalem",
@@ -4329,7 +4329,7 @@
           "sourceIds": [
             "src-livius-place-babylonian-empire"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "levant-nebuchadnezzar-takes-tyre",
@@ -4351,7 +4351,7 @@
             "src-livius-place-carthage",
             "src-livius-people-phoenicians"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "levant-cambyses-fleet",
@@ -4371,7 +4371,7 @@
           "sourceIds": [
             "src-livius-people-phoenicians"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "levant-battle-of-himera-480",
@@ -4391,7 +4391,7 @@
           "sourceIds": [
             "src-livius-place-carthage-carthaginian-empire"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "levant-revolt-of-sidon",
@@ -4416,7 +4416,7 @@
           "sourceIds": [
             "src-livius-people-phoenicians"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "levant-parmenio-takes-damascus",
@@ -4436,7 +4436,7 @@
           "sourceIds": [
             "src-livius-place-damascus"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "levant-alexander-besieges-tyre",
@@ -4456,7 +4456,7 @@
           "sourceIds": [
             "src-livius-people-phoenicians"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "levant-antigonus-besieges-tyre",
@@ -4476,7 +4476,7 @@
           "sourceIds": [
             "src-livius-place-tyre-3"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "levant-first-punic-war",
@@ -4501,7 +4501,7 @@
           "sourceIds": [
             "src-livius-concept-first-punic-war"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "levant-destruction-of-carthage",
@@ -4522,7 +4522,7 @@
             "src-livius-place-carthage",
             "src-livius-place-corinth"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "levant-aelia-capitolina",
@@ -4543,7 +4543,7 @@
           "sourceIds": [
             "src-livius-place-jerusalem"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         }
       ]
     },
@@ -4581,7 +4581,7 @@
             "src-iranica-esfandiar",
             "src-ganjoor-manoochehr"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         }
       ]
     }
