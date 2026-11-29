@@ -52,7 +52,7 @@ Looked up on 2026-11-16 in the documentation and repositories of the projects; w
 All of them: the guides require an interactive render mode – a live connection per visitor or the app in
 WebAssembly – and the script of the vendor; no page of the documentation says that a chart or a diagram renders in
 static server rendering, and an export to SVG without a rendered component is not documented. The Community License
-covers Blazor.
+covers Blazor. *(Note of 2026-11-29: written when the licence was not settled; the owner holds Syncfusion licences of their own – see README, dependencies.)*
 
 ### Open source
 

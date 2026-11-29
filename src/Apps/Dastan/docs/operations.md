@@ -76,11 +76,23 @@ that are not in the container. That is intended: what is not published is not de
 The site reads the collection once, when it starts, and stops with the list of what is wrong when it cannot use
 it – before it answers anything.
 
-## Is it alive
+## Is it alive, and is it ready
 
 `GET /health` answers `200` with the text `ok` when the process answers and the collection was read. It says
 nothing else, is not cached and not indexed. The image asks it by itself (`HEALTHCHECK`: the program started
-with `--probe`), so `docker ps` and an orchestrator see "healthy"; a proxy or a monitor asks the address.
+with `--probe`), so `docker ps` and an orchestrator see "healthy"; a proxy or a monitor asks the address. It is
+the question **whether visitors can read**: the collections are in memory from the start, and a site whose
+database is away still serves every public page. Route readers by it.
+
+`GET /health/ready` answers `ready` (200) when what visitors write – accounts, relationships, photographs – can
+be kept now: a site without accounts always; one with accounts when its database answers within two seconds and
+its folder of photographs is there. Otherwise `not ready` (503), and nothing about why. Alert on it; do not take a
+site that is alive out of the proxy because of it. Mail is no part of either answer: a message waits in the
+outbox and is sent later. Why a site is not ready, how many messages wait or were given up (`mail` command) and
+whether the database is behind (`database migrate` says so) are asked by the operator on the server, not over
+the web. A database that is behind stops the site when it starts, before anybody is served (it was found on
+2026-11-29 that this check ran with the first request instead, which made public pages fail while the database
+was away; `ReadinessTests` covers it).
 
 ## Checking it from outside
 
@@ -157,9 +169,10 @@ Taking the program back is the same with the image: the tag of the commit before
 ## A closed trial in a container
 
 `compose.trial.yaml` runs the site with accounts as the image of the Dockerfile: the content mounted
-read-only, and **one volume at `/data`** for everything the site keeps – the store of the visitors
-(`/data/people.db`), their photographs (`/data/photos`) and the keys of the forms (`/data/keys`). The folder
-`/data` of the image belongs to the user of the container, so a new volume does too.
+read-only, a PostgreSQL service `database` with its own volume for the store of the visitors, and **one volume
+at `/data`** for their photographs (`/data/photos`) and the keys of the forms (`/data/keys`). The folder
+`/data` of the image belongs to the user of the container, so a new volume does too. Both volumes are backed up
+together ("Backing up what the site keeps", below).
 
 1. `$env:DASTAN_CONTENT = "<the content folder>"`, then
    `docker compose -f src/Apps/Dastan/compose.trial.yaml up -d --build`. The site answers at
@@ -183,28 +196,67 @@ no form and no account without an invitation, an account with one, the invitatio
 
 ## Backing up what the site keeps, and bringing it back
 
-Everything is on the one volume, and it is backed up as one – the photographs without the store are of no
-use, and without the keys every form that was open is refused once. **Stop the site first**: the store is a
-database file that is copied whole.
+This is the one procedure for backups (review of 2026-11-28, F06). A site with accounts keeps three things, and
+they are one backup or none: the **PostgreSQL database** (accounts, relationships, circles, trees, photographs'
+records and tags, objections, the editors' store and the released revisions, reports and notices, the mail
+outbox), the **folder of the photographs** (`Dastan__Photos`: the files the database names) and the **folder of
+the keys** (`Dastan__Keys`: without them every protected cookie and open form is refused, and recovery codes
+carried between pages cannot be read). The content folder and the image are reproducible from the repository and
+the tag of the commit; name both in the backup record.
+
+**Consistency.** A dump of the database and a copy of the files taken at different moments do not belong
+together. Stop what writes, then take both, then start again:
 
 ```
-docker compose -f src/Apps/Dastan/compose.trial.yaml stop trial
-docker compose -f src/Apps/Dastan/compose.trial.yaml run --rm --no-deps -v "<a folder for backups>:/backup" --entrypoint tar trial czf /backup/dastan-data.tgz -C /data .
+docker compose -f src/Apps/Dastan/compose.trial.yaml stop trial                       # the site; the editors' tool too, if it runs
+docker compose -f src/Apps/Dastan/compose.trial.yaml exec -T database pg_dump -U dastan -d dastan -Fc > <backup>/<day>.dump
+docker compose -f src/Apps/Dastan/compose.trial.yaml run --rm --no-deps -v "<backup>:/backup" --entrypoint tar trial czf /backup/<day>-files.tgz -C /data photos keys
 docker compose -f src/Apps/Dastan/compose.trial.yaml start trial
 ```
 
-Bringing it back, into a volume that is new (`docker volume rm test_dastan-trial-data` removes the old one –
-only when the backup is known to be good):
+then write `sha256sum <day>.dump <day>-files.tgz > <day>.sha256` beside them, with the tag of the image and the
+number of the revision released. The pause is short; with a site that cannot pause, run the dump from a
+snapshot of the database's volume taken in the same instant as the files – never two copies taken at different
+times.
+
+**Where it is kept.** The backup holds what visitors entrusted to the site and the keys of the site: it is
+encrypted at rest, kept on another machine than the server, readable only by who runs the site, and kept as
+long as the privacy matrix says for the data in it (a closed account is deleted after thirty days: a backup that
+is kept longer brings it back – restore only into a site that deletes it again). Keep at least the last seven
+daily backups and one of each of the last four weeks.
+
+**Bringing it back** – always into a *new* database and *new* volumes; the old ones are removed only after the
+restored site was checked:
 
 ```
+sha256sum -c <day>.sha256                                                             # a damaged piece stops here
 docker compose -f src/Apps/Dastan/compose.trial.yaml down
-docker compose -f src/Apps/Dastan/compose.trial.yaml run --rm --no-deps -v "<the folder of backups>:/backup" --entrypoint tar trial xzf /backup/dastan-data.tgz -C /data
+docker compose -f src/Apps/Dastan/compose.trial.yaml up -d database                   # a new, empty database volume
+docker compose -f src/Apps/Dastan/compose.trial.yaml exec -T database pg_restore -U dastan -d dastan --no-owner --exit-on-error < <backup>/<day>.dump
+docker compose -f src/Apps/Dastan/compose.trial.yaml run --rm --no-deps -v "<backup>:/backup" --entrypoint tar trial xzf /backup/<day>-files.tgz -C /data
+dotnet Vafadar.Dastan.Content.dll database migrate --database env                     # only when the program is newer than the backup
 docker compose -f src/Apps/Dastan/compose.trial.yaml up -d
+./src/Apps/Dastan/eng/Check-Site.ps1 -Address <the address>
 ```
 
-Tried on 2026-11-18: backed up, the volume removed, brought back – both accounts signed in again, and the
-photograph and its smaller size were given as before. The backup holds what the visitors entrusted to the
-site: it is kept where the volume would be kept, and not in a folder anybody else reads.
+Never run `docker volume rm` on the volumes of a running site as part of a check: removing the old volumes is a
+separate decision after the restored site is known to be good.
+
+**The drill.** `RestoreDrillTests` runs this procedure with its own commands – `pg_dump -Fc`, `tar`, SHA-256,
+`pg_restore --exit-on-error` – in the PostgreSQL container of the tests (`test-postgres-1`, Compose project
+`test`) into a database and a folder that did not exist, on made-up data. Run on 2026-11-29 with PostgreSQL 18.6,
+GNU tar 1.35 and .NET 10.0.404, it passed: accounts sign in with their passwords and wrong ones are refused;
+relationships, circles and trees, and that a tree is not shown to whom it is not shared with, are as before; a
+photograph held back by an objection is still held back, seen by its owner and who objected and not by a
+stranger, and its file is the same bytes; the editors' released revision has the same number and the same text,
+and what waits for review waits; the restored keys open what they protected. A key folder that is missing makes
+the protected word unreadable (an exception, not an empty value), and a truncated dump is refused by
+`pg_restore --exit-on-error` and by its SHA-256. Without that container the drill is skipped and says so. It was
+not run on a server.
+
+*Historical, 2026-11-18 – not a procedure:* before the site moved to PostgreSQL (step 19.3), the trial kept a
+database file `/data/people.db` on the one volume, and a `tar` of `/data` was its whole backup. That file no
+longer exists; a `tar` of `/data` alone does **not** contain the database.
 
 ## Smaller sizes of photographs that are there already
 
@@ -256,17 +308,8 @@ tables – it says the same for tables made later by the role that ran it, and a
 The Compose files of this repository start with one role for everything, which is enough for a development
 machine and a closed trial among invited people; a site for the public uses the two roles.
 
-**Backup.** `pg_dump -Fc` of the database, together with the volume of the files – the photographs without
-the database are of no use, and the database names files it does not hold:
-
-```
-docker compose -f src/Apps/Dastan/compose.trial.yaml exec -T database pg_dump -U dastan -d dastan -Fc > <a place that is not this server>/<day>.dump
-```
-
-Bringing it back, with the site stopped: `pg_restore --clean --if-exists -d dastan` fed with that file, then
-the volume, then the site. Tried once on the development database (2026-11-19): a collection with its history
-and accounts were copied, both schemas dropped and restored, and the collection written out afterwards was
-the same file byte for byte. Not tried on a server, and not together with the volume of the files.
+**Backup.** One procedure for the database, the photographs and the keys together: "Backing up what the site
+keeps, and bringing it back", above. It replaces the separate notes of 2026-11-18 and 2026-11-19.
 
 ## Mail
 

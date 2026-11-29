@@ -118,6 +118,11 @@ var app = builder.Build();
 // instead of failing for the first visitor.
 var site = app.Services.GetRequiredService<DastanLibrary>();
 
+// The store of the accounts is asked now too, whether it is of the form this program knows: a database that is
+// behind stops the site before anybody is served. Asked by the first request instead (found on 2026-11-29), a
+// database that was away at that moment failed every page – also the public ones, which need no database.
+app.Services.GetRequiredService<AccountDesk>();
+
 if (proxies.Length > 0)
 {
     app.UseForwardedHeaders();

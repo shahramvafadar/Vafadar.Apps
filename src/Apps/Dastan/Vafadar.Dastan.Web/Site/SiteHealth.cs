@@ -27,7 +27,60 @@ public static class SiteHealth
             context.Response.Headers["X-Robots-Tag"] = "noindex, nofollow";
             return Results.Text(Alive, "text/plain");
         });
+
+        // Ready (review of 2026-11-28, prompt 04): whether what a visitor writes – an account, a relationship, a
+        // photograph – can be kept now. The public pages do not depend on it: the collections are in memory from the
+        // start, and a site whose database is away still serves them, so a proxy keeps sending readers to a site that
+        // is alive and only an operator is told that writing is not possible. Mail is not part of it: a message waits
+        // in the database and is sent later, and the operator asks `mail` for how many wait or were given up. The answer
+        // is one word; why is not said to whoever asks.
+        endpoints.MapGet(Ready, async (HttpContext context, Microsoft.Extensions.Options.IOptions<DastanOptions> options, CancellationToken cancel) =>
+        {
+            context.Response.Headers.CacheControl = "no-store";
+            context.Response.Headers["X-Robots-Tag"] = "noindex, nofollow";
+            return await CanWrite(options.Value, cancel).ConfigureAwait(false)
+                ? Results.Text(ReadyAnswer, "text/plain")
+                : Results.Text(NotReadyAnswer, "text/plain", statusCode: StatusCodes.Status503ServiceUnavailable);
+        });
         return endpoints;
+    }
+
+    /// <summary>The address of the answer to "can what visitors write be kept now?".</summary>
+    public const string Ready = "/health/ready";
+
+    /// <summary>The answer of a site that can keep what visitors write, or has nothing to keep.</summary>
+    public const string ReadyAnswer = "ready";
+
+    /// <summary>The answer of a site that cannot keep what visitors write now.</summary>
+    public const string NotReadyAnswer = "not ready";
+
+    // A site without accounts has nothing to keep. With them, the database answers within two seconds, and the folder
+    // of the photographs, where there is one, is there.
+    private static async Task<bool> CanWrite(DastanOptions options, CancellationToken cancel)
+    {
+        if (string.IsNullOrWhiteSpace(options.Database))
+        {
+            return true;
+        }
+
+        if (!string.IsNullOrWhiteSpace(options.Photos) && !Directory.Exists(options.Photos))
+        {
+            return false;
+        }
+
+        try
+        {
+            using var limit = CancellationTokenSource.CreateLinkedTokenSource(cancel);
+            limit.CancelAfter(TimeSpan.FromSeconds(2));
+            await using var connection = new Npgsql.NpgsqlConnection(new Npgsql.NpgsqlConnectionStringBuilder(options.Database) { Timeout = 2 }.ConnectionString);
+            await connection.OpenAsync(limit.Token).ConfigureAwait(false);
+            await using var command = new Npgsql.NpgsqlCommand("select 1", connection);
+            return await command.ExecuteScalarAsync(limit.Token).ConfigureAwait(false) is not null;
+        }
+        catch (Exception refused) when (refused is Npgsql.NpgsqlException or OperationCanceledException or TimeoutException or System.Net.Sockets.SocketException or InvalidOperationException)
+        {
+            return false;
+        }
     }
 
     /// <summary>
