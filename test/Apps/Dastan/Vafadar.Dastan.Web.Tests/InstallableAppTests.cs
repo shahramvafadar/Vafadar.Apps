@@ -149,19 +149,22 @@ public sealed class InstallableAppTests(DemoSite site) : IClassFixture<DemoSite>
         Assert.Contains("answer.headers.get('Dastan-Keep') === 'page'", worker.Html, StringComparison.Ordinal);
         Assert.Single(Regex.Matches(worker.Html, "read\\.put\\("));
         Assert.Contains("address.pathname.startsWith('/preferences/')", worker.Html, StringComparison.Ordinal);
-        Assert.Contains("caches.delete(READ)", worker.Html, StringComparison.Ordinal);
+        Assert.Contains("await renew();", worker.Html, StringComparison.Ordinal);
         Assert.Single(Regex.Matches(worker.Html, "addAll"));
         Assert.DoesNotContain(Story, worker.Html, StringComparison.Ordinal);
         Assert.DoesNotContain("/photo", worker.Html, StringComparison.Ordinal);
         Assert.DoesNotContain("/account", worker.Html, StringComparison.Ordinal);
 
         // A page that is shown from what was kept says so, in the language of its address.
-        Assert.Contains("kept ? marked(kept, address.pathname) : caches.match('/offline.html')", worker.Html, StringComparison.Ordinal);
+        Assert.Contains("page ? marked(page, address.pathname) : caches.match('/offline.html')", worker.Html, StringComparison.Ordinal);
         Assert.Contains("class=\"note kept-copy\" role=\"status\" lang=\"fa\" dir=\"rtl\"", worker.Html, StringComparison.Ordinal);
         Assert.Contains("class=\"note kept-copy\" role=\"status\" lang=\"en\" dir=\"ltr\"", worker.Html, StringComparison.Ordinal);
 
         // With a connection every page comes from the network: what was kept is asked for only in a catch.
-        Assert.All(Regex.Matches(worker.Html, "read\\.match\\(").Select(found => worker.Html[..found.Index]), before => Assert.Contains(".catch(() => caches.open(READ)", before[^120..], StringComparison.Ordinal));
+        // (ADR 0032: what was kept is read through kept(), in the current generation only.)
+        var asked = Regex.Matches(worker.Html, "kept\\(request\\.url\\)");
+        Assert.Equal(2, asked.Count);
+        Assert.All(asked.Select(found => worker.Html[..found.Index]), before => Assert.EndsWith(".catch(() => ", before[^40..], StringComparison.Ordinal));
     }
 
     [Fact]

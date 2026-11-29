@@ -26,6 +26,7 @@
     {
       "key": "iran",
       "label": "Iran",
+      "collection": "subject-ancient-iran",
       "periods": [
         {
           "key": "iran-shahr-i-sokhta",
@@ -2383,6 +2384,7 @@
     {
       "key": "india",
       "label": "India",
+      "collection": "subject-ancient-india",
       "periods": [
         {
           "key": "india-indus-civilization",
@@ -2567,6 +2569,7 @@
     {
       "key": "china",
       "label": "China",
+      "collection": "subject-ancient-china",
       "periods": [
         {
           "key": "china-first-pottery-china",

@@ -687,7 +687,7 @@
         "warStory"
       ],
       "label": "The great war of Kay Khosrow",
-      "summary": "The story of Kay Khosrow’s last war on Afrasiab to avenge Siavash – from the elephant throne to Gang-dezh, Chin, Makran and the lake of Chichast where Afrasiab is taken – and of the king’s renunciation of the throne and disappearance.",
+      "summary": "The story of Kay Khosrow’s great war on Afrasiab to avenge Siavash, which begins when the king sits on the elephant throne and arrays his army.",
       "sourceIds": [
         "src-ganjoor-mahmood-index"
       ],
@@ -706,7 +706,7 @@
         "king"
       ],
       "label": "Kay Khosrow",
-      "summary": "The king of Iran, son of Siavash, who fights Afrasiab to the end to avenge his father, and after sixty years of rule gives up the throne and vanishes.",
+      "summary": "The king of Iran, son of Siavash, who arrays his army against Afrasiab to avenge his father.",
       "sourceIds": [
         "src-ganjoor-mahmood-s02",
         "src-ganjoor-mahmood-s28",
@@ -727,7 +727,7 @@
         "king"
       ],
       "label": "Afrasiab",
-      "summary": "The king of Turan, who flees from Gang-dezh to Chin and Makran and at last hides in a cave and in the lake of Chichast, where he is taken and killed.",
+      "summary": "The king of Turan, Kay Khosrow’s enemy, who mourns his fallen kinsmen, swears revenge and sends his army over the Jayhun.",
       "sourceIds": [
         "src-ganjoor-mahmood-s03",
         "src-ganjoor-mahmood-s24",
@@ -749,7 +749,7 @@
         "hero"
       ],
       "label": "Shideh",
-      "summary": "A son of Afrasiab, who brings his father’s offer of peace and fights Kay Khosrow alone.",
+      "summary": "A son of Afrasiab, the king of Turan.",
       "sourceIds": [
         "src-ganjoor-mahmood-s05",
         "src-ganjoor-mahmood-s07"
@@ -769,7 +769,7 @@
         "royal"
       ],
       "label": "Jahn",
-      "summary": "A son of Afrasiab, who leads thirty thousand men and later carries his father’s message from Gang-dezh.",
+      "summary": "A son of Afrasiab, the king of Turan.",
       "sourceIds": [
         "src-ganjoor-mahmood-s08",
         "src-ganjoor-mahmood-s13"
@@ -789,7 +789,7 @@
         "royal"
       ],
       "label": "Garsivaz",
-      "summary": "The brother of Afrasiab, taken captive and put to death with him.",
+      "summary": "The brother of Afrasiab.",
       "sourceIds": [
         "src-ganjoor-mahmood-s19",
         "src-ganjoor-mahmood-s25",
@@ -810,7 +810,7 @@
         "king"
       ],
       "label": "Kay Kavus",
-      "summary": "The old king, grandfather of Kay Khosrow, to whom he writes of his victories; they pray together at Azargoshasb, and Kavus dies after Afrasiab’s death.",
+      "summary": "The old king, grandfather of Kay Khosrow.",
       "sourceIds": [
         "src-ganjoor-mahmood-s10",
         "src-ganjoor-mahmood-s23",
@@ -891,7 +891,7 @@
         "hero"
       ],
       "label": "Rostam",
-      "summary": "The champion, whose counsel the king follows in the war, and to whom he gives Nimruz at the end.",
+      "summary": "The champion of Iran, who serves Kay Khosrow in the war.",
       "sourceIds": [
         "src-ganjoor-mahmood-s17",
         "src-ganjoor-mahmood-s40"
@@ -1119,7 +1119,7 @@
         "river"
       ],
       "label": "The Jayhun",
-      "summary": "The river between Iran and Turan, which Afrasiab’s army crosses by boat and over which he flees by night.",
+      "summary": "The river between Iran and Turan, which Afrasiab’s army crosses by boat.",
       "sourceIds": [
         "src-ganjoor-mahmood-s03",
         "src-ganjoor-mahmood-s09"

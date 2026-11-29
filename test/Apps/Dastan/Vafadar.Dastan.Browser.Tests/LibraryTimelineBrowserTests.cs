@@ -41,19 +41,26 @@ public sealed class LibraryTimelineBrowserTests(LibraryBrowserSite site) : IClas
           const links = [...host.querySelectorAll('svg a.tlv-mark')];
           const shapes = links.map(link => [...link.querySelectorAll('rect.tlv-bar, circle.tlv-point, rect.tlv-frame-of-window')].map(shape => shape.getBoundingClientRect()));
           const names = links.map(link => { const name = link.querySelector('.tlv-name'); return name && name.textContent && !name.classList.contains('tlv-name-inside') ? name.getBoundingClientRect() : null; });
+          const label = i => (links[i].querySelector('.tlv-name')?.textContent || links[i].getAttribute('aria-label') || '?').trim();
+          const where = box => `[${Math.round(box.left)},${Math.round(box.top)} ${Math.round(box.width)}x${Math.round(box.height)}]`;
           let overName = 0, overOwn = 0, overOther = 0;
+          const said = [];
           names.forEach((name, i) => {
             if (!name) return;
-            names.forEach((other, j) => { if (other && j > i && hit(name, other)) overName++; });
-            shapes.forEach((marks, j) => marks.forEach(mark => { if (hit(name, mark)) { if (i === j) overOwn++; else overOther++; } }));
+            names.forEach((other, j) => { if (other && j > i && hit(name, other)) { overName++; said.push(`name ${label(i)} ${where(name)} over name ${label(j)} ${where(other)}`); } });
+            shapes.forEach((marks, j) => marks.forEach(mark => { if (hit(name, mark)) { if (i === j) { overOwn++; said.push(`name ${label(i)} ${where(name)} over its mark ${where(mark)}`); } else { overOther++; said.push(`name ${label(i)} ${where(name)} over the mark of ${label(j)} ${where(mark)}`); } } }));
           });
-          return { marks: links.length, overName, overOwn, overOther };
+          return { marks: links.length, overName, overOwn, overOther, said: said.join('; ') };
         }
         """;
 
     [Theory]
     [InlineData("fa", 375)]
+    [InlineData("en", 320)]
+    [InlineData("fa", 360)]
     [InlineData("en", 375)]
+    [InlineData("en", 390)]
+    [InlineData("fa", 390)]
     [InlineData("fa", 1280)]
     public async Task Where_many_names_share_a_lane_no_name_lies_over_a_name_or_a_mark(string language, int width)
     {
@@ -78,10 +85,11 @@ public sealed class LibraryTimelineBrowserTests(LibraryBrowserSite site) : IClas
 
         var counted = await host.EvaluateAsync<JsonElement>(Counted);
         Assert.True(counted.GetProperty("marks").GetInt32() > 12, "The chart of the collection with the most names has few marks.");
-        Assert.Equal(0, counted.GetProperty("overName").GetInt32());
-        Assert.Equal(0, counted.GetProperty("overOwn").GetInt32());
-        Assert.Equal(0, counted.GetProperty("overOther").GetInt32());
-        Assert.False(await page.EvaluateAsync<bool>("() => document.documentElement.scrollWidth > window.innerWidth"));
+        var said = counted.GetProperty("said").GetString();
+        Assert.True(counted.GetProperty("overName").GetInt32() == 0, said);
+        Assert.True(counted.GetProperty("overOwn").GetInt32() == 0, said);
+        Assert.True(counted.GetProperty("overOther").GetInt32() == 0, said);
+        Assert.False(await page.EvaluateAsync<bool>("() => document.documentElement.scrollWidth > window.innerWidth"), await page.EvaluateAsync<string>(BrowserSite.WiderThanPage));
     }
 }
 

@@ -643,7 +643,7 @@
         "warStory"
       ],
       "label": "The twelve combats",
-      "summary": "The war of Gudarz and Piran: Bizhan kills Human and Nastihan, letters of peace and vengeance are exchanged, and the two commanders agree on combats of eleven champions against eleven; Iran wins every one, Gudarz kills Piran, Gostaham kills Lahhak and Farshidvard, and Kay Khosrow mourns Piran and pardons the Turanian army.",
+      "summary": "The war of Gudarz and Piran: after Bizhan’s rescue the two kings gather armies, and Gudarz, sent against Piran, demands the men guilty of Siavash’s blood.",
       "sourceIds": [
         "src-ganjoor-12rokh-index"
       ],
@@ -662,7 +662,7 @@
         "king"
       ],
       "label": "Afrasiab",
-      "summary": "The king of Turan, who gathers new armies, sends Shideh to Khwarazm and Piran against Iran, and orders Piran to kill Gudarz.",
+      "summary": "The king of Turan, who gathers new armies and sends Shideh to Khwarazm and Piran against Iran.",
       "sourceIds": [
         "src-ganjoor-12rokh-s02"
       ],
@@ -681,7 +681,7 @@
         "king"
       ],
       "label": "Kay Khosrow",
-      "summary": "The king of Iran, who sends four armies, answers Gudarz’s letter, mourns Piran on the field and pardons the Turanian army.",
+      "summary": "The king of Iran, who answers Afrasiab with four armies.",
       "sourceIds": [
         "src-ganjoor-12rokh-s02"
       ],
@@ -700,7 +700,7 @@
         "hero"
       ],
       "label": "Gudarz",
-      "summary": "The commander of Iran against Piran, who refuses peace for the blood of Siavash and kills Piran in combat.",
+      "summary": "The commander of Iran against Piran, who demands the men guilty of Siavash’s blood and the treasures, or battle.",
       "sourceIds": [
         "src-ganjoor-12rokh-s02"
       ],
@@ -719,7 +719,7 @@
         "hero"
       ],
       "label": "Piran",
-      "summary": "Afrasiab’s commander, who offers peace and borders, proposes the combats of champions and is killed by Gudarz on a mountain.",
+      "summary": "Afrasiab’s commander, sent against Iran, who refuses Gudarz’s terms at Afrasiab’s command.",
       "sourceIds": [
         "src-ganjoor-12rokh-s02"
       ],
@@ -738,7 +738,7 @@
         "hero"
       ],
       "label": "Giv",
-      "summary": "Son of Gudarz, who carries his father’s message to Piran and takes Gorui son of Zereh alive.",
+      "summary": "Son of Gudarz, who carries his father’s message to Piran.",
       "sourceIds": [
         "src-ganjoor-12rokh-s04"
       ],
@@ -757,7 +757,7 @@
         "hero"
       ],
       "label": "Bizhan",
-      "summary": "Son of Giv, who complains of delay, puts on the armour of Siavash, kills Human and Nastihan, then Ruyin, and brings back the wounded Gostaham.",
+      "summary": "Son of Giv, who complains of delay, puts on the armour of Siavash and kills Human and Nastihan.",
       "sourceIds": [
         "src-ganjoor-12rokh-s06"
       ],
@@ -814,7 +814,7 @@
         "hero"
       ],
       "label": "Hajir",
-      "summary": "Son of Gudarz, who carries the letter to the king and kills Sepahram in the combats.",
+      "summary": "Son of Gudarz, who carries his father’s letter to the king.",
       "sourceIds": [
         "src-ganjoor-12rokh-s12"
       ],
@@ -871,7 +871,7 @@
         "hero"
       ],
       "label": "Gorui son of Zereh",
-      "summary": "The man who seized Siavash by the beard and cut off his head; taken alive by Giv and put to death by Kay Khosrow.",
+      "summary": "The man who seized Siavash by the beard and cut off his head, set against Giv in the combats.",
       "sourceIds": [
         "src-ganjoor-12rokh-s18"
       ],

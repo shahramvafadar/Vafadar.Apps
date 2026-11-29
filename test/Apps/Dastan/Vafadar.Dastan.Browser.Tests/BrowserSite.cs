@@ -52,6 +52,59 @@ public class BrowserSite : WebApplicationFactory<Program>, IAsyncLifetime
     /// </summary>
     public bool NewerWorker { get; set; }
 
+    /// <summary>
+    /// A script that names the elements that reach beyond the width of the page and are not inside something that
+    /// clips or scrolls them – for the message of a test that finds the page wider than the window.
+    /// </summary>
+    public const string WiderThanPage =
+        """
+        () => {
+            const width = document.documentElement.clientWidth;
+            const clipped = element => {
+                for (let up = element.parentElement; up && up !== document.body; up = up.parentElement) {
+                    const style = getComputedStyle(up);
+                    if (style.overflowX !== 'visible' && style.overflowX !== 'clip' || style.overflowX === 'clip') return true;
+                }
+                return false;
+            };
+            const name = element => element.tagName.toLowerCase() + (element.id ? '#' + element.id : '') + (element.classList.length ? '.' + [...element.classList].join('.') : '');
+            const wide = [...document.querySelectorAll('body *')]
+                .filter(element => { const box = element.getBoundingClientRect(); return box.width > 0 && (box.right > width + 0.5 || box.left < -0.5) && !clipped(element); })
+                .map(element => { const box = element.getBoundingClientRect(); return `${name(element)} [${Math.round(box.left)}, ${Math.round(box.right)}]`; });
+            return `The page is ${document.documentElement.scrollWidth} wide in a window of ${window.innerWidth}: ` + wide.slice(0, 12).join('; ');
+        }
+        """;
+
+    private volatile Gate? _gate;
+
+    /// <summary>
+    /// Holds the next request for an address in front of the site until the test lets it go: the answer of the
+    /// site comes after whatever the test does meanwhile – a request that is slow, made deterministic.
+    /// </summary>
+    public Gate Hold(string path) => _gate = new Gate(path);
+
+    /// <summary>One request held at the door of the site.</summary>
+    public sealed class Gate(string path)
+    {
+        private readonly TaskCompletionSource _arrived = new(TaskCreationOptions.RunContinuationsAsynchronously);
+        private readonly TaskCompletionSource _released = new(TaskCreationOptions.RunContinuationsAsynchronously);
+
+        /// <summary>Gets the address it holds.</summary>
+        public string Path => path;
+
+        /// <summary>Gets a task that ends when the request has arrived and waits.</summary>
+        public Task Arrived => _arrived.Task.WaitAsync(TimeSpan.FromSeconds(30));
+
+        /// <summary>Lets the request go on to the site.</summary>
+        public void Release() => _released.TrySetResult();
+
+        internal async Task Wait()
+        {
+            _arrived.TrySetResult();
+            await _released.Task.WaitAsync(TimeSpan.FromSeconds(60));
+        }
+    }
+
     /// <summary>Gets the port the site listens on; 0 lets the system choose one.</summary>
     protected virtual int Port => 0;
 
@@ -251,6 +304,12 @@ public class BrowserSite : WebApplicationFactory<Program>, IAsyncLifetime
         {
             app.Use(async (context, following) =>
             {
+                if (site._gate is { } gate && context.Request.Path == gate.Path && HttpMethods.IsGet(context.Request.Method))
+                {
+                    site._gate = null;
+                    await gate.Wait();
+                }
+
                 if (!site.NewerWorker || context.Request.Path != "/service-worker.js")
                 {
                     await following(context);

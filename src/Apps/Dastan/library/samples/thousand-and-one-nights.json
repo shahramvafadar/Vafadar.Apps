@@ -123,7 +123,7 @@
         "courtTale"
       ],
       "label": "Shahryar and Shahrazad",
-      "summary": "The frame story of the Nights: two royal brothers, Shahryar and Shah Zaman, are each betrayed by their wives; Shahryar swears to marry a new bride every night and put her to death at dawn, until the vizier’s learned daughter Shahrazad asks to be married to him and, with her sister Dunyazad, begins to tell him a tale that the dawn breaks off.",
+      "summary": "The frame story of the Nights: two royal brothers, King Shahryar and Shah Zaman, king of Samarcand, are each betrayed by their wives, and what Shahryar does then begins the tales.",
       "sourceIds": [
         "src-archive-nights-index"
       ],
@@ -142,7 +142,7 @@
         "king"
       ],
       "label": "Shahryar",
-      "summary": "The king who, betrayed by his wife, swears to put a new bride to death each dawn.",
+      "summary": "The elder of two royal brothers, a king whose queen betrays him.",
       "sourceIds": [
         "src-archive-nights-s01"
       ],
@@ -218,7 +218,7 @@
         "noble"
       ],
       "label": "The vizier",
-      "summary": "Shahryar’s vizier, father of Shahrazad and Dunyazad, charged with the executions.",
+      "summary": "Shahryar’s vizier, who must bring the king a bride each night and is charged with the executions.",
       "sourceIds": [
         "src-archive-nights-s01"
       ],

@@ -2487,6 +2487,9 @@
   <data name="Account_Problem_login-taken" xml:space="preserve">
     <value>That sign-in belongs to another account already, or this account has one of the same kind.</value>
   </data>
+  <data name="Account_Problem_sign-in-again" xml:space="preserve">
+    <value>Sign in again first: how the account is entered is changed only shortly after signing in. Sign out, sign in, and do it then.</value>
+  </data>
   <data name="Account_Problem_last-way-in" xml:space="preserve">
     <value>That is the only way into the account. Set a password or add another way first.</value>
   </data>
@@ -4706,5 +4709,56 @@
   </data>
   <data name="Chart_PlacementLegend" xml:space="preserve">
     <value>A hatched lane holds hypothetical placements in time: times given to figures of legend that have no date of history, with what they rest on and how much confidence they have. They stand apart from the lanes of history and are never read as dates.</value>
+  </data>
+  <data name="Reader_GoOn" xml:space="preserve">
+    <value>Go on to the next part</value>
+  </data>
+  <data name="Reader_Beyond" xml:space="preserve">
+    <value>That step lies beyond where you chose to read. This is the last step you can read now.</value>
+  </data>
+  <data name="Discover_WaysIn" xml:space="preserve">
+    <value>Three ways in</value>
+  </data>
+  <data name="Discover_Way_Story" xml:space="preserve">
+    <value>Follow a story</value>
+  </data>
+  <data name="Discover_Way_Compare" xml:space="preserve">
+    <value>See what happened at the same time</value>
+  </data>
+  <data name="Discover_Way_Pictures" xml:space="preserve">
+    <value>Explore through pictures</value>
+  </data>
+  <data name="Discover_Way_Pictures_Action" xml:space="preserve">
+    <value>Open the pictures</value>
+  </data>
+  <data name="Discover_Featured" xml:space="preserve">
+    <value>Collections to begin with</value>
+  </data>
+  <data name="Discover_AllCollections" xml:space="preserve">
+    <value>The whole library ({0})</value>
+  </data>
+  <data name="Library_Title" xml:space="preserve">
+    <value>The library</value>
+  </data>
+  <data name="Library_Lead" xml:space="preserve">
+    <value>Every collection you can open here, by what it is about: lands and their history, stories and works.</value>
+  </data>
+  <data name="Search_Page" xml:space="preserve">
+    <value>Page {0} of {1}</value>
+  </data>
+  <data name="Search_Pages" xml:space="preserve">
+    <value>Pages of the results</value>
+  </data>
+  <data name="Search_More" xml:space="preserve">
+    <value>More results</value>
+  </data>
+  <data name="Search_Earlier" xml:space="preserve">
+    <value>Earlier results</value>
+  </data>
+  <data name="Compare_Hub_Tray" xml:space="preserve">
+    <value>Chosen: {0} of at most {1}</value>
+  </data>
+  <data name="Compare_Hub_Full" xml:space="preserve">
+    <value>You have chosen as many as can be compared ({0}). Take one out to choose another.</value>
   </data>
 </root>

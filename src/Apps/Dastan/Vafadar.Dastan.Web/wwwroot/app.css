@@ -2269,6 +2269,10 @@ a.tl-bar:focus-visible,
   border-block-end: 1px solid var(--border);
   text-align: start;
   vertical-align: top;
+  /* Seen on a phone of 375 pixels (review of 2026-11-28, F05): a time and a summary that break only at their
+     spaces made the table – and with it the whole page – wider than the window. A long word may break anywhere
+     in a cell; this also lets the table count a narrower least width, which break-word would not. */
+  overflow-wrap: anywhere;
 }
 
 .chart-table thead th,

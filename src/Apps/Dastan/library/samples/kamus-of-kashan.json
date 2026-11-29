@@ -417,7 +417,7 @@
         "warStory"
       ],
       "label": "Kamus of Kashan",
-      "summary": "The war after Forud: Tus leads Iran again, the Iranians are beaten by sorcery and besieged on Mount Hamavan, the Khaqan of Chin and Kamus of Kashan come to Turan’s help, and Rostam arrives to kill Ashkbus and take Kamus with his lasso.",
+      "summary": "The war after Forud: forgiven by the king, Tus leads the army of Iran again against Turan.",
       "sourceIds": [
         "src-ganjoor-kamoos-index"
       ],
@@ -436,7 +436,7 @@
         "king"
       ],
       "label": "Kay Khosrow",
-      "summary": "The king of Iran, angry at Tus for the death of his brother Forud, who forgives him at Rostam’s plea and later sends Rostam to save the army.",
+      "summary": "The king of Iran, angry at Tus for the death of his brother Forud, who forgives him at Rostam’s plea.",
       "sourceIds": [
         "src-ganjoor-kamoos-s02"
       ],
@@ -455,7 +455,7 @@
         "hero"
       ],
       "label": "Tus",
-      "summary": "The commander of Iran, forgiven for the death of Forud, who leads the army again, kills Arzhang and is besieged on Mount Hamavan.",
+      "summary": "The commander of Iran, forgiven for the death of Forud, who leads the army again.",
       "sourceIds": [
         "src-ganjoor-kamoos-s02"
       ],
@@ -474,7 +474,7 @@
         "hero"
       ],
       "label": "Rostam",
-      "summary": "The champion, who pleads for Tus, comes to Mount Hamavan, kills Ashkbus on foot with an arrow and takes Kamus with his lasso.",
+      "summary": "The champion, who pleads with the king for Tus.",
       "sourceIds": [
         "src-ganjoor-kamoos-s02"
       ],
@@ -493,7 +493,7 @@
         "hero"
       ],
       "label": "Gudarz",
-      "summary": "The old commander of the house of Gudarz, who leads the right wing and shares the siege.",
+      "summary": "The old commander of the house of Gudarz, who leads the right wing in the war.",
       "sourceIds": [
         "src-ganjoor-kamoos-s06"
       ],
@@ -512,7 +512,7 @@
         "hero"
       ],
       "label": "Giv",
-      "summary": "Iranian champion, given a say over the army by the king, who fights Kamus with arrows.",
+      "summary": "Iranian champion, given a say over the army by the king.",
       "sourceIds": [
         "src-ganjoor-kamoos-s02"
       ],
@@ -531,7 +531,7 @@
         "hero"
       ],
       "label": "Piran",
-      "summary": "Afrasiab’s commander, who answers Tus with words of peace while sending for an army, and besieges the Iranians on Hamavan.",
+      "summary": "Afrasiab’s commander, who answers Tus with words of peace while sending for an army.",
       "sourceIds": [
         "src-ganjoor-kamoos-s03"
       ],
@@ -588,7 +588,7 @@
         "hero"
       ],
       "label": "Human",
-      "summary": "Piran’s brother and champion, who fights Tus until night and leads thirty thousand riders after the Iranians.",
+      "summary": "Piran’s brother and champion, who fights Tus until night.",
       "sourceIds": [
         "src-ganjoor-kamoos-s03"
       ],
@@ -626,7 +626,7 @@
         "hero"
       ],
       "label": "Rohham",
-      "summary": "Iranian champion, son of Gudarz, who climbs the mountain and cuts off the sorcerer’s hand, and later fights Ashkbus.",
+      "summary": "Iranian champion, son of Gudarz, who climbs the mountain and cuts off the sorcerer’s hand.",
       "sourceIds": [
         "src-ganjoor-kamoos-s05"
       ],
@@ -683,7 +683,7 @@
         "hero"
       ],
       "label": "Kamus of Kashan",
-      "summary": "A champion of Kashan who never knew defeat, who scorns waiting, fights Giv and Tus, kills Alvay and is taken in Rostam’s lasso and killed.",
+      "summary": "A champion of Kashan who never knew defeat, who scorns waiting and fights Giv and Tus.",
       "sourceIds": [
         "src-ganjoor-kamoos-s11"
       ],
@@ -787,7 +787,7 @@
         "battlefield"
       ],
       "label": "Mount Hamavan",
-      "summary": "The mountain where the beaten Iranians take refuge and are besieged.",
+      "summary": "The mountain where the beaten Iranians take refuge.",
       "sourceIds": [
         "src-ganjoor-kamoos-s06"
       ],

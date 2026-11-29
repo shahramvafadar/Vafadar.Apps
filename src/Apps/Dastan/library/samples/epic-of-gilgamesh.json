@@ -116,7 +116,7 @@
         "heroicTale"
       ],
       "label": "The Epic of Gilgamesh",
-      "summary": "Gilgamesh, king of Erech, two-thirds god, oppresses his people; the gods make Enkidu, who becomes his friend. Together they overcome Khumbaba and kill the bull of heaven; Enkidu dies, and Gilgamesh, afraid of death, goes to his ancestor Uta-Napishtim, who tells him of the Deluge; the plant of youth he finds is stolen by a serpent, and he returns to Erech.",
+      "summary": "Gilgamesh, king of Erech, two-thirds god, oppresses his people; the gods make the wild man Enkidu, who becomes his friend.",
       "sourceIds": [
         "src-archive-gilgamish-index"
       ],
@@ -135,7 +135,7 @@
         "king"
       ],
       "label": "Gilgamesh",
-      "summary": "King of Erech in the epic, two-thirds god and one-third man, who builds its wall and seeks a life without death.",
+      "summary": "King of Erech in the epic, two-thirds god and one-third man, who builds its wall.",
       "sourceIds": [
         "src-archive-gilgamish-s01"
       ],
@@ -154,7 +154,7 @@
         "hero"
       ],
       "label": "Enkidu",
-      "summary": "The wild man the goddess Aruru makes of clay, who becomes Gilgamesh’s friend and dies after they kill the bull of heaven.",
+      "summary": "The wild man the goddess Aruru makes of clay, who becomes Gilgamesh’s friend.",
       "sourceIds": [
         "src-archive-gilgamish-s01"
       ],
@@ -287,7 +287,7 @@
         "sage"
       ],
       "label": "Uta-Napishtim",
-      "summary": "Gilgamesh’s ancestor, made immortal by the gods after the Deluge, who tells him its story.",
+      "summary": "Gilgamesh’s ancestor, whom Gilgamesh, afraid of death, sets out to find.",
       "sourceIds": [
         "src-archive-gilgamish-s01"
       ],
@@ -295,7 +295,7 @@
       "facts": [
         {
           "fact": "role",
-          "text": "Survivor of the Deluge"
+          "text": "Ancestor of Gilgamesh"
         }
       ]
     },

@@ -26,6 +26,7 @@
     {
       "key": "iran",
       "label": "Iran",
+      "collection": "subject-ancient-iran",
       "periods": [
         {
           "key": "iran-arsacid",
@@ -786,6 +787,7 @@
     {
       "key": "rome",
       "label": "Rome",
+      "collection": "subject-ancient-rome",
       "periods": [
         {
           "key": "rome-republic",

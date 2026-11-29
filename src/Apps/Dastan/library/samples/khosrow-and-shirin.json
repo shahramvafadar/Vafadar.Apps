@@ -253,7 +253,7 @@
         "loveStory"
       ],
       "label": "Khosrow and Shirin",
-      "summary": "The story of Khosrow Parviz and Shirin as the Shahnameh tells it: Shirin, his love before he was king, calls to him from a roof as he rides to the hunt; he takes her into his palace against the priests’ objection, answered with a bowl of blood washed clean; Shirin poisons Maryam, and Shiruy, the son born under an evil star, is imprisoned.",
+      "summary": "The story of Khosrow Parviz and Shirin as the Shahnameh tells it: Shirin, his love before he was king, calls to him from a roof as he rides to the hunt, and he takes her into his palace and marries her by custom.",
       "sourceIds": [
         "src-ganjoor-parviz-index"
       ],
@@ -272,7 +272,7 @@
         "king"
       ],
       "label": "Khosrow Parviz",
-      "summary": "The king of Iran, who loved Shirin in his youth, takes her into his palace and answers the priests with a parable.",
+      "summary": "The king of Iran, who loved Shirin in his youth and takes her into his palace as his wife.",
       "sourceIds": [
         "src-ganjoor-parviz-s65"
       ],
@@ -291,7 +291,7 @@
         "royal"
       ],
       "label": "Shirin",
-      "summary": "Khosrow’s beloved of his youth, who calls to him from a roof, enters his palace, poisons Maryam and takes charge of the golden women’s quarters.",
+      "summary": "Khosrow’s beloved of his youth, who calls to him from a roof and enters his palace as his wife.",
       "sourceIds": [
         "src-ganjoor-parviz-s65"
       ],
@@ -310,7 +310,7 @@
         "sage"
       ],
       "label": "The chief priest",
-      "summary": "The priest who objects to Shirin’s coming, is answered with the bowl of blood, and later watches over Shiruy.",
+      "summary": "The chief priest of Khosrow’s court.",
       "sourceIds": [
         "src-ganjoor-parviz-s66"
       ],

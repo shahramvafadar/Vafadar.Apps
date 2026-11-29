@@ -60,9 +60,27 @@
                 }
                 <a class="action secondary" href="@($"{_base}#step-{current.Number}")">@T["Story_AllSteps"]</a>
             </nav>
+            @if (_beyond)
+            {
+                @* The address named a step beyond the reading position, a step that is gone, or one that was passed on
+                   by somebody who read further (ADR 0033 §2): a destination, not a permission. *@
+                <p class="note" role="status">@T["Reader_Beyond"]</p>
+            }
             @if (at == count - 1)
             {
                 <p class="note" role="status">@(story.Continues ? T["Reading_Continues"] : T["Reading_Complete"]) <a href="@($"{Site.Collection}#reading")">@T["Reading_Change"]</a></p>
+                @if (story.Continues)
+                {
+                    @* The way on is the reader's own act, here where the story stops for them: the reading position
+                       moves by one stage, and the reader comes back to the step after this one. *@
+                    <form method="post" action="/preferences/reading" class="reader-go-on">
+                        <AntiforgeryToken />
+                        <input type="hidden" name="collection" value="@Site.Collection" />
+                        <input type="hidden" name="level" value="@(Visitor.Boundary.Value + 1)" />
+                        <input type="hidden" name="returnUrl" value="@($"{_base}?step={current.Number + 1}#reading")" />
+                        <button type="submit" class="action">@T["Reader_GoOn"]</button>
+                    </form>
+                }
             }
         </section>
     }
@@ -225,6 +243,9 @@
     // The step read on its own, when the address asks for one the reader may read.
     private StoryStep? _reading;
 
+    // Whether the address asked for a step the reader may not read, and was given the last one they may.
+    private bool _beyond;
+
     protected override void OnInitialized()
     {
         _story = Collection == Site.Collection ? Visitor.Projection?.Story(Arc is null ? null : new EntityId(Arc)) : null;
@@ -236,10 +257,16 @@
 
         _base = StoryAddress.Of(Site, Visitor, _story.Story.Id);
 
-        // A step the address names that is not among the steps this reader may read is no step: the list is shown.
-        _reading = int.TryParse(Step, NumberStyles.None, CultureInfo.InvariantCulture, out var number)
-            ? _story.Steps.FirstOrDefault(step => step.Number == number)
-            : null;
+        // A step the address names that is not among the steps this reader may read – further on, gone, or never
+        // there – is answered with the last step the reader may read, and the way on (ADR 0033 §2).
+        if (int.TryParse(Step, NumberStyles.None, CultureInfo.InvariantCulture, out var number) && !_story.Steps.IsEmpty)
+        {
+            _reading = _story.Steps.FirstOrDefault(step => step.Number == number);
+            if (_reading is null && number > 0)
+            {
+                (_reading, _beyond) = (_story.Steps[^1], true);
+            }
+        }
         _lanes = Visitor.Projection!.Lanes(_story.Story.Id)!;
         _timeline = TimelineViews.OfStory(_lanes);
 

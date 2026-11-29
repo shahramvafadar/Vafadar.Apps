@@ -383,7 +383,7 @@
         "heroicTale"
       ],
       "label": "Bizhan and Manizheh",
-      "summary": "The story of Bizhan, son of Giv, who is lured to the garden of Afrasiab’s daughter Manizheh, cast into a pit by Afrasiab, and freed by Rostam disguised as a merchant.",
+      "summary": "The story of Bizhan, son of Giv, who goes to rid the Armanians of the boars that overrun their forest on the border of Turan.",
       "sourceIds": [
         "src-ganjoor-bizhan-index"
       ],
@@ -402,7 +402,7 @@
         "king"
       ],
       "label": "Kay Khosrow",
-      "summary": "The king of Iran, who sends Bizhan against the boars, sees him in the pit in his world-revealing cup and sends for Rostam.",
+      "summary": "The king of Iran, who sends Bizhan against the boars, with Gorgin as his guide.",
       "sourceIds": [
         "src-ganjoor-bizhan-s02",
         "src-ganjoor-bizhan-s05"
@@ -441,7 +441,7 @@
         "hero"
       ],
       "label": "Gorgin",
-      "summary": "Gorgin son of Milad, sent with Bizhan as his guide, who out of envy leads him to Manizheh’s garden and returns without him.",
+      "summary": "Gorgin son of Milad, sent with Bizhan as his guide, who holds back while Bizhan kills the boars.",
       "sourceIds": [
         "src-ganjoor-bizhan-s02",
         "src-ganjoor-bizhan-s05"
@@ -461,7 +461,7 @@
         "royal"
       ],
       "label": "Manizheh",
-      "summary": "The daughter of Afrasiab, who brings Bizhan to her palace, and when he is cast into the pit, begs bread for him and brings Rostam to him.",
+      "summary": "The daughter of Afrasiab, king of Turan.",
       "sourceIds": [
         "src-ganjoor-bizhan-s02",
         "src-ganjoor-bizhan-s04",
@@ -482,7 +482,7 @@
         "king"
       ],
       "label": "Afrasiab",
-      "summary": "The king of Turan, who would hang Bizhan, casts him into the pit instead, and flees when Rostam attacks his palace.",
+      "summary": "The king of Turan, on whose border lies the forest of the Armanians.",
       "sourceIds": [
         "src-ganjoor-bizhan-s03",
         "src-ganjoor-bizhan-s04",
@@ -503,7 +503,7 @@
         "royal"
       ],
       "label": "Garsivaz",
-      "summary": "The brother of Afrasiab, who seizes and binds Bizhan.",
+      "summary": "The brother of Afrasiab.",
       "sourceIds": [
         "src-ganjoor-bizhan-s03",
         "src-ganjoor-bizhan-s04"
@@ -523,7 +523,7 @@
         "hero"
       ],
       "label": "Piran",
-      "summary": "The commander of Afrasiab, who pleads for Bizhan’s life; later he meets Rostam in Khotan without knowing him.",
+      "summary": "The commander of Afrasiab.",
       "sourceIds": [
         "src-ganjoor-bizhan-s04",
         "src-ganjoor-bizhan-s09"
@@ -543,7 +543,7 @@
         "hero"
       ],
       "label": "Giv",
-      "summary": "The father of Bizhan, who mourns his son and has Gorgin put in chains.",
+      "summary": "The father of Bizhan.",
       "sourceIds": [
         "src-ganjoor-bizhan-s05",
         "src-ganjoor-bizhan-s06"
@@ -563,7 +563,7 @@
         "hero"
       ],
       "label": "Rostam",
-      "summary": "The champion of Zabulistan, who goes to Turan disguised as a merchant, lifts the stone from the pit and frees Bizhan.",
+      "summary": "The champion of Zabulistan, to whom Kay Khosrow writes to free Bizhan, and who plans to go to Turan in secret.",
       "sourceIds": [
         "src-ganjoor-bizhan-s06",
         "src-ganjoor-bizhan-s09",
@@ -625,7 +625,7 @@
         "land"
       ],
       "label": "Khotan",
-      "summary": "The land of Piran in Turan, to which Rostam comes as a merchant.",
+      "summary": "The land of Piran in Turan.",
       "sourceIds": [
         "src-ganjoor-bizhan-s09"
       ],

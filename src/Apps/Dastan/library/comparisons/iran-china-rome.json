@@ -1589,6 +1589,7 @@
     {
       "key": "iran",
       "label": "Iran",
+      "collection": "subject-ancient-iran",
       "periods": [
         {
           "key": "shahr-i-sokhta",
@@ -3945,6 +3946,7 @@
     {
       "key": "china",
       "label": "China",
+      "collection": "subject-ancient-china",
       "periods": [
         {
           "key": "first-pottery-china",
@@ -6183,6 +6185,7 @@
     {
       "key": "rome",
       "label": "Rome",
+      "collection": "subject-ancient-rome",
       "periods": [
         {
           "key": "villanovan",

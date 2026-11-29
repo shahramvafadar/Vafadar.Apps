@@ -3445,6 +3445,128 @@
       "reviewerProvenanceAudience": "reviewer_only"
     }
   ],
+  "threads": [
+    {
+      "id": "sohrab-road-to-his-father",
+      "label": "Sohrab’s road toward his father",
+      "summary": "How Sohrab learns who his father is, and how that knowledge turns into a march on Iran.",
+      "spoilerLevel": 2,
+      "stops": [
+        {
+          "eventId": "event-09",
+          "note": "Everything that follows grows from this question: here Sohrab learns who his father is."
+        },
+        {
+          "eventId": "event-10",
+          "note": "Knowing his father’s name, Sohrab resolves to march on Iran and set Rostam on the throne."
+        },
+        {
+          "eventId": "event-11",
+          "note": "Afrasiab backs the march, and orders in secret that father and son must not learn of each other."
+        },
+        {
+          "eventId": "event-15",
+          "note": "On the other side, the king of Iran sends for Rostam."
+        },
+        {
+          "eventId": "event-19",
+          "note": "Sohrab asks the captive Hojir who owns each banner in the Iranian camp; one name is held back."
+        },
+        {
+          "eventId": "event-21",
+          "note": "The two champions meet, and Sohrab asks the older man whether he is Rostam."
+        },
+        {
+          "eventId": "event-24",
+          "note": "Sohrab voices his suspicion, offers peace and asks for a lineage; the offer is refused."
+        },
+        {
+          "eventId": "event-26",
+          "note": "The question Sohrab carried from home is answered by the keepsake on his arm."
+        }
+      ]
+    },
+    {
+      "id": "tahmineh-and-the-keepsake",
+      "label": "Tahmineh and the keepsake",
+      "summary": "Who Tahmineh is, and what becomes of the keepsake Rostam leaves with her for a possible child.",
+      "spoilerLevel": 1,
+      "stops": [
+        {
+          "entityId": "character-tahmineh",
+          "note": "Begin with Tahmineh herself, the woman Rostam meets in Samangan."
+        },
+        {
+          "eventId": "event-05",
+          "note": "She comes to Rostam’s chamber at night and tells him why she has come."
+        },
+        {
+          "eventId": "event-06",
+          "note": "Rostam asks her father for her hand, and the king gives her to him."
+        },
+        {
+          "eventId": "event-07",
+          "note": "At dawn Rostam leaves her a token from his arm, with instructions for a future child."
+        },
+        {
+          "entityId": "object-token",
+          "note": "The keepsake itself, now in Tahmineh’s keeping."
+        },
+        {
+          "eventId": "event-08",
+          "note": "Nine months later Tahmineh bears a son and names him Sohrab."
+        },
+        {
+          "eventId": "event-09",
+          "note": "When Sohrab asks about his father, Tahmineh names him and urges secrecy."
+        },
+        {
+          "eventId": "event-26",
+          "note": "The keepsake Rostam left in Samangan is seen again, on Sohrab’s arm."
+        }
+      ]
+    },
+    {
+      "id": "the-white-castle",
+      "label": "The White Castle",
+      "summary": "What happens when Sohrab’s army reaches Iran’s border fortress, and where its news leads.",
+      "spoilerLevel": 2,
+      "stops": [
+        {
+          "entityId": "place-white-castle",
+          "note": "The Iranian border fortress that stands in the way of Sohrab’s march."
+        },
+        {
+          "eventId": "event-12",
+          "note": "Its keeper Hojir rides out alone, is thrown and sent away bound as a captive."
+        },
+        {
+          "eventId": "event-13",
+          "note": "Gordafarid rides out in secret against Sohrab, and by a ruse regains the castle."
+        },
+        {
+          "eventId": "event-14",
+          "note": "Old Gazhdaham writes to the king about the young champion and leads the garrison away by night."
+        },
+        {
+          "eventId": "event-15",
+          "note": "At the court of Iran, the king and his lords resolve to send for Rostam."
+        },
+        {
+          "eventId": "event-17",
+          "note": "The Iranian host arrives and pitches its tents before the castle."
+        },
+        {
+          "eventId": "event-18",
+          "note": "Rostam enters the castle in disguise to watch Sohrab at his banquet."
+        },
+        {
+          "eventId": "event-19",
+          "note": "Hojir, taken at the castle, is now asked to name the Iranian banners, and withholds one name."
+        }
+      ]
+    }
+  ],
   "reviewNotes": [
     "No historical or BCE dates are assigned to literary events, lifespans, or places.",
     "Manuscript artwork dates describe creation of depictions, not the represented narrative events.",

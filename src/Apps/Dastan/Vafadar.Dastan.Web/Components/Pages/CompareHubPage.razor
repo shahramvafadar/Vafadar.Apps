@@ -79,7 +79,20 @@
     <section aria-labelledby="choose-title" id="choose">
         <h2 id="choose-title">@T["Compare_Hub_Names"]</h2>
         <p>@string.Format(CultureInfo.CurrentCulture, T["Compare_Hub_Names_Lead"], Visitor.Number(MostChosen))</p>
-        <form method="get" action="compare" class="compare-pick" data-compare-pick>
+        <form method="get" action="compare" class="compare-pick" data-compare-pick data-most="@MostChosen">
+            @* What is chosen stays in sight while the long list below is narrowed (journey 2 of the review): each with
+               its collection, and a way to take it out. The server writes it as the address chose; the script keeps it
+               current as boxes are ticked and says when no more can be chosen. Its words are the page's. *@
+            <div class="compare-tray" data-compare-tray aria-live="polite">
+                <p class="meta" data-compare-count data-template="@T["Compare_Hub_Tray"]">@string.Format(CultureInfo.CurrentCulture, T["Compare_Hub_Tray"], Visitor.Number(_chosen.Count), Visitor.Number(MostChosen))</p>
+                <ul class="chips" role="list" data-compare-chosen data-remove="@T["Compare_Hub_Remove"]">
+                    @foreach (var (name, index) in _chosen.Select((name, index) => (name, index)))
+                    {
+                        <li class="@($"lane-{(index % 6) + 1}")"><span class="chip"><Loc Text="name.Entity.Label" /><span class="meta"> – <Loc Text="name.Of" /></span></span></li>
+                    }
+                </ul>
+                <p class="note" data-compare-full hidden>@string.Format(CultureInfo.CurrentCulture, T["Compare_Hub_Full"], Visitor.Number(MostChosen))</p>
+            </div>
             <p class="compare-filter" data-compare-filter-row hidden>
                 <label for="compare-filter">@T["Compare_Hub_Filter"]</label>
                 <input type="search" id="compare-filter" data-compare-filter autocomplete="off" dir="auto" />
@@ -104,7 +117,9 @@
                                 {
                                     var value = $"{collection.Collection}/{name.Id}";
                                     var id = $"pick-{collection.Collection}-{name.Id}";
-                                    <li data-compare-option>
+                                    @* Other names the visitor may see count when the list is narrowed; the kind and the collection
+                                       stand around every name, so that two of the same name are told apart. *@
+                                    <li data-compare-option data-names="@string.Join(' ', name.Names.Select(other => other.Name))" data-of="@Visitor.Text(collection.Title).Value">
                                         <input type="checkbox" id="@id" name="pick" value="@value" checked="@_chosen.Any(chosen => chosen.Collection == collection.Collection && chosen.Entity.Id == name.Id)" />
                                         <label for="@id"><Loc Text="name.Label" /></label>
                                     </li>

@@ -41,6 +41,13 @@ public sealed class AccountDesk
 
     private const string IdClaim = "dastan.visitor.id";
     private const string StampClaim = "dastan.visitor.stamp";
+    private const string SignedAtClaim = "dastan.visitor.signed-at";
+
+    /// <summary>
+    /// How long after signing in a visitor may change how the account is entered – add or take away a provider,
+    /// set a password (ADR 0031). The sign-in cookie slides for 30 days; this moment does not slide with it.
+    /// </summary>
+    public static readonly TimeSpan Recently = TimeSpan.FromMinutes(15);
 
     private readonly string? _file;
     private readonly string? _photos;
@@ -228,13 +235,28 @@ public sealed class AccountDesk
             ? new VisitorSession(id, name, stamp)
             : null;
 
+    /// <summary>
+    /// Returns whether the visitor of a request signed in within <see cref="Recently"/> – by a password, a
+    /// provider or a new password. A sign-in that does not say when it was made counts as long ago.
+    /// </summary>
+    public static bool SignedInLately(HttpContext context)
+    {
+        ArgumentNullException.ThrowIfNull(context);
+        var now = context.RequestServices.GetRequiredService<TimeProvider>().GetUtcNow();
+        return context.User.FindFirstValue(SignedAtClaim) is { } said
+            && long.TryParse(said, System.Globalization.NumberStyles.None, System.Globalization.CultureInfo.InvariantCulture, out var seconds)
+            && now - DateTimeOffset.FromUnixTimeSeconds(seconds) is var since && since >= TimeSpan.Zero && since <= Recently;
+    }
+
     /// <summary>Signs a visitor in for the browser of the request.</summary>
     public static Task SignIn(HttpContext context, VisitorSession session)
     {
         ArgumentNullException.ThrowIfNull(context);
         ArgumentNullException.ThrowIfNull(session);
+        var now = context.RequestServices.GetRequiredService<TimeProvider>().GetUtcNow().ToUnixTimeSeconds();
         var identity = new ClaimsIdentity(
-            [new Claim(ClaimTypes.Name, session.Name), new Claim(IdClaim, session.Id), new Claim(StampClaim, session.Stamp)],
+            [new Claim(ClaimTypes.Name, session.Name), new Claim(IdClaim, session.Id), new Claim(StampClaim, session.Stamp),
+                new Claim(SignedAtClaim, now.ToString(System.Globalization.CultureInfo.InvariantCulture))],
             CookieAuthenticationDefaults.AuthenticationScheme);
         return context.SignInAsync(
             CookieAuthenticationDefaults.AuthenticationScheme,

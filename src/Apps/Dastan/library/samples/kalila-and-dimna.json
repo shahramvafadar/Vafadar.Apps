@@ -203,7 +203,7 @@
         "courtTale"
       ],
       "label": "Kalila and Dimna",
-      "summary": "The physician Borzuy seeks in India a herb said to raise the dead; finding it fails, an old sage explains that the herb is speech and the mountain is knowledge, and the book of Kalila is brought to Kesra and written in Pahlavi by Bozorgmehr.",
+      "summary": "The physician Borzuy seeks in India a herb said to raise the dead; when the search fails, an old sage explains that the herb is speech and the mountain is knowledge, and that what is meant is a book of India called Kalila.",
       "sourceIds": [
         "src-ganjoor-anooshirvan-index"
       ],
@@ -222,7 +222,7 @@
         "sage"
       ],
       "label": "Borzuy",
-      "summary": "An eloquent physician of Kesra’s court, who seeks the herb of life in India and brings back the book of Kalila.",
+      "summary": "An eloquent physician of Kesra’s court, who seeks the herb of life in India.",
       "sourceIds": [
         "src-ganjoor-anooshirvan-s72"
       ],
@@ -241,7 +241,7 @@
         "king"
       ],
       "label": "Kesra Anushirvan",
-      "summary": "The king of Iran, who sends Borzuy to India and keeps the book in his treasury.",
+      "summary": "The king of Iran, who sends Borzuy to India.",
       "sourceIds": [
         "src-ganjoor-anooshirvan-s72"
       ],

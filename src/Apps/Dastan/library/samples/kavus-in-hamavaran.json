@@ -357,7 +357,7 @@
         "heroicTale"
       ],
       "label": "Kay Kavus and the king of Hamavaran",
-      "summary": "The story of Kay Kavus’ march to the west, his marriage to Sudabeh, his capture by her father the king of Hamavaran and his rescue by Rostam; then his flight to the sky on a throne carried by eagles, and the hunt of the seven champions in Afrasiab’s grounds.",
+      "summary": "The story of Kay Kavus’ march to the west, where the lords pay him tribute and he takes his army across the sea to the lands of Egypt, Barbar and Hamavaran.",
       "sourceIds": [
         "src-ganjoor-hamavaran-index"
       ],
@@ -376,7 +376,7 @@
         "king"
       ],
       "label": "Kay Kavus",
-      "summary": "The king of Iran, who marches west, marries Sudabeh, is held in a fortress by her father and, freed, tries to fly to the sky.",
+      "summary": "The king of Iran, who marches west and takes his army across the sea to the lands of Egypt, Barbar and Hamavaran.",
       "sourceIds": [
         "src-ganjoor-hamavaran-s01"
       ],
@@ -395,7 +395,7 @@
         "hero"
       ],
       "label": "Gudarz",
-      "summary": "The old Iranian noble, who breaks the army of Barbarestan and later rebukes the king for his flight.",
+      "summary": "The old Iranian noble, who breaks the army of Barbarestan.",
       "sourceIds": [
         "src-ganjoor-hamavaran-s01"
       ],
@@ -414,7 +414,7 @@
         "hero"
       ],
       "label": "Giv",
-      "summary": "Iranian champion, son of Gudarz; held with the king, and at the hunt he holds the bridge against Afrasiab.",
+      "summary": "Iranian champion, son of Gudarz.",
       "sourceIds": [
         "src-ganjoor-hamavaran-s01"
       ],
@@ -433,7 +433,7 @@
         "hero"
       ],
       "label": "Tus",
-      "summary": "Iranian commander, held with the king and one of the seven champions of the hunt.",
+      "summary": "Iranian commander, one of the champions of Kay Kavus.",
       "sourceIds": [
         "src-ganjoor-hamavaran-s01"
       ],
@@ -452,7 +452,7 @@
         "king"
       ],
       "label": "The king of Barbarestan",
-      "summary": "A king of the west who fights Kavus, submits, then joins the king of Hamavaran against him and is taken by Gorazeh.",
+      "summary": "A king of the west who fights Kavus, submits, then joins the king of Hamavaran against him.",
       "sourceIds": [
         "src-ganjoor-hamavaran-s01"
       ],
@@ -471,7 +471,7 @@
         "king"
       ],
       "label": "The king of Hamavaran",
-      "summary": "Sudabeh’s father, who gives his daughter to Kavus against his will and then takes him captive at a feast.",
+      "summary": "Sudabeh’s father, who asks Kavus for terms and gives him his daughter against his will.",
       "sourceIds": [
         "src-ganjoor-hamavaran-s01"
       ],
@@ -490,7 +490,7 @@
         "royal"
       ],
       "label": "Sudabeh",
-      "summary": "Daughter of the king of Hamavaran, who accepts Kavus, warns him of her father’s plan and shares his prison.",
+      "summary": "Daughter of the king of Hamavaran, who accepts Kavus as her husband.",
       "sourceIds": [
         "src-ganjoor-hamavaran-s01"
       ],
@@ -509,7 +509,7 @@
         "hero"
       ],
       "label": "Rostam",
-      "summary": "The champion, who hosts the king in Zabulistan, frees him from Hamavaran and leads the seven champions in Afrasiab’s hunting ground.",
+      "summary": "The champion, who hosts the king in Zabulistan.",
       "sourceIds": [
         "src-ganjoor-hamavaran-s01"
       ],
@@ -547,7 +547,7 @@
         "king"
       ],
       "label": "Afrasiab",
-      "summary": "The king of Turan, who invades Iran while Kavus is captive, is beaten back, and later escapes Rostam’s lasso.",
+      "summary": "The king of Turan, who invades Iran while Kavus is captive.",
       "sourceIds": [
         "src-ganjoor-hamavaran-s03"
       ],
@@ -604,7 +604,7 @@
         "hero"
       ],
       "label": "Gorazeh",
-      "summary": "Iranian champion, who takes the king of Barbarestan and keeps watch at the hunt.",
+      "summary": "Iranian champion, who takes the king of Barbarestan.",
       "sourceIds": [
         "src-ganjoor-hamavaran-s05"
       ],

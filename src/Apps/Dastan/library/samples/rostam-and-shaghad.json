@@ -327,7 +327,7 @@
         "tragedy"
       ],
       "label": "Rostam and Shaghad",
-      "summary": "The death of Rostam: his half-brother Shaghad and the king of Kabul lure him to a hunting ground full of pits lined with blades, where he and Rakhsh fall; dying, Rostam pins Shaghad to a tree with an arrow, and Faramarz takes revenge on Kabul.",
+      "summary": "The story of Shaghad, Zal’s son by a slave-girl, of whom the star-readers foretell that he will destroy the house of Sam and fill Sistan with mourning, and of his half-brother Rostam.",
       "sourceIds": [
         "src-ganjoor-shqad-index"
       ],
@@ -346,7 +346,7 @@
         "hero"
       ],
       "label": "Zal",
-      "summary": "Rostam’s father, to whom a slave-girl bears Shaghad; he mourns Rostam and brings his body home.",
+      "summary": "Rostam’s father, to whom a slave-girl bears Shaghad; he names the child and sends him to the king of Kabul.",
       "sourceIds": [
         "src-ganjoor-shqad-s02"
       ],
@@ -365,7 +365,7 @@
         "hero"
       ],
       "label": "Shaghad",
-      "summary": "Zal’s son by a slave-girl, of whom the star-readers foretell that he will destroy the house of Sam; married to the daughter of the king of Kabul, he plots his brother’s death.",
+      "summary": "Zal’s son by a slave-girl, of whom the star-readers foretell that he will destroy the house of Sam; he is married to the daughter of the king of Kabul.",
       "sourceIds": [
         "src-ganjoor-shqad-s02"
       ],
@@ -384,7 +384,7 @@
         "king"
       ],
       "label": "The king of Kabul",
-      "summary": "Shaghad’s father-in-law, who pays Rostam tribute and, with Shaghad, has the pits dug.",
+      "summary": "Shaghad’s father-in-law, who gives him his daughter.",
       "sourceIds": [
         "src-ganjoor-shqad-s02"
       ],
@@ -403,7 +403,7 @@
         "hero"
       ],
       "label": "Rostam",
-      "summary": "The champion, who falls into a pit at Kabul and, dying, kills Shaghad.",
+      "summary": "The champion, Shaghad’s half-brother, to whom Kabul pays a cowhide of tribute each year.",
       "sourceIds": [
         "src-ganjoor-shqad-s02"
       ],
@@ -441,7 +441,7 @@
         "hero"
       ],
       "label": "Zavareh",
-      "summary": "Rostam’s brother, who rides with him and dies in another pit.",
+      "summary": "Rostam’s brother, who rides with him to Kabul.",
       "sourceIds": [
         "src-ganjoor-shqad-s02"
       ],
@@ -460,7 +460,7 @@
         "hero"
       ],
       "label": "Faramarz",
-      "summary": "Rostam’s son, who takes his revenge on the king of Kabul and on Shaghad.",
+      "summary": "Rostam’s son, whom Rostam names as the one who will avenge him.",
       "sourceIds": [
         "src-ganjoor-shqad-s04"
       ],
@@ -499,7 +499,7 @@
         "state"
       ],
       "label": "Kabul",
-      "summary": "The kingdom of Shaghad’s father-in-law, where the pits are dug.",
+      "summary": "The kingdom of Shaghad’s father-in-law.",
       "sourceIds": [
         "src-ganjoor-shqad-s02"
       ],
@@ -512,7 +512,7 @@
         "land"
       ],
       "label": "Zabulistan",
-      "summary": "The land of Zal and Rostam, where Rostam is laid in a tomb.",
+      "summary": "The land of Zal and Rostam, where Shaghad goes to complain to Rostam.",
       "sourceIds": [
         "src-ganjoor-shqad-s02"
       ],

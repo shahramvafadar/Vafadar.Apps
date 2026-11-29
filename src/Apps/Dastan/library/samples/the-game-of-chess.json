@@ -348,7 +348,7 @@
         "courtTale"
       ],
       "label": "The game of chess",
-      "summary": "The envoy of the Rai of India brings a chessboard: if Kesra’s sages can find the game, India pays tribute. Bozorgmehr finds it and answers with the game of nard; the Indian tale of the brothers Gav and Talkhand tells how chess was first made, to show a grieving mother how her son died.",
+      "summary": "The envoy of the Rai of India brings a chessboard: if Kesra’s sages can find the game, India pays tribute. Bozorgmehr finds it and answers with the game of nard; an Indian tale then tells how chess was first made.",
       "sourceIds": [
         "src-ganjoor-anooshirvan-index"
       ],
@@ -462,7 +462,7 @@
         "royal"
       ],
       "label": "The mother of Gav and Talkhand",
-      "summary": "Widow of Jamhur and of May, who rules for her sons, grieves for Talkhand and threatens to burn herself.",
+      "summary": "Widow of Jamhur and of May, who rules for her two sons with two priests to guide them and counsels them against their quarrel.",
       "sourceIds": [
         "src-ganjoor-anooshirvan-s64"
       ],
@@ -481,7 +481,7 @@
         "royal"
       ],
       "label": "Gav",
-      "summary": "Son of Jamhur, who fights his half-brother for the throne and has chess made to show their mother how Talkhand died.",
+      "summary": "Son of Jamhur, who fights his half-brother Talkhand for the throne.",
       "sourceIds": [
         "src-ganjoor-anooshirvan-s64"
       ],

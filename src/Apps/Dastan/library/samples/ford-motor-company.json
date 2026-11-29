@@ -1,0 +1,2135 @@
+{
+  "schemaVersion": "dastan-pilot-0.2",
+  "datasetId": "ford-motor-company",
+  "worldId": "world-ford-motor-company",
+  "documentVersion": "0.1",
+  "preparedAt": "2026-11-29",
+  "status": "draft",
+  "reviewNotes": "Bounded draft: the Ford Motor Company from its founding in 1903 to the end of the Model T in 1927. Times are stated to the year; days given by the sources are kept in the texts only. Nothing is reviewed.",
+  "subjectId": "subject-ford-motor-company",
+  "language": "en",
+  "spoilerPolicy": {
+    "kind": "minimum_reader_progress_level",
+    "levels": [
+      {
+        "level": 0,
+        "label": "Everything"
+      }
+    ],
+    "defaultLevel": 0
+  },
+  "publication": {
+    "state": "editorial_sample",
+    "localDemoAllowed": true,
+    "publicReleaseApproved": false
+  },
+  "inputContract": {
+    "rawDatasetPubliclyServable": false,
+    "reviewerFilesPubliclyServable": false
+  },
+  "sources": [
+    {
+      "id": "src-britannica-ford-motor-company",
+      "title": "Ford Motor Company – Britannica Money",
+      "url": "https://www.britannica.com/money/Ford-Motor-Company",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-29",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-britannica-henry-ford",
+      "title": "Henry Ford – Britannica Money",
+      "url": "https://www.britannica.com/money/Henry-Ford",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-29",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-britannica-henry-ford-control-of-the-company",
+      "title": "Henry Ford: Control of the company – Britannica Money",
+      "url": "https://www.britannica.com/money/Henry-Ford/Control-of-the-company",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-29",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-britannica-edsel-ford",
+      "title": "Edsel Ford – Britannica",
+      "url": "https://www.britannica.com/biography/Edsel-Ford",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-29",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-britannica-dearborn",
+      "title": "Dearborn – Britannica",
+      "url": "https://www.britannica.com/place/Dearborn",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-29",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-britannica-highland-park",
+      "title": "Highland Park, Michigan – Britannica",
+      "url": "https://www.britannica.com/place/Highland-Park-Michigan",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-29",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-britannica-detroit",
+      "title": "Detroit – Britannica",
+      "url": "https://www.britannica.com/place/Detroit",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-29",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-thf-ford-chronology",
+      "title": "Ford Motor Co. Chronology, 1903–2003 – The Henry Ford",
+      "url": "https://www.thehenryford.org/collections/explore/popular-research-topics/ford-motor-co-chronology-1903-2003",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-29",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-thf-personalities-management",
+      "title": "AskUs: Ford Motor Company Personalities – Benson Ford Research Center, The Henry Ford",
+      "url": "https://askus.thehenryford.org/FMCpersonalities/faq/347739",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-29",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-thf-personalities-manufacturing",
+      "title": "Manufacturing and Production: Ford Motor Company Personalities – Benson Ford Research Center, The Henry Ford",
+      "url": "https://askus.thehenryford.org/FMCpersonalities/faq/347771",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-29",
+      "spoilerLevel": 0
+    }
+  ],
+  "entities": [
+    {
+      "spoilerLevel": 0,
+      "id": "subject-ford-motor-company",
+      "type": "Company",
+      "kinds": [
+        "manufacturer"
+      ],
+      "label": "Ford Motor Company",
+      "summary": "An American maker of automobiles, founded in Detroit in 1903 by Henry Ford and eleven associate investors. In its first quarter-century it built the Model T, introduced the moving assembly line and the five-dollar day, and in 1927 replaced the Model T with a new Model A.",
+      "sourceIds": [
+        "src-britannica-ford-motor-company",
+        "src-thf-ford-chronology",
+        "src-britannica-dearborn"
+      ],
+      "facts": [
+        {
+          "fact": "founded",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1903
+            }
+          },
+          "sourceIds": [
+            "src-britannica-ford-motor-company",
+            "src-thf-ford-chronology"
+          ]
+        },
+        {
+          "fact": "field",
+          "text": "The making and selling of automobiles.",
+          "sourceIds": [
+            "src-britannica-ford-motor-company"
+          ]
+        },
+        {
+          "fact": "seat",
+          "entityId": "place-dearborn",
+          "sourceIds": [
+            "src-britannica-ford-motor-company"
+          ]
+        },
+        {
+          "fact": "founder",
+          "entityId": "person-henry-ford",
+          "sourceIds": [
+            "src-britannica-ford-motor-company"
+          ]
+        }
+      ],
+      "dated": [
+        {
+          "key": "ford-reincorporated",
+          "label": "Reincorporated, with the Ford family as sole owners",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1919
+            }
+          },
+          "sourceIds": [
+            "src-britannica-ford-motor-company"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "sourcedReviewPending"
+        },
+        {
+          "key": "ford-reorganized-delaware",
+          "label": "Reorganized under a Delaware charter",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1920
+            }
+          },
+          "sourceIds": [
+            "src-britannica-henry-ford-control-of-the-company"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "sourcedReviewPending"
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "company-lincoln-motor-company",
+      "type": "Company",
+      "kinds": [
+        "manufacturer"
+      ],
+      "label": "Lincoln Motor Company",
+      "summary": "A maker of automobiles founded in 1917, which Ford Motor Company bought in 1922; its cars later became Ford's luxury line.",
+      "sourceIds": [
+        "src-britannica-ford-motor-company",
+        "src-thf-ford-chronology"
+      ],
+      "facts": [
+        {
+          "fact": "founded",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1917
+            }
+          },
+          "sourceIds": [
+            "src-britannica-ford-motor-company"
+          ]
+        },
+        {
+          "fact": "field",
+          "text": "The making of automobiles.",
+          "sourceIds": [
+            "src-britannica-ford-motor-company"
+          ]
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "person-henry-ford",
+      "type": "Person",
+      "kinds": [
+        "businessPerson",
+        "engineer"
+      ],
+      "label": "Henry Ford",
+      "summary": "An American industrialist, born near Dearborn, Michigan, who built his first car in Detroit in 1896, formed the Ford Motor Company in 1903 and made the Model T and the moving assembly line his life's work.",
+      "sourceIds": [
+        "src-britannica-henry-ford",
+        "src-britannica-ford-motor-company"
+      ],
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1863
+            }
+          },
+          "sourceIds": [
+            "src-britannica-henry-ford"
+          ]
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1947
+            }
+          },
+          "sourceIds": [
+            "src-britannica-henry-ford",
+            "src-thf-ford-chronology"
+          ]
+        },
+        {
+          "fact": "knownFor",
+          "text": "Founding the Ford Motor Company and its mass production of the Model T on a moving assembly line.",
+          "sourceIds": [
+            "src-britannica-henry-ford"
+          ]
+        },
+        {
+          "fact": "birthPlace",
+          "entityId": "place-dearborn",
+          "sourceIds": [
+            "src-britannica-dearborn"
+          ]
+        },
+        {
+          "fact": "deathPlace",
+          "entityId": "place-dearborn",
+          "sourceIds": [
+            "src-britannica-henry-ford"
+          ]
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "person-edsel-ford",
+      "type": "Person",
+      "kinds": [
+        "businessPerson"
+      ],
+      "label": "Edsel Ford",
+      "summary": "The only child of Henry Ford, born in 1893, who became president of the Ford Motor Company in 1919 and held the office until his death in 1943.",
+      "sourceIds": [
+        "src-britannica-henry-ford",
+        "src-britannica-ford-motor-company",
+        "src-britannica-edsel-ford"
+      ],
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1893
+            }
+          },
+          "sourceIds": [
+            "src-britannica-henry-ford",
+            "src-britannica-ford-motor-company"
+          ]
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1943
+            }
+          },
+          "sourceIds": [
+            "src-britannica-ford-motor-company",
+            "src-thf-ford-chronology"
+          ]
+        },
+        {
+          "fact": "knownFor",
+          "text": "Presidency of the Ford Motor Company from 1919.",
+          "sourceIds": [
+            "src-britannica-ford-motor-company",
+            "src-britannica-edsel-ford"
+          ]
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "person-james-couzens",
+      "type": "Person",
+      "kinds": [
+        "businessPerson"
+      ],
+      "label": "James Couzens",
+      "summary": "An original stockholder of the Ford Motor Company, its secretary from 1903 and its general manager from 1906 to 1915, who ran the business side while Henry Ford ran manufacturing.",
+      "sourceIds": [
+        "src-thf-personalities-management",
+        "src-thf-ford-chronology"
+      ],
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1872
+            }
+          },
+          "sourceIds": [
+            "src-thf-personalities-management"
+          ]
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1936
+            }
+          },
+          "sourceIds": [
+            "src-thf-personalities-management"
+          ]
+        },
+        {
+          "fact": "knownFor",
+          "text": "Running the business side of the early Ford Motor Company as its general manager.",
+          "sourceIds": [
+            "src-thf-personalities-management"
+          ]
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "person-charles-sorensen",
+      "type": "Person",
+      "kinds": [
+        "engineer"
+      ],
+      "label": "Charles E. Sorensen",
+      "summary": "A pattern maker who joined Ford at the Piquette Avenue plant in 1905, ran the Fordson tractor plant from 1915 and took charge of the River Rouge plant once it was ready for production in 1919.",
+      "sourceIds": [
+        "src-thf-personalities-management"
+      ],
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1881
+            }
+          },
+          "sourceIds": [
+            "src-thf-personalities-management"
+          ]
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1968
+            }
+          },
+          "sourceIds": [
+            "src-thf-personalities-management"
+          ]
+        },
+        {
+          "fact": "knownFor",
+          "text": "Leading production at the Ford plants, above all the River Rouge plant.",
+          "sourceIds": [
+            "src-thf-personalities-management"
+          ]
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "person-clarence-avery",
+      "type": "Person",
+      "kinds": [
+        "engineer"
+      ],
+      "label": "Clarence Avery",
+      "summary": "A former teacher of Edsel Ford who joined the company in 1912 as Charles Sorensen's assistant and played a key part in setting up the moving assembly line at Highland Park.",
+      "sourceIds": [
+        "src-thf-personalities-manufacturing"
+      ],
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1882
+            }
+          },
+          "sourceIds": [
+            "src-thf-personalities-manufacturing"
+          ]
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1949
+            }
+          },
+          "sourceIds": [
+            "src-thf-personalities-manufacturing"
+          ]
+        },
+        {
+          "fact": "knownFor",
+          "text": "Establishing the final moving assembly line and its subassembly lines at Highland Park.",
+          "sourceIds": [
+            "src-thf-personalities-manufacturing"
+          ]
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "person-john-f-dodge",
+      "type": "Person",
+      "kinds": [
+        "businessPerson"
+      ],
+      "label": "John F. Dodge",
+      "summary": "One of the twelve original stockholders of the Ford Motor Company; with his brother Horace he supplied chassis to Ford and later made cars of their own while still holding Ford stock.",
+      "sourceIds": [
+        "src-thf-ford-chronology",
+        "src-britannica-henry-ford-control-of-the-company"
+      ],
+      "facts": [
+        {
+          "fact": "knownFor",
+          "text": "With his brother Horace, supplying Ford and suing Henry Ford as minority stockholders.",
+          "sourceIds": [
+            "src-britannica-henry-ford-control-of-the-company"
+          ]
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "person-horace-e-dodge",
+      "type": "Person",
+      "kinds": [
+        "businessPerson"
+      ],
+      "label": "Horace E. Dodge",
+      "summary": "One of the twelve original stockholders of the Ford Motor Company; with his brother John he supplied chassis to Ford and later made cars of their own while still holding Ford stock.",
+      "sourceIds": [
+        "src-thf-ford-chronology",
+        "src-britannica-henry-ford-control-of-the-company"
+      ],
+      "facts": [
+        {
+          "fact": "knownFor",
+          "text": "With his brother John, supplying Ford and suing Henry Ford as minority stockholders.",
+          "sourceIds": [
+            "src-britannica-henry-ford-control-of-the-company"
+          ]
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "person-john-s-gray",
+      "type": "Person",
+      "kinds": [
+        "businessPerson"
+      ],
+      "label": "John S. Gray",
+      "summary": "An original stockholder and the first president of the Ford Motor Company when it was organized in 1903, with Henry Ford as vice president.",
+      "sourceIds": [
+        "src-thf-ford-chronology"
+      ],
+      "facts": [
+        {
+          "fact": "knownFor",
+          "text": "First president of the Ford Motor Company.",
+          "sourceIds": [
+            "src-thf-ford-chronology"
+          ]
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "region-michigan",
+      "type": "Region",
+      "kinds": [
+        "land"
+      ],
+      "label": "Michigan",
+      "summary": "A state of the United States on the Great Lakes, in whose southeast lie Detroit, Dearborn and Highland Park.",
+      "sourceIds": [
+        "src-britannica-detroit",
+        "src-britannica-dearborn",
+        "src-britannica-highland-park"
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "place-detroit",
+      "type": "Place",
+      "kinds": [
+        "city"
+      ],
+      "label": "Detroit",
+      "summary": "A city on the Detroit River in southeastern Michigan, founded as a French post in 1701, where the Ford Motor Company was founded in 1903 and which became the centre of the American automobile industry.",
+      "sourceIds": [
+        "src-britannica-detroit",
+        "src-britannica-dearborn"
+      ],
+      "facts": [
+        {
+          "fact": "partOf",
+          "entityId": "region-michigan",
+          "sourceIds": [
+            "src-britannica-detroit"
+          ]
+        },
+        {
+          "fact": "founded",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1701
+            }
+          },
+          "sourceIds": [
+            "src-britannica-detroit"
+          ]
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "place-dearborn",
+      "type": "Place",
+      "kinds": [
+        "city"
+      ],
+      "label": "Dearborn",
+      "summary": "A city beside Detroit on the River Rouge, the birthplace of Henry Ford, where Ford built the River Rouge complex and later had its headquarters.",
+      "sourceIds": [
+        "src-britannica-dearborn"
+      ],
+      "facts": [
+        {
+          "fact": "partOf",
+          "entityId": "region-michigan",
+          "sourceIds": [
+            "src-britannica-dearborn"
+          ]
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "place-highland-park",
+      "type": "Place",
+      "kinds": [
+        "city"
+      ],
+      "label": "Highland Park",
+      "summary": "A small city surrounded by Detroit, where Henry Ford opened his Model T plant in 1910.",
+      "sourceIds": [
+        "src-britannica-highland-park"
+      ],
+      "facts": [
+        {
+          "fact": "partOf",
+          "entityId": "region-michigan",
+          "sourceIds": [
+            "src-britannica-highland-park"
+          ]
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "place-piquette-avenue-plant",
+      "type": "Place",
+      "kinds": [
+        "factory"
+      ],
+      "label": "Piquette Avenue Plant",
+      "summary": "A Ford plant in Detroit where production began in December 1904 and where Charles Sorensen started as a pattern maker.",
+      "sourceIds": [
+        "src-thf-ford-chronology",
+        "src-thf-personalities-management"
+      ],
+      "facts": [
+        {
+          "fact": "partOf",
+          "entityId": "place-detroit",
+          "sourceIds": [
+            "src-thf-ford-chronology"
+          ]
+        },
+        {
+          "fact": "founded",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1904
+            }
+          },
+          "sourceIds": [
+            "src-thf-ford-chronology"
+          ]
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "place-highland-park-plant",
+      "type": "Place",
+      "kinds": [
+        "factory"
+      ],
+      "label": "Highland Park Plant",
+      "summary": "The Ford plant in Highland Park, Michigan, to which manufacturing moved in 1910 and where the moving assembly line for the Model T was developed in 1913–14.",
+      "sourceIds": [
+        "src-britannica-highland-park",
+        "src-thf-ford-chronology",
+        "src-britannica-henry-ford"
+      ],
+      "facts": [
+        {
+          "fact": "partOf",
+          "entityId": "place-highland-park",
+          "sourceIds": [
+            "src-britannica-highland-park"
+          ]
+        },
+        {
+          "fact": "founded",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1910
+            }
+          },
+          "sourceIds": [
+            "src-britannica-highland-park",
+            "src-thf-ford-chronology"
+          ]
+        }
+      ],
+      "dated": [
+        {
+          "key": "highland-park-assembly-moved",
+          "label": "Assembly operations moved to Dearborn after the end of the Model T",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1927
+            }
+          },
+          "sourceIds": [
+            "src-britannica-highland-park"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "sourcedReviewPending"
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "place-river-rouge-complex",
+      "type": "Place",
+      "kinds": [
+        "factory"
+      ],
+      "label": "River Rouge complex",
+      "summary": "The Ford industrial complex on the River Rouge in Dearborn, planned to process raw materials into finished cars in one integrated operation; its planning was one cause of the Dodge brothers' suit.",
+      "sourceIds": [
+        "src-britannica-dearborn",
+        "src-britannica-henry-ford-control-of-the-company",
+        "src-thf-ford-chronology"
+      ],
+      "facts": [
+        {
+          "fact": "partOf",
+          "entityId": "place-dearborn",
+          "sourceIds": [
+            "src-britannica-dearborn"
+          ]
+        }
+      ],
+      "names": [
+        {
+          "name": "Ford River Rouge Complex",
+          "language": "en",
+          "kind": "alternative",
+          "sourceIds": [
+            "src-britannica-dearborn"
+          ]
+        }
+      ],
+      "dated": [
+        {
+          "key": "rouge-land-bought",
+          "label": "Henry Ford begins buying property along the River Rouge",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1915
+            }
+          },
+          "sourceIds": [
+            "src-britannica-dearborn"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "sourcedReviewPending"
+        },
+        {
+          "key": "rouge-construction-began",
+          "label": "Construction begins",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1917
+            }
+          },
+          "sourceIds": [
+            "src-thf-ford-chronology",
+            "src-britannica-dearborn"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "sourcedReviewPending"
+        },
+        {
+          "key": "rouge-model-a-assembly",
+          "label": "Becomes an \"ore to assembly\" complex as the original plant begins assembling the Model A",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1927
+            }
+          },
+          "sourceIds": [
+            "src-britannica-dearborn"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "sourcedReviewPending"
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "product-model-t",
+      "type": "Product",
+      "kinds": [
+        "vehicle"
+      ],
+      "label": "Model T",
+      "summary": "The Ford car introduced in 1908 and built for nineteen years, the first affordable car mass-produced for the ordinary American buyer.",
+      "sourceIds": [
+        "src-britannica-ford-motor-company",
+        "src-britannica-henry-ford",
+        "src-thf-ford-chronology"
+      ],
+      "facts": [
+        {
+          "fact": "created",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1908
+            }
+          },
+          "sourceIds": [
+            "src-britannica-ford-motor-company",
+            "src-britannica-henry-ford",
+            "src-thf-ford-chronology"
+          ]
+        },
+        {
+          "fact": "creator",
+          "entityId": "subject-ford-motor-company",
+          "sourceIds": [
+            "src-britannica-ford-motor-company"
+          ]
+        },
+        {
+          "fact": "dissolved",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1927
+            }
+          },
+          "sourceIds": [
+            "src-britannica-ford-motor-company",
+            "src-thf-ford-chronology"
+          ]
+        }
+      ],
+      "dated": [
+        {
+          "key": "model-t-sold-in-us",
+          "label": "Model Ts sold in the United States",
+          "time": {
+            "kind": "period",
+            "start": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "commonEra",
+                "year": 1908
+              }
+            },
+            "end": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "commonEra",
+                "year": 1927
+              }
+            },
+            "continuity": "notAsserted"
+          },
+          "quantity": {
+            "value": 15500000,
+            "unit": "count"
+          },
+          "sourceIds": [
+            "src-britannica-henry-ford"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "sourcedReviewPending"
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "product-model-a-1927",
+      "type": "Product",
+      "kinds": [
+        "vehicle"
+      ],
+      "label": "Model A (1927)",
+      "summary": "The new Ford car whose production began in 1927, when the Model T was ended; not the original Model A that Ford sold in 1903.",
+      "sourceIds": [
+        "src-britannica-ford-motor-company",
+        "src-thf-ford-chronology"
+      ],
+      "facts": [
+        {
+          "fact": "created",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1927
+            }
+          },
+          "sourceIds": [
+            "src-britannica-ford-motor-company",
+            "src-thf-ford-chronology"
+          ]
+        },
+        {
+          "fact": "creator",
+          "entityId": "subject-ford-motor-company",
+          "sourceIds": [
+            "src-britannica-ford-motor-company"
+          ]
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "office-president-of-ford",
+      "type": "Office",
+      "kinds": [
+        "executiveOffice"
+      ],
+      "label": "President of the Ford Motor Company",
+      "summary": "The head of the Ford Motor Company, held in turn by John S. Gray, Henry Ford and Edsel Ford in the company's first decades.",
+      "sourceIds": [
+        "src-thf-ford-chronology",
+        "src-britannica-ford-motor-company"
+      ],
+      "facts": [
+        {
+          "fact": "partOf",
+          "entityId": "subject-ford-motor-company",
+          "sourceIds": [
+            "src-thf-ford-chronology"
+          ]
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "event-incorporation-1903",
+      "type": "Event",
+      "kinds": [
+        "founding"
+      ],
+      "label": "Organization of the Ford Motor Company",
+      "summary": "In 1903 the Ford Motor Company was organized in Detroit with twelve stockholders and $28,000 in cash, John S. Gray as president and Henry Ford as vice president.",
+      "sourceIds": [
+        "src-thf-ford-chronology",
+        "src-britannica-henry-ford",
+        "src-britannica-dearborn"
+      ],
+      "facts": [
+        {
+          "fact": "happened",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1903
+            }
+          },
+          "sourceIds": [
+            "src-thf-ford-chronology",
+            "src-britannica-henry-ford"
+          ]
+        },
+        {
+          "fact": "where",
+          "entityId": "place-detroit",
+          "sourceIds": [
+            "src-britannica-dearborn"
+          ]
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "event-moving-assembly-line",
+      "type": "Event",
+      "kinds": [
+        "innovation"
+      ],
+      "label": "The moving assembly line at Highland Park",
+      "summary": "From 1913 Ford developed at its Highland Park plant a moving assembly line for cars, first for components and then, from August 1913, for the chassis; by 1913–14 a chassis took 93 minutes instead of 728.",
+      "sourceIds": [
+        "src-thf-ford-chronology",
+        "src-britannica-henry-ford",
+        "src-britannica-ford-motor-company"
+      ],
+      "facts": [
+        {
+          "fact": "happened",
+          "time": {
+            "kind": "period",
+            "start": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "commonEra",
+                "year": 1913
+              }
+            },
+            "end": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "commonEra",
+                "year": 1914
+              }
+            },
+            "continuity": "notAsserted"
+          },
+          "sourceIds": [
+            "src-thf-ford-chronology",
+            "src-britannica-henry-ford"
+          ]
+        },
+        {
+          "fact": "where",
+          "entityId": "place-highland-park-plant",
+          "sourceIds": [
+            "src-thf-ford-chronology",
+            "src-britannica-henry-ford"
+          ]
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "event-five-dollar-day",
+      "type": "Event",
+      "kinds": [
+        "labourPolicy"
+      ],
+      "label": "The five-dollar day",
+      "summary": "In 1914 Ford announced a minimum wage of $5 for an eight-hour day for eligible male factory workers, in place of $2.34 for nine hours; it was extended to women workers in 1916.",
+      "sourceIds": [
+        "src-thf-ford-chronology",
+        "src-britannica-henry-ford",
+        "src-britannica-ford-motor-company"
+      ],
+      "facts": [
+        {
+          "fact": "happened",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1914
+            }
+          },
+          "sourceIds": [
+            "src-thf-ford-chronology",
+            "src-britannica-henry-ford",
+            "src-britannica-ford-motor-company"
+          ]
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "event-dodge-v-ford",
+      "type": "Event",
+      "kinds": [
+        "lawsuit"
+      ],
+      "label": "The Dodge brothers' suit against Henry Ford",
+      "summary": "In 1916 the minority stockholders John and Horace Dodge sued Henry Ford over his use of profits for expansion and price cuts instead of dividends; the court ruled for them in December 1917, and in 1919 Ford lost his appeal.",
+      "sourceIds": [
+        "src-britannica-henry-ford-control-of-the-company"
+      ],
+      "facts": [
+        {
+          "fact": "happened",
+          "time": {
+            "kind": "period",
+            "start": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "commonEra",
+                "year": 1916
+              }
+            },
+            "end": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "commonEra",
+                "year": 1919
+              }
+            },
+            "continuity": "notAsserted"
+          },
+          "sourceIds": [
+            "src-britannica-henry-ford-control-of-the-company"
+          ]
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "id": "relation-henry-ford-founder-of-ford",
+      "from": "person-henry-ford",
+      "to": "subject-ford-motor-company",
+      "type": "founderOf",
+      "directionality": "directed",
+      "label": "Founder of",
+      "note": "Founded with eleven associate investors.",
+      "sourceIds": [
+        "src-britannica-ford-motor-company",
+        "src-britannica-henry-ford"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "time": {
+        "kind": "occurrence",
+        "at": {
+          "frame": "calendar",
+          "era": "commonEra",
+          "year": 1903
+        }
+      },
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-henry-ford-parent-of-edsel-ford",
+      "from": "person-henry-ford",
+      "to": "person-edsel-ford",
+      "type": "parentOf",
+      "directionality": "directed",
+      "label": "Father of",
+      "note": "Edsel was the only child of Henry Ford and Clara Bryant.",
+      "sourceIds": [
+        "src-britannica-henry-ford"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-henry-ford-born-in-dearborn",
+      "from": "person-henry-ford",
+      "to": "place-dearborn",
+      "type": "bornIn",
+      "directionality": "directed",
+      "label": "Born in",
+      "note": "The biography places his birth on the family farm near Dearborn, then a town west of Detroit.",
+      "sourceIds": [
+        "src-britannica-dearborn",
+        "src-britannica-henry-ford"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-henry-ford-died-in-dearborn",
+      "from": "person-henry-ford",
+      "to": "place-dearborn",
+      "type": "diedIn",
+      "directionality": "directed",
+      "label": "Died in",
+      "note": "He died at Fair Lane, his estate in Dearborn.",
+      "sourceIds": [
+        "src-britannica-henry-ford",
+        "src-thf-ford-chronology"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-gray-holder-of-president",
+      "from": "person-john-s-gray",
+      "to": "office-president-of-ford",
+      "type": "holderOf",
+      "directionality": "directed",
+      "label": "Held the office of",
+      "note": "The chronology names him president when the company was organized; it does not state when his presidency ended, only that Henry Ford became president in October 1906.",
+      "sourceIds": [
+        "src-thf-ford-chronology"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "time": {
+        "kind": "period",
+        "start": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 1903
+          }
+        },
+        "end": {
+          "state": "unknown"
+        },
+        "continuity": "notAsserted"
+      },
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-henry-ford-holder-of-president",
+      "from": "person-henry-ford",
+      "to": "office-president-of-ford",
+      "type": "holderOf",
+      "directionality": "directed",
+      "label": "Held the office of",
+      "note": "Became president in October 1906 and resigned in December 1918 in favour of his son; he held the office again after Edsel's death in 1943.",
+      "sourceIds": [
+        "src-thf-ford-chronology",
+        "src-britannica-henry-ford-control-of-the-company"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "time": {
+        "kind": "period",
+        "start": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 1906
+          }
+        },
+        "end": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 1918
+          }
+        },
+        "continuity": "notAsserted"
+      },
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-edsel-ford-holder-of-president",
+      "from": "person-edsel-ford",
+      "to": "office-president-of-ford",
+      "type": "holderOf",
+      "directionality": "directed",
+      "label": "Held the office of",
+      "note": "President from 1919 until his death in 1943.",
+      "sourceIds": [
+        "src-britannica-ford-motor-company",
+        "src-britannica-edsel-ford",
+        "src-thf-ford-chronology"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "time": {
+        "kind": "period",
+        "start": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 1919
+          }
+        },
+        "end": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 1943
+          }
+        },
+        "continuity": "notAsserted"
+      },
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-edsel-ford-successor-of-henry-ford",
+      "from": "person-edsel-ford",
+      "to": "person-henry-ford",
+      "type": "successorOf",
+      "directionality": "directed",
+      "label": "Successor as president of",
+      "sourceIds": [
+        "src-thf-ford-chronology",
+        "src-britannica-henry-ford-control-of-the-company"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "time": {
+        "kind": "occurrence",
+        "at": {
+          "frame": "calendar",
+          "era": "commonEra",
+          "year": 1919
+        }
+      },
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-henry-ford-owner-of-ford",
+      "from": "person-henry-ford",
+      "to": "subject-ford-motor-company",
+      "type": "ownerOf",
+      "directionality": "directed",
+      "label": "Owner, in part and then wholly with his family, of",
+      "note": "One of the twelve original stockholders; he held 58 percent of the stock by 1909, and by July 1919 he had bought out all seven minority stockholders, after which the company belonged to him and his family.",
+      "sourceIds": [
+        "src-thf-ford-chronology",
+        "src-britannica-henry-ford-control-of-the-company",
+        "src-britannica-ford-motor-company"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "time": {
+        "kind": "period",
+        "start": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 1903
+          }
+        },
+        "end": {
+          "state": "unknown"
+        },
+        "continuity": "notAsserted"
+      },
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-edsel-ford-owner-of-ford",
+      "from": "person-edsel-ford",
+      "to": "subject-ford-motor-company",
+      "type": "ownerOf",
+      "directionality": "directed",
+      "label": "Owner, with his family, of",
+      "note": "From 1919 Henry, Clara and Edsel Ford held full ownership; the family and the Ford Foundation remained sole stockholders until 1956.",
+      "sourceIds": [
+        "src-britannica-ford-motor-company",
+        "src-britannica-henry-ford-control-of-the-company"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "time": {
+        "kind": "period",
+        "start": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 1919
+          }
+        },
+        "end": {
+          "state": "unknown"
+        },
+        "continuity": "notAsserted"
+      },
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-couzens-employed-by-ford",
+      "from": "person-james-couzens",
+      "to": "subject-ford-motor-company",
+      "type": "employedBy",
+      "directionality": "directed",
+      "label": "Secretary and then general manager of",
+      "note": "Secretary from 1903 and general manager from 1906; he resigned as general manager in 1915 but stayed on the board of directors until the buyout of 1919.",
+      "sourceIds": [
+        "src-thf-personalities-management"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "time": {
+        "kind": "period",
+        "start": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 1903
+          }
+        },
+        "end": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 1915
+          }
+        },
+        "continuity": "notAsserted"
+      },
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-couzens-owner-of-ford",
+      "from": "person-james-couzens",
+      "to": "subject-ford-motor-company",
+      "type": "ownerOf",
+      "directionality": "directed",
+      "label": "Stockholder of",
+      "sourceIds": [
+        "src-thf-ford-chronology",
+        "src-thf-personalities-management"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "time": {
+        "kind": "period",
+        "start": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 1903
+          }
+        },
+        "end": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 1919
+          }
+        },
+        "continuity": "notAsserted"
+      },
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-john-dodge-owner-of-ford",
+      "from": "person-john-f-dodge",
+      "to": "subject-ford-motor-company",
+      "type": "ownerOf",
+      "directionality": "directed",
+      "label": "Stockholder of",
+      "note": "An original stockholder; Henry Ford bought out all seven minority stockholders by July 1919.",
+      "sourceIds": [
+        "src-thf-ford-chronology",
+        "src-britannica-henry-ford-control-of-the-company"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "time": {
+        "kind": "period",
+        "start": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 1903
+          }
+        },
+        "end": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 1919
+          }
+        },
+        "continuity": "notAsserted"
+      },
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-horace-dodge-owner-of-ford",
+      "from": "person-horace-e-dodge",
+      "to": "subject-ford-motor-company",
+      "type": "ownerOf",
+      "directionality": "directed",
+      "label": "Stockholder of",
+      "note": "An original stockholder; Henry Ford bought out all seven minority stockholders by July 1919.",
+      "sourceIds": [
+        "src-thf-ford-chronology",
+        "src-britannica-henry-ford-control-of-the-company"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "time": {
+        "kind": "period",
+        "start": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 1903
+          }
+        },
+        "end": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 1919
+          }
+        },
+        "continuity": "notAsserted"
+      },
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-dodge-brothers-siblings",
+      "from": "person-john-f-dodge",
+      "to": "person-horace-e-dodge",
+      "type": "siblingOf",
+      "directionality": "symmetric",
+      "label": "Brother of",
+      "sourceIds": [
+        "src-britannica-henry-ford-control-of-the-company"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-sorensen-employed-by-ford",
+      "from": "person-charles-sorensen",
+      "to": "subject-ford-motor-company",
+      "type": "employedBy",
+      "directionality": "directed",
+      "label": "Worked for",
+      "note": "Began as an experimental pattern maker at the Piquette Avenue plant in 1905 and resigned in 1944.",
+      "sourceIds": [
+        "src-thf-personalities-management"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "time": {
+        "kind": "period",
+        "start": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 1905
+          }
+        },
+        "end": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 1944
+          }
+        },
+        "continuity": "notAsserted"
+      },
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-sorensen-leader-of-rouge",
+      "from": "person-charles-sorensen",
+      "to": "place-river-rouge-complex",
+      "type": "leaderOf",
+      "directionality": "directed",
+      "label": "Took charge of",
+      "note": "Ford had no formal titles; Sorensen took on the role of chief production manager.",
+      "sourceIds": [
+        "src-thf-personalities-management"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "time": {
+        "kind": "period",
+        "start": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 1919
+          }
+        },
+        "end": {
+          "state": "unknown"
+        },
+        "continuity": "notAsserted"
+      },
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-avery-employed-by-ford",
+      "from": "person-clarence-avery",
+      "to": "subject-ford-motor-company",
+      "type": "employedBy",
+      "directionality": "directed",
+      "label": "Worked for",
+      "note": "The profile says he joined in 1912 as Charles Sorensen's assistant and resigned in 1927; its heading gives his years at the company as 1919–1927.",
+      "sourceIds": [
+        "src-thf-personalities-manufacturing"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "time": {
+        "kind": "period",
+        "start": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 1912
+          }
+        },
+        "end": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 1927
+          }
+        },
+        "continuity": "notAsserted"
+      },
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-avery-participant-in-assembly-line",
+      "from": "person-clarence-avery",
+      "to": "event-moving-assembly-line",
+      "type": "participantIn",
+      "directionality": "directed",
+      "label": "Took part in",
+      "note": "He played a key role in establishing the final moving assembly line and the subassembly lines.",
+      "sourceIds": [
+        "src-thf-personalities-manufacturing"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-couzens-participant-in-five-dollar-day",
+      "from": "person-james-couzens",
+      "to": "event-five-dollar-day",
+      "type": "participantIn",
+      "directionality": "directed",
+      "label": "Took part in",
+      "note": "He had a key role, with Henry Ford, in establishing the eight-hour day and the five-dollar day.",
+      "sourceIds": [
+        "src-thf-personalities-management"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-ford-participant-in-five-dollar-day",
+      "from": "subject-ford-motor-company",
+      "to": "event-five-dollar-day",
+      "type": "participantIn",
+      "directionality": "directed",
+      "label": "Took part in",
+      "note": "The company announced the new wage.",
+      "sourceIds": [
+        "src-britannica-henry-ford",
+        "src-thf-ford-chronology"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-ford-participant-in-assembly-line",
+      "from": "subject-ford-motor-company",
+      "to": "event-moving-assembly-line",
+      "type": "participantIn",
+      "directionality": "directed",
+      "label": "Took part in",
+      "note": "The company introduced the first moving assembly line for cars.",
+      "sourceIds": [
+        "src-britannica-ford-motor-company"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-assembly-line-took-place-in-highland-park-plant",
+      "from": "event-moving-assembly-line",
+      "to": "place-highland-park-plant",
+      "type": "tookPlaceIn",
+      "directionality": "directed",
+      "label": "Took place in",
+      "sourceIds": [
+        "src-thf-ford-chronology",
+        "src-britannica-henry-ford"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-incorporation-took-place-in-detroit",
+      "from": "event-incorporation-1903",
+      "to": "place-detroit",
+      "type": "tookPlaceIn",
+      "directionality": "directed",
+      "label": "Took place in",
+      "sourceIds": [
+        "src-britannica-dearborn"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-gray-participant-in-incorporation",
+      "from": "person-john-s-gray",
+      "to": "event-incorporation-1903",
+      "type": "participantIn",
+      "directionality": "directed",
+      "label": "Took part in",
+      "note": "Named president when the company was organized.",
+      "sourceIds": [
+        "src-thf-ford-chronology"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-john-dodge-participant-in-suit",
+      "from": "person-john-f-dodge",
+      "to": "event-dodge-v-ford",
+      "type": "participantIn",
+      "directionality": "directed",
+      "label": "Took part in",
+      "note": "One of the two stockholders who brought the suit.",
+      "sourceIds": [
+        "src-britannica-henry-ford-control-of-the-company"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-horace-dodge-participant-in-suit",
+      "from": "person-horace-e-dodge",
+      "to": "event-dodge-v-ford",
+      "type": "participantIn",
+      "directionality": "directed",
+      "label": "Took part in",
+      "note": "One of the two stockholders who brought the suit.",
+      "sourceIds": [
+        "src-britannica-henry-ford-control-of-the-company"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-henry-ford-participant-in-suit",
+      "from": "person-henry-ford",
+      "to": "event-dodge-v-ford",
+      "type": "participantIn",
+      "directionality": "directed",
+      "label": "Took part in",
+      "note": "The defendant; he appealed the ruling and lost.",
+      "sourceIds": [
+        "src-britannica-henry-ford-control-of-the-company"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-highland-park-plant-located-in-highland-park",
+      "from": "place-highland-park-plant",
+      "to": "place-highland-park",
+      "type": "locatedIn",
+      "directionality": "directed",
+      "label": "Lies in",
+      "sourceIds": [
+        "src-britannica-highland-park"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-rouge-located-in-dearborn",
+      "from": "place-river-rouge-complex",
+      "to": "place-dearborn",
+      "type": "locatedIn",
+      "directionality": "directed",
+      "label": "Lies in",
+      "sourceIds": [
+        "src-britannica-dearborn"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-piquette-plant-located-in-detroit",
+      "from": "place-piquette-avenue-plant",
+      "to": "place-detroit",
+      "type": "locatedIn",
+      "directionality": "directed",
+      "label": "Lies in",
+      "sourceIds": [
+        "src-thf-ford-chronology"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-ford-owner-of-highland-park-plant",
+      "from": "subject-ford-motor-company",
+      "to": "place-highland-park-plant",
+      "type": "ownerOf",
+      "directionality": "directed",
+      "label": "Owner of",
+      "note": "Ford moved its manufacturing operations to the plant in 1910.",
+      "sourceIds": [
+        "src-thf-ford-chronology"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-model-t-product-of-ford",
+      "from": "product-model-t",
+      "to": "subject-ford-motor-company",
+      "type": "productOf",
+      "directionality": "directed",
+      "label": "Made by",
+      "sourceIds": [
+        "src-britannica-ford-motor-company",
+        "src-thf-ford-chronology"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "time": {
+        "kind": "period",
+        "start": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 1908
+          }
+        },
+        "end": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 1927
+          }
+        },
+        "continuity": "notAsserted"
+      },
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-model-a-product-of-ford",
+      "from": "product-model-a-1927",
+      "to": "subject-ford-motor-company",
+      "type": "productOf",
+      "directionality": "directed",
+      "label": "Made by",
+      "note": "Production began in November 1927 and continued until February 1932.",
+      "sourceIds": [
+        "src-britannica-ford-motor-company",
+        "src-thf-ford-chronology"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "time": {
+        "kind": "period",
+        "start": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 1927
+          }
+        },
+        "end": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 1932
+          }
+        },
+        "continuity": "notAsserted"
+      },
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-ford-acquired-lincoln",
+      "from": "subject-ford-motor-company",
+      "to": "company-lincoln-motor-company",
+      "type": "acquired",
+      "directionality": "directed",
+      "label": "Acquired",
+      "note": "Bought for $8 million.",
+      "sourceIds": [
+        "src-britannica-ford-motor-company",
+        "src-thf-ford-chronology"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "time": {
+        "kind": "occurrence",
+        "at": {
+          "frame": "calendar",
+          "era": "commonEra",
+          "year": 1922
+        }
+      },
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-edsel-ford-leader-of-lincoln",
+      "from": "person-edsel-ford",
+      "to": "company-lincoln-motor-company",
+      "type": "leaderOf",
+      "directionality": "directed",
+      "label": "President of",
+      "sourceIds": [
+        "src-thf-ford-chronology"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "time": {
+        "kind": "period",
+        "start": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 1922
+          }
+        },
+        "end": {
+          "state": "unknown"
+        },
+        "continuity": "notAsserted"
+      },
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    }
+  ],
+  "events": [],
+  "media": []
+}

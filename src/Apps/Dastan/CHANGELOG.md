@@ -4,6 +4,19 @@ Changes a visitor or the owner can notice, newest first. Technical decisions are
 
 ## Unreleased
 
+- The start page is a start, not the inventory: three ways in – a story to read from its first step, what happened at
+  the same time, and a picture –, a few comparisons and collections, and the whole library on a page of its own.
+- Cards of another collection now show that collection’s own picture where this visitor may see it.
+- The story reader offers “Go on to the next part” at the last step a reader has chosen to read; an address with a
+  later step shows the last readable step instead.
+- Pages and images kept for reading without a connection now always belong to the reading position and sign-in
+  they were fetched in: a page still loading in another tab when the reading position changes is not kept.
+- A sign-in through Google or Microsoft now ends as it began: a provider is added only to the account that asked
+  for it, never to one signed in meanwhile in another tab. Adding or removing a way into the account, or setting a
+  password, asks for a sign-in within the last 15 minutes.
+- Blocking somebody never shows a photograph to more people any more: an objection, or the missing agreement of
+  somebody a public photograph names, keeps holding it back after either of the two blocks the other. An agreement
+  given while a photograph was public no longer carries over when its owner makes it private at the same moment.
 - The work on quotes for the relations of the histories is closed for this goal; what remains is listed in the open
   problems.
 - The World History Encyclopedia is now a source of the library, last in order: 44 more relations rest on its

@@ -47,6 +47,7 @@ public sealed class InstalledAppTests(BrowserSite site) : IClassFixture<BrowserS
                 "dastan-shell-2 /favicon.svg",
                 "dastan-shell-2 /fonts/vazirmatn-nl-wght.woff2",
                 "dastan-shell-2 /offline.html",
+                "dastan-state /service-worker/generation",
             ],
             kept);
 

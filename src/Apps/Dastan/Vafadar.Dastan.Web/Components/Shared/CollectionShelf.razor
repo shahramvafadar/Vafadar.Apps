@@ -1,0 +1,50 @@
+@* Collections as cards, in groups of what they are about (D-096): lands and their history, stories and works,
+   the rest – each group once, in that order; one group alone needs no heading of its own. The start shows a few
+   of them and leads to the library, which shows all (review F08); both are this component. *@
+@inject Visitor Visitor
+@inject IStringLocalizer<Ui> T
+
+@{
+    var groups = Shown.GroupBy(entry => entry.Projection.Overview().Subject.Type.Nature switch
+    {
+        EntityNature.Place => "Discover_Group_Lands",
+        EntityNature.Work => "Discover_Group_Works",
+        _ => "Discover_Group_Other",
+    }).OrderBy(group => group.Key switch { "Discover_Group_Lands" => 0, "Discover_Group_Works" => 1, _ => 2 }).ToList();
+}
+@foreach (var group in groups)
+{
+    if (groups.Count > 1)
+    {
+        <h3 class="collection-group">@T[group.Key]</h3>
+    }
+    <div class="features">
+        @foreach (var (collection, projection) in group)
+        {
+            var overview = projection.Overview();
+            <article class="card feature">
+                @if (projection.Profile(overview.Subject.Id) is { } profile)
+                {
+                    @* The picture of what the collection is about, as its own collection gives it to this visitor
+                       (ADR 0033 §3), or the drawing of its kind – so that every card of the row has its sign. *@
+                    <ProfilePicture Profile="profile" Collection="@collection.Collection" />
+                }
+                <div class="feature-words">
+                    <h3><a href="@collection.Collection"><Loc Text="overview.Subject.Label" /></a></h3>
+                    @if (overview.Work is { } work)
+                    {
+                        <p class="meta"><Loc Text="work.Label" /></p>
+                    }
+                    <p><Loc Text="overview.Subject.Summary" /></p>
+                    <p><a class="action" href="@collection.Collection">@T[projection.Stories.IsEmpty ? "Discover_OpenCollection" : "Discover_Open"]<span class="visually-hidden"> – @Visitor.Text(overview.Subject.Label).Value</span></a></p>
+                </div>
+            </article>
+        }
+    </div>
+}
+
+@code {
+    /// <summary>Gets or sets the collections to show, each with what this visitor may see of it.</summary>
+    [Parameter, EditorRequired]
+    public IReadOnlyList<(DastanSite Collection, Projection Projection)> Shown { get; set; } = [];
+}

@@ -253,14 +253,19 @@ class TimelineView {
         // A bar that runs out of the view keeps its name in sight at the side of the view; every other mark,
         // a bar that ends in sight among them, has its name beside it and never over it.
         const runsOut = mark.shape === 'lasting' && end > this.width - 4;
-        const before = !runsOut && end + 12 + long > this.width - 4 && start - 10 - long >= 4;
+        // Where its name begins when it stands after the mark – the same number mark() draws it at. Seen on a
+        // phone: reckoned here from the end of the mark and there from the middle of a point, two pixels apart,
+        // the room on the two sides of a point came out equal, the row was kept for a name before the point and
+        // the name was drawn after it, over the next mark.
+        const after = this.nameAt(mark, start, end);
+        const before = !runsOut && after + long > this.width - 4 && start - 10 - long >= 4;
         // The row is asked for as far as the mark and its name will really reach (mark() below places the name
         // by the same rules). Seen on a phone, with many names in one lane: a name that had no room after its
         // mark was put at the side of the view or before the mark, over the marks that stood there already.
-        let needs = start, extent = end + 12 + long + 14;
+        let needs = start, extent = after + long + 14;
         if (before) {
           [needs, extent] = [start - 10 - long, end + 14];
-        } else if (end + 12 + long > this.width - 4) {
+        } else if (after + long > this.width - 4) {
           if (mark.shape === 'lasting' && Math.min(end, this.width) - Math.max(start, 0) >= long + 12) {
             // Inside the part of the bar that is in sight.
             [needs, extent] = [start, end + 14];
@@ -269,7 +274,7 @@ class TimelineView {
             [needs, extent] = [Math.min(start, this.width - 6 - long), Math.max(end, this.width) + 14];
           } else {
             // Shortened on the side with more room: from the mark to the side of the view, or from the other side to the mark.
-            const ahead = start - 14 > this.width - 6 - (end + 12);
+            const ahead = start - 14 > this.width - 6 - after;
             [needs, extent] = ahead ? [0, end + 14] : [start, this.width + 14];
           }
         }
@@ -311,6 +316,26 @@ class TimelineView {
     }
   }
 
+  // Where the name of a mark begins when it stands after the mark: after a point, after a bar, after the arrow
+  // of what goes on or the question of an end nobody states. The rows of draw() are kept free by this number.
+  private nameAt(mark: Mark, start: number, end: number): number {
+    if (mark.shape === 'moment') {
+      return end - start >= 10 ? end + 8 : (start + end) / 2 + 12;
+    }
+
+    if (mark.shape === 'lasting') {
+      if (mark.end === 'ongoing') {
+        return end + 28;
+      }
+
+      if (mark.end === 'unknown' || mark.end === 'endedAtUnknownTime') {
+        return end + 34;
+      }
+    }
+
+    return end + 8;
+  }
+
   private mark(mark: Mark, start: number, end: number, y: number, before: boolean, colour: string): void {
     // Who is only spoken of at a step is said in the name of the mark and drawn hollow – as the still chart and
     // its table say it: taking part and being mentioned are not the same.
@@ -319,7 +344,7 @@ class TimelineView {
     link.dataset['key'] = mark.key;
     shape('title', {}, link).textContent = `${mark.label} – ${mark.when}${said}`;
     const middle = y + barHeight / 2;
-    let textAt = end + 8;
+    const textAt = this.nameAt(mark, start, end);
     if (mark.shape === 'moment') {
       // A time that is stated: a point, or the stretch of its year where a year is wide enough to see.
       if (end - start >= 10) {
@@ -327,7 +352,6 @@ class TimelineView {
       } else {
         const at = (start + end) / 2;
         shape('circle', { class: 'tlv-point', cx: at, cy: middle, r: 6 }, link);
-        textAt = at + 12;
       }
     } else if (mark.shape === 'window') {
       // The window in which it happened once: a frame, not a bar – nothing says that it took so long.
@@ -355,11 +379,9 @@ class TimelineView {
       // fades, with the mark of a question – never the arrow, which would say that it goes on.
       if (mark.end === 'ongoing') {
         shape('path', { class: 'tlv-arrow', d: `M${end} ${middle}H${end + 20}M${end + 14} ${middle - 5}L${end + 21} ${middle}L${end + 14} ${middle + 5}`, 'data-open': 'ongoing' }, link);
-        textAt = end + 28;
       } else if (mark.end === 'unknown' || mark.end === 'endedAtUnknownTime') {
         shape('path', { class: 'tlv-open', d: `M${end} ${middle}H${end + 18}`, 'data-open': mark.end }, link);
         shape('text', { class: 'tlv-question', x: end + 22, y: middle + 4 }, link).textContent = '?';
-        textAt = end + 34;
       }
     }
 

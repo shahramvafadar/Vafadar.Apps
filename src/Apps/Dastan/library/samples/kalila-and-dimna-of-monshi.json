@@ -650,7 +650,7 @@
         "fable"
       ],
       "label": "The lion and the ox",
-      "summary": "The frame story of Kalila and Dimna: an Indian king asks a Brahman for the parable of two friends parted by a talebearer. The jackal Dimna brings the ox Shanzaba to the lion, then, jealous of his favour, sets them against each other until the lion kills the ox; the lion’s mother learns the truth, Dimna is tried and dies in prison.",
+      "summary": "The frame story of Kalila and Dimna: an Indian king asks a Brahman for the parable of two friends parted by a talebearer. The jackal Dimna brings the ox Shanzaba to the lion, who welcomes him and finds him wise.",
       "sourceIds": [
         "src-ganjoor-monshi-kd-index"
       ],
@@ -726,7 +726,7 @@
         "creature"
       ],
       "label": "Shanzaba",
-      "summary": "The ox left behind by the merchant, who grows strong in a meadow, becomes the lion’s confidant and is killed by him through Dimna’s slander.",
+      "summary": "The ox left behind by the merchant, who grows strong in a meadow and is brought to the lion, who keeps him near.",
       "sourceIds": [
         "src-ganjoor-monshi-kd-s01"
       ],
@@ -745,7 +745,7 @@
         "creature"
       ],
       "label": "The lion",
-      "summary": "The young king of the beasts of the meadow, frightened by the ox’s bellow, who befriends and then kills him.",
+      "summary": "The young king of the beasts of the meadow, frightened by the ox’s bellow, who welcomes the ox and keeps him near.",
       "sourceIds": [
         "src-ganjoor-monshi-kd-s02"
       ],
@@ -764,7 +764,7 @@
         "creature"
       ],
       "label": "Kalila",
-      "summary": "A jackal at the lion’s court, the wiser of the two brothers, who warns Dimna and dies of grief when Dimna is imprisoned.",
+      "summary": "A jackal at the lion’s court, the wiser of the two brothers, who tells Dimna that the king’s affairs are none of his business.",
       "sourceIds": [
         "src-ganjoor-monshi-kd-s03"
       ],
@@ -783,7 +783,7 @@
         "creature"
       ],
       "label": "Dimna",
-      "summary": "A greedy and ambitious jackal who brings the ox to the lion, sets them against each other and dies in prison for it.",
+      "summary": "A greedy and ambitious jackal at the lion’s court, who brings the ox to the lion.",
       "sourceIds": [
         "src-ganjoor-monshi-kd-s03"
       ],

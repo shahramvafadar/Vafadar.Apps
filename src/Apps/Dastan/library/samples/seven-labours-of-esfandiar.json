@@ -434,7 +434,7 @@
         "heroicTale"
       ],
       "label": "The seven labours of Esfandiar",
-      "summary": "Esfandiar’s road to the Brazen Fortress to free his sisters: guided by the captive Gorgsar he kills two wolves, two lions, a dragon, a witch and the Simorgh, survives a snowstorm and crosses a deep water, then enters the fortress as a merchant, kills Arjasp and burns Turan.",
+      "summary": "Esfandiar’s road of seven stages to the Brazen Fortress to free his sisters, guided by the captive Gorgsar, who tells him each night what the next stage holds.",
       "sourceIds": [
         "src-ganjoor-7esfandyar-index"
       ],
@@ -453,7 +453,7 @@
         "hero"
       ],
       "label": "Esfandiar",
-      "summary": "Goshtasp’s son, who takes the road of seven stages to the Brazen Fortress, kills its monsters and Arjasp, and frees his sisters.",
+      "summary": "Goshtasp’s son, who takes the road of seven stages to the Brazen Fortress to free his sisters.",
       "sourceIds": [
         "src-ganjoor-7esfandyar-s02"
       ],
@@ -472,7 +472,7 @@
         "hero"
       ],
       "label": "Gorgsar",
-      "summary": "A captive Turk who, plied with wine, tells Esfandiar each night what the next stage holds, hoping for his death, and is killed at the water.",
+      "summary": "A captive Turk who, plied with wine, tells Esfandiar each night what the next stage holds.",
       "sourceIds": [
         "src-ganjoor-7esfandyar-s02"
       ],
@@ -491,7 +491,7 @@
         "royal"
       ],
       "label": "Pashutan",
-      "summary": "Esfandiar’s brother, who leads the army behind him and attacks the fortress at the sign of fire.",
+      "summary": "Esfandiar’s brother, who rides with him on the road of seven stages and leads the army behind him.",
       "sourceIds": [
         "src-ganjoor-7esfandyar-s03"
       ],
@@ -567,7 +567,7 @@
         "king"
       ],
       "label": "Arjasp",
-      "summary": "The king of Turan, who holds Esfandiar’s sisters in the Brazen Fortress and is killed there.",
+      "summary": "The king of Turan, who holds Esfandiar’s sisters in the Brazen Fortress.",
       "sourceIds": [
         "src-ganjoor-7esfandyar-s09"
       ],
@@ -605,7 +605,7 @@
         "royal"
       ],
       "label": "Behafarid",
-      "summary": "Esfandiar’s other sister, freed with Homay.",
+      "summary": "Esfandiar’s other sister, held captive with Homay in the fortress.",
       "sourceIds": [
         "src-ganjoor-7esfandyar-s10"
       ],
@@ -681,7 +681,7 @@
         "king"
       ],
       "label": "Goshtasp",
-      "summary": "The king of Iran, who receives Esfandiar’s letter and welcomes him back.",
+      "summary": "The king of Iran, father of Esfandiar and of the captive sisters.",
       "sourceIds": [
         "src-ganjoor-7esfandyar-s10"
       ],

@@ -30,15 +30,21 @@
         <p class="meta"><a href="@EvidenceAddress.Of(Site.Collection, overview.Subject.Id, Site.Collection)">@T["Evidence_Title"]</a></p>
     </header>
 
-    @if (!Library.Comparisons.IsEmpty || _comparable)
+    @if (!_relevant.IsEmpty || _comparable || !Library.Comparisons.IsEmpty)
     {
-        @* What the site is for (D-092): the collection beside others, and its names beside each other. *@
+        @* What the site is for (D-092): the collection beside others, and its names beside each other. The
+           comparisons offered are those whose lanes name this collection (ADR 0033 §6); the others are one
+           link away, not repeated on every collection (review F08). *@
         <section class="side-by-side compact" aria-labelledby="side-by-side">
             <h2 id="side-by-side"><Icon Name="compare" /> @T["Collection_SideBySide"]</h2>
             <p class="actions">
-                @foreach (var comparison in Library.Comparisons)
+                @foreach (var comparison in _relevant)
                 {
                     <a class="action" href="@($"compare/{comparison.Id}")"><Loc Text="comparison.Title" /></a>
+                }
+                @if (_relevant.Length < Library.Comparisons.Length)
+                {
+                    <a class="action secondary" href="compare">@T["Discover_AllComparing"]</a>
                 }
                 @if (_comparable)
                 {
@@ -232,6 +238,9 @@
     // Whether two names of the collection have a time, so that they can be laid side by side.
     private bool _comparable;
 
+    // The comparisons whose lanes name this collection.
+    private ImmutableArray<Comparison> _relevant = [];
+
     /// <summary>Gets or sets the name of the collection in the address.</summary>
     [Parameter]
     public string Collection { get; set; } = string.Empty;
@@ -252,6 +261,7 @@
         _offered = KindFilter.Offered(_overview.Subjects.Select(subject => subject.Kinds));
         _chosen = KindFilter.Read(KindsAsked, _offered);
         _subjects = [.. _overview.Subjects.Where(subject => KindFilter.Passes(subject.Kinds, _chosen))];
+        _relevant = [.. Library.Comparisons.Where(comparison => comparison.Lanes.Any(lane => lane.Collection == Site.Collection))];
         _comparable = Visitor.Projection!.Timeline().Subjects.Length + Visitor.Projection!.Entities.Count(TimelineLanes.HasLifespan) >= 2;
     }
 }

@@ -127,7 +127,7 @@
         "poem"
       ],
       "label": "The Ramayana",
-      "summary": "Valmiki’s Sanskrit epic of Rama, prince of Ayodhya: his exile, the abduction of his wife Sita by Ravana of Lanka, and her recovery; in Ralph T. H. Griffith’s English verse translation (1870–74).",
+      "summary": "Valmiki’s Sanskrit epic of Rama, prince of Ayodhya, and his wife Sita; in Ralph T. H. Griffith’s English verse translation (1870–74).",
       "sourceIds": [
         "src-archive-ramayana-index",
         "src-archive-ramayana-s01"
@@ -167,7 +167,7 @@
         "heroicTale"
       ],
       "label": "The story of Rama",
-      "summary": "Rama, son of king Dasaratha, wins Sita by breaking the bow of Shiva; queen Kaikeyi’s demand sends him into exile with Sita and Lakshman. Ravana of Lanka carries Sita off; with the monkey king Sugriva and Hanuman, Rama crosses the sea, kills Ravana and returns to be consecrated king.",
+      "summary": "Rama, son of king Dasaratha of Ayodhya, wins Sita by breaking the bow of Shiva at the court of king Janak.",
       "sourceIds": [
         "src-archive-ramayana-index"
       ],
@@ -186,7 +186,7 @@
         "hero"
       ],
       "label": "Rama",
-      "summary": "The prince of Ayodhya, exiled for fourteen years, who wins back his wife Sita from Ravana.",
+      "summary": "The prince of Ayodhya, son of king Dasaratha, who wins Sita by breaking the great bow.",
       "sourceIds": [
         "src-archive-ramayana-s01"
       ],
@@ -205,7 +205,7 @@
         "royal"
       ],
       "label": "Sita",
-      "summary": "The daughter of king Janak and wife of Rama, carried off by Ravana.",
+      "summary": "The daughter of king Janak, whom Rama wins as his wife by breaking the great bow.",
       "sourceIds": [
         "src-archive-ramayana-s01"
       ],
@@ -243,7 +243,7 @@
         "king"
       ],
       "label": "Dasaratha",
-      "summary": "The king of Ayodhya, father of Rama, bound by his promise to Kaikeyi.",
+      "summary": "The king of Ayodhya, father of Rama and his three brothers.",
       "sourceIds": [
         "src-archive-ramayana-s01"
       ],

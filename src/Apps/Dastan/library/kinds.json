@@ -967,6 +967,87 @@
         "concept"
       ],
       "icon": "overview"
+    },
+    {
+      "key": "manufacturer",
+      "label": "Manufacturer",
+      "meaning": "A company that makes goods in factories: cars, machines, tools.",
+      "types": [
+        "company"
+      ],
+      "icon": "building"
+    },
+    {
+      "key": "vehicle",
+      "label": "Vehicle",
+      "meaning": "A car, a truck, a tractor or another machine for travel or carriage, as a product.",
+      "types": [
+        "product"
+      ],
+      "icon": "globe"
+    },
+    {
+      "key": "businessPerson",
+      "label": "Businessperson",
+      "meaning": "A person known for founding, owning or running a business.",
+      "types": [
+        "person"
+      ],
+      "icon": "building"
+    },
+    {
+      "key": "engineer",
+      "label": "Engineer",
+      "meaning": "A person known for designing machines or the methods of making things.",
+      "types": [
+        "person"
+      ],
+      "icon": "learning"
+    },
+    {
+      "key": "factory",
+      "label": "Factory",
+      "meaning": "A plant or an industrial complex where goods are made.",
+      "types": [
+        "place"
+      ],
+      "icon": "building"
+    },
+    {
+      "key": "executiveOffice",
+      "label": "Executive office",
+      "meaning": "An office at the head of a company or another organisation: a president, a chair, a director.",
+      "types": [
+        "office"
+      ],
+      "icon": "flag"
+    },
+    {
+      "key": "innovation",
+      "label": "Innovation",
+      "meaning": "The introduction of a new technique, method or machine.",
+      "types": [
+        "event"
+      ],
+      "icon": "learning"
+    },
+    {
+      "key": "labourPolicy",
+      "label": "Labour policy",
+      "meaning": "A rule of an employer or a state about work: wages, hours, conditions.",
+      "types": [
+        "event"
+      ],
+      "icon": "scroll"
+    },
+    {
+      "key": "lawsuit",
+      "label": "Lawsuit",
+      "meaning": "A case brought before a court, with its ruling and appeals.",
+      "types": [
+        "event"
+      ],
+      "icon": "scroll"
     }
   ]
 }

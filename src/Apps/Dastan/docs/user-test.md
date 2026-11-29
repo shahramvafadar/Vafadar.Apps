@@ -1,7 +1,7 @@
 # Watching people use Dastan – a script
 
 Written with step 20.12 of the [delivery plan](delivery-plan.md). It is a script for the owner: five people,
-four tasks, and what counts as done without help. **Watching them is the owner's; nothing of it has been done
+six tasks, and what counts as done without help. **Watching them is the owner's; nothing of it has been done
 yet.** The script changes nothing on the site and asks nobody for an account of somebody else.
 
 ## Who
@@ -43,6 +43,20 @@ Each is read to the person as written. Nothing is pointed at.
    *Done without help when:* three records and two links of a parent exist, the friend is named as somebody
    who may see the tree, and is then not named any more – the person finding "change" and "share" on the page
    of the tree by themselves.
+
+## Two more tasks (added 2026-11-29, prompt 02 of the review)
+
+Run them with the four above; nothing of them has been run either.
+
+5. **What happened elsewhere at the same time.** "Find out whether Iran, China and Rome knew of each other two
+   thousand years ago. Then add one more name you are curious about to what is compared, and take it out again."
+   *Done without help when:* the person opens the comparison of Iran, China and Rome, names at least one
+   documented contact from what the site says (an embassy, a journey, a battle) and does not take two things
+   that only happened at the same time for a contact; adds a name in the picker and removes it from the tray.
+6. **Follow a picture.** "Start from a picture on the first page and find out what or whom it shows, and when it
+   was made."
+   *Done without help when:* the person reaches the page of the picture and can tell the time it was made apart
+   from the time it shows.
 
 ## What to write down
 

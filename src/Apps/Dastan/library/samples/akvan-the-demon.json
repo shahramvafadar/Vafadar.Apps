@@ -240,7 +240,7 @@
         "heroicTale"
       ],
       "label": "Akvan the demon",
-      "summary": "The story of the golden onager that appears among the king’s herds, which Rostam recognizes as the demon Akvan, who carries him off sleeping and throws him into the sea.",
+      "summary": "The story of the golden onager that appears among the king’s herds and tears apart the stallions, and of the champion sent against it.",
       "sourceIds": [
         "src-ganjoor-akvan-index"
       ],
@@ -278,7 +278,7 @@
         "hero"
       ],
       "label": "Rostam",
-      "summary": "The champion, who hunts the onager for three days, is thrown into the sea by the demon, swims to shore, wins back Rakhsh and kills Akvan.",
+      "summary": "The champion Kay Khosrow sends after the golden onager that ravages the royal herds.",
       "sourceIds": [
         "src-ganjoor-akvan-s01"
       ],
@@ -316,7 +316,7 @@
         "steed"
       ],
       "label": "Rakhsh",
-      "summary": "Rostam’s horse, which strays among Afrasiab’s mares while Rostam is in the sea.",
+      "summary": "Rostam’s horse.",
       "sourceIds": [
         "src-ganjoor-akvan-s01"
       ],
