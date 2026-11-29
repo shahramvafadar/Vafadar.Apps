@@ -47,6 +47,10 @@ for Dastan is added here in the same commit as the work it came with.
   history. A hypothetical placement is written only as a dated statement marked with `placement`
   ([ADR 0028](docs/adr/0028-hypothetical-placement.md)) – never as a year in a summary or a date of a character –
   and no view of time draws it.
+* **Everything of the library is released as revision 1** (2026-11-29, D-104): the owner released all 51
+  collections, 7 comparisons, the kinds and the project's own media in `published/`, without a review statement by
+  statement; the records of review say so. Never edit `published/` by hand. Content written or corrected later goes
+  into `library/` and becomes public only through a review and the next revision, as ADR 0009 says.
 * **The author's time is not the characters' time** (2026-11-28): the life of a poet or writer and the making of
   the work are kept apart from the time of its characters and events. A scene of a story is something that happens
   in its own world – never the author's preface, dedication or life – and a story collection does not take the

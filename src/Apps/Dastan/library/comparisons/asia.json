@@ -1,7 +1,7 @@
 {
   "formatVersion": "dastan-comparison-0.1",
   "id": "asia",
-  "status": "draft",
+  "status": "reviewed",
   "note": "Built from the collections of the library: every period and event of a collection that has years is here, says those years with their uncertainty, and cites the sources the collection gives for the same record. An event two collections share stands in both lanes. Every one of them is proposed, none is reviewed, and the comparison is not approved for the public. Left out: what has no year, and a period that begins and ends in the same year.",
   "frame": "commonEraYears",
   "title": "Iran, India and China side by side",
@@ -20,7 +20,7 @@
   },
   "publication": {
     "localDemoAllowed": true,
-    "publicReleaseApproved": false
+    "publicReleaseApproved": true
   },
   "lanes": [
     {
@@ -59,7 +59,7 @@
           "sourceIds": [
             "src-unesco-shahr-i-sokhta"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-proto-elamite",
@@ -93,7 +93,7 @@
           "sourceIds": [
             "src-iranica-elam-i"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-awan-shimashki",
@@ -129,7 +129,7 @@
             "src-livius-place-susa",
             "src-iranica-elam-i"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-old-elamite",
@@ -163,7 +163,7 @@
           "sourceIds": [
             "src-iranica-elam-i"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-awan-dynasty",
@@ -198,7 +198,7 @@
             "src-iranica-elam-i",
             "src-iranica-awan"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-simashki-dynasty",
@@ -232,7 +232,7 @@
           "sourceIds": [
             "src-iranica-elam-i"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-epartid-dynasty",
@@ -266,7 +266,7 @@
           "sourceIds": [
             "src-iranica-elam-i"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-middle-elamite",
@@ -301,7 +301,7 @@
             "src-livius-place-ansan-tell-malyan",
             "src-livius-place-susa"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-neo-elamite",
@@ -333,7 +333,7 @@
           "sourceIds": [
             "src-iranica-elam-i"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-median-kingdom",
@@ -376,7 +376,7 @@
             "src-livius-people-medes",
             "src-livius-medes-medes-2"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-achaemenid",
@@ -408,7 +408,7 @@
           "sourceIds": [
             "src-livius-dynasty-achaemenids"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-seleucid-iran",
@@ -442,7 +442,7 @@
             "src-livius-person-demetrius-ii-nicator",
             "src-livius-person-antiochus-vii-sidetes"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-arsacid",
@@ -475,7 +475,7 @@
             "src-livius-person-arsaces-i",
             "src-livius-place-parthia"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-sasanian",
@@ -509,7 +509,7 @@
             "src-livius-dynasty-sasanians",
             "src-livius-person-yazdgard-iii"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-umayyad-caliphate",
@@ -541,7 +541,7 @@
           "sourceIds": [
             "src-britannica-umayyad-dynasty"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-abbasid-caliphate",
@@ -573,7 +573,7 @@
           "sourceIds": [
             "src-iranica-abbasid-caliphate"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         }
       ],
       "events": [
@@ -595,7 +595,7 @@
           "sourceIds": [
             "src-livius-place-susa"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-elamites-conquer-ur",
@@ -615,7 +615,7 @@
           "sourceIds": [
             "src-iranica-elam-i"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-sack-of-susa",
@@ -642,7 +642,7 @@
             "src-livius-place-susa",
             "src-livius-place-elam"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-fall-of-nineveh",
@@ -663,7 +663,7 @@
             "src-livius-person-cyaxares",
             "src-livius-people-medes"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-cyrus-defeats-astyages",
@@ -685,7 +685,7 @@
             "src-livius-person-cyrus-the-great",
             "src-livius-person-astyages"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-conquest-of-lydia",
@@ -708,7 +708,7 @@
             "src-livius-person-croesus",
             "src-livius-place-sardes"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-capture-of-babylon",
@@ -729,7 +729,7 @@
             "src-livius-cyrus-the-great-cyrus-takes-babylon",
             "src-livius-place-babylon"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-conquest-of-egypt",
@@ -749,7 +749,7 @@
           "sourceIds": [
             "src-livius-person-cambyses-ii"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-darius-seizes-power",
@@ -771,7 +771,7 @@
             "src-livius-person-darius-the-great",
             "src-livius-darius-the-great-5-civil-war"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-thermopylae",
@@ -791,7 +791,7 @@
           "sourceIds": [
             "src-livius-battle-thermopylae-480-bce"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-salamis",
@@ -811,7 +811,7 @@
           "sourceIds": [
             "src-livius-battle-salamis-480-bce"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-plataea",
@@ -831,7 +831,7 @@
           "sourceIds": [
             "src-livius-battle-plataea-479-bce"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-cunaxa",
@@ -852,7 +852,7 @@
             "src-livius-person-cyrus-the-younger",
             "src-livius-dynasty-achaemenids"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-reconquest-of-egypt",
@@ -873,7 +873,7 @@
             "src-livius-person-artaxerxes-iii-ochus",
             "src-livius-dynasty-achaemenids"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-issus",
@@ -894,7 +894,7 @@
             "src-livius-battle-issus",
             "src-livius-person-darius-iii-codomannus"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-gaugamela",
@@ -914,7 +914,7 @@
           "sourceIds": [
             "src-livius-battle-gaugamela-331-bce"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-burning-of-persepolis",
@@ -935,7 +935,7 @@
             "src-livius-place-persepolis",
             "src-livius-alexander-the-great-alexander-2-10"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-death-of-darius-iii",
@@ -956,7 +956,7 @@
             "src-livius-alexander-the-great-alexander-2-10",
             "src-livius-person-darius-iii-codomannus"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-susa-weddings",
@@ -977,7 +977,7 @@
             "src-livius-alexander-the-great-alexander-2-15",
             "src-livius-person-seleucus-i-nicator"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-eastern-campaign-antiochus-iii",
@@ -1004,7 +1004,7 @@
             "src-livius-dynasty-seleucids",
             "src-livius-person-arsaces-iii-phriapatius"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-parthians-take-babylonia",
@@ -1026,7 +1026,7 @@
             "src-livius-dynasty-seleucids",
             "src-livius-person-arsaces-vi-mithradates-i-the-great"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-defeat-of-antiochus-vii",
@@ -1047,7 +1047,7 @@
             "src-livius-person-antiochus-vii-sidetes",
             "src-livius-person-arsaces-vii-phraates-ii"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-carrhae",
@@ -1068,7 +1068,7 @@
             "src-livius-battle-carrhae-53-bce",
             "src-livius-person-arsaces-xix-orodes-ii"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-antony-parthian-war",
@@ -1089,7 +1089,7 @@
             "src-livius-person-mark-antony",
             "src-livius-misc-parthian-empire"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-return-of-standards",
@@ -1110,7 +1110,7 @@
             "src-livius-battle-carrhae-53-bce",
             "src-livius-content-augustus-res-gestae"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-armenia-settlement",
@@ -1131,7 +1131,7 @@
             "src-livius-person-vologases-i",
             "src-livius-domitius-corbulo-domitius-corbulo-2"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-trajan-takes-ctesiphon",
@@ -1152,7 +1152,7 @@
             "src-livius-person-osroes-i",
             "src-livius-place-ctesiphon"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-ctesiphon-taken-164",
@@ -1178,7 +1178,7 @@
             "src-livius-person-vologases-iv",
             "src-livius-place-ctesiphon"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-severus-takes-ctesiphon",
@@ -1204,7 +1204,7 @@
             "src-livius-person-vologases-v",
             "src-livius-place-ctesiphon"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-artabanus-defeats-macrinus",
@@ -1225,7 +1225,7 @@
             "src-livius-person-artabanus-iv",
             "src-livius-person-vologases-vi"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-ardashir-defeats-artabanus",
@@ -1247,7 +1247,7 @@
             "src-livius-person-vologases-vi",
             "src-livius-place-istakhr"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-ardashir-takes-ctesiphon",
@@ -1270,7 +1270,7 @@
             "src-livius-dynasty-sasanians",
             "src-livius-place-ardasir-khureh-firuzabad"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-war-with-rome-230",
@@ -1296,7 +1296,7 @@
             "src-livius-person-ardasir-i",
             "src-livius-dynasty-sasanians"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-defeat-of-gordian-iii",
@@ -1319,7 +1319,7 @@
             "src-livius-person-shapur-i",
             "src-livius-person-gordian-iii"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-capture-of-valerian",
@@ -1342,7 +1342,7 @@
             "src-livius-person-shapur-i",
             "src-livius-place-bishapur"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-carus-takes-ctesiphon",
@@ -1363,7 +1363,7 @@
             "src-livius-place-ctesiphon",
             "src-livius-person-bahram-ii"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-treaty-of-nisibis-298",
@@ -1384,7 +1384,7 @@
             "src-livius-dynasty-sasanians",
             "src-livius-person-galerius"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-shapur-ii-takes-amida",
@@ -1404,7 +1404,7 @@
           "sourceIds": [
             "src-livius-person-julian-the-apostate"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-death-of-julian",
@@ -1428,7 +1428,7 @@
             "src-livius-dynasty-sasanians",
             "src-livius-person-shapur-ii"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-division-of-armenia",
@@ -1449,7 +1449,7 @@
             "src-livius-person-shapur-iii",
             "src-livius-person-bahram-iv"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-bahram-v-takes-throne",
@@ -1469,7 +1469,7 @@
           "sourceIds": [
             "src-iranica-lakhmids"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-war-of-421",
@@ -1494,7 +1494,7 @@
           "sourceIds": [
             "src-livius-person-bahram-v"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-yazdgard-ii-invades-armenia",
@@ -1514,7 +1514,7 @@
           "sourceIds": [
             "src-livius-dynasty-sasanians"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-death-of-peroz",
@@ -1536,7 +1536,7 @@
             "src-livius-person-peroz-i",
             "src-livius-person-kavad-i"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-peroz-against-the-hephthalites",
@@ -1557,7 +1557,7 @@
             "src-iranica-hephthalites",
             "src-livius-person-peroz-i"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-kavad-takes-amida",
@@ -1582,7 +1582,7 @@
           "sourceIds": [
             "src-livius-person-kavad-i"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-suppression-of-mazdakism",
@@ -1607,7 +1607,7 @@
           "sourceIds": [
             "src-livius-dynasty-sasanians"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-khusrau-i-takes-antioch",
@@ -1627,7 +1627,7 @@
           "sourceIds": [
             "src-livius-place-ctesiphon"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-defeat-of-the-hephthalites",
@@ -1652,7 +1652,7 @@
           "sourceIds": [
             "src-iranica-hephthalites"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-revolt-of-bahram-vi",
@@ -1672,7 +1672,7 @@
           "sourceIds": [
             "src-livius-person-bahram-vi"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-end-of-the-lakhmids",
@@ -1692,7 +1692,7 @@
           "sourceIds": [
             "src-iranica-lakhmids"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-battle-of-dhu-qar",
@@ -1712,7 +1712,7 @@
           "sourceIds": [
             "src-iranica-lakhmids"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-sui-embassy-to-khusrau-ii",
@@ -1737,7 +1737,7 @@
           "sourceIds": [
             "src-iranica-chinese-iranian-i"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-persians-take-jerusalem",
@@ -1758,7 +1758,7 @@
             "src-livius-dynasty-sasanians",
             "src-livius-person-heraclius"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-persians-take-alexandria",
@@ -1779,7 +1779,7 @@
             "src-livius-dynasty-sasanians",
             "src-livius-person-heraclius"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-siege-of-constantinople-626",
@@ -1801,7 +1801,7 @@
             "src-livius-person-shahrbaraz",
             "src-livius-person-heraclius"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-battle-of-nineveh-627",
@@ -1822,7 +1822,7 @@
             "src-livius-person-heraclius",
             "src-livius-dynasty-sasanians"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-fall-of-khusrau-ii",
@@ -1844,7 +1844,7 @@
             "src-livius-person-kavad-ii",
             "src-livius-person-heraclius"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-return-of-the-true-cross",
@@ -1865,7 +1865,7 @@
             "src-livius-person-heraclius",
             "src-livius-dynasty-sasanians"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-arabs-invade-mesopotamia",
@@ -1885,7 +1885,7 @@
           "sourceIds": [
             "src-livius-person-yazdgard-iii"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-arabs-take-ctesiphon",
@@ -1911,7 +1911,7 @@
             "src-livius-dynasty-sasanians",
             "src-livius-place-ctesiphon"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-yazdgard-iii-embassy-to-china",
@@ -1931,7 +1931,7 @@
           "sourceIds": [
             "src-iranica-chinese-iranian-i"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-battle-of-nehavand",
@@ -1957,7 +1957,7 @@
             "src-livius-dynasty-sasanians",
             "src-livius-person-yazdgard-iii"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-fall-of-istakhr",
@@ -1978,7 +1978,7 @@
           "sourceIds": [
             "src-livius-place-istakhr"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-death-of-yazdgard-iii",
@@ -1999,7 +1999,7 @@
             "src-livius-dynasty-sasanians",
             "src-livius-person-yazdgard-iii"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-peroz-iii-at-the-tang-court",
@@ -2024,7 +2024,7 @@
           "sourceIds": [
             "src-iranica-chinese-iranian-i"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-abbasid-revolution",
@@ -2050,7 +2050,7 @@
             "src-britannica-abu-muslim",
             "src-iranica-abbasid-caliphate"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-battle-of-talas",
@@ -2071,7 +2071,7 @@
             "src-iranica-chinese-iranian-i",
             "src-britannica-history-of-china-tang"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-death-of-abu-muslim",
@@ -2091,7 +2091,7 @@
           "sourceIds": [
             "src-britannica-abu-muslim"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-founding-of-baghdad",
@@ -2111,7 +2111,7 @@
           "sourceIds": [
             "src-britannica-baghdad"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-mamun-defeats-amin",
@@ -2131,7 +2131,7 @@
           "sourceIds": [
             "src-iranica-abbasid-caliphate"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-yaqub-hailed-amir",
@@ -2151,7 +2151,7 @@
           "sourceIds": [
             "src-iranica-saffarids"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-yaqub-at-nishapur",
@@ -2173,7 +2173,7 @@
             "src-iranica-abbasid-caliphate",
             "src-iranica-taherids"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-battle-of-dayr-al-aqul",
@@ -2193,7 +2193,7 @@
           "sourceIds": [
             "src-iranica-saffarids"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-battle-of-balkh",
@@ -2214,7 +2214,7 @@
             "src-iranica-saffarids",
             "src-britannica-samanid-dynasty"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-death-of-mardavij",
@@ -2235,7 +2235,7 @@
             "src-iranica-ziyarids",
             "src-iranica-buyids"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-buyids-enter-baghdad",
@@ -2255,7 +2255,7 @@
           "sourceIds": [
             "src-iranica-buyids"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-adud-al-dawla-shahanshah",
@@ -2275,7 +2275,7 @@
           "sourceIds": [
             "src-iranica-buyids"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-ferdowsi-begins-the-shahnameh",
@@ -2296,7 +2296,7 @@
           "sourceIds": [
             "src-iranica-ferdowsi-i"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-mahmud-throws-off-samanid-authority",
@@ -2317,7 +2317,7 @@
             "src-iranica-ghaznavids",
             "src-britannica-samanid-dynasty"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-completion-of-the-shahnameh",
@@ -2337,7 +2337,7 @@
           "sourceIds": [
             "src-iranica-ferdowsi-i"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-mahmud-takes-ray",
@@ -2357,7 +2357,7 @@
           "sourceIds": [
             "src-iranica-ziyarids"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "iran-biruni-completes-india",
@@ -2377,7 +2377,7 @@
           "sourceIds": [
             "src-iranica-biruni-i"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         }
       ]
     },
@@ -2418,7 +2418,7 @@
           "sourceIds": [
             "src-britannica-indus-civilization"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "india-gupta",
@@ -2452,7 +2452,7 @@
           "sourceIds": [
             "src-britannica-gupta-dynasty"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         }
       ],
       "events": [
@@ -2475,7 +2475,7 @@
             "src-livius-person-porus",
             "src-livius-place-taxila"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "india-treaty-of-seleucus-and-chandragupta",
@@ -2496,7 +2496,7 @@
             "src-livius-place-gandara",
             "src-livius-dynasty-maurya"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "india-greeks-invade-punjab",
@@ -2517,7 +2517,7 @@
             "src-livius-place-taxila",
             "src-livius-place-gandara"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "india-faxian-in-india",
@@ -2542,7 +2542,7 @@
           "sourceIds": [
             "src-britannica-gupta-dynasty"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "india-harsha-envoy-to-china",
@@ -2562,7 +2562,7 @@
           "sourceIds": [
             "src-britannica-harsha"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         }
       ]
     },
@@ -2611,7 +2611,7 @@
           "sourceIds": [
             "src-britannica-history-of-china-prehistory"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "china-yangshao",
@@ -2643,7 +2643,7 @@
           "sourceIds": [
             "src-britannica-yangshao-culture"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "china-hongshan",
@@ -2678,7 +2678,7 @@
             "src-britannica-hongshan-culture",
             "src-britannica-history-of-china-prehistory"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "china-liangzhu",
@@ -2713,7 +2713,7 @@
             "src-britannica-hongshan-culture",
             "src-britannica-history-of-china-prehistory"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "china-longshan",
@@ -2747,7 +2747,7 @@
           "sourceIds": [
             "src-britannica-longshan-culture"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "china-xia",
@@ -2786,7 +2786,7 @@
             "src-afe-timeline",
             "src-hawaii-early-china"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "china-erlitou",
@@ -2818,7 +2818,7 @@
           "sourceIds": [
             "src-britannica-erlitou-culture"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "china-western-zhou",
@@ -2857,7 +2857,7 @@
             "src-afe-keypoints",
             "src-si-zhou"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "china-eastern-zhou",
@@ -2902,7 +2902,7 @@
             "src-hawaii-early-china",
             "src-si-zhou"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "china-spring-and-autumn",
@@ -2940,7 +2940,7 @@
             "src-afe-timeline",
             "src-afe-keypoints"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "china-warring-states",
@@ -2980,7 +2980,7 @@
             "src-uw-marquis-yi",
             "src-si-zhou"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "china-three-kingdoms",
@@ -3019,7 +3019,7 @@
             "src-afe-timeline",
             "src-afe-keypoints"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "china-western-jin",
@@ -3058,7 +3058,7 @@
             "src-si-period-of-division",
             "src-britannica-wudi-emperor-of-jin-dynasty"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "china-sixteen-kingdoms",
@@ -3091,7 +3091,7 @@
             "src-britannica-history-of-china-six-dynasties",
             "src-si-period-of-division"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "china-eastern-jin",
@@ -3123,7 +3123,7 @@
           "sourceIds": [
             "src-britannica-history-of-china-six-dynasties"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "china-northern-wei",
@@ -3162,7 +3162,7 @@
             "src-afe-keypoints",
             "src-si-period-of-division"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "china-southern-dynasties",
@@ -3194,7 +3194,7 @@
           "sourceIds": [
             "src-britannica-history-of-china-six-dynasties"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "china-sui",
@@ -3227,7 +3227,7 @@
             "src-britannica-sui-dynasty",
             "src-afe-timeline"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "china-tang",
@@ -3261,7 +3261,7 @@
             "src-si-tang",
             "src-britannica-history-of-china-tang"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "china-late-tang",
@@ -3293,7 +3293,7 @@
           "sourceIds": [
             "src-britannica-history-of-china-tang"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "china-five-dynasties",
@@ -3325,7 +3325,7 @@
           "sourceIds": [
             "src-britannica-history-of-china-five-dynasties"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "china-northern-song",
@@ -3357,7 +3357,7 @@
           "sourceIds": [
             "src-britannica-history-of-china-five-dynasties"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         }
       ],
       "events": [
@@ -3385,7 +3385,7 @@
             "src-uw-count-of-yu",
             "src-hawaii-early-china"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "china-fall-of-western-zhou",
@@ -3405,7 +3405,7 @@
           "sourceIds": [
             "src-afe-timeline"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "china-qin-unification",
@@ -3426,7 +3426,7 @@
             "src-major-cook-9",
             "src-afe-timeline"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "china-fall-of-qin",
@@ -3452,7 +3452,7 @@
             "src-major-cook-9",
             "src-eno-early-han"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "china-zhang-qian-mission",
@@ -3479,7 +3479,7 @@
             "src-eno-wudi",
             "src-livius-place-silk-road"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "china-han-restoration",
@@ -3499,7 +3499,7 @@
           "sourceIds": [
             "src-decrespigny-later-han"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "china-expedition-against-xiongnu",
@@ -3519,7 +3519,7 @@
           "sourceIds": [
             "src-hill-hou-hanshu"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "china-gan-ying-mission",
@@ -3540,7 +3540,7 @@
             "src-hill-hou-hanshu",
             "src-decrespigny-later-han"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "china-qiang-rebellion",
@@ -3565,7 +3565,7 @@
           "sourceIds": [
             "src-decrespigny-later-han"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "china-roman-envoys-166",
@@ -3585,7 +3585,7 @@
           "sourceIds": [
             "src-decrespigny-later-han"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "china-yellow-turbans",
@@ -3606,7 +3606,7 @@
             "src-decrespigny-later-han",
             "src-britannica-history-of-china-six-dynasties"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "china-dong-zhuo-takes-power",
@@ -3626,7 +3626,7 @@
           "sourceIds": [
             "src-decrespigny-later-han"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "china-battle-of-guandu",
@@ -3646,7 +3646,7 @@
           "sourceIds": [
             "src-decrespigny-later-han"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "china-red-cliffs",
@@ -3666,7 +3666,7 @@
           "sourceIds": [
             "src-decrespigny-later-han"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "china-end-of-han",
@@ -3688,7 +3688,7 @@
             "src-britannica-cao-pi",
             "src-britannica-history-of-china-six-dynasties"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "china-wei-conquers-shu",
@@ -3714,7 +3714,7 @@
             "src-britannica-history-of-china-six-dynasties",
             "src-britannica-wudi-emperor-of-jin-dynasty"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "china-jin-legal-code",
@@ -3734,7 +3734,7 @@
           "sourceIds": [
             "src-britannica-jin-dynasty"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "china-jin-reunifies-china",
@@ -3756,7 +3756,7 @@
             "src-britannica-wudi-emperor-of-jin-dynasty",
             "src-si-period-of-division"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "china-fall-of-luoyang-311",
@@ -3777,7 +3777,7 @@
           "sourceIds": [
             "src-britannica-history-of-china-six-dynasties"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "china-fall-of-changan-316",
@@ -3799,7 +3799,7 @@
             "src-britannica-history-of-china-six-dynasties",
             "src-si-period-of-division"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "china-jin-surrender-316",
@@ -3819,7 +3819,7 @@
           "sourceIds": [
             "src-britannica-jin-dynasty"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "china-eastern-jin-at-jiankang",
@@ -3839,7 +3839,7 @@
           "sourceIds": [
             "src-britannica-history-of-china-six-dynasties"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "china-jin-reconquers-sichuan",
@@ -3859,7 +3859,7 @@
           "sourceIds": [
             "src-britannica-jin-dynasty"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "china-orchid-pavilion-gathering",
@@ -3879,7 +3879,7 @@
           "sourceIds": [
             "src-britannica-wang-xizhi"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "china-battle-of-fei-river",
@@ -3899,7 +3899,7 @@
           "sourceIds": [
             "src-britannica-jin-dynasty"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "china-landowner-uprising-400",
@@ -3924,7 +3924,7 @@
           "sourceIds": [
             "src-britannica-jin-dynasty"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "china-jin-northwest-campaign",
@@ -3949,7 +3949,7 @@
           "sourceIds": [
             "src-britannica-jin-dynasty"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "china-northern-wei-unifies-north",
@@ -3970,7 +3970,7 @@
             "src-si-period-of-division",
             "src-britannica-history-of-china-six-dynasties"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "china-equal-field-system",
@@ -3990,7 +3990,7 @@
           "sourceIds": [
             "src-britannica-xiaowendi"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "china-northern-zhou-reunifies-north",
@@ -4010,7 +4010,7 @@
           "sourceIds": [
             "src-britannica-history-of-china-six-dynasties"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "china-sui-reunifies-china",
@@ -4031,7 +4031,7 @@
             "src-britannica-history-of-china-six-dynasties",
             "src-britannica-sui-dynasty"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "china-sui-embassy-to-khusrau-ii",
@@ -4056,7 +4056,7 @@
           "sourceIds": [
             "src-iranica-chinese-iranian-i"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "china-grand-canal",
@@ -4076,7 +4076,7 @@
           "sourceIds": [
             "src-britannica-yangdi"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "china-sui-korean-wars",
@@ -4101,7 +4101,7 @@
           "sourceIds": [
             "src-britannica-yangdi"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "china-tang-founded",
@@ -4122,7 +4122,7 @@
             "src-britannica-gaozu-emperor-of-tang-dynasty",
             "src-britannica-tang-dynasty"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "china-xuanwu-gate",
@@ -4143,7 +4143,7 @@
             "src-britannica-taizong-emperor-of-tang-dynasty",
             "src-britannica-tang-dynasty"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "china-xuanzang-journey",
@@ -4169,7 +4169,7 @@
             "src-britannica-xuanzang",
             "src-afe-keypoints"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "china-yazdgard-iii-embassy-to-china",
@@ -4189,7 +4189,7 @@
           "sourceIds": [
             "src-iranica-chinese-iranian-i"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "china-korea-vassal-668",
@@ -4209,7 +4209,7 @@
           "sourceIds": [
             "src-britannica-gaozong-emperor-of-tang-dynasty"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "china-peroz-iii-at-the-tang-court",
@@ -4234,7 +4234,7 @@
           "sourceIds": [
             "src-iranica-chinese-iranian-i"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "china-wuhou-takes-throne",
@@ -4255,7 +4255,7 @@
             "src-britannica-gaozong-emperor-of-tang-dynasty",
             "src-britannica-wuhou"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "china-wuhou-abdicates",
@@ -4275,7 +4275,7 @@
           "sourceIds": [
             "src-britannica-wuhou"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "china-xuanzong-takes-power",
@@ -4295,7 +4295,7 @@
           "sourceIds": [
             "src-britannica-history-of-china-tang"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "china-battle-of-talas",
@@ -4316,7 +4316,7 @@
             "src-britannica-history-of-china-tang",
             "src-iranica-chinese-iranian-i"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "china-an-lushan-rebellion",
@@ -4341,7 +4341,7 @@
           "sourceIds": [
             "src-britannica-history-of-china-tang"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "china-rebels-take-changan",
@@ -4361,7 +4361,7 @@
           "sourceIds": [
             "src-britannica-history-of-china-tang"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "china-tibetans-loot-changan",
@@ -4381,7 +4381,7 @@
           "sourceIds": [
             "src-britannica-history-of-china-tang"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "china-dezong-tax-reform",
@@ -4401,7 +4401,7 @@
           "sourceIds": [
             "src-britannica-history-of-china-tang"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "china-sweet-dew-incident",
@@ -4421,7 +4421,7 @@
           "sourceIds": [
             "src-britannica-history-of-china-tang"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "china-suppression-of-buddhism",
@@ -4446,7 +4446,7 @@
           "sourceIds": [
             "src-britannica-history-of-china-tang"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "china-huang-chao-takes-changan",
@@ -4466,7 +4466,7 @@
           "sourceIds": [
             "src-britannica-history-of-china-tang"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "china-end-of-the-tang",
@@ -4486,7 +4486,7 @@
           "sourceIds": [
             "src-britannica-history-of-china-five-dynasties"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "china-founding-of-the-liao",
@@ -4506,7 +4506,7 @@
           "sourceIds": [
             "src-britannica-history-of-china-five-dynasties"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "china-founding-of-the-song",
@@ -4527,7 +4527,7 @@
             "src-britannica-history-of-china-five-dynasties",
             "src-britannica-taizu-emperor-of-song-dynasty"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "china-song-conquers-sichuan",
@@ -4547,7 +4547,7 @@
           "sourceIds": [
             "src-britannica-history-of-china-five-dynasties"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "china-wuyue-surrenders",
@@ -4567,7 +4567,7 @@
           "sourceIds": [
             "src-britannica-history-of-china-five-dynasties"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "china-song-conquers-northern-han",
@@ -4587,7 +4587,7 @@
           "sourceIds": [
             "src-britannica-history-of-china-five-dynasties"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "china-song-defeated-by-khitan",
@@ -4607,7 +4607,7 @@
           "sourceIds": [
             "src-britannica-history-of-china-five-dynasties"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         },
         {
           "key": "china-song-liao-peace",
@@ -4627,7 +4627,7 @@
           "sourceIds": [
             "src-britannica-history-of-china-five-dynasties"
           ],
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed"
         }
       ]
     }

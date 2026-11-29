@@ -1,0 +1,625 @@
+{
+  "schemaVersion": "dastan-pilot-0.2",
+  "datasetId": "end-of-the-cretaceous",
+  "worldId": "world-end-of-the-cretaceous",
+  "documentVersion": "0.1",
+  "preparedAt": "2026-11-29",
+  "status": "draft",
+  "subjectId": "event-kpg-mass-extinction",
+  "language": "en",
+  "spoilerPolicy": {
+    "kind": "minimum_reader_progress_level",
+    "levels": [
+      {
+        "level": 0,
+        "label": "Everything"
+      }
+    ],
+    "defaultLevel": 0
+  },
+  "publication": {
+    "state": "published_revision",
+    "localDemoAllowed": true,
+    "publicReleaseApproved": true,
+    "revision": {
+      "number": 1,
+      "publishedAt": "2026-11-29"
+    },
+    "history": [
+      {
+        "number": 1,
+        "publishedAt": "2026-11-29",
+        "note": "The first publication, on the owner's decision D-104.",
+        "changes": []
+      }
+    ]
+  },
+  "inputContract": {
+    "rawDatasetPubliclyServable": false,
+    "reviewerFilesPubliclyServable": false
+  },
+  "sources": [
+    {
+      "id": "src-ics-chart-2024-12",
+      "title": "International Chronostratigraphic Chart, v 2024/12 – International Commission on Stratigraphy",
+      "url": "https://stratigraphy.org/ICSchart/ChronostratChart2024-12.pdf",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-29",
+      "spoilerLevel": 0,
+      "passageLocator": "Phanerozoic column: the numerical ages of the bases of the Paleogene (66.00 Ma), of the Cretaceous (143.1 ±0.6 Ma) and of the Neogene (23.04 Ma).",
+      "authors": [
+        "K.M. Cohen",
+        "N. Car"
+      ]
+    },
+    {
+      "id": "src-britannica-kt-extinction",
+      "title": "K–T extinction – Britannica",
+      "url": "https://www.britannica.com/science/K-T-extinction",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-29",
+      "spoilerLevel": 0,
+      "passageLocator": "The article itself, not the generated summaries above it."
+    },
+    {
+      "id": "src-britannica-chicxulub-crater",
+      "title": "Chicxulub crater – Britannica",
+      "url": "https://www.britannica.com/place/Chicxulub",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-29",
+      "spoilerLevel": 0,
+      "passageLocator": "The article itself, not its \"Top Questions\"."
+    },
+    {
+      "id": "src-britannica-cretaceous-period",
+      "title": "Cretaceous Period – Britannica",
+      "url": "https://www.britannica.com/science/Cretaceous-Period",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-29",
+      "spoilerLevel": 0,
+      "passageLocator": "The first paragraph of the article, not the generated summaries above it."
+    },
+    {
+      "id": "src-britannica-paleogene-period",
+      "title": "Paleogene Period – Britannica",
+      "url": "https://www.britannica.com/science/Paleogene-Period",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-29",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-berkeley-news-2019-deccan",
+      "title": "Asteroid or volcanos? Apportioning blame for the dinosaur extinction – Berkeley News, University of California, Berkeley",
+      "url": "https://news.berkeley.edu/2019/02/21/asteroid-or-volcanos-apportioning-blame-for-the-dinosaur-extinction/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-29",
+      "spoilerLevel": 0,
+      "publishedAt": "2019-02-21"
+    },
+    {
+      "id": "src-sprain-2019-deccan-tempo",
+      "title": "Sprain et al., The eruptive tempo of Deccan volcanism in relation to the Cretaceous-Paleogene boundary, Science 363 (2019) – accepted manuscript, NSF Public Access Repository",
+      "url": "https://par.nsf.gov/servlets/purl/10111636",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-29",
+      "spoilerLevel": 0,
+      "authors": [
+        "Courtney J. Sprain",
+        "Paul R. Renne",
+        "Loÿc Vanderkluysen",
+        "Kanchan Pande",
+        "Stephen Self",
+        "Tushar Mittal"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "id": "event-kpg-mass-extinction",
+      "type": "Event",
+      "kinds": [
+        "naturalEvent"
+      ],
+      "label": "The Cretaceous–Paleogene mass extinction",
+      "summary": "The mass extinction, also called the K–T extinction, in which roughly four in five animal species died out, among them all dinosaurs except the birds; it falls at or very near the boundary between the Cretaceous and the Paleogene, about 66 million years ago. The Chicxulub impact is widely thought to have caused it; what part the Deccan eruptions played is debated.",
+      "sourceIds": [
+        "src-britannica-kt-extinction",
+        "src-britannica-chicxulub-crater"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "K–T extinction",
+          "language": "en",
+          "kind": "alternative",
+          "sourceIds": [
+            "src-britannica-kt-extinction"
+          ]
+        },
+        {
+          "name": "K–Pg extinction",
+          "language": "en",
+          "kind": "alternative",
+          "sourceIds": [
+            "src-britannica-kt-extinction"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "fact": "happened",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "age",
+              "value": 66,
+              "unit": "millionYears",
+              "approximate": true
+            },
+            "sourceText": "about 66 million years ago"
+          },
+          "sourceIds": [
+            "src-britannica-kt-extinction"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "event-chicxulub-impact",
+      "type": "Event",
+      "kinds": [
+        "naturalEvent"
+      ],
+      "label": "The Chicxulub impact",
+      "summary": "An asteroid some 10 to 15 km across struck Earth where the Yucatán Peninsula lies today and left the Chicxulub crater. It happened once, at a moment that the dating places somewhere inside a window of about sixteen thousand years.",
+      "sourceIds": [
+        "src-britannica-chicxulub-crater",
+        "src-berkeley-news-2019-deccan"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "happened",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "age",
+              "value": 66.06,
+              "unit": "millionYears"
+            },
+            "latest": {
+              "frame": "age",
+              "value": 66.044,
+              "unit": "millionYears"
+            },
+            "sourceText": "66,052,000 years ago, give or take 8,000 years"
+          },
+          "sourceIds": [
+            "src-berkeley-news-2019-deccan"
+          ]
+        },
+        {
+          "fact": "where",
+          "entityId": "place-chicxulub-crater",
+          "sourceIds": [
+            "src-britannica-kt-extinction"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "event-kpg-boundary",
+      "type": "Event",
+      "kinds": [
+        "naturalEvent"
+      ],
+      "label": "The Cretaceous–Paleogene boundary",
+      "summary": "The level in the rocks, marked worldwide by a layer rich in iridium, where the Cretaceous ends and the Paleogene begins. Argon dating of an ash just above that layer in Montana gives its age with a stated uncertainty; the chart of the International Commission on Stratigraphy gives the rounded 66.00 million years.",
+      "sourceIds": [
+        "src-sprain-2019-deccan-tempo",
+        "src-ics-chart-2024-12"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "K–Pg boundary",
+          "language": "en",
+          "kind": "abbreviation",
+          "sourceIds": [
+            "src-britannica-kt-extinction"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "fact": "happened",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "age",
+              "value": 66.095,
+              "unit": "millionYears"
+            },
+            "latest": {
+              "frame": "age",
+              "value": 66.009,
+              "unit": "millionYears"
+            },
+            "sourceText": "66.052 ± 0.008/0.043 Ma (the wider figure includes external sources of uncertainty)"
+          },
+          "sourceIds": [
+            "src-sprain-2019-deccan-tempo"
+          ]
+        }
+      ],
+      "dated": [
+        {
+          "key": "dated-kpg-boundary-ics-age",
+          "label": "Numerical age of the base of the Paleogene on the chart of the ICS",
+          "summary": "The chart states the age to two decimals and with no uncertainty.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "age",
+              "value": 66,
+              "unit": "millionYears"
+            },
+            "sourceText": "66.00"
+          },
+          "sourceIds": [
+            "src-ics-chart-2024-12"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "reviewed",
+          "review": {
+            "by": "Shahram Vafadar",
+            "on": "2026-11-29",
+            "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+          }
+        }
+      ]
+    },
+    {
+      "id": "period-cretaceous",
+      "type": "Period",
+      "kinds": [
+        "geologicPeriod"
+      ],
+      "label": "The Cretaceous Period",
+      "summary": "The last of the three periods of the Mesozoic and the longest period of the Phanerozoic. The current chart of the stratigraphic commission puts its base at 143.1 ± 0.6 million years; older works, Britannica among them, still give 145.0 million years. It ends at the boundary with the Paleogene.",
+      "sourceIds": [
+        "src-ics-chart-2024-12",
+        "src-britannica-cretaceous-period"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "began",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "age",
+              "value": 143.7,
+              "unit": "millionYears"
+            },
+            "latest": {
+              "frame": "age",
+              "value": 142.5,
+              "unit": "millionYears"
+            },
+            "sourceText": "143.1 ±0.6"
+          },
+          "sourceIds": [
+            "src-ics-chart-2024-12"
+          ]
+        },
+        {
+          "fact": "ended",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "age",
+              "value": 66,
+              "unit": "millionYears"
+            },
+            "sourceText": "66.00"
+          },
+          "sourceIds": [
+            "src-ics-chart-2024-12"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "period-paleogene",
+      "type": "Period",
+      "kinds": [
+        "geologicPeriod"
+      ],
+      "label": "The Paleogene Period",
+      "summary": "The oldest of the divisions of the Cenozoic, with the Paleocene, the Eocene and the Oligocene; it follows the Cretaceous and is followed by the Neogene.",
+      "sourceIds": [
+        "src-ics-chart-2024-12",
+        "src-britannica-paleogene-period"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "began",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "age",
+              "value": 66,
+              "unit": "millionYears"
+            },
+            "sourceText": "66.00"
+          },
+          "sourceIds": [
+            "src-ics-chart-2024-12"
+          ]
+        },
+        {
+          "fact": "ended",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "age",
+              "value": 23.04,
+              "unit": "millionYears"
+            },
+            "sourceText": "23.04"
+          },
+          "sourceIds": [
+            "src-ics-chart-2024-12"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "event-deccan-volcanism",
+      "type": "Event",
+      "kinds": [
+        "naturalEvent"
+      ],
+      "label": "The eruptions of the Deccan Traps",
+      "summary": "Flood basalt eruptions in what is now India that went on, almost without pause, through an interval of about a million years around the end of the Cretaceous. One dating study holds that about three quarters of the lava came after the boundary; another study of the same year placed the main pulses before it, and the share of the eruptions in the extinction is debated.",
+      "sourceIds": [
+        "src-sprain-2019-deccan-tempo",
+        "src-berkeley-news-2019-deccan",
+        "src-britannica-kt-extinction"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "happened",
+          "time": {
+            "kind": "period",
+            "start": {
+              "state": "known",
+              "at": {
+                "frame": "age",
+                "value": 66.413,
+                "unit": "millionYears",
+                "approximate": true
+              }
+            },
+            "end": {
+              "state": "known",
+              "at": {
+                "frame": "age",
+                "value": 65.422,
+                "unit": "millionYears",
+                "approximate": true
+              }
+            },
+            "continuity": "notAsserted",
+            "sourceText": "quasi-continuously for 991,000 years, from ~66.413 Ma ago to ~65.422 Ma ago"
+          },
+          "sourceIds": [
+            "src-sprain-2019-deccan-tempo"
+          ]
+        },
+        {
+          "fact": "where",
+          "entityId": "region-deccan-traps",
+          "sourceIds": [
+            "src-sprain-2019-deccan-tempo"
+          ]
+        }
+      ],
+      "dated": [
+        {
+          "key": "dated-deccan-main-phase-duration",
+          "label": "Length of the dated main phase of the eruptions",
+          "summary": "The span covers about 93 percent of the estimated volume of the lava, not all of it.",
+          "quantity": {
+            "value": 991000,
+            "unit": "years"
+          },
+          "sourceIds": [
+            "src-sprain-2019-deccan-tempo"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "reviewed",
+          "review": {
+            "by": "Shahram Vafadar",
+            "on": "2026-11-29",
+            "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+          }
+        }
+      ]
+    },
+    {
+      "id": "place-chicxulub-crater",
+      "type": "Place",
+      "kinds": [
+        "geologicFeature"
+      ],
+      "label": "The Chicxulub crater",
+      "summary": "A buried impact crater about 180 km wide on the northern coast of the Yucatán Peninsula, partly under the sea; it is named after the nearby town of Chicxulub Puerto and is one of the largest craters on Earth.",
+      "sourceIds": [
+        "src-britannica-chicxulub-crater",
+        "src-britannica-kt-extinction"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "partOf",
+          "entityId": "region-yucatan-peninsula",
+          "sourceIds": [
+            "src-britannica-chicxulub-crater"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "region-yucatan-peninsula",
+      "type": "Region",
+      "kinds": [
+        "land"
+      ],
+      "label": "The Yucatán Peninsula",
+      "summary": "The peninsula of present-day Mexico on whose northern coast the Chicxulub crater lies.",
+      "sourceIds": [
+        "src-britannica-chicxulub-crater"
+      ],
+      "spoilerLevel": 0
+    },
+    {
+      "id": "region-deccan-traps",
+      "type": "Region",
+      "kinds": [
+        "geologicFeature"
+      ],
+      "label": "The Deccan Traps",
+      "summary": "The great stack of lava flows that the Deccan eruptions left in what is now India.",
+      "sourceIds": [
+        "src-sprain-2019-deccan-tempo",
+        "src-britannica-kt-extinction"
+      ],
+      "spoilerLevel": 0
+    },
+    {
+      "id": "event-penfield-conference-1981",
+      "type": "Event",
+      "kinds": [
+        "discovery"
+      ],
+      "label": "Penfield and Camargo-Zanoguera present the buried crater",
+      "summary": "Research, not deep time: the Pemex geophysicist Glen Penfield and his supervisor Antonio Camargo-Zanoguera presented the circular structure at a conference and noted that it might be tied to the extinction; little notice was taken until Penfield and Alan Hildebrand worked together from 1990.",
+      "sourceIds": [
+        "src-britannica-chicxulub-crater"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "happened",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1981
+            }
+          },
+          "sourceIds": [
+            "src-britannica-chicxulub-crater"
+          ]
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "id": "relation-chicxulub-impact-during-cretaceous",
+      "from": "event-chicxulub-impact",
+      "to": "period-cretaceous",
+      "type": "during",
+      "directionality": "directed",
+      "label": "At the end of",
+      "sourceIds": [
+        "src-britannica-chicxulub-crater"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-chicxulub-impact-took-place-in-crater",
+      "from": "event-chicxulub-impact",
+      "to": "place-chicxulub-crater",
+      "type": "tookPlaceIn",
+      "directionality": "directed",
+      "label": "Left",
+      "sourceIds": [
+        "src-britannica-kt-extinction"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-chicxulub-crater-located-in-yucatan",
+      "from": "place-chicxulub-crater",
+      "to": "region-yucatan-peninsula",
+      "type": "locatedIn",
+      "directionality": "directed",
+      "label": "Off the coast of",
+      "sourceIds": [
+        "src-britannica-chicxulub-crater"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-deccan-volcanism-took-place-in-deccan-traps",
+      "from": "event-deccan-volcanism",
+      "to": "region-deccan-traps",
+      "type": "tookPlaceIn",
+      "directionality": "directed",
+      "label": "Built",
+      "sourceIds": [
+        "src-sprain-2019-deccan-tempo"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    }
+  ],
+  "events": [],
+  "media": []
+}

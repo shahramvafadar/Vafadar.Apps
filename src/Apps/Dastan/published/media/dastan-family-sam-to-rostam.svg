@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="910" height="492" viewBox="0 0 910 492" role="img" aria-label="The house of Sam to Rostam">
+<rect width="910" height="492" fill="#ffffff"/>
+<text x="455" y="34" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="20" fill="#173344">The house of Sam to Rostam</text>
+<text x="455" y="58" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#5A6870">Original explanatory diagram · Each line is a parentage stated in the collection</text>
+<path d="M125,144 C125,179 235,179 235,214" fill="none" stroke="#53736D" stroke-width="2"/>
+<path d="M345,144 C345,179 235,179 235,214" fill="none" stroke="#53736D" stroke-width="2"/>
+<path d="M565,144 C565,179 675,179 675,214" fill="none" stroke="#53736D" stroke-width="2"/>
+<path d="M785,144 C785,179 675,179 675,214" fill="none" stroke="#53736D" stroke-width="2"/>
+<path d="M235,278 C235,313 455,313 455,348" fill="none" stroke="#53736D" stroke-width="2"/>
+<path d="M675,278 C675,313 455,313 455,348" fill="none" stroke="#53736D" stroke-width="2"/>
+<rect x="30" y="80" width="190" height="64" rx="8" fill="#F0F6F5" stroke="#37756B" stroke-width="1.5"/>
+<text x="125" y="118" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#173344">Sam</text>
+<rect x="140" y="214" width="190" height="64" rx="8" fill="#F0F6F5" stroke="#37756B" stroke-width="1.5"/>
+<text x="235" y="252" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#173344">Zal</text>
+<rect x="250" y="80" width="190" height="64" rx="8" fill="#F0F6F5" stroke="#37756B" stroke-width="1.5"/>
+<text x="345" y="118" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#173344">The mother of Zal</text>
+<rect x="470" y="80" width="190" height="64" rx="8" fill="#F0F6F5" stroke="#37756B" stroke-width="1.5"/>
+<text x="565" y="118" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#173344">Mehrab</text>
+<rect x="580" y="214" width="190" height="64" rx="8" fill="#F0F6F5" stroke="#37756B" stroke-width="1.5"/>
+<text x="675" y="252" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#173344">Rudabeh</text>
+<rect x="690" y="80" width="190" height="64" rx="8" fill="#F0F6F5" stroke="#37756B" stroke-width="1.5"/>
+<text x="785" y="118" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#173344">Sindokht</text>
+<rect x="360" y="348" width="190" height="64" rx="8" fill="#F0F6F5" stroke="#37756B" stroke-width="1.5"/>
+<text x="455" y="386" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#173344">Rostam</text>
+</svg>

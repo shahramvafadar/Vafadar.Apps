@@ -1,8 +1,10 @@
 # Release candidate and owner actions – 2026-11-29
 
 What would become public if the owner and the editors decided to release, what it rests on, and what only the
-owner can do. Nothing here is released, approved or deployed: every collection and comparison of the library is
-an unapproved draft, and no host exists.
+owner can do. When written, nothing was released. **Later the same day the owner released the whole library as
+revision 1 (D-104, [`published/`](../../published/README.md)) – more than the smallest set proposed below.** Actions 2
+and 3 are settled by that decision; the kinds were corrected after a second review (two kinds of deep time added).
+No host exists, so nothing is deployed.
 
 ## The candidate
 

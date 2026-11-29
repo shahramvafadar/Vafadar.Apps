@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="1348" viewBox="0 0 1500 1348" role="img" aria-label="The places of the history of Armenia">
+<rect width="1500" height="1348" fill="#ffffff"/>
+<text x="750" y="34" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="20" fill="#173344">The places of the history of Armenia</text>
+<text x="750" y="58" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#5A6870">Original explanatory diagram · positions of the collection (Pleiades), equirectangular, no coastlines</text>
+<line x1="28.579732609959798" y1="80" x2="28.579732609959798" y2="1338" stroke="#E3ECEA"/><text x="31.579732609959798" y="1334" font-family="DejaVu Sans, sans-serif" font-size="11" fill="#8A989E">40°E</text>
+<line x1="1239.5853516760315" y1="80" x2="1239.5853516760315" y2="1338" stroke="#E3ECEA"/><text x="1242.5853516760315" y="1334" font-family="DejaVu Sans, sans-serif" font-size="11" fill="#8A989E">45°E</text>
+<line x1="0" y1="414.69773299748124" x2="1500" y2="414.69773299748124" stroke="#E3ECEA"/><text x="4" y="411.69773299748124" font-family="DejaVu Sans, sans-serif" font-size="11" fill="#8A989E">40°N</text>
+<circle cx="1136.7" cy="443.3" r="4" fill="#37756B"/><text x="1144.7" y="447.3" font-family="DejaVu Sans, sans-serif" font-size="12" fill="#173344">Artaxata</text>
+<circle cx="363.3" cy="904.7" r="4" fill="#37756B"/><text x="371.3" y="908.7" font-family="DejaVu Sans, sans-serif" font-size="12" fill="#173344">Tigranocerta</text>
+</svg>

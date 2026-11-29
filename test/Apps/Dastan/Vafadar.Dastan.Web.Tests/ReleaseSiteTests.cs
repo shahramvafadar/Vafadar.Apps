@@ -1,0 +1,85 @@
+using System.Net;
+using Microsoft.AspNetCore.Hosting;
+using Microsoft.Extensions.DependencyInjection;
+using Vafadar.Dastan.Data;
+using Vafadar.Dastan.Web.Site;
+
+namespace Vafadar.Dastan.Web.Tests;
+
+/// <summary>
+/// The published revisions of the library (`src/Apps/Dastan/published`, decision D-104): a site in the settings of
+/// the public, given that folder, starts with every collection and comparison of the library and shows them to
+/// everybody – each page names the revision, none says "local demonstration".
+/// </summary>
+public sealed class ReleaseSite : DemoSite
+{
+    /// <summary>Gets the folder of the published revisions in the repository.</summary>
+    public static string Folder { get; } = Path.GetFullPath(Path.Combine(LibrarySite.Library, "..", "published"));
+
+    protected override void ConfigureWebHost(IWebHostBuilder builder)
+    {
+        builder.UseEnvironment("Production");
+        builder.UseSetting("Dastan:Content", Folder);
+        builder.UseSetting("Dastan:Sample", string.Empty);
+    }
+}
+
+/// <summary>The released library, as the public gets it.</summary>
+public sealed class ReleaseSiteTests
+{
+    [Theory]
+    [InlineData("en")]
+    [InlineData("fa")]
+    public async Task Every_collection_and_comparison_of_the_library_is_shown_to_everybody(string language)
+    {
+        if (!Directory.Exists(Path.Combine(ReleaseSite.Folder, "samples")))
+        {
+            return;
+        }
+
+        using var site = new ReleaseSite();
+        var visitor = site.Visitor();
+        var library = site.Services.GetRequiredService<DastanLibrary>();
+
+        // Every collection of the working files has its revision, and nothing more.
+        Assert.Equal(LibrarySite.Collections.Count, library.Collections.Length);
+        Assert.Equal(Directory.EnumerateFiles(Path.Combine(LibrarySite.Library, "comparisons"), "*.json").Count(file => !Path.GetFileNameWithoutExtension(file).Contains('.', StringComparison.Ordinal)), library.Comparisons.Length);
+
+        foreach (var collection in library.Collections.Select(each => each.Collection))
+        {
+            var page = await visitor.Get($"/{language}/{collection}");
+            Assert.True(page.Status == HttpStatusCode.OK, $"{collection} answered {(int)page.Status}.");
+            Assert.DoesNotContain("noindex", page.Html, StringComparison.Ordinal);
+        }
+
+        foreach (var comparison in library.Comparisons)
+        {
+            var page = await visitor.Get($"/{language}/compare/{comparison.Id}");
+            Assert.True(page.Status == HttpStatusCode.OK, $"compare/{comparison.Id} answered {(int)page.Status}.");
+        }
+
+        var start = await visitor.Get($"/{language}/library");
+        Assert.Equal(HttpStatusCode.OK, start.Status);
+    }
+
+    [Fact]
+    public async Task A_released_page_names_its_revision_and_is_no_demonstration()
+    {
+        if (!Directory.Exists(Path.Combine(ReleaseSite.Folder, "samples")))
+        {
+            return;
+        }
+
+        using var site = new ReleaseSite();
+        var page = await site.Visitor().Get("/en/subject-rostam-and-sohrab");
+        if (page.Status == HttpStatusCode.NotFound)
+        {
+            var library = site.Services.GetRequiredService<DastanLibrary>();
+            page = await site.Visitor().Get($"/en/{library.Collections[0].Collection}");
+        }
+
+        Assert.Equal(HttpStatusCode.OK, page.Status);
+        Assert.Contains("revision 1", page.Html, StringComparison.OrdinalIgnoreCase);
+        Assert.DoesNotContain("local demonstration", page.Html, StringComparison.OrdinalIgnoreCase);
+    }
+}

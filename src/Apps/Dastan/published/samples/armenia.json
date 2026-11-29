@@ -1,0 +1,2481 @@
+{
+  "schemaVersion": "dastan-pilot-0.2",
+  "datasetId": "armenia",
+  "worldId": "world-armenia",
+  "subjectId": "subject-armenia",
+  "language": "en",
+  "spoilerPolicy": {
+    "kind": "minimum_reader_progress_level",
+    "levels": [
+      {
+        "level": 0,
+        "label": "Everything"
+      }
+    ],
+    "defaultLevel": 0
+  },
+  "publication": {
+    "state": "published_revision",
+    "localDemoAllowed": true,
+    "publicReleaseApproved": true,
+    "revision": {
+      "number": 1,
+      "publishedAt": "2026-11-29"
+    },
+    "history": [
+      {
+        "number": 1,
+        "publishedAt": "2026-11-29",
+        "note": "The first publication, on the owner's decision D-104.",
+        "changes": []
+      }
+    ]
+  },
+  "inputContract": {
+    "rawDatasetPubliclyServable": false,
+    "reviewerFilesPubliclyServable": false
+  },
+  "entities": [
+    {
+      "id": "subject-armenia",
+      "type": "Region",
+      "kinds": [
+        "land"
+      ],
+      "label": "Armenia",
+      "summary": "Ancient Armenia along the Araxes and the upper Tigris and Euphrates: a satrapy of the Achaemenids, a kingdom of the Orontids and Artaxiads, from Tigranes the Great a battleground between Rome and Parthia, under an Arsacid line the first Christian state, and divided between Rome and Persia.",
+      "sourceIds": [
+        "src-livius-place-armenia",
+        "src-livius-place-armenia-2"
+      ],
+      "spoilerLevel": 0,
+      "facts": []
+    },
+    {
+      "id": "office-king-of-armenia",
+      "type": "Office",
+      "kinds": [
+        "kingship"
+      ],
+      "label": "King of Armenia",
+      "summary": "The kingship of Armenia, from the Orontids to Tiridates III.",
+      "sourceIds": [
+        "src-livius-place-armenia",
+        "src-livius-place-armenia-2"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "partOf",
+          "entityId": "subject-armenia"
+        }
+      ]
+    },
+    {
+      "id": "dynasty-orontids",
+      "type": "Dynasty",
+      "kinds": [
+        "rulingHouse"
+      ],
+      "label": "The Orontids",
+      "summary": "The modern name of the rulers of Armenia between about 330 and 200 BCE, five names of whom are known.",
+      "sourceIds": [
+        "src-livius-dynasty-orontids"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "founded",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 330,
+              "approximate": true
+            }
+          }
+        },
+        {
+          "fact": "dissolved",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 200,
+              "approximate": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "dynasty-artaxiads",
+      "type": "Dynasty",
+      "kinds": [
+        "rulingHouse"
+      ],
+      "label": "The Artaxiads",
+      "summary": "The dynasty of kings of Armenia founded by Artaxias about 189 BCE, attested to the early first century CE.",
+      "sourceIds": [
+        "src-livius-dynasty-artaxiads"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "founded",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 189,
+              "approximate": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "period-achaemenid-armenia",
+      "type": "Period",
+      "kinds": [
+        "era"
+      ],
+      "label": "Achaemenid Armenia",
+      "summary": "Armenia as a satrapy of the Persian empire, from the mid-sixth century BCE until Alexander’s conquest.",
+      "sourceIds": [
+        "src-livius-place-armenia"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "began",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 550,
+              "approximate": true
+            }
+          }
+        },
+        {
+          "fact": "ended",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 330,
+              "approximate": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "period-orontid-armenia",
+      "type": "Period",
+      "kinds": [
+        "reign"
+      ],
+      "label": "Armenia of the Orontids",
+      "summary": "The autonomous Armenia of the Orontid rulers after Alexander, about 330 to 200 BCE.",
+      "sourceIds": [
+        "src-livius-dynasty-orontids"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "began",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 330,
+              "approximate": true
+            }
+          }
+        },
+        {
+          "fact": "ended",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 200,
+              "approximate": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "period-artaxiad-armenia",
+      "type": "Period",
+      "kinds": [
+        "reign"
+      ],
+      "label": "Armenia of the Artaxiads",
+      "summary": "Greater Armenia under the Artaxiad kings, from Artaxias about 189 BCE to Tigranes IV at the turn of the era.",
+      "sourceIds": [
+        "src-livius-place-armenia",
+        "src-livius-place-armenia-2"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "began",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 189,
+              "approximate": true
+            }
+          }
+        },
+        {
+          "fact": "ended",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1
+            },
+            "latest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 2
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "period-armenia-between-rome-and-persia",
+      "type": "Period",
+      "kinds": [
+        "era"
+      ],
+      "label": "Armenia between Rome and Persia",
+      "summary": "From the Arsacid Tiridates, made king in 52 CE, to 428, when the Romans and Persians divided the ancient kingdom.",
+      "sourceIds": [
+        "src-livius-place-armenia-2"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "began",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 52
+            }
+          }
+        },
+        {
+          "fact": "ended",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 428
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "person-orontes-ii-of-armenia",
+      "type": "Person",
+      "kinds": [
+        "ruler"
+      ],
+      "label": "Orontes II",
+      "summary": "Probably appointed satrap of Armenia by Darius III; he led the Armenians at Gaugamela and remained in control afterwards, the first leader of autonomous Armenia, about 330 to 315 BCE.",
+      "sourceIds": [
+        "src-livius-place-armenia",
+        "src-livius-person-orontes-ii-of-armenia"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "unknown"
+          }
+        }
+      ]
+    },
+    {
+      "id": "person-orontes-iii-of-armenia",
+      "type": "Person",
+      "kinds": [
+        "ruler"
+      ],
+      "label": "Orontes III",
+      "summary": "An Orontid ruler of Armenia about 280 BCE, an opponent of the Seleucids.",
+      "sourceIds": [
+        "src-livius-place-armenia",
+        "src-livius-dynasty-orontids"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "unknown"
+          }
+        }
+      ]
+    },
+    {
+      "id": "person-samus-of-armenia",
+      "type": "Person",
+      "kinds": [
+        "ruler"
+      ],
+      "label": "Samus",
+      "summary": "An Orontid ruler about 260 BCE, named with his son Arsames in an inscription of Nemrud Dagi.",
+      "sourceIds": [
+        "src-livius-place-armenia",
+        "src-livius-dynasty-orontids"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "unknown"
+          }
+        }
+      ]
+    },
+    {
+      "id": "person-arsames-of-armenia",
+      "type": "Person",
+      "kinds": [
+        "ruler"
+      ],
+      "label": "Arsames",
+      "summary": "An Orontid ruler about 240 BCE, son of Samus, who opposed the Seleucids.",
+      "sourceIds": [
+        "src-livius-place-armenia",
+        "src-livius-dynasty-orontids"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "unknown"
+          }
+        }
+      ]
+    },
+    {
+      "id": "person-orontes-iv-of-armenia",
+      "type": "Person",
+      "kinds": [
+        "ruler"
+      ],
+      "label": "Orontes IV",
+      "summary": "The last Orontid ruler, about 220 to 200 BCE, after whom Armenia was divided by Artaxias and Zariadris, generals of Antiochus III.",
+      "sourceIds": [
+        "src-livius-place-armenia",
+        "src-livius-person-orontes-iv-of-armenia"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "unknown"
+          }
+        }
+      ]
+    },
+    {
+      "id": "person-artaxias-i-of-armenia",
+      "type": "Person",
+      "kinds": [
+        "ruler"
+      ],
+      "label": "Artaxias I",
+      "summary": "Founder of the Artaxiad dynasty and king of Greater Armenia from about 189 to 161 BCE, who proclaimed his independence after Antiochus III’s defeat by Rome and founded Artaxata on Hannibal’s advice.",
+      "sourceIds": [
+        "src-livius-place-armenia",
+        "src-livius-person-artaxias-of-armenia"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "Artaxias",
+          "language": "en",
+          "kind": "alternative"
+        }
+      ],
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "unknown"
+          }
+        }
+      ]
+    },
+    {
+      "id": "person-artavasdes-i-of-armenia",
+      "type": "Person",
+      "kinds": [
+        "ruler"
+      ],
+      "label": "Artavasdes I",
+      "summary": "Artaxiad king of Armenia from about 161 to 120 BCE.",
+      "sourceIds": [
+        "src-livius-place-armenia"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "unknown"
+          }
+        }
+      ]
+    },
+    {
+      "id": "person-tigranes-i-of-armenia",
+      "type": "Person",
+      "kinds": [
+        "ruler"
+      ],
+      "label": "Tigranes I",
+      "summary": "Artaxiad king of Armenia from about 120 to 95 BCE.",
+      "sourceIds": [
+        "src-livius-place-armenia"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "unknown"
+          }
+        }
+      ]
+    },
+    {
+      "id": "person-tigranes-ii-of-armenia",
+      "type": "Person",
+      "kinds": [
+        "ruler"
+      ],
+      "label": "Tigranes II the Great",
+      "summary": "King of Armenia from about 95 to 55 BCE, who reunited the two Armenias, briefly ruled the whole East, built Tigranocerta and was defeated by Lucullus and Pompey.",
+      "sourceIds": [
+        "src-livius-place-armenia"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "Tigranes the Great",
+          "language": "en",
+          "kind": "alternative"
+        }
+      ],
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "unknown"
+          }
+        }
+      ]
+    },
+    {
+      "id": "person-artavasdes-ii-of-armenia",
+      "type": "Person",
+      "kinds": [
+        "ruler"
+      ],
+      "label": "Artavasdes II",
+      "summary": "Son of Tigranes the Great, king from 55 to 34 BCE, who promised troops to Crassus, then sided with Parthia, and was taken by Mark Antony.",
+      "sourceIds": [
+        "src-livius-place-armenia",
+        "src-livius-person-artavasdes-ii-of-armenia"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "unknown"
+          }
+        }
+      ]
+    },
+    {
+      "id": "person-artaxias-ii-of-armenia",
+      "type": "Person",
+      "kinds": [
+        "ruler"
+      ],
+      "label": "Artaxias II",
+      "summary": "Son of Artavasdes II, king from 34 to 20 BCE, replaced on Augustus’ order by Tigranes III.",
+      "sourceIds": [
+        "src-livius-place-armenia",
+        "src-livius-place-armenia-2"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "unknown"
+          }
+        }
+      ]
+    },
+    {
+      "id": "person-tigranes-iii-of-armenia",
+      "type": "Person",
+      "kinds": [
+        "ruler"
+      ],
+      "label": "Tigranes III",
+      "summary": "King of Armenia from 20 to about 8 BCE, put on the throne by Tiberius for Augustus.",
+      "sourceIds": [
+        "src-livius-place-armenia-2"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "unknown"
+          }
+        }
+      ]
+    },
+    {
+      "id": "person-tiridates-i-of-armenia",
+      "type": "Person",
+      "kinds": [
+        "ruler"
+      ],
+      "label": "Tiridates I",
+      "summary": "Brother of the Parthian king Vologases I, made king of Armenia in 52 CE, driven out, and crowned again by Nero; king to about 80 CE.",
+      "sourceIds": [
+        "src-livius-place-armenia-2"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "Tiridates",
+          "language": "en",
+          "kind": "alternative"
+        }
+      ],
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "unknown"
+          }
+        }
+      ]
+    },
+    {
+      "id": "person-tiridates-iii-of-armenia",
+      "type": "Person",
+      "kinds": [
+        "ruler"
+      ],
+      "label": "Tiridates III",
+      "summary": "King of Armenia from about 298 to 330, converted by Gregory the Illuminator in 303: for the first time an entire state became Christian.",
+      "sourceIds": [
+        "src-livius-place-armenia-2"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "unknown"
+          }
+        }
+      ]
+    },
+    {
+      "id": "place-artaxata",
+      "type": "Place",
+      "kinds": [
+        "city",
+        "capital"
+      ],
+      "label": "Artaxata",
+      "summary": "The capital founded by Artaxias in 188 BCE on the advice of Hannibal; sacked by Corbulo in 58 CE.",
+      "sourceIds": [
+        "src-livius-place-armenia",
+        "src-livius-place-artaxata",
+        "src-pleiades-874361"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "founded",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 188
+            }
+          }
+        },
+        {
+          "fact": "partOf",
+          "entityId": "subject-armenia"
+        }
+      ],
+      "position": {
+        "latitude": 39.8819,
+        "longitude": 44.5752,
+        "precision": "approximate"
+      }
+    },
+    {
+      "id": "place-tigranocerta",
+      "type": "Place",
+      "kinds": [
+        "city",
+        "capital"
+      ],
+      "label": "Tigranocerta",
+      "summary": "The younger capital of Armenia on the Nymphius, built by Tigranes the Great.",
+      "sourceIds": [
+        "src-livius-place-armenia",
+        "src-pleiades-874774"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "partOf",
+          "entityId": "subject-armenia"
+        }
+      ],
+      "position": {
+        "latitude": 37.977,
+        "longitude": 41.382,
+        "precision": "approximate"
+      }
+    },
+    {
+      "id": "event-armenian-revolt-521",
+      "type": "Event",
+      "kinds": [
+        "revolt"
+      ],
+      "label": "The Armenian revolt against Darius",
+      "summary": "After the coup against Gaumata Armenia rebelled; Darius I sent two armies under Vaumisa and Dadarshi, who won five battles recorded at Behistun in 522 and 521 BCE.",
+      "sourceIds": [
+        "src-livius-place-armenia"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "happened",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 522
+            },
+            "latest": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 521
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "event-xenophon-crosses-armenia",
+      "type": "Event",
+      "kinds": [
+        "journey"
+      ],
+      "label": "The Ten Thousand cross Armenia",
+      "summary": "In 401/400 BCE the Greek mercenaries of Cyrus the Younger fought their way through Armenia to the Black Sea; Xenophon describes its villages.",
+      "sourceIds": [
+        "src-livius-place-armenia"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "happened",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 401
+            },
+            "latest": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 400
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "event-lucullus-and-pompey-defeat-tigranes",
+      "type": "Event",
+      "kinds": [
+        "war"
+      ],
+      "label": "Lucullus and Pompey defeat Tigranes",
+      "summary": "Drawn into the Third Mithridatic War, Tigranes the Great was defeated by the Roman generals Lucullus in 69 and Pompey in 66 BCE; his dynasty remained in power.",
+      "sourceIds": [
+        "src-livius-place-armenia"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "happened",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 69
+            },
+            "latest": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 66
+            }
+          }
+        },
+        {
+          "fact": "participant",
+          "entityId": "person-tigranes-ii-of-armenia"
+        }
+      ]
+    },
+    {
+      "id": "event-corbulo-sacks-artaxata",
+      "type": "Event",
+      "kinds": [
+        "siege"
+      ],
+      "label": "Corbulo sacks Artaxata",
+      "summary": "Vologases I’s installation of his brother Tiridates in Armenia led to war and to the sack of Artaxata by the Roman commander Corbulo in 58 CE.",
+      "sourceIds": [
+        "src-livius-place-armenia-2"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "happened",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 58
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "event-trajan-armenian-province",
+      "type": "Event",
+      "kinds": [
+        "conquest"
+      ],
+      "label": "Armenia a Roman province",
+      "summary": "Trajan occupied Armenia as a Roman province from 114 to 117 CE; Hadrian gave up the conquest.",
+      "sourceIds": [
+        "src-livius-place-armenia-2"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "happened",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 114
+            },
+            "latest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 117
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "event-conversion-of-armenia",
+      "type": "Event",
+      "kinds": [
+        "religiousEvent"
+      ],
+      "label": "Armenia becomes Christian",
+      "summary": "In 303 Gregory the Illuminator converted king Tiridates III: for the first time an entire state became Christian.",
+      "sourceIds": [
+        "src-livius-place-armenia-2"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "happened",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 303
+            }
+          }
+        },
+        {
+          "fact": "participant",
+          "entityId": "person-tiridates-iii-of-armenia"
+        }
+      ]
+    },
+    {
+      "id": "event-treaty-of-384",
+      "type": "Event",
+      "kinds": [
+        "treaty"
+      ],
+      "label": "The treaty of 384",
+      "summary": "The Roman emperor Theodosius recognised Persian influence in Armenia in a treaty with Shapur III in 384.",
+      "sourceIds": [
+        "src-livius-place-armenia-2"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "happened",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 384
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "event-end-of-armenian-kingdom",
+      "type": "Event",
+      "kinds": [
+        "fall"
+      ],
+      "label": "The end of the kingdom of Armenia",
+      "summary": "In 428 the Romans and Persians divided the ancient kingdom; its traditions survived in the Armenian Church, its alphabet and its histories.",
+      "sourceIds": [
+        "src-livius-place-armenia-2"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "happened",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 428
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "event-armenia-settlement",
+      "type": "Event",
+      "kinds": [
+        "treaty"
+      ],
+      "label": "The settlement over Armenia",
+      "summary": "After a Roman army surrendered to the Parthians at Rhandeia (about 62 CE), Rome and Vologases I agreed in 63 CE that his brother Tiridates would be king of Armenia.",
+      "sourceIds": [
+        "src-livius-person-vologases-i",
+        "src-livius-domitius-corbulo-domitius-corbulo-2"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "happened",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 63
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "event-division-of-armenia",
+      "type": "Event",
+      "kinds": [
+        "treaty"
+      ],
+      "label": "Armenia divided",
+      "summary": "In 387 Shapur III made peace with Rome, and Armenia was divided between the two empires.",
+      "sourceIds": [
+        "src-livius-person-shapur-iii",
+        "src-livius-person-bahram-iv"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "happened",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 387
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "id": "relation-orontes-ii-of-armenia-holder-of-king-of-armenia",
+      "from": "person-orontes-ii-of-armenia",
+      "to": "office-king-of-armenia",
+      "type": "holderOf",
+      "directionality": "directed",
+      "label": "King",
+      "sourceIds": [
+        "src-livius-place-armenia",
+        "src-livius-person-orontes-ii-of-armenia"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "time": {
+        "kind": "period",
+        "start": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "beforeCommonEra",
+            "year": 330,
+            "approximate": true
+          }
+        },
+        "end": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "beforeCommonEra",
+            "year": 315,
+            "approximate": true
+          }
+        },
+        "continuity": "notAsserted"
+      },
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-orontes-ii-of-armenia-member-of-orontids",
+      "from": "person-orontes-ii-of-armenia",
+      "to": "dynasty-orontids",
+      "type": "memberOf",
+      "directionality": "directed",
+      "label": "Member of the house",
+      "sourceIds": [
+        "src-livius-place-armenia",
+        "src-livius-person-orontes-ii-of-armenia"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-orontes-iii-of-armenia-holder-of-king-of-armenia",
+      "from": "person-orontes-iii-of-armenia",
+      "to": "office-king-of-armenia",
+      "type": "holderOf",
+      "directionality": "directed",
+      "label": "King",
+      "sourceIds": [
+        "src-livius-place-armenia",
+        "src-livius-dynasty-orontids"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "time": {
+        "kind": "period",
+        "start": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "beforeCommonEra",
+            "year": 280,
+            "approximate": true
+          }
+        },
+        "end": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "beforeCommonEra",
+            "year": 280,
+            "approximate": true
+          }
+        },
+        "continuity": "notAsserted"
+      },
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-orontes-iii-of-armenia-member-of-orontids",
+      "from": "person-orontes-iii-of-armenia",
+      "to": "dynasty-orontids",
+      "type": "memberOf",
+      "directionality": "directed",
+      "label": "Member of the house",
+      "sourceIds": [
+        "src-livius-place-armenia",
+        "src-livius-dynasty-orontids"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-samus-of-armenia-holder-of-king-of-armenia",
+      "from": "person-samus-of-armenia",
+      "to": "office-king-of-armenia",
+      "type": "holderOf",
+      "directionality": "directed",
+      "label": "King",
+      "sourceIds": [
+        "src-livius-place-armenia",
+        "src-livius-dynasty-orontids"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "time": {
+        "kind": "period",
+        "start": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "beforeCommonEra",
+            "year": 260,
+            "approximate": true
+          }
+        },
+        "end": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "beforeCommonEra",
+            "year": 260,
+            "approximate": true
+          }
+        },
+        "continuity": "notAsserted"
+      },
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-samus-of-armenia-member-of-orontids",
+      "from": "person-samus-of-armenia",
+      "to": "dynasty-orontids",
+      "type": "memberOf",
+      "directionality": "directed",
+      "label": "Member of the house",
+      "sourceIds": [
+        "src-livius-place-armenia",
+        "src-livius-dynasty-orontids"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-arsames-of-armenia-holder-of-king-of-armenia",
+      "from": "person-arsames-of-armenia",
+      "to": "office-king-of-armenia",
+      "type": "holderOf",
+      "directionality": "directed",
+      "label": "King",
+      "sourceIds": [
+        "src-livius-place-armenia",
+        "src-livius-dynasty-orontids"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "time": {
+        "kind": "period",
+        "start": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "beforeCommonEra",
+            "year": 240,
+            "approximate": true
+          }
+        },
+        "end": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "beforeCommonEra",
+            "year": 240,
+            "approximate": true
+          }
+        },
+        "continuity": "notAsserted"
+      },
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-arsames-of-armenia-member-of-orontids",
+      "from": "person-arsames-of-armenia",
+      "to": "dynasty-orontids",
+      "type": "memberOf",
+      "directionality": "directed",
+      "label": "Member of the house",
+      "sourceIds": [
+        "src-livius-place-armenia",
+        "src-livius-dynasty-orontids"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-orontes-iv-of-armenia-holder-of-king-of-armenia",
+      "from": "person-orontes-iv-of-armenia",
+      "to": "office-king-of-armenia",
+      "type": "holderOf",
+      "directionality": "directed",
+      "label": "King",
+      "sourceIds": [
+        "src-livius-place-armenia",
+        "src-livius-person-orontes-iv-of-armenia"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "time": {
+        "kind": "period",
+        "start": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "beforeCommonEra",
+            "year": 220,
+            "approximate": true
+          }
+        },
+        "end": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "beforeCommonEra",
+            "year": 200,
+            "approximate": true
+          }
+        },
+        "continuity": "notAsserted"
+      },
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-orontes-iv-of-armenia-member-of-orontids",
+      "from": "person-orontes-iv-of-armenia",
+      "to": "dynasty-orontids",
+      "type": "memberOf",
+      "directionality": "directed",
+      "label": "Member of the house",
+      "sourceIds": [
+        "src-livius-place-armenia",
+        "src-livius-person-orontes-iv-of-armenia"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-artaxias-i-of-armenia-holder-of-king-of-armenia",
+      "from": "person-artaxias-i-of-armenia",
+      "to": "office-king-of-armenia",
+      "type": "holderOf",
+      "directionality": "directed",
+      "label": "King",
+      "sourceIds": [
+        "src-livius-place-armenia",
+        "src-livius-person-artaxias-of-armenia"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "time": {
+        "kind": "period",
+        "start": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "beforeCommonEra",
+            "year": 189,
+            "approximate": true
+          }
+        },
+        "end": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "beforeCommonEra",
+            "year": 161,
+            "approximate": true
+          }
+        },
+        "continuity": "notAsserted"
+      },
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-artaxias-i-of-armenia-member-of-artaxiads",
+      "from": "person-artaxias-i-of-armenia",
+      "to": "dynasty-artaxiads",
+      "type": "memberOf",
+      "directionality": "directed",
+      "label": "Member of the house",
+      "sourceIds": [
+        "src-livius-place-armenia",
+        "src-livius-person-artaxias-of-armenia"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-artavasdes-i-of-armenia-holder-of-king-of-armenia",
+      "from": "person-artavasdes-i-of-armenia",
+      "to": "office-king-of-armenia",
+      "type": "holderOf",
+      "directionality": "directed",
+      "label": "King",
+      "sourceIds": [
+        "src-livius-place-armenia"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "time": {
+        "kind": "period",
+        "start": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "beforeCommonEra",
+            "year": 161,
+            "approximate": true
+          }
+        },
+        "end": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "beforeCommonEra",
+            "year": 120,
+            "approximate": true
+          }
+        },
+        "continuity": "notAsserted"
+      },
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-artavasdes-i-of-armenia-member-of-artaxiads",
+      "from": "person-artavasdes-i-of-armenia",
+      "to": "dynasty-artaxiads",
+      "type": "memberOf",
+      "directionality": "directed",
+      "label": "Member of the house",
+      "sourceIds": [
+        "src-livius-place-armenia"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-tigranes-i-of-armenia-holder-of-king-of-armenia",
+      "from": "person-tigranes-i-of-armenia",
+      "to": "office-king-of-armenia",
+      "type": "holderOf",
+      "directionality": "directed",
+      "label": "King",
+      "sourceIds": [
+        "src-livius-place-armenia"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "time": {
+        "kind": "period",
+        "start": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "beforeCommonEra",
+            "year": 120,
+            "approximate": true
+          }
+        },
+        "end": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "beforeCommonEra",
+            "year": 95,
+            "approximate": true
+          }
+        },
+        "continuity": "notAsserted"
+      },
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-tigranes-i-of-armenia-member-of-artaxiads",
+      "from": "person-tigranes-i-of-armenia",
+      "to": "dynasty-artaxiads",
+      "type": "memberOf",
+      "directionality": "directed",
+      "label": "Member of the house",
+      "sourceIds": [
+        "src-livius-place-armenia"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-tigranes-ii-of-armenia-holder-of-king-of-armenia",
+      "from": "person-tigranes-ii-of-armenia",
+      "to": "office-king-of-armenia",
+      "type": "holderOf",
+      "directionality": "directed",
+      "label": "King",
+      "sourceIds": [
+        "src-livius-place-armenia"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "time": {
+        "kind": "period",
+        "start": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "beforeCommonEra",
+            "year": 95,
+            "approximate": true
+          }
+        },
+        "end": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "beforeCommonEra",
+            "year": 55,
+            "approximate": true
+          }
+        },
+        "continuity": "notAsserted"
+      },
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-tigranes-ii-of-armenia-member-of-artaxiads",
+      "from": "person-tigranes-ii-of-armenia",
+      "to": "dynasty-artaxiads",
+      "type": "memberOf",
+      "directionality": "directed",
+      "label": "Member of the house",
+      "sourceIds": [
+        "src-livius-place-armenia",
+        "src-britannica-tigranes-ii-the-great"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-artavasdes-ii-of-armenia-holder-of-king-of-armenia",
+      "from": "person-artavasdes-ii-of-armenia",
+      "to": "office-king-of-armenia",
+      "type": "holderOf",
+      "directionality": "directed",
+      "label": "King",
+      "sourceIds": [
+        "src-livius-place-armenia",
+        "src-livius-person-artavasdes-ii-of-armenia"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "time": {
+        "kind": "period",
+        "start": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "beforeCommonEra",
+            "year": 55
+          }
+        },
+        "end": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "beforeCommonEra",
+            "year": 34
+          }
+        },
+        "continuity": "notAsserted"
+      },
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-artavasdes-ii-of-armenia-member-of-artaxiads",
+      "from": "person-artavasdes-ii-of-armenia",
+      "to": "dynasty-artaxiads",
+      "type": "memberOf",
+      "directionality": "directed",
+      "label": "Member of the house",
+      "sourceIds": [
+        "src-livius-place-armenia",
+        "src-livius-person-artavasdes-ii-of-armenia"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-artaxias-ii-of-armenia-holder-of-king-of-armenia",
+      "from": "person-artaxias-ii-of-armenia",
+      "to": "office-king-of-armenia",
+      "type": "holderOf",
+      "directionality": "directed",
+      "label": "King",
+      "sourceIds": [
+        "src-livius-place-armenia",
+        "src-livius-place-armenia-2"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "time": {
+        "kind": "period",
+        "start": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "beforeCommonEra",
+            "year": 34
+          }
+        },
+        "end": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "beforeCommonEra",
+            "year": 20
+          }
+        },
+        "continuity": "notAsserted"
+      },
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-artaxias-ii-of-armenia-member-of-artaxiads",
+      "from": "person-artaxias-ii-of-armenia",
+      "to": "dynasty-artaxiads",
+      "type": "memberOf",
+      "directionality": "directed",
+      "label": "Member of the house",
+      "sourceIds": [
+        "src-livius-place-armenia",
+        "src-livius-place-armenia-2"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-tigranes-iii-of-armenia-holder-of-king-of-armenia",
+      "from": "person-tigranes-iii-of-armenia",
+      "to": "office-king-of-armenia",
+      "type": "holderOf",
+      "directionality": "directed",
+      "label": "King",
+      "sourceIds": [
+        "src-livius-place-armenia-2"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "time": {
+        "kind": "period",
+        "start": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "beforeCommonEra",
+            "year": 20
+          }
+        },
+        "end": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "beforeCommonEra",
+            "year": 8,
+            "approximate": true
+          }
+        },
+        "continuity": "notAsserted"
+      },
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-tigranes-iii-of-armenia-member-of-artaxiads",
+      "from": "person-tigranes-iii-of-armenia",
+      "to": "dynasty-artaxiads",
+      "type": "memberOf",
+      "directionality": "directed",
+      "label": "Member of the house",
+      "sourceIds": [
+        "src-livius-place-armenia-2",
+        "src-livius-tigranes-iii"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-tiridates-i-of-armenia-holder-of-king-of-armenia",
+      "from": "person-tiridates-i-of-armenia",
+      "to": "office-king-of-armenia",
+      "type": "holderOf",
+      "directionality": "directed",
+      "label": "King",
+      "sourceIds": [
+        "src-livius-place-armenia-2"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "time": {
+        "kind": "period",
+        "start": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 63
+          }
+        },
+        "end": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 80,
+            "approximate": true
+          }
+        },
+        "continuity": "notAsserted"
+      },
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-tiridates-iii-of-armenia-holder-of-king-of-armenia",
+      "from": "person-tiridates-iii-of-armenia",
+      "to": "office-king-of-armenia",
+      "type": "holderOf",
+      "directionality": "directed",
+      "label": "King",
+      "sourceIds": [
+        "src-livius-place-armenia-2"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "time": {
+        "kind": "period",
+        "start": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 298,
+            "approximate": true
+          }
+        },
+        "end": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 330
+          }
+        },
+        "continuity": "notAsserted"
+      },
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-artavasdes-i-of-armenia-successor-of-artaxias-i-of-armenia",
+      "from": "person-artavasdes-i-of-armenia",
+      "to": "person-artaxias-i-of-armenia",
+      "type": "successorOf",
+      "directionality": "directed",
+      "label": "Successor of",
+      "sourceIds": [
+        "src-livius-place-armenia"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-tigranes-i-of-armenia-successor-of-artavasdes-i-of-armenia",
+      "from": "person-tigranes-i-of-armenia",
+      "to": "person-artavasdes-i-of-armenia",
+      "type": "successorOf",
+      "directionality": "directed",
+      "label": "Successor of",
+      "sourceIds": [
+        "src-livius-place-armenia"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-tigranes-ii-of-armenia-successor-of-tigranes-i-of-armenia",
+      "from": "person-tigranes-ii-of-armenia",
+      "to": "person-tigranes-i-of-armenia",
+      "type": "successorOf",
+      "directionality": "directed",
+      "label": "Successor of",
+      "sourceIds": [
+        "src-livius-place-armenia"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-artavasdes-ii-of-armenia-successor-of-tigranes-ii-of-armenia",
+      "from": "person-artavasdes-ii-of-armenia",
+      "to": "person-tigranes-ii-of-armenia",
+      "type": "successorOf",
+      "directionality": "directed",
+      "label": "Successor of",
+      "sourceIds": [
+        "src-livius-place-armenia"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-artaxias-ii-of-armenia-successor-of-artavasdes-ii-of-armenia",
+      "from": "person-artaxias-ii-of-armenia",
+      "to": "person-artavasdes-ii-of-armenia",
+      "type": "successorOf",
+      "directionality": "directed",
+      "label": "Successor of",
+      "sourceIds": [
+        "src-livius-place-armenia"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-orontes-iii-of-armenia-successor-of-orontes-ii-of-armenia",
+      "from": "person-orontes-iii-of-armenia",
+      "to": "person-orontes-ii-of-armenia",
+      "type": "successorOf",
+      "directionality": "directed",
+      "label": "Successor of",
+      "sourceIds": [
+        "src-livius-place-armenia"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-tigranes-ii-of-armenia-parent-of-artavasdes-ii-of-armenia",
+      "from": "person-tigranes-ii-of-armenia",
+      "to": "person-artavasdes-ii-of-armenia",
+      "type": "parentOf",
+      "directionality": "directed",
+      "label": "Father of",
+      "sourceIds": [
+        "src-livius-person-artavasdes-ii-of-armenia"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-artavasdes-ii-of-armenia-parent-of-artaxias-ii-of-armenia",
+      "from": "person-artavasdes-ii-of-armenia",
+      "to": "person-artaxias-ii-of-armenia",
+      "type": "parentOf",
+      "directionality": "directed",
+      "label": "Father of",
+      "sourceIds": [
+        "src-livius-place-armenia-2"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-samus-of-armenia-parent-of-arsames-of-armenia",
+      "from": "person-samus-of-armenia",
+      "to": "person-arsames-of-armenia",
+      "type": "parentOf",
+      "directionality": "directed",
+      "label": "Father of",
+      "sourceIds": [
+        "src-livius-dynasty-orontids"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-artaxata-capital-of-subject-armenia",
+      "from": "place-artaxata",
+      "to": "subject-armenia",
+      "type": "capitalOf",
+      "directionality": "directed",
+      "label": "Capital of",
+      "sourceIds": [
+        "src-livius-place-armenia"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-artaxias-i-of-armenia-founder-of-artaxata",
+      "from": "person-artaxias-i-of-armenia",
+      "to": "place-artaxata",
+      "type": "founderOf",
+      "directionality": "directed",
+      "label": "Founder of",
+      "sourceIds": [
+        "src-livius-place-armenia"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-tigranes-ii-of-armenia-founder-of-tigranocerta",
+      "from": "person-tigranes-ii-of-armenia",
+      "to": "place-tigranocerta",
+      "type": "founderOf",
+      "directionality": "directed",
+      "label": "Founder of",
+      "sourceIds": [
+        "src-livius-place-armenia"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-tigranes-ii-of-armenia-participant-in-lucullus-and-pompey-defeat-tigranes",
+      "from": "person-tigranes-ii-of-armenia",
+      "to": "event-lucullus-and-pompey-defeat-tigranes",
+      "type": "participantIn",
+      "directionality": "directed",
+      "label": "Took part in",
+      "sourceIds": [
+        "src-livius-place-armenia"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-corbulo-sacks-artaxata-took-place-in-artaxata",
+      "from": "event-corbulo-sacks-artaxata",
+      "to": "place-artaxata",
+      "type": "tookPlaceIn",
+      "directionality": "directed",
+      "label": "Took place in",
+      "sourceIds": [
+        "src-livius-place-armenia-2"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-tiridates-iii-of-armenia-participant-in-conversion-of-armenia",
+      "from": "person-tiridates-iii-of-armenia",
+      "to": "event-conversion-of-armenia",
+      "type": "participantIn",
+      "directionality": "directed",
+      "label": "Took part in",
+      "sourceIds": [
+        "src-livius-place-armenia-2"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-livius-place-armenia",
+      "title": "Armenia – Livius",
+      "url": "https://www.livius.org/articles/place/armenia/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-livius-place-armenia-2",
+      "title": "Armenia (2) – Livius",
+      "url": "https://www.livius.org/articles/place/armenia/armenia-2/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-livius-dynasty-orontids",
+      "title": "Orontids – Livius",
+      "url": "https://www.livius.org/articles/dynasty/orontids/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-livius-dynasty-artaxiads",
+      "title": "Artaxiads – Livius",
+      "url": "https://www.livius.org/articles/dynasty/artaxiads/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-livius-person-orontes-ii-of-armenia",
+      "title": "Orontes II of Armenia – Livius",
+      "url": "https://www.livius.org/articles/person/orontes-ii-of-armenia/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-livius-person-orontes-iv-of-armenia",
+      "title": "Orontes IV of Armenia – Livius",
+      "url": "https://www.livius.org/articles/person/orontes-iv-of-armenia/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-livius-person-artaxias-of-armenia",
+      "title": "Artaxias of Armenia – Livius",
+      "url": "https://www.livius.org/articles/person/artaxias-of-armenia/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-livius-person-artavasdes-ii-of-armenia",
+      "title": "Artavasdes II of Armenia – Livius",
+      "url": "https://www.livius.org/articles/person/artavasdes-ii-of-armenia/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-livius-place-artaxata",
+      "title": "Artaxata – Livius",
+      "url": "https://www.livius.org/articles/place/artaxata/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-livius-person-vologases-i",
+      "title": "Vologases I – Livius",
+      "url": "https://www.livius.org/articles/person/vologases-i/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-livius-domitius-corbulo-domitius-corbulo-2",
+      "title": "Gnaeus Domitius Corbulo (2) – Livius",
+      "url": "https://www.livius.org/articles/person/domitius-corbulo/domitius-corbulo-2/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-livius-person-shapur-iii",
+      "title": "Shapur III – Livius",
+      "url": "https://www.livius.org/articles/person/shapur-iii/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-livius-person-bahram-iv",
+      "title": "Bahram IV – Livius",
+      "url": "https://www.livius.org/articles/person/bahram-iv/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-pleiades-874361",
+      "title": "Pleiades: Artaxata",
+      "url": "https://pleiades.stoa.org/places/874361",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-pleiades-874774",
+      "title": "Pleiades: Tigranocerta/Cholimma/Chlomaron",
+      "url": "https://pleiades.stoa.org/places/874774",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-livius-tigranes-iii",
+      "title": "Tigranes III – Livius",
+      "url": "https://www.livius.org/articles/person/tigranes-iii/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-britannica-tigranes-ii-the-great",
+      "title": "Tigranes II the Great – Britannica",
+      "url": "https://www.britannica.com/biography/Tigranes-II-the-Great",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    }
+  ],
+  "events": [],
+  "media": [
+    {
+      "id": "media-dastan-map-armenia",
+      "type": "image",
+      "label": "The places of the history of Armenia",
+      "url": "../media/dastan-map-armenia.svg",
+      "sourceUrl": null,
+      "creator": "Original Dastan project diagram using geometric shapes and text",
+      "rights": {
+        "status": "original_project_content",
+        "license": null,
+        "statement": "Original explanatory map prepared for this project from the positions of the collection. No third-party map, artwork or photograph is included; cited source publications retain their own terms.",
+        "checkedAt": "2026-11-28"
+      },
+      "depictedEntityIds": [
+        "place-artaxata",
+        "place-tigranocerta"
+      ],
+      "depictedEventIds": [],
+      "depictedContext": {
+        "kind": "present_day_explanatory_diagram",
+        "worldId": "world-armenia",
+        "scope": "Where the places of the collection lie, by their positions; no borders, coastlines or dates.",
+        "calendarDate": null
+      },
+      "creationDate": {
+        "label": "2026-11-28",
+        "date": "2026-11-28",
+        "calendar": "Gregorian",
+        "precision": "day",
+        "approximate": false,
+        "refersTo": "diagram_creation",
+        "era": "CE"
+      },
+      "spoilerLevel": 0,
+      "status": "local_content_sample_created",
+      "sourceIds": [
+        "src-pleiades-874361",
+        "src-pleiades-874774"
+      ],
+      "caption": "A present-day map of the places of the history of Armenia, drawn from the positions of the collection.",
+      "altText": "Map of points: Artaxata (39.9° N, 44.6° E); Tigranocerta (38.0° N, 41.4° E).",
+      "altTextStatus": "project_authored_for_exact_diagram",
+      "deliveryStatus": "bundled_local_image_not_product_delivery_or_access_control",
+      "digitalCaptureDate": null,
+      "uploadDate": null,
+      "publicationDate": null,
+      "sharedAt": null,
+      "demoRenderEligibility": {
+        "allowed": true,
+        "reason": "Original local explanatory diagram; still requires the reader boundary."
+      },
+      "publicRenderEligibility": {
+        "allowed": true,
+        "reason": "Original project content; released for everybody on the owner's decision D-104 of 2026-11-29."
+      }
+    }
+  ]
+}

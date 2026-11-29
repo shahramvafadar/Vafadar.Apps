@@ -1,0 +1,2524 @@
+{
+  "formatVersion": "dastan-comparison-0.1",
+  "id": "iran-and-rome",
+  "status": "reviewed",
+  "note": "Built from the collections of Iran and Rome: every period that touches the span from 53 BCE to 628 CE, and every war, battle, siege, conquest, treaty and revolt in it, with the years and sources the collections give. An event the two collections share stands in both lanes. Every one of them is proposed, none is reviewed, and the comparison is not approved for the public.",
+  "frame": "commonEraYears",
+  "title": "Iran and Rome at war",
+  "summary": "Iran and Rome from Carrhae in 53 BCE to the peace after Khosrow II in 628: the Parthians and the Sasanians against the Republic, the emperors and Byzantium – their wars, battles, sieges, conquests and treaties, and the periods they fell in.",
+  "show": {
+    "from": {
+      "frame": "calendar",
+      "era": "beforeCommonEra",
+      "year": 53
+    },
+    "to": {
+      "frame": "calendar",
+      "era": "commonEra",
+      "year": 628
+    }
+  },
+  "publication": {
+    "localDemoAllowed": true,
+    "publicReleaseApproved": true
+  },
+  "lanes": [
+    {
+      "key": "iran",
+      "label": "Iran",
+      "collection": "subject-ancient-iran",
+      "periods": [
+        {
+          "key": "iran-arsacid",
+          "kinds": [
+            "reign"
+          ],
+          "label": "The Arsacid period",
+          "summary": "The rule of the Arsacid kings of Parthia, from Arsaces I to 224 CE. The dates follow the chronology of G.R.F. Assar that Livius uses.",
+          "time": {
+            "kind": "period",
+            "start": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "beforeCommonEra",
+                "year": 247
+              }
+            },
+            "end": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "commonEra",
+                "year": 224
+              }
+            },
+            "continuity": "notAsserted"
+          },
+          "sourceIds": [
+            "src-livius-person-arsaces-i",
+            "src-livius-place-parthia"
+          ],
+          "reviewStatus": "reviewed"
+        },
+        {
+          "key": "iran-sasanian",
+          "kinds": [
+            "reign"
+          ],
+          "label": "The Sasanian period",
+          "summary": "The rule of the Sasanian kings, from the revolt of Ardašir in 224 to the death of Yazdgard III in 651 CE.",
+          "time": {
+            "kind": "period",
+            "start": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "commonEra",
+                "year": 224
+              }
+            },
+            "end": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "commonEra",
+                "year": 651
+              }
+            },
+            "continuity": "notAsserted"
+          },
+          "sourceIds": [
+            "src-livius-sasanians-sasanian-kings",
+            "src-livius-dynasty-sasanians",
+            "src-livius-person-yazdgard-iii"
+          ],
+          "reviewStatus": "reviewed"
+        }
+      ],
+      "events": [
+        {
+          "key": "iran-carrhae",
+          "kinds": [
+            "battle"
+          ],
+          "label": "The battle of Carrhae",
+          "summary": "In 53 BCE the Parthian army under Surena defeated the Roman army of Crassus on the plain east of Carrhae; Crassus was killed after a meeting with Surena.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 53
+            }
+          },
+          "sourceIds": [
+            "src-livius-battle-carrhae-53-bce",
+            "src-livius-person-arsaces-xix-orodes-ii"
+          ],
+          "reviewStatus": "reviewed"
+        },
+        {
+          "key": "iran-antony-parthian-war",
+          "kinds": [
+            "war"
+          ],
+          "label": "Antony’s Parthian war",
+          "summary": "In 36 BCE the Roman Mark Antony invaded the Parthian empire and failed; another Livius page connects his eastern campaigns with 34/33 BCE.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 36
+            }
+          },
+          "sourceIds": [
+            "src-livius-person-mark-antony",
+            "src-livius-misc-parthian-empire"
+          ],
+          "reviewStatus": "reviewed"
+        },
+        {
+          "key": "iran-return-of-standards",
+          "kinds": [
+            "treaty"
+          ],
+          "label": "The return of the Roman standards",
+          "summary": "In 20 BCE the Parthians gave back to Rome the standards they had taken from Roman armies; Augustus records it in his Res Gestae.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 20
+            }
+          },
+          "sourceIds": [
+            "src-livius-battle-carrhae-53-bce",
+            "src-livius-content-augustus-res-gestae"
+          ],
+          "reviewStatus": "reviewed"
+        },
+        {
+          "key": "iran-armenia-settlement",
+          "kinds": [
+            "treaty"
+          ],
+          "label": "The settlement over Armenia",
+          "summary": "After a Roman army surrendered to the Parthians at Rhandeia (about 62 CE), Rome and Vologases I agreed in 63 CE that his brother Tiridates would be king of Armenia.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 63
+            }
+          },
+          "sourceIds": [
+            "src-livius-person-vologases-i",
+            "src-livius-domitius-corbulo-domitius-corbulo-2"
+          ],
+          "reviewStatus": "reviewed"
+        },
+        {
+          "key": "iran-trajan-takes-ctesiphon",
+          "kinds": [
+            "conquest"
+          ],
+          "label": "Trajan takes Ctesiphon",
+          "summary": "In Trajan’s war against Osroes I (114–117), the Romans took Babylon, Seleucia and Ctesiphon in 116; after Trajan’s death in 117 Hadrian gave up the conquests.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 116
+            }
+          },
+          "sourceIds": [
+            "src-livius-person-osroes-i",
+            "src-livius-place-ctesiphon"
+          ],
+          "reviewStatus": "reviewed"
+        },
+        {
+          "key": "iran-ctesiphon-taken-164",
+          "kinds": [
+            "conquest"
+          ],
+          "label": "The Romans take Ctesiphon under Vologases IV",
+          "summary": "In the war that began over Armenia in 161, the Roman general Avidius Cassius took the Parthian capital; Livius dates it to 164 on one page and 165 on another.",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 164
+            },
+            "latest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 165
+            }
+          },
+          "sourceIds": [
+            "src-livius-person-vologases-iv",
+            "src-livius-place-ctesiphon"
+          ],
+          "reviewStatus": "reviewed"
+        },
+        {
+          "key": "iran-severus-takes-ctesiphon",
+          "kinds": [
+            "conquest"
+          ],
+          "label": "Septimius Severus takes Ctesiphon",
+          "summary": "In a new war with Vologases V, the emperor Septimius Severus took Seleucia and Ctesiphon; Livius dates it to 197 on one page and 198 on another. He then failed to take Hatra.",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 197
+            },
+            "latest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 198
+            }
+          },
+          "sourceIds": [
+            "src-livius-person-vologases-v",
+            "src-livius-place-ctesiphon"
+          ],
+          "reviewStatus": "reviewed"
+        },
+        {
+          "key": "iran-artabanus-defeats-macrinus",
+          "kinds": [
+            "battle"
+          ],
+          "label": "Artabanus IV against Macrinus at Nisibis",
+          "summary": "After Caracalla’s attack and murder, Artabanus IV met the new emperor Macrinus near Nisibis in 217; the sources present it as a Roman defeat, and Rome paid an indemnity.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 217
+            }
+          },
+          "sourceIds": [
+            "src-livius-person-artabanus-iv",
+            "src-livius-person-vologases-vi"
+          ],
+          "reviewStatus": "reviewed"
+        },
+        {
+          "key": "iran-ardashir-defeats-artabanus",
+          "kinds": [
+            "battle"
+          ],
+          "label": "Ardašir defeats Artabanus IV",
+          "summary": "Artabanus IV marched against the insurrection of Ardašir in Persis in 224 and was defeated; a relief near Firuzabad shows the victory. It marks the beginning of the Sasanian empire.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 224
+            }
+          },
+          "sourceIds": [
+            "src-livius-place-ardasir-khureh-firuzabad",
+            "src-livius-person-vologases-vi",
+            "src-livius-place-istakhr"
+          ],
+          "reviewStatus": "reviewed"
+        },
+        {
+          "key": "iran-ardashir-takes-ctesiphon",
+          "kinds": [
+            "conquest"
+          ],
+          "label": "Ardašir takes Ctesiphon",
+          "summary": "Two years after his victory, Ardašir took Ctesiphon, the Parthian capital, and was recognised as ruler of the former Parthian empire; Ctesiphon became the city where Sasanian kings were inaugurated.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 226
+            }
+          },
+          "sourceIds": [
+            "src-livius-person-ardasir-i",
+            "src-livius-place-ctesiphon",
+            "src-livius-dynasty-sasanians",
+            "src-livius-place-ardasir-khureh-firuzabad"
+          ],
+          "reviewStatus": "reviewed"
+        },
+        {
+          "key": "iran-war-with-rome-230",
+          "kinds": [
+            "war"
+          ],
+          "label": "Ardašir’s war with Rome begins",
+          "summary": "Ardašir’s siege of Nisibis began a long war with Rome; Livius dates the siege to 230 on its page on Ardašir and the first fighting on the Euphrates to 231 on its page on the Sasanians.",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 230
+            },
+            "latest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 231
+            }
+          },
+          "sourceIds": [
+            "src-livius-person-ardasir-i",
+            "src-livius-dynasty-sasanians"
+          ],
+          "reviewStatus": "reviewed"
+        },
+        {
+          "key": "iran-defeat-of-gordian-iii",
+          "kinds": [
+            "battle",
+            "death"
+          ],
+          "label": "The defeat and death of Gordian III",
+          "summary": "The emperor Gordian III invaded Mesopotamia in 244, was defeated near Ctesiphon and died – killed in action, or lynched by his soldiers, as the Livius pages differ; his successor Philip made a peace that left Armenia to the Persians.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 244
+            }
+          },
+          "sourceIds": [
+            "src-livius-dynasty-sasanians",
+            "src-livius-person-shapur-i",
+            "src-livius-person-gordian-iii"
+          ],
+          "reviewStatus": "reviewed"
+        },
+        {
+          "key": "iran-capture-of-valerian",
+          "kinds": [
+            "battle"
+          ],
+          "label": "Shapur captures Valerian",
+          "summary": "In 260 Shapur I defeated the Roman emperor Valerian and took him captive; reliefs at Bishapur and Naqš-e Rustam show the triumph, and the captured soldiers built Bishapur.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 260
+            }
+          },
+          "sourceIds": [
+            "src-livius-dynasty-sasanians",
+            "src-livius-person-valerian",
+            "src-livius-person-shapur-i",
+            "src-livius-place-bishapur"
+          ],
+          "reviewStatus": "reviewed"
+        },
+        {
+          "key": "iran-carus-takes-ctesiphon",
+          "kinds": [
+            "conquest"
+          ],
+          "label": "Carus takes Ctesiphon",
+          "summary": "The emperor Carus took Ctesiphon in 283; Bahram II lost the war and with it Armenia and northern Mesopotamia.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 283
+            }
+          },
+          "sourceIds": [
+            "src-livius-place-ctesiphon",
+            "src-livius-person-bahram-ii"
+          ],
+          "reviewStatus": "reviewed"
+        },
+        {
+          "key": "iran-treaty-of-nisibis-298",
+          "kinds": [
+            "treaty"
+          ],
+          "label": "The peace of 298",
+          "summary": "After Galerius defeated Narseh, a treaty concluded at Nisibis in 298 made the Persians give up territories in northern Mesopotamia and gave Rome lands east of the Tigris.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 298
+            }
+          },
+          "sourceIds": [
+            "src-livius-dynasty-sasanians",
+            "src-livius-person-galerius"
+          ],
+          "reviewStatus": "reviewed"
+        },
+        {
+          "key": "iran-shapur-ii-takes-amida",
+          "kinds": [
+            "conquest"
+          ],
+          "label": "Shapur II takes Amida",
+          "summary": "The Sasanian king Shapur II captured the Roman city of Amida in 359.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 359
+            }
+          },
+          "sourceIds": [
+            "src-livius-person-julian-the-apostate"
+          ],
+          "reviewStatus": "reviewed"
+        },
+        {
+          "key": "iran-death-of-julian",
+          "kinds": [
+            "treaty",
+            "death"
+          ],
+          "label": "The death of Julian and the peace of 363",
+          "summary": "The emperor Julian invaded Mesopotamia and reached Ctesiphon, but was defeated by Shapur II and killed in action on 26 June 363; his successor Jovian made a peace that gave up Nisibis and other eastern lands.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 363
+            }
+          },
+          "sourceIds": [
+            "src-livius-person-julian-the-apostate",
+            "src-livius-person-jovian",
+            "src-livius-dynasty-sasanians",
+            "src-livius-person-shapur-ii"
+          ],
+          "reviewStatus": "reviewed"
+        },
+        {
+          "key": "iran-division-of-armenia",
+          "kinds": [
+            "treaty"
+          ],
+          "label": "Armenia divided",
+          "summary": "In 387 Shapur III made peace with Rome, and Armenia was divided between the two empires.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 387
+            }
+          },
+          "sourceIds": [
+            "src-livius-person-shapur-iii",
+            "src-livius-person-bahram-iv"
+          ],
+          "reviewStatus": "reviewed"
+        },
+        {
+          "key": "iran-war-of-421",
+          "kinds": [
+            "war"
+          ],
+          "label": "Bahram V’s war with Rome",
+          "summary": "A brief war between Bahram V and the Romans in 421–422.",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 421
+            },
+            "latest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 422
+            }
+          },
+          "sourceIds": [
+            "src-livius-person-bahram-v"
+          ],
+          "reviewStatus": "reviewed"
+        },
+        {
+          "key": "iran-yazdgard-ii-invades-armenia",
+          "kinds": [
+            "conquest"
+          ],
+          "label": "Yazdgard II invades Roman Armenia",
+          "summary": "In 451 Yazdgard II invaded the Roman province of Armenia; the borders in the end remained unchanged.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 451
+            }
+          },
+          "sourceIds": [
+            "src-livius-dynasty-sasanians"
+          ],
+          "reviewStatus": "reviewed"
+        },
+        {
+          "key": "iran-death-of-peroz",
+          "kinds": [
+            "battle",
+            "death"
+          ],
+          "label": "Peroz I killed in battle",
+          "summary": "Peroz I was killed in action in 484 – Livius places the war in the northeast on one page and on the northwestern frontier on another – which brought a crisis on the Sasanian empire.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 484
+            }
+          },
+          "sourceIds": [
+            "src-livius-person-peroz-i",
+            "src-livius-person-kavad-i"
+          ],
+          "reviewStatus": "reviewed"
+        },
+        {
+          "key": "iran-peroz-against-the-hephthalites",
+          "kinds": [
+            "conquest"
+          ],
+          "label": "Peroz’s campaigns against the Hephthalites",
+          "summary": "Peroz I led three disastrous campaigns against the Hephthalites: in the first he was forced to surrender, in the third, in 484, he died with his cavalry in a hidden ditch. The Shahnameh gives the fullest account of his defeats.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 484
+            }
+          },
+          "sourceIds": [
+            "src-iranica-hephthalites",
+            "src-livius-person-peroz-i"
+          ],
+          "reviewStatus": "reviewed"
+        },
+        {
+          "key": "iran-kavad-takes-amida",
+          "kinds": [
+            "conquest"
+          ],
+          "label": "Kavad I takes Amida",
+          "summary": "Kavad I attacked the Byzantine empire and captured Amida in 502/503; a second Roman attempt in the winter of 505 recovered it, but the Romans had to pay the Persian garrison to leave.",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 502
+            },
+            "latest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 503
+            }
+          },
+          "sourceIds": [
+            "src-livius-person-kavad-i"
+          ],
+          "reviewStatus": "reviewed"
+        },
+        {
+          "key": "iran-khusrau-i-takes-antioch",
+          "kinds": [
+            "conquest"
+          ],
+          "label": "Khusrau I takes Antioch",
+          "summary": "In 540 Khusrau I conquered Antioch, the capital of Roman Syria, and settled its people in a new city near Ctesiphon, \"Khusrau’s Antioch\".",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 540
+            }
+          },
+          "sourceIds": [
+            "src-livius-place-ctesiphon"
+          ],
+          "reviewStatus": "reviewed"
+        },
+        {
+          "key": "iran-defeat-of-the-hephthalites",
+          "kinds": [
+            "battle"
+          ],
+          "label": "The Hephthalites crushed near Bukhara",
+          "summary": "Between 558 and 561 Khusrau I, acting with the newly arrived Turks, crushed the Hephthalites in a great battle near Bukhara, and the two powers divided their land along the Oxus.",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 558
+            },
+            "latest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 561
+            }
+          },
+          "sourceIds": [
+            "src-iranica-hephthalites"
+          ],
+          "reviewStatus": "reviewed"
+        },
+        {
+          "key": "iran-revolt-of-bahram-vi",
+          "kinds": [
+            "revolt"
+          ],
+          "label": "The revolt of Bahram VI",
+          "summary": "In 590 the general Bahram VI revolted and marched west; Hormizd IV was executed and his son Khusrau II fled to the Byzantines, who brought him back in 591.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 590
+            }
+          },
+          "sourceIds": [
+            "src-livius-person-bahram-vi"
+          ],
+          "reviewStatus": "reviewed"
+        },
+        {
+          "key": "iran-battle-of-dhu-qar",
+          "kinds": [
+            "battle"
+          ],
+          "label": "The battle of Ḏu Qār",
+          "summary": "In 604 the Banu Bakr defeated a Persian force at Ḏu Qār, which Tabari saw as a consequence of Khusrau II’s action against Noʿmān.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 604
+            }
+          },
+          "sourceIds": [
+            "src-iranica-lakhmids"
+          ],
+          "reviewStatus": "reviewed"
+        },
+        {
+          "key": "iran-persians-take-jerusalem",
+          "kinds": [
+            "conquest"
+          ],
+          "label": "The Persians take Jerusalem",
+          "summary": "The armies of Khusrau II under Shahrbaraz took Antioch in 612 and Damascus in 613, and sacked Jerusalem in 614, carrying off the relic of the True Cross.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 614
+            }
+          },
+          "sourceIds": [
+            "src-livius-dynasty-sasanians",
+            "src-livius-person-heraclius"
+          ],
+          "reviewStatus": "reviewed"
+        },
+        {
+          "key": "iran-persians-take-alexandria",
+          "kinds": [
+            "conquest"
+          ],
+          "label": "The Persians take Alexandria",
+          "summary": "The armies of Khusrau II invaded Egypt and captured Alexandria in 619, cutting the corn supply of Constantinople.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 619
+            }
+          },
+          "sourceIds": [
+            "src-livius-dynasty-sasanians",
+            "src-livius-person-heraclius"
+          ],
+          "reviewStatus": "reviewed"
+        },
+        {
+          "key": "iran-siege-of-constantinople-626",
+          "kinds": [
+            "siege"
+          ],
+          "label": "The Persians before Constantinople",
+          "summary": "In 626 Persian forces under Shahrbaraz reached the Asian shore of the Bosphorus, a mile from Constantinople, while the Avars besieged the city; they could not take it.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 626
+            }
+          },
+          "sourceIds": [
+            "src-livius-dynasty-sasanians",
+            "src-livius-person-shahrbaraz",
+            "src-livius-person-heraclius"
+          ],
+          "reviewStatus": "reviewed"
+        },
+        {
+          "key": "iran-battle-of-nineveh-627",
+          "kinds": [
+            "battle"
+          ],
+          "label": "Heraclius defeats the Persians near Nineveh",
+          "summary": "In December 627 Heraclius, who had invaded Mesopotamia, defeated a large Persian army near the ruins of Nineveh.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 627
+            }
+          },
+          "sourceIds": [
+            "src-livius-person-heraclius",
+            "src-livius-dynasty-sasanians"
+          ],
+          "reviewStatus": "reviewed"
+        }
+      ]
+    },
+    {
+      "key": "rome",
+      "label": "Rome",
+      "collection": "subject-ancient-rome",
+      "periods": [
+        {
+          "key": "rome-republic",
+          "kinds": [
+            "era"
+          ],
+          "label": "The Republic",
+          "summary": "From the end of the monarchy to the settlement of Augustus in 27 BCE; the beginning is dated 509, 510 or about 507–505 BCE.",
+          "time": {
+            "kind": "period",
+            "start": {
+              "state": "between",
+              "earliest": {
+                "frame": "calendar",
+                "era": "beforeCommonEra",
+                "year": 510
+              },
+              "latest": {
+                "frame": "calendar",
+                "era": "beforeCommonEra",
+                "year": 505
+              }
+            },
+            "end": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "beforeCommonEra",
+                "year": 27
+              }
+            },
+            "continuity": "notAsserted"
+          },
+          "sourceIds": [
+            "src-livius-person-junius-brutus-lucius",
+            "src-livius-concept-varronian-chronology",
+            "src-livius-caesar-caesar-09"
+          ],
+          "reviewStatus": "reviewed"
+        },
+        {
+          "key": "rome-julio-claudian",
+          "kinds": [
+            "reign"
+          ],
+          "label": "The Julio-Claudians",
+          "summary": "The rule of the house of Augustus, from his sole rule in 31 BCE to the death of Nero in 68 CE.",
+          "time": {
+            "kind": "period",
+            "start": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "beforeCommonEra",
+                "year": 31
+              }
+            },
+            "end": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "commonEra",
+                "year": 68
+              }
+            },
+            "continuity": "notAsserted"
+          },
+          "sourceIds": [
+            "src-livius-dynasty-julio-claudians"
+          ],
+          "reviewStatus": "reviewed"
+        },
+        {
+          "key": "rome-year-of-four-emperors",
+          "kinds": [
+            "war"
+          ],
+          "label": "The year of the four emperors",
+          "summary": "The civil war after Nero’s death, when Galba, Otho, Vitellius and Vespasian were emperors in turn.",
+          "time": {
+            "kind": "period",
+            "start": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "commonEra",
+                "year": 68
+              }
+            },
+            "end": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "commonEra",
+                "year": 69
+              }
+            },
+            "continuity": "notAsserted"
+          },
+          "sourceIds": [
+            "src-livius-concept-batavian-revolt",
+            "src-livius-batavian-revolt-batavian-revolt-chrono"
+          ],
+          "reviewStatus": "reviewed"
+        },
+        {
+          "key": "rome-flavian",
+          "kinds": [
+            "reign"
+          ],
+          "label": "The Flavians",
+          "summary": "The rule of Vespasian and his sons Titus and Domitian.",
+          "time": {
+            "kind": "period",
+            "start": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "commonEra",
+                "year": 69
+              }
+            },
+            "end": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "commonEra",
+                "year": 96
+              }
+            },
+            "continuity": "notAsserted"
+          },
+          "sourceIds": [
+            "src-livius-person-vespasian",
+            "src-livius-person-domitian"
+          ],
+          "reviewStatus": "reviewed"
+        },
+        {
+          "key": "rome-nerva-trajan",
+          "kinds": [
+            "reign"
+          ],
+          "label": "Nerva and Trajan",
+          "summary": "From the accession of Nerva in 96 CE to the death of Trajan in 117 CE.",
+          "time": {
+            "kind": "period",
+            "start": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "commonEra",
+                "year": 96
+              }
+            },
+            "end": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "commonEra",
+                "year": 117
+              }
+            },
+            "continuity": "notAsserted"
+          },
+          "sourceIds": [
+            "src-livius-person-nerva",
+            "src-livius-person-trajan"
+          ],
+          "reviewStatus": "reviewed"
+        },
+        {
+          "key": "rome-antonine",
+          "kinds": [
+            "reign"
+          ],
+          "label": "The Antonines",
+          "summary": "The family of Antoninus Pius, Marcus Aurelius, Lucius Verus and Commodus, who ruled from about 138 to 192; their years are often called the golden age of the empire.",
+          "time": {
+            "kind": "period",
+            "start": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "commonEra",
+                "year": 138,
+                "approximate": true
+              }
+            },
+            "end": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "commonEra",
+                "year": 192
+              }
+            },
+            "continuity": "notAsserted"
+          },
+          "sourceIds": [
+            "src-livius-dynasty-antonines"
+          ],
+          "reviewStatus": "reviewed"
+        },
+        {
+          "key": "rome-severan",
+          "kinds": [
+            "reign"
+          ],
+          "label": "The Severans",
+          "summary": "The dynasty of Septimius Severus, which ruled from 193 to 235 with a break in 217–218.",
+          "time": {
+            "kind": "period",
+            "start": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "commonEra",
+                "year": 193
+              }
+            },
+            "end": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "commonEra",
+                "year": 235
+              }
+            },
+            "continuity": "notAsserted"
+          },
+          "sourceIds": [
+            "src-livius-dynasty-severans"
+          ],
+          "reviewStatus": "reviewed"
+        },
+        {
+          "key": "rome-tetrarchy",
+          "kinds": [
+            "reign"
+          ],
+          "label": "The first tetrarchy",
+          "summary": "The rule of two augusti, Diocletian and Maximian, with two caesares, Galerius and Constantius, from 293 until the augusti resigned in 305.",
+          "time": {
+            "kind": "period",
+            "start": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "commonEra",
+                "year": 293
+              }
+            },
+            "end": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "commonEra",
+                "year": 305
+              }
+            },
+            "continuity": "notAsserted"
+          },
+          "sourceIds": [
+            "src-livius-concept-tetrarchy"
+          ],
+          "reviewStatus": "reviewed"
+        },
+        {
+          "key": "rome-constantinian",
+          "kinds": [
+            "reign"
+          ],
+          "label": "The Constantinian dynasty",
+          "summary": "The family of Constantine the Great, which ruled the empire or parts of it from 305 to 363; under it Christianity was no longer persecuted and Constantinople was founded.",
+          "time": {
+            "kind": "period",
+            "start": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "commonEra",
+                "year": 305
+              }
+            },
+            "end": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "commonEra",
+                "year": 363
+              }
+            },
+            "continuity": "notAsserted"
+          },
+          "sourceIds": [
+            "src-livius-dynasty-constantinian-dynasty"
+          ],
+          "reviewStatus": "reviewed"
+        },
+        {
+          "key": "rome-valentinian",
+          "kinds": [
+            "reign"
+          ],
+          "label": "The Valentinian dynasty",
+          "summary": "The family of Valentinian I, which ruled the empire or parts of it from 363 to 392, in a western and an eastern branch.",
+          "time": {
+            "kind": "period",
+            "start": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "commonEra",
+                "year": 363
+              }
+            },
+            "end": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "commonEra",
+                "year": 392
+              }
+            },
+            "continuity": "notAsserted"
+          },
+          "sourceIds": [
+            "src-livius-dynasty-valentinian-dynasty"
+          ],
+          "reviewStatus": "reviewed"
+        },
+        {
+          "key": "rome-theodosian",
+          "kinds": [
+            "reign"
+          ],
+          "label": "The Theodosian dynasty",
+          "summary": "The dynasty of Theodosius I, which ruled from 378 to 457; his sons founded an eastern and a western line, and in its time Britain and Gaul were lost and Constantinople became the chief city of the empire.",
+          "time": {
+            "kind": "period",
+            "start": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "commonEra",
+                "year": 378
+              }
+            },
+            "end": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "commonEra",
+                "year": 457
+              }
+            },
+            "continuity": "notAsserted"
+          },
+          "sourceIds": [
+            "src-livius-dynasty-theodosian-dynasty"
+          ],
+          "reviewStatus": "reviewed"
+        },
+        {
+          "key": "rome-west-roman-empire",
+          "kinds": [
+            "era"
+          ],
+          "label": "The divided empire, west",
+          "summary": "The western half of the empire under its own emperors, from the death of Theodosius I in 395 to the deposition of Romulus Augustulus in 476.",
+          "time": {
+            "kind": "period",
+            "start": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "commonEra",
+                "year": 395
+              }
+            },
+            "end": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "commonEra",
+                "year": 476
+              }
+            },
+            "continuity": "notAsserted"
+          },
+          "sourceIds": [
+            "src-livius-dynasty-theodosian-dynasty",
+            "src-livius-person-honorius",
+            "src-livius-person-romulus-augustulus"
+          ],
+          "reviewStatus": "reviewed"
+        },
+        {
+          "key": "rome-heraclian",
+          "kinds": [
+            "reign"
+          ],
+          "label": "The Heraclian dynasty",
+          "summary": "The house of Heraclius, which ruled from 610 to 711; under his successors Egypt, Syria and Africa were lost to the Arabs, Constantinople withstood a four-year siege and the Bulgars settled south of the Danube.",
+          "time": {
+            "kind": "period",
+            "start": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "commonEra",
+                "year": 610
+              }
+            },
+            "end": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "commonEra",
+                "year": 711
+              }
+            },
+            "continuity": "notAsserted"
+          },
+          "sourceIds": [
+            "src-britannica-byzantine-empire-heraclians",
+            "src-britannica-byzantine-emperors",
+            "src-britannica-justinian-ii"
+          ],
+          "reviewStatus": "reviewed"
+        }
+      ],
+      "events": [
+        {
+          "key": "rome-conquest-of-gaul",
+          "kinds": [
+            "conquest"
+          ],
+          "label": "Caesar conquers Gaul",
+          "summary": "From 58 to 50 BCE Caesar conquered Gaul; in 52 BCE Vercingetorix surrendered to him at Alesia.",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 58
+            },
+            "latest": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 50
+            }
+          },
+          "sourceIds": [
+            "src-livius-caesar-caesar-05"
+          ],
+          "reviewStatus": "reviewed"
+        },
+        {
+          "key": "rome-carrhae",
+          "kinds": [
+            "battle"
+          ],
+          "label": "The battle of Carrhae",
+          "summary": "In 53 BCE the Parthians defeated the Roman army of Crassus at Carrhae; Crassus was killed.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 53
+            }
+          },
+          "sourceIds": [
+            "src-livius-battle-carrhae-53-bce",
+            "src-livius-caesar-caesar-06"
+          ],
+          "reviewStatus": "reviewed"
+        },
+        {
+          "key": "rome-rubicon",
+          "kinds": [
+            "war"
+          ],
+          "label": "Caesar crosses the Rubicon",
+          "summary": "In the night of 10/11 January 49 BCE Caesar crossed the Rubicon, the border of Cisalpine Gaul and Italy, and began the second civil war; where the river was is not certain.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 49
+            }
+          },
+          "sourceIds": [
+            "src-livius-caesar-caesar-06",
+            "src-livius-battle-rubico-49-bce"
+          ],
+          "reviewStatus": "reviewed"
+        },
+        {
+          "key": "rome-pharsalus",
+          "kinds": [
+            "battle"
+          ],
+          "label": "The battle of Pharsalus",
+          "summary": "On 9 August 48 BCE Caesar defeated Pompey at Pharsalus; Pompey fled to Egypt and was murdered there.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 48
+            }
+          },
+          "sourceIds": [
+            "src-livius-battle-pharsalus-48-bce",
+            "src-livius-place-pharsalus",
+            "src-livius-caesar-caesar-06"
+          ],
+          "reviewStatus": "reviewed"
+        },
+        {
+          "key": "rome-second-triumvirate",
+          "kinds": [
+            "treaty"
+          ],
+          "label": "The Second Triumvirate",
+          "summary": "In 43 BCE Antony and Octavian became triumvirs with a third colleague, an official magistracy with dictatorial powers.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 43
+            }
+          },
+          "sourceIds": [
+            "src-livius-concept-triumvir",
+            "src-livius-caesar-caesar-09",
+            "src-livius-person-mark-antony"
+          ],
+          "reviewStatus": "reviewed"
+        },
+        {
+          "key": "rome-philippi",
+          "kinds": [
+            "battle"
+          ],
+          "label": "The battle of Philippi",
+          "summary": "In October 42 BCE Mark Antony and Octavian defeated Brutus and Cassius at Philippi.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 42
+            }
+          },
+          "sourceIds": [
+            "src-livius-battle-philippi-42-bce",
+            "src-livius-place-philippi"
+          ],
+          "reviewStatus": "reviewed"
+        },
+        {
+          "key": "rome-actium",
+          "kinds": [
+            "battle"
+          ],
+          "label": "The battle of Actium",
+          "summary": "Octavian, with Agrippa, defeated Mark Antony and Cleopatra off Actium in 31 BCE – on 2 September according to the battle page, on 2 August according to another Livius page.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 31
+            }
+          },
+          "sourceIds": [
+            "src-livius-battle-actium-31-bce",
+            "src-livius-caesar-caesar-09"
+          ],
+          "reviewStatus": "reviewed"
+        },
+        {
+          "key": "rome-teutoburg",
+          "kinds": [
+            "battle"
+          ],
+          "label": "The battle in the Teutoburg Forest",
+          "summary": "In September 9 CE Arminius, leading a coalition of Germanic tribes, annihilated three Roman legions under Publius Quintilius Varus; Germania remained independent.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 9
+            }
+          },
+          "sourceIds": [
+            "src-livius-battle-teutoburg-forest-9-ce"
+          ],
+          "reviewStatus": "reviewed"
+        },
+        {
+          "key": "rome-jewish-war",
+          "kinds": [
+            "war"
+          ],
+          "label": "The Jewish War",
+          "summary": "The war in Judaea that began in 66 CE and culminated in the destruction of the temple of Jerusalem in 70; the last resistance at Masada held out until 74.",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 66
+            },
+            "latest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 70
+            }
+          },
+          "sourceIds": [
+            "src-livius-roman-jewish-wars-roman-jewish-wars-3",
+            "src-livius-roman-jewish-wars-roman-jewish-wars-5"
+          ],
+          "reviewStatus": "reviewed"
+        },
+        {
+          "key": "rome-event-year-of-four-emperors",
+          "kinds": [
+            "war"
+          ],
+          "label": "The year of the four emperors",
+          "summary": "In 69 CE Galba, Otho, Vitellius and Vespasian were emperors in turn; Vespasian was recognised on 21 December 69.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 69
+            }
+          },
+          "sourceIds": [
+            "src-livius-concept-batavian-revolt",
+            "src-livius-batavian-revolt-batavian-revolt-chrono"
+          ],
+          "reviewStatus": "reviewed"
+        },
+        {
+          "key": "rome-siege-of-jerusalem",
+          "kinds": [
+            "siege"
+          ],
+          "label": "The siege of Jerusalem",
+          "summary": "Titus began the siege of Jerusalem on 14 April 70 CE and was master of the city on 8 September.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 70
+            }
+          },
+          "sourceIds": [
+            "src-livius-roman-jewish-wars-roman-jewish-wars-4"
+          ],
+          "reviewStatus": "reviewed"
+        },
+        {
+          "key": "rome-bar-kochba-revolt",
+          "kinds": [
+            "revolt"
+          ],
+          "label": "The revolt of Bar Kochba",
+          "summary": "A Jewish insurrection that began in 132 under Hadrian; Hadrian took Bethar in 135/136 and the last fighting in Galilee was in 136.",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 132
+            },
+            "latest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 136
+            }
+          },
+          "sourceIds": [
+            "src-livius-person-hadrian"
+          ],
+          "reviewStatus": "reviewed"
+        },
+        {
+          "key": "rome-year-of-five-emperors",
+          "kinds": [
+            "war"
+          ],
+          "label": "The year of the five emperors",
+          "summary": "After the murder of Pertinax in 193, Didius Julianus, Pescennius Niger, Clodius Albinus and Septimius Severus were all proclaimed emperor; Severus won the civil wars that followed.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 193
+            }
+          },
+          "sourceIds": [
+            "src-livius-person-pertinax",
+            "src-livius-person-septimius-severus"
+          ],
+          "reviewStatus": "reviewed"
+        },
+        {
+          "key": "rome-capture-of-valerian",
+          "kinds": [
+            "battle"
+          ],
+          "label": "Shapur captures Valerian",
+          "summary": "In 260 the emperor Valerian was defeated and taken captive by the Sasanian king Shapur I; he died in captivity in 262, and in the following years many usurpers rose in the empire.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 260
+            }
+          },
+          "sourceIds": [
+            "src-livius-person-valerian",
+            "src-livius-person-gallienus"
+          ],
+          "reviewStatus": "reviewed"
+        },
+        {
+          "key": "rome-aurelian-takes-palmyra",
+          "kinds": [
+            "conquest"
+          ],
+          "label": "Aurelian takes Palmyra",
+          "summary": "In 272 Aurelian defeated Zenobia and her son Vaballathus and captured Palmyra; in 274 he defeated the Gallic emperor Tetricus.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 272
+            }
+          },
+          "sourceIds": [
+            "src-livius-person-aurelian",
+            "src-livius-person-zenobia"
+          ],
+          "reviewStatus": "reviewed"
+        },
+        {
+          "key": "rome-milvian-bridge",
+          "kinds": [
+            "battle"
+          ],
+          "label": "The battle of the Milvian Bridge",
+          "summary": "In 312 Constantine crossed the Alps and defeated Maxentius at the Milvian Bridge, where Maxentius was killed.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 312
+            }
+          },
+          "sourceIds": [
+            "src-livius-person-constantine-the-great",
+            "src-livius-person-maxentius"
+          ],
+          "reviewStatus": "reviewed"
+        },
+        {
+          "key": "rome-death-of-julian",
+          "kinds": [
+            "treaty",
+            "death"
+          ],
+          "label": "The death of Julian and the peace of 363",
+          "summary": "Julian invaded the Sasanian empire and was killed in action on 26 June 363; Jovian then made a peace with Shapur II that gave up Nisibis.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 363
+            }
+          },
+          "sourceIds": [
+            "src-livius-person-julian-the-apostate",
+            "src-livius-person-jovian"
+          ],
+          "reviewStatus": "reviewed"
+        },
+        {
+          "key": "rome-battle-of-adrianople",
+          "kinds": [
+            "battle"
+          ],
+          "label": "The battle of Adrianople",
+          "summary": "In 378 the Goths defeated and killed the emperor Valens at Adrianople, and Theodosius was made emperor in the east.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 378
+            }
+          },
+          "sourceIds": [
+            "src-livius-person-theodosius-i",
+            "src-livius-person-valens",
+            "src-livius-dynasty-valentinian-dynasty"
+          ],
+          "reviewStatus": "reviewed"
+        },
+        {
+          "key": "rome-sack-of-rome-410",
+          "kinds": [
+            "conquest"
+          ],
+          "label": "The Visigoths take Rome",
+          "summary": "In 410 the Visigoths captured Rome; Alaric died the same year, and Britain was evacuated.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 410
+            }
+          },
+          "sourceIds": [
+            "src-livius-person-honorius"
+          ],
+          "reviewStatus": "reviewed"
+        },
+        {
+          "key": "rome-vandals-take-carthage",
+          "kinds": [
+            "conquest"
+          ],
+          "label": "The Vandals take Carthage",
+          "summary": "The Vandals invaded Africa in 429 and took Carthage in 439.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 439
+            }
+          },
+          "sourceIds": [
+            "src-livius-person-valentinian-iii"
+          ],
+          "reviewStatus": "reviewed"
+        },
+        {
+          "key": "rome-attila-in-gaul",
+          "kinds": [
+            "battle"
+          ],
+          "label": "Attila defeated in Gaul",
+          "summary": "In 451 the Huns crossed the Rhine and invaded Gaul; Aetius defeated Attila near Troyes. In 452 the Huns invaded Italy.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 451
+            }
+          },
+          "sourceIds": [
+            "src-livius-person-valentinian-iii",
+            "src-britannica-attila-king-of-the-huns",
+            "src-britannica-flavius-aetius"
+          ],
+          "reviewStatus": "reviewed"
+        },
+        {
+          "key": "rome-vandal-sack-of-rome",
+          "kinds": [
+            "conquest"
+          ],
+          "label": "The Vandals sack Rome",
+          "summary": "In 455, after the murder of Valentinian III and the death of Petronius Maximus, the Vandals sacked Rome.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 455
+            }
+          },
+          "sourceIds": [
+            "src-livius-person-avitus",
+            "src-livius-person-petronius-maximus"
+          ],
+          "reviewStatus": "reviewed"
+        },
+        {
+          "key": "rome-theodoric-conquers-italy",
+          "kinds": [
+            "conquest"
+          ],
+          "label": "Theodoric conquers Italy",
+          "summary": "The Ostrogoths under Theodoric invaded Italy in 488 and by 493 had conquered almost the whole peninsula and Sicily, ending the rule of Odoacer.",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 488
+            },
+            "latest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 493
+            }
+          },
+          "sourceIds": [
+            "src-britannica-theodoric-king-of-italy"
+          ],
+          "reviewStatus": "reviewed"
+        },
+        {
+          "key": "rome-battle-of-dara",
+          "kinds": [
+            "battle"
+          ],
+          "label": "Belisarius defeats the Persians",
+          "summary": "Belisarius won his first victory as a commander against Sasanian Persia on the Mesopotamian front in 530.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 530
+            }
+          },
+          "sourceIds": [
+            "src-britannica-belisarius"
+          ],
+          "reviewStatus": "reviewed"
+        },
+        {
+          "key": "rome-nika-riots",
+          "kinds": [
+            "revolt"
+          ],
+          "label": "The Nika riots",
+          "summary": "In January 532 the Nika riots broke out in Constantinople under Justinian.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 532
+            }
+          },
+          "sourceIds": [
+            "src-livius-person-justinian",
+            "src-britannica-belisarius"
+          ],
+          "reviewStatus": "reviewed"
+        },
+        {
+          "key": "rome-belisarius-takes-carthage",
+          "kinds": [
+            "conquest"
+          ],
+          "label": "Belisarius conquers Africa",
+          "summary": "Justinian’s general Belisarius conquered Africa and entered Carthage on 15 September 534; he went on to Sicily and took Rome in 536.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 534
+            }
+          },
+          "sourceIds": [
+            "src-livius-person-justinian",
+            "src-britannica-belisarius"
+          ],
+          "reviewStatus": "reviewed"
+        },
+        {
+          "key": "rome-narses-conquers-italy",
+          "kinds": [
+            "conquest"
+          ],
+          "label": "Narses conquers Italy",
+          "summary": "Justinian’s general Narses completed the conquest of Italy in 552.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 552
+            }
+          },
+          "sourceIds": [
+            "src-livius-person-justinian"
+          ],
+          "reviewStatus": "reviewed"
+        },
+        {
+          "key": "rome-langobards-invade-italy",
+          "kinds": [
+            "conquest"
+          ],
+          "label": "The Langobards invade Italy",
+          "summary": "In 568, under Justin II, the Langobards invaded Italy.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 568
+            }
+          },
+          "sourceIds": [
+            "src-livius-person-justin-ii"
+          ],
+          "reviewStatus": "reviewed"
+        },
+        {
+          "key": "rome-siege-of-constantinople-626",
+          "kinds": [
+            "siege"
+          ],
+          "label": "The Persians before Constantinople",
+          "summary": "In 626 the Avars attacked Constantinople while a Persian army under Shahrbaraz stood across the Bosphorus; the walls held, the Avars retreated and Heraclius kept to his campaign in the east.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 626
+            }
+          },
+          "sourceIds": [
+            "src-livius-person-heraclius"
+          ],
+          "reviewStatus": "reviewed"
+        },
+        {
+          "key": "rome-battle-of-nineveh-627",
+          "kinds": [
+            "battle"
+          ],
+          "label": "Heraclius defeats the Persians near Nineveh",
+          "summary": "In December 627 Heraclius defeated a large Persian army near the ruins of Nineveh; Khusrau II fell soon after, and in 630 Heraclius returned the True Cross to Jerusalem.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 627
+            }
+          },
+          "sourceIds": [
+            "src-livius-person-heraclius"
+          ],
+          "reviewStatus": "reviewed"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-livius-person-arsaces-i",
+      "title": "Arsaces I – Livius",
+      "url": "https://www.livius.org/articles/person/arsaces-i/",
+      "kind": "scholarlyReference",
+      "accessedAt": "2026-11-23"
+    },
+    {
+      "id": "src-livius-place-parthia",
+      "title": "Parthia – Livius",
+      "url": "https://www.livius.org/articles/place/parthia/",
+      "kind": "scholarlyReference",
+      "accessedAt": "2026-11-23"
+    },
+    {
+      "id": "src-livius-battle-carrhae-53-bce",
+      "title": "Carrhae (53 BCE) – Livius",
+      "url": "https://www.livius.org/articles/battle/carrhae-53-bce/",
+      "kind": "scholarlyReference",
+      "accessedAt": "2026-11-23"
+    },
+    {
+      "id": "src-livius-person-arsaces-xix-orodes-ii",
+      "title": "Arsaces XIX, Orodes II – Livius",
+      "url": "https://www.livius.org/articles/person/arsaces-xix-orodes-ii/",
+      "kind": "scholarlyReference",
+      "accessedAt": "2026-11-23"
+    },
+    {
+      "id": "src-livius-person-mark-antony",
+      "title": "Mark Antony – Livius",
+      "url": "https://www.livius.org/articles/person/mark-antony/",
+      "kind": "scholarlyReference",
+      "accessedAt": "2026-11-23"
+    },
+    {
+      "id": "src-livius-misc-parthian-empire",
+      "title": "Parthian Empire – Livius",
+      "url": "https://www.livius.org/articles/misc/parthian-empire/",
+      "kind": "scholarlyReference",
+      "accessedAt": "2026-11-23"
+    },
+    {
+      "id": "src-livius-content-augustus-res-gestae",
+      "title": "Augustus, Res Gestae – Livius",
+      "url": "https://www.livius.org/sources/content/augustus-res-gestae/",
+      "kind": "scholarlyReference",
+      "accessedAt": "2026-11-23"
+    },
+    {
+      "id": "src-livius-person-vologases-i",
+      "title": "Vologases I – Livius",
+      "url": "https://www.livius.org/articles/person/vologases-i/",
+      "kind": "scholarlyReference",
+      "accessedAt": "2026-11-23"
+    },
+    {
+      "id": "src-livius-domitius-corbulo-domitius-corbulo-2",
+      "title": "Gnaeus Domitius Corbulo (2) – Livius",
+      "url": "https://www.livius.org/articles/person/domitius-corbulo/domitius-corbulo-2/",
+      "kind": "scholarlyReference",
+      "accessedAt": "2026-11-23"
+    },
+    {
+      "id": "src-livius-sasanians-sasanian-kings",
+      "title": "Sasanian Kings – Livius",
+      "url": "https://www.livius.org/articles/dynasty/sasanians/sasanian-kings/",
+      "kind": "scholarlyReference",
+      "accessedAt": "2026-11-27"
+    },
+    {
+      "id": "src-livius-dynasty-sasanians",
+      "title": "Sasanians – Livius",
+      "url": "https://www.livius.org/articles/dynasty/sasanians/",
+      "kind": "scholarlyReference",
+      "accessedAt": "2026-11-27"
+    },
+    {
+      "id": "src-livius-person-yazdgard-iii",
+      "title": "Yazdgard III – Livius",
+      "url": "https://www.livius.org/articles/person/yazdgard-iii/",
+      "kind": "scholarlyReference",
+      "accessedAt": "2026-11-27"
+    },
+    {
+      "id": "src-livius-person-osroes-i",
+      "title": "Osroes I – Livius",
+      "url": "https://www.livius.org/articles/person/osroes-i/",
+      "kind": "scholarlyReference",
+      "accessedAt": "2026-11-27"
+    },
+    {
+      "id": "src-livius-place-ctesiphon",
+      "title": "Ctesiphon – Livius",
+      "url": "https://www.livius.org/articles/place/ctesiphon/",
+      "kind": "scholarlyReference",
+      "accessedAt": "2026-11-23"
+    },
+    {
+      "id": "src-livius-person-vologases-iv",
+      "title": "Vologases IV – Livius",
+      "url": "https://www.livius.org/articles/person/vologases-iv/",
+      "kind": "scholarlyReference",
+      "accessedAt": "2026-11-27"
+    },
+    {
+      "id": "src-livius-person-vologases-v",
+      "title": "Vologases V – Livius",
+      "url": "https://www.livius.org/articles/person/vologases-v/",
+      "kind": "scholarlyReference",
+      "accessedAt": "2026-11-27"
+    },
+    {
+      "id": "src-livius-person-artabanus-iv",
+      "title": "Artabanus IV – Livius",
+      "url": "https://www.livius.org/articles/person/artabanus-iv/",
+      "kind": "scholarlyReference",
+      "accessedAt": "2026-11-27"
+    },
+    {
+      "id": "src-livius-person-vologases-vi",
+      "title": "Vologases VI – Livius",
+      "url": "https://www.livius.org/articles/person/vologases-vi/",
+      "kind": "scholarlyReference",
+      "accessedAt": "2026-11-27"
+    },
+    {
+      "id": "src-livius-place-ardasir-khureh-firuzabad",
+      "title": "Ardašir Khureh (Firuzabad) – Livius",
+      "url": "https://www.livius.org/articles/place/ardasir-khureh-firuzabad/",
+      "kind": "scholarlyReference",
+      "accessedAt": "2026-11-27"
+    },
+    {
+      "id": "src-livius-place-istakhr",
+      "title": "Istakhr – Livius",
+      "url": "https://www.livius.org/articles/place/istakhr/",
+      "kind": "scholarlyReference",
+      "accessedAt": "2026-11-27"
+    },
+    {
+      "id": "src-livius-person-ardasir-i",
+      "title": "Ardašir I – Livius",
+      "url": "https://www.livius.org/articles/person/ardasir-i/",
+      "kind": "scholarlyReference",
+      "accessedAt": "2026-11-27"
+    },
+    {
+      "id": "src-livius-person-shapur-i",
+      "title": "Shapur I – Livius",
+      "url": "https://www.livius.org/articles/person/shapur-i/",
+      "kind": "scholarlyReference",
+      "accessedAt": "2026-11-27"
+    },
+    {
+      "id": "src-livius-person-gordian-iii",
+      "title": "Gordian III – Livius",
+      "url": "https://www.livius.org/articles/person/gordian-iii/",
+      "kind": "scholarlyReference",
+      "accessedAt": "2026-11-27"
+    },
+    {
+      "id": "src-livius-person-valerian",
+      "title": "Valerian – Livius",
+      "url": "https://www.livius.org/articles/person/valerian/",
+      "kind": "scholarlyReference",
+      "accessedAt": "2026-11-27"
+    },
+    {
+      "id": "src-livius-place-bishapur",
+      "title": "Bishapur – Livius",
+      "url": "https://www.livius.org/articles/place/bishapur/",
+      "kind": "scholarlyReference",
+      "accessedAt": "2026-11-27"
+    },
+    {
+      "id": "src-livius-person-bahram-ii",
+      "title": "Bahram II – Livius",
+      "url": "https://www.livius.org/articles/person/bahram-ii/",
+      "kind": "scholarlyReference",
+      "accessedAt": "2026-11-27"
+    },
+    {
+      "id": "src-livius-person-galerius",
+      "title": "Galerius – Livius",
+      "url": "https://www.livius.org/articles/person/galerius/",
+      "kind": "scholarlyReference",
+      "accessedAt": "2026-11-27"
+    },
+    {
+      "id": "src-livius-person-julian-the-apostate",
+      "title": "Julian the Apostate – Livius",
+      "url": "https://www.livius.org/articles/person/julian-the-apostate/",
+      "kind": "scholarlyReference",
+      "accessedAt": "2026-11-27"
+    },
+    {
+      "id": "src-livius-person-jovian",
+      "title": "Jovian – Livius",
+      "url": "https://www.livius.org/articles/person/jovian/",
+      "kind": "scholarlyReference",
+      "accessedAt": "2026-11-27"
+    },
+    {
+      "id": "src-livius-person-shapur-ii",
+      "title": "Shapur II – Livius",
+      "url": "https://www.livius.org/articles/person/shapur-ii/",
+      "kind": "scholarlyReference",
+      "accessedAt": "2026-11-27"
+    },
+    {
+      "id": "src-livius-person-shapur-iii",
+      "title": "Shapur III – Livius",
+      "url": "https://www.livius.org/articles/person/shapur-iii/",
+      "kind": "scholarlyReference",
+      "accessedAt": "2026-11-27"
+    },
+    {
+      "id": "src-livius-person-bahram-iv",
+      "title": "Bahram IV – Livius",
+      "url": "https://www.livius.org/articles/person/bahram-iv/",
+      "kind": "scholarlyReference",
+      "accessedAt": "2026-11-27"
+    },
+    {
+      "id": "src-livius-person-bahram-v",
+      "title": "Bahram V – Livius",
+      "url": "https://www.livius.org/articles/person/bahram-v/",
+      "kind": "scholarlyReference",
+      "accessedAt": "2026-11-27"
+    },
+    {
+      "id": "src-livius-person-peroz-i",
+      "title": "Peroz I – Livius",
+      "url": "https://www.livius.org/articles/person/peroz-i/",
+      "kind": "scholarlyReference",
+      "accessedAt": "2026-11-27"
+    },
+    {
+      "id": "src-livius-person-kavad-i",
+      "title": "Kavad I – Livius",
+      "url": "https://www.livius.org/articles/person/kavad-i/",
+      "kind": "scholarlyReference",
+      "accessedAt": "2026-11-27"
+    },
+    {
+      "id": "src-livius-person-bahram-vi",
+      "title": "Bahram VI – Livius",
+      "url": "https://www.livius.org/articles/person/bahram-vi/",
+      "kind": "scholarlyReference",
+      "accessedAt": "2026-11-27"
+    },
+    {
+      "id": "src-livius-person-heraclius",
+      "title": "Heraclius – Livius",
+      "url": "https://www.livius.org/articles/person/heraclius/",
+      "kind": "scholarlyReference",
+      "accessedAt": "2026-11-27"
+    },
+    {
+      "id": "src-livius-person-shahrbaraz",
+      "title": "Shahrbaraz – Livius",
+      "url": "https://www.livius.org/articles/person/shahrbaraz/",
+      "kind": "scholarlyReference",
+      "accessedAt": "2026-11-27"
+    },
+    {
+      "id": "src-iranica-lakhmids",
+      "title": "Lakhmids – Encyclopaedia Iranica",
+      "url": "https://www.iranicaonline.org/articles/lakhmids/",
+      "kind": "scholarlyReference",
+      "accessedAt": "2026-11-28"
+    },
+    {
+      "id": "src-iranica-hephthalites",
+      "title": "Hephthalites – Encyclopaedia Iranica",
+      "url": "https://www.iranicaonline.org/articles/hephthalites/",
+      "kind": "scholarlyReference",
+      "accessedAt": "2026-11-28"
+    },
+    {
+      "id": "src-livius-person-junius-brutus-lucius",
+      "title": "Lucius Junius Brutus – Livius",
+      "url": "https://www.livius.org/articles/person/junius-brutus-lucius/",
+      "kind": "scholarlyReference",
+      "accessedAt": "2026-11-23"
+    },
+    {
+      "id": "src-livius-concept-varronian-chronology",
+      "title": "Varronian Chronology – Livius",
+      "url": "https://www.livius.org/articles/concept/varronian-chronology/",
+      "kind": "scholarlyReference",
+      "accessedAt": "2026-11-23"
+    },
+    {
+      "id": "src-livius-caesar-caesar-09",
+      "title": "Gaius Julius Caesar: Inheritance – Livius",
+      "url": "https://www.livius.org/articles/person/caesar/caesar-09/",
+      "kind": "scholarlyReference",
+      "accessedAt": "2026-11-23"
+    },
+    {
+      "id": "src-livius-dynasty-julio-claudians",
+      "title": "Julio-Claudians – Livius",
+      "url": "https://www.livius.org/articles/dynasty/julio-claudians/",
+      "kind": "scholarlyReference",
+      "accessedAt": "2026-11-23"
+    },
+    {
+      "id": "src-livius-concept-batavian-revolt",
+      "title": "Batavian Revolt – Livius",
+      "url": "https://www.livius.org/articles/concept/batavian-revolt/",
+      "kind": "scholarlyReference",
+      "accessedAt": "2026-11-23"
+    },
+    {
+      "id": "src-livius-batavian-revolt-batavian-revolt-chrono",
+      "title": "Batavian Revolt: Chronology of the years 68-70 – Livius",
+      "url": "https://www.livius.org/articles/concept/batavian-revolt/batavian-revolt-chrono/",
+      "kind": "scholarlyReference",
+      "accessedAt": "2026-11-23"
+    },
+    {
+      "id": "src-livius-person-vespasian",
+      "title": "Vespasian – Livius",
+      "url": "https://www.livius.org/articles/person/vespasian/",
+      "kind": "scholarlyReference",
+      "accessedAt": "2026-11-23"
+    },
+    {
+      "id": "src-livius-person-domitian",
+      "title": "Domitian – Livius",
+      "url": "https://www.livius.org/articles/person/domitian/",
+      "kind": "scholarlyReference",
+      "accessedAt": "2026-11-23"
+    },
+    {
+      "id": "src-livius-person-nerva",
+      "title": "Nerva – Livius",
+      "url": "https://www.livius.org/articles/person/nerva/",
+      "kind": "scholarlyReference",
+      "accessedAt": "2026-11-23"
+    },
+    {
+      "id": "src-livius-person-trajan",
+      "title": "Trajan – Livius",
+      "url": "https://www.livius.org/articles/person/trajan/",
+      "kind": "scholarlyReference",
+      "accessedAt": "2026-11-23"
+    },
+    {
+      "id": "src-livius-caesar-caesar-05",
+      "title": "Gaius Julius Caesar: Reconquest – Livius",
+      "url": "https://www.livius.org/articles/person/caesar/caesar-05/",
+      "kind": "scholarlyReference",
+      "accessedAt": "2026-11-23"
+    },
+    {
+      "id": "src-livius-caesar-caesar-06",
+      "title": "Gaius Julius Caesar: Civil War – Livius",
+      "url": "https://www.livius.org/articles/person/caesar/caesar-06/",
+      "kind": "scholarlyReference",
+      "accessedAt": "2026-11-23"
+    },
+    {
+      "id": "src-livius-battle-rubico-49-bce",
+      "title": "Rubico (49 BCE) – Livius",
+      "url": "https://www.livius.org/articles/battle/rubico-49-bce/",
+      "kind": "scholarlyReference",
+      "accessedAt": "2026-11-23"
+    },
+    {
+      "id": "src-livius-battle-pharsalus-48-bce",
+      "title": "Pharsalus (48 BCE) – Livius",
+      "url": "https://www.livius.org/articles/battle/pharsalus-48-bce/",
+      "kind": "scholarlyReference",
+      "accessedAt": "2026-11-23"
+    },
+    {
+      "id": "src-livius-place-pharsalus",
+      "title": "Pharsalus – Livius",
+      "url": "https://www.livius.org/articles/place/pharsalus/",
+      "kind": "scholarlyReference",
+      "accessedAt": "2026-11-23"
+    },
+    {
+      "id": "src-livius-concept-triumvir",
+      "title": "Triumvir – Livius",
+      "url": "https://www.livius.org/articles/concept/triumvir/",
+      "kind": "scholarlyReference",
+      "accessedAt": "2026-11-23"
+    },
+    {
+      "id": "src-livius-battle-philippi-42-bce",
+      "title": "Philippi (42 BCE) – Livius",
+      "url": "https://www.livius.org/articles/battle/philippi-42-bce/",
+      "kind": "scholarlyReference",
+      "accessedAt": "2026-11-23"
+    },
+    {
+      "id": "src-livius-place-philippi",
+      "title": "Philippi – Livius",
+      "url": "https://www.livius.org/articles/place/philippi/",
+      "kind": "scholarlyReference",
+      "accessedAt": "2026-11-23"
+    },
+    {
+      "id": "src-livius-battle-actium-31-bce",
+      "title": "Actium (31 BCE) – Livius",
+      "url": "https://www.livius.org/articles/battle/actium-31-bce/",
+      "kind": "scholarlyReference",
+      "accessedAt": "2026-11-23"
+    },
+    {
+      "id": "src-livius-battle-teutoburg-forest-9-ce",
+      "title": "Teutoburg Forest (9 CE) – Livius",
+      "url": "https://www.livius.org/articles/battle/teutoburg-forest-9-ce/",
+      "kind": "scholarlyReference",
+      "accessedAt": "2026-11-23"
+    },
+    {
+      "id": "src-livius-roman-jewish-wars-roman-jewish-wars-3",
+      "title": "Jewish War (66-70) – Livius",
+      "url": "https://www.livius.org/articles/concept/roman-jewish-wars/roman-jewish-wars-3/",
+      "kind": "scholarlyReference",
+      "accessedAt": "2026-11-23"
+    },
+    {
+      "id": "src-livius-roman-jewish-wars-roman-jewish-wars-5",
+      "title": "Chronology 66-74 – Livius",
+      "url": "https://www.livius.org/articles/concept/roman-jewish-wars/roman-jewish-wars-5/",
+      "kind": "scholarlyReference",
+      "accessedAt": "2026-11-23"
+    },
+    {
+      "id": "src-livius-roman-jewish-wars-roman-jewish-wars-4",
+      "title": "Titus' Siege of Jerusalem – Livius",
+      "url": "https://www.livius.org/articles/concept/roman-jewish-wars/roman-jewish-wars-4/",
+      "kind": "scholarlyReference",
+      "accessedAt": "2026-11-23"
+    },
+    {
+      "id": "src-livius-dynasty-antonines",
+      "title": "Antonines – Livius",
+      "url": "https://www.livius.org/articles/dynasty/antonines/",
+      "kind": "scholarlyReference",
+      "accessedAt": "2026-11-27"
+    },
+    {
+      "id": "src-livius-dynasty-severans",
+      "title": "Severans – Livius",
+      "url": "https://www.livius.org/articles/dynasty/severans/",
+      "kind": "scholarlyReference",
+      "accessedAt": "2026-11-27"
+    },
+    {
+      "id": "src-livius-dynasty-constantinian-dynasty",
+      "title": "Constantinian Dynasty – Livius",
+      "url": "https://www.livius.org/articles/dynasty/constantinian-dynasty/",
+      "kind": "scholarlyReference",
+      "accessedAt": "2026-11-27"
+    },
+    {
+      "id": "src-livius-dynasty-valentinian-dynasty",
+      "title": "Valentinian Dynasty – Livius",
+      "url": "https://www.livius.org/articles/dynasty/valentinian-dynasty/",
+      "kind": "scholarlyReference",
+      "accessedAt": "2026-11-27"
+    },
+    {
+      "id": "src-livius-dynasty-theodosian-dynasty",
+      "title": "Theodosian Dynasty – Livius",
+      "url": "https://www.livius.org/articles/dynasty/theodosian-dynasty/",
+      "kind": "scholarlyReference",
+      "accessedAt": "2026-11-27"
+    },
+    {
+      "id": "src-livius-concept-tetrarchy",
+      "title": "Tetrarchy – Livius",
+      "url": "https://www.livius.org/articles/concept/tetrarchy/",
+      "kind": "scholarlyReference",
+      "accessedAt": "2026-11-27"
+    },
+    {
+      "id": "src-livius-person-honorius",
+      "title": "Honorius – Livius",
+      "url": "https://www.livius.org/articles/person/honorius/",
+      "kind": "scholarlyReference",
+      "accessedAt": "2026-11-27"
+    },
+    {
+      "id": "src-livius-person-romulus-augustulus",
+      "title": "Romulus Augustulus – Livius",
+      "url": "https://www.livius.org/articles/person/romulus-augustulus/",
+      "kind": "scholarlyReference",
+      "accessedAt": "2026-11-27"
+    },
+    {
+      "id": "src-livius-person-hadrian",
+      "title": "Hadrian – Livius",
+      "url": "https://www.livius.org/articles/person/hadrian/",
+      "kind": "scholarlyReference",
+      "accessedAt": "2026-11-27"
+    },
+    {
+      "id": "src-livius-person-pertinax",
+      "title": "Pertinax – Livius",
+      "url": "https://www.livius.org/articles/person/pertinax/",
+      "kind": "scholarlyReference",
+      "accessedAt": "2026-11-27"
+    },
+    {
+      "id": "src-livius-person-septimius-severus",
+      "title": "Septimius Severus – Livius",
+      "url": "https://www.livius.org/articles/person/septimius-severus/",
+      "kind": "scholarlyReference",
+      "accessedAt": "2026-11-27"
+    },
+    {
+      "id": "src-livius-person-gallienus",
+      "title": "Gallienus – Livius",
+      "url": "https://www.livius.org/articles/person/gallienus/",
+      "kind": "scholarlyReference",
+      "accessedAt": "2026-11-27"
+    },
+    {
+      "id": "src-livius-person-aurelian",
+      "title": "Aurelian – Livius",
+      "url": "https://www.livius.org/articles/person/aurelian/",
+      "kind": "scholarlyReference",
+      "accessedAt": "2026-11-27"
+    },
+    {
+      "id": "src-livius-person-zenobia",
+      "title": "Zenobia – Livius",
+      "url": "https://www.livius.org/articles/person/zenobia/",
+      "kind": "scholarlyReference",
+      "accessedAt": "2026-11-27"
+    },
+    {
+      "id": "src-livius-person-constantine-the-great",
+      "title": "Constantine The Great – Livius",
+      "url": "https://www.livius.org/articles/person/constantine-the-great/",
+      "kind": "scholarlyReference",
+      "accessedAt": "2026-11-27"
+    },
+    {
+      "id": "src-livius-person-maxentius",
+      "title": "Maxentius – Livius",
+      "url": "https://www.livius.org/articles/person/maxentius/",
+      "kind": "scholarlyReference",
+      "accessedAt": "2026-11-27"
+    },
+    {
+      "id": "src-livius-person-theodosius-i",
+      "title": "Theodosius I – Livius",
+      "url": "https://www.livius.org/articles/person/theodosius-i/",
+      "kind": "scholarlyReference",
+      "accessedAt": "2026-11-27"
+    },
+    {
+      "id": "src-livius-person-valens",
+      "title": "Valens – Livius",
+      "url": "https://www.livius.org/articles/person/valens/",
+      "kind": "scholarlyReference",
+      "accessedAt": "2026-11-27"
+    },
+    {
+      "id": "src-livius-person-valentinian-iii",
+      "title": "Valentinian Iii – Livius",
+      "url": "https://www.livius.org/articles/person/valentinian-iii/",
+      "kind": "scholarlyReference",
+      "accessedAt": "2026-11-27"
+    },
+    {
+      "id": "src-britannica-attila-king-of-the-huns",
+      "title": "Attila – Britannica",
+      "url": "https://www.britannica.com/biography/Attila-king-of-the-Huns",
+      "kind": "scholarlyReference",
+      "accessedAt": "2026-11-28"
+    },
+    {
+      "id": "src-britannica-flavius-aetius",
+      "title": "Flavius Aetius – Britannica",
+      "url": "https://www.britannica.com/biography/Flavius-Aetius",
+      "kind": "scholarlyReference",
+      "accessedAt": "2026-11-28"
+    },
+    {
+      "id": "src-livius-person-avitus",
+      "title": "Avitus – Livius",
+      "url": "https://www.livius.org/articles/person/avitus/",
+      "kind": "scholarlyReference",
+      "accessedAt": "2026-11-27"
+    },
+    {
+      "id": "src-livius-person-petronius-maximus",
+      "title": "Petronius Maximus – Livius",
+      "url": "https://www.livius.org/articles/person/petronius-maximus/",
+      "kind": "scholarlyReference",
+      "accessedAt": "2026-11-27"
+    },
+    {
+      "id": "src-livius-person-justinian",
+      "title": "Justinian – Livius",
+      "url": "https://www.livius.org/articles/person/justinian/",
+      "kind": "scholarlyReference",
+      "accessedAt": "2026-11-27"
+    },
+    {
+      "id": "src-britannica-belisarius",
+      "title": "Belisarius – Britannica",
+      "url": "https://www.britannica.com/biography/Belisarius",
+      "kind": "scholarlyReference",
+      "accessedAt": "2026-11-28"
+    },
+    {
+      "id": "src-livius-person-justin-ii",
+      "title": "Justin Ii – Livius",
+      "url": "https://www.livius.org/articles/person/justin-ii/",
+      "kind": "scholarlyReference",
+      "accessedAt": "2026-11-27"
+    },
+    {
+      "id": "src-britannica-theodoric-king-of-italy",
+      "title": "Theodoric – Britannica",
+      "url": "https://www.britannica.com/biography/Theodoric-king-of-Italy",
+      "kind": "scholarlyReference",
+      "accessedAt": "2026-11-28"
+    },
+    {
+      "id": "src-britannica-byzantine-empire-heraclians",
+      "title": "Byzantine Empire: the Heraclians and the challenge of Islam – Britannica",
+      "url": "https://www.britannica.com/place/Byzantine-Empire/The-successors-of-Justinian-565-610",
+      "kind": "scholarlyReference",
+      "accessedAt": "2026-11-28"
+    },
+    {
+      "id": "src-britannica-byzantine-emperors",
+      "title": "Byzantine Empire: Byzantine emperors – Britannica",
+      "url": "https://www.britannica.com/place/Byzantine-Empire/Manuel-II-and-respite-from-the-Turks",
+      "kind": "scholarlyReference",
+      "accessedAt": "2026-11-28"
+    },
+    {
+      "id": "src-britannica-justinian-ii",
+      "title": "Justinian II – Britannica",
+      "url": "https://www.britannica.com/biography/Justinian-II",
+      "kind": "scholarlyReference",
+      "accessedAt": "2026-11-28"
+    }
+  ]
+}

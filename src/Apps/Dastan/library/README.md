@@ -18,7 +18,9 @@ read by visitors goes here.
 * What is to be written, and how: [the work order for content](../docs/content-work-order.md) and
   [the guide for writers](../docs/content-guide.md).
 * Nothing here is reviewed or released by who writes it. A public site shows a statement only after the
-  editors reviewed it and published a revision (ADR 0009).
+  editors reviewed it and published a revision (ADR 0009). On 2026-11-29 the owner released everything this folder
+  then held as revision 1 (D-104, [`published/`](../published/README.md)); a change made here afterwards is public
+  only with the next revision.
 * These are working files of the editors. They are not served by the site and are in no image of it
   (`Dockerfile.dockerignore`, `Dockerfile.studio.dockerignore`).
 * Check the whole folder as the site reads it:

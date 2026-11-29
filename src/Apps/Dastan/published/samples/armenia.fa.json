@@ -1,0 +1,279 @@
+{
+  "formatVersion": "dastan-translation-0.1",
+  "datasetId": "armenia",
+  "language": "fa",
+  "review": "reviewed",
+  "readingStages": {
+    "0": "همه"
+  },
+  "entities": {
+    "event-armenia-settlement": {
+      "label": "توافق بر سر ارمنستان",
+      "summary": "پس از تسلیم سپاهی رومی به پارت‌ها در رنده (حدود ۶۲ میلادی)، رم و بلاش یکم در ۶۳ میلادی پذیرفتند که برادر او تیرداد شاه ارمنستان باشد."
+    },
+    "event-division-of-armenia": {
+      "label": "بخش شدن ارمنستان",
+      "summary": "در ۳۸۷ شاپور سوم با رم آشتی کرد و ارمنستان میان دو شاهنشاهی بخش شد."
+    },
+    "subject-armenia": {
+      "label": "ارمنستان",
+      "summary": "ارمنستان باستان در کنار ارس و بالادست دجله و فرات: ساتراپی هخامنشی، پادشاهی اروندیان و آرتاشسیان، از روزگار تیگران بزرگ رزمگاه روم و پارت، زیر شاخه‌ای از اشکانیان نخستین کشور مسیحی، و سرانجام بخش‌شده میان روم و پارس."
+    },
+    "office-king-of-armenia": {
+      "label": "پادشاه ارمنستان",
+      "summary": "پادشاهی ارمنستان، از اروندیان تا تیرداد سوم."
+    },
+    "dynasty-orontids": {
+      "label": "اروندیان",
+      "summary": "نام امروزی فرمانروایان ارمنستان میان حدود ۳۳۰ و ۲۰۰ پیش از میلاد که پنج نام از آنان شناخته است."
+    },
+    "dynasty-artaxiads": {
+      "label": "آرتاشسیان",
+      "summary": "دودمان شاهان ارمنستان که آرتاشس حدود ۱۸۹ پیش از میلاد بنیاد نهاد و تا آغاز سدهٔ یکم میلادی گواهی شده است."
+    },
+    "period-achaemenid-armenia": {
+      "label": "ارمنستان هخامنشی",
+      "summary": "ارمنستان چون ساتراپی شاهنشاهی پارس، از میانهٔ سدهٔ ششم پیش از میلاد تا گشودن اسکندر."
+    },
+    "period-orontid-armenia": {
+      "label": "ارمنستان اروندیان",
+      "summary": "ارمنستان خودفرمانِ فرمانروایان اروندی پس از اسکندر، حدود ۳۳۰ تا ۲۰۰ پیش از میلاد."
+    },
+    "period-artaxiad-armenia": {
+      "label": "ارمنستان آرتاشسیان",
+      "summary": "ارمنستان بزرگ زیر فرمان شاهان آرتاشسی، از آرتاشس حدود ۱۸۹ پیش از میلاد تا تیگران چهارم در آغاز سال‌شمار میلادی."
+    },
+    "period-armenia-between-rome-and-persia": {
+      "label": "ارمنستان میان روم و پارس",
+      "summary": "از تیرداد اشکانی که در ۵۲ میلادی شاه شد تا ۴۲۸، هنگامی که رومیان و پارسیان پادشاهی کهن را بخش کردند."
+    },
+    "person-orontes-ii-of-armenia": {
+      "label": "اروند دوم",
+      "summary": "احتمالاً به دست داریوش سوم ساتراپ ارمنستان شد؛ ارمنیان را در گوگمل فرماندهی کرد و پس از آن فرمانروا ماند، نخستین رهبر ارمنستان خودفرمان، حدود ۳۳۰ تا ۳۱۵ پیش از میلاد."
+    },
+    "person-orontes-iii-of-armenia": {
+      "label": "اروند سوم",
+      "summary": "فرمانروای اروندی ارمنستان حدود ۲۸۰ پیش از میلاد، دشمن سلوکیان."
+    },
+    "person-samus-of-armenia": {
+      "label": "سامس",
+      "summary": "فرمانروای اروندی حدود ۲۶۰ پیش از میلاد که با پسرش آرسامس در سنگ‌نبشته‌ای از نمرود داغ نامبرده شده است."
+    },
+    "person-arsames-of-armenia": {
+      "label": "آرسامس",
+      "summary": "فرمانروای اروندی حدود ۲۴۰ پیش از میلاد، پسر سامس، که با سلوکیان دشمنی کرد."
+    },
+    "person-orontes-iv-of-armenia": {
+      "label": "اروند چهارم",
+      "summary": "واپسین فرمانروای اروندی، حدود ۲۲۰ تا ۲۰۰ پیش از میلاد، که پس از او ارمنستان میان آرتاشس و زریادر، سرداران آنتیوخوس سوم، بخش شد."
+    },
+    "person-artaxias-i-of-armenia": {
+      "label": "آرتاشس یکم",
+      "summary": "بنیادگذار دودمان آرتاشسی و شاه ارمنستان بزرگ از حدود ۱۸۹ تا ۱۶۱ پیش از میلاد که پس از شکست آنتیوخوس سوم از روم استقلال خود را اعلام کرد و به اندرز هانیبال آرتاشات را بنیاد نهاد."
+    },
+    "person-artavasdes-i-of-armenia": {
+      "label": "آرتاوازد یکم",
+      "summary": "شاه آرتاشسی ارمنستان از حدود ۱۶۱ تا ۱۲۰ پیش از میلاد."
+    },
+    "person-tigranes-i-of-armenia": {
+      "label": "تیگران یکم",
+      "summary": "شاه آرتاشسی ارمنستان از حدود ۱۲۰ تا ۹۵ پیش از میلاد."
+    },
+    "person-tigranes-ii-of-armenia": {
+      "label": "تیگران دوم بزرگ",
+      "summary": "شاه ارمنستان از حدود ۹۵ تا ۵۵ پیش از میلاد که دو ارمنستان را یکی کرد، چندی بر سراسر خاور فرمان راند، تیگرانوکرت را ساخت و از لوکولوس و پومپه شکست خورد."
+    },
+    "person-artavasdes-ii-of-armenia": {
+      "label": "آرتاوازد دوم",
+      "summary": "پسر تیگران بزرگ، شاه از ۵۵ تا ۳۴ پیش از میلاد، که به کراسوس نوید سپاه داد، سپس به پارت پیوست، و مارک آنتونی او را گرفت."
+    },
+    "person-artaxias-ii-of-armenia": {
+      "label": "آرتاشس دوم",
+      "summary": "پسر آرتاوازد دوم، شاه از ۳۴ تا ۲۰ پیش از میلاد، که به فرمان آگوستوس تیگران سوم جای او را گرفت."
+    },
+    "person-tigranes-iii-of-armenia": {
+      "label": "تیگران سوم",
+      "summary": "شاه ارمنستان از ۲۰ تا حدود ۸ پیش از میلاد که تیبریوس به نام آگوستوس او را بر تخت نشاند."
+    },
+    "person-tiridates-i-of-armenia": {
+      "label": "تیرداد یکم",
+      "summary": "برادر بلاش یکم پادشاه پارت که در ۵۲ میلادی شاه ارمنستان شد، رانده شد، و نرون دوباره تاجش را بر سرش نهاد؛ شاه تا حدود ۸۰ میلادی."
+    },
+    "person-tiridates-iii-of-armenia": {
+      "label": "تیرداد سوم",
+      "summary": "شاه ارمنستان از حدود ۲۹۸ تا ۳۳۰ که گریگور روشنگر در ۳۰۳ او را به مسیحیت درآورد: نخستین بار کشوری سراسر مسیحی شد."
+    },
+    "place-artaxata": {
+      "label": "آرتاشات",
+      "summary": "پایتختی که آرتاشس در ۱۸۸ پیش از میلاد به اندرز هانیبال بنیاد نهاد؛ کوربولو در ۵۸ میلادی آن را غارت کرد."
+    },
+    "place-tigranocerta": {
+      "label": "تیگرانوکرت",
+      "summary": "پایتخت نوتر ارمنستان در کنار نیمفیوس که تیگران بزرگ ساخت."
+    },
+    "event-armenian-revolt-521": {
+      "label": "شورش ارمنیان بر داریوش",
+      "summary": "پس از برانداختن گئومات، ارمنستان شورید؛ داریوش یکم دو سپاه به فرماندهی وئومیسه و دادرشی فرستاد که در ۵۲۲ و ۵۲۱ پیش از میلاد پنج نبرد را بردند که در بیستون نوشته شده است."
+    },
+    "event-xenophon-crosses-armenia": {
+      "label": "گذر ده هزار تن از ارمنستان",
+      "summary": "در ۴۰۱/۴۰۰ پیش از میلاد مزدوران یونانی کوروش کوچک با جنگ از ارمنستان تا دریای سیاه راه گشودند؛ گزنفون روستاهای آن را وصف می‌کند."
+    },
+    "event-lucullus-and-pompey-defeat-tigranes": {
+      "label": "شکست تیگران از لوکولوس و پومپه",
+      "summary": "تیگران بزرگ که به جنگ سوم میتریداتی کشیده شد، از سرداران رومی لوکولوس در ۶۹ و پومپه در ۶۶ پیش از میلاد شکست خورد؛ دودمانش بر سر کار ماند."
+    },
+    "event-corbulo-sacks-artaxata": {
+      "label": "غارت آرتاشات به دست کوربولو",
+      "summary": "نشاندن تیرداد برادر بلاش یکم بر تخت ارمنستان به جنگ انجامید و فرمانده رومی کوربولو در ۵۸ میلادی آرتاشات را غارت کرد."
+    },
+    "event-trajan-armenian-province": {
+      "label": "ارمنستان استان روم",
+      "summary": "تراژان ارمنستان را از ۱۱۴ تا ۱۱۷ میلادی چون استانی رومی گرفت؛ هادریان از آن دست کشید."
+    },
+    "event-conversion-of-armenia": {
+      "label": "مسیحی شدن ارمنستان",
+      "summary": "در ۳۰۳ گریگور روشنگر تیرداد سوم را به مسیحیت درآورد: نخستین بار کشوری سراسر مسیحی شد."
+    },
+    "event-treaty-of-384": {
+      "label": "پیمان ۳۸۴",
+      "summary": "امپراتور روم تئودوسیوس در ۳۸۴ با پیمانی با شاپور سوم نفوذ پارس را در ارمنستان پذیرفت."
+    },
+    "event-end-of-armenian-kingdom": {
+      "label": "پایان پادشاهی ارمنستان",
+      "summary": "در ۴۲۸ رومیان و پارسیان پادشاهی کهن را بخش کردند؛ سنت‌هایش در کلیسای ارمنی، الفبای آن و تاریخ‌نگاری‌اش ماند."
+    }
+  },
+  "relations": {
+    "relation-orontes-ii-of-armenia-holder-of-king-of-armenia": {
+      "label": "پادشاه"
+    },
+    "relation-orontes-ii-of-armenia-member-of-orontids": {
+      "label": "از خاندانِ"
+    },
+    "relation-orontes-iii-of-armenia-holder-of-king-of-armenia": {
+      "label": "پادشاه"
+    },
+    "relation-orontes-iii-of-armenia-member-of-orontids": {
+      "label": "از خاندانِ"
+    },
+    "relation-samus-of-armenia-holder-of-king-of-armenia": {
+      "label": "پادشاه"
+    },
+    "relation-samus-of-armenia-member-of-orontids": {
+      "label": "از خاندانِ"
+    },
+    "relation-arsames-of-armenia-holder-of-king-of-armenia": {
+      "label": "پادشاه"
+    },
+    "relation-arsames-of-armenia-member-of-orontids": {
+      "label": "از خاندانِ"
+    },
+    "relation-orontes-iv-of-armenia-holder-of-king-of-armenia": {
+      "label": "پادشاه"
+    },
+    "relation-orontes-iv-of-armenia-member-of-orontids": {
+      "label": "از خاندانِ"
+    },
+    "relation-artaxias-i-of-armenia-holder-of-king-of-armenia": {
+      "label": "پادشاه"
+    },
+    "relation-artaxias-i-of-armenia-member-of-artaxiads": {
+      "label": "از خاندانِ"
+    },
+    "relation-artavasdes-i-of-armenia-holder-of-king-of-armenia": {
+      "label": "پادشاه"
+    },
+    "relation-artavasdes-i-of-armenia-member-of-artaxiads": {
+      "label": "از خاندانِ"
+    },
+    "relation-tigranes-i-of-armenia-holder-of-king-of-armenia": {
+      "label": "پادشاه"
+    },
+    "relation-tigranes-i-of-armenia-member-of-artaxiads": {
+      "label": "از خاندانِ"
+    },
+    "relation-tigranes-ii-of-armenia-holder-of-king-of-armenia": {
+      "label": "پادشاه"
+    },
+    "relation-tigranes-ii-of-armenia-member-of-artaxiads": {
+      "label": "از خاندانِ"
+    },
+    "relation-artavasdes-ii-of-armenia-holder-of-king-of-armenia": {
+      "label": "پادشاه"
+    },
+    "relation-artavasdes-ii-of-armenia-member-of-artaxiads": {
+      "label": "از خاندانِ"
+    },
+    "relation-artaxias-ii-of-armenia-holder-of-king-of-armenia": {
+      "label": "پادشاه"
+    },
+    "relation-artaxias-ii-of-armenia-member-of-artaxiads": {
+      "label": "از خاندانِ"
+    },
+    "relation-tigranes-iii-of-armenia-holder-of-king-of-armenia": {
+      "label": "پادشاه"
+    },
+    "relation-tigranes-iii-of-armenia-member-of-artaxiads": {
+      "label": "از خاندانِ"
+    },
+    "relation-tiridates-i-of-armenia-holder-of-king-of-armenia": {
+      "label": "پادشاه"
+    },
+    "relation-tiridates-iii-of-armenia-holder-of-king-of-armenia": {
+      "label": "پادشاه"
+    },
+    "relation-artavasdes-i-of-armenia-successor-of-artaxias-i-of-armenia": {
+      "label": "جانشینِ"
+    },
+    "relation-tigranes-i-of-armenia-successor-of-artavasdes-i-of-armenia": {
+      "label": "جانشینِ"
+    },
+    "relation-tigranes-ii-of-armenia-successor-of-tigranes-i-of-armenia": {
+      "label": "جانشینِ"
+    },
+    "relation-artavasdes-ii-of-armenia-successor-of-tigranes-ii-of-armenia": {
+      "label": "جانشینِ"
+    },
+    "relation-artaxias-ii-of-armenia-successor-of-artavasdes-ii-of-armenia": {
+      "label": "جانشینِ"
+    },
+    "relation-orontes-iii-of-armenia-successor-of-orontes-ii-of-armenia": {
+      "label": "جانشینِ"
+    },
+    "relation-tigranes-ii-of-armenia-parent-of-artavasdes-ii-of-armenia": {
+      "label": "پدرِ"
+    },
+    "relation-artavasdes-ii-of-armenia-parent-of-artaxias-ii-of-armenia": {
+      "label": "پدرِ"
+    },
+    "relation-samus-of-armenia-parent-of-arsames-of-armenia": {
+      "label": "پدرِ"
+    },
+    "relation-artaxata-capital-of-subject-armenia": {
+      "label": "پایتختِ"
+    },
+    "relation-artaxias-i-of-armenia-founder-of-artaxata": {
+      "label": "بنیادگذارِ"
+    },
+    "relation-tigranes-ii-of-armenia-founder-of-tigranocerta": {
+      "label": "بنیادگذارِ"
+    },
+    "relation-tigranes-ii-of-armenia-participant-in-lucullus-and-pompey-defeat-tigranes": {
+      "label": "شرکت در"
+    },
+    "relation-corbulo-sacks-artaxata-took-place-in-artaxata": {
+      "label": "رخ داد در"
+    },
+    "relation-tiridates-iii-of-armenia-participant-in-conversion-of-armenia": {
+      "label": "شرکت در"
+    }
+  },
+  "media": {
+    "media-dastan-map-armenia": {
+      "label": "جای‌های تاریخ ارمنستان",
+      "caption": "نقشه‌ای امروزی از جای‌های تاریخ ارمنستان که از مختصات مجموعه کشیده شده است.",
+      "altText": "نقشهٔ نقطه‌ها: آرتاشات (39.9° شمالی، 44.6° خاوری)؛ تیگرانوکرت (38.0° شمالی، 41.4° خاوری)."
+    }
+  }
+}

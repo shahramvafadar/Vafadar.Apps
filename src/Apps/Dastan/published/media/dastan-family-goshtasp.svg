@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="492" viewBox="0 0 800 492" role="img" aria-label="The Kayanians from Goshtasp">
+<rect width="800" height="492" fill="#ffffff"/>
+<text x="400" y="34" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="20" fill="#173344">The Kayanians from Goshtasp</text>
+<text x="400" y="58" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#5A6870">Original explanatory diagram · Each line is a parentage stated in the collection</text>
+<path d="M125,144 C125,179 235,179 235,214" fill="none" stroke="#53736D" stroke-width="2"/>
+<path d="M345,144 C345,179 235,179 235,214" fill="none" stroke="#53736D" stroke-width="2"/>
+<path d="M235,278 C235,313 235,313 235,348" fill="none" stroke="#53736D" stroke-width="2"/>
+<path d="M235,278 C235,313 455,313 455,348" fill="none" stroke="#53736D" stroke-width="2"/>
+<path d="M235,278 C235,313 675,313 675,348" fill="none" stroke="#53736D" stroke-width="2"/>
+<rect x="30" y="80" width="190" height="64" rx="8" fill="#F0F6F5" stroke="#37756B" stroke-width="1.5"/>
+<text x="125" y="118" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#173344">Goshtasp</text>
+<rect x="140" y="214" width="190" height="64" rx="8" fill="#F0F6F5" stroke="#37756B" stroke-width="1.5"/>
+<text x="235" y="252" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#173344">Esfandiar</text>
+<rect x="250" y="80" width="190" height="64" rx="8" fill="#F0F6F5" stroke="#37756B" stroke-width="1.5"/>
+<text x="345" y="118" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#173344">Katayun</text>
+<rect x="140" y="348" width="190" height="64" rx="8" fill="#F0F6F5" stroke="#37756B" stroke-width="1.5"/>
+<text x="235" y="386" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#173344">Bahman</text>
+<rect x="360" y="348" width="190" height="64" rx="8" fill="#F0F6F5" stroke="#37756B" stroke-width="1.5"/>
+<text x="455" y="386" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#173344">Nush-Azar</text>
+<rect x="580" y="348" width="190" height="64" rx="8" fill="#F0F6F5" stroke="#37756B" stroke-width="1.5"/>
+<text x="675" y="386" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#173344">Mehrnush</text>
+</svg>

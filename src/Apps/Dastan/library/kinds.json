@@ -828,6 +828,25 @@
       "icon": "nature"
     },
     {
+      "key": "geologicPeriod",
+      "label": "Geological period",
+      "meaning": "A span of the history of the earth that geologists name and date by its rocks: the Cretaceous, the Paleogene.",
+      "types": [
+        "period"
+      ],
+      "icon": "timeline"
+    },
+    {
+      "key": "geologicFeature",
+      "label": "Geological feature",
+      "meaning": "A shape of the earth made by its forces or by an impact: a crater, a stack of lava flows, a fault.",
+      "types": [
+        "place",
+        "region"
+      ],
+      "icon": "mountain"
+    },
+    {
       "key": "land",
       "label": "Land",
       "meaning": "A land or a country as a stretch of the earth.",

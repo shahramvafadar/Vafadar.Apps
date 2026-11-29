@@ -1,0 +1,29 @@
+# The released library – revision 1 (2026-11-29)
+
+This folder is a content folder of published revisions ([ADR 0009](../docs/adr/0009-published-revision.md)): what a
+public site is given. The owner released everything the library held on 2026-11-29 (decision D-104):
+
+```
+samples/        revision 1 of each of the 51 collections, with its reviewed Persian beside it
+comparisons/    the 7 comparisons, approved for the public, with their Persian
+media/          the files of the project's own pictures and video
+kinds.json      the list of kinds, and kinds.fa.json its Persian
+```
+
+* Every statement was marked reviewed by the owner's decision, not read against its sources one by one; each
+  record of a review says so. The evidence of the claims is in `library/evidence`.
+* Of the media, only the project's own drawings and video are shown to everybody. The museum images are records
+  with a link to their holder: their files are not fetched and their rights are not established for showing.
+* The files here are written by the `revision` command and are never edited by hand. A correction is made in
+  `library/`, reviewed, and published as revision 2 with `--previous` pointing to the file here
+  ([content guide](../docs/content-guide.md), "For the editors: publishing a revision").
+* Look at it as the public gets it:
+
+  ```powershell
+  dotnet run --project src/Apps/Dastan/Vafadar.Dastan.Web --launch-profile release   # http://localhost:5230
+  ```
+
+  The profile runs in the Development environment, so that the style sheets are served, with the audience of the
+  public. A faithful look is the published output run in Production ([operations](../docs/operations.md)).
+* `ReleaseSiteTests` starts a site in the settings of the public on this folder and opens every collection and
+  comparison in both languages.

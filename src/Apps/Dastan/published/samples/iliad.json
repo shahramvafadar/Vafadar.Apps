@@ -1,0 +1,1802 @@
+{
+  "schemaVersion": "dastan-pilot-0.2",
+  "datasetId": "iliad",
+  "worldId": "world-iliad",
+  "subjectId": "story-iliad",
+  "documentVersion": "0.1",
+  "preparedAt": "2026-11-28",
+  "status": "source_backed_editorial_sample_complete_arc",
+  "editionContext": {
+    "id": "edition-perseus-iliad-2026-11-28",
+    "workId": "work-iliad",
+    "baseText": "Samuel Butler’s translation of the Iliad (Longmans, Green and Co., London, 1898), as revised by Timothy Power and Gregory Nagy, Perseus Digital Library.",
+    "baseUrl": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0217",
+    "criticalPrintEdition": "Not independently established for this online transcription.",
+    "scope": "The twenty-four books of Homer’s Iliad, one scene from each, in Samuel Butler’s translation as the Perseus Digital Library publishes it, based on the public-domain edition (1898) and revised by Timothy Power and Gregory Nagy.",
+    "evidencePolicy": "Use the words of Samuel Butler’s translation as Perseus publishes it (based on the public-domain edition of 1898, revised by Timothy Power and Gregory Nagy) for narrative assertions; every scene quotes a sentence of its book.",
+    "calendarMapping": null,
+    "summaryLanguage": "English",
+    "translationPolicy": "Original English paraphrases prepared for this collection; not a quoted modern translation.",
+    "editorialReview": "A specialist edition and verse-locator check remains pending before release."
+  },
+  "spoilerPolicy": {
+    "kind": "minimum_reader_progress_level",
+    "levels": [
+      {
+        "level": 0,
+        "label": "The quarrel"
+      },
+      {
+        "level": 1,
+        "label": "The battles without Achilles"
+      },
+      {
+        "level": 2,
+        "label": "Patroclus"
+      },
+      {
+        "level": 3,
+        "label": "The return of Achilles"
+      }
+    ],
+    "defaultLevel": 0,
+    "rule": "Show a record only when spoilerLevel is at or below the selected boundary and all other publication/access checks pass. Recompute graph layout, labels, counts, media and recommendations after filtering."
+  },
+  "publication": {
+    "state": "published_revision",
+    "localDemoAllowed": true,
+    "publicReleaseApproved": true,
+    "revision": {
+      "number": 1,
+      "publishedAt": "2026-11-29"
+    },
+    "history": [
+      {
+        "number": 1,
+        "publishedAt": "2026-11-29",
+        "note": "The first publication, on the owner's decision D-104.",
+        "changes": []
+      }
+    ]
+  },
+  "inputContract": {
+    "rawDatasetPubliclyServable": false,
+    "reviewerFilesPubliclyServable": false
+  },
+  "sources": [
+    {
+      "id": "src-perseus-iliad-index",
+      "title": "Perseus: Homer, the Iliad, translated by Samuel Butler (1898), its sections",
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0217",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-perseus-iliad-s01",
+      "title": "Perseus: Iliad, book 1 (Butler)",
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0217:book=1",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "Iliad, book 1 (Butler)"
+    },
+    {
+      "id": "src-perseus-iliad-s02",
+      "title": "Perseus: Iliad, book 2 (Butler)",
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0217:book=2",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "Iliad, book 2 (Butler)"
+    },
+    {
+      "id": "src-perseus-iliad-s03",
+      "title": "Perseus: Iliad, book 3 (Butler)",
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0217:book=3",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "Iliad, book 3 (Butler)"
+    },
+    {
+      "id": "src-perseus-iliad-s04",
+      "title": "Perseus: Iliad, book 4 (Butler)",
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0217:book=4",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "Iliad, book 4 (Butler)"
+    },
+    {
+      "id": "src-perseus-iliad-s05",
+      "title": "Perseus: Iliad, book 5 (Butler)",
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0217:book=5",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "Iliad, book 5 (Butler)"
+    },
+    {
+      "id": "src-perseus-iliad-s06",
+      "title": "Perseus: Iliad, book 6 (Butler)",
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0217:book=6",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "Iliad, book 6 (Butler)"
+    },
+    {
+      "id": "src-perseus-iliad-s07",
+      "title": "Perseus: Iliad, book 7 (Butler)",
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0217:book=7",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "Iliad, book 7 (Butler)"
+    },
+    {
+      "id": "src-perseus-iliad-s08",
+      "title": "Perseus: Iliad, book 8 (Butler)",
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0217:book=8",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "Iliad, book 8 (Butler)"
+    },
+    {
+      "id": "src-perseus-iliad-s09",
+      "title": "Perseus: Iliad, book 9 (Butler)",
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0217:book=9",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "Iliad, book 9 (Butler)"
+    },
+    {
+      "id": "src-perseus-iliad-s10",
+      "title": "Perseus: Iliad, book 10 (Butler)",
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0217:book=10",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "Iliad, book 10 (Butler)"
+    },
+    {
+      "id": "src-perseus-iliad-s11",
+      "title": "Perseus: Iliad, book 11 (Butler)",
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0217:book=11",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "Iliad, book 11 (Butler)"
+    },
+    {
+      "id": "src-perseus-iliad-s12",
+      "title": "Perseus: Iliad, book 12 (Butler)",
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0217:book=12",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "Iliad, book 12 (Butler)"
+    },
+    {
+      "id": "src-perseus-iliad-s13",
+      "title": "Perseus: Iliad, book 13 (Butler)",
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0217:book=13",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "Iliad, book 13 (Butler)"
+    },
+    {
+      "id": "src-perseus-iliad-s14",
+      "title": "Perseus: Iliad, book 14 (Butler)",
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0217:book=14",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "Iliad, book 14 (Butler)"
+    },
+    {
+      "id": "src-perseus-iliad-s15",
+      "title": "Perseus: Iliad, book 15 (Butler)",
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0217:book=15",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "Iliad, book 15 (Butler)"
+    },
+    {
+      "id": "src-perseus-iliad-s16",
+      "title": "Perseus: Iliad, book 16 (Butler)",
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0217:book=16",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "Iliad, book 16 (Butler)"
+    },
+    {
+      "id": "src-perseus-iliad-s17",
+      "title": "Perseus: Iliad, book 17 (Butler)",
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0217:book=17",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "Iliad, book 17 (Butler)"
+    },
+    {
+      "id": "src-perseus-iliad-s18",
+      "title": "Perseus: Iliad, book 18 (Butler)",
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0217:book=18",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "Iliad, book 18 (Butler)"
+    },
+    {
+      "id": "src-perseus-iliad-s19",
+      "title": "Perseus: Iliad, book 19 (Butler)",
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0217:book=19",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "Iliad, book 19 (Butler)"
+    },
+    {
+      "id": "src-perseus-iliad-s20",
+      "title": "Perseus: Iliad, book 20 (Butler)",
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0217:book=20",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "Iliad, book 20 (Butler)"
+    },
+    {
+      "id": "src-perseus-iliad-s21",
+      "title": "Perseus: Iliad, book 21 (Butler)",
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0217:book=21",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "Iliad, book 21 (Butler)"
+    },
+    {
+      "id": "src-perseus-iliad-s22",
+      "title": "Perseus: Iliad, book 22 (Butler)",
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0217:book=22",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "Iliad, book 22 (Butler)"
+    },
+    {
+      "id": "src-perseus-iliad-s23",
+      "title": "Perseus: Iliad, book 23 (Butler)",
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0217:book=23",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "Iliad, book 23 (Butler)"
+    },
+    {
+      "id": "src-perseus-iliad-s24",
+      "title": "Perseus: Iliad, book 24 (Butler)",
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0217:book=24",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "Iliad, book 24 (Butler)"
+    },
+    {
+      "id": "src-livius-place-troy",
+      "title": "Troy – Livius",
+      "url": "https://www.livius.org/articles/place/troy/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    }
+  ],
+  "entities": [
+    {
+      "id": "work-iliad",
+      "type": "Work",
+      "kinds": [
+        "poem"
+      ],
+      "label": "The Iliad",
+      "summary": "Homer’s epic of an episode of the Trojan War: the anger of Achilles, which begins with his quarrel with Agamemnon.",
+      "sourceIds": [
+        "src-perseus-iliad-index",
+        "src-livius-place-troy"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "creator",
+          "entityId": "person-homer"
+        }
+      ]
+    },
+    {
+      "id": "person-homer",
+      "type": "Person",
+      "kinds": [
+        "poet"
+      ],
+      "label": "Homer",
+      "summary": "The poet to whom the Iliad and the Odyssey are ascribed; nothing certain is known of his life.",
+      "sourceIds": [
+        "src-livius-place-troy"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "knownFor",
+          "text": "The poet of the Iliad."
+        }
+      ]
+    },
+    {
+      "id": "story-iliad",
+      "type": "NarrativeArc",
+      "kinds": [
+        "warStory"
+      ],
+      "label": "The anger of Achilles",
+      "summary": "The Iliad’s story in the tenth year of the war at Troy, which begins when Agamemnon takes Briseis from Achilles and the anger of Achilles is kindled.",
+      "sourceIds": [
+        "src-perseus-iliad-index"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "partOf",
+          "entityId": "work-iliad"
+        }
+      ]
+    },
+    {
+      "id": "character-achilles",
+      "type": "Character",
+      "kinds": [
+        "hero"
+      ],
+      "label": "Achilles",
+      "summary": "Son of Peleus and the goddess Thetis, the greatest fighter of the Achaeans, whose anger is the subject of the poem.",
+      "sourceIds": [
+        "src-perseus-iliad-s01"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Hero of the Achaeans"
+        }
+      ]
+    },
+    {
+      "id": "character-agamemnon",
+      "type": "Character",
+      "kinds": [
+        "king"
+      ],
+      "label": "Agamemnon",
+      "summary": "Son of Atreus, king of men and leader of the Achaean host, who takes Briseis from Achilles.",
+      "sourceIds": [
+        "src-perseus-iliad-s01"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Leader of the Achaeans"
+        }
+      ]
+    },
+    {
+      "id": "character-briseis",
+      "type": "Character",
+      "kinds": [
+        "commoner"
+      ],
+      "label": "Briseis",
+      "summary": "The captive woman given to Achilles, whom Agamemnon takes from him.",
+      "sourceIds": [
+        "src-perseus-iliad-s01"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Captive of Achilles"
+        }
+      ]
+    },
+    {
+      "id": "character-hector",
+      "type": "Character",
+      "kinds": [
+        "hero"
+      ],
+      "label": "Hector",
+      "summary": "Son of Priam and the foremost fighter of Troy.",
+      "sourceIds": [
+        "src-perseus-iliad-s06"
+      ],
+      "spoilerLevel": 1,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Champion of Troy"
+        }
+      ]
+    },
+    {
+      "id": "character-priam",
+      "type": "Character",
+      "kinds": [
+        "king"
+      ],
+      "label": "Priam",
+      "summary": "The old king of Troy, who comes to Achilles to ransom the body of his son Hector.",
+      "sourceIds": [
+        "src-perseus-iliad-s24"
+      ],
+      "spoilerLevel": 3,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "King of Troy"
+        }
+      ]
+    },
+    {
+      "id": "character-patroclus",
+      "type": "Character",
+      "kinds": [
+        "hero"
+      ],
+      "label": "Patroclus",
+      "summary": "Achilles’ dearest comrade, who fights in his armour and is killed by Hector.",
+      "sourceIds": [
+        "src-perseus-iliad-s16"
+      ],
+      "spoilerLevel": 2,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Comrade of Achilles"
+        }
+      ]
+    },
+    {
+      "id": "character-paris",
+      "type": "Character",
+      "kinds": [
+        "royal"
+      ],
+      "label": "Alexandros (Paris)",
+      "summary": "Son of Priam, who fights Menelaos in single combat and is snatched away by Aphrodite.",
+      "sourceIds": [
+        "src-perseus-iliad-s03"
+      ],
+      "spoilerLevel": 1,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Prince of Troy"
+        }
+      ]
+    },
+    {
+      "id": "character-menelaos",
+      "type": "Character",
+      "kinds": [
+        "king"
+      ],
+      "label": "Menelaos",
+      "summary": "Brother of Agamemnon, who fights Alexandros and is wounded by an arrow of Pandaros.",
+      "sourceIds": [
+        "src-perseus-iliad-s03"
+      ],
+      "spoilerLevel": 1,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "King, brother of Agamemnon"
+        }
+      ]
+    },
+    {
+      "id": "character-diomedes",
+      "type": "Character",
+      "kinds": [
+        "hero"
+      ],
+      "label": "Diomedes",
+      "summary": "Son of Tydeus, who wounds the goddess Aphrodite and, with Odysseus, catches the spy Dolon.",
+      "sourceIds": [
+        "src-perseus-iliad-s05"
+      ],
+      "spoilerLevel": 1,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Hero of the Achaeans"
+        }
+      ]
+    },
+    {
+      "id": "character-andromache",
+      "type": "Character",
+      "kinds": [
+        "royal"
+      ],
+      "label": "Andromache",
+      "summary": "Hector’s wife, who meets him on the wall with their child.",
+      "sourceIds": [
+        "src-perseus-iliad-s06"
+      ],
+      "spoilerLevel": 1,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Wife of Hector"
+        }
+      ]
+    },
+    {
+      "id": "character-ajax",
+      "type": "Character",
+      "kinds": [
+        "hero"
+      ],
+      "label": "Ajax son of Telamon",
+      "summary": "The great Achaean champion drawn by lot to fight Hector.",
+      "sourceIds": [
+        "src-perseus-iliad-s07"
+      ],
+      "spoilerLevel": 1,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Hero of the Achaeans"
+        }
+      ]
+    },
+    {
+      "id": "character-aphrodite",
+      "type": "Character",
+      "kinds": [
+        "divineBeing"
+      ],
+      "label": "Aphrodite",
+      "summary": "The goddess who saves Alexandros and is wounded by Diomedes.",
+      "sourceIds": [
+        "src-perseus-iliad-s03"
+      ],
+      "spoilerLevel": 1,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Goddess"
+        }
+      ]
+    },
+    {
+      "id": "character-zeus",
+      "type": "Character",
+      "kinds": [
+        "divineBeing"
+      ],
+      "label": "Zeus",
+      "summary": "The supreme god, who sends the lying dream to Agamemnon and forbids the gods to take part in the war.",
+      "sourceIds": [
+        "src-perseus-iliad-s02"
+      ],
+      "spoilerLevel": 1,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Supreme god"
+        }
+      ]
+    },
+    {
+      "id": "character-hera",
+      "type": "Character",
+      "kinds": [
+        "divineBeing"
+      ],
+      "label": "Hera",
+      "summary": "The queen of the gods, who beguiles Zeus to help the Achaeans.",
+      "sourceIds": [
+        "src-perseus-iliad-s14"
+      ],
+      "spoilerLevel": 1,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Queen of the gods"
+        }
+      ]
+    },
+    {
+      "id": "character-poseidon",
+      "type": "Character",
+      "kinds": [
+        "divineBeing"
+      ],
+      "label": "Poseidon",
+      "summary": "The god of the sea, who rouses the Argives in secret.",
+      "sourceIds": [
+        "src-perseus-iliad-s13"
+      ],
+      "spoilerLevel": 1,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "God of the sea"
+        }
+      ]
+    },
+    {
+      "id": "character-hephaestus",
+      "type": "Character",
+      "kinds": [
+        "divineBeing"
+      ],
+      "label": "Hephaestus",
+      "summary": "The smith god who makes the new shield of Achilles.",
+      "sourceIds": [
+        "src-perseus-iliad-s18"
+      ],
+      "spoilerLevel": 2,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Smith of the gods"
+        }
+      ]
+    },
+    {
+      "id": "character-dolon",
+      "type": "Character",
+      "kinds": [
+        "commoner"
+      ],
+      "label": "Dolon",
+      "summary": "A Trojan spy caught at night by Diomedes and Odysseus.",
+      "sourceIds": [
+        "src-perseus-iliad-s10"
+      ],
+      "spoilerLevel": 1,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Trojan spy"
+        }
+      ]
+    },
+    {
+      "id": "character-odysseus",
+      "type": "Character",
+      "kinds": [
+        "hero"
+      ],
+      "label": "Odysseus",
+      "summary": "The shrewd Achaean leader who goes with Diomedes on the night raid.",
+      "sourceIds": [
+        "src-perseus-iliad-s09"
+      ],
+      "spoilerLevel": 1,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Hero of the Achaeans"
+        }
+      ]
+    },
+    {
+      "id": "character-pandaros",
+      "type": "Character",
+      "kinds": [
+        "noble"
+      ],
+      "label": "Pandaros",
+      "summary": "The Trojan archer who breaks the truce with an arrow at Menelaos.",
+      "sourceIds": [
+        "src-perseus-iliad-s04"
+      ],
+      "spoilerLevel": 1,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Trojan archer"
+        }
+      ]
+    },
+    {
+      "id": "place-troy-of-the-poem",
+      "type": "NarrativePlace",
+      "kinds": [
+        "city"
+      ],
+      "label": "Troy of the Iliad",
+      "summary": "Ilion, the city of Priam, as the poem tells it.",
+      "sourceIds": [
+        "src-perseus-iliad-s06"
+      ],
+      "spoilerLevel": 1
+    },
+    {
+      "id": "place-river-xanthos",
+      "type": "NarrativePlace",
+      "kinds": [
+        "river"
+      ],
+      "label": "The river Xanthos",
+      "summary": "The river of the Trojan plain, begotten of Zeus, that fights Achilles.",
+      "sourceIds": [
+        "src-perseus-iliad-s21"
+      ],
+      "spoilerLevel": 3
+    },
+    {
+      "id": "place-troy",
+      "type": "Place",
+      "kinds": [
+        "city"
+      ],
+      "label": "Troy (Hisarlik)",
+      "summary": "Ilion or Troy, a town of northwestern Asia Minor near the Hellespont, a mound of nine levels of settlement; excavated by Schliemann and Dörpfeld. Troy VI was destroyed by an earthquake, Troy VIIa was sacked.",
+      "sourceIds": [
+        "src-livius-place-troy"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "Ilion",
+          "language": "en",
+          "kind": "alternative"
+        },
+        {
+          "name": "Hisarlik",
+          "language": "en",
+          "kind": "alternative"
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "id": "relation-01",
+      "from": "character-agamemnon",
+      "to": "character-menelaos",
+      "type": "siblingOf",
+      "label": "Brothers",
+      "sourceIds": [
+        "src-perseus-iliad-s03"
+      ],
+      "spoilerLevel": 1,
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-iliad",
+        "eventIds": [
+          "event-03"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "symmetric"
+    },
+    {
+      "id": "relation-02",
+      "from": "character-priam",
+      "to": "character-hector",
+      "type": "parentOf",
+      "label": "Father of",
+      "sourceIds": [
+        "src-perseus-iliad-s24"
+      ],
+      "spoilerLevel": 3,
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-iliad",
+        "eventIds": [
+          "event-24"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "directed"
+    },
+    {
+      "id": "relation-03",
+      "from": "character-priam",
+      "to": "character-paris",
+      "type": "parentOf",
+      "label": "Father of",
+      "sourceIds": [
+        "src-perseus-iliad-s03"
+      ],
+      "spoilerLevel": 3,
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-iliad",
+        "eventIds": [
+          "event-03"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "directed"
+    },
+    {
+      "id": "relation-04",
+      "from": "character-hector",
+      "to": "character-andromache",
+      "type": "spouseOf",
+      "label": "Husband and wife",
+      "sourceIds": [
+        "src-perseus-iliad-s06"
+      ],
+      "spoilerLevel": 1,
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-iliad",
+        "eventIds": [
+          "event-06"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "symmetric"
+    },
+    {
+      "id": "relation-05",
+      "from": "character-hector",
+      "to": "character-achilles",
+      "type": "opponentOf",
+      "label": "Foes",
+      "sourceIds": [
+        "src-perseus-iliad-s22"
+      ],
+      "spoilerLevel": 3,
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-iliad",
+        "eventIds": [
+          "event-22"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "symmetric"
+    },
+    {
+      "id": "relation-06",
+      "from": "character-patroclus",
+      "to": "character-achilles",
+      "type": "alliedWith",
+      "label": "Comrades",
+      "sourceIds": [
+        "src-perseus-iliad-s16"
+      ],
+      "spoilerLevel": 2,
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-iliad",
+        "eventIds": [
+          "event-16"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "symmetric"
+    },
+    {
+      "id": "relation-place-troy-of-the-poem-possibly-same-as-place-troy",
+      "from": "place-troy-of-the-poem",
+      "to": "place-troy",
+      "type": "possiblySameAs",
+      "directionality": "symmetric",
+      "label": "Possibly the same place",
+      "sourceIds": [
+        "src-livius-place-troy"
+      ],
+      "spoilerLevel": 1,
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    }
+  ],
+  "events": [
+    {
+      "id": "event-01",
+      "label": "The quarrel",
+      "summary": "Achilles and Agamemnon fall out: Agamemnon must give back the priest’s daughter and takes Briseis from Achilles instead.",
+      "order": 1,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-perseus-iliad-s01"
+      ],
+      "spoilerLevel": 0,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "entityAssociations": [
+        {
+          "entityId": "character-achilles",
+          "role": "wronged hero",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-agamemnon",
+          "role": "king who takes",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-briseis",
+          "role": "captive taken",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-02",
+      "label": "The lying dream",
+      "summary": "Zeus sends a lying dream to Agamemnon to lead the Achaeans into battle, and the host musters.",
+      "order": 2,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-perseus-iliad-s02"
+      ],
+      "spoilerLevel": 1,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "entityAssociations": [
+        {
+          "entityId": "character-zeus",
+          "role": "sender of the dream",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-agamemnon",
+          "role": "dreamer",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-03",
+      "label": "Paris and Menelaos",
+      "summary": "Alexandros fights Menelaos in single combat; as Menelaos springs on him, Aphrodite snatches him away in a cloud.",
+      "order": 3,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-perseus-iliad-s03"
+      ],
+      "spoilerLevel": 1,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "entityAssociations": [
+        {
+          "entityId": "character-paris",
+          "role": "fighter rescued",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-menelaos",
+          "role": "fighter",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-aphrodite",
+          "role": "rescuer",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-04",
+      "label": "The truce broken",
+      "summary": "Pandaros is tempted to shoot at Menelaos and draws a winged arrow from his quiver, breaking the truce.",
+      "order": 4,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-perseus-iliad-s04"
+      ],
+      "spoilerLevel": 1,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "entityAssociations": [
+        {
+          "entityId": "character-pandaros",
+          "role": "archer",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-menelaos",
+          "role": "target",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-05",
+      "label": "Diomedes wounds Aphrodite",
+      "summary": "In his great day of fighting Diomedes wounds Aphrodite in the hand, and the ichor of the gods flows.",
+      "order": 5,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-perseus-iliad-s05"
+      ],
+      "spoilerLevel": 1,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "entityAssociations": [
+        {
+          "entityId": "character-diomedes",
+          "role": "attacker",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-aphrodite",
+          "role": "goddess wounded",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-06",
+      "label": "Hector and Andromache",
+      "summary": "Hector finds Andromache on the wall with their child; he takes his son, kisses him and prays for him.",
+      "order": 6,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-perseus-iliad-s06"
+      ],
+      "spoilerLevel": 1,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "entityAssociations": [
+        {
+          "entityId": "character-hector",
+          "role": "husband and father",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-andromache",
+          "role": "wife",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "place-troy-of-the-poem",
+          "role": "setting",
+          "presence": "setting"
+        }
+      ]
+    },
+    {
+      "id": "event-07",
+      "label": "Hector and Ajax",
+      "summary": "Hector challenges the best of the Achaeans to single combat, and the lot falls to Ajax.",
+      "order": 7,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-perseus-iliad-s07"
+      ],
+      "spoilerLevel": 1,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "entityAssociations": [
+        {
+          "entityId": "character-hector",
+          "role": "challenger",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-ajax",
+          "role": "champion",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-08",
+      "label": "Zeus forbids the gods",
+      "summary": "Zeus forbids the gods to take part in the war; no god may set himself against him.",
+      "order": 8,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-perseus-iliad-s08"
+      ],
+      "spoilerLevel": 1,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "entityAssociations": [
+        {
+          "entityId": "character-zeus",
+          "role": "supreme god",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-09",
+      "label": "The embassy refused",
+      "summary": "Agamemnon sends envoys with gifts to Achilles; he refuses them and says the Achaeans will not take Ilion.",
+      "order": 9,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-perseus-iliad-s09"
+      ],
+      "spoilerLevel": 1,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "entityAssociations": [
+        {
+          "entityId": "character-achilles",
+          "role": "hero who refuses",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-odysseus",
+          "role": "envoy",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-agamemnon",
+          "role": "sender",
+          "presence": "mentioned_only"
+        }
+      ]
+    },
+    {
+      "id": "event-10",
+      "label": "The night raid",
+      "summary": "Diomedes and Odysseus go out by night and catch the Trojan spy Dolon.",
+      "order": 10,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-perseus-iliad-s10"
+      ],
+      "spoilerLevel": 1,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "entityAssociations": [
+        {
+          "entityId": "character-diomedes",
+          "role": "raider",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-odysseus",
+          "role": "raider",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-dolon",
+          "role": "spy caught",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-11",
+      "label": "Agamemnon wounded",
+      "summary": "Agamemnon fights at his best, then is wounded in the arm and leaves the field.",
+      "order": 11,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-perseus-iliad-s11"
+      ],
+      "spoilerLevel": 1,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "entityAssociations": [
+        {
+          "entityId": "character-agamemnon",
+          "role": "king wounded",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-12",
+      "label": "The wall stormed",
+      "summary": "The Trojans storm the wall the Achaeans built before their ships.",
+      "order": 12,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-perseus-iliad-s12"
+      ],
+      "spoilerLevel": 1,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "entityAssociations": [
+        {
+          "entityId": "character-hector",
+          "role": "leader of the assault",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-13",
+      "label": "Poseidon rouses the Argives",
+      "summary": "Angry with Zeus, Poseidon rises from the sea in secret and rouses the Argives.",
+      "order": 13,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-perseus-iliad-s13"
+      ],
+      "spoilerLevel": 1,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "entityAssociations": [
+        {
+          "entityId": "character-poseidon",
+          "role": "god who helps",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-14",
+      "label": "Hera beguiles Zeus",
+      "summary": "Hera adorns herself and borrows the girdle of Aphrodite to beguile Zeus into sleep.",
+      "order": 14,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-perseus-iliad-s14"
+      ],
+      "spoilerLevel": 1,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "entityAssociations": [
+        {
+          "entityId": "character-hera",
+          "role": "beguiler",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-aphrodite",
+          "role": "lender of the girdle",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-zeus",
+          "role": "god beguiled",
+          "presence": "mentioned_only"
+        }
+      ]
+    },
+    {
+      "id": "event-15",
+      "label": "Fire to the ships",
+      "summary": "Zeus gives glory to Hector and lets him throw fire upon the ships.",
+      "order": 15,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-perseus-iliad-s15"
+      ],
+      "spoilerLevel": 1,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "entityAssociations": [
+        {
+          "entityId": "character-hector",
+          "role": "attacker",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-zeus",
+          "role": "god who grants",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-16",
+      "label": "Patroclus killed",
+      "summary": "Patroclus fights in Achilles’ armour; Apollo strips him and Hector, leaving all others, drives straight at him and kills him.",
+      "order": 16,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-perseus-iliad-s16"
+      ],
+      "spoilerLevel": 2,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "entityAssociations": [
+        {
+          "entityId": "character-patroclus",
+          "role": "comrade killed",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-hector",
+          "role": "killer",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-achilles",
+          "role": "friend",
+          "presence": "mentioned_only"
+        }
+      ]
+    },
+    {
+      "id": "event-17",
+      "label": "The fight for the body",
+      "summary": "Menelaos and Ajax fight to save the body of Patroclus for Achilles.",
+      "order": 17,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-perseus-iliad-s17"
+      ],
+      "spoilerLevel": 2,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "entityAssociations": [
+        {
+          "entityId": "character-menelaos",
+          "role": "defender",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-ajax",
+          "role": "defender",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-patroclus",
+          "role": "body fought over",
+          "presence": "mentioned_only"
+        }
+      ]
+    },
+    {
+      "id": "event-18",
+      "label": "The shield of Achilles",
+      "summary": "Achilles has lost his armour with Patroclus; Hephaestus forges him a new shield, great and strong.",
+      "order": 18,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-perseus-iliad-s18"
+      ],
+      "spoilerLevel": 2,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "entityAssociations": [
+        {
+          "entityId": "character-hephaestus",
+          "role": "smith",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-achilles",
+          "role": "hero",
+          "presence": "mentioned_only"
+        }
+      ]
+    },
+    {
+      "id": "event-19",
+      "label": "Reconciliation",
+      "summary": "Achilles calls the Achaeans together and gives up his anger against Agamemnon.",
+      "order": 19,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-perseus-iliad-s19"
+      ],
+      "spoilerLevel": 3,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "entityAssociations": [
+        {
+          "entityId": "character-achilles",
+          "role": "hero reconciled",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-agamemnon",
+          "role": "king",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-20",
+      "label": "The gods go to war",
+      "summary": "Zeus gives the word, and the gods take their sides and go into battle.",
+      "order": 20,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-perseus-iliad-s20"
+      ],
+      "spoilerLevel": 3,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "entityAssociations": [
+        {
+          "entityId": "character-zeus",
+          "role": "god who gives the word",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-21",
+      "label": "Achilles at the river",
+      "summary": "At the ford of the Xanthos Achilles cuts the Trojans in two and fills the river with men and horses.",
+      "order": 21,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-perseus-iliad-s21"
+      ],
+      "spoilerLevel": 3,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "entityAssociations": [
+        {
+          "entityId": "character-achilles",
+          "role": "warrior",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "place-river-xanthos",
+          "role": "river",
+          "presence": "setting"
+        }
+      ]
+    },
+    {
+      "id": "event-22",
+      "label": "The death of Hector",
+      "summary": "Zeus weighs the fates and Hector’s doom sinks; Achilles kills him before the city.",
+      "order": 22,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-perseus-iliad-s22"
+      ],
+      "spoilerLevel": 3,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "entityAssociations": [
+        {
+          "entityId": "character-hector",
+          "role": "hero killed",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-achilles",
+          "role": "killer",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "place-troy-of-the-poem",
+          "role": "setting",
+          "presence": "setting"
+        }
+      ]
+    },
+    {
+      "id": "event-23",
+      "label": "The funeral games",
+      "summary": "Achilles burns Patroclus on the pyre and holds games in his honour, bringing prizes from the ships.",
+      "order": 23,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-perseus-iliad-s23"
+      ],
+      "spoilerLevel": 3,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "entityAssociations": [
+        {
+          "entityId": "character-achilles",
+          "role": "host of the games",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-patroclus",
+          "role": "the dead honoured",
+          "presence": "mentioned_only"
+        }
+      ]
+    },
+    {
+      "id": "event-24",
+      "label": "Priam ransoms Hector",
+      "summary": "Priam comes unseen into Achilles’ tent, clasps his knees and kisses the hands that killed his sons; Achilles gives back Hector’s body, and Troy holds his funeral.",
+      "order": 24,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-perseus-iliad-s24"
+      ],
+      "spoilerLevel": 3,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "entityAssociations": [
+        {
+          "entityId": "character-priam",
+          "role": "father",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-achilles",
+          "role": "hero",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-hector",
+          "role": "son mourned",
+          "presence": "mentioned_only"
+        }
+      ]
+    }
+  ],
+  "media": []
+}

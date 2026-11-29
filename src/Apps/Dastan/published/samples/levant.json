@@ -1,0 +1,1389 @@
+{
+  "schemaVersion": "dastan-pilot-0.2",
+  "datasetId": "levant",
+  "worldId": "world-levant",
+  "subjectId": "subject-levant",
+  "language": "en",
+  "spoilerPolicy": {
+    "kind": "minimum_reader_progress_level",
+    "levels": [
+      {
+        "level": 0,
+        "label": "Everything"
+      }
+    ],
+    "defaultLevel": 0
+  },
+  "publication": {
+    "state": "published_revision",
+    "localDemoAllowed": true,
+    "publicReleaseApproved": true,
+    "revision": {
+      "number": 1,
+      "publishedAt": "2026-11-29"
+    },
+    "history": [
+      {
+        "number": 1,
+        "publishedAt": "2026-11-29",
+        "note": "The first publication, on the owner's decision D-104.",
+        "changes": []
+      }
+    ]
+  },
+  "inputContract": {
+    "rawDatasetPubliclyServable": false,
+    "reviewerFilesPubliclyServable": false
+  },
+  "entities": [
+    {
+      "id": "subject-levant",
+      "type": "Region",
+      "kinds": [
+        "land"
+      ],
+      "label": "The Levant",
+      "summary": "The eastern shore of the Mediterranean: the Bronze Age ports of Byblos and Ugarit, the Phoenician cities of Tyre and Sidon and their colonies, above all Carthage, and the inland cities of Damascus and Jerusalem, under the Assyrians, Babylonians, Persians, Alexander and his successors, and Rome.",
+      "sourceIds": [
+        "src-livius-people-phoenicians",
+        "src-livius-place-tyre"
+      ],
+      "spoilerLevel": 0,
+      "facts": []
+    },
+    {
+      "id": "region-phoenicia",
+      "type": "Region",
+      "kinds": [
+        "land"
+      ],
+      "label": "Phoenicia",
+      "summary": "The cities of the coast – Aradus, Tripoli, Byblos, Berytus, Sidon and Tyre – never a unity but separate city states, always interested in trade with the Mediterranean.",
+      "sourceIds": [
+        "src-livius-people-phoenicians"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "partOf",
+          "entityId": "subject-levant"
+        }
+      ]
+    },
+    {
+      "id": "period-phoenician-cities",
+      "type": "Period",
+      "kinds": [
+        "era"
+      ],
+      "label": "The Phoenician city states",
+      "summary": "From about 1000 BCE, when the ports of the Levant are called Phoenician, to 332 BCE, when all the cities surrendered to Alexander but Tyre, which fell after a siege.",
+      "sourceIds": [
+        "src-livius-place-byblos",
+        "src-livius-people-phoenicians"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "began",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 1000,
+              "approximate": true
+            }
+          }
+        },
+        {
+          "fact": "ended",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 332
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "period-carthaginian-empire",
+      "type": "Period",
+      "kinds": [
+        "era"
+      ],
+      "label": "The Carthaginian empire",
+      "summary": "After the fall of its mother-city Tyre in 585 BCE Carthage led the Phoenician colonies of the west, until the Romans sacked it in 146 BCE.",
+      "sourceIds": [
+        "src-livius-place-carthage"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "began",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 585
+            }
+          }
+        },
+        {
+          "fact": "ended",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 146
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "place-tyre",
+      "type": "Place",
+      "kinds": [
+        "city"
+      ],
+      "label": "Tyre",
+      "summary": "A Phoenician island city of the temple of Melqart, which paid tribute to Assyria, was blockaded thirteen years by Nebuchadnezzar and besieged by Alexander and Antigonus.",
+      "sourceIds": [
+        "src-livius-place-tyre",
+        "src-livius-place-tyre-2",
+        "src-livius-place-tyre-3",
+        "src-pleiades-678437"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "partOf",
+          "entityId": "subject-levant"
+        }
+      ],
+      "position": {
+        "latitude": 33.2693,
+        "longitude": 35.2018,
+        "precision": "approximate"
+      }
+    },
+    {
+      "id": "place-sidon",
+      "type": "Place",
+      "kinds": [
+        "city"
+      ],
+      "label": "Sidon",
+      "summary": "A Phoenician city with a Chalcolithic village of about 4000 BCE; it revolted against the Persians in 350–346 BCE.",
+      "sourceIds": [
+        "src-livius-place-sidon",
+        "src-livius-people-phoenicians"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "partOf",
+          "entityId": "subject-levant"
+        }
+      ]
+    },
+    {
+      "id": "place-byblos",
+      "type": "Place",
+      "kinds": [
+        "city"
+      ],
+      "label": "Byblos",
+      "summary": "The main port of the Bronze Age Levant, trading with Egypt from the third millennium BCE; the first of the Phoenician cities.",
+      "sourceIds": [
+        "src-livius-place-byblos",
+        "src-livius-people-phoenicians",
+        "src-pleiades-668216"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "partOf",
+          "entityId": "subject-levant"
+        }
+      ],
+      "position": {
+        "latitude": 34.1192,
+        "longitude": 35.6461,
+        "precision": "approximate"
+      }
+    },
+    {
+      "id": "place-ugarit",
+      "type": "Place",
+      "kinds": [
+        "city"
+      ],
+      "label": "Ugarit",
+      "summary": "A Late Bronze Age port, whose society the Phoenicians continued, perhaps destroyed by the Sea People about 1175 BCE.",
+      "sourceIds": [
+        "src-livius-place-ugarit-ras-shamra",
+        "src-livius-people-phoenicians"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "partOf",
+          "entityId": "subject-levant"
+        }
+      ]
+    },
+    {
+      "id": "place-kition",
+      "type": "Place",
+      "kinds": [
+        "city"
+      ],
+      "label": "Kition",
+      "summary": "The Phoenician colony on Cyprus, founded in the ninth century BCE on the site of a Bronze Age town.",
+      "sourceIds": [
+        "src-livius-place-kition",
+        "src-livius-people-phoenicians",
+        "src-pleiades-707534"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "partOf",
+          "entityId": "subject-levant"
+        }
+      ],
+      "position": {
+        "latitude": 34.9212,
+        "longitude": 33.632,
+        "precision": "approximate"
+      }
+    },
+    {
+      "id": "place-damascus",
+      "type": "Place",
+      "kinds": [
+        "city"
+      ],
+      "label": "Damascus",
+      "summary": "The city of Aram, which led the coalition against Assyria at Qarqar, became Assyrian, and was taken by Alexander’s general Parmenio.",
+      "sourceIds": [
+        "src-livius-place-damascus",
+        "src-pleiades-678106"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "partOf",
+          "entityId": "subject-levant"
+        }
+      ],
+      "position": {
+        "latitude": 33.5116,
+        "longitude": 36.3091,
+        "precision": "approximate"
+      }
+    },
+    {
+      "id": "place-carthage",
+      "type": "Place",
+      "kinds": [
+        "capital"
+      ],
+      "label": "Carthage",
+      "summary": "The Phoenician city in Africa, Rome’s great rival, sacked by Rome in 146 BCE and later refounded; ancient authors date its founding to 814/813 or 825 BCE.",
+      "sourceIds": [
+        "src-livius-place-carthage",
+        "src-pleiades-314921"
+      ],
+      "spoilerLevel": 0,
+      "position": {
+        "latitude": 36.8531,
+        "longitude": 10.3231,
+        "precision": "approximate"
+      },
+      "facts": []
+    },
+    {
+      "id": "place-jerusalem",
+      "type": "Place",
+      "kinds": [
+        "capital"
+      ],
+      "label": "Jerusalem",
+      "summary": "The capital of Judaea and the sacred city of Judaism, taken by Titus in 70 CE.",
+      "sourceIds": [
+        "src-livius-place-jerusalem",
+        "src-pleiades-687928"
+      ],
+      "spoilerLevel": 0,
+      "position": {
+        "latitude": 31.7772,
+        "longitude": 35.235,
+        "precision": "approximate"
+      },
+      "facts": []
+    },
+    {
+      "id": "event-sea-people-destroy-ugarit",
+      "type": "Event",
+      "kinds": [
+        "fall"
+      ],
+      "label": "The Sea People destroy Ugarit",
+      "summary": "In the age of the Sea People Ugarit was destroyed, perhaps by them, about 1175 BCE.",
+      "sourceIds": [
+        "src-livius-place-ugarit-ras-shamra"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "happened",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 1175,
+              "approximate": true
+            }
+          }
+        },
+        {
+          "fact": "where",
+          "entityId": "place-ugarit"
+        }
+      ]
+    },
+    {
+      "id": "event-sea-people-in-egypt",
+      "type": "Event",
+      "kinds": [
+        "war"
+      ],
+      "label": "The Sea People reach Egypt",
+      "summary": "In about 1177 BCE a different group of the Sea People arrived in Egypt, where Ramesses III fought them.",
+      "sourceIds": [
+        "src-livius-people-sea-people"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "happened",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 1177,
+              "approximate": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "event-founding-of-kition",
+      "type": "Event",
+      "kinds": [
+        "founding"
+      ],
+      "label": "The founding of Kition",
+      "summary": "Phoenician expansion overseas began in the tenth century BCE, first to Cyprus, where Kition was founded in the ninth century.",
+      "sourceIds": [
+        "src-livius-people-phoenicians"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "happened",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 900
+            },
+            "latest": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 801
+            }
+          }
+        },
+        {
+          "fact": "where",
+          "entityId": "place-kition"
+        }
+      ]
+    },
+    {
+      "id": "event-founding-of-carthage",
+      "type": "Event",
+      "kinds": [
+        "founding"
+      ],
+      "label": "The founding of Carthage",
+      "summary": "According to Timaeus, Carthage was founded in 814 or 813 BCE; Justin suggested 825.",
+      "sourceIds": [
+        "src-livius-place-carthage"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "happened",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 825
+            },
+            "latest": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 813
+            }
+          }
+        },
+        {
+          "fact": "where",
+          "entityId": "place-carthage"
+        }
+      ]
+    },
+    {
+      "id": "event-battle-of-qarqar",
+      "type": "Event",
+      "kinds": [
+        "battle"
+      ],
+      "label": "The battle of Qarqar",
+      "summary": "A Levantine coalition led by Hadad-Ezer of Damascus kept the Assyrians of Shalmaneser III away at Qarqar in 853 BCE.",
+      "sourceIds": [
+        "src-livius-place-damascus",
+        "src-livius-place-tyre"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "happened",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 853
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "event-damascus-revolt-727",
+      "type": "Event",
+      "kinds": [
+        "revolt"
+      ],
+      "label": "The revolt of Damascus",
+      "summary": "Damascus, Assyrian from the last quarter of the ninth century, revolted in 727 BCE and was suppressed.",
+      "sourceIds": [
+        "src-livius-place-damascus"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "happened",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 727
+            }
+          }
+        },
+        {
+          "fact": "where",
+          "entityId": "place-damascus"
+        }
+      ]
+    },
+    {
+      "id": "event-sennacherib-in-the-levant",
+      "type": "Event",
+      "kinds": [
+        "war"
+      ],
+      "label": "Sennacherib in the Levant",
+      "summary": "Sennacherib campaigned in the lands of Lulli of Tyre before his advance to Lachish and Jerusalem in 701 BCE.",
+      "sourceIds": [
+        "src-livius-place-tyre"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "happened",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 701
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "event-fall-of-nineveh",
+      "type": "Event",
+      "kinds": [
+        "fall"
+      ],
+      "label": "The fall of Nineveh",
+      "summary": "The Medes under Cyaxares and the Babylonians captured the Assyrian capital Nineveh in July 612 BCE.",
+      "sourceIds": [
+        "src-livius-person-cyaxares",
+        "src-livius-people-medes"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "happened",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 612
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "event-babylonians-take-jerusalem",
+      "type": "Event",
+      "kinds": [
+        "conquest"
+      ],
+      "label": "The Babylonians take Jerusalem",
+      "summary": "Jerusalem was taken in 597 BCE and, after its vassal king revolted, again in 587, when its people were deported to Babylonia.",
+      "sourceIds": [
+        "src-livius-place-babylonian-empire"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "happened",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 587
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "event-nebuchadnezzar-takes-tyre",
+      "type": "Event",
+      "kinds": [
+        "siege"
+      ],
+      "label": "Nebuchadnezzar takes Tyre",
+      "summary": "After a blockade of thirteen years Nebuchadnezzar captured Tyre about 585 BCE; it lost its independence and could no longer help its colonies.",
+      "sourceIds": [
+        "src-livius-place-carthage",
+        "src-livius-people-phoenicians"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "happened",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 585,
+              "approximate": true
+            }
+          }
+        },
+        {
+          "fact": "where",
+          "entityId": "place-tyre"
+        }
+      ]
+    },
+    {
+      "id": "event-cambyses-fleet",
+      "type": "Event",
+      "kinds": [
+        "war"
+      ],
+      "label": "The Persian fleet of Cambyses",
+      "summary": "In 525 BCE the Phoenician ports became the harbour of the Persian fleet that Cambyses created to attack Egypt.",
+      "sourceIds": [
+        "src-livius-people-phoenicians"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "happened",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 525
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "event-battle-of-himera-480",
+      "type": "Event",
+      "kinds": [
+        "battle"
+      ],
+      "label": "The battle of Himera",
+      "summary": "In 480 BCE the Carthaginian leader Hamilcar was defeated near Himera by Gelon, tyrant of Syracuse.",
+      "sourceIds": [
+        "src-livius-place-carthage-carthaginian-empire"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "happened",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 480
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "event-revolt-of-sidon",
+      "type": "Event",
+      "kinds": [
+        "revolt"
+      ],
+      "label": "The revolt of Sidon",
+      "summary": "One final revolt of Sidon, supported by Egypt, about 350–346 BCE, was suppressed by the Persians.",
+      "sourceIds": [
+        "src-livius-people-phoenicians"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "happened",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 350
+            },
+            "latest": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 346
+            }
+          }
+        },
+        {
+          "fact": "where",
+          "entityId": "place-sidon"
+        }
+      ]
+    },
+    {
+      "id": "event-parmenio-takes-damascus",
+      "type": "Event",
+      "kinds": [
+        "conquest"
+      ],
+      "label": "Parmenio takes Damascus",
+      "summary": "After the battle of Issus in 333 BCE Alexander’s general Parmenio captured Damascus.",
+      "sourceIds": [
+        "src-livius-place-damascus"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "happened",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 333
+            }
+          }
+        },
+        {
+          "fact": "where",
+          "entityId": "place-damascus"
+        }
+      ]
+    },
+    {
+      "id": "event-alexander-besieges-tyre",
+      "type": "Event",
+      "kinds": [
+        "siege"
+      ],
+      "label": "Alexander besieges Tyre",
+      "summary": "In 332 BCE all the Phoenician cities surrendered to Alexander except Tyre, which was besieged and taken.",
+      "sourceIds": [
+        "src-livius-people-phoenicians"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "happened",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 332
+            }
+          }
+        },
+        {
+          "fact": "where",
+          "entityId": "place-tyre"
+        }
+      ]
+    },
+    {
+      "id": "event-antigonus-besieges-tyre",
+      "type": "Event",
+      "kinds": [
+        "siege"
+      ],
+      "label": "Antigonus besieges Tyre",
+      "summary": "In the early summer of 315 BCE Antigonus began the siege of Tyre, held for Ptolemy, which fell after a long siege.",
+      "sourceIds": [
+        "src-livius-place-tyre-3"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "happened",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 315
+            }
+          }
+        },
+        {
+          "fact": "where",
+          "entityId": "place-tyre"
+        }
+      ]
+    },
+    {
+      "id": "event-first-punic-war",
+      "type": "Event",
+      "kinds": [
+        "war"
+      ],
+      "label": "The First Punic War",
+      "summary": "The war of Rome and Carthage from 264 to 241 BCE, in which Rome conquered Sicily.",
+      "sourceIds": [
+        "src-livius-concept-first-punic-war"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "happened",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 264
+            },
+            "latest": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 241
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "event-destruction-of-carthage",
+      "type": "Event",
+      "kinds": [
+        "conquest"
+      ],
+      "label": "The destruction of Carthage",
+      "summary": "In 146 BCE Rome took and sacked Carthage; Corinth was sacked in the same year.",
+      "sourceIds": [
+        "src-livius-place-carthage",
+        "src-livius-place-corinth"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "happened",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 146
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "event-aelia-capitolina",
+      "type": "Event",
+      "kinds": [
+        "construction"
+      ],
+      "label": "Jerusalem rebuilt as Aelia Capitolina",
+      "summary": "About 130 CE Hadrian rebuilt Jerusalem as the colony Aelia Capitolina, with temples on Christian and Jewish sacred sites.",
+      "sourceIds": [
+        "src-livius-place-jerusalem"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "happened",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 130,
+              "approximate": true
+            }
+          }
+        },
+        {
+          "fact": "where",
+          "entityId": "place-jerusalem"
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "id": "relation-sea-people-destroy-ugarit-took-place-in-ugarit",
+      "from": "event-sea-people-destroy-ugarit",
+      "to": "place-ugarit",
+      "type": "tookPlaceIn",
+      "directionality": "directed",
+      "label": "Took place in",
+      "sourceIds": [
+        "src-livius-place-ugarit-ras-shamra"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-founding-of-kition-took-place-in-kition",
+      "from": "event-founding-of-kition",
+      "to": "place-kition",
+      "type": "tookPlaceIn",
+      "directionality": "directed",
+      "label": "Took place in",
+      "sourceIds": [
+        "src-livius-people-phoenicians"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-founding-of-carthage-took-place-in-carthage",
+      "from": "event-founding-of-carthage",
+      "to": "place-carthage",
+      "type": "tookPlaceIn",
+      "directionality": "directed",
+      "label": "Took place in",
+      "sourceIds": [
+        "src-livius-place-carthage"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-damascus-revolt-727-took-place-in-damascus",
+      "from": "event-damascus-revolt-727",
+      "to": "place-damascus",
+      "type": "tookPlaceIn",
+      "directionality": "directed",
+      "label": "Took place in",
+      "sourceIds": [
+        "src-livius-place-damascus"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-nebuchadnezzar-takes-tyre-took-place-in-tyre",
+      "from": "event-nebuchadnezzar-takes-tyre",
+      "to": "place-tyre",
+      "type": "tookPlaceIn",
+      "directionality": "directed",
+      "label": "Took place in",
+      "sourceIds": [
+        "src-livius-place-carthage",
+        "src-livius-people-phoenicians"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-revolt-of-sidon-took-place-in-sidon",
+      "from": "event-revolt-of-sidon",
+      "to": "place-sidon",
+      "type": "tookPlaceIn",
+      "directionality": "directed",
+      "label": "Took place in",
+      "sourceIds": [
+        "src-livius-people-phoenicians"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-parmenio-takes-damascus-took-place-in-damascus",
+      "from": "event-parmenio-takes-damascus",
+      "to": "place-damascus",
+      "type": "tookPlaceIn",
+      "directionality": "directed",
+      "label": "Took place in",
+      "sourceIds": [
+        "src-livius-place-damascus"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-alexander-besieges-tyre-took-place-in-tyre",
+      "from": "event-alexander-besieges-tyre",
+      "to": "place-tyre",
+      "type": "tookPlaceIn",
+      "directionality": "directed",
+      "label": "Took place in",
+      "sourceIds": [
+        "src-livius-people-phoenicians"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-antigonus-besieges-tyre-took-place-in-tyre",
+      "from": "event-antigonus-besieges-tyre",
+      "to": "place-tyre",
+      "type": "tookPlaceIn",
+      "directionality": "directed",
+      "label": "Took place in",
+      "sourceIds": [
+        "src-livius-place-tyre-3"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-aelia-capitolina-took-place-in-jerusalem",
+      "from": "event-aelia-capitolina",
+      "to": "place-jerusalem",
+      "type": "tookPlaceIn",
+      "directionality": "directed",
+      "label": "Took place in",
+      "sourceIds": [
+        "src-livius-place-jerusalem",
+        "src-britannica-aelia-capitolina"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-livius-people-phoenicians",
+      "title": "Phoenicians – Livius",
+      "url": "https://www.livius.org/articles/people/phoenicians/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-livius-place-tyre",
+      "title": "Tyre – Livius",
+      "url": "https://www.livius.org/articles/place/tyre/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-livius-place-tyre-2",
+      "title": "Tyre (2) – Livius",
+      "url": "https://www.livius.org/articles/place/tyre/tyre-2/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-livius-place-tyre-3",
+      "title": "Tyre (3) – Livius",
+      "url": "https://www.livius.org/articles/place/tyre/tyre-3/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-livius-place-sidon",
+      "title": "Sidon – Livius",
+      "url": "https://www.livius.org/articles/place/sidon/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-livius-place-byblos",
+      "title": "Byblos – Livius",
+      "url": "https://www.livius.org/articles/place/byblos/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-livius-place-ugarit-ras-shamra",
+      "title": "Ugarit (Ras Shamra) – Livius",
+      "url": "https://www.livius.org/articles/place/ugarit-ras-shamra/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-livius-people-sea-people",
+      "title": "Sea People – Livius",
+      "url": "https://www.livius.org/articles/people/sea-people/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-livius-place-carthage",
+      "title": "Carthage – Livius",
+      "url": "https://www.livius.org/articles/place/carthage/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-livius-place-carthage-carthaginian-empire",
+      "title": "The Carthaginian Empire – Livius",
+      "url": "https://www.livius.org/articles/place/carthage/carthaginian-empire/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-livius-place-damascus",
+      "title": "Damascus – Livius",
+      "url": "https://www.livius.org/articles/place/damascus/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-livius-place-jerusalem",
+      "title": "Jerusalem – Livius",
+      "url": "https://www.livius.org/articles/place/jerusalem/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-livius-place-kition",
+      "title": "Kition – Livius",
+      "url": "https://www.livius.org/articles/place/kition/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-pleiades-314921",
+      "title": "Pleiades: Carthago",
+      "url": "https://pleiades.stoa.org/places/314921",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-pleiades-687928",
+      "title": "Pleiades: Ierusalem/Hierosolyma",
+      "url": "https://pleiades.stoa.org/places/687928",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-livius-person-cyaxares",
+      "title": "Cyaxares – Livius",
+      "url": "https://www.livius.org/articles/person/cyaxares/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-livius-people-medes",
+      "title": "Medes – Livius",
+      "url": "https://www.livius.org/articles/people/medes/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-livius-place-babylonian-empire",
+      "title": "Babylonian Empire – Livius",
+      "url": "https://www.livius.org/articles/place/babylonian-empire/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-livius-concept-first-punic-war",
+      "title": "First Punic War – Livius",
+      "url": "https://www.livius.org/articles/concept/first-punic-war/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-livius-place-corinth",
+      "title": "Corinth – Livius",
+      "url": "https://www.livius.org/articles/place/corinth/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-pleiades-678437",
+      "title": "Pleiades: Tyrus/Col. Septimia Severa",
+      "url": "https://pleiades.stoa.org/places/678437",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-pleiades-668216",
+      "title": "Pleiades: Byblos",
+      "url": "https://pleiades.stoa.org/places/668216",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-pleiades-707534",
+      "title": "Pleiades: Kition",
+      "url": "https://pleiades.stoa.org/places/707534",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-pleiades-678106",
+      "title": "Pleiades: Damascus",
+      "url": "https://pleiades.stoa.org/places/678106",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-britannica-aelia-capitolina",
+      "title": "Aelia Capitolina – Britannica",
+      "url": "https://www.britannica.com/place/Aelia-Capitolina",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    }
+  ],
+  "events": [],
+  "media": [
+    {
+      "id": "media-dastan-map-levant",
+      "type": "image",
+      "label": "The places of the history of the Levant",
+      "url": "../media/dastan-map-levant.svg",
+      "sourceUrl": null,
+      "creator": "Original Dastan project diagram using geometric shapes and text",
+      "rights": {
+        "status": "original_project_content",
+        "license": null,
+        "statement": "Original explanatory map prepared for this project from the positions of the collection. No third-party map, artwork or photograph is included; cited source publications retain their own terms.",
+        "checkedAt": "2026-11-28"
+      },
+      "depictedEntityIds": [
+        "place-tyre",
+        "place-byblos",
+        "place-kition",
+        "place-damascus",
+        "place-carthage",
+        "place-jerusalem"
+      ],
+      "depictedEventIds": [],
+      "depictedContext": {
+        "kind": "present_day_explanatory_diagram",
+        "worldId": "world-levant",
+        "scope": "Where the places of the collection lie, by their positions; no borders, coastlines or dates.",
+        "calendarDate": null
+      },
+      "creationDate": {
+        "label": "2026-11-28",
+        "date": "2026-11-28",
+        "calendar": "Gregorian",
+        "precision": "day",
+        "approximate": false,
+        "refersTo": "diagram_creation",
+        "era": "CE"
+      },
+      "spoilerLevel": 0,
+      "status": "local_content_sample_created",
+      "sourceIds": [
+        "src-pleiades-678437",
+        "src-pleiades-668216",
+        "src-pleiades-707534",
+        "src-pleiades-678106",
+        "src-pleiades-314921",
+        "src-pleiades-687928"
+      ],
+      "caption": "A present-day map of the places of the history of the Levant, drawn from the positions of the collection.",
+      "altText": "Map of points: Tyre (33.3° N, 35.2° E); Byblos (34.1° N, 35.6° E); Kition (34.9° N, 33.6° E); Damascus (33.5° N, 36.3° E); Carthage (36.9° N, 10.3° E); Jerusalem (31.8° N, 35.2° E).",
+      "altTextStatus": "project_authored_for_exact_diagram",
+      "deliveryStatus": "bundled_local_image_not_product_delivery_or_access_control",
+      "digitalCaptureDate": null,
+      "uploadDate": null,
+      "publicationDate": null,
+      "sharedAt": null,
+      "demoRenderEligibility": {
+        "allowed": true,
+        "reason": "Original local explanatory diagram; still requires the reader boundary."
+      },
+      "publicRenderEligibility": {
+        "allowed": true,
+        "reason": "Original project content; released for everybody on the owner's decision D-104 of 2026-11-29."
+      }
+    }
+  ]
+}

@@ -1,0 +1,1320 @@
+{
+  "schemaVersion": "dastan-pilot-0.2",
+  "datasetId": "the-game-of-chess",
+  "worldId": "world-shahnameh",
+  "subjectId": "story-chess",
+  "documentVersion": "0.1",
+  "preparedAt": "2026-11-28",
+  "status": "source_backed_editorial_sample_complete_arc",
+  "editionContext": {
+    "id": "edition-ganjoor-anooshirvan-2026-11-28",
+    "workId": "work-shahnameh",
+    "baseText": "Ganjoor online transcription of Ferdowsi’s Shahnameh: the reign of Kesra Anushirvan, sections 63 to 71.",
+    "baseUrl": "https://ganjoor.net/ferdousi/shahname/anooshirvan",
+    "criticalPrintEdition": "Not independently established for this online transcription.",
+    "scope": "The story of chess as the poem tells it in the reign of Kesra Anushirvan, sections 63 to 71: the envoy of India and nard, and the tale of Gav and Talkhand.",
+    "evidencePolicy": "Use actual verse for narrative assertions. Site-generated summaries are not the selected base text.",
+    "calendarMapping": null,
+    "summaryLanguage": "English",
+    "translationPolicy": "Original English paraphrases prepared for this collection; not a quoted modern translation.",
+    "editorialReview": "A specialist edition and verse-locator check remains pending before release."
+  },
+  "spoilerPolicy": {
+    "kind": "minimum_reader_progress_level",
+    "levels": [
+      {
+        "level": 0,
+        "label": "The envoy of India"
+      },
+      {
+        "level": 1,
+        "label": "Gav and Talkhand"
+      },
+      {
+        "level": 2,
+        "label": "The board of war"
+      }
+    ],
+    "defaultLevel": 0,
+    "rule": "Show a record only when spoilerLevel is at or below the selected boundary and all other publication/access checks pass. Recompute graph layout, labels, counts, media and recommendations after filtering."
+  },
+  "publication": {
+    "state": "published_revision",
+    "localDemoAllowed": true,
+    "publicReleaseApproved": true,
+    "revision": {
+      "number": 1,
+      "publishedAt": "2026-11-29"
+    },
+    "history": [
+      {
+        "number": 1,
+        "publishedAt": "2026-11-29",
+        "note": "The first publication, on the owner's decision D-104.",
+        "changes": []
+      }
+    ]
+  },
+  "inputContract": {
+    "rawDatasetPubliclyServable": false,
+    "reviewerFilesPubliclyServable": false
+  },
+  "sources": [
+    {
+      "id": "src-ganjoor-anooshirvan-index",
+      "title": "Ganjoor: the reign of Kesra Anushirvan, the story of chess, its sections",
+      "url": "https://ganjoor.net/ferdousi/shahname/anooshirvan",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-ganjoor-anooshirvan-s63",
+      "title": "Ganjoor: بخش ۶۳ - داستان درنهادن شطرنج",
+      "url": "https://ganjoor.net/ferdousi/shahname/anooshirvan/sh63",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۶۳ - داستان درنهادن شطرنج"
+    },
+    {
+      "id": "src-ganjoor-anooshirvan-s64",
+      "title": "Ganjoor: بخش ۶۴ - داستان طلخند و گو",
+      "url": "https://ganjoor.net/ferdousi/shahname/anooshirvan/sh64",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۶۴ - داستان طلخند و گو"
+    },
+    {
+      "id": "src-ganjoor-anooshirvan-s65",
+      "title": "Ganjoor: بخش ۶۵ - مرگ جمهور، پادشاهی مای و تولد طلخند",
+      "url": "https://ganjoor.net/ferdousi/shahname/anooshirvan/sh65",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۶۵ - مرگ جمهور، پادشاهی مای و تولد طلخند"
+    },
+    {
+      "id": "src-ganjoor-anooshirvan-s66",
+      "title": "Ganjoor: بخش ۶۶ - مرگ مای و پادشاهی مادر بر دو فرزند",
+      "url": "https://ganjoor.net/ferdousi/shahname/anooshirvan/sh66",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۶۶ - مرگ مای و پادشاهی مادر بر دو فرزند"
+    },
+    {
+      "id": "src-ganjoor-anooshirvan-s67",
+      "title": "Ganjoor: بخش ۶۷ - رقابت دو برادر بر سر تخت و پند مادر",
+      "url": "https://ganjoor.net/ferdousi/shahname/anooshirvan/sh67",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۶۷ - رقابت دو برادر بر سر تخت و پند مادر"
+    },
+    {
+      "id": "src-ganjoor-anooshirvan-s68",
+      "title": "Ganjoor: بخش ۶۸ - جنگ میان گو و طلخند",
+      "url": "https://ganjoor.net/ferdousi/shahname/anooshirvan/sh68",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۶۸ - جنگ میان گو و طلخند"
+    },
+    {
+      "id": "src-ganjoor-anooshirvan-s69",
+      "title": "Ganjoor: بخش ۶۹ - مرگ طلخند در میدان جنگ",
+      "url": "https://ganjoor.net/ferdousi/shahname/anooshirvan/sh69",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۶۹ - مرگ طلخند در میدان جنگ"
+    },
+    {
+      "id": "src-ganjoor-anooshirvan-s70",
+      "title": "Ganjoor: بخش ۷۰ - سوگواری مادر و تهدید به خودسوزی",
+      "url": "https://ganjoor.net/ferdousi/shahname/anooshirvan/sh70",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۷۰ - سوگواری مادر و تهدید به خودسوزی"
+    },
+    {
+      "id": "src-ganjoor-anooshirvan-s71",
+      "title": "Ganjoor: بخش ۷۱ - ساخت شطرنج برای نشان دادن صحنه جنگ به مادر",
+      "url": "https://ganjoor.net/ferdousi/shahname/anooshirvan/sh71",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۷۱ - ساخت شطرنج برای نشان دادن صحنه جنگ به مادر"
+    },
+    {
+      "id": "src-iranica-ferdowsi-i",
+      "title": "Ferdowsi, Abu’l-Qasem i. Life – Encyclopaedia Iranica",
+      "url": "https://www.iranicaonline.org/articles/ferdowsi-i/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-23",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-golha-ferdowsi",
+      "title": "Firdawsi – Golha project, people/587",
+      "url": "https://www.golha.co.uk/en/people/587",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-23",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-agakhan-firdausi-court-poets",
+      "title": "Firdausi and the Three Poets of Ghazna, AKM156 – Aga Khan Museum",
+      "url": "https://collections.agakhanmuseum.org/collection/artifact/firdausi-and-the-three-poets-of-ghazna-akm156",
+      "kind": "museum_object_record",
+      "accessedAt": "2026-11-23",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-ganjoor-index",
+      "title": "Ganjoor, Ferdowsi’s Shahnameh: the table of contents",
+      "url": "https://ganjoor.net/ferdousi/shahname",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-23",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-met-open-access",
+      "title": "The Met Open Access policy",
+      "url": "https://www.metmuseum.org/hubs/open-access",
+      "kind": "institutional_rights_policy",
+      "accessedAt": "2026-11-28",
+      "passageLocator": "CC0 availability for eligible images and basic data.",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-met-452664",
+      "title": "Met object 452664",
+      "url": "https://www.metmuseum.org/art/collection/search/452664",
+      "kind": "museum_object_record",
+      "accessedAt": "2026-11-28",
+      "passageLocator": "Object metadata and Public Domain marker. Do not use the catalog narrative as the base text.",
+      "spoilerLevel": 2,
+      "reuseNote": "Reference and original paraphrase only; no complete page, modern translation, or AI-generated summary copied."
+    },
+    {
+      "id": "src-met-449000",
+      "title": "Met object 449000",
+      "url": "https://www.metmuseum.org/art/collection/search/449000",
+      "kind": "museum_object_record",
+      "accessedAt": "2026-11-28",
+      "passageLocator": "Object metadata and Public Domain marker. Do not use the catalog narrative as the base text.",
+      "spoilerLevel": 2,
+      "reuseNote": "Reference and original paraphrase only; no complete page, modern translation, or AI-generated summary copied."
+    },
+    {
+      "id": "src-met-447301",
+      "title": "Met object 447301",
+      "url": "https://www.metmuseum.org/art/collection/search/447301",
+      "kind": "museum_object_record",
+      "accessedAt": "2026-11-28",
+      "passageLocator": "Object metadata and Public Domain marker. Do not use the catalog narrative as the base text.",
+      "spoilerLevel": 2,
+      "reuseNote": "Reference and original paraphrase only; no complete page, modern translation, or AI-generated summary copied."
+    },
+    {
+      "id": "src-met-452180",
+      "title": "Met object 452180",
+      "url": "https://www.metmuseum.org/art/collection/search/452180",
+      "kind": "museum_object_record",
+      "accessedAt": "2026-11-28",
+      "passageLocator": "Object metadata and Public Domain marker. Do not use the catalog narrative as the base text.",
+      "spoilerLevel": 2,
+      "reuseNote": "Reference and original paraphrase only; no complete page, modern translation, or AI-generated summary copied."
+    },
+    {
+      "id": "src-met-449001",
+      "title": "Met object 449001",
+      "url": "https://www.metmuseum.org/art/collection/search/449001",
+      "kind": "museum_object_record",
+      "accessedAt": "2026-11-28",
+      "passageLocator": "Object metadata and Public Domain marker. Do not use the catalog narrative as the base text.",
+      "spoilerLevel": 2,
+      "reuseNote": "Reference and original paraphrase only; no complete page, modern translation, or AI-generated summary copied."
+    },
+    {
+      "id": "src-met-452665",
+      "title": "Met object 452665",
+      "url": "https://www.metmuseum.org/art/collection/search/452665",
+      "kind": "museum_object_record",
+      "accessedAt": "2026-11-28",
+      "passageLocator": "Object metadata and Public Domain marker. Do not use the catalog narrative as the base text.",
+      "spoilerLevel": 2,
+      "reuseNote": "Reference and original paraphrase only; no complete page, modern translation, or AI-generated summary copied."
+    }
+  ],
+  "entities": [
+    {
+      "id": "work-shahnameh",
+      "type": "Work",
+      "kinds": [
+        "poem"
+      ],
+      "label": "The Shahnameh",
+      "summary": "The literary work in which the story of The game of chess is told.",
+      "sourceIds": [
+        "src-ganjoor-anooshirvan-index",
+        "src-iranica-ferdowsi-i",
+        "src-agakhan-firdausi-court-poets",
+        "src-golha-ferdowsi",
+        "src-ganjoor-index"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "creator",
+          "entityId": "person-ferdowsi"
+        },
+        {
+          "fact": "created",
+          "time": {
+            "kind": "period",
+            "start": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "commonEra",
+                "year": 977,
+                "approximate": true
+              }
+            },
+            "end": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "commonEra",
+                "year": 1010
+              }
+            },
+            "continuity": "notAsserted"
+          }
+        }
+      ]
+    },
+    {
+      "id": "person-ferdowsi",
+      "type": "Person",
+      "kinds": [
+        "poet"
+      ],
+      "label": "Ferdowsi",
+      "summary": "The poet of the Shahnameh.",
+      "sourceIds": [
+        "src-ganjoor-anooshirvan-index",
+        "src-iranica-ferdowsi-i",
+        "src-golha-ferdowsi",
+        "src-agakhan-firdausi-court-poets"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 939
+            },
+            "latest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 940
+            }
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1020
+            },
+            "latest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1025
+            }
+          }
+        },
+        {
+          "fact": "knownFor",
+          "text": "The poet of the Shahnameh."
+        }
+      ]
+    },
+    {
+      "id": "story-chess",
+      "type": "NarrativeArc",
+      "kinds": [
+        "courtTale"
+      ],
+      "label": "The game of chess",
+      "summary": "The envoy of the Rai of India brings a chessboard: if Kesra’s sages can find the game, India pays tribute. Bozorgmehr finds it and answers with the game of nard; an Indian tale then tells how chess was first made.",
+      "sourceIds": [
+        "src-ganjoor-anooshirvan-index"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "partOf",
+          "entityId": "work-shahnameh"
+        }
+      ]
+    },
+    {
+      "id": "character-kesra-anushirvan",
+      "type": "Character",
+      "kinds": [
+        "king"
+      ],
+      "label": "Kesra Anushirvan",
+      "summary": "The king of Iran, who receives the envoy of India with the chessboard.",
+      "sourceIds": [
+        "src-ganjoor-anooshirvan-s63"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "King of Iran"
+        }
+      ]
+    },
+    {
+      "id": "character-rai-of-india",
+      "type": "Character",
+      "kinds": [
+        "king"
+      ],
+      "label": "The Rai of India",
+      "summary": "The king of Qannuj, who sends the chessboard as a test and receives nard in answer.",
+      "sourceIds": [
+        "src-ganjoor-anooshirvan-s63"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "King of India"
+        }
+      ]
+    },
+    {
+      "id": "character-bozorgmehr",
+      "type": "Character",
+      "kinds": [
+        "sage"
+      ],
+      "label": "Bozorgmehr",
+      "summary": "Kesra’s sage, who works out the game of chess and devises nard.",
+      "sourceIds": [
+        "src-ganjoor-anooshirvan-s63"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Sage of the court"
+        }
+      ]
+    },
+    {
+      "id": "character-jamhur",
+      "type": "Character",
+      "kinds": [
+        "king"
+      ],
+      "label": "Jamhur",
+      "summary": "A wise king of India, father of Gav, who dies when his son is a child.",
+      "sourceIds": [
+        "src-ganjoor-anooshirvan-s64"
+      ],
+      "spoilerLevel": 1,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "King of India in the tale"
+        }
+      ]
+    },
+    {
+      "id": "character-may",
+      "type": "Character",
+      "kinds": [
+        "king"
+      ],
+      "label": "May",
+      "summary": "Jamhur’s brother, who takes the throne and Jamhur’s widow, fathers Talkhand and dies.",
+      "sourceIds": [
+        "src-ganjoor-anooshirvan-s64"
+      ],
+      "spoilerLevel": 1,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "King of India in the tale"
+        }
+      ]
+    },
+    {
+      "id": "character-mother-of-gav-and-talkhand",
+      "type": "Character",
+      "kinds": [
+        "royal"
+      ],
+      "label": "The mother of Gav and Talkhand",
+      "summary": "Widow of Jamhur and of May, who rules for her two sons with two priests to guide them and counsels them against their quarrel.",
+      "sourceIds": [
+        "src-ganjoor-anooshirvan-s64"
+      ],
+      "spoilerLevel": 1,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Queen mother"
+        }
+      ]
+    },
+    {
+      "id": "character-gav",
+      "type": "Character",
+      "kinds": [
+        "royal"
+      ],
+      "label": "Gav",
+      "summary": "Son of Jamhur, who fights his half-brother Talkhand for the throne.",
+      "sourceIds": [
+        "src-ganjoor-anooshirvan-s64"
+      ],
+      "spoilerLevel": 1,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Prince of India"
+        }
+      ]
+    },
+    {
+      "id": "character-talkhand",
+      "type": "Character",
+      "kinds": [
+        "royal"
+      ],
+      "label": "Talkhand",
+      "summary": "Son of May, who fights Gav and dies of thirst and exhaustion on his elephant.",
+      "sourceIds": [
+        "src-ganjoor-anooshirvan-s64"
+      ],
+      "spoilerLevel": 1,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Prince of India"
+        }
+      ]
+    },
+    {
+      "id": "place-india",
+      "type": "NarrativeRegion",
+      "kinds": [
+        "land",
+        "state"
+      ],
+      "label": "India",
+      "summary": "The land of the Rai and of the tale of Gav and Talkhand.",
+      "sourceIds": [
+        "src-ganjoor-anooshirvan-s63"
+      ],
+      "spoilerLevel": 0
+    }
+  ],
+  "relations": [
+    {
+      "id": "relation-01",
+      "from": "character-jamhur",
+      "to": "character-gav",
+      "type": "parentOf",
+      "label": "Father of",
+      "sourceIds": [
+        "src-ganjoor-anooshirvan-s64"
+      ],
+      "spoilerLevel": 1,
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-chess",
+        "eventIds": [
+          "event-04"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "directed"
+    },
+    {
+      "id": "relation-02",
+      "from": "character-may",
+      "to": "character-talkhand",
+      "type": "parentOf",
+      "label": "Father of",
+      "sourceIds": [
+        "src-ganjoor-anooshirvan-s64"
+      ],
+      "spoilerLevel": 1,
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-chess",
+        "eventIds": [
+          "event-04"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "directed"
+    },
+    {
+      "id": "relation-03",
+      "from": "character-mother-of-gav-and-talkhand",
+      "to": "character-gav",
+      "type": "parentOf",
+      "label": "Mother of",
+      "sourceIds": [
+        "src-ganjoor-anooshirvan-s64"
+      ],
+      "spoilerLevel": 1,
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-chess",
+        "eventIds": [
+          "event-04"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "directed"
+    },
+    {
+      "id": "relation-04",
+      "from": "character-mother-of-gav-and-talkhand",
+      "to": "character-talkhand",
+      "type": "parentOf",
+      "label": "Mother of",
+      "sourceIds": [
+        "src-ganjoor-anooshirvan-s64"
+      ],
+      "spoilerLevel": 1,
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-chess",
+        "eventIds": [
+          "event-04"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "directed"
+    },
+    {
+      "id": "relation-05",
+      "from": "character-gav",
+      "to": "character-talkhand",
+      "type": "siblingOf",
+      "label": "Half-brothers",
+      "sourceIds": [
+        "src-ganjoor-anooshirvan-s64"
+      ],
+      "spoilerLevel": 1,
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-chess",
+        "eventIds": [
+          "event-04"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "symmetric"
+    },
+    {
+      "id": "relation-06",
+      "from": "character-gav",
+      "to": "character-talkhand",
+      "type": "opponentOf",
+      "label": "Opponents",
+      "sourceIds": [
+        "src-ganjoor-anooshirvan-s67"
+      ],
+      "spoilerLevel": 1,
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-chess",
+        "eventIds": [
+          "event-05"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "symmetric"
+    },
+    {
+      "id": "relation-07",
+      "from": "character-rai-of-india",
+      "to": "place-india",
+      "type": "leaderOf",
+      "label": "King of",
+      "sourceIds": [
+        "src-ganjoor-anooshirvan-s63"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-chess",
+        "eventIds": [
+          "event-01"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "directed"
+    }
+  ],
+  "events": [
+    {
+      "id": "event-01",
+      "label": "The chessboard of India",
+      "summary": "An envoy of the Rai of India comes with elephants and gifts and a chessboard: if Kesra’s sages can name every piece and its square and play the game, India will pay tribute; if not, Iran should pay.",
+      "order": 1,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-anooshirvan-s63"
+      ],
+      "spoilerLevel": 0,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "entityAssociations": [
+        {
+          "entityId": "character-rai-of-india",
+          "role": "sender",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-kesra-anushirvan",
+          "role": "king tested",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "place-india",
+          "role": "land of the envoy",
+          "presence": "setting"
+        }
+      ]
+    },
+    {
+      "id": "event-02",
+      "label": "Bozorgmehr finds the game",
+      "summary": "The priests cannot find it; Bozorgmehr takes the board, studies it a day and a night, and shows the envoy the game as a battlefield, with rook, elephant and the order of war.",
+      "order": 2,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-anooshirvan-s63"
+      ],
+      "spoilerLevel": 0,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "entityAssociations": [
+        {
+          "entityId": "character-bozorgmehr",
+          "role": "sage who solves it",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-kesra-anushirvan",
+          "role": "king",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-03",
+      "label": "The answer of nard",
+      "summary": "In return Bozorgmehr devises nard and goes with it to the Rai, asking his sages to find its rule; they cannot, and India pays the tribute.",
+      "order": 3,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-anooshirvan-s63"
+      ],
+      "spoilerLevel": 0,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "entityAssociations": [
+        {
+          "entityId": "character-bozorgmehr",
+          "role": "inventor of nard",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-rai-of-india",
+          "role": "king tested in turn",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-04",
+      "label": "Two brothers born",
+      "summary": "In India a wise king, Jamhur, dies when his son Gav is a child; his brother May takes the throne and the widow, and she bears him Talkhand. May too dies, and the mother rules for both sons with two priests to guide them.",
+      "order": 4,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-anooshirvan-s64",
+        "src-ganjoor-anooshirvan-s65",
+        "src-ganjoor-anooshirvan-s66"
+      ],
+      "spoilerLevel": 1,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "entityAssociations": [
+        {
+          "entityId": "character-jamhur",
+          "role": "first king",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-gav",
+          "role": "elder son",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-may",
+          "role": "second king",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-talkhand",
+          "role": "younger son",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-mother-of-gav-and-talkhand",
+          "role": "mother and regent",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-05",
+      "label": "The war of the brothers",
+      "summary": "Grown, the brothers quarrel over the throne despite their mother’s counsel and go to war; in the battle Talkhand, on his elephant, sees the field like the Nile, and dies of thirst and exhaustion on his golden saddle, unwounded.",
+      "order": 5,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-anooshirvan-s67",
+        "src-ganjoor-anooshirvan-s68",
+        "src-ganjoor-anooshirvan-s69"
+      ],
+      "spoilerLevel": 1,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "entityAssociations": [
+        {
+          "entityId": "character-gav",
+          "role": "brother",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-talkhand",
+          "role": "brother who dies",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-mother-of-gav-and-talkhand",
+          "role": "mother who counsels",
+          "presence": "acts_in_selected_scenes"
+        }
+      ]
+    },
+    {
+      "id": "event-06",
+      "label": "The board of war",
+      "summary": "The mother, seeing Talkhand’s banner missing, beats her head on the wall and threatens to burn herself, believing Gav killed him. Gav and a sage make a board of squares with king, counsellor, elephants, camels, horses, rooks and foot-soldiers, to show how the king was hemmed in until he was checkmated by weariness and thirst.",
+      "order": 6,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-anooshirvan-s70",
+        "src-ganjoor-anooshirvan-s71"
+      ],
+      "spoilerLevel": 2,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-11-29",
+        "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "entityAssociations": [
+        {
+          "entityId": "character-mother-of-gav-and-talkhand",
+          "role": "grieving mother",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-gav",
+          "role": "maker of the board",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-talkhand",
+          "role": "the king of the board",
+          "presence": "mentioned_only"
+        }
+      ]
+    }
+  ],
+  "media": [
+    {
+      "id": "media-met-452664",
+      "type": "image",
+      "label": "Bozorgmehr masters the game of chess",
+      "url": "https://images.metmuseum.org/CRDImages/is/original/DP108586.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/452664",
+      "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
+      "rights": {
+        "status": "verified_open_access_metadata",
+        "license": "CC0-1.0",
+        "statement": "The Met collection API marks the object Public Domain; the Met Open Access policy applies CC0 to eligible images and basic data. This does not license all prose on the website.",
+        "sourceUrl": "https://www.metmuseum.org/hubs/open-access",
+        "checkedAt": "2026-11-28"
+      },
+      "depictedEntityIds": [
+        "character-bozorgmehr"
+      ],
+      "depictedEventIds": [],
+      "depictedContext": {
+        "kind": "later_artwork_of_literary_narrative",
+        "worldId": "world-shahnameh",
+        "scope": "A later manuscript painting of a scene of this story, catalogued by the museum as “Buzurjmihr Masters the Game of Chess”.",
+        "calendarDate": null
+      },
+      "creationDate": {
+        "label": "ca. 1330–40",
+        "year": 1305,
+        "calendar": null,
+        "precision": "year",
+        "approximate": true,
+        "refersTo": "artwork_creation",
+        "uncertaintyBounds": null,
+        "era": "CE",
+        "calendarStatus": "not_specified_in_catalogue_metadata"
+      },
+      "spoilerLevel": 2,
+      "status": "external_reference_metadata_verified",
+      "sourceIds": [
+        "src-met-452664",
+        "src-met-open-access"
+      ],
+      "catalogTitle": "\"Buzurjmihr Masters the Game of Chess\", Folio from a Shahnama (Book of Kings)",
+      "accessionNumber": "1974.290.39",
+      "creditLine": "Bequest of Monroe C. Gutman, 1974",
+      "caption": "A manuscript painting of bozorgmehr masters the game of chess, ca. 1330–40.",
+      "altText": "Manuscript painting catalogued as \"Buzurjmihr Masters the Game of Chess\"; detailed visual description pending image review.",
+      "altTextStatus": "draft_pending_visual_review",
+      "deliveryStatus": "external_reference_only_not_bundled",
+      "digitalCaptureDate": null,
+      "uploadDate": null,
+      "publicationDate": null,
+      "sharedAt": null,
+      "demoRenderEligibility": {
+        "allowed": false,
+        "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      }
+    },
+    {
+      "id": "media-met-449000",
+      "type": "image",
+      "label": "Bozorgmehr masters the game of chess",
+      "url": "https://images.metmuseum.org/CRDImages/is/original/DP159356.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/449000",
+      "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
+      "rights": {
+        "status": "verified_open_access_metadata",
+        "license": "CC0-1.0",
+        "statement": "The Met collection API marks the object Public Domain; the Met Open Access policy applies CC0 to eligible images and basic data. This does not license all prose on the website.",
+        "sourceUrl": "https://www.metmuseum.org/hubs/open-access",
+        "checkedAt": "2026-11-28"
+      },
+      "depictedEntityIds": [
+        "character-bozorgmehr"
+      ],
+      "depictedEventIds": [],
+      "depictedContext": {
+        "kind": "later_artwork_of_literary_narrative",
+        "worldId": "world-shahnameh",
+        "scope": "A later manuscript painting of a scene of this story, catalogued by the museum as “Buzurgmihr Masters the Game of Chess”.",
+        "calendarDate": null
+      },
+      "creationDate": {
+        "label": "ca. 1300–30",
+        "year": 1275,
+        "calendar": null,
+        "precision": "year",
+        "approximate": true,
+        "refersTo": "artwork_creation",
+        "uncertaintyBounds": null,
+        "era": "CE",
+        "calendarStatus": "not_specified_in_catalogue_metadata"
+      },
+      "spoilerLevel": 2,
+      "status": "external_reference_metadata_verified",
+      "sourceIds": [
+        "src-met-449000",
+        "src-met-open-access"
+      ],
+      "catalogTitle": "\"Buzurgmihr Masters the Game of Chess\", Folio from the First Small Shahnama (Book of Kings)",
+      "accessionNumber": "34.24.1",
+      "creditLine": "Purchase, Joseph Pulitzer Bequest, 1934",
+      "caption": "A manuscript painting of bozorgmehr masters the game of chess, ca. 1300–30.",
+      "altText": "Manuscript painting catalogued as \"Buzurgmihr Masters the Game of Chess\"; detailed visual description pending image review.",
+      "altTextStatus": "draft_pending_visual_review",
+      "deliveryStatus": "external_reference_only_not_bundled",
+      "digitalCaptureDate": null,
+      "uploadDate": null,
+      "publicationDate": null,
+      "sharedAt": null,
+      "demoRenderEligibility": {
+        "allowed": false,
+        "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      }
+    },
+    {
+      "id": "media-met-447301",
+      "type": "image",
+      "label": "Gav and Talkhand in battle",
+      "url": "https://images.metmuseum.org/CRDImages/is/original/DP215841.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/447301",
+      "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
+      "rights": {
+        "status": "verified_open_access_metadata",
+        "license": "CC0-1.0",
+        "statement": "The Met collection API marks the object Public Domain; the Met Open Access policy applies CC0 to eligible images and basic data. This does not license all prose on the website.",
+        "sourceUrl": "https://www.metmuseum.org/hubs/open-access",
+        "checkedAt": "2026-11-28"
+      },
+      "depictedEntityIds": [
+        "character-gav",
+        "character-talkhand"
+      ],
+      "depictedEventIds": [],
+      "depictedContext": {
+        "kind": "later_artwork_of_literary_narrative",
+        "worldId": "world-shahnameh",
+        "scope": "A later manuscript painting of a scene of this story, catalogued by the museum as “Gav and Talhand in Battle”.",
+        "calendarDate": null
+      },
+      "creationDate": {
+        "label": "ca. 1430–40",
+        "year": 1405,
+        "calendar": null,
+        "precision": "year",
+        "approximate": true,
+        "refersTo": "artwork_creation",
+        "uncertaintyBounds": null,
+        "era": "CE",
+        "calendarStatus": "not_specified_in_catalogue_metadata"
+      },
+      "spoilerLevel": 2,
+      "status": "external_reference_metadata_verified",
+      "sourceIds": [
+        "src-met-447301",
+        "src-met-open-access"
+      ],
+      "catalogTitle": "\"Gav and Talhand in Battle\", Folio from a Shahnama (Book of Kings)",
+      "accessionNumber": "20.120.242",
+      "creditLine": "The Grinnell Collection, Bequest of William Milne Grinnell, 1920",
+      "caption": "A manuscript painting of gav and Talkhand in battle, ca. 1430–40.",
+      "altText": "Manuscript painting catalogued as \"Gav and Talhand in Battle\"; detailed visual description pending image review.",
+      "altTextStatus": "draft_pending_visual_review",
+      "deliveryStatus": "external_reference_only_not_bundled",
+      "digitalCaptureDate": null,
+      "uploadDate": null,
+      "publicationDate": null,
+      "sharedAt": null,
+      "demoRenderEligibility": {
+        "allowed": false,
+        "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      }
+    },
+    {
+      "id": "media-met-452180",
+      "type": "image",
+      "label": "Bozorgmehr masters the Indian game of chess",
+      "url": "https://images.metmuseum.org/CRDImages/is/original/DP245149.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/452180",
+      "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
+      "rights": {
+        "status": "verified_open_access_metadata",
+        "license": "CC0-1.0",
+        "statement": "The Met collection API marks the object Public Domain; the Met Open Access policy applies CC0 to eligible images and basic data. This does not license all prose on the website.",
+        "sourceUrl": "https://www.metmuseum.org/hubs/open-access",
+        "checkedAt": "2026-11-28"
+      },
+      "depictedEntityIds": [
+        "character-bozorgmehr"
+      ],
+      "depictedEventIds": [],
+      "depictedContext": {
+        "kind": "later_artwork_of_literary_narrative",
+        "worldId": "world-shahnameh",
+        "scope": "A later manuscript painting of a scene of this story, catalogued by the museum as “Buzurjmihr Masters the Hindu Game of Chess”.",
+        "calendarDate": null
+      },
+      "creationDate": {
+        "label": "ca. 1530–35",
+        "year": 1505,
+        "calendar": null,
+        "precision": "year",
+        "approximate": true,
+        "refersTo": "artwork_creation",
+        "uncertaintyBounds": null,
+        "era": "CE",
+        "calendarStatus": "not_specified_in_catalogue_metadata"
+      },
+      "spoilerLevel": 2,
+      "status": "external_reference_metadata_verified",
+      "sourceIds": [
+        "src-met-452180",
+        "src-met-open-access"
+      ],
+      "catalogTitle": "\"Buzurjmihr Masters the Hindu Game of Chess\", Folio 639v from the Shahnama (Book of Kings) of Shah Tahmasp",
+      "accessionNumber": "1970.301.71",
+      "creditLine": "Gift of Arthur A. Houghton Jr., 1970",
+      "caption": "A manuscript painting of bozorgmehr masters the Indian game of chess, ca. 1530–35.",
+      "altText": "Manuscript painting catalogued as \"Buzurjmihr Masters the Hindu Game of Chess\"; detailed visual description pending image review.",
+      "altTextStatus": "draft_pending_visual_review",
+      "deliveryStatus": "external_reference_only_not_bundled",
+      "digitalCaptureDate": null,
+      "uploadDate": null,
+      "publicationDate": null,
+      "sharedAt": null,
+      "demoRenderEligibility": {
+        "allowed": false,
+        "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      }
+    },
+    {
+      "id": "media-met-449001",
+      "type": "image",
+      "label": "Bozorgmehr explains backgammon to the Raja of India",
+      "url": "https://images.metmuseum.org/CRDImages/is/original/DP215664.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/449001",
+      "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
+      "rights": {
+        "status": "verified_open_access_metadata",
+        "license": "CC0-1.0",
+        "statement": "The Met collection API marks the object Public Domain; the Met Open Access policy applies CC0 to eligible images and basic data. This does not license all prose on the website.",
+        "sourceUrl": "https://www.metmuseum.org/hubs/open-access",
+        "checkedAt": "2026-11-28"
+      },
+      "depictedEntityIds": [
+        "character-bozorgmehr"
+      ],
+      "depictedEventIds": [],
+      "depictedContext": {
+        "kind": "later_artwork_of_literary_narrative",
+        "worldId": "world-shahnameh",
+        "scope": "A later manuscript painting of a scene of this story, catalogued by the museum as “Buzurjmihr Explains the Game of Backgammon (Nard) to the Raja of Hind”.",
+        "calendarDate": null
+      },
+      "creationDate": {
+        "label": "ca. 1300–30",
+        "year": 1275,
+        "calendar": null,
+        "precision": "year",
+        "approximate": true,
+        "refersTo": "artwork_creation",
+        "uncertaintyBounds": null,
+        "era": "CE",
+        "calendarStatus": "not_specified_in_catalogue_metadata"
+      },
+      "spoilerLevel": 2,
+      "status": "external_reference_metadata_verified",
+      "sourceIds": [
+        "src-met-449001",
+        "src-met-open-access"
+      ],
+      "catalogTitle": "\"Buzurjmihr Explains the Game of Backgammon (Nard) to the Raja of Hind\", Folio from the First Small Shahnama (Book of Kings)",
+      "accessionNumber": "34.24.2",
+      "creditLine": "Purchase, Joseph Pulitzer Bequest, 1934",
+      "caption": "A manuscript painting of bozorgmehr explains backgammon to the Raja of India, ca. 1300–30.",
+      "altText": "Manuscript painting catalogued as \"Buzurjmihr Explains the Game of Backgammon (Nard) to the Raja of Hind\"; detailed visual description pending image review.",
+      "altTextStatus": "draft_pending_visual_review",
+      "deliveryStatus": "external_reference_only_not_bundled",
+      "digitalCaptureDate": null,
+      "uploadDate": null,
+      "publicationDate": null,
+      "sharedAt": null,
+      "demoRenderEligibility": {
+        "allowed": false,
+        "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      }
+    },
+    {
+      "id": "media-met-452665",
+      "type": "image",
+      "label": "The first combat of Gav and Talkhand",
+      "url": "https://images.metmuseum.org/CRDImages/is/original/DP108587.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/452665",
+      "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
+      "rights": {
+        "status": "verified_open_access_metadata",
+        "license": "CC0-1.0",
+        "statement": "The Met collection API marks the object Public Domain; the Met Open Access policy applies CC0 to eligible images and basic data. This does not license all prose on the website.",
+        "sourceUrl": "https://www.metmuseum.org/hubs/open-access",
+        "checkedAt": "2026-11-28"
+      },
+      "depictedEntityIds": [
+        "character-gav",
+        "character-talkhand"
+      ],
+      "depictedEventIds": [],
+      "depictedContext": {
+        "kind": "later_artwork_of_literary_narrative",
+        "worldId": "world-shahnameh",
+        "scope": "A later manuscript painting of a scene of this story, catalogued by the museum as “The First Combat of Gav and Talhand”.",
+        "calendarDate": null
+      },
+      "creationDate": {
+        "label": "ca. 1330–40",
+        "year": 1305,
+        "calendar": null,
+        "precision": "year",
+        "approximate": true,
+        "refersTo": "artwork_creation",
+        "uncertaintyBounds": null,
+        "era": "CE",
+        "calendarStatus": "not_specified_in_catalogue_metadata"
+      },
+      "spoilerLevel": 2,
+      "status": "external_reference_metadata_verified",
+      "sourceIds": [
+        "src-met-452665",
+        "src-met-open-access"
+      ],
+      "catalogTitle": "\"The First Combat of Gav and Talhand\", Folio from a Shahnama (Book of Kings)",
+      "accessionNumber": "1974.290.40",
+      "creditLine": "Bequest of Monroe C. Gutman, 1974",
+      "caption": "A manuscript painting of the first combat of Gav and Talkhand, ca. 1330–40.",
+      "altText": "Manuscript painting catalogued as \"The First Combat of Gav and Talhand\"; detailed visual description pending image review.",
+      "altTextStatus": "draft_pending_visual_review",
+      "deliveryStatus": "external_reference_only_not_bundled",
+      "digitalCaptureDate": null,
+      "uploadDate": null,
+      "publicationDate": null,
+      "sharedAt": null,
+      "demoRenderEligibility": {
+        "allowed": false,
+        "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      }
+    }
+  ]
+}
