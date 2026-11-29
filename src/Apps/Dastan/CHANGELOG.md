@@ -4,6 +4,8 @@ Changes a visitor or the owner can notice, newest first. Technical decisions are
 
 ## Unreleased
 
+- The work on quotes for the relations of the histories is closed for this goal; what remains is listed in the open
+  problems.
 - The World History Encyclopedia is now a source of the library, last in order: 44 more relations rest on its
   articles.
 - A relation “during” whose event lies inside the quoted years of its period now counts as shown by those dates; 177
