@@ -1090,7 +1090,7 @@
         "loveStory"
       ],
       "label": "Khosrow and Shirin of Nezami",
-      "summary": "The love of the prince Khosrow and the princess Shirin of Armenia as Nezami tells it: kindled by the painter Shapur’s portraits, tried by flight, war and Khosrow’s marriages to Maryam of Rum and Shakar of Isfahan, rivalled by the stone-cutter Farhad, and fulfilled at last – until Khosrow’s son Shiruy kills him and Shirin dies beside him in his tomb.",
+      "summary": "The love of the prince Khosrow and the princess Shirin of Armenia as Nezami tells it, kindled by the painter Shapur’s words and portraits.",
       "sourceIds": [
         "src-ganjoor-nezami-ks-index"
       ],
@@ -1109,7 +1109,7 @@
         "king"
       ],
       "label": "Khosrow",
-      "summary": "The prince and then king of Iran of Nezami’s poem, who falls in love with Shirin through her portrait and wins her only after long trials.",
+      "summary": "The prince of Iran of Nezami’s poem, who falls in love with Shirin through Shapur’s words.",
       "sourceIds": [
         "src-ganjoor-nezami-ks-s18"
       ],
@@ -1117,7 +1117,7 @@
       "facts": [
         {
           "fact": "role",
-          "text": "Prince, then king of Iran"
+          "text": "Prince of Iran"
         }
       ]
     },
@@ -1128,7 +1128,7 @@
         "royal"
       ],
       "label": "Shirin",
-      "summary": "The princess of Armenia of Nezami’s poem, niece of Mahin Banu and later queen in her place, chaste and steadfast in her love for Khosrow.",
+      "summary": "The princess of Armenia of Nezami’s poem, niece of Mahin Banu, chaste and steadfast in her love for Khosrow.",
       "sourceIds": [
         "src-ganjoor-nezami-ks-s18"
       ],
@@ -1136,7 +1136,7 @@
       "facts": [
         {
           "fact": "role",
-          "text": "Princess, then queen of Armenia"
+          "text": "Princess of Armenia"
         }
       ]
     },
@@ -1166,7 +1166,7 @@
         "royal"
       ],
       "label": "Mahin Banu",
-      "summary": "The queen of Armenia, Shirin’s aunt, who counsels her and leaves her the throne.",
+      "summary": "The queen of Armenia, Shirin’s aunt, who counsels her.",
       "sourceIds": [
         "src-ganjoor-nezami-ks-s24"
       ],
@@ -1242,7 +1242,7 @@
         "royal"
       ],
       "label": "Maryam",
-      "summary": "The Caesar’s daughter and Khosrow’s wife, who keeps him from Shirin while she lives.",
+      "summary": "The Caesar’s daughter, whom Khosrow marries.",
       "sourceIds": [
         "src-ganjoor-nezami-ks-s42"
       ],
@@ -1331,7 +1331,7 @@
         "capital"
       ],
       "label": "Madain",
-      "summary": "Khosrow’s royal city in Nezami’s poem, where Shirin comes at last as his bride.",
+      "summary": "Khosrow’s royal city in Nezami’s poem.",
       "sourceIds": [
         "src-ganjoor-nezami-ks-s32"
       ],

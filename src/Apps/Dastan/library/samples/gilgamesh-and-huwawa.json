@@ -82,7 +82,7 @@
         "poem"
       ],
       "label": "Gilgamesh and Huwawa",
-      "summary": "A Sumerian poem of how Gilgamesh, lord of Kulaba, goes with Enkidu to the Mountains of Cedar-felling to win renown and overcomes Huwawa; version A in the translation of the ETCSL.",
+      "summary": "A Sumerian poem of how Gilgamesh, lord of Kulaba, goes with Enkidu to the Mountains of Cedar-felling to win renown; version A in the translation of the ETCSL.",
       "sourceIds": [
         "src-etcsl-gh-index"
       ],
@@ -110,7 +110,7 @@
         "heroicTale"
       ],
       "label": "Gilgamesh and Huwawa",
-      "summary": "Seeing the dead in the river of his city, Gilgamesh resolves to win renown in the mountains; Utu gives him seven warriors, he and Enkidu find the cedars, and Gilgamesh tricks Huwawa into handing over his seven terrors. He pities the captive, but Enkidu cuts his throat, and Enlil is angry.",
+      "summary": "Seeing the dead in the river of his city, Gilgamesh resolves to win renown in the mountains; Utu gives him seven warriors, and he and Enkidu find the cedars.",
       "sourceIds": [
         "src-etcsl-gh-index"
       ],
@@ -148,7 +148,7 @@
         "commoner"
       ],
       "label": "Enkidu",
-      "summary": "Gilgamesh’s servant and companion, who fears Huwawa and in the end kills him.",
+      "summary": "Gilgamesh’s servant and companion on his journey to the mountains.",
       "sourceIds": [
         "src-etcsl-gh-s01"
       ],

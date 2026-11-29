@@ -484,7 +484,7 @@
         "loveStory"
       ],
       "label": "Layla and Majnun",
-      "summary": "Nezami’s romance of Qays, called Majnun, “the possessed”, and Layla: they fall in love as children, her father refuses him, Nowfal fights in vain to unite them, Layla is married to Ibn Salam, and Majnun lives among the wild beasts of the desert until both die faithful to their love.",
+      "summary": "Nezami’s romance of Qays, called Majnun, “the possessed”, and Layla: they fall in love as children, and her father refuses him as a madman.",
       "sourceIds": [
         "src-ganjoor-nezami-lm-index",
         "src-iranica-leyli-o-majnun"
@@ -504,7 +504,7 @@
         "noble"
       ],
       "label": "Majnun",
-      "summary": "Qays, the son of an Arab chief, who loves Layla from childhood and is called Majnun, “the possessed”, for his love; he ends his life among the beasts of the desert.",
+      "summary": "Qays, the son of an Arab chief, who loves Layla from childhood and is called Majnun, “the possessed”, for his love.",
       "sourceIds": [
         "src-ganjoor-nezami-lm-s11"
       ],
@@ -523,7 +523,7 @@
         "noble"
       ],
       "label": "Layla",
-      "summary": "The girl Majnun loves, kept from him by her father and married to Ibn Salam; she stays faithful to Majnun until her death.",
+      "summary": "The girl Majnun loves from their schooldays, whom her father keeps from him.",
       "sourceIds": [
         "src-ganjoor-nezami-lm-s12"
       ],
@@ -542,7 +542,7 @@
         "noble"
       ],
       "label": "Majnun’s father",
-      "summary": "A great man among the Arabs, long childless, who asks for Layla for his son, takes him to the Kaaba and visits him in the desert before he dies.",
+      "summary": "A great man among the Arabs, long childless, who asks for Layla for his son and takes him to the Kaaba.",
       "sourceIds": [
         "src-ganjoor-nezami-lm-s11"
       ],
@@ -561,7 +561,7 @@
         "noble"
       ],
       "label": "Layla’s father",
-      "summary": "He refuses Majnun as a madman and gives Layla to Ibn Salam.",
+      "summary": "He refuses Majnun as a madman.",
       "sourceIds": [
         "src-ganjoor-nezami-lm-s14"
       ],
@@ -599,7 +599,7 @@
         "noble"
       ],
       "label": "Ibn Salam",
-      "summary": "The suitor who marries Layla and dies without winning her love.",
+      "summary": "The suitor who marries Layla but does not win her love.",
       "sourceIds": [
         "src-ganjoor-nezami-lm-s28"
       ],

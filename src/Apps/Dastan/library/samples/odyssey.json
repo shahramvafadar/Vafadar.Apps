@@ -332,7 +332,7 @@
         "heroicTale"
       ],
       "label": "The return of Odysseus",
-      "summary": "Odysseus, kept by the nymph Calypso, is set free and reaches the Phaeacians, to whom he tells his wanderings – the Cyclops, Circe, the dead, the Sirens and the cattle of the sun. Brought home to Ithaca, he comes to his house as a beggar, is known by his old nurse, strings his bow, kills the suitors of Penelope and is known by her and by his father.",
+      "summary": "Odysseus, ten years on his way home from Troy, is kept by the nymph Calypso, while in Ithaca suitors eat up his house and his son Telemachus goes in search of news of him.",
       "sourceIds": [
         "src-perseus-odyssey-index"
       ],
@@ -484,7 +484,7 @@
         "king"
       ],
       "label": "Alcinous",
-      "summary": "The king of the Phaeacians, who hears Odysseus’ story and sends him home.",
+      "summary": "The king of the Phaeacians, who receives Odysseus and hears his story.",
       "sourceIds": [
         "src-perseus-odyssey-s07"
       ],

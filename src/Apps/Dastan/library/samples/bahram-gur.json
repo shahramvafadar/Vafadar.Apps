@@ -739,7 +739,7 @@
         "reignStory"
       ],
       "label": "The reign of Bahram Gur",
-      "summary": "The reign of Bahram Gur as tales of a king among his people: the generous water-carrier and the miserly Jew, the wine forbidden and allowed again, the miller’s daughters and Jamshid’s treasure, the onagers pinned with one arrow, the night raid on the Khaqan, the journey to India in disguise with the rhinoceros and the dragon, the Luri musicians, and his death in his sleep.",
+      "summary": "The reign of Bahram Gur as tales of a king among his people, beginning with his accession and his promise of justice.",
       "sourceIds": [
         "src-ganjoor-bahgoor-index"
       ],
@@ -758,7 +758,7 @@
         "king"
       ],
       "label": "Bahram Gur",
-      "summary": "The king of Iran, a hunter of lions and onagers, who goes among his people in disguise, routs the Khaqan, wins a wife in India and dies in his sleep.",
+      "summary": "The king of Iran, a hunter of lions and onagers, who on taking the throne tells his people that his treasure gives him no joy unless they are glad.",
       "sourceIds": [
         "src-ganjoor-bahgoor-s01"
       ],
@@ -1679,7 +1679,7 @@
         "era": "CE",
         "calendarStatus": "not_specified_in_catalogue_metadata"
       },
-      "spoilerLevel": 0,
+      "spoilerLevel": 1,
       "status": "external_reference_metadata_verified",
       "sourceIds": [
         "src-met-452171",

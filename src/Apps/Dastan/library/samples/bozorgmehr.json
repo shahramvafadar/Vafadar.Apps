@@ -419,7 +419,7 @@
         "courtTale"
       ],
       "label": "Bozorgmehr",
-      "summary": "The rise and trial of Bozorgmehr: a boy of Marv reads Kesra’s dream of the boar at his cup, becomes his wisest counsellor, falls into disgrace when a bird takes the king’s armlet while he sleeps, and is freed, blind, to open the Caesar’s locked casket without touching it.",
+      "summary": "The rise of Bozorgmehr: a boy of Marv reads Kesra’s dream of the boar at his cup when none of the king’s interpreters can.",
       "sourceIds": [
         "src-ganjoor-anooshirvan-index"
       ],
@@ -438,7 +438,7 @@
         "king"
       ],
       "label": "Kesra Anushirvan",
-      "summary": "The king of Iran, who dreams of a boar drinking from his cup, raises Bozorgmehr, imprisons him in anger and frees him to answer the Caesar.",
+      "summary": "The king of Iran, who dreams of a boar drinking from his cup and seeks someone to read the dream.",
       "sourceIds": [
         "src-ganjoor-anooshirvan-s30"
       ],
@@ -476,7 +476,7 @@
         "sage"
       ],
       "label": "Bozorgmehr",
-      "summary": "A boy of Marv learning the Zand, who reads the king’s dream and becomes the wisest of his counsellors.",
+      "summary": "A boy of Marv learning the Zand, who reads the king’s dream.",
       "sourceIds": [
         "src-ganjoor-anooshirvan-s32"
       ],

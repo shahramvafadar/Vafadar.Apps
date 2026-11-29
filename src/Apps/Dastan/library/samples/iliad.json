@@ -293,7 +293,7 @@
         "poem"
       ],
       "label": "The Iliad",
-      "summary": "Homer’s epic of an episode of the Trojan War: the anger of Achilles, from his quarrel with Agamemnon to the funeral of Hector.",
+      "summary": "Homer’s epic of an episode of the Trojan War: the anger of Achilles, which begins with his quarrel with Agamemnon.",
       "sourceIds": [
         "src-perseus-iliad-index",
         "src-livius-place-troy"
@@ -332,7 +332,7 @@
         "warStory"
       ],
       "label": "The anger of Achilles",
-      "summary": "The Iliad’s story in the tenth year of the war at Troy: Achilles withdraws from the fighting when Agamemnon takes Briseis from him; the Trojans under Hector drive the Achaeans to their ships; Patroclus fights in Achilles’ armour and is killed by Hector; Achilles returns, kills Hector and gives his body back to Priam.",
+      "summary": "The Iliad’s story in the tenth year of the war at Troy, which begins when Agamemnon takes Briseis from Achilles and the anger of Achilles is kindled.",
       "sourceIds": [
         "src-perseus-iliad-index"
       ],
@@ -408,7 +408,7 @@
         "hero"
       ],
       "label": "Hector",
-      "summary": "Son of Priam and the foremost fighter of Troy, who kills Patroclus and is killed by Achilles.",
+      "summary": "Son of Priam and the foremost fighter of Troy.",
       "sourceIds": [
         "src-perseus-iliad-s06"
       ],
@@ -579,7 +579,7 @@
         "divineBeing"
       ],
       "label": "Zeus",
-      "summary": "The supreme god, who sends the dream to Agamemnon and weighs the fates of Achilles and Hector.",
+      "summary": "The supreme god, who sends the lying dream to Agamemnon and forbids the gods to take part in the war.",
       "sourceIds": [
         "src-perseus-iliad-s02"
       ],

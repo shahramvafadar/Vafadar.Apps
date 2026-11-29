@@ -554,7 +554,7 @@
         "warStory"
       ],
       "label": "Rostam and Esfandiar",
-      "summary": "The story of how King Goshtasp sends his son Esfandiar to bring Rostam to court in bonds, and of the fight between the two champions on the Hirmand.",
+      "summary": "The story of how King Goshtasp, warned by Jamasp that Esfandiar’s death lies at the hand of Rostam, sends his son to Zabulistan to bring Rostam to court in bonds.",
       "sourceIds": [
         "src-ganjoor-esfandyar-index"
       ],
@@ -654,7 +654,7 @@
         "sage"
       ],
       "label": "Peshotan",
-      "summary": "The brother and counsellor of Esfandiar, who urges peace with Rostam to the end and afterwards reproaches Goshtasp.",
+      "summary": "The brother and counsellor of Esfandiar.",
       "sourceIds": [
         "src-ganjoor-esfandyar-s06",
         "src-ganjoor-esfandyar-s20",
@@ -675,7 +675,7 @@
         "royal"
       ],
       "label": "Bahman",
-      "summary": "The son of Esfandiar, sent as messenger to Rostam; his father entrusts him to Rostam as he dies, and Rostam raises him.",
+      "summary": "The son of Esfandiar and grandson of King Goshtasp.",
       "sourceIds": [
         "src-ganjoor-esfandyar-s07",
         "src-ganjoor-esfandyar-s29",
@@ -734,7 +734,7 @@
         "hero"
       ],
       "label": "Rostam",
-      "summary": "The great champion of Zabulistan, son of Zal, who will not go to the king in bonds.",
+      "summary": "The great champion of Zabulistan, son of Zal, whom King Goshtasp orders Esfandiar to bring to court in bonds.",
       "sourceIds": [
         "src-ganjoor-esfandyar-s04",
         "src-ganjoor-esfandyar-s10"
@@ -754,7 +754,7 @@
         "hero"
       ],
       "label": "Zal",
-      "summary": "The father of Rostam, who counsels him to yield and, when Rostam is wounded, calls the Simorgh.",
+      "summary": "The father of Rostam, in Zabulistan.",
       "sourceIds": [
         "src-ganjoor-esfandyar-s21",
         "src-ganjoor-esfandyar-s25",
@@ -794,7 +794,7 @@
         "hero"
       ],
       "label": "Zavareh",
-      "summary": "The brother of Rostam, who leads his men to the field and kills Nush-Azar.",
+      "summary": "The brother of Rostam.",
       "sourceIds": [
         "src-ganjoor-esfandyar-s11",
         "src-ganjoor-esfandyar-s23"
@@ -814,7 +814,7 @@
         "hero"
       ],
       "label": "Faramarz",
-      "summary": "The son of Rostam, who kills Mehrnush.",
+      "summary": "The son of Rostam.",
       "sourceIds": [
         "src-ganjoor-esfandyar-s11",
         "src-ganjoor-esfandyar-s23"
@@ -834,7 +834,7 @@
         "creature"
       ],
       "label": "Simorgh",
-      "summary": "The great bird who heals Rostam and Rakhsh and shows Rostam the branch of tamarisk that is Esfandiar’s death.",
+      "summary": "The great bird that raised Zal, Rostam’s father.",
       "sourceIds": [
         "src-ganjoor-esfandyar-s26"
       ],
@@ -853,7 +853,7 @@
         "steed"
       ],
       "label": "Rakhsh",
-      "summary": "Rostam’s horse, wounded by Esfandiar’s arrows and healed by the Simorgh.",
+      "summary": "Rostam’s horse.",
       "sourceIds": [
         "src-ganjoor-esfandyar-s14",
         "src-ganjoor-esfandyar-s24",
@@ -909,7 +909,7 @@
         "river"
       ],
       "label": "The Hirmand",
-      "summary": "The river of Zabulistan beside which Esfandiar camps and the two champions meet and fight.",
+      "summary": "The river of Zabulistan.",
       "sourceIds": [
         "src-ganjoor-esfandyar-s06",
         "src-ganjoor-esfandyar-s12",
@@ -924,7 +924,7 @@
         "weapon"
       ],
       "label": "The arrow of tamarisk",
-      "summary": "The arrow Rostam makes from a tamarisk branch the Simorgh shows him, the only thing that can kill Esfandiar; he shoots it into Esfandiar’s eyes.",
+      "summary": "The arrow Rostam makes from a tamarisk branch the Simorgh shows him, the only thing that can kill Esfandiar.",
       "sourceIds": [
         "src-ganjoor-esfandyar-s26",
         "src-ganjoor-esfandyar-s28"
@@ -2129,7 +2129,7 @@
         "era": "CE",
         "calendarStatus": "not_specified_in_catalogue_metadata"
       },
-      "spoilerLevel": 0,
+      "spoilerLevel": 2,
       "status": "external_reference_metadata_verified",
       "sourceIds": [
         "src-met-448279",

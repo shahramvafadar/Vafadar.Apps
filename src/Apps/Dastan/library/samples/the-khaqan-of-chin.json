@@ -396,7 +396,7 @@
         "warStory"
       ],
       "label": "The Khaqan of Chin",
-      "summary": "The war after the death of Kamus: Rostam kills Changesh and Saveh, refuses Piran’s peace, routs Shangal, takes the Khaqan of Chin in his lasso, opens the fortress of Bidad, throws the demon Puladvand and drives Afrasiab to Chin, then returns to Kay Khosrow.",
+      "summary": "The war after the death of Kamus: the Khaqan of Chin and the allies of Turan seek revenge on the rider with the lasso, and Rostam meets their champions.",
       "sourceIds": [
         "src-ganjoor-khaghan-index"
       ],
@@ -415,7 +415,7 @@
         "king"
       ],
       "label": "The Khaqan of Chin",
-      "summary": "The ruler of Chin, who grieves for Kamus, offers Rostam peace and is pulled from his white elephant by Rostam’s lasso.",
+      "summary": "The ruler of Chin, who hears that Kamus was killed in the lasso and whose army weeps for him.",
       "sourceIds": [
         "src-ganjoor-khaghan-s01"
       ],
@@ -453,7 +453,7 @@
         "hero"
       ],
       "label": "Rostam",
-      "summary": "The champion, who kills the avengers of Kamus, takes the Khaqan, throws Puladvand and drives Afrasiab out.",
+      "summary": "The champion of Iran, who meets the avengers of Kamus and kills Changesh.",
       "sourceIds": [
         "src-ganjoor-khaghan-s02"
       ],
@@ -491,7 +491,7 @@
         "hero"
       ],
       "label": "Human",
-      "summary": "Piran’s brother, who goes to Rostam without giving his name to learn who he is.",
+      "summary": "Piran’s brother, a champion of Turan whose soul is weary of war.",
       "sourceIds": [
         "src-ganjoor-khaghan-s01"
       ],
@@ -510,7 +510,7 @@
         "hero"
       ],
       "label": "Piran",
-      "summary": "Afrasiab’s commander, who comes to Rostam grieving for Siavash and offering peace, then returns with war and flees.",
+      "summary": "Afrasiab’s commander, who comes to Rostam, names himself, grieves for Siavash and offers peace.",
       "sourceIds": [
         "src-ganjoor-khaghan-s04"
       ],
@@ -529,7 +529,7 @@
         "king"
       ],
       "label": "Shangal",
-      "summary": "A king among Turan’s allies, who boasts, fights Rostam and flees.",
+      "summary": "A king among Turan’s allies, who boasts as the armies form.",
       "sourceIds": [
         "src-ganjoor-khaghan-s04"
       ],
@@ -605,7 +605,7 @@
         "royal"
       ],
       "label": "Fariborz",
-      "summary": "Son of Kay Kavus, who takes the captives and the letter of victory to the king.",
+      "summary": "Son of Kay Kavus, to whom the captives and spoils are given.",
       "sourceIds": [
         "src-ganjoor-khaghan-s10"
       ],
@@ -624,7 +624,7 @@
         "king"
       ],
       "label": "Afrasiab",
-      "summary": "The king of Turan, who hears of the defeat, calls on Puladvand and at last flees to Chin and Machin.",
+      "summary": "The king of Turan, who hears of the defeat of Kamus and the Khaqan and gathers his priests and counsellors.",
       "sourceIds": [
         "src-ganjoor-khaghan-s13"
       ],

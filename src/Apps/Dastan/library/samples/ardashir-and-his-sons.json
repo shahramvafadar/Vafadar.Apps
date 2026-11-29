@@ -328,7 +328,7 @@
         "reignStory"
       ],
       "label": "The reign of Ardashir",
-      "summary": "The reign of Ardashir in the poem: Ardavan’s daughter tries to poison him, a priest saves her and the child she carries, and Shapur is recognised at a game of polo; Shapur marries the hidden daughter of Mehrak despite a prophecy, and their son Ormazd too is recognised by a ball; Ardashir orders his kingdom and dies after forty years.",
+      "summary": "The reign of Ardashir in the poem: crowned in Baghdad, he promises justice, and his wife, the daughter of Ardavan, offers him a cup of poison.",
       "sourceIds": [
         "src-ganjoor-ardeshir-index"
       ],
@@ -347,7 +347,7 @@
         "king"
       ],
       "label": "Ardashir",
-      "summary": "The first king of the Sasanians in the poem, who sends Ardavan’s daughter to her death, recognises his hidden son and grandson by a ball and orders his kingdom.",
+      "summary": "The first king of the Sasanians in the poem, crowned in Baghdad, who orders the death of the wife who tried to poison him.",
       "sourceIds": [
         "src-ganjoor-ardeshir-s01"
       ],
@@ -366,7 +366,7 @@
         "royal"
       ],
       "label": "The daughter of Ardavan",
-      "summary": "Ardashir’s wife, daughter of the king he killed, who tries to poison him and is saved with her unborn son.",
+      "summary": "Ardashir’s wife, daughter of the king he killed, who tries to poison him and is saved with her unborn child.",
       "sourceIds": [
         "src-ganjoor-ardeshir-s02"
       ],
@@ -385,7 +385,7 @@
         "sage"
       ],
       "label": "The priest and minister",
-      "summary": "Ardashir’s minister, who hides the condemned queen, gelds himself to prove his loyalty and brings up Shapur in secret.",
+      "summary": "Ardashir’s minister, who hides the condemned queen and the child she carries, and gelds himself to prove his loyalty.",
       "sourceIds": [
         "src-ganjoor-ardeshir-s03"
       ],
@@ -404,7 +404,7 @@
         "king"
       ],
       "label": "Shapur",
-      "summary": "Ardashir’s son, hidden at birth, recognised at polo; he marries the daughter of Mehrak.",
+      "summary": "Ardashir’s son, hidden at birth and recognised at polo.",
       "sourceIds": [
         "src-ganjoor-ardeshir-s04"
       ],

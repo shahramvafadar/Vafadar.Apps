@@ -235,7 +235,7 @@
         "courtTale"
       ],
       "label": "Mazdak",
-      "summary": "The story of Mazdak at the court of Qobad: in a famine he persuades the king that the granaries belong to the hungry, wins him to a faith that holds wives and wealth in common, and is defeated in debate by the king’s son Kesra, who has him and his followers put to death.",
+      "summary": "The story of Mazdak at the court of Qobad: a man of learning who becomes the king’s minister and, in a famine, persuades him that the granaries belong to the hungry.",
       "sourceIds": [
         "src-ganjoor-qobad-index"
       ],
@@ -254,7 +254,7 @@
         "king"
       ],
       "label": "Qobad",
-      "summary": "The king of Iran, who makes Mazdak his minister and keeper of the treasury, takes up his faith and at last gives him up to Kesra.",
+      "summary": "The king of Iran, who makes Mazdak his minister and keeper of the treasury.",
       "sourceIds": [
         "src-ganjoor-qobad-s02"
       ],
@@ -273,7 +273,7 @@
         "sage"
       ],
       "label": "Mazdak",
-      "summary": "An eloquent man of learning, who teaches that wives, houses and goods should be shared, so that the poor are equal to the rich.",
+      "summary": "An eloquent man of learning, who becomes Qobad’s minister and keeper of the treasury and, in a famine, opens the granaries to the hungry.",
       "sourceIds": [
         "src-ganjoor-qobad-s02"
       ],
@@ -292,7 +292,7 @@
         "royal"
       ],
       "label": "Kesra",
-      "summary": "Qobad’s son, who refuses the new faith, asks five months to answer it and defeats Mazdak before the priests.",
+      "summary": "Qobad’s son, who refuses the new faith and asks five months to answer it.",
       "sourceIds": [
         "src-ganjoor-qobad-s02"
       ],
