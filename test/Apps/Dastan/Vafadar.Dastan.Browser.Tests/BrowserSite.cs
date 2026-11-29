@@ -52,6 +52,29 @@ public class BrowserSite : WebApplicationFactory<Program>, IAsyncLifetime
     /// </summary>
     public bool NewerWorker { get; set; }
 
+    /// <summary>
+    /// A script that names the elements that reach beyond the width of the page and are not inside something that
+    /// clips or scrolls them – for the message of a test that finds the page wider than the window.
+    /// </summary>
+    public const string WiderThanPage =
+        """
+        () => {
+            const width = document.documentElement.clientWidth;
+            const clipped = element => {
+                for (let up = element.parentElement; up && up !== document.body; up = up.parentElement) {
+                    const style = getComputedStyle(up);
+                    if (style.overflowX !== 'visible' && style.overflowX !== 'clip' || style.overflowX === 'clip') return true;
+                }
+                return false;
+            };
+            const name = element => element.tagName.toLowerCase() + (element.id ? '#' + element.id : '') + (element.classList.length ? '.' + [...element.classList].join('.') : '');
+            const wide = [...document.querySelectorAll('body *')]
+                .filter(element => { const box = element.getBoundingClientRect(); return box.width > 0 && (box.right > width + 0.5 || box.left < -0.5) && !clipped(element); })
+                .map(element => { const box = element.getBoundingClientRect(); return `${name(element)} [${Math.round(box.left)}, ${Math.round(box.right)}]`; });
+            return `The page is ${document.documentElement.scrollWidth} wide in a window of ${window.innerWidth}: ` + wide.slice(0, 12).join('; ');
+        }
+        """;
+
     private volatile Gate? _gate;
 
     /// <summary>
