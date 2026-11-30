@@ -59,8 +59,8 @@
     "localDemoAllowed": true,
     "publicReleaseApproved": true,
     "revision": {
-      "number": 1,
-      "publishedAt": "2026-11-29"
+      "number": 2,
+      "publishedAt": "2026-11-30"
     },
     "history": [
       {
@@ -68,6 +68,41 @@
         "publishedAt": "2026-11-29",
         "note": "The first publication, on the owner's decision D-104.",
         "changes": []
+      },
+      {
+        "number": 2,
+        "publishedAt": "2026-11-30",
+        "note": "The names at the start of the captions of the pictures are written with their capital letter again.",
+        "changes": [
+          {
+            "kind": "changed",
+            "record": "media-met-452646",
+            "recordKind": "media",
+            "label": "Kay Khosrow slays Afrasiab",
+            "spoilerLevel": 6
+          },
+          {
+            "kind": "changed",
+            "record": "media-met-449004",
+            "recordKind": "media",
+            "label": "Kay Khosrow enthroned with a sword",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "media-met-452641",
+            "recordKind": "media",
+            "label": "Kay Khosrow wrestles with Shideh",
+            "spoilerLevel": 6
+          },
+          {
+            "kind": "changed",
+            "record": "media-met-452158",
+            "recordKind": "media",
+            "label": "Kay Khosrow defeats the army of Makran",
+            "spoilerLevel": 6
+          }
+        ]
       }
     ]
   },
@@ -2406,7 +2441,7 @@
       "catalogTitle": "\"Kai Khusrau Slays Afrasiyab\", Folio from a Shahnama (Book of Kings)",
       "accessionNumber": "1974.290.21",
       "creditLine": "Bequest of Monroe C. Gutman, 1974",
-      "caption": "A manuscript painting of kay Khosrow slays Afrasiab, ca. 1330–40.",
+      "caption": "A manuscript painting of Kay Khosrow slays Afrasiab, ca. 1330–40.",
       "altText": "Manuscript painting catalogued as \"Kai Khusrau Slays Afrasiyab\"; detailed visual description pending image review.",
       "altTextStatus": "draft_pending_visual_review",
       "deliveryStatus": "external_reference_only_not_bundled",
@@ -2463,7 +2498,7 @@
       "catalogTitle": "\"Kai Khusrau Enthroned Holding a Sword\", Folio from the First Small Shahnama (Book of Kings)",
       "accessionNumber": "34.24.5",
       "creditLine": "Purchase, Joseph Pulitzer Bequest, 1934",
-      "caption": "A manuscript painting of kay Khosrow enthroned with a sword, ca. 1300–30.",
+      "caption": "A manuscript painting of Kay Khosrow enthroned with a sword, ca. 1300–30.",
       "altText": "Manuscript painting catalogued as \"Kai Khusrau Enthroned Holding a Sword\"; detailed visual description pending image review.",
       "altTextStatus": "draft_pending_visual_review",
       "deliveryStatus": "external_reference_only_not_bundled",
@@ -2521,7 +2556,7 @@
       "catalogTitle": "\"Kai Khusrau Wrestles with Shida\", Folio from a Shahnama (Book of Kings)",
       "accessionNumber": "1974.290.16",
       "creditLine": "Bequest of Monroe C. Gutman, 1974",
-      "caption": "A manuscript painting of kay Khosrow wrestles with Shideh, ca. 1330–40.",
+      "caption": "A manuscript painting of Kay Khosrow wrestles with Shideh, ca. 1330–40.",
       "altText": "Manuscript painting catalogued as \"Kai Khusrau Wrestles with Shida\"; detailed visual description pending image review.",
       "altTextStatus": "draft_pending_visual_review",
       "deliveryStatus": "external_reference_only_not_bundled",
@@ -2637,7 +2672,7 @@
       "catalogTitle": "\"Kai Khusrau Defeats the Army of Makran\", Folio 376v from the Shahnama (Book of Kings) of Shah Tahmasp",
       "accessionNumber": "1970.301.49",
       "creditLine": "Gift of Arthur A. Houghton Jr., 1970",
-      "caption": "A manuscript painting of kay Khosrow defeats the army of Makran, ca. 1525–30.",
+      "caption": "A manuscript painting of Kay Khosrow defeats the army of Makran, ca. 1525–30.",
       "altText": "Manuscript painting catalogued as \"Kai Khusrau Defeats the Army of Makran\"; detailed visual description pending image review.",
       "altTextStatus": "draft_pending_visual_review",
       "deliveryStatus": "external_reference_only_not_bundled",

@@ -23,7 +23,7 @@
     {
         @* A story the collection names and does not tell in steps: the page says so and leads on – to what is
            known of the story, and to a collection of the same world that tells it. *@
-        <p class="note">@T["Story_None"]</p>
+        <p class="note">@T["Story_None"]<ContentGrowing /></p>
         <p class="actions">
             <a class="action" href="@($"{Site.Collection}/entity/{story.Story.Id}")">@string.Format(CultureInfo.CurrentCulture, T["Story_ToName"], title)</a>
             @foreach (var other in Library.SameWorld(Site).Where(other => Visitor.Of(other)?.Story() is { Steps.IsEmpty: false } told && told.Story.Id == story.Story.Id))
@@ -60,7 +60,14 @@
                 }
                 <a class="action secondary" href="@($"{_base}#step-{current.Number}")">@T["Story_AllSteps"]</a>
             </nav>
-            @if (_beyond)
+            @if (_wentOn is { } part)
+            {
+                @* The reader went on by their own act, and the part they came to adds no step to this story (owner
+                   direction D-105): the page says that they did move on, and that this is content still to come, not a
+                   fault. It names the part they are in now and nothing of what any later part holds. *@
+                <p class="note" role="status">@string.Format(CultureInfo.CurrentCulture, T["Reader_WentOn"], Visitor.Number(part.Level.Value + 1), Visitor.Text(part.Label).Value) <a href="@($"{Site.Collection}#reading")">@T["Reader_WentOn_Link"]</a></p>
+            }
+            else if (_beyond)
             {
                 @* The address named a step beyond the reading position, a step that is gone, or one that was passed on
                    by somebody who read further (ADR 0033 §2): a destination, not a permission. *@
@@ -77,7 +84,7 @@
                         <AntiforgeryToken />
                         <input type="hidden" name="collection" value="@Site.Collection" />
                         <input type="hidden" name="level" value="@(Visitor.Boundary.Value + 1)" />
-                        <input type="hidden" name="returnUrl" value="@($"/{Visitor.Language.Tag}/{_base}?step={current.Number + 1}#reading")" />
+                        <input type="hidden" name="returnUrl" value="@($"/{Visitor.Language.Tag}/{_base}?step={current.Number + 1}&went={Visitor.Boundary.Value + 1}#reading")" />
                         <button type="submit" class="action">@T["Reader_GoOn"]</button>
                     </form>
                 }
@@ -240,6 +247,13 @@
     [SupplyParameterFromQuery(Name = "step")]
     public string? Step { get; set; }
 
+    /// <summary>Gets or sets the stage the reader went on to from the last step, in the address they were sent back to.</summary>
+    [SupplyParameterFromQuery(Name = "went")]
+    public string? Went { get; set; }
+
+    // The stage the reader has just gone on to, when it adds no step to this story.
+    private ReadingStage? _wentOn;
+
     // The step read on its own, when the address asks for one the reader may read.
     private StoryStep? _reading;
 
@@ -265,6 +279,12 @@
             if (_reading is null && number > 0)
             {
                 (_reading, _beyond) = (_story.Steps[^1], true);
+
+                // Sent back here by going on, and the stage reached is the one they asked for: they did move on.
+                if (int.TryParse(Went, NumberStyles.None, CultureInfo.InvariantCulture, out var went) && went == Visitor.Boundary.Value)
+                {
+                    _wentOn = Visitor.Projection!.Overview().Stages.FirstOrDefault(stage => stage.Level == Visitor.Boundary);
+                }
             }
         }
         _lanes = Visitor.Projection!.Lanes(_story.Story.Id)!;

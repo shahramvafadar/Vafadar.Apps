@@ -55,8 +55,8 @@
     "localDemoAllowed": true,
     "publicReleaseApproved": true,
     "revision": {
-      "number": 1,
-      "publishedAt": "2026-11-29"
+      "number": 2,
+      "publishedAt": "2026-11-30"
     },
     "history": [
       {
@@ -64,6 +64,34 @@
         "publishedAt": "2026-11-29",
         "note": "The first publication, on the owner's decision D-104.",
         "changes": []
+      },
+      {
+        "number": 2,
+        "publishedAt": "2026-11-30",
+        "note": "The names at the start of the captions of the pictures are written with their capital letter again.",
+        "changes": [
+          {
+            "kind": "changed",
+            "record": "media-met-447306",
+            "recordKind": "media",
+            "label": "Bizhan drives Forud back into his fort",
+            "spoilerLevel": 5
+          },
+          {
+            "kind": "changed",
+            "record": "media-met-452148",
+            "recordKind": "media",
+            "label": "Giv slays Tazhav",
+            "spoilerLevel": 5
+          },
+          {
+            "kind": "changed",
+            "record": "media-met-452147",
+            "recordKind": "media",
+            "label": "Bahram recovers the crown of Rivniz",
+            "spoilerLevel": 5
+          }
+        ]
       }
     ]
   },
@@ -3689,7 +3717,7 @@
       "catalogTitle": "\"Bizhan Forces Farud to Retreat into his Fort\", Folio from a Shahnama (Book of Kings)",
       "accessionNumber": "20.120.247",
       "creditLine": "The Grinnell Collection, Bequest of William Milne Grinnell, 1920",
-      "caption": "A manuscript painting of bizhan drives Forud back into his fort, ca. 1430–40.",
+      "caption": "A manuscript painting of Bizhan drives Forud back into his fort, ca. 1430–40.",
       "altText": "Manuscript painting catalogued as \"Bizhan Forces Farud to Retreat into his Fort\"; detailed visual description pending image review.",
       "altTextStatus": "draft_pending_visual_review",
       "deliveryStatus": "external_reference_only_not_bundled",
@@ -3862,7 +3890,7 @@
       "catalogTitle": "\"Giv Avenges Bahram by Slaying Tazhav\", Folio 248r from the Shahnama (Book of Kings) of Shah Tahmasp",
       "accessionNumber": "1970.301.39",
       "creditLine": "Gift of Arthur A. Houghton Jr., 1970",
-      "caption": "A manuscript painting of giv slays Tazhav, ca. 1525–30.",
+      "caption": "A manuscript painting of Giv slays Tazhav, ca. 1525–30.",
       "altText": "Manuscript painting catalogued as \"Giv Avenges Bahram by Slaying Tazhav\"; detailed visual description pending image review.",
       "altTextStatus": "draft_pending_visual_review",
       "deliveryStatus": "external_reference_only_not_bundled",
@@ -3920,7 +3948,7 @@
       "catalogTitle": "\"Bahram Recovers the Crown of Rivniz\", Folio 245r from the Shahnama (Book of Kings) of of Abu'l Qasim Firdausi, commissioned by Shah Tahmasp",
       "accessionNumber": "1970.301.38",
       "creditLine": "Gift of Arthur A. Houghton Jr., 1970",
-      "caption": "A manuscript painting of bahram recovers the crown of Rivniz, ca. 1525–30.",
+      "caption": "A manuscript painting of Bahram recovers the crown of Rivniz, ca. 1525–30.",
       "altText": "Manuscript painting catalogued as \"Bahram Recovers the Crown of Rivniz\"; detailed visual description pending image review.",
       "altTextStatus": "draft_pending_visual_review",
       "deliveryStatus": "external_reference_only_not_bundled",

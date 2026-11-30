@@ -1,4 +1,4 @@
-# The released library – revision 1 (2026-11-29)
+# The released library – revision 1 (2026-11-29) and its corrections
 
 This folder is a content folder of published revisions ([ADR 0009](../docs/adr/0009-published-revision.md)): what a
 public site is given. The owner released everything the library held on 2026-11-29 (decision D-104):
@@ -17,6 +17,9 @@ kinds.json      the list of kinds, and kinds.fa.json its Persian
 * The files here are written by the `revision` command and are never edited by hand. A correction is made in
   `library/`, reviewed, and published as revision 2 with `--previous` pointing to the file here
   ([content guide](../docs/content-guide.md), "For the editors: publishing a revision").
+* Revision 2 (2026-11-30) of 22 collections: Ford Motor Company with the history of its headquarters (D-106), and
+  twenty-one collections whose captions of pictures had the first letter of a name in lower case. The others are
+  revision 1.
 * Look at it as the public gets it:
 
   ```powershell

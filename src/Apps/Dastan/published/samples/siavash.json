@@ -55,8 +55,8 @@
     "localDemoAllowed": true,
     "publicReleaseApproved": true,
     "revision": {
-      "number": 1,
-      "publishedAt": "2026-11-29"
+      "number": 2,
+      "publishedAt": "2026-11-30"
     },
     "history": [
       {
@@ -64,6 +64,69 @@
         "publishedAt": "2026-11-29",
         "note": "The first publication, on the owner's decision D-104.",
         "changes": []
+      },
+      {
+        "number": 2,
+        "publishedAt": "2026-11-30",
+        "note": "The names at the start of the captions of the pictures are written with their capital letter again.",
+        "changes": [
+          {
+            "kind": "changed",
+            "record": "media-met-451414",
+            "recordKind": "media",
+            "label": "Siavash plays polo before Afrasiab",
+            "spoilerLevel": 3
+          },
+          {
+            "kind": "changed",
+            "record": "media-met-452138",
+            "recordKind": "media",
+            "label": "Siavash tells Farangis his nightmare",
+            "spoilerLevel": 5
+          },
+          {
+            "kind": "changed",
+            "record": "media-met-452132",
+            "recordKind": "media",
+            "label": "Siavash accused by Sudabeh before Kay Kavus",
+            "spoilerLevel": 5
+          },
+          {
+            "kind": "changed",
+            "record": "media-met-452133",
+            "recordKind": "media",
+            "label": "Sudabeh’s second accusation is judged",
+            "spoilerLevel": 5
+          },
+          {
+            "kind": "changed",
+            "record": "media-met-452134",
+            "recordKind": "media",
+            "label": "Kay Kavus rebukes Siavash in a letter",
+            "spoilerLevel": 5
+          },
+          {
+            "kind": "changed",
+            "record": "media-met-452135",
+            "recordKind": "media",
+            "label": "Siavash plays polo before Afrasiab",
+            "spoilerLevel": 5
+          },
+          {
+            "kind": "changed",
+            "record": "media-met-452136",
+            "recordKind": "media",
+            "label": "Siavash and Jarira wedded",
+            "spoilerLevel": 5
+          },
+          {
+            "kind": "changed",
+            "record": "media-met-452139",
+            "recordKind": "media",
+            "label": "Rostam blames Kay Kavus for the death of Siavash",
+            "spoilerLevel": 5
+          }
+        ]
       }
     ]
   },
@@ -3914,7 +3977,7 @@
       "catalogTitle": "\"Siyavush Displays his Skill at Polo before Afrasiyab,\" Folio from a Shahnama (Book of Kings)",
       "accessionNumber": "57.51.35",
       "creditLine": "Cora Timken Burnett Collection of Persian Miniatures and Other Persian Art Objects, Bequest of Cora Timken Burnett, 1956",
-      "caption": "A manuscript painting of siavash plays polo before Afrasiab, dated 741 AH/1341 CE.",
+      "caption": "A manuscript painting of Siavash plays polo before Afrasiab, dated 741 AH/1341 CE.",
       "altText": "Manuscript painting catalogued as \"Siyavush Displays his Skill at Polo before Afrasiyab,\" Folio from a Shahnama (Book of Kings); detailed visual description pending image review.",
       "altTextStatus": "draft_pending_visual_review",
       "deliveryStatus": "external_reference_only_not_bundled",
@@ -3972,7 +4035,7 @@
       "catalogTitle": "\"Siyavush Recounts His Nightmare to Farangis\", Folio 195r from the Shahnama (Book of Kings) of Shah Tahmasp",
       "accessionNumber": "1970.301.29",
       "creditLine": "Gift of Arthur A. Houghton Jr., 1970",
-      "caption": "A manuscript painting of siavash tells Farangis his nightmare, ca. 1525–30.",
+      "caption": "A manuscript painting of Siavash tells Farangis his nightmare, ca. 1525–30.",
       "altText": "Manuscript painting catalogued as \"Siyavush Recounts His Nightmare to Farangis\"; detailed visual description pending image review.",
       "altTextStatus": "draft_pending_visual_review",
       "deliveryStatus": "external_reference_only_not_bundled",
@@ -4089,7 +4152,7 @@
       "catalogTitle": "\"Siyavush Stands Accused by Sudaba before Kai Kavus\", Folio 163v from the Shahnama (Book of Kings) of Shah Tahmasp",
       "accessionNumber": "1970.301.23",
       "creditLine": "Gift of Arthur A. Houghton Jr., 1970",
-      "caption": "A manuscript painting of siavash accused by Sudabeh before Kay Kavus, ca. 1530–35.",
+      "caption": "A manuscript painting of Siavash accused by Sudabeh before Kay Kavus, ca. 1530–35.",
       "altText": "Manuscript painting catalogued as \"Siyavush Stands Accused by Sudaba before Kai Kavus\"; detailed visual description pending image review.",
       "altTextStatus": "draft_pending_visual_review",
       "deliveryStatus": "external_reference_only_not_bundled",
@@ -4148,7 +4211,7 @@
       "catalogTitle": "\"Sudaba's Second Accusation Against Siyavush is Judged\", Folio 164v from the Shahnama (Book of Kings) of Shah Tahmasp",
       "accessionNumber": "1970.301.24",
       "creditLine": "Gift of Arthur A. Houghton Jr., 1970",
-      "caption": "A manuscript painting of sudabeh’s second accusation is judged, ca. 1525–30.",
+      "caption": "A manuscript painting of Sudabeh’s second accusation is judged, ca. 1525–30.",
       "altText": "Manuscript painting catalogued as \"Sudaba's Second Accusation Against Siyavush is Judged\"; detailed visual description pending image review.",
       "altTextStatus": "draft_pending_visual_review",
       "deliveryStatus": "external_reference_only_not_bundled",
@@ -4206,7 +4269,7 @@
       "catalogTitle": "\"Kai Kavus Upbraids Siyavush in a Letter\", Folio 174r from the Shahnama (Book of Kings) of Shah Tahmasp",
       "accessionNumber": "1970.301.25",
       "creditLine": "Gift of Arthur A. Houghton Jr., 1970",
-      "caption": "A manuscript painting of kay Kavus rebukes Siavash in a letter, ca. 1525–30.",
+      "caption": "A manuscript painting of Kay Kavus rebukes Siavash in a letter, ca. 1525–30.",
       "altText": "Manuscript painting catalogued as \"Kai Kavus Upbraids Siyavush in a Letter\"; detailed visual description pending image review.",
       "altTextStatus": "draft_pending_visual_review",
       "deliveryStatus": "external_reference_only_not_bundled",
@@ -4264,7 +4327,7 @@
       "catalogTitle": "\"Siyavush Plays Polo before Afrasiyab\", Folio 180v from the Shahnama (Book of Kings) of Shah Tahmasp",
       "accessionNumber": "1970.301.26",
       "creditLine": "Gift of Arthur A. Houghton Jr., 1970",
-      "caption": "A manuscript painting of siavash plays polo before Afrasiab, ca. 1525–30.",
+      "caption": "A manuscript painting of Siavash plays polo before Afrasiab, ca. 1525–30.",
       "altText": "Manuscript painting catalogued as \"Siyavush Plays Polo before Afrasiyab\"; detailed visual description pending image review.",
       "altTextStatus": "draft_pending_visual_review",
       "deliveryStatus": "external_reference_only_not_bundled",
@@ -4322,7 +4385,7 @@
       "catalogTitle": "\"Siyavush and Jarira Wedded\", Folio 183v from the Shahnama (Book of Kings) of Abu'l Qasim Firdausi, commissioned by Shah Tahmasp",
       "accessionNumber": "1970.301.27",
       "creditLine": "Gift of Arthur A. Houghton Jr., 1970",
-      "caption": "A manuscript painting of siavash and Jarira wedded, ca. 1525–30.",
+      "caption": "A manuscript painting of Siavash and Jarira wedded, ca. 1525–30.",
       "altText": "Manuscript painting catalogued as \"Siyavush and Jarira Wedded\"; detailed visual description pending image review.",
       "altTextStatus": "draft_pending_visual_review",
       "deliveryStatus": "external_reference_only_not_bundled",
@@ -4438,7 +4501,7 @@
       "catalogTitle": "\"Rustam Blames Kai Kavus for the Death of Siyavush\", Folio 202v from the Shahnama (Book of Kings) of Shah Tahmasp",
       "accessionNumber": "1970.301.30",
       "creditLine": "Gift of Arthur A. Houghton Jr., 1970",
-      "caption": "A manuscript painting of rostam blames Kay Kavus for the death of Siavash, ca. 1525–30.",
+      "caption": "A manuscript painting of Rostam blames Kay Kavus for the death of Siavash, ca. 1525–30.",
       "altText": "Manuscript painting catalogued as \"Rustam Blames Kai Kavus for the Death of Siyavush\"; detailed visual description pending image review.",
       "altTextStatus": "draft_pending_visual_review",
       "deliveryStatus": "external_reference_only_not_bundled",

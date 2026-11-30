@@ -55,8 +55,8 @@
     "localDemoAllowed": true,
     "publicReleaseApproved": true,
     "revision": {
-      "number": 1,
-      "publishedAt": "2026-11-29"
+      "number": 2,
+      "publishedAt": "2026-11-30"
     },
     "history": [
       {
@@ -64,6 +64,27 @@
         "publishedAt": "2026-11-29",
         "note": "The first publication, on the owner's decision D-104.",
         "changes": []
+      },
+      {
+        "number": 2,
+        "publishedAt": "2026-11-30",
+        "note": "The names at the start of the captions of the pictures are written with their capital letter again.",
+        "changes": [
+          {
+            "kind": "changed",
+            "record": "media-met-452764",
+            "recordKind": "media",
+            "label": "Zahhak brought as a prisoner before Fereydun",
+            "spoilerLevel": 5
+          },
+          {
+            "kind": "changed",
+            "record": "media-met-452113",
+            "recordKind": "media",
+            "label": "Zahhak is told his fate",
+            "spoilerLevel": 3
+          }
+        ]
       }
     ]
   },
@@ -3373,7 +3394,7 @@
       "catalogTitle": "\"Zahhak Brought as a Prisoner before Faridun\", Folio from a Shahnama (Book of Kings)",
       "accessionNumber": "1975.192.23",
       "creditLine": "Gift of Richard Ettinghausen, 1975",
-      "caption": "A manuscript painting of zahhak brought as a prisoner before Fereydun, last quarter 15th century.",
+      "caption": "A manuscript painting of Zahhak brought as a prisoner before Fereydun, last quarter 15th century.",
       "altText": "Manuscript painting catalogued as \"Zahhak Brought as a Prisoner before Faridun\"; detailed visual description pending image review.",
       "altTextStatus": "draft_pending_visual_review",
       "deliveryStatus": "external_reference_only_not_bundled",
@@ -3430,7 +3451,7 @@
       "catalogTitle": "\"Zahhak is Told His Fate\", Folio 29v from the Shahnama (Book of Kings) of Shah Tahmasp",
       "accessionNumber": "1970.301.4",
       "creditLine": "Gift of Arthur A. Houghton Jr., 1970",
-      "caption": "A manuscript painting of zahhak is told his fate, ca. 1524.",
+      "caption": "A manuscript painting of Zahhak is told his fate, ca. 1524.",
       "altText": "Manuscript painting catalogued as \"Zahhak is Told His Fate\"; detailed visual description pending image review.",
       "altTextStatus": "draft_pending_visual_review",
       "deliveryStatus": "external_reference_only_not_bundled",

@@ -76,13 +76,35 @@ public sealed class StoryReaderTests(DemoSite site) : IClassFixture<DemoSite>
         // What is posted is what the form of the page holds – its own address to come back to included.
         var form = System.Text.RegularExpressions.Regex.Match(at.Html, "class=\"reader-go-on\">.*?</form>", System.Text.RegularExpressions.RegexOptions.Singleline).Value;
         string Field(string name) => System.Net.WebUtility.HtmlDecode(System.Text.RegularExpressions.Regex.Match(form, $"name=\"{name}\" value=\"([^\"]*)\"").Groups[1].Value);
-        Assert.Equal($"/en/{Story}/story?step={last + 1}#reading", Field("returnUrl"));
+        Assert.Equal($"/en/{Story}/story?step={last + 1}&went={Field("level")}#reading", Field("returnUrl"));
         var moved = await visitor.Post("/preferences/reading", $"/en/{Story}/story?step={last}", ("collection", Field("collection")), ("level", Field("level")), ("returnUrl", Field("returnUrl")));
 
-        Assert.EndsWith($"/en/{Story}/story?step={last + 1}#reading", moved.Response.Headers.Location!.OriginalString, StringComparison.Ordinal);
+        Assert.EndsWith($"/en/{Story}/story?step={last + 1}&went={Field("level")}#reading", moved.Response.Headers.Location!.OriginalString, StringComparison.Ordinal);
         Assert.True(await LastStep(visitor) > last);
         var next = await visitor.Get($"/en/{Story}/story?step={last + 1}");
         Assert.DoesNotContain("beyond where you chose to read", next.Main, StringComparison.Ordinal);
+    }
+
+    [Fact]
+    public async Task Going_on_to_a_part_that_adds_no_step_says_that_the_reader_moved_on_and_that_content_is_still_to_come()
+    {
+        // Owner direction D-105: a reader who went on and finds no new step must not wonder whether the site broke.
+        var visitor = site.Visitor();
+        var last = await LastStep(visitor);
+        var at = await visitor.Get($"/en/{Story}/story?step={last}");
+        var level = int.Parse(System.Text.RegularExpressions.Regex.Match(at.Html, "name=\"level\" value=\"(\\d+)\"").Groups[1].Value, System.Globalization.CultureInfo.InvariantCulture);
+
+        // Sent back with the stage the reader stands at now: they did move on, and this part adds no step yet.
+        var came = await visitor.Get($"/en/{Story}/story?step=99&went={level - 1}");
+        Assert.Contains($"You have moved on to part {level}", came.Main, StringComparison.Ordinal);
+        Assert.Contains("no fault of the site", came.Main, StringComparison.Ordinal);
+        Assert.DoesNotContain("beyond where you chose to read", came.Main, StringComparison.Ordinal);
+        Assert.Equal(Heading(at), Heading(came));
+
+        // A stage the reader has not reached is no going on: the address only names a step beyond.
+        var named = await visitor.Get($"/en/{Story}/story?step=99&went={level}");
+        Assert.Contains("beyond where you chose to read", named.Main, StringComparison.Ordinal);
+        Assert.DoesNotContain("You have moved on", named.Main, StringComparison.Ordinal);
     }
 
     private static string Heading(Page page) =>

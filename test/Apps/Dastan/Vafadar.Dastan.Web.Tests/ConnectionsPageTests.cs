@@ -254,6 +254,7 @@ public sealed class ConnectionsPageTests(DemoSite site) : IClassFixture<DemoSite
 
         Assert.Equal(HttpStatusCode.OK, page.Status);
         Assert.Contains("No connections to show.", page.Main, StringComparison.Ordinal);
+        Assert.Contains("no fault of the site", page.Main, StringComparison.Ordinal);
         Assert.DoesNotContain("<svg class=\"graph", page.Main, StringComparison.Ordinal);
         Assert.DoesNotContain("class=\"stage", page.Html, StringComparison.Ordinal);
     }

@@ -43,8 +43,8 @@
     "localDemoAllowed": true,
     "publicReleaseApproved": true,
     "revision": {
-      "number": 1,
-      "publishedAt": "2026-11-29"
+      "number": 2,
+      "publishedAt": "2026-11-30"
     },
     "history": [
       {
@@ -52,6 +52,48 @@
         "publishedAt": "2026-11-29",
         "note": "The first publication, on the owner's decision D-104.",
         "changes": []
+      },
+      {
+        "number": 2,
+        "publishedAt": "2026-11-30",
+        "note": "The names at the start of the captions of the pictures are written with their capital letter again.",
+        "changes": [
+          {
+            "kind": "changed",
+            "record": "media-met-452664",
+            "recordKind": "media",
+            "label": "Bozorgmehr masters the game of chess",
+            "spoilerLevel": 2
+          },
+          {
+            "kind": "changed",
+            "record": "media-met-449000",
+            "recordKind": "media",
+            "label": "Bozorgmehr masters the game of chess",
+            "spoilerLevel": 2
+          },
+          {
+            "kind": "changed",
+            "record": "media-met-447301",
+            "recordKind": "media",
+            "label": "Gav and Talkhand in battle",
+            "spoilerLevel": 2
+          },
+          {
+            "kind": "changed",
+            "record": "media-met-452180",
+            "recordKind": "media",
+            "label": "Bozorgmehr masters the Indian game of chess",
+            "spoilerLevel": 2
+          },
+          {
+            "kind": "changed",
+            "record": "media-met-449001",
+            "recordKind": "media",
+            "label": "Bozorgmehr explains backgammon to the Raja of India",
+            "spoilerLevel": 2
+          }
+        ]
       }
     ]
   },
@@ -1016,7 +1058,7 @@
       "catalogTitle": "\"Buzurjmihr Masters the Game of Chess\", Folio from a Shahnama (Book of Kings)",
       "accessionNumber": "1974.290.39",
       "creditLine": "Bequest of Monroe C. Gutman, 1974",
-      "caption": "A manuscript painting of bozorgmehr masters the game of chess, ca. 1330–40.",
+      "caption": "A manuscript painting of Bozorgmehr masters the game of chess, ca. 1330–40.",
       "altText": "Manuscript painting catalogued as \"Buzurjmihr Masters the Game of Chess\"; detailed visual description pending image review.",
       "altTextStatus": "draft_pending_visual_review",
       "deliveryStatus": "external_reference_only_not_bundled",
@@ -1073,7 +1115,7 @@
       "catalogTitle": "\"Buzurgmihr Masters the Game of Chess\", Folio from the First Small Shahnama (Book of Kings)",
       "accessionNumber": "34.24.1",
       "creditLine": "Purchase, Joseph Pulitzer Bequest, 1934",
-      "caption": "A manuscript painting of bozorgmehr masters the game of chess, ca. 1300–30.",
+      "caption": "A manuscript painting of Bozorgmehr masters the game of chess, ca. 1300–30.",
       "altText": "Manuscript painting catalogued as \"Buzurgmihr Masters the Game of Chess\"; detailed visual description pending image review.",
       "altTextStatus": "draft_pending_visual_review",
       "deliveryStatus": "external_reference_only_not_bundled",
@@ -1131,7 +1173,7 @@
       "catalogTitle": "\"Gav and Talhand in Battle\", Folio from a Shahnama (Book of Kings)",
       "accessionNumber": "20.120.242",
       "creditLine": "The Grinnell Collection, Bequest of William Milne Grinnell, 1920",
-      "caption": "A manuscript painting of gav and Talkhand in battle, ca. 1430–40.",
+      "caption": "A manuscript painting of Gav and Talkhand in battle, ca. 1430–40.",
       "altText": "Manuscript painting catalogued as \"Gav and Talhand in Battle\"; detailed visual description pending image review.",
       "altTextStatus": "draft_pending_visual_review",
       "deliveryStatus": "external_reference_only_not_bundled",
@@ -1188,7 +1230,7 @@
       "catalogTitle": "\"Buzurjmihr Masters the Hindu Game of Chess\", Folio 639v from the Shahnama (Book of Kings) of Shah Tahmasp",
       "accessionNumber": "1970.301.71",
       "creditLine": "Gift of Arthur A. Houghton Jr., 1970",
-      "caption": "A manuscript painting of bozorgmehr masters the Indian game of chess, ca. 1530–35.",
+      "caption": "A manuscript painting of Bozorgmehr masters the Indian game of chess, ca. 1530–35.",
       "altText": "Manuscript painting catalogued as \"Buzurjmihr Masters the Hindu Game of Chess\"; detailed visual description pending image review.",
       "altTextStatus": "draft_pending_visual_review",
       "deliveryStatus": "external_reference_only_not_bundled",
@@ -1245,7 +1287,7 @@
       "catalogTitle": "\"Buzurjmihr Explains the Game of Backgammon (Nard) to the Raja of Hind\", Folio from the First Small Shahnama (Book of Kings)",
       "accessionNumber": "34.24.2",
       "creditLine": "Purchase, Joseph Pulitzer Bequest, 1934",
-      "caption": "A manuscript painting of bozorgmehr explains backgammon to the Raja of India, ca. 1300–30.",
+      "caption": "A manuscript painting of Bozorgmehr explains backgammon to the Raja of India, ca. 1300–30.",
       "altText": "Manuscript painting catalogued as \"Buzurjmihr Explains the Game of Backgammon (Nard) to the Raja of Hind\"; detailed visual description pending image review.",
       "altTextStatus": "draft_pending_visual_review",
       "deliveryStatus": "external_reference_only_not_bundled",

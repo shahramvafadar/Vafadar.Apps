@@ -443,6 +443,8 @@ public sealed class PublicSiteTests(PublicSite site) : IClassFixture<PublicSite>
 
         Assert.Equal(HttpStatusCode.OK, page.Status);
         Assert.Contains(expected, page.Main, StringComparison.Ordinal);
+        // D-105: an empty place says that this is no fault of the site.
+        Assert.Contains("class=\"growing\"", page.Main, StringComparison.Ordinal);
         Assert.DoesNotContain("Rostam", page.Text, StringComparison.Ordinal);
         Assert.DoesNotContain("رستم", page.Text, StringComparison.Ordinal);
         Assert.DoesNotContain("Local demonstration", page.Text, StringComparison.Ordinal);

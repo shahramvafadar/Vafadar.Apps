@@ -1,13 +1,12 @@
-# Dastan – status (2026-11-29)
+# Dastan – status (2026-11-30)
 
 One table, six states kept apart (prompt 04 of the review of 2026-11-28). No row is "done" as a whole: a row is
 as far as its weakest state. *Implemented* means in the code on `main`; *verified* means automated tests passed at
 the commit named below; *looked at* means a person or the review screenshots looked; *content reviewed* and
 *released* are the editors' acts; *operationally ready* means it can be run as the operations guide says.
 
-Verified at the branch `feature/dastan-photo-consent` merged into `main` on 2026-11-29 (see the release candidate
-record for the commit). Local runs on 2026-11-29: Core 492, Data 626, People 342, Store 150, Studio 198, Web 1,164 (with the
-restore drill) – all passed; browser 427 per engine: Chromium 427 passed, Firefox 424 passed and 3 skipped, WebKit
+Verified on `main` on 2026-11-30, after the corrections of that day (D-105, D-106). Local runs on 2026-11-30: Core 492,
+Data 627, Web 1,171; on 2026-11-29: People 343, Store 150, Studio 198 (unchanged since) – all passed; browser 427 per engine: Chromium 427 passed, Firefox 424 passed and 3 skipped, WebKit
 426 passed and 1 skipped (the documented cases where an engine cannot be put offline for a service worker);
 timing budgets recorded, not enforced. CI on `main` is checked once after the merge.
 
@@ -22,14 +21,18 @@ timing budgets recorded, not enforced. CI on `main` is checked once after the me
 | Stable introductions in 35 stories (F04) | yes | known endings (`StagedTextTests`) | – | released by decision D-104, not read statement by statement | – | yes – revision 1 |
 | Curated start and library page (F08) | yes | yes | screenshots | – | yes | no |
 | Reader: explicit way on, later step answered | yes | yes | screenshots | – | yes | no |
+| Reader: a part that adds no step says the reader moved on (D-105) | yes | yes | – | – | yes | no |
+| Empty places say content is still coming (D-105) | yes – twelve pages | yes | – | – | yes | no |
 | Cross-collection pictures (F07) | yes | yes | – | – | yes | no |
 | Comparisons offered by explicit lane reference | yes | yes | – | released by decision D-104, not read statement by statement | yes | yes – revision 1 |
 | Picker tray, alias narrowing | yes | yes – three engines | screenshots | – | yes | no |
 | Bounded site search (F11, part) | yes | yes | – | – | yes | no |
 | Institution search paging (F11, part) | yes – one row per term, stable order, 20 a page, circles read at once | yes | – | – | yes | no |
-| Evidence manifest, four states (F09) | yes | yes | – | 0 of 11,857 claims reviewed | – | – |
+| Evidence manifest, four states (F09) | yes | yes | – | 5,020 of 11,860 claims marked reviewed by D-104 (manifests refreshed 2026-11-30) | – | – |
 | Trails of Rostam and Sohrab | content | checker | – | released by decision D-104, not read statement by statement | – | yes – revision 1 |
-| Ford Motor Company 1903–1927 | content | checker, 53 quotes matched, second review | – | released by decision D-104, not read statement by statement | – | yes – revision 1 |
+| Ford Motor Company 1903–1927, with its headquarters to 2025 | content | checker, 53 quotes matched, second review; headquarters from three further sources (D-106) | – | released by decision D-104; the three dated statements of the headquarters read on their pages | – | yes – revision 2 |
+| Captions of pictures in 21 collections | content | names with their capital letter again | – | – | – | yes – revision 2 |
+| What the owner is asked to deliver | [owner inputs](owner-inputs/README.md), R01–R08 | – | – | – | – | – |
 | End of the Cretaceous (deep time) | content | checker, 20 quotes matched, second review | – | released by decision D-104, not read statement by statement | – | yes – revision 1 |
 | Museum images (121 CC0) | records only | – | – | rights metadata verified | files not fetched | no |
 | Readiness apart from liveness | yes | yes – database away and back | – | – | yes | no |

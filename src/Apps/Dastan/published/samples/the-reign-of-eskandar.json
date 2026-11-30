@@ -55,8 +55,8 @@
     "localDemoAllowed": true,
     "publicReleaseApproved": true,
     "revision": {
-      "number": 1,
-      "publishedAt": "2026-11-29"
+      "number": 2,
+      "publishedAt": "2026-11-30"
     },
     "history": [
       {
@@ -64,6 +64,48 @@
         "publishedAt": "2026-11-29",
         "note": "The first publication, on the owner's decision D-104.",
         "changes": []
+      },
+      {
+        "number": 2,
+        "publishedAt": "2026-11-30",
+        "note": "The names at the start of the captions of the pictures are written with their capital letter again.",
+        "changes": [
+          {
+            "kind": "changed",
+            "record": "media-met-451407",
+            "recordKind": "media",
+            "label": "Elias and Khezr at the fountain of life",
+            "spoilerLevel": 3
+          },
+          {
+            "kind": "changed",
+            "record": "media-met-454876",
+            "recordKind": "media",
+            "label": "Eskandar slays the monster of Habash",
+            "spoilerLevel": 5
+          },
+          {
+            "kind": "changed",
+            "record": "media-met-452045",
+            "recordKind": "media",
+            "label": "Eskandar kills the monster of Habash",
+            "spoilerLevel": 5
+          },
+          {
+            "kind": "changed",
+            "record": "media-met-452657",
+            "recordKind": "media",
+            "label": "Eskandar before the Brahmins",
+            "spoilerLevel": 5
+          },
+          {
+            "kind": "changed",
+            "record": "media-met-452658",
+            "recordKind": "media",
+            "label": "Eskandar speaks with the bird on the mountain",
+            "spoilerLevel": 5
+          }
+        ]
       }
     ]
   },
@@ -1556,7 +1598,7 @@
       "catalogTitle": "\"Elias and Khizr at the Fountain of Life', Folio from a Shahnama (Book of Kings) of Firdausi",
       "accessionNumber": "57.51.28",
       "creditLine": "Cora Timken Burnett Collection of Persian Miniatures and Other Persian Art Objects, Bequest of Cora Timken Burnett, 1956",
-      "caption": "A manuscript painting of elias and Khezr at the fountain of life, late 15th century.",
+      "caption": "A manuscript painting of Elias and Khezr at the fountain of life, late 15th century.",
       "altText": "Manuscript painting catalogued as \"Elias and Khizr at the Fountain of Life'; detailed visual description pending image review.",
       "altTextStatus": "draft_pending_visual_review",
       "deliveryStatus": "external_reference_only_not_bundled",
@@ -1613,7 +1655,7 @@
       "catalogTitle": "\"Iskandar Slays the Habash Monster\", Folio from a Shahnama (Book of Kings)",
       "accessionNumber": "2003.330.3",
       "creditLine": "Purchase, Gifts in memory of Richard S. Perkins, and funds from various donors, 2003",
-      "caption": "A manuscript painting of eskandar slays the monster of Habash, ca. 1330–40.",
+      "caption": "A manuscript painting of Eskandar slays the monster of Habash, ca. 1330–40.",
       "altText": "Manuscript painting catalogued as \"Iskandar Slays the Habash Monster\"; detailed visual description pending image review.",
       "altTextStatus": "draft_pending_visual_review",
       "deliveryStatus": "external_reference_only_not_bundled",
@@ -1670,7 +1712,7 @@
       "catalogTitle": "\"Iskandar Kills the Habash Monster\", Folio from a Shahnama (Book of Kings) of Firdausi",
       "accessionNumber": "69.74.5",
       "creditLine": "Rogers Fund, 1969",
-      "caption": "A manuscript painting of eskandar kills the monster of Habash, ca. 1300–1330.",
+      "caption": "A manuscript painting of Eskandar kills the monster of Habash, ca. 1300–1330.",
       "altText": "Manuscript painting catalogued as \"Iskandar Kills the Habash Monster\"; detailed visual description pending image review.",
       "altTextStatus": "draft_pending_visual_review",
       "deliveryStatus": "external_reference_only_not_bundled",
@@ -1727,7 +1769,7 @@
       "catalogTitle": "\"Iskandar in the Presence of the Brahmins\", Folio from a Shahnama (Book of Kings) of Firdausi",
       "accessionNumber": "1974.290.32",
       "creditLine": "Bequest of Monroe C. Gutman, 1974",
-      "caption": "A manuscript painting of eskandar before the Brahmins, ca. 1330–40.",
+      "caption": "A manuscript painting of Eskandar before the Brahmins, ca. 1330–40.",
       "altText": "Manuscript painting catalogued as \"Iskandar in the Presence of the Brahmins\"; detailed visual description pending image review.",
       "altTextStatus": "draft_pending_visual_review",
       "deliveryStatus": "external_reference_only_not_bundled",
@@ -1784,7 +1826,7 @@
       "catalogTitle": "\"Iskandar Speaks with the Bird on the Mountain\", Folio from a Shahnama (Book of Kings) of Firdausi",
       "accessionNumber": "1974.290.33",
       "creditLine": "Bequest of Monroe C. Gutman, 1974",
-      "caption": "A manuscript painting of eskandar speaks with the bird on the mountain, ca. 1330–40.",
+      "caption": "A manuscript painting of Eskandar speaks with the bird on the mountain, ca. 1330–40.",
       "altText": "Manuscript painting catalogued as \"Iskandar Speaks with the Bird on the Mountain\"; detailed visual description pending image review.",
       "altTextStatus": "draft_pending_visual_review",
       "deliveryStatus": "external_reference_only_not_bundled",

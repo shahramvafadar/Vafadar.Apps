@@ -59,8 +59,8 @@
     "localDemoAllowed": true,
     "publicReleaseApproved": true,
     "revision": {
-      "number": 1,
-      "publishedAt": "2026-11-29"
+      "number": 2,
+      "publishedAt": "2026-11-30"
     },
     "history": [
       {
@@ -68,6 +68,27 @@
         "publishedAt": "2026-11-29",
         "note": "The first publication, on the owner's decision D-104.",
         "changes": []
+      },
+      {
+        "number": 2,
+        "publishedAt": "2026-11-30",
+        "note": "The names at the start of the captions of the pictures are written with their capital letter again.",
+        "changes": [
+          {
+            "kind": "changed",
+            "record": "media-met-451784",
+            "recordKind": "media",
+            "label": "Rostam fighting Ashkbus",
+            "spoilerLevel": 6
+          },
+          {
+            "kind": "changed",
+            "record": "media-met-447307",
+            "recordKind": "media",
+            "label": "Bazur the sorcerer raises darkness and a storm",
+            "spoilerLevel": 6
+          }
+        ]
       }
     ]
   },
@@ -1798,7 +1819,7 @@
       "catalogTitle": "\"Rustam Fighting Ashkabus\", Folio from a Shahnama (Book of Kings)",
       "accessionNumber": "65.7.4",
       "creditLine": "Purchase, Rogers Fund and Joseph V. McMullan Gift, 1965",
-      "caption": "A manuscript painting of rostam fighting Ashkbus, 1560–80.",
+      "caption": "A manuscript painting of Rostam fighting Ashkbus, 1560–80.",
       "altText": "Manuscript painting catalogued as \"Rustam Fighting Ashkabus\"; detailed visual description pending image review.",
       "altTextStatus": "draft_pending_visual_review",
       "deliveryStatus": "external_reference_only_not_bundled",
@@ -1855,7 +1876,7 @@
       "catalogTitle": "\"Bazur, the Magician, Raises up Darkness and a Storm\", Folio from a Shahnama (Book of Kings)",
       "accessionNumber": "20.120.248",
       "creditLine": "The Grinnell Collection, Bequest of William Milne Grinnell, 1920",
-      "caption": "A manuscript painting of bazur the sorcerer raises darkness and a storm, ca. 1430–40.",
+      "caption": "A manuscript painting of Bazur the sorcerer raises darkness and a storm, ca. 1430–40.",
       "altText": "Manuscript painting catalogued as \"Bazur, the Magician, Raises up Darkness and a Storm\"; detailed visual description pending image review.",
       "altTextStatus": "draft_pending_visual_review",
       "deliveryStatus": "external_reference_only_not_bundled",

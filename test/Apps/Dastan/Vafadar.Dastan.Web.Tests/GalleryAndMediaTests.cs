@@ -106,6 +106,7 @@ public sealed class GalleryAndMediaTests(DemoSite site) : IClassFixture<DemoSite
         Assert.Equal(HttpStatusCode.OK, empty.Status);
         Assert.Empty(Cards(empty));
         Assert.Contains("There is nothing to show here.", empty.Main, StringComparison.Ordinal);
+        Assert.Contains("no fault of the site", empty.Main, StringComparison.Ordinal);
     }
 
     [Theory]

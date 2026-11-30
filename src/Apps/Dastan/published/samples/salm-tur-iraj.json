@@ -55,8 +55,8 @@
     "localDemoAllowed": true,
     "publicReleaseApproved": true,
     "revision": {
-      "number": 1,
-      "publishedAt": "2026-11-29"
+      "number": 2,
+      "publishedAt": "2026-11-30"
     },
     "history": [
       {
@@ -64,6 +64,41 @@
         "publishedAt": "2026-11-29",
         "note": "The first publication, on the owner's decision D-104.",
         "changes": []
+      },
+      {
+        "number": 2,
+        "publishedAt": "2026-11-30",
+        "note": "The names at the start of the captions of the pictures are written with their capital letter again.",
+        "changes": [
+          {
+            "kind": "changed",
+            "record": "media-dastan-family-fereydun",
+            "recordKind": "media",
+            "label": "Fereydun and his sons",
+            "spoilerLevel": 3
+          },
+          {
+            "kind": "changed",
+            "record": "media-met-452114",
+            "recordKind": "media",
+            "label": "Fereydun embraces Manuchehr",
+            "spoilerLevel": 5
+          },
+          {
+            "kind": "changed",
+            "record": "media-agakhan-akm495",
+            "recordKind": "media",
+            "label": "Salm and Tur receive the reply of Fereydun and Manuchehr",
+            "spoilerLevel": 5
+          },
+          {
+            "kind": "changed",
+            "record": "media-agakhan-akm903",
+            "recordKind": "media",
+            "label": "Fereydun tests his sons",
+            "spoilerLevel": 0
+          }
+        ]
       }
     ]
   },
@@ -3386,7 +3421,7 @@
         "relation-26",
         "relation-27"
       ],
-      "caption": "A present-day diagram of fereydun and his sons, drawn from the parentage relations of the collection.",
+      "caption": "A present-day diagram of Fereydun and his sons, drawn from the parentage relations of the collection.",
       "altText": "Family diagram: Fereydun – father of – Salm; Fereydun – father of – Tur; Fereydun – father of – Iraj; Shahrnaz – mother of – Salm; Shahrnaz – mother of – Tur; Arnavaz – mother of – Iraj; Iraj – father of – The daughter of Iraj; Mah-Afarid – mother of – The daughter of Iraj; The daughter of Iraj – mother of – Manuchehr; Pashang – father of – Manuchehr.",
       "altTextStatus": "project_authored_for_exact_diagram",
       "deliveryStatus": "bundled_local_image_not_product_delivery_or_access_control",
@@ -3507,7 +3542,7 @@
       "catalogTitle": "\"Faridun Embraces Manuchihr\", Folio 59v from the Shahnama (Book of Kings) of Shah Tahmasp",
       "accessionNumber": "1970.301.5",
       "creditLine": "Gift of Arthur A. Houghton Jr., 1970",
-      "caption": "A manuscript painting of fereydun embraces Manuchehr, ca. 1525.",
+      "caption": "A manuscript painting of Fereydun embraces Manuchehr, ca. 1525.",
       "altText": "Manuscript painting catalogued as \"Faridun Embraces Manuchihr\"; detailed visual description pending image review.",
       "altTextStatus": "draft_pending_visual_review",
       "deliveryStatus": "external_reference_only_not_bundled",
@@ -3563,7 +3598,7 @@
       "catalogTitle": "Salm and Tur receive the reply of Fereydun and Manuchehr",
       "accessionNumber": "AKM495",
       "creditLine": "The Aga Khan Museum, Toronto.",
-      "caption": "A folio of the Shahnameh of Shah Tahmasp: salm and Tur receive the reply of Fereydun and Manuchehr, ca. 1522–1535.",
+      "caption": "A folio of the Shahnameh of Shah Tahmasp: Salm and Tur receive the reply of Fereydun and Manuchehr, ca. 1522–1535.",
       "altText": "Manuscript painting catalogued by the Aga Khan Museum; not described until its rights are settled.",
       "altTextStatus": "not_prepared_image_not_cleared",
       "deliveryStatus": "external_reference_only_not_bundled",
@@ -3619,7 +3654,7 @@
       "catalogTitle": "Fereydun tests his sons",
       "accessionNumber": "AKM903",
       "creditLine": "The Aga Khan Museum, Toronto.",
-      "caption": "A folio of the Shahnameh of Shah Tahmasp: fereydun tests his sons, ca. 1535.",
+      "caption": "A folio of the Shahnameh of Shah Tahmasp: Fereydun tests his sons, ca. 1535.",
       "altText": "Manuscript painting catalogued by the Aga Khan Museum; not described until its rights are settled.",
       "altTextStatus": "not_prepared_image_not_cleared",
       "deliveryStatus": "external_reference_only_not_bundled",

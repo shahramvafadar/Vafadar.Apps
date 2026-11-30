@@ -55,8 +55,8 @@
     "localDemoAllowed": true,
     "publicReleaseApproved": true,
     "revision": {
-      "number": 1,
-      "publishedAt": "2026-11-29"
+      "number": 2,
+      "publishedAt": "2026-11-30"
     },
     "history": [
       {
@@ -64,6 +64,69 @@
         "publishedAt": "2026-11-29",
         "note": "The first publication, on the owner's decision D-104.",
         "changes": []
+      },
+      {
+        "number": 2,
+        "publishedAt": "2026-11-30",
+        "note": "The names at the start of the captions of the pictures are written with their capital letter again.",
+        "changes": [
+          {
+            "kind": "changed",
+            "record": "media-met-452650",
+            "recordKind": "media",
+            "label": "Esfandiar’s second labour: the lions",
+            "spoilerLevel": 5
+          },
+          {
+            "kind": "changed",
+            "record": "media-met-452651",
+            "recordKind": "media",
+            "label": "Esfandiar’s third labour: the dragon",
+            "spoilerLevel": 5
+          },
+          {
+            "kind": "changed",
+            "record": "media-met-452160",
+            "recordKind": "media",
+            "label": "Esfandiar’s third labour: the dragon",
+            "spoilerLevel": 5
+          },
+          {
+            "kind": "changed",
+            "record": "media-met-452652",
+            "recordKind": "media",
+            "label": "Esfandiar’s fourth labour: the sorceress",
+            "spoilerLevel": 5
+          },
+          {
+            "kind": "changed",
+            "record": "media-met-452161",
+            "recordKind": "media",
+            "label": "Esfandiar’s fourth labour: the sorceress",
+            "spoilerLevel": 5
+          },
+          {
+            "kind": "changed",
+            "record": "media-met-452653",
+            "recordKind": "media",
+            "label": "Esfandiar’s fifth labour: the Simorgh",
+            "spoilerLevel": 5
+          },
+          {
+            "kind": "changed",
+            "record": "media-met-699516",
+            "recordKind": "media",
+            "label": "Esfandiar’s fifth labour: the death of the Simorgh",
+            "spoilerLevel": 5
+          },
+          {
+            "kind": "changed",
+            "record": "media-met-452162",
+            "recordKind": "media",
+            "label": "Esfandiar’s sixth labour: through the snow",
+            "spoilerLevel": 5
+          }
+        ]
       }
     ]
   },
@@ -1567,7 +1630,7 @@
       "catalogTitle": "\"Isfandiyar's Second Course: He Slays the Lions\", Folio from a Shahnama (Book of Kings)",
       "accessionNumber": "1974.290.25",
       "creditLine": "Bequest of Monroe C. Gutman, 1974",
-      "caption": "A manuscript painting of esfandiar’s second labour: the lions, ca. 1330–40.",
+      "caption": "A manuscript painting of Esfandiar’s second labour: the lions, ca. 1330–40.",
       "altText": "Manuscript painting catalogued as \"Isfandiyar's Second Course: He Slays the Lions\"; detailed visual description pending image review.",
       "altTextStatus": "draft_pending_visual_review",
       "deliveryStatus": "external_reference_only_not_bundled",
@@ -1625,7 +1688,7 @@
       "catalogTitle": "\"Isfandiyar's Third Course: He Slays a Dragon\", Folio from a Shahnama (Book of Kings)",
       "accessionNumber": "1974.290.26",
       "creditLine": "Bequest of Monroe C. Gutman, 1974",
-      "caption": "A manuscript painting of esfandiar’s third labour: the dragon, ca. 1330–40.",
+      "caption": "A manuscript painting of Esfandiar’s third labour: the dragon, ca. 1330–40.",
       "altText": "Manuscript painting catalogued as \"Isfandiyar's Third Course: He Slays a Dragon\"; detailed visual description pending image review.",
       "altTextStatus": "draft_pending_visual_review",
       "deliveryStatus": "external_reference_only_not_bundled",
@@ -1683,7 +1746,7 @@
       "catalogTitle": "\"Isfandiyar's Third Course: He Slays a Dragon\", Folio 434v from the Shahnama (Book of Kings) of Shah Tahmasp",
       "accessionNumber": "1970.301.51",
       "creditLine": "Gift of Arthur A. Houghton Jr., 1970",
-      "caption": "A manuscript painting of esfandiar’s third labour: the dragon, ca. 1530.",
+      "caption": "A manuscript painting of Esfandiar’s third labour: the dragon, ca. 1530.",
       "altText": "Manuscript painting catalogued as \"Isfandiyar's Third Course: He Slays a Dragon\"; detailed visual description pending image review.",
       "altTextStatus": "draft_pending_visual_review",
       "deliveryStatus": "external_reference_only_not_bundled",
@@ -1741,7 +1804,7 @@
       "catalogTitle": "\"Isfandiyar's Fourth Course: He Slays a Sorceress\", Folio from a Shahnama (Book of Kings) of Firdausi",
       "accessionNumber": "1974.290.27",
       "creditLine": "Bequest of Monroe C. Gutman, 1974",
-      "caption": "A manuscript painting of esfandiar’s fourth labour: the sorceress, ca. 1330–40.",
+      "caption": "A manuscript painting of Esfandiar’s fourth labour: the sorceress, ca. 1330–40.",
       "altText": "Manuscript painting catalogued as \"Isfandiyar's Fourth Course: He Slays a Sorceress\"; detailed visual description pending image review.",
       "altTextStatus": "draft_pending_visual_review",
       "deliveryStatus": "external_reference_only_not_bundled",
@@ -1799,7 +1862,7 @@
       "catalogTitle": "\"Isfandiyar's Fourth Course: He Slays a Sorceress\", Folio 435v from the Shahnama (Book of Kings) of Shah Tahmasp",
       "accessionNumber": "1970.301.52",
       "creditLine": "Gift of Arthur A. Houghton Jr., 1970",
-      "caption": "A manuscript painting of esfandiar’s fourth labour: the sorceress, ca. 1525–30.",
+      "caption": "A manuscript painting of Esfandiar’s fourth labour: the sorceress, ca. 1525–30.",
       "altText": "Manuscript painting catalogued as \"Isfandiyar's Fourth Course: He Slays a Sorceress\"; detailed visual description pending image review.",
       "altTextStatus": "draft_pending_visual_review",
       "deliveryStatus": "external_reference_only_not_bundled",
@@ -1857,7 +1920,7 @@
       "catalogTitle": "\"Isfandiyar's Fifth Course: He Slays the Simurgh\", Folio from a Shahnama (Book of Kings)",
       "accessionNumber": "1974.290.28",
       "creditLine": "Bequest of Monroe C. Gutman, 1974",
-      "caption": "A manuscript painting of esfandiar’s fifth labour: the Simorgh, ca. 1330–40.",
+      "caption": "A manuscript painting of Esfandiar’s fifth labour: the Simorgh, ca. 1330–40.",
       "altText": "Manuscript painting catalogued as \"Isfandiyar's Fifth Course: He Slays the Simurgh\"; detailed visual description pending image review.",
       "altTextStatus": "draft_pending_visual_review",
       "deliveryStatus": "external_reference_only_not_bundled",
@@ -1915,7 +1978,7 @@
       "catalogTitle": "\"Fifth Joust, The Death of Simurgh by the Hands of Isfandiyar,\" Folio from a Shahnama (Book of Kings)",
       "accessionNumber": "2015.796.54",
       "creditLine": "Bequest of Carolyn Kane, 2015",
-      "caption": "A manuscript painting of esfandiar’s fifth labour: the death of the Simorgh, 16th century.",
+      "caption": "A manuscript painting of Esfandiar’s fifth labour: the death of the Simorgh, 16th century.",
       "altText": "Manuscript painting catalogued as \"Fifth Joust, The Death of Simurgh by the Hands of Isfandiyar,\" Folio from a Shahnama (Book of Kings); detailed visual description pending image review.",
       "altTextStatus": "draft_pending_visual_review",
       "deliveryStatus": "external_reference_only_not_bundled",
@@ -1972,7 +2035,7 @@
       "catalogTitle": "\"Isfandiyar's Sixth Course: He Comes Through the Snow\", Folio 438r from the Shahnama (Book of Kings) of Shah Tahmasp",
       "accessionNumber": "1970.301.53",
       "creditLine": "Gift of Arthur A. Houghton Jr., 1970",
-      "caption": "A manuscript painting of esfandiar’s sixth labour: through the snow, ca. 1525–30.",
+      "caption": "A manuscript painting of Esfandiar’s sixth labour: through the snow, ca. 1525–30.",
       "altText": "Manuscript painting catalogued as \"Isfandiyar's Sixth Course: He Comes Through the Snow\"; detailed visual description pending image review.",
       "altTextStatus": "draft_pending_visual_review",
       "deliveryStatus": "external_reference_only_not_bundled",

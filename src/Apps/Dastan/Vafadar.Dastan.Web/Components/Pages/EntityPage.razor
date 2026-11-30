@@ -177,7 +177,7 @@
         <h2 id="connections">@T["Entity_Connections"]</h2>
         @if (_connected.IsEmpty)
         {
-            <p class="note">@T[_connected.LeftOut > 0 ? "Connections_Years_Empty" : "Entity_NoConnections"]</p>
+            <p class="note">@T[_connected.LeftOut > 0 ? "Connections_Years_Empty" : "Entity_NoConnections"]@if (_connected.LeftOut == 0) { <ContentGrowing /> }</p>
         }
         else
         {

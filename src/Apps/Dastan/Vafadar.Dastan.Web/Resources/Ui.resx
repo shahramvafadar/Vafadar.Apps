@@ -4761,4 +4761,13 @@
   <data name="Compare_Hub_Full" xml:space="preserve">
     <value>You have chosen as many as can be compared ({0}). Take one out to choose another.</value>
   </data>
+  <data name="Content_Growing" xml:space="preserve">
+    <value>This is no fault of the site: the library is still being filled, and more is added with every new revision.</value>
+  </data>
+  <data name="Reader_WentOn" xml:space="preserve">
+    <value>You have moved on to part {0}: {1}. It adds no new step to this story yet. That is no fault of the site: the content of this part is still being added, and the library grows with every new revision.</value>
+  </data>
+  <data name="Reader_WentOn_Link" xml:space="preserve">
+    <value>What this part adds to the collection</value>
+  </data>
 </root>
