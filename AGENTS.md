@@ -20,7 +20,14 @@ immutable package variant and version. Keep earlier variants and inventories unc
 public evidence as notices (`Publish-WindowsProducerEvidence.ps1`); never raise keys, databases or source
 bytes. A refusal on another hosted installation is correct and qualifies nothing; do not weaken the request
 gate to make a job pass. Current variants: baseline/candidate.7, servicing/candidate.8,
-hosted20261021/candidate.9, hosted20261116/candidate.11 (MSVC 14.52.37025, installation 18.12.12405.243).
+hosted20261021/candidate.9, hosted20261116/candidate.11 (MSVC 14.52.37025, installations 18.12.12405.243
+and 18.12.12412.261).
+
+D-1241 ([evidence](src/Apps/Zanance/docs/quality/hosted-installation-18-12-12412-windows-producer.md)): a
+later hosted installation with an already reviewed compiler still needs its own producer run. When that
+run reproduces an existing immutable package in every entry except the version field of the nuspec, add
+only the installation to `hostedInstallationVersions` of that variant (as D-683 did); the export version
+(here candidate.12) is no consumer identity and is not used again. Other bytes need a new variant and version.
 
 ## D-979 - Prior quote authority revoked before first callback
 

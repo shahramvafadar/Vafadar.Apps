@@ -440,6 +440,14 @@ new version, and only then merge. Current variants: baseline (candidate.7), serv
 hosted20261021 (candidate.9), hosted20261116 (candidate.11, MSVC 14.52.37025).
 Evidence: src/Apps/Zanance/docs/quality/msvc-14-52-windows-producer.md.
 
+A later hosted installation with an already reviewed compiler is refused until it had a producer run of its
+own: add the installation to the policy, name it in `windows.producer.request.json` with a fresh candidate
+version and push the producer branch. When every entry of the export except the version field of the nuspec
+equals an existing immutable package, add the installation to `hostedInstallationVersions` of that variant
+and change nothing else (D-683: 18.11.12328.437 and candidate.9; D-1241: 18.12.12412.261 and candidate.11);
+the export version is then no consumer identity and is not used again. Other bytes need a new variant with a
+new version. Evidence: src/Apps/Zanance/docs/quality/hosted-installation-18-12-12412-windows-producer.md.
+
 ### D-301 actual consumer inventories
 
 The reduced profile's actual current inventories are baseline Windows candidate.7, serviced Windows candidate.8

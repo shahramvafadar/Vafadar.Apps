@@ -117,7 +117,9 @@ try {
         @('18.11.12306.390',$servicing.compilerExecutableSha256,'servicing'),
         @('18.11.12315.225',$current.compilerExecutableSha256,'hosted20261021'),
         @('18.11.12328.437',$current.compilerExecutableSha256,'hosted20261021'),
-        @('18.12.12405.243',$newest.compilerExecutableSha256,'hosted20261116')
+        @('18.12.12405.243',$newest.compilerExecutableSha256,'hosted20261116'),
+        # A later installation whose own producer run reproduced that package byte for byte is bound to it.
+        @('18.12.12412.261',$newest.compilerExecutableSha256,'hosted20261116')
     )) {
         if ((Resolve-ReviewedWindowsProducer -InstallationVersion $row[0] -CompilerSha256 $row[1]) -cne $row[2]) {
             throw 'Hosted compiler metadata selected a different immutable producer.'
@@ -128,6 +130,7 @@ try {
     Require-Refused 'producer-unknown-compiler' { Resolve-ReviewedWindowsProducer -InstallationVersion '18.11.12315.225' -CompilerSha256 ('0' * 64) } '*Unsupported Windows producer host*'
     Require-Refused 'producer-wrong-reviewed-compiler' { Resolve-ReviewedWindowsProducer -InstallationVersion '18.11.12315.225' -CompilerSha256 $baseline.compilerExecutableSha256 } '*Unsupported Windows producer host*'
     Require-Refused 'producer-newer-tool-set-host-earlier-compiler' { Resolve-ReviewedWindowsProducer -InstallationVersion '18.12.12405.243' -CompilerSha256 $current.compilerExecutableSha256 } '*Unsupported Windows producer host*'
+    Require-Refused 'producer-bound-later-host-earlier-compiler' { Resolve-ReviewedWindowsProducer -InstallationVersion '18.12.12412.261' -CompilerSha256 $current.compilerExecutableSha256 } '*Unsupported Windows producer host*'
     Require-Refused 'producer-earlier-host-newer-compiler' { Resolve-ReviewedWindowsProducer -InstallationVersion '18.11.12328.437' -CompilerSha256 $newest.compilerExecutableSha256 } '*Unsupported Windows producer host*'
     Require-Refused 'producer-baseline-host-newer-compiler' { Resolve-ReviewedWindowsProducer -InstallationVersion '18.10.12201.205' -CompilerSha256 $newest.compilerExecutableSha256 } '*Unsupported Windows producer host*'
     Require-Refused 'producer-new-host-wrong-reviewed-compiler' { Resolve-ReviewedWindowsProducer -InstallationVersion '18.11.12328.437' -CompilerSha256 $baseline.compilerExecutableSha256 } '*Unsupported Windows producer host*'

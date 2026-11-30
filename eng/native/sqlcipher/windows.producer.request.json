@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "candidateVersion": "4.19.0-candidate.11",
-  "installationVersion": "18.12.12405.243",
+  "candidateVersion": "4.19.0-candidate.12",
+  "installationVersion": "18.12.12412.261",
   "compilerSha256": "87b094e4fb3c646247b8eb515b5daa4fd73f991fe7cc42e98c0c9e3d3805d6fb",
   "compilerFileVersion": "19.52.37029.0",
   "toolsVersion": "14.52.37025",

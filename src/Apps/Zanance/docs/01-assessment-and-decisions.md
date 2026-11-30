@@ -53,6 +53,30 @@ caller wait and a competing launch was refused. Android Back then allowed one fr
 returned normally in the same process. This check covers adapter ownership. It used no reminder
 save, grant change, alarm delivery, or physical device. The fixture and its AVD were retired.
 
+## D-1241 - Hosted installation 18.12.12412.261 bound to Windows cipher candidate.11 (2026-11-30)
+
+**What.** GitHub's hosted image `windows-2025-vs2026` 20261123.321 carries Visual Studio installation
+18.12.12412.261 with the already reviewed compiler of tool set 14.52.37025 (`cl.exe` 19.52.37029.0, SHA-256
+87b094e4…d6fb). The job "Windows build" refused it on commit 22df2b49, because the installation was not
+reviewed. The installation is now accepted and bound to the existing immutable variant hosted20261116
+(4.19.0-candidate.11). No package identity, entry hash, compiler hash or gate changed, and
+`eng/native/sqlcipher/inputs.lock.json` is byte-identical.
+
+**Why.** A matching compiler is not a matching output (D-478, D-683, D-1240), so the installation had a
+producer run of its own. Its output equals candidate.11 byte for byte in the library, the manifest, the
+targets and the notices; the nuspec differs in the version field of the export identity only. As in D-683
+an identical output is bound to the existing package instead of creating a second identity for the same bytes.
+Candidate.12 was the export identity of the run and is no consumer identity.
+
+**How it was verified.** Branch `shahram/native-producer-4.19.0-candidate.12`, commit c44e8137: five
+independent producer jobs (141861004674, 141861004753, 141861004470, 141861004685, 141861004699) received
+the installation, qualified the signed compiler, built two equal fresh outputs each (2648334b…c87c), passed
+the schema qualification, found the diagnostics equal to the recorded inventory of the tool set and exported
+the same package (e9bc56c0…3bb6). The entry hashes were read from the notices of the jobs; the nuspec
+difference was reproduced locally from the template of `Pack-Windows.ps1`. Logs and artifacts were not read,
+and no native build ran on the development machine.
+[Evidence and limits](quality/hosted-installation-18-12-12412-windows-producer.md).
+
 ## D-1240 - MSVC 14.52.37025 qualified as a Windows producer of the source-built cipher (2026-11-19)
 
 Hosted image `windows-2025-vs2026` 20261116.315 (installation 18.12.12405.243) no longer carries the reviewed

@@ -9,6 +9,29 @@ after its actual signed executable, two fresh outputs and complete package entri
 reviewed below; local baseline evidence alone is not hosted proof.
 [Current observed drift and unchanged gates](../../../src/Apps/Zanance/docs/quality/retired-billing-review-and-hosted-compiler-drift.md).
 
+## Producer request for hosted installation 18.12.12412.261 (candidate.12)
+
+Hosted image `windows-2025-vs2026` 20261123.321 carries installation 18.12.12412.261. The CI job
+"Windows build" 46416603786 on commit 22df2b49 observed it with tool set 14.52.37025 and the already
+reviewed `cl.exe` 19.52.37029.0 (SHA-256 `87b094e4fb3c646247b8eb515b5daa4fd73f991fe7cc42e98c0c9e3d3805d6fb`,
+valid Microsoft signature), and refused it, because the installation was not reviewed. A matching compiler
+is not a matching output (D-478, D-683, D-1240): the branch `shahram/native-producer-4.19.0-candidate.12`
+admits only this installation to the producer-only lane. Candidate.12 is an unpublished export identity.
+Two equal fresh outputs, the schema and diagnostic gates and the actual package entries decide whether the
+installation is bound to the identical existing package or needs an immutable variant of its own. The
+compiler hashes, the signature, tool set and SDK predicates and `inputs.lock.json` are unchanged.
+
+On commit c44e8137 all five producer attempts (jobs 141861004674, 141861004753, 141861004470, 141861004685,
+141861004699) received the requested installation and completed every step. Each built two fresh outputs
+with SHA-256 `2648334b7bf285e697571c486dbeb2d729d9ba57f7f6b8be99661643e841c87c`, found the diagnostics equal
+to the recorded inventory of tool set 14.52.37025, passed the schema qualification and exported the same
+package (`e9bc56c0a7a5963f4329a75caee4fe47e48a10ef8c65a170fa987077dca63bb6`). Library, manifest, targets and
+notices are byte-identical to pinned candidate.11; the nuspec differs in its version field only. Therefore,
+as in D-683, only the installation is added to `hostedInstallationVersions` of
+`windows.hosted20261116.package.contents.json`. Candidate.11 and its five entry hashes are unchanged, and
+candidate.12 is not a consumer identity.
+[Evidence and limits](../../../src/Apps/Zanance/docs/quality/hosted-installation-18-12-12412-windows-producer.md) (D-1241).
+
 ## Producer request for MSVC 14.52.37025 (candidate.11)
 
 Hosted image `windows-2025-vs2026` 20261116.315 carries installation 18.12.12405.243 with the MSVC
