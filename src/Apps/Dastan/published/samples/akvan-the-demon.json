@@ -47,8 +47,8 @@
     "localDemoAllowed": true,
     "publicReleaseApproved": true,
     "revision": {
-      "number": 1,
-      "publishedAt": "2026-11-29"
+      "number": 2,
+      "publishedAt": "2026-11-30"
     },
     "history": [
       {
@@ -56,6 +56,27 @@
         "publishedAt": "2026-11-29",
         "note": "The first publication, on the owner's decision D-104.",
         "changes": []
+      },
+      {
+        "number": 2,
+        "publishedAt": "2026-11-30",
+        "note": "The names at the start of the captions of the pictures are written with their capital letter again.",
+        "changes": [
+          {
+            "kind": "changed",
+            "record": "media-met-452642",
+            "recordKind": "media",
+            "label": "Rostam thrown into the sea by Akvan",
+            "spoilerLevel": 3
+          },
+          {
+            "kind": "changed",
+            "record": "media-agakhan-akm162",
+            "recordKind": "media",
+            "label": "Rostam pursues Akvan, the onager-demon",
+            "spoilerLevel": 1
+          }
+        ]
       }
     ]
   },
@@ -832,7 +853,7 @@
       "catalogTitle": "\"Rustam is Thrown into the Sea by the Div Akvan\", Folio from a Shahnama (Book of Kings) of Firdausi",
       "accessionNumber": "1974.290.17",
       "creditLine": "Bequest of Monroe C. Gutman, 1974",
-      "caption": "A manuscript painting of rostam thrown into the sea by Akvan, ca. 1330–40.",
+      "caption": "A manuscript painting of Rostam thrown into the sea by Akvan, ca. 1330–40.",
       "altText": "Manuscript painting catalogued as \"Rustam is Thrown into the Sea by the Div Akvan\"; detailed visual description pending image review.",
       "altTextStatus": "draft_pending_visual_review",
       "deliveryStatus": "external_reference_only_not_bundled",
@@ -886,7 +907,7 @@
       "catalogTitle": "Rostam pursues Akvan, the onager-demon",
       "accessionNumber": "AKM162",
       "creditLine": "The Aga Khan Museum, Toronto.",
-      "caption": "A folio of the Shahnameh of Shah Tahmasp: rostam pursues Akvan, the onager-demon, ca. 1530–35.",
+      "caption": "A folio of the Shahnameh of Shah Tahmasp: Rostam pursues Akvan, the onager-demon, ca. 1530–35.",
       "altText": "Manuscript painting catalogued by the Aga Khan Museum; not described until its rights are settled.",
       "altTextStatus": "not_prepared_image_not_cleared",
       "deliveryStatus": "external_reference_only_not_bundled",

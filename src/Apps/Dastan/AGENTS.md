@@ -51,6 +51,14 @@ for Dastan is added here in the same commit as the work it came with.
   collections, 7 comparisons, the kinds and the project's own media in `published/`, without a review statement by
   statement; the records of review say so. Never edit `published/` by hand. Content written or corrected later goes
   into `library/` and becomes public only through a review and the next revision, as ADR 0009 says.
+* **An empty place says why** (2026-11-30, D-105): where content is not there yet, the page says that this is no
+  fault of the site and that the library is still growing (`ContentGrowing`); a reader who went on and finds no new
+  step is told that they moved on and that this part is still being filled. A visitor must never have to wonder
+  whether the site broke or there is simply nothing yet. Apply it to every new empty state.
+* **A fact is completed from further sources** (2026-11-30, D-106): when a source gives only part of a fact (a seat
+  without its date), look for other sources and complete it, each part with its own source; do not leave it
+  incomplete and do not invent the missing part. What only the owner can give is listed in
+  [owner inputs](docs/owner-inputs/README.md), each request with its number and the name its files get.
 * **The author's time is not the characters' time** (2026-11-28): the life of a poet or writer and the making of
   the work are kept apart from the time of its characters and events. A scene of a story is something that happens
   in its own world – never the author's preface, dedication or life – and a story collection does not take the

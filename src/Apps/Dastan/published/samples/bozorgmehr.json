@@ -47,8 +47,8 @@
     "localDemoAllowed": true,
     "publicReleaseApproved": true,
     "revision": {
-      "number": 1,
-      "publishedAt": "2026-11-29"
+      "number": 2,
+      "publishedAt": "2026-11-30"
     },
     "history": [
       {
@@ -56,6 +56,20 @@
         "publishedAt": "2026-11-29",
         "note": "The first publication, on the owner's decision D-104.",
         "changes": []
+      },
+      {
+        "number": 2,
+        "publishedAt": "2026-11-30",
+        "note": "The names at the start of the captions of the pictures are written with their capital letter again.",
+        "changes": [
+          {
+            "kind": "changed",
+            "record": "media-met-452178",
+            "recordKind": "media",
+            "label": "Bozorgmehr at Anushirvan’s fifth assembly",
+            "spoilerLevel": 3
+          }
+        ]
       }
     ]
   },
@@ -924,7 +938,7 @@
       "catalogTitle": "\"Buzurjmihr Appears at Nushirvan's Fifth Assembly\", Folio 622r from the Shahnama (Book of Kings) of Shah Tahmasp",
       "accessionNumber": "1970.301.69",
       "creditLine": "Gift of Arthur A. Houghton Jr., 1970",
-      "caption": "A manuscript painting of bozorgmehr at Anushirvan’s fifth assembly, ca. 1530–35.",
+      "caption": "A manuscript painting of Bozorgmehr at Anushirvan’s fifth assembly, ca. 1530–35.",
       "altText": "Manuscript painting catalogued as \"Buzurjmihr Appears at Nushirvan's Fifth Assembly\"; detailed visual description pending image review.",
       "altTextStatus": "draft_pending_visual_review",
       "deliveryStatus": "external_reference_only_not_bundled",

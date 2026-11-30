@@ -59,8 +59,8 @@
     "localDemoAllowed": true,
     "publicReleaseApproved": true,
     "revision": {
-      "number": 1,
-      "publishedAt": "2026-11-29"
+      "number": 2,
+      "publishedAt": "2026-11-30"
     },
     "history": [
       {
@@ -68,6 +68,48 @@
         "publishedAt": "2026-11-29",
         "note": "The first publication, on the owner's decision D-104.",
         "changes": []
+      },
+      {
+        "number": 2,
+        "publishedAt": "2026-11-30",
+        "note": "The names at the start of the captions of the pictures are written with their capital letter again.",
+        "changes": [
+          {
+            "kind": "changed",
+            "record": "media-met-448279",
+            "recordKind": "media",
+            "label": "Rostam speaks with Esfandiar",
+            "spoilerLevel": 2
+          },
+          {
+            "kind": "changed",
+            "record": "media-met-452767",
+            "recordKind": "media",
+            "label": "Rostam slays Esfandiar",
+            "spoilerLevel": 6
+          },
+          {
+            "kind": "changed",
+            "record": "media-met-452163",
+            "recordKind": "media",
+            "label": "Rostam and Esfandiar begin their combat",
+            "spoilerLevel": 6
+          },
+          {
+            "kind": "changed",
+            "record": "media-met-454875",
+            "recordKind": "media",
+            "label": "Rostam shoots Esfandiar in the eye",
+            "spoilerLevel": 6
+          },
+          {
+            "kind": "changed",
+            "record": "media-met-452164",
+            "recordKind": "media",
+            "label": "Rostam slays Esfandiar",
+            "spoilerLevel": 6
+          }
+        ]
       }
     ]
   },
@@ -2335,7 +2377,7 @@
       "catalogTitle": "\"Rustam Discoursing with Isfandiyar\", Folio from a Shahnama (Book of Kings)",
       "accessionNumber": "29.160.21",
       "creditLine": "H. O. Havemeyer Collection, Gift of Horace Havemeyer, 1929",
-      "caption": "A manuscript painting of rostam speaks with Esfandiar, dated 741 AH/1341 CE.",
+      "caption": "A manuscript painting of Rostam speaks with Esfandiar, dated 741 AH/1341 CE.",
       "altText": "Manuscript painting catalogued as \"Rustam Discoursing with Isfandiyar\"; detailed visual description pending image review.",
       "altTextStatus": "draft_pending_visual_review",
       "deliveryStatus": "external_reference_only_not_bundled",
@@ -2393,7 +2435,7 @@
       "catalogTitle": "\"Rustam Slays Esfandiyar\", Folio from a Shahnama (Book of Kings)",
       "accessionNumber": "1975.192.26",
       "creditLine": "Gift of Richard Ettinghausen, 1975",
-      "caption": "A manuscript painting of rostam slays Esfandiar, 1666–67.",
+      "caption": "A manuscript painting of Rostam slays Esfandiar, 1666–67.",
       "altText": "Manuscript painting catalogued as \"Rustam Slays Esfandiyar\"; detailed visual description pending image review.",
       "altTextStatus": "draft_pending_visual_review",
       "deliveryStatus": "external_reference_only_not_bundled",
@@ -2577,7 +2619,7 @@
       "catalogTitle": "\"Rustam and Isfandiyar Begin Their Combat\", Folio 461v from the Shahnama (Book of Kings) of Shah Tahmasp",
       "accessionNumber": "1970.301.54",
       "creditLine": "Gift of Arthur A. Houghton Jr., 1970",
-      "caption": "A manuscript painting of rostam and Esfandiar begin their combat, ca. 1530–35.",
+      "caption": "A manuscript painting of Rostam and Esfandiar begin their combat, ca. 1530–35.",
       "altText": "Manuscript painting catalogued as \"Rustam and Isfandiyar Begin Their Combat\"; detailed visual description pending image review.",
       "altTextStatus": "draft_pending_visual_review",
       "deliveryStatus": "external_reference_only_not_bundled",
@@ -2635,7 +2677,7 @@
       "catalogTitle": "\"Rustam Shoots Isfandiyar in the Eye\", Folio from a Shahnama (Book of Kings)",
       "accessionNumber": "2003.330.2",
       "creditLine": "Purchase, Gifts in memory of Richard S. Perkins, and funds from various donors, 2003",
-      "caption": "A manuscript painting of rostam shoots Esfandiar in the eye, ca. 1330–40.",
+      "caption": "A manuscript painting of Rostam shoots Esfandiar in the eye, ca. 1330–40.",
       "altText": "Manuscript painting catalogued as \"Rustam Shoots Isfandiyar in the Eye\"; detailed visual description pending image review.",
       "altTextStatus": "draft_pending_visual_review",
       "deliveryStatus": "external_reference_only_not_bundled",
@@ -2693,7 +2735,7 @@
       "catalogTitle": "\"Rustam Slays Isfandiyar\", Folio 466r from the Shahnama (Book of Kings) of Shah Tahmasp",
       "accessionNumber": "1970.301.55",
       "creditLine": "Gift of Arthur A. Houghton Jr., 1970",
-      "caption": "A manuscript painting of rostam slays Esfandiar, ca. 1525–30.",
+      "caption": "A manuscript painting of Rostam slays Esfandiar, ca. 1525–30.",
       "altText": "Manuscript painting catalogued as \"Rustam Slays Isfandiyar\"; detailed visual description pending image review.",
       "altTextStatus": "draft_pending_visual_review",
       "deliveryStatus": "external_reference_only_not_bundled",

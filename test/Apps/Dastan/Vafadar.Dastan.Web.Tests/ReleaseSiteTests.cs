@@ -79,7 +79,13 @@ public sealed class ReleaseSiteTests
         }
 
         Assert.Equal(HttpStatusCode.OK, page.Status);
-        Assert.Contains("revision 1", page.Html, StringComparison.OrdinalIgnoreCase);
+        // Revision 1, or a later one where the collection was corrected after the first release.
+        Assert.Matches("(?i)revision [1-9]", page.Html);
         Assert.DoesNotContain("local demonstration", page.Html, StringComparison.OrdinalIgnoreCase);
+
+        // A collection corrected after the first release names its own, later revision (2026-11-30).
+        var corrected = await site.Visitor().Get("/en/subject-ford-motor-company");
+        Assert.Equal(HttpStatusCode.OK, corrected.Status);
+        Assert.Contains("revision 2", corrected.Html, StringComparison.OrdinalIgnoreCase);
     }
 }

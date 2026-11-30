@@ -4,6 +4,15 @@ Changes a visitor or the owner can notice, newest first. Technical decisions are
 
 ## Unreleased
 
+- A reader who goes on to the next part and finds no new step of the story is now told that they did move on, which
+  part they are in, and that the content of this part is still being added – no longer that the step lies beyond
+  where they chose to read.
+- Empty places of the library – no steps, no connections, no pictures, no sources, nothing with a date – now say
+  that this is no fault of the site and that the library grows with every revision.
+- Ford Motor Company, revision 2: the history of its headquarters – Dearborn since 1928, the twelve-story building
+  of 1956 and the new world headquarters of 2025, each with its source.
+- Twenty-one collections, revision 2: the captions of the pictures write the names at their start with a capital
+  letter again (“Bahram Gur”, not “bahram Gur”).
 - Everything in the library is now released to everybody as revision 1: 51 collections and 7 comparisons in
   English and Persian, with the project's own pictures and video. Museum images stay links to their holders.
 - “Go on to the next part” now brings the reader back to the next step of the story instead of the start page.

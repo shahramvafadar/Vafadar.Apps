@@ -3,8 +3,9 @@
 The owner asked on 2026-11-29 that every problem of the system and of the content met in the goal of
 [the plan of the next goal](../plan-next-goal.md) be written down, to come back to later. This is that list. What
 is done is in [the goal review](2026-11-28-goal-review.md) and [the content summary](../content-summary.md); this
-page holds only what is open, with what was tried. Nothing here is a finding against a released file: nothing is
-released.
+page holds only what is open, with what was tried. When it was written nothing was released; since 2026-11-29 the
+library is released (D-104), and what the owner is asked to deliver is listed in
+[owner inputs](../owner-inputs/README.md) (2026-11-30).
 
 ## Content
 

@@ -51,8 +51,8 @@
     "localDemoAllowed": true,
     "publicReleaseApproved": true,
     "revision": {
-      "number": 1,
-      "publishedAt": "2026-11-29"
+      "number": 2,
+      "publishedAt": "2026-11-30"
     },
     "history": [
       {
@@ -60,6 +60,41 @@
         "publishedAt": "2026-11-29",
         "note": "The first publication, on the owner's decision D-104.",
         "changes": []
+      },
+      {
+        "number": 2,
+        "publishedAt": "2026-11-30",
+        "note": "The names at the start of the captions of the pictures are written with their capital letter again.",
+        "changes": [
+          {
+            "kind": "changed",
+            "record": "media-met-452655",
+            "recordKind": "media",
+            "label": "Rostam falls into the pit of spears",
+            "spoilerLevel": 4
+          },
+          {
+            "kind": "changed",
+            "record": "media-met-452656",
+            "recordKind": "media",
+            "label": "Rostam avenges his own death",
+            "spoilerLevel": 4
+          },
+          {
+            "kind": "changed",
+            "record": "media-met-452165",
+            "recordKind": "media",
+            "label": "Rostam avenges his own death",
+            "spoilerLevel": 4
+          },
+          {
+            "kind": "changed",
+            "record": "media-met-449688",
+            "recordKind": "media",
+            "label": "Rostam shoots Shaghad through a plane tree",
+            "spoilerLevel": 4
+          }
+        ]
       }
     ]
   },
@@ -1274,7 +1309,7 @@
       "catalogTitle": "\"Rustam Falls in the Spear-Lined Pit\", Folio from a Shahnama (Book of Kings)",
       "accessionNumber": "1974.290.30",
       "creditLine": "Bequest of Monroe C. Gutman, 1974",
-      "caption": "A manuscript painting of rostam falls into the pit of spears, ca. 1330–40.",
+      "caption": "A manuscript painting of Rostam falls into the pit of spears, ca. 1330–40.",
       "altText": "Manuscript painting catalogued as \"Rustam Falls in the Spear-Lined Pit\"; detailed visual description pending image review.",
       "altTextStatus": "draft_pending_visual_review",
       "deliveryStatus": "external_reference_only_not_bundled",
@@ -1332,7 +1367,7 @@
       "catalogTitle": "\"Rustam Avenges his Own Impending Death\", Folio from a Shahnama (Book of Kings)",
       "accessionNumber": "1974.290.31",
       "creditLine": "Bequest of Monroe C. Gutman, 1974",
-      "caption": "A manuscript painting of rostam avenges his own death, ca. 1330–40.",
+      "caption": "A manuscript painting of Rostam avenges his own death, ca. 1330–40.",
       "altText": "Manuscript painting catalogued as \"Rustam Avenges his Own Impending Death\"; detailed visual description pending image review.",
       "altTextStatus": "draft_pending_visual_review",
       "deliveryStatus": "external_reference_only_not_bundled",
@@ -1390,7 +1425,7 @@
       "catalogTitle": "\"Rustam Avenges His Own Impending Death\", Folio 472r from the Shahnama (Book of Kings) of Shah Tahmasp",
       "accessionNumber": "1970.301.56",
       "creditLine": "Gift of Arthur A. Houghton Jr., 1970",
-      "caption": "A manuscript painting of rostam avenges his own death, ca. 1525–30.",
+      "caption": "A manuscript painting of Rostam avenges his own death, ca. 1525–30.",
       "altText": "Manuscript painting catalogued as \"Rustam Avenges His Own Impending Death\"; detailed visual description pending image review.",
       "altTextStatus": "draft_pending_visual_review",
       "deliveryStatus": "external_reference_only_not_bundled",
@@ -1448,7 +1483,7 @@
       "catalogTitle": "\"Rustam Shoots His Half-brother Shaghad through a Plane Tree\", Folio from a Shahnama (Book of Kings) of Firdausi",
       "accessionNumber": "40.38.2",
       "creditLine": "Samuel D. Lee Fund, 1940",
-      "caption": "A manuscript painting of rostam shoots Shaghad through a plane tree, dated 887 AH/1482 CE.",
+      "caption": "A manuscript painting of Rostam shoots Shaghad through a plane tree, dated 887 AH/1482 CE.",
       "altText": "Manuscript painting catalogued as \"Rustam Shoots His Half-brother Shaghad through a Plane Tree\"; detailed visual description pending image review.",
       "altTextStatus": "draft_pending_visual_review",
       "deliveryStatus": "external_reference_only_not_bundled",

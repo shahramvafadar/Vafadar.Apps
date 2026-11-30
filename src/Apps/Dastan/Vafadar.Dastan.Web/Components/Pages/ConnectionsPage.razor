@@ -32,7 +32,7 @@
 
     @if (view.Edges.IsEmpty)
     {
-        <p class="note">@T[view.LeftOut > 0 ? "Connections_Years_Empty" : "Entity_NoConnections"]</p>
+        <p class="note">@T[view.LeftOut > 0 ? "Connections_Years_Empty" : "Entity_NoConnections"]@if (view.LeftOut == 0) { <ContentGrowing /> }</p>
     }
     else
     {

@@ -4761,4 +4761,13 @@
   <data name="Compare_Hub_Full" xml:space="preserve">
     <value>به اندازهٔ بیشینهٔ مقایسه ({0}) برگزیده‌اید. برای برگزیدن نامی دیگر، یکی را بیرون بیاورید.</value>
   </data>
+  <data name="Content_Growing" xml:space="preserve">
+    <value>این ایرادی از سایت نیست: کتابخانه هنوز در حال تکمیل است و با هر نسخهٔ تازه مطالب بیشتری به آن افزوده می‌شود.</value>
+  </data>
+  <data name="Reader_WentOn" xml:space="preserve">
+    <value>به بخش {0} رفتید: {1}. این بخش هنوز گام تازه‌ای به این قصه نمی‌افزاید. این ایرادی از سایت نیست: محتوای این بخش هنوز در حال افزوده شدن است و کتابخانه با هر نسخهٔ تازه گسترده‌تر می‌شود.</value>
+  </data>
+  <data name="Reader_WentOn_Link" xml:space="preserve">
+    <value>آنچه این بخش به مجموعه می‌افزاید</value>
+  </data>
 </root>

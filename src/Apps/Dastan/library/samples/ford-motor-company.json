@@ -107,6 +107,38 @@
       "kind": "scholarly_reference",
       "accessedAt": "2026-11-29",
       "spoilerLevel": 0
+    },
+    {
+      "id": "src-thf-rouge-administration-building",
+      "title": "Ford Rouge Plant Administration Building from the Ford Rotunda, Dearborn, Michigan, 1936 – The Henry Ford",
+      "url": "https://www.thehenryford.org/collections/explore/artifact/293762",
+      "kind": "museum_object_record",
+      "accessedAt": "2026-11-30",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-ford-homes-of-ford",
+      "title": "The Many Homes of Ford on the American Road – Ford Motor Company",
+      "url": "https://www.at.ford.com/us/en/home/news-media/news/2025/9/homes-of-ford.html",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-30",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-thf-world-headquarters-1953",
+      "title": "Ford Motor Company World Headquarters, Dearborn, Michigan, circa 1953 – The Henry Ford",
+      "url": "https://www.thehenryford.org/collections/explore/artifact/185612",
+      "kind": "museum_object_record",
+      "accessedAt": "2026-11-30",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-ford-new-world-headquarters",
+      "title": "Key facts: the new Ford World Headquarters – Ford Motor Company",
+      "url": "https://www.fromtheroad.ford.com/us/en/articles/2025/key-facts-new-ford-world-headquarters.html",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-30",
+      "spoilerLevel": 0
     }
   ],
   "entities": [
@@ -122,7 +154,9 @@
       "sourceIds": [
         "src-britannica-ford-motor-company",
         "src-thf-ford-chronology",
-        "src-britannica-dearborn"
+        "src-britannica-dearborn",
+        "src-thf-rouge-administration-building",
+        "src-ford-homes-of-ford"
       ],
       "facts": [
         {
@@ -151,7 +185,9 @@
           "fact": "seat",
           "entityId": "place-dearborn",
           "sourceIds": [
-            "src-britannica-ford-motor-company"
+            "src-britannica-ford-motor-company",
+            "src-ford-homes-of-ford",
+            "src-thf-rouge-administration-building"
           ]
         },
         {
@@ -205,6 +241,74 @@
             "by": "Shahram Vafadar",
             "on": "2026-11-29",
             "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+          }
+        },
+        {
+          "key": "ford-headquarters-to-dearborn",
+          "label": "Headquarters moved from Highland Park to the grounds of the Rouge plant in Dearborn",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1928
+            }
+          },
+          "sourceIds": [
+            "src-thf-rouge-administration-building",
+            "src-ford-homes-of-ford"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "reviewed",
+          "review": {
+            "by": "Shahram Vafadar",
+            "on": "2026-11-30",
+            "note": "Added on the owner's direction D-105 that a fact is completed from further sources; each date was read on the page named."
+          }
+        },
+        {
+          "key": "ford-headquarters-glass-house",
+          "label": "Headquarters moved into a new twelve-story office building in Dearborn, later named the Henry Ford II World Center",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1956
+            }
+          },
+          "sourceIds": [
+            "src-thf-world-headquarters-1953",
+            "src-ford-homes-of-ford"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "reviewed",
+          "review": {
+            "by": "Shahram Vafadar",
+            "on": "2026-11-30",
+            "note": "Added on the owner's direction D-105 that a fact is completed from further sources; each date was read on the page named."
+          }
+        },
+        {
+          "key": "ford-headquarters-2025",
+          "label": "A new Ford World Headquarters opened in Dearborn",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 2025
+            }
+          },
+          "sourceIds": [
+            "src-ford-new-world-headquarters"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "reviewed",
+          "review": {
+            "by": "Shahram Vafadar",
+            "on": "2026-11-30",
+            "note": "Added on the owner's direction D-105 that a fact is completed from further sources; each date was read on the page named."
           }
         }
       ]

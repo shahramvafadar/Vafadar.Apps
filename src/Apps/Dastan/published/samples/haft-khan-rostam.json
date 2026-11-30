@@ -55,8 +55,8 @@
     "localDemoAllowed": true,
     "publicReleaseApproved": true,
     "revision": {
-      "number": 1,
-      "publishedAt": "2026-11-29"
+      "number": 2,
+      "publishedAt": "2026-11-30"
     },
     "history": [
       {
@@ -64,6 +64,83 @@
         "publishedAt": "2026-11-29",
         "note": "The first publication, on the owner's decision D-104.",
         "changes": []
+      },
+      {
+        "number": 2,
+        "publishedAt": "2026-11-30",
+        "note": "The names at the start of the captions of the pictures are written with their capital letter again.",
+        "changes": [
+          {
+            "kind": "changed",
+            "record": "media-met-452047",
+            "recordKind": "media",
+            "label": "Rostam kills the White Demon",
+            "spoilerLevel": 5
+          },
+          {
+            "kind": "changed",
+            "record": "media-met-451783",
+            "recordKind": "media",
+            "label": "Rostam slays the White Demon",
+            "spoilerLevel": 5
+          },
+          {
+            "kind": "changed",
+            "record": "media-met-452632",
+            "recordKind": "media",
+            "label": "Rostam kills the White Demon",
+            "spoilerLevel": 5
+          },
+          {
+            "kind": "changed",
+            "record": "media-met-452766",
+            "recordKind": "media",
+            "label": "Rostam’s seventh labour: the White Demon",
+            "spoilerLevel": 5
+          },
+          {
+            "kind": "changed",
+            "record": "media-met-447305",
+            "recordKind": "media",
+            "label": "Rostam’s first labour: Rakhsh kills a lion",
+            "spoilerLevel": 2
+          },
+          {
+            "kind": "changed",
+            "record": "media-met-452049",
+            "recordKind": "media",
+            "label": "Rakhsh kills a lion while Rostam sleeps",
+            "spoilerLevel": 2
+          },
+          {
+            "kind": "changed",
+            "record": "media-met-446293",
+            "recordKind": "media",
+            "label": "Rakhsh saves Rostam from a lion",
+            "spoilerLevel": 2
+          },
+          {
+            "kind": "changed",
+            "record": "media-met-454874",
+            "recordKind": "media",
+            "label": "Rostam’s third labour: the dragon",
+            "spoilerLevel": 5
+          },
+          {
+            "kind": "changed",
+            "record": "media-met-452126",
+            "recordKind": "media",
+            "label": "Rostam’s fourth labour: he cleaves a witch",
+            "spoilerLevel": 5
+          },
+          {
+            "kind": "changed",
+            "record": "media-met-447303",
+            "recordKind": "media",
+            "label": "Rostam carries the king of Mazandaran to Kay Kavus",
+            "spoilerLevel": 5
+          }
+        ]
       }
     ]
   },
@@ -2769,7 +2846,7 @@
       "catalogTitle": "\"Rustam Kills the White Div\", Folio from a Shahnama (Book of Kings)",
       "accessionNumber": "69.74.7",
       "creditLine": "Rogers Fund, 1969",
-      "caption": "A manuscript painting of rostam kills the White Demon, ca. 1300–30.",
+      "caption": "A manuscript painting of Rostam kills the White Demon, ca. 1300–30.",
       "altText": "Manuscript painting catalogued as \"Rustam Kills the White Div\"; detailed visual description pending image review.",
       "altTextStatus": "draft_pending_visual_review",
       "deliveryStatus": "external_reference_only_not_bundled",
@@ -2827,7 +2904,7 @@
       "catalogTitle": "\"Rustam Slays the White Div\", Folio from a Shahnama (Book of Kings)",
       "accessionNumber": "65.7.3",
       "creditLine": "Purchase, Rogers Fund and Joseph V. McMullan Gift, 1965",
-      "caption": "A manuscript painting of rostam slays the White Demon, 1560–80.",
+      "caption": "A manuscript painting of Rostam slays the White Demon, 1560–80.",
       "altText": "Manuscript painting catalogued as \"Rustam Slays the White Div\"; detailed visual description pending image review.",
       "altTextStatus": "draft_pending_visual_review",
       "deliveryStatus": "external_reference_only_not_bundled",
@@ -2885,7 +2962,7 @@
       "catalogTitle": "\"Rustam Kills the White Div\", Folio from a Shahnama (Book of Kings)",
       "accessionNumber": "1974.290.7",
       "creditLine": "Bequest of Monroe C. Gutman, 1974",
-      "caption": "A manuscript painting of rostam kills the White Demon, ca. 1330–40.",
+      "caption": "A manuscript painting of Rostam kills the White Demon, ca. 1330–40.",
       "altText": "Manuscript painting catalogued as \"Rustam Kills the White Div\"; detailed visual description pending image review.",
       "altTextStatus": "draft_pending_visual_review",
       "deliveryStatus": "external_reference_only_not_bundled",
@@ -2943,7 +3020,7 @@
       "catalogTitle": "\"Rustam's Seventh Course: He Kills the White Div\",  Folio from a Shahnama (Book of Kings)",
       "accessionNumber": "1975.192.25",
       "creditLine": "Gift of Richard Ettinghausen, 1975",
-      "caption": "A manuscript painting of rostam’s seventh labour: the White Demon, dated 1077 AH/1666–67 CE.",
+      "caption": "A manuscript painting of Rostam’s seventh labour: the White Demon, dated 1077 AH/1666–67 CE.",
       "altText": "Manuscript painting catalogued as \"Rustam's Seventh Course: He Kills the White Div\",  Folio from a Shahnama (Book of Kings); detailed visual description pending image review.",
       "altTextStatus": "draft_pending_visual_review",
       "deliveryStatus": "external_reference_only_not_bundled",
@@ -3000,7 +3077,7 @@
       "catalogTitle": "\"Rustam's First Course: Rakhsh Kills a Lion\", Folio from a Shahnama (Book of Kings)",
       "accessionNumber": "20.120.246",
       "creditLine": "The Grinnell Collection, Bequest of William Milne Grinnell, 1920",
-      "caption": "A manuscript painting of rostam’s first labour: Rakhsh kills a lion, ca. 1430–40.",
+      "caption": "A manuscript painting of Rostam’s first labour: Rakhsh kills a lion, ca. 1430–40.",
       "altText": "Manuscript painting catalogued as \"Rustam's First Course: Rakhsh Kills a Lion\"; detailed visual description pending image review.",
       "altTextStatus": "draft_pending_visual_review",
       "deliveryStatus": "external_reference_only_not_bundled",
@@ -3058,7 +3135,7 @@
       "catalogTitle": "\"Rakhsh Kills a Lion while Rustam is Asleep\", Folio from a Shahnama (Book of Kings) of Firdausi",
       "accessionNumber": "69.74.9",
       "creditLine": "Rogers Fund, 1969",
-      "caption": "A manuscript painting of rakhsh kills a lion while Rostam sleeps, ca. 1300–30.",
+      "caption": "A manuscript painting of Rakhsh kills a lion while Rostam sleeps, ca. 1300–30.",
       "altText": "Manuscript painting catalogued as \"Rakhsh Kills a Lion while Rustam is Asleep\"; detailed visual description pending image review.",
       "altTextStatus": "draft_pending_visual_review",
       "deliveryStatus": "external_reference_only_not_bundled",
@@ -3116,7 +3193,7 @@
       "catalogTitle": "\"Rustam Saved by his Horse Rakhsh from an Attacking Lion\", Folio from a Shahnama (Book of Kings) of Firdausi",
       "accessionNumber": "13.160.6",
       "creditLine": "Rogers Fund, 1913",
-      "caption": "A manuscript painting of rakhsh saves Rostam from a lion, late 15th century.",
+      "caption": "A manuscript painting of Rakhsh saves Rostam from a lion, late 15th century.",
       "altText": "Manuscript painting catalogued as \"Rustam Saved by his Horse Rakhsh from an Attacking Lion\"; detailed visual description pending image review.",
       "altTextStatus": "draft_pending_visual_review",
       "deliveryStatus": "external_reference_only_not_bundled",
@@ -3232,7 +3309,7 @@
       "catalogTitle": "\"Rustam Fights the Dragon (Rustam's Third Course)\", Folio from a Shahnama (Book of Kings)",
       "accessionNumber": "2003.330.1",
       "creditLine": "Purchase, Gifts in memory of Richard S. Perkins, and funds from various donors, 2003",
-      "caption": "A manuscript painting of rostam’s third labour: the dragon, ca. 1330–40.",
+      "caption": "A manuscript painting of Rostam’s third labour: the dragon, ca. 1330–40.",
       "altText": "Manuscript painting catalogued as \"Rustam Fights the Dragon (Rustam's Third Course)\"; detailed visual description pending image review.",
       "altTextStatus": "draft_pending_visual_review",
       "deliveryStatus": "external_reference_only_not_bundled",
@@ -3290,7 +3367,7 @@
       "catalogTitle": "\"Rustam's Fourth Course, He Cleaves a Witch\", Folio 120v from the Shahnama (Book of Kings) of Shah Tahmasp",
       "accessionNumber": "1970.301.17",
       "creditLine": "Gift of Arthur A. Houghton Jr., 1970",
-      "caption": "A manuscript painting of rostam’s fourth labour: he cleaves a witch, ca. 1525.",
+      "caption": "A manuscript painting of Rostam’s fourth labour: he cleaves a witch, ca. 1525.",
       "altText": "Manuscript painting catalogued as \"Rustam's Fourth Course, He Cleaves a Witch\"; detailed visual description pending image review.",
       "altTextStatus": "draft_pending_visual_review",
       "deliveryStatus": "external_reference_only_not_bundled",
@@ -3349,7 +3426,7 @@
       "catalogTitle": "\"Rustam Carrying the King of Mazandaran to Kai Kavus\", Folio from a Shahnama (Book of Kings)",
       "accessionNumber": "20.120.244",
       "creditLine": "The Grinnell Collection, Bequest of William Milne Grinnell, 1920",
-      "caption": "A manuscript painting of rostam carries the king of Mazandaran to Kay Kavus, ca. 1430–40.",
+      "caption": "A manuscript painting of Rostam carries the king of Mazandaran to Kay Kavus, ca. 1430–40.",
       "altText": "Manuscript painting catalogued as \"Rustam Carrying the King of Mazandaran to Kai Kavus\"; detailed visual description pending image review.",
       "altTextStatus": "draft_pending_visual_review",
       "deliveryStatus": "external_reference_only_not_bundled",

@@ -25,7 +25,7 @@
     {
         @* Nothing to show is said the same way whether nothing exists or nothing has been reached yet. *@
         <p class="note" role="status">
-            @T["Places_Empty"]
+            @T["Places_Empty"]<ContentGrowing />
             @if (_continues)
             {
                 <text> @T["Gallery_EmptyHint"] </text><a href="@($"{Site.Collection}#reading")">@T["Reading_Change"]</a>
