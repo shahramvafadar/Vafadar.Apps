@@ -30,6 +30,10 @@ notices are byte-identical to pinned candidate.11; the nuspec differs in its ver
 as in D-683, only the installation is added to `hostedInstallationVersions` of
 `windows.hosted20261116.package.contents.json`. Candidate.11 and its five entry hashes are unchanged, and
 candidate.12 is not a consumer identity.
+On merge commit 947e9a24 the CI job "Windows build" (141874780609) and the ordinary native Windows job
+(141874782178) both received installation 18.12.12412.261, built from source and reproduced every pinned
+entry of candidate.11. The Android job of that run (141874781714) failed while restoring the reviewed Linux
+host image, before any native build and without a change to its inputs; its log was not read.
 [Evidence and limits](../../../src/Apps/Zanance/docs/quality/hosted-installation-18-12-12412-windows-producer.md) (D-1241).
 
 ## Producer request for MSVC 14.52.37025 (candidate.11)

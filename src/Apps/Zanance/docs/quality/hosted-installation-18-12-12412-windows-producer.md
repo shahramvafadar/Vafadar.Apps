@@ -89,4 +89,24 @@ immutable package byte for byte, so it is bound to that package and no new packa
   is the public check runs, their steps and their notices. The producer artifacts stay on GitHub for 14 days.
 * This qualifies a build host for the Windows development build. It is not acceptance of the app, of
   Android or iOS, of key recovery or of a release. The Android package and its pins are unchanged.
-* The ordinary lanes on `main` are recorded below once they were observed.
+
+## Ordinary lanes on main
+
+Merge commit 947e9a24, one check of the public check runs:
+
+* "Windows build" (CI), job 141874780609, received installation 18.12.12412.261 with tool set 14.52.37025
+  and succeeded in every step: it qualified the compiler, selected hosted20261116, built the package from
+  the official sources and reproduced every pinned entry of candidate.11, including its nuspec.
+* "Windows reproducibility and actual protected persistence" (Native cipher candidates), job 141874782178,
+  received the same installation and completed the ordinary native lane: compiler qualification and
+  refusal fixtures, two equal fresh outputs with the diagnostic gate inside each build, every pinned entry
+  of candidate.11 reproduced, diagnostic refusals, fresh-process reopening and the protected workloads.
+* "Official Android slices and stock cipher suite", job 141874781714, failed in the step "Check non-root
+  Linux workspace ownership", which restores the reviewed Linux host image, before any native build. The
+  commit changes no file of that lane (`eng/native/sqlcipher/Linux`, the Android scripts and both locks
+  are unchanged). The log was not read. A probe from the development machine shortly afterwards received
+  HTTP 502 from `snapshot.ubuntu.com` for the `noble-updates` and `noble-security` indexes of the pinned
+  snapshot and HTTP 200 a minute later; this is a plausible cause, not an established one. The gate was not
+  changed. The result of the next run of the lane is recorded in `eng/native/sqlcipher/README.md`.
+* "Android build" and the three browser jobs of Dastan succeeded; "Libraries and tests" and CodeQL for C#
+  were still running at that check.
