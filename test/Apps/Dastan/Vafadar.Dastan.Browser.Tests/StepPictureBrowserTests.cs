@@ -56,7 +56,7 @@ public sealed class StepPictureBrowserTests(IllustratedBrowserSite site) : IClas
         // The illustration belongs to the third part of the story; the reader reads that far.
         await page.GotoAsync($"/{language}/{BrowserSite.Story}");
         await page.Locator(".reading-form input[name=level][value='2']").CheckAsync();
-        await page.Locator(".reading-form button[type=submit]").ClickAsync();
+        await BrowserSite.Sent(page, page.Locator(".reading-form button[type=submit]"), new System.Text.RegularExpressions.Regex($"/{language}/{BrowserSite.Story}#reading$"));
         await page.GotoAsync($"/{language}/{BrowserSite.Story}/story?step=2#reading");
         await page.Locator(".reader-picture img").EvaluateAsync("image => image.complete || new Promise(done => image.onload = done)");
         return page;
