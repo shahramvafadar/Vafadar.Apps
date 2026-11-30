@@ -7,11 +7,12 @@
     "18.11.12306.390",
     "18.11.12315.225",
     "18.11.12328.437",
-    "18.12.12405.243"
+    "18.12.12405.243",
+    "18.12.12412.261"
   ],
   "sdkVersion": "10.0.26100.0",
   "hostedImage": "windows-2025-vs2026",
-  "hostedInventorySource": "https://github.com/actions/runner-images/blob/win25-vs2026/20261116.315/images/windows/Windows2025-VS2026-Readme.md",
+  "hostedInventorySource": "https://github.com/actions/runner-images/blob/win25-vs2026/20261123.321/images/windows/Windows2025-VS2026-Readme.md",
   "toolSetSelection": "Every accepted compiler names the MSVC tool set it belongs to. A host qualifies with exactly one reviewed tool set whose installed cl.exe has the exact reviewed bytes, file version and Microsoft signature. The shared inputs.lock.json keeps naming the first reviewed tool set and is not the source of the tool set that is used.",
   "qualification": "Exact Microsoft-signed executable hash and file version, pinned MSVC/SDK, two fresh native outputs and immutable package entry verification. Actual producer provenance stays outside the portable package manifest.",
   "compilers": [
