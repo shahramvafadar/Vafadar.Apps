@@ -52,9 +52,10 @@
   --radius-full: 999px;
   --measure: 44rem;
 
-  /* The width of a page that shows things side by side, the smallest height of what a finger presses, and
+  /* The width of every page (D-108): one width for the whole site, wide enough to use a large screen. The
+     measure above is only for the fields of a form. Then the smallest height of what a finger presses, and
      the height of the bar of the main ways at the foot of a phone. */
-  --measure-wide: 72rem;
+  --measure-wide: 96rem;
   --target: 2.75rem;
   --bar: 3.75rem;
 
@@ -187,9 +188,9 @@ p + p {
 
 /* --- Frame of every page --- */
 
-/* A page is as wide as its head, so that a wide screen is used: cards, tables and drawings stand side by side
-   and take the room. What is read as running text keeps the measure of text – a line longer than that is hard
-   to follow – and so do the fields of a form. */
+/* Every page is as wide as its head, and that width is the same on every page (D-108): a wide screen is used,
+   and the text, the cards, the tables and the drawings take the whole width of the page. Only the fields of
+   a form keep a narrower measure – a box to type in does not need the width of a screen. */
 .site-header,
 main,
 .site-footer {
@@ -199,7 +200,7 @@ main,
   padding-inline: var(--space-4);
 }
 
-main :is(p, li, dd, blockquote, figcaption, form, fieldset) {
+main :is(form, fieldset) {
   max-inline-size: var(--measure);
 }
 
@@ -514,7 +515,7 @@ main:focus {
 
 .cards {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(min(100%, 17rem), 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr));
   gap: var(--space-3);
   margin: 0;
 }
@@ -590,6 +591,12 @@ main:focus {
   border-radius: var(--radius);
   background: var(--surface-raised);
   overflow: hidden;
+}
+
+/* In a card that a large screen makes wide (D-108), the picture is wide too, not a square as high as the card is
+   wide. */
+.card.way .profile-picture {
+  aspect-ratio: 16 / 10;
 }
 
 .profile-picture img {
@@ -685,7 +692,7 @@ main:focus {
 }
 
 .picture-cards {
-  grid-template-columns: repeat(auto-fill, minmax(min(100%, 14rem), 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr));
   gap: var(--space-4);
 }
 
@@ -889,14 +896,8 @@ details.more-cards {
   margin-block-start: var(--space-6);
 }
 
-/* Where a visitor begins (step 20.7). The page is wider than a page of text: it shows things side by side.
-   What is read – the words of the hero, a note – keeps the measure of text. */
-main:has(> .discover) {
-  max-inline-size: var(--measure-wide);
-}
-
+/* Where a visitor begins (step 20.7): as wide as every page (D-108). */
 .discover .hero {
-  max-inline-size: var(--measure);
   padding-block: var(--space-6) var(--space-4);
 }
 
@@ -2335,15 +2336,8 @@ a.tl-bar:focus-visible,
 
 /* --- The stage of a chart (D-040, ADR 0008): the whole page for the chart, steps at its four sides --- */
 
-/* A page with a stage is as wide as the window; what is to be read keeps the width of a column of text. */
-main:has(> .stage) {
-  max-inline-size: none;
-}
-
-main:has(> .stage) > :not(.stage) {
-  max-inline-size: var(--measure);
-  margin-inline: auto;
-}
+/* A page with a stage is as wide as every other page (D-108); the stage and what is read above and below it
+   take its whole width. */
 
 /* The stage is as high as the window: scrolled to, the chart and its four sides fill the screen. */
 .stage {
@@ -3262,14 +3256,14 @@ main details > summary {
 
 /* What who runs the site tells everybody, on every page. */
 .announcement {
-  padding: var(--space-3) var(--space-4);
+  padding: var(--space-3) max(var(--space-4), calc((100% - var(--measure-wide)) / 2 + var(--space-4)));
   border-block-end: 1px solid var(--border);
   background: var(--surface);
   font-weight: 600;
 }
 
 .announcement p {
-  max-inline-size: var(--measure, 70ch);
+  max-inline-size: var(--measure-wide);
   margin: 0 auto;
 }
 
@@ -3296,7 +3290,8 @@ main details > summary {
   flex-wrap: wrap;
   align-items: center;
   gap: var(--space-2) var(--space-4);
-  padding: var(--space-3) var(--space-4);
+  /* The band reaches across the window; its words and its button stand where the page stands (D-108). */
+  padding: var(--space-3) max(var(--space-4), calc((100% - var(--measure-wide)) / 2 + var(--space-4)));
   border-block-end: 1px solid var(--border);
   background: var(--surface-raised);
 }
@@ -3348,7 +3343,7 @@ main details > summary {
 }
 
 .legal {
-  max-inline-size: 42rem;
+  max-inline-size: none;
 }
 
 /* The years of a gallery by time, and an album: a name above its photographs (step 16.10). */
@@ -3792,20 +3787,8 @@ dastan-timeline,
   font-weight: 600;
 }
 
-/* A page with a timeline is as wide as the window, like a page with a stage: the still chart in it and the
-   views that are moved take the width, what is to be read keeps the width of a column of text. */
-main:has(> dastan-timeline) {
-  max-inline-size: none;
-}
-
-main:has(> dastan-timeline) > :not(dastan-timeline),
-dastan-timeline > .tlv-tools,
-dastan-timeline > .tlv-still > :not(.stage),
-.tlv-live > :not([data-timeline-views]),
-.tlv-view > :not(.tlv-frame) {
-  max-inline-size: var(--measure);
-  margin-inline: auto;
-}
+/* A page with a timeline is as wide as every other page (D-108): the chart, its tools, the kinds to choose
+   and what is read about it take the whole width of the page. */
 
 /* The ways on from what is chosen in a graph (R-EXP-05): links that look like the buttons beside them. */
 .graph-tools .graph-on:not([hidden]) {
@@ -3903,7 +3886,7 @@ dastan-timeline > .tlv-still > :not(.stage),
 }
 
 .compare-cards {
-  grid-template-columns: repeat(auto-fill, minmax(min(100%, 22rem), 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr));
 }
 
 .compare-card h3 {
@@ -3968,7 +3951,7 @@ main .compare-pick {
 
 .compare-options {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(min(100%, 14rem), 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr));
   gap: var(--space-1) var(--space-3);
   margin: 0;
   padding: 0;
@@ -4297,10 +4280,16 @@ ul.statements > li {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  justify-content: space-between;
   gap: var(--space-1) var(--space-4);
   padding: var(--space-2) var(--space-4);
   max-inline-size: none;
+}
+
+/* What a row says stands together at its start; only the way to its sources goes to its end (D-108), so that a
+   row as wide as a large screen does not put its name and what describes it at two ends of the page. */
+ul.statements > li > .evidence-link,
+ul.statements > li > :has(> .evidence-link) {
+  margin-inline-start: auto;
 }
 
 ul.statements > li + li {
@@ -4339,7 +4328,6 @@ ul.statements .evidence-link {
 /* --- The story read one step at a time (D-095): where the reader is, the step, the way on and back --- */
 
 .reader {
-  max-inline-size: var(--measure);
   scroll-margin-block-start: var(--space-4);
 }
 
@@ -4378,8 +4366,53 @@ ul.statements .evidence-link {
   font-size: var(--step-2);
 }
 
-.reader-step > p:not(.meta):not(.note) {
+.reader-text > p:not(.meta):not(.note),
+.reader-text .telling p {
   font-size: var(--step-1);
+}
+
+/* A step told in full: its paragraphs with room between them. */
+.telling p {
+  margin-block: 0 var(--space-4);
+}
+
+/* A step with a picture of it (D-108): the text and the picture half and half on a wide screen, the picture
+   above the text on a narrow one. The picture keeps its proportions and is never cut. */
+.reader-step.with-picture {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: var(--space-6);
+  align-items: start;
+}
+
+.reader-picture {
+  margin: 0;
+}
+
+.reader-picture img {
+  display: block;
+  inline-size: 100%;
+  block-size: auto;
+  max-block-size: 80dvb;
+  object-fit: contain;
+  border-radius: var(--radius);
+  background: var(--surface-sunken);
+}
+
+.reader-picture figcaption {
+  margin-block-start: var(--space-2);
+  font-size: var(--step--1);
+  color: var(--text-muted);
+}
+
+@media (max-width: 60rem) {
+  .reader-step.with-picture {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .reader-step.with-picture .reader-picture {
+    order: -1;
+  }
 }
 
 .reader-nav {

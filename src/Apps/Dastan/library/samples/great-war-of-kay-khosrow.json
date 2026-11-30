@@ -2367,7 +2367,9 @@
         "character-kay-khosrow",
         "character-afrasiab"
       ],
-      "depictedEventIds": [],
+      "depictedEventIds": [
+        "event-14"
+      ],
       "depictedContext": {
         "kind": "later_artwork_of_literary_narrative",
         "worldId": "world-shahnameh",
@@ -2510,7 +2512,9 @@
         "character-kay-khosrow",
         "character-shideh"
       ],
-      "depictedEventIds": [],
+      "depictedEventIds": [
+        "event-04"
+      ],
       "depictedContext": {
         "kind": "later_artwork_of_literary_narrative",
         "worldId": "world-shahnameh",
@@ -2582,7 +2586,9 @@
         "character-kay-khosrow",
         "character-afrasiab"
       ],
-      "depictedEventIds": [],
+      "depictedEventIds": [
+        "event-09"
+      ],
       "depictedContext": {
         "kind": "later_artwork_of_literary_narrative",
         "worldId": "world-shahnameh",
@@ -2654,7 +2660,9 @@
         "character-kay-khosrow",
         "character-king-of-makran"
       ],
-      "depictedEventIds": [],
+      "depictedEventIds": [
+        "event-10"
+      ],
       "depictedContext": {
         "kind": "later_artwork_of_literary_narrative",
         "worldId": "world-shahnameh",

@@ -45,7 +45,7 @@ as words for a screen reader.
 | `--shadow-1`, `--shadow-2` | A card that lies on the page; a panel that lies above it |
 | `--radius-s`, `--radius-l`, `--radius-full` | Corners of small things, of large ones, of a chip |
 | `--step--2` | The smallest text: the words under a drawing in the bar |
-| `--measure-wide` | The width of a page that shows things side by side (72 rem) |
+| `--measure-wide` | The width of every page (96 rem since D-108; 72 rem before) |
 | `--target` | The smallest height of what a finger presses (44 px) |
 | `--bar`, `--bar-space` | The height of the bar of the ways, and the room it takes: none in a wide window |
 

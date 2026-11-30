@@ -534,6 +534,7 @@ that entity (`dated`). A relation of the story has no `time`: what a story tells
 | `spoilerLevel` | The stage |
 | `reviewStatus` | `source_backed_editorial_review_pending`; after the review of the editors `reviewed` or `disputed`; taken back by the editors `withdrawn` – see "Disputed and withdrawn statements" |
 | `grouping` | Optional: `editorial_beat_may_condense_multiple_scenes`, when the step stands for several scenes |
+| `telling` | Optional: the step told in full, two to four paragraphs separated by an empty line (`\n\n`), in your own words from the step's sources (D-108). The reader of the story shows it in place of the summary; it may tell nothing of a later reading stage. A translation translates it like the summary |
 
 An association has `entityId`, `role` (in words: "traveler searching for Rakhsh") and `presence`:
 `acts_in_selected_scenes`, `involved_in_selected_scenes`, `setting` (a place or region is always this),

@@ -1235,7 +1235,9 @@
         "character-rostam",
         "character-rakhsh"
       ],
-      "depictedEventIds": [],
+      "depictedEventIds": [
+        "event-05"
+      ],
       "depictedContext": {
         "kind": "later_artwork_of_literary_narrative",
         "worldId": "world-shahnameh",
@@ -1307,7 +1309,9 @@
         "character-rostam",
         "character-shaghad"
       ],
-      "depictedEventIds": [],
+      "depictedEventIds": [
+        "event-07"
+      ],
       "depictedContext": {
         "kind": "later_artwork_of_literary_narrative",
         "worldId": "world-shahnameh",
@@ -1379,7 +1383,9 @@
         "character-rostam",
         "character-shaghad"
       ],
-      "depictedEventIds": [],
+      "depictedEventIds": [
+        "event-07"
+      ],
       "depictedContext": {
         "kind": "later_artwork_of_literary_narrative",
         "worldId": "world-shahnameh",
@@ -1451,7 +1457,9 @@
         "character-rostam",
         "character-shaghad"
       ],
-      "depictedEventIds": [],
+      "depictedEventIds": [
+        "event-07"
+      ],
       "depictedContext": {
         "kind": "later_artwork_of_literary_narrative",
         "worldId": "world-shahnameh",

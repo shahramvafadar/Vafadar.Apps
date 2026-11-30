@@ -51,6 +51,11 @@ for Dastan is added here in the same commit as the work it came with.
   collections, 7 comparisons, the kinds and the project's own media in `published/`, without a review statement by
   statement; the records of review say so. Never edit `published/` by hand. Content written or corrected later goes
   into `library/` and becomes public only through a review and the next revision, as ADR 0009 says.
+* **One width, used whole** (2026-11-30, D-108): every page has the same width (`--measure-wide`, 96 rem), and
+  what is on it – text, notes, cards, the step of a story, a comparison and its tools – takes that whole width.
+  Only the fields of a form stay narrower. Do not hold a block of text to a column in the middle of a page, and do
+  not give a grid of cards empty columns. Look at a changed page at 1,920 px as well, not only up to 1,280 px:
+  `WidePageBrowserTests` asks it of every page, a person still has to look.
 * **An empty place says why** (2026-11-30, D-105): where content is not there yet, the page says that this is no
   fault of the site and that the library is still growing (`ContentGrowing`); a reader who went on and finds no new
   step is told that they moved on and that this part is still being filled. A visitor must never have to wonder
@@ -224,8 +229,8 @@ of this file that says otherwise**:
 
 ## 5. Checking the running app
 
-Check every visible change before reporting it: English and Persian; light and dark; 360 px, 412 px and a wide
-window; keyboard only. Report what was checked and how, what was not, and what failed. A simulated width is not a
+Check every visible change before reporting it: English and Persian; light and dark; 360 px, 412 px, 1,280 px and
+1,920 px; keyboard only. Report what was checked and how, what was not, and what failed. A simulated width is not a
 phone, and a valid manifest is not an installation.
 
 The journey is also checked by tests in a browser (`Vafadar.Dastan.Browser.Tests`, see the README): run them after a

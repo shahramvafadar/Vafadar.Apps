@@ -2475,7 +2475,9 @@
       "depictedEntityIds": [
         "character-kay-kavus"
       ],
-      "depictedEventIds": [],
+      "depictedEventIds": [
+        "event-20"
+      ],
       "depictedContext": {
         "kind": "later_artwork_of_literary_narrative",
         "worldId": "world-shahnameh",
@@ -2547,7 +2549,9 @@
         "character-kay-kavus",
         "character-eagles"
       ],
-      "depictedEventIds": [],
+      "depictedEventIds": [
+        "event-19"
+      ],
       "depictedContext": {
         "kind": "later_artwork_of_literary_narrative",
         "worldId": "world-shahnameh",

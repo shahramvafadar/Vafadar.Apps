@@ -1528,7 +1528,9 @@
       "depictedEntityIds": [
         "character-esfandiar"
       ],
-      "depictedEventIds": [],
+      "depictedEventIds": [
+        "event-02"
+      ],
       "depictedContext": {
         "kind": "later_artwork_of_literary_narrative",
         "worldId": "world-shahnameh",
@@ -1600,7 +1602,9 @@
         "character-esfandiar",
         "character-dragon-of-the-third-stage"
       ],
-      "depictedEventIds": [],
+      "depictedEventIds": [
+        "event-03"
+      ],
       "depictedContext": {
         "kind": "later_artwork_of_literary_narrative",
         "worldId": "world-shahnameh",
@@ -1672,7 +1676,9 @@
         "character-esfandiar",
         "character-dragon-of-the-third-stage"
       ],
-      "depictedEventIds": [],
+      "depictedEventIds": [
+        "event-03"
+      ],
       "depictedContext": {
         "kind": "later_artwork_of_literary_narrative",
         "worldId": "world-shahnameh",
@@ -1744,7 +1750,9 @@
         "character-esfandiar",
         "character-witch-of-the-fourth-stage"
       ],
-      "depictedEventIds": [],
+      "depictedEventIds": [
+        "event-04"
+      ],
       "depictedContext": {
         "kind": "later_artwork_of_literary_narrative",
         "worldId": "world-shahnameh",
@@ -1816,7 +1824,9 @@
         "character-esfandiar",
         "character-witch-of-the-fourth-stage"
       ],
-      "depictedEventIds": [],
+      "depictedEventIds": [
+        "event-04"
+      ],
       "depictedContext": {
         "kind": "later_artwork_of_literary_narrative",
         "worldId": "world-shahnameh",
@@ -1888,7 +1898,9 @@
         "character-esfandiar",
         "character-simorgh-of-the-fifth-stage"
       ],
-      "depictedEventIds": [],
+      "depictedEventIds": [
+        "event-05"
+      ],
       "depictedContext": {
         "kind": "later_artwork_of_literary_narrative",
         "worldId": "world-shahnameh",
@@ -2017,7 +2029,9 @@
       "depictedEntityIds": [
         "character-esfandiar"
       ],
-      "depictedEventIds": [],
+      "depictedEventIds": [
+        "event-06"
+      ],
       "depictedContext": {
         "kind": "later_artwork_of_literary_narrative",
         "worldId": "world-shahnameh",

@@ -2730,7 +2730,9 @@
         "character-rostam",
         "character-white-demon"
       ],
-      "depictedEventIds": [],
+      "depictedEventIds": [
+        "event-17"
+      ],
       "depictedContext": {
         "kind": "later_artwork_of_literary_narrative",
         "worldId": "world-shahnameh",
@@ -2798,7 +2800,9 @@
         "character-rostam",
         "character-white-demon"
       ],
-      "depictedEventIds": [],
+      "depictedEventIds": [
+        "event-17"
+      ],
       "depictedContext": {
         "kind": "later_artwork_of_literary_narrative",
         "worldId": "world-shahnameh",
@@ -2870,7 +2874,9 @@
         "character-rostam",
         "character-white-demon"
       ],
-      "depictedEventIds": [],
+      "depictedEventIds": [
+        "event-17"
+      ],
       "depictedContext": {
         "kind": "later_artwork_of_literary_narrative",
         "worldId": "world-shahnameh",
@@ -2942,7 +2948,9 @@
         "character-rostam",
         "character-white-demon"
       ],
-      "depictedEventIds": [],
+      "depictedEventIds": [
+        "event-17"
+      ],
       "depictedContext": {
         "kind": "later_artwork_of_literary_narrative",
         "worldId": "world-shahnameh",
@@ -3013,7 +3021,9 @@
       "depictedEntityIds": [
         "character-rakhsh"
       ],
-      "depictedEventIds": [],
+      "depictedEventIds": [
+        "event-08"
+      ],
       "depictedContext": {
         "kind": "later_artwork_of_literary_narrative",
         "worldId": "world-shahnameh",
@@ -3085,7 +3095,9 @@
         "character-rakhsh",
         "character-rostam"
       ],
-      "depictedEventIds": [],
+      "depictedEventIds": [
+        "event-08"
+      ],
       "depictedContext": {
         "kind": "later_artwork_of_literary_narrative",
         "worldId": "world-shahnameh",
@@ -3153,7 +3165,9 @@
         "character-rakhsh",
         "character-rostam"
       ],
-      "depictedEventIds": [],
+      "depictedEventIds": [
+        "event-08"
+      ],
       "depictedContext": {
         "kind": "later_artwork_of_literary_narrative",
         "worldId": "world-shahnameh",
@@ -3225,7 +3239,9 @@
         "character-rostam",
         "character-ram"
       ],
-      "depictedEventIds": [],
+      "depictedEventIds": [
+        "event-09"
+      ],
       "depictedContext": {
         "kind": "later_artwork_of_literary_narrative",
         "worldId": "world-shahnameh",
@@ -3297,7 +3313,9 @@
         "character-rostam",
         "character-dragon"
       ],
-      "depictedEventIds": [],
+      "depictedEventIds": [
+        "event-10"
+      ],
       "depictedContext": {
         "kind": "later_artwork_of_literary_narrative",
         "worldId": "world-shahnameh",
@@ -3369,7 +3387,9 @@
         "character-rostam",
         "character-witch"
       ],
-      "depictedEventIds": [],
+      "depictedEventIds": [
+        "event-11"
+      ],
       "depictedContext": {
         "kind": "later_artwork_of_literary_narrative",
         "worldId": "world-shahnameh",
@@ -3442,7 +3462,9 @@
         "character-king-of-mazandaran",
         "character-kay-kavus"
       ],
-      "depictedEventIds": [],
+      "depictedEventIds": [
+        "event-25"
+      ],
       "depictedContext": {
         "kind": "later_artwork_of_literary_narrative",
         "worldId": "world-shahnameh",
@@ -3515,7 +3537,9 @@
         "character-king-of-mazandaran",
         "character-kay-kavus"
       ],
-      "depictedEventIds": [],
+      "depictedEventIds": [
+        "event-25"
+      ],
       "depictedContext": {
         "kind": "later_artwork_of_literary_narrative",
         "worldId": "world-shahnameh",

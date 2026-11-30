@@ -1759,7 +1759,9 @@
         "character-rostam",
         "character-ashkbus"
       ],
-      "depictedEventIds": [],
+      "depictedEventIds": [
+        "event-14"
+      ],
       "depictedContext": {
         "kind": "later_artwork_of_literary_narrative",
         "worldId": "world-shahnameh",
@@ -1830,7 +1832,9 @@
       "depictedEntityIds": [
         "character-bazur"
       ],
-      "depictedEventIds": [],
+      "depictedEventIds": [
+        "event-06"
+      ],
       "depictedContext": {
         "kind": "later_artwork_of_literary_narrative",
         "worldId": "world-shahnameh",
@@ -1902,7 +1906,9 @@
         "character-rostam",
         "character-ashkbus"
       ],
-      "depictedEventIds": [],
+      "depictedEventIds": [
+        "event-14"
+      ],
       "depictedContext": {
         "kind": "later_artwork_of_literary_narrative",
         "worldId": "world-shahnameh",
@@ -1974,7 +1980,9 @@
         "character-rostam",
         "character-ashkbus"
       ],
-      "depictedEventIds": [],
+      "depictedEventIds": [
+        "event-14"
+      ],
       "depictedContext": {
         "kind": "later_artwork_of_literary_narrative",
         "worldId": "world-shahnameh",
@@ -2046,7 +2054,9 @@
         "character-tus",
         "character-human"
       ],
-      "depictedEventIds": [],
+      "depictedEventIds": [
+        "event-05"
+      ],
       "depictedContext": {
         "kind": "later_artwork_of_literary_narrative",
         "worldId": "world-shahnameh",

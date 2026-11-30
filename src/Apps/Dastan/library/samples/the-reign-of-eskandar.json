@@ -1460,7 +1460,9 @@
       "depictedEntityIds": [
         "character-eskandar"
       ],
-      "depictedEventIds": [],
+      "depictedEventIds": [
+        "event-12"
+      ],
       "depictedContext": {
         "kind": "later_artwork_of_literary_narrative",
         "worldId": "world-shahnameh",
@@ -1531,7 +1533,9 @@
       "depictedEntityIds": [
         "character-khezr"
       ],
-      "depictedEventIds": [],
+      "depictedEventIds": [
+        "event-08"
+      ],
       "depictedContext": {
         "kind": "later_artwork_of_literary_narrative",
         "worldId": "world-shahnameh",
@@ -1740,7 +1744,9 @@
       "depictedEntityIds": [
         "character-eskandar"
       ],
-      "depictedEventIds": [],
+      "depictedEventIds": [
+        "event-07"
+      ],
       "depictedContext": {
         "kind": "later_artwork_of_literary_narrative",
         "worldId": "world-shahnameh",

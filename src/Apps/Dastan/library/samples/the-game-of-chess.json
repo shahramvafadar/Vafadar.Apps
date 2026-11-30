@@ -977,7 +977,9 @@
       "depictedEntityIds": [
         "character-bozorgmehr"
       ],
-      "depictedEventIds": [],
+      "depictedEventIds": [
+        "event-02"
+      ],
       "depictedContext": {
         "kind": "later_artwork_of_literary_narrative",
         "worldId": "world-shahnameh",
@@ -1048,7 +1050,9 @@
       "depictedEntityIds": [
         "character-bozorgmehr"
       ],
-      "depictedEventIds": [],
+      "depictedEventIds": [
+        "event-02"
+      ],
       "depictedContext": {
         "kind": "later_artwork_of_literary_narrative",
         "worldId": "world-shahnameh",
@@ -1120,7 +1124,9 @@
         "character-gav",
         "character-talkhand"
       ],
-      "depictedEventIds": [],
+      "depictedEventIds": [
+        "event-05"
+      ],
       "depictedContext": {
         "kind": "later_artwork_of_literary_narrative",
         "worldId": "world-shahnameh",
@@ -1191,7 +1197,9 @@
       "depictedEntityIds": [
         "character-bozorgmehr"
       ],
-      "depictedEventIds": [],
+      "depictedEventIds": [
+        "event-02"
+      ],
       "depictedContext": {
         "kind": "later_artwork_of_literary_narrative",
         "worldId": "world-shahnameh",
@@ -1262,7 +1270,9 @@
       "depictedEntityIds": [
         "character-bozorgmehr"
       ],
-      "depictedEventIds": [],
+      "depictedEventIds": [
+        "event-03"
+      ],
       "depictedContext": {
         "kind": "later_artwork_of_literary_narrative",
         "worldId": "world-shahnameh",
@@ -1334,7 +1344,9 @@
         "character-gav",
         "character-talkhand"
       ],
-      "depictedEventIds": [],
+      "depictedEventIds": [
+        "event-05"
+      ],
       "depictedContext": {
         "kind": "later_artwork_of_literary_narrative",
         "worldId": "world-shahnameh",

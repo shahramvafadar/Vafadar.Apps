@@ -1788,7 +1788,9 @@
       "depictedEntityIds": [
         "character-bahram-v"
       ],
-      "depictedEventIds": [],
+      "depictedEventIds": [
+        "event-05"
+      ],
       "depictedContext": {
         "kind": "later_artwork_of_literary_narrative",
         "worldId": "world-shahnameh",
@@ -1859,7 +1861,9 @@
       "depictedEntityIds": [
         "character-bahram-v"
       ],
-      "depictedEventIds": [],
+      "depictedEventIds": [
+        "event-08"
+      ],
       "depictedContext": {
         "kind": "later_artwork_of_literary_narrative",
         "worldId": "world-shahnameh",
@@ -1930,7 +1934,9 @@
       "depictedEntityIds": [
         "character-bahram-v"
       ],
-      "depictedEventIds": [],
+      "depictedEventIds": [
+        "event-08"
+      ],
       "depictedContext": {
         "kind": "later_artwork_of_literary_narrative",
         "worldId": "world-shahnameh",
@@ -2001,7 +2007,9 @@
       "depictedEntityIds": [
         "character-bahram-v"
       ],
-      "depictedEventIds": [],
+      "depictedEventIds": [
+        "event-08"
+      ],
       "depictedContext": {
         "kind": "later_artwork_of_literary_narrative",
         "worldId": "world-shahnameh",
@@ -2073,7 +2081,9 @@
         "character-bahram-v",
         "character-khaqan-of-bahram-gur"
       ],
-      "depictedEventIds": [],
+      "depictedEventIds": [
+        "event-06"
+      ],
       "depictedContext": {
         "kind": "later_artwork_of_literary_narrative",
         "worldId": "world-shahnameh",
@@ -2145,7 +2155,9 @@
         "character-bahram-v",
         "character-khaqan-of-bahram-gur"
       ],
-      "depictedEventIds": [],
+      "depictedEventIds": [
+        "event-06"
+      ],
       "depictedContext": {
         "kind": "later_artwork_of_literary_narrative",
         "worldId": "world-shahnameh",
@@ -2217,7 +2229,9 @@
         "character-bahram-v",
         "character-shangal-of-bahram-gur"
       ],
-      "depictedEventIds": [],
+      "depictedEventIds": [
+        "event-07"
+      ],
       "depictedContext": {
         "kind": "later_artwork_of_literary_narrative",
         "worldId": "world-shahnameh",

@@ -2296,7 +2296,9 @@
         "character-rostam",
         "character-esfandiar"
       ],
-      "depictedEventIds": [],
+      "depictedEventIds": [
+        "event-11"
+      ],
       "depictedContext": {
         "kind": "later_artwork_of_literary_narrative",
         "worldId": "world-shahnameh",
@@ -2439,7 +2441,9 @@
       "depictedEntityIds": [
         "character-esfandiar"
       ],
-      "depictedEventIds": [],
+      "depictedEventIds": [
+        "event-22"
+      ],
       "depictedContext": {
         "kind": "later_artwork_of_literary_narrative",
         "worldId": "world-shahnameh",
@@ -2580,7 +2584,9 @@
         "character-rostam",
         "character-esfandiar"
       ],
-      "depictedEventIds": [],
+      "depictedEventIds": [
+        "event-14"
+      ],
       "depictedContext": {
         "kind": "later_artwork_of_literary_narrative",
         "worldId": "world-shahnameh",
@@ -2652,7 +2658,9 @@
         "character-rostam",
         "character-esfandiar"
       ],
-      "depictedEventIds": [],
+      "depictedEventIds": [
+        "event-20"
+      ],
       "depictedContext": {
         "kind": "later_artwork_of_literary_narrative",
         "worldId": "world-shahnameh",
@@ -2724,7 +2732,9 @@
         "character-rostam",
         "character-esfandiar"
       ],
-      "depictedEventIds": [],
+      "depictedEventIds": [
+        "event-20"
+      ],
       "depictedContext": {
         "kind": "later_artwork_of_literary_narrative",
         "worldId": "world-shahnameh",

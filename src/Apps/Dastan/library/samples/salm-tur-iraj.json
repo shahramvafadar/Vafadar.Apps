@@ -3410,7 +3410,9 @@
         "character-salm",
         "character-tur"
       ],
-      "depictedEventIds": [],
+      "depictedEventIds": [
+        "event-14"
+      ],
       "depictedContext": {
         "kind": "later_artwork_of_literary_narrative",
         "worldId": "world-shahnameh",
@@ -3482,7 +3484,9 @@
         "character-fereydun",
         "character-manuchehr"
       ],
-      "depictedEventIds": [],
+      "depictedEventIds": [
+        "event-30"
+      ],
       "depictedContext": {
         "kind": "later_artwork_of_literary_narrative",
         "worldId": "world-shahnameh",

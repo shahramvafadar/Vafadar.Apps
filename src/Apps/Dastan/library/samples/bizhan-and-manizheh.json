@@ -1469,7 +1469,9 @@
       "depictedEntityIds": [
         "character-bizhan"
       ],
-      "depictedEventIds": [],
+      "depictedEventIds": [
+        "event-02"
+      ],
       "depictedContext": {
         "kind": "later_artwork_of_literary_narrative",
         "worldId": "world-shahnameh",
@@ -1540,7 +1542,9 @@
       "depictedEntityIds": [
         "character-bizhan"
       ],
-      "depictedEventIds": [],
+      "depictedEventIds": [
+        "event-02"
+      ],
       "depictedContext": {
         "kind": "later_artwork_of_literary_narrative",
         "worldId": "world-shahnameh",
@@ -1611,7 +1615,9 @@
       "depictedEntityIds": [
         "character-bizhan"
       ],
-      "depictedEventIds": [],
+      "depictedEventIds": [
+        "event-02"
+      ],
       "depictedContext": {
         "kind": "later_artwork_of_literary_narrative",
         "worldId": "world-shahnameh",
@@ -1683,7 +1689,9 @@
         "character-bizhan",
         "character-manizheh"
       ],
-      "depictedEventIds": [],
+      "depictedEventIds": [
+        "event-03"
+      ],
       "depictedContext": {
         "kind": "later_artwork_of_literary_narrative",
         "worldId": "world-shahnameh",
@@ -1755,7 +1763,9 @@
         "character-rostam",
         "character-bizhan"
       ],
-      "depictedEventIds": [],
+      "depictedEventIds": [
+        "event-11"
+      ],
       "depictedContext": {
         "kind": "later_artwork_of_literary_narrative",
         "worldId": "world-shahnameh",

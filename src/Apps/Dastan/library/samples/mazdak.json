@@ -642,7 +642,9 @@
         "character-mazdak",
         "character-kesra-anushirvan"
       ],
-      "depictedEventIds": [],
+      "depictedEventIds": [
+        "event-06"
+      ],
       "depictedContext": {
         "kind": "later_artwork_of_literary_narrative",
         "worldId": "world-shahnameh",

@@ -793,7 +793,9 @@
         "character-rostam",
         "character-akvan"
       ],
-      "depictedEventIds": [],
+      "depictedEventIds": [
+        "event-04"
+      ],
       "depictedContext": {
         "kind": "later_artwork_of_literary_narrative",
         "worldId": "world-shahnameh",

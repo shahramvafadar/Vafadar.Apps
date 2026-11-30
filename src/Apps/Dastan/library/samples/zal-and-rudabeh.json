@@ -3083,7 +3083,9 @@
         "character-sam",
         "character-zal"
       ],
-      "depictedEventIds": [],
+      "depictedEventIds": [
+        "event-01"
+      ],
       "depictedContext": {
         "kind": "later_artwork_of_literary_narrative",
         "worldId": "world-shahnameh",
@@ -3155,7 +3157,9 @@
         "character-zal",
         "character-simorgh"
       ],
-      "depictedEventIds": [],
+      "depictedEventIds": [
+        "event-03"
+      ],
       "depictedContext": {
         "kind": "later_artwork_of_literary_narrative",
         "worldId": "world-shahnameh",
@@ -3227,7 +3231,9 @@
         "character-rostam",
         "character-rudabeh"
       ],
-      "depictedEventIds": [],
+      "depictedEventIds": [
+        "event-33"
+      ],
       "depictedContext": {
         "kind": "later_artwork_of_literary_narrative",
         "worldId": "world-shahnameh",
@@ -3299,7 +3305,9 @@
         "character-sam",
         "character-rostam"
       ],
-      "depictedEventIds": [],
+      "depictedEventIds": [
+        "event-34"
+      ],
       "depictedContext": {
         "kind": "later_artwork_of_literary_narrative",
         "worldId": "world-shahnameh",
@@ -3442,7 +3450,9 @@
         "character-simorgh",
         "character-sam"
       ],
-      "depictedEventIds": [],
+      "depictedEventIds": [
+        "event-05"
+      ],
       "depictedContext": {
         "kind": "later_artwork_of_literary_narrative",
         "worldId": "world-shahnameh",
@@ -3510,7 +3520,9 @@
         "character-rudabeh",
         "character-zal"
       ],
-      "depictedEventIds": [],
+      "depictedEventIds": [
+        "event-14"
+      ],
       "depictedContext": {
         "kind": "later_artwork_of_literary_narrative",
         "worldId": "world-shahnameh",
@@ -3581,7 +3593,9 @@
       "depictedEntityIds": [
         "character-maids-of-rudabeh"
       ],
-      "depictedEventIds": [],
+      "depictedEventIds": [
+        "event-13"
+      ],
       "depictedContext": {
         "kind": "later_artwork_of_literary_narrative",
         "worldId": "world-shahnameh",
@@ -3653,7 +3667,9 @@
         "character-mehrab",
         "character-sindokht"
       ],
-      "depictedEventIds": [],
+      "depictedEventIds": [
+        "event-19"
+      ],
       "depictedContext": {
         "kind": "later_artwork_of_literary_narrative",
         "worldId": "world-shahnameh",
@@ -3725,7 +3741,9 @@
         "character-sam",
         "character-sindokht"
       ],
-      "depictedEventIds": [],
+      "depictedEventIds": [
+        "event-25"
+      ],
       "depictedContext": {
         "kind": "later_artwork_of_literary_narrative",
         "worldId": "world-shahnameh",
@@ -3797,7 +3815,9 @@
         "character-manuchehr",
         "character-sam"
       ],
-      "depictedEventIds": [],
+      "depictedEventIds": [
+        "event-22"
+      ],
       "depictedContext": {
         "kind": "later_artwork_of_literary_narrative",
         "worldId": "world-shahnameh",
@@ -3869,7 +3889,9 @@
         "character-zal",
         "character-sam"
       ],
-      "depictedEventIds": [],
+      "depictedEventIds": [
+        "event-23"
+      ],
       "depictedContext": {
         "kind": "later_artwork_of_literary_narrative",
         "worldId": "world-shahnameh",
@@ -3941,7 +3963,9 @@
         "character-zal",
         "character-manuchehr"
       ],
-      "depictedEventIds": [],
+      "depictedEventIds": [
+        "event-26"
+      ],
       "depictedContext": {
         "kind": "later_artwork_of_literary_narrative",
         "worldId": "world-shahnameh",
@@ -4012,7 +4036,9 @@
       "depictedEntityIds": [
         "character-zal"
       ],
-      "depictedEventIds": [],
+      "depictedEventIds": [
+        "event-15"
+      ],
       "depictedContext": {
         "kind": "later_artwork_of_literary_narrative",
         "worldId": "world-shahnameh",
@@ -4083,7 +4109,9 @@
       "depictedEntityIds": [
         "character-zal"
       ],
-      "depictedEventIds": [],
+      "depictedEventIds": [
+        "event-28"
+      ],
       "depictedContext": {
         "kind": "later_artwork_of_literary_narrative",
         "worldId": "world-shahnameh",
@@ -4154,7 +4182,9 @@
       "depictedEntityIds": [
         "character-zal"
       ],
-      "depictedEventIds": [],
+      "depictedEventIds": [
+        "event-27"
+      ],
       "depictedContext": {
         "kind": "later_artwork_of_literary_narrative",
         "worldId": "world-shahnameh",

@@ -2589,7 +2589,9 @@
         "character-rohham",
         "character-barman"
       ],
-      "depictedEventIds": [],
+      "depictedEventIds": [
+        "event-11"
+      ],
       "depictedContext": {
         "kind": "later_artwork_of_literary_narrative",
         "worldId": "world-shahnameh",
@@ -2661,7 +2663,9 @@
         "character-bizhan",
         "character-ruyin"
       ],
-      "depictedEventIds": [],
+      "depictedEventIds": [
+        "event-11"
+      ],
       "depictedContext": {
         "kind": "later_artwork_of_literary_narrative",
         "worldId": "world-shahnameh",
@@ -2733,7 +2737,9 @@
         "character-borteh",
         "character-kohram"
       ],
-      "depictedEventIds": [],
+      "depictedEventIds": [
+        "event-12"
+      ],
       "depictedContext": {
         "kind": "later_artwork_of_literary_narrative",
         "worldId": "world-shahnameh",
@@ -2805,7 +2811,9 @@
         "character-gudarz",
         "character-piran"
       ],
-      "depictedEventIds": [],
+      "depictedEventIds": [
+        "event-13"
+      ],
       "depictedContext": {
         "kind": "later_artwork_of_literary_narrative",
         "worldId": "world-shahnameh",
@@ -2878,7 +2886,9 @@
         "character-lahhak",
         "character-farshidvard"
       ],
-      "depictedEventIds": [],
+      "depictedEventIds": [
+        "event-15"
+      ],
       "depictedContext": {
         "kind": "later_artwork_of_literary_narrative",
         "worldId": "world-shahnameh",
@@ -2951,7 +2961,9 @@
         "character-lahhak",
         "character-farshidvard"
       ],
-      "depictedEventIds": [],
+      "depictedEventIds": [
+        "event-15"
+      ],
       "depictedContext": {
         "kind": "later_artwork_of_literary_narrative",
         "worldId": "world-shahnameh",

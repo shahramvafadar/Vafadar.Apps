@@ -3817,7 +3817,9 @@
       "depictedEntityIds": [
         "character-siavash"
       ],
-      "depictedEventIds": [],
+      "depictedEventIds": [
+        "event-11"
+      ],
       "depictedContext": {
         "kind": "later_artwork_of_literary_narrative",
         "worldId": "world-shahnameh",
@@ -3889,7 +3891,9 @@
         "character-siavash",
         "character-afrasiab"
       ],
-      "depictedEventIds": [],
+      "depictedEventIds": [
+        "event-21"
+      ],
       "depictedContext": {
         "kind": "later_artwork_of_literary_narrative",
         "worldId": "world-shahnameh",
@@ -3957,7 +3961,9 @@
         "character-siavash",
         "character-farangis"
       ],
-      "depictedEventIds": [],
+      "depictedEventIds": [
+        "event-30"
+      ],
       "depictedContext": {
         "kind": "later_artwork_of_literary_narrative",
         "worldId": "world-shahnameh",
@@ -4102,7 +4108,9 @@
         "character-sudabeh",
         "character-kay-kavus"
       ],
-      "depictedEventIds": [],
+      "depictedEventIds": [
+        "event-08"
+      ],
       "depictedContext": {
         "kind": "later_artwork_of_literary_narrative",
         "worldId": "world-shahnameh",
@@ -4175,7 +4183,9 @@
         "character-sudabeh",
         "character-kay-kavus"
       ],
-      "depictedEventIds": [],
+      "depictedEventIds": [
+        "event-10"
+      ],
       "depictedContext": {
         "kind": "later_artwork_of_literary_narrative",
         "worldId": "world-shahnameh",
@@ -4247,7 +4257,9 @@
         "character-kay-kavus",
         "character-siavash"
       ],
-      "depictedEventIds": [],
+      "depictedEventIds": [
+        "event-18"
+      ],
       "depictedContext": {
         "kind": "later_artwork_of_literary_narrative",
         "worldId": "world-shahnameh",
@@ -4319,7 +4331,9 @@
         "character-siavash",
         "character-afrasiab"
       ],
-      "depictedEventIds": [],
+      "depictedEventIds": [
+        "event-21"
+      ],
       "depictedContext": {
         "kind": "later_artwork_of_literary_narrative",
         "worldId": "world-shahnameh",
@@ -4391,7 +4405,9 @@
         "character-siavash",
         "character-jarira"
       ],
-      "depictedEventIds": [],
+      "depictedEventIds": [
+        "event-22"
+      ],
       "depictedContext": {
         "kind": "later_artwork_of_literary_narrative",
         "worldId": "world-shahnameh",
@@ -4463,7 +4479,9 @@
         "character-siavash",
         "character-farangis"
       ],
-      "depictedEventIds": [],
+      "depictedEventIds": [
+        "event-23"
+      ],
       "depictedContext": {
         "kind": "later_artwork_of_literary_narrative",
         "worldId": "world-shahnameh",
@@ -4535,7 +4553,9 @@
         "character-rostam",
         "character-kay-kavus"
       ],
-      "depictedEventIds": [],
+      "depictedEventIds": [
+        "event-35"
+      ],
       "depictedContext": {
         "kind": "later_artwork_of_literary_narrative",
         "worldId": "world-shahnameh",

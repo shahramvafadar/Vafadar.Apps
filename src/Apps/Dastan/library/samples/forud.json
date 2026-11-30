@@ -3650,7 +3650,9 @@
         "character-bizhan",
         "character-forud"
       ],
-      "depictedEventIds": [],
+      "depictedEventIds": [
+        "event-14"
+      ],
       "depictedContext": {
         "kind": "later_artwork_of_literary_narrative",
         "worldId": "world-shahnameh",
@@ -3721,7 +3723,9 @@
       "depictedEntityIds": [
         "character-forud"
       ],
-      "depictedEventIds": [],
+      "depictedEventIds": [
+        "event-16"
+      ],
       "depictedContext": {
         "kind": "later_artwork_of_literary_narrative",
         "worldId": "world-shahnameh",
@@ -3793,7 +3797,9 @@
         "character-forud",
         "character-jarira"
       ],
-      "depictedEventIds": [],
+      "depictedEventIds": [
+        "event-18"
+      ],
       "depictedContext": {
         "kind": "later_artwork_of_literary_narrative",
         "worldId": "world-shahnameh",
@@ -3865,7 +3871,9 @@
         "character-giv",
         "character-tazhav"
       ],
-      "depictedEventIds": [],
+      "depictedEventIds": [
+        "event-31"
+      ],
       "depictedContext": {
         "kind": "later_artwork_of_literary_narrative",
         "worldId": "world-shahnameh",
@@ -3937,7 +3945,9 @@
         "character-bahram-pahlavan",
         "character-rivniz"
       ],
-      "depictedEventIds": [],
+      "depictedEventIds": [
+        "event-29"
+      ],
       "depictedContext": {
         "kind": "later_artwork_of_literary_narrative",
         "worldId": "world-shahnameh",
@@ -4008,7 +4018,9 @@
       "depictedEntityIds": [
         "character-tus"
       ],
-      "depictedEventIds": [],
+      "depictedEventIds": [
+        "event-25"
+      ],
       "depictedContext": {
         "kind": "later_artwork_of_literary_narrative",
         "worldId": "world-shahnameh",

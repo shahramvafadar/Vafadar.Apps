@@ -107,7 +107,7 @@ public sealed class EditorialTextsTests : IDisposable
 
         Assert.Equal(["dated", "entities", "events", "media", "relations", "threads"], translated.Keys.Order());
         Assert.True(translated["threads"].Notes);
-        Assert.Equal(["label", "summary"], translated["events"].Fields);
+        Assert.Equal(["label", "summary", "telling"], translated["events"].Fields);
         Assert.True(translated["events"].Roles);
         Assert.Equal(["label", "caption", "altText"], translated["media"].Fields);
         Assert.False(translated["media"].Roles);

@@ -1681,7 +1681,9 @@
         "character-rostam",
         "character-khaqan-of-chin"
       ],
-      "depictedEventIds": [],
+      "depictedEventIds": [
+        "event-09"
+      ],
       "depictedContext": {
         "kind": "later_artwork_of_literary_narrative",
         "worldId": "world-shahnameh",
@@ -1753,7 +1755,9 @@
         "character-rostam",
         "character-kafur"
       ],
-      "depictedEventIds": [],
+      "depictedEventIds": [
+        "event-12"
+      ],
       "depictedContext": {
         "kind": "later_artwork_of_literary_narrative",
         "worldId": "world-shahnameh",

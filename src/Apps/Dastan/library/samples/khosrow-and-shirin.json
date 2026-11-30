@@ -716,7 +716,9 @@
         "character-khosrow-parviz",
         "character-chief-priest-of-khosrow"
       ],
-      "depictedEventIds": [],
+      "depictedEventIds": [
+        "event-03"
+      ],
       "depictedContext": {
         "kind": "later_artwork_of_literary_narrative",
         "worldId": "world-shahnameh",

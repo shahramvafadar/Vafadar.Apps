@@ -44,10 +44,25 @@
                 <p class="meta">@string.Format(CultureInfo.CurrentCulture, T["Story_StepOf"], Visitor.Number(at + 1), Visitor.Number(count))</p>
                 <progress max="@count" value="@(at + 1)" aria-hidden="true"></progress>
             </div>
-            <article class="card reader-step">
-                <p class="meta">@string.Format(CultureInfo.CurrentCulture, T["Step_Number"], Visitor.Number(current.Number))</p>
-                <h2 id="reading-step"><Loc Text="current.Event.Label" /> <DisputedMark Review="current.Event.Review" /></h2>
-                @StepBody(current, $"{_base}?step={current.Number}#reading")
+            @* A step with a picture of it is told beside the picture, half and half on a wide screen (D-108); a step
+               without one takes the whole width. *@
+            @{
+                var picture = Picture(current);
+            }
+            <article class="@(picture is null ? "card reader-step" : "card reader-step with-picture")">
+                <div class="reader-text">
+                    <p class="meta">@string.Format(CultureInfo.CurrentCulture, T["Step_Number"], Visitor.Number(current.Number))</p>
+                    <h2 id="reading-step"><Loc Text="current.Event.Label" /> <DisputedMark Review="current.Event.Review" /></h2>
+                    @StepBody(current, $"{_base}?step={current.Number}#reading", full: true)
+                </div>
+                @if (picture is { } shown)
+                {
+                    var item = shown.Item;
+                    <figure class="reader-picture">
+                        <a href="@($"{Site.Collection}/media/{item.Id}")"><img src="@shown.File" srcset="@MediaAddress.SourceSet(Site.Collection, item, file => Site.ContentFile(file) is not null)" sizes="@(item.Sizes.IsEmpty ? null : "(min-width: 64rem) 48rem, 100vw")" alt="@Visitor.Text(item.AltText ?? item.Label).Value" /></a>
+                        <figcaption><Loc Text="item.Caption" /></figcaption>
+                    </figure>
+                }
             </article>
             <nav class="reader-nav" aria-label="@T["Story_ReaderNav"]">
                 @if (at > 0)
@@ -305,9 +320,33 @@
 
     // What a step says, in the list and in the reading view alike: its summary, who and what are part of it and
     // how, its sources and its pictures. `back` is where the page of its sources leads back to.
-    private RenderFragment StepBody(StoryStep step, string back) => __builder =>
+    // The first picture of the collection that shows a step and whose file the site holds, or null.
+    private (MediaItem Item, string File)? Picture(StoryStep step) =>
+        Visitor.Projection!.Gallery(step.Event.Id)?.Items
+            .Where(item => item.Kind == MediaKind.Image && Site.ContentFile(item.File) is not null)
+            .Select(item => ((MediaItem Item, string File)?)(item, MediaAddress.File(Site.Collection, item.Id)))
+            .FirstOrDefault();
+
+    // A step: what is told in it, who takes part, and the ways to its sources and pictures. Read one at a time
+    // (full), the step is told in full where the editors wrote that, in its paragraphs (D-108); the list of all
+    // the steps keeps the summary.
+    private RenderFragment StepBody(StoryStep step, string back, bool full = false) => __builder =>
     {
-        <p><Loc Text="step.Event.Summary" /></p>
+        @if (full && step.Event.Telling is { } telling)
+        {
+            var told = Visitor.Text(telling);
+            var foreign = told.Language != Visitor.Language.Tag;
+            <div class="telling" lang="@(foreign ? told.Language : null)" dir="@(foreign ? TextDirection.Of(told.Language) : null)">
+                @foreach (var paragraph in told.Value.Split("\n\n", StringSplitOptions.RemoveEmptyEntries | StringSplitOptions.TrimEntries))
+                {
+                    <p>@paragraph</p>
+                }
+            </div>
+        }
+        else
+        {
+            <p><Loc Text="step.Event.Summary" /></p>
+        }
         @if (step.Event.CondensesSeveralScenes)
         {
             <p class="note">@T["Story_Condensed"]</p>
