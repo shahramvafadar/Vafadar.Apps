@@ -877,7 +877,8 @@
           "role": "son",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "Among the Arabs there lived a great man who ruled over the Banu Amir in a prosperous land. He was skilled and generous, a friend to the poor and to guests, as famous as a caliph and as rich as Qarun. Yet he had no heir, and without one he was like a candle without light. He longed for a son as a shell longs for its pearl, hoping that when his own cypress fell another would rise from its root.\n\nIn that hope he gave freely and scattered coins among those who asked, but for a long time his wish bore no fruit. The poet reminds us that what is withheld may be withheld for some good we cannot see. At last, in answer to his humble prayers, God gave him a son as he should be, a child as bright and smiling as a fresh flower.\n\nOverjoyed, the father opened his treasury and gave it away. The boy was handed to a nurse and raised on kindness, and once his gifts were complete he was named Qays. He grew in beauty year by year; by the age of ten people spoke of his looks and blessed him from afar. Then his father, delighted with him, sent him from home to school, to a teacher who would instruct him day and night."
     },
     {
       "id": "event-02",
@@ -911,7 +912,8 @@
           "role": "beloved",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "At the school, boys and a few girls from different tribes studied together. Among them was a girl of another tribe, lovely as the moon and slender as a cypress, with gazelle eyes and hair as dark as night; she was called Layla. Qays gave her his heart, and she in turn longed for him. Love filled both their cups at once. While the others learned their lessons, these two learned another language, the language of love.\n\nIn time their love could not be hidden. They tried patiently to conceal it, but talk of it spread through every street. Qays was so overcome that he found no rest anywhere; at last his heart gave way entirely, and those who had not fallen as he had began to call him Majnun, the madman. To end the gossip, Layla was kept away from him.\n\nParted from Majnun, Layla wept in secret. Majnun, unable to see her face, wept floods and wandered through lanes and bazaars, singing laments while people shouted 'Majnun!' behind him. Every dawn he ran barefoot into the desert, and every night he stole to her street, kissed her door and turned back, swift in going and slow in returning."
     },
     {
       "id": "event-03",
@@ -950,7 +952,8 @@
           "role": "son",
           "presence": "mentioned_only"
         }
-      ]
+      ],
+      "telling": "With the way to his beloved's home closed to him, Majnun spent his nights composing love songs and wandered to the hills of Najd singing, with two or three companions as ragged as himself. His kinsmen complained of him and his father grieved; they gave him advice, but he would not listen. The father asked the household what had happened and learned that his son had given his heart to a certain girl.\n\nHearing this, the father resolved to win her for his son by marriage, and the elders of the tribe agreed. He set out with a large and splendid company. Layla's tribe came out to welcome them and asked what they wanted. The father said he sought kinship: he asked for Layla's hand for his son, praised his own wealth and rank, and offered to pay whatever price was asked.\n\nLayla's father answered that this could not be. His son, he said, might be fine, but he behaves like a madman, and a madman is no match for them. Let him first be cured; until then the matter is not to be spoken of again, for what would the Arabs say? The Amiris went home disappointed and tried to cure Majnun instead, telling him there were lovelier girls in their own tribe and offering to find him one."
     },
     {
       "id": "event-04",
@@ -989,7 +992,8 @@
           "role": "shrine",
           "presence": "setting"
         }
-      ]
+      ],
+      "telling": "Majnun's love grew more famous by the day and his madness more complete. His helpless father prayed and visited every shrine, and the kinsmen, at a loss, agreed with one voice that this door would be opened at the Kaaba, the place where all the world's needs are brought. When the season of pilgrimage came, the father set his dear son in a litter on a camel and travelled there, scattering gold and jewels on the way.\n\nIn the shadow of the Kaaba he took his son's hand and told him this was no place for play: let him grasp the ring of the Kaaba's door and pray to be freed from the affliction of love. Majnun first wept, then laughed, sprang up and seized the ring. But he prayed the opposite: 'Lord, raise my love to its highest point, so that it remains even if I do not. Make me more of a lover than I am. Take what is left of my own life and add it to Layla's.'\n\nThe father heard this in silence and understood that his son's heart was captive and his pain beyond cure. At home he told the family what he had heard. The story spread, Layla's tribe complained of the young man who sang of her, and their chief drew his sword against him. Warned of the danger, the father sent men to find his son; after a long search a passer-by reported him lying in a ruin, and the father found him there, wasted and singing to himself."
     },
     {
       "id": "event-05",
@@ -1023,7 +1027,8 @@
           "role": "lover",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "Layla sat behind her curtain, sleepless and alone, while Majnun roamed the plain among wild beasts, reciting verses so full of pain that every lover who heard them tore his clothes. In that region lived Nowfal, a chief whom the land obeyed for his courage: a breaker of armies, gentle as a gazelle in kindness and fierce as a lion in anger. One day, hunting near the caves, he came upon a wretched, wounded stranger and asked about him.\n\nHe was told that the young man had gone mad for love of a woman and spent his days and nights reciting verses to every wind that came from her land. Nowfal resolved to help him win his heart's desire. He dismounted, called Majnun to his side, fed him and spoke kindly to him, and promised that with gold and the strength of his arm he would bring Layla to him.\n\nMajnun doubted that her mother would ever give her to one like him, and feared Nowfal would abandon him halfway. Nowfal swore an oath to God and the Prophet to keep his word, asking only that Majnun calm himself in the meantime. Majnun agreed. He went home with Nowfal, bathed, dressed, and his health and good sense returned. For two or three months they feasted together; then one day Majnun reproached Nowfal for his many promises and lack of action, saying that without Layla he would not go on living."
     },
     {
       "id": "event-06",
@@ -1063,7 +1068,8 @@
           "role": "lover",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "Moved by this reproach, Nowfal put on his armour and rode out with a hundred chosen horsemen. At the gate of Layla's tribe he sent a messenger: give Layla to me now, or face my sword. They replied that Layla was the moon and beyond anyone's reach. After a second insolent answer, Nowfal and his men fell on the tribe like lions. Throughout the battle Majnun prayed for peace and rejoiced whenever his beloved's side gained ground; asked why, he said he could not fight the ones he loved. At nightfall the armies parted, and the next day, seeing how many the tribe had gathered, Nowfal agreed to a truce.\n\nLater Nowfal led a far greater army against them. This time his side won: the tribe was broken and its elders came with dust on their heads begging for mercy. Nowfal forgave them and demanded the bride. Layla's father, old and wounded, threw himself on the ground and said he would accept anything from Nowfal, even that his daughter be burned or slain, but he would not give her to a madman. He would rather cut off her head and throw it to the dogs than live in such disgrace.\n\nNowfal pitied him and said he would not take a wife by force; his companions also argued that Majnun was unstable and had even prayed for the enemy's victory. So Nowfal turned back with his army. Majnun, heartbroken, came to him in tears and anger, accused him of breaking his word, then turned his horse and rode off alone. When Nowfal later sent for him, he was nowhere to be found."
     },
     {
       "id": "event-07",
@@ -1092,7 +1098,8 @@
           "role": "rescuer",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "Parted from Nowfal's men, Majnun rode swiftly through the desert, singing of faithlessness and complaining of his fate. Along the way he saw a trap in which several gazelles were caught, their legs bound, and a hunter ready to shed their blood. Majnun rode up and pleaded with him: take the net off the gazelles and let these frightened creatures go. Every creature has a soul; how can you kill something with eyes like my beloved's?\n\nThe hunter replied that he would gladly listen if he were not poor: this was the catch of two months and the food of his whole household. If you care so much, he said, buy their lives. Majnun at once dismounted and gave the hunter his horse. The hunter left with it, and Majnun kissed the gazelles' dark eyes, which reminded him of Layla's, blessed them and set them free.\n\nHe followed them on foot, crying out through the burning sand, and spent the night weeping in a cave. In the morning he came upon another trap with a stag caught in it, and a hunter about to kill it. Majnun rebuked him and asked him to free the animal so that it could return to its mate. The hunter would not give it up for nothing, so Majnun handed over all his gear and weapons. He stroked and tended the stag, asked it to carry word to his beloved, kissed its eyes and let it go."
     },
     {
       "id": "event-08",
@@ -1126,7 +1133,8 @@
           "role": "raven",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "At dawn Majnun wandered on like a flower touched by autumn, weeping as he went. When the noon sun grew unbearable he sat down in the shade of a tall tree. Rainwater had gathered beneath it into a clear round pool, with green grass all around. He drank his fill and rested for a while from running, from speaking and from hearing nothing in reply.\n\nLooking up, he saw a raven perched on a branch, black as a beloved's curls, with eyes bright as lamps. Majnun saw in it a fellow traveller and spoke to it at length. Why are you dressed in black, he asked, as if in mourning? Am I the one who burns while you wear the mourning clothes? If you ever reach my beloved, tell her that without her I am lost. You said you would come to my aid, but I fear I will die of this longing and you will come when I am already in the grave. What use is salve once the eye is blind?\n\nWhile he poured out his words, the raven hopped from branch to branch, readying itself to leave. When Majnun had said all he had to say, the raven flew away and left a wound on his heart. Night fell, black as a raven's wing, and Majnun lay there like a lamp gone out, weeping until morning."
     },
     {
       "id": "event-09",
@@ -1165,7 +1173,8 @@
           "role": "father",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "On the day of Nowfal's victory, Layla's father came home and boasted to her of how cleverly he had turned Nowfal away and freed them from that wild young man. Layla was deeply hurt but hid her grief from him; once he left, she wept until her eyes were red, with no one to confide in. Meanwhile the fame of her beauty spread, and suitors from every land sought her hand. Her father guarded her like a pearl, and she smiled outwardly while burning inside.\n\nWhen Ibn Salam heard of this, he hastened to claim the bride he had been promised, arriving with royal pomp, with camels laden with silk, musk, sugar and gold. He sent an eloquent messenger who praised him as the pride of the Arabs, able to protect the tribe and settle its quarrels. Layla's father, unable to resist, consented and gave the moon into the dragon's mouth. The wedding was held, while Layla wept bitter tears beneath her veil.\n\nIbn Salam took her home in a litter and gave her his throne and authority over his house. After a few days, when he reached out to touch her, Layla struck him so hard that he fell senseless, and swore by her Creator that he would never have his way with her, even if he killed her. Seeing her oath, Ibn Salam contented himself with merely looking at her and begged forgiveness. Layla, meanwhile, watched the road for any word of her beloved, until her hidden love became known to all."
     },
     {
       "id": "event-10",
@@ -1205,7 +1214,8 @@
           "role": "desert",
           "presence": "setting"
         }
-      ]
+      ],
+      "telling": "Majnun's old father, a Jacob who had lost his Joseph, had spent his wealth and hope trying to cure his son and found nothing that helped. Weak and old, sensing that death was near, he feared a stranger would inherit his place. So he took up his staff, brought two young men with him and set out once more to find his son, searching mountain and plain until someone pointed him to a dreadful pit in the wilderness.\n\nThere he found Majnun, not as he had hoped to see him: a soul without a body, skin stretched over bone, naked but for a hide about his waist. The father sat down and gently stroked his head. Majnun did not recognise him at first and asked who he was; when the old man said, 'I am your father,' Majnun fell at his feet and both wept. The father dressed him in clothes he had brought and pleaded with him to come home, warning him that he would die alone in the wild, and begging him to stay with him for the few days he had left.\n\nMajnun wanted to obey, but love would not let him. He said his father's advice was a lamp, yet he could not follow it; he had forgotten everything, even his own name, and had become wild among wild things. Seeing his son bound in the world of love, the father gave up hope of a cure and bade him farewell, telling him they would not meet again. Then he turned back, came home ill, and a few days later death took him."
     },
     {
       "id": "event-11",
@@ -1239,7 +1249,8 @@
           "role": "desert",
           "presence": "setting"
         }
-      ]
+      ],
+      "telling": "After mourning his father, Majnun again roamed the mountains and plains. One day he passed through his beloved's land and saw the names 'Layla' and 'Majnun' written together. He scratched out his own name and left hers. Asked why, he said that one name was enough for the two of them: if one searched a lover, the beloved would be found within him. Better that he be the veil and she the face.\n\nThen he went on his way, singing love poems. He had broken his tether and escaped people's blame and their ways. Like the wild creatures of the plain he lived on the roots of green plants, and the beasts lived at peace with him. Lions, stags, wolves and foxes gathered round him like an army, and he ruled them like Solomon: the wolf left the sheep alone, the lion spared the wild ass, the dog made peace with the hare.\n\nWhen he slept, the fox swept the ground with its tail and the gazelle rubbed his feet; he leaned on the wild ass and rested his head on the stag, while the lion knelt on guard and the wolf kept watch. No one dared approach him without his leave. Travellers who came to see him brought food; he ate a morsel and gave the rest to the beasts. The poet tells of a king of Marv whose fierce dogs spared a courtier who had fed them, to show that kindness is the surest fortress, as Majnun's generosity made the beasts his guard."
     },
     {
       "id": "event-12",
@@ -1274,7 +1285,8 @@
           "role": "reader",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "One day, as Majnun sat on a mountain with his beasts about him, a rider appeared out of the dust and dismounted at a distance. Majnun calmed the animals and greeted him, but warned that he had been bitten before and feared deceit. The traveller said he carried a secret message, and Majnun bade him speak. He had seen Layla, he said, sitting by the road, beautiful but worn thin, weeping. She told him she was more mad with love than Majnun, for he as a man could go where he wished, while she, bound between a husband and a father, could tell no one her grief, and asked how her beloved fared.\n\nThe traveller told her of Majnun's life among the beasts and of his father's death, and recited some of his verses; she trembled, fainted, then wept for his father and for his loneliness. She asked him to come by her tent before leaving, and the day before she had secretly handed him a letter. Majnun, seeing it, fell senseless; when he came to, he opened it.\n\nThe letter began in praise of God, then spoke to him: How are you, my old companion? I have given my heart to your faithfulness. The husband I was given has never shared my pillow; I am still like a sealed bud. When I heard of your father's death I mourned him as my own. Be patient; this thorn may yet bear fruit. You are not alone, for God is the friend of the friendless. Majnun kissed the messenger's hands, took pen and paper from him, wrote his reply, sealed it and gave it to him. The messenger carried it swiftly to Layla, who wept over it as she read."
     },
     {
       "id": "event-13",
@@ -1308,12 +1320,13 @@
           "role": "mother who dies",
           "presence": "mentioned_only"
         }
-      ]
+      ],
+      "telling": "Majnun went on as before, roaming with his beasts and reciting one poem after another. He knew nothing of his mother, nor that death had come and taken her from the world. Then Salim, his kinsman, came once more to visit the lonely wanderer. He brought him food and clothes, and with the cry of a mourner told him the news: the old woman, stricken by misfortune, had closed her eyes far from him; longing for him, she had died as his father had.\n\nAt the news of his mother's death Majnun beat his head in sorrow. He wailed like a harp at dawn and fell like glass upon a stone. Remembering his mother and father, he went crying to their graves, wept over them and pressed his face to the earth of each. His kinsmen heard and ran to him, found him lying in the dust and wept with him; when he came to himself they greeted him and tried hard to bring him home. But he sighed, took the road to the mountains again, and wandered off with a handful of beasts behind him."
     },
     {
       "id": "event-14",
       "label": "Ibn Salam dies",
-      "summary": "Ibn Salam falls ill and his health leaves him.",
+      "summary": "Ibn Salam falls ill; he begins to recover, but the fever returns and he dies.",
       "order": 14,
       "orderBasis": "narrative",
       "sourceIds": [
@@ -1337,7 +1350,8 @@
           "role": "husband who dies",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "Layla lived on in that narrow confinement like a ruby inside a stone, a treasure guarded by a coiled serpent. Her husband watched over her every day. When he was away she wept; when he came she dried her eyes. When no stranger was near she would rise from the tent pole and cry until she fell; at the sound of a footstep she sat up and turned her tears into a smile.\n\nThen Ibn Salam fell ill with grief and care. A sharp fever rose to his head and his health broke. A physician read his pulse and treated him, and he began to recover. But when he felt a little better he did not keep to his diet; the fever returned, and the second blow brought down what the first had cracked. For a few days he drew his breath with difficulty, and then his soul left him.\n\nLayla was freed of a husband she had never wanted, yet she grieved for him, for he had been her husband. Under the pretext of mourning him she wept for her beloved. It was the Arab custom that a widow should stay at home for two years and show her face to no one, so Layla emptied her tent of people and sat alone with her sorrow, at last free to cry out as she wished without fear."
     },
     {
       "id": "event-15",
@@ -1371,7 +1385,8 @@
           "role": "beloved",
           "presence": "mentioned_only"
         }
-      ]
+      ],
+      "telling": "Autumn came: the leaves turned yellow and fell, the garden lost its colour, and the fruit hung heavy and split. In that season Layla fell from her height into the pit of sickness. The spring of her beauty was struck by the evil eye; her slender body grew thin as a thread, her full moon waned to a crescent, fever shook her and blistered her lips, and she took to her pillow.\n\nShe opened her heart to her mother and told her the secret she had kept for so long. Now that her soul was at her lips, she said, it no longer mattered if the secret came out. When I die, she asked, dress me as a bride, make my shroud red, for I die a martyr of love, and lay me in the earth. My wanderer will surely come to my grave when he hears; treat him kindly, for he is my dear friend and the keepsake I leave you.\n\nTell him, she said, that Layla gave her body to the earth in love of him and her pure soul in remembrance of him; that she had no care in this world but his grief, and even beneath the earth she waits for him, watching the road. Having said this, she wept, asked for her beloved, and gave up her soul. Her mother, as if she saw the Day of Judgement, tore her white hair and wept over her young daughter, then adorned her as she had asked and laid her in the ground."
     },
     {
       "id": "event-16",
@@ -1405,7 +1420,8 @@
           "role": "beloved in the grave",
           "presence": "mentioned_only"
         }
-      ]
+      ],
+      "telling": "When Majnun learned of Layla's death, he came weeping to her grave and lamented there, asking how she fared in the darkness of the earth. From then on he lived near her tomb with his beasts, now going off into the desert, now coming back to kiss her earth a thousand times and tell it his sorrow, while the beasts kept everyone away.\n\nAt last, more wasted and broken than ever, his life already at his lips, he came lamenting once more to that bride of dust. He fell within the enclosure of her grave, writhing like a wounded snake, recited a few mournful verses and shed a few bitter tears. Then he raised his hands to heaven and prayed: Creator of all things, free me from this suffering and bring me into the presence of my beloved. With that he laid his head on the ground, took the earth of his beloved in his arms, said 'O friend', and gave up his soul.\n\nHis body lay there for a month, some say a year, guarded by the beasts, so that no one dared approach. When at last they scattered, people entered and found only his bones, and recognised him. His kinsmen gathered, wept and tore their clothes, washed his remains with their tears, and opened the side of the tomb to lay him beside Layla. Those who had shared one pledge in this world now slept in one cradle, and their grave became a place where the sorrowful came and found their wishes granted."
     }
   ],
   "media": []

@@ -2040,7 +2040,8 @@
           "role": "the tale the poet announces",
           "presence": "mentioned_only"
         }
-      ]
+      ],
+      "telling": "Before the tale begins, the poet stops to wonder at death. If a sudden wind comes out of a corner and throws an unripe citron to the ground, should we call it cruel or just, skilled or unskilled? If death is justice, what then is injustice, and why all this crying out against it? Our souls do not know this secret; no one has found a way behind that curtain, and the door to it has never been opened to anyone.\n\nPerhaps, he says, the one who departs finds a better place and rests in another house. The breath of death is like a terrible fire that spares neither young nor old; in this world there is going, not staying, and youth and age are one before death. If the heart is full of the light of faith, it is better to be silent, for we are servants and the Creator's work is not ours to know. Strive in this world so that, when you pass on, you carry good with you. Then he announces that he will now tell the story of Sohrab's battle."
     },
     {
       "id": "event-02",
@@ -2074,7 +2075,8 @@
           "role": "his horse",
           "presence": "involved_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "The poet joins to his work a tale from the words of an old storyteller, as a priest once recalled it. One morning Rostam's heart was heavy, so he made ready to hunt. He girded himself, filled his quiver with arrows and turned towards the border of Turan, like a fierce lion seeking prey. When he came near the border he saw that the plain was full of wild asses. His face lit up like a rose; he laughed and spurred Rakhsh forward.\n\nWith arrow and bow, mace and lasso he brought down several of the beasts on the plain. Then he gathered brushwood, thorns and branches and lit a great fire. When the fire was spread, the mighty hero cut a tree to serve as a spit, set a large wild ass on it, which in his hands weighed no more than a bird's feather, and roasted it. When it was done he tore it apart and ate it, even cracking the marrow from the bones. Then he lay down to sleep and rest from the cares of the day, while Rakhsh wandered and grazed in the meadow."
     },
     {
       "id": "event-03",
@@ -2108,7 +2110,8 @@
           "role": "the captured horse",
           "presence": "object_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "Seven or eight Turkish riders happened to pass over that hunting ground. They saw a horse in the meadow and circled around by the bank of the stream, and when they found Rakhsh on the plain they hurried to rope him. They caught him and led him at a run to their town, each of them hoping to have a share of Rakhsh.\n\nWhen Rostam woke from his pleasant sleep he needed his trusted mount. He looked all over the meadow but could not see the horse anywhere. Grieved at not finding him, he hurried in confusion towards Samangan, saying to himself: where can I go now on foot, my soul darkened by this shame? What will the warriors say: who took his horse, while the mighty hero slept like a dead man?\n\nNow, he thought, he must go on helplessly and give his heart up to grief. He would have to carry his weapons and belt himself, and perhaps somewhere he would find a trace of the horse. So he went on, full of sorrow and pain, his body weary and his heart in torment."
     },
     {
       "id": "event-04",
@@ -2148,7 +2151,8 @@
           "role": "the missing horse",
           "presence": "mentioned_only"
         }
-      ]
+      ],
+      "telling": "When he came near the city of Samangan, word reached the king and the nobles that the crown-bestowing hero had come on foot, because Rakhsh had run off from him at the hunting ground. The king and the great men, everyone who wore a cap of rank, came out to meet him. The king of Samangan asked who had dared to try a fight with him, and said that in this city they all wished him well and stood ready at his command; their persons and goods, and the heads and lives of their nobles, were his.\n\nRostam, looking at him, judged that he meant no harm. He said that Rakhsh had strayed from him in the meadow, without bridle or halter, and that the tracks led as far as Samangan. If the king found him, he would be grateful and repay the kindness; but if the horse stayed lost, many heads would have to fall. The king answered that no one would dare do such a thing to him. Let him be his guest and not be angry; everything would go as he wished. Tonight they would gladden their hearts with wine and free them from care, for so famous a horse could not stay hidden.\n\nRostam was glad at his words and his mind was freed of worry. He went to the king's house and was given a place in the palace, while the king stood before him. The king called the great men of the city and the army and seated them with him in gladness; wine-bearers and dark-eyed, rose-cheeked beauties came, and they sat with musicians so that the hero would not be gloomy. When he grew drunk and it was time to sleep, a fitting place to rest was prepared for him, scented with musk and rosewater."
     },
     {
       "id": "event-05",
@@ -2182,7 +2186,8 @@
           "role": "guest",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "When part of the dark night had passed and the morning star had turned in the sky, there were soft, secret whispers, and the door of the bedchamber was quietly opened. A servant came gracefully to the drunken sleeper's pillow with a scented candle in her hand, and behind her came a moon-faced woman, bright as the sun, with brows like bows, tresses like lassos and the stature of a tall cypress. She seemed made of wisdom and pure spirit, as if she had no share of earth. Rostam was astonished and called on the Creator's blessing upon her.\n\nHe asked her name and what she sought in the dark night. She answered that she was Tahmineh, as if torn in two by grief, a daughter of the king of Samangan, of the stock of lions and leopards. None of the fair could equal her, she said; no one had ever seen her outside the curtain or heard her voice. Yet she had heard his story from everyone like a legend: that he feared neither lion nor demon, crocodile nor leopard, that he went alone into Turan by night, roasted a wild ass by himself and made the air weep with his sword, and that eagles and lions trembled at his weapons.\n\nHearing these tales, she said, she had bitten her lip many times and longed to see his shoulders and his chest, and now God had brought him to her city. She was his, if he would have her. She had come for three reasons: first, because she had lost her heart to him and given up reason for desire; second, that the Creator might perhaps give her a son by him, like him in manhood and strength; and third, that she would bring back his horse and lay all Samangan at his feet."
     },
     {
       "id": "event-06",
@@ -2221,7 +2226,8 @@
           "role": "her father",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "When Rostam saw this fairy-faced woman, he found in her a share of every kind of wisdom, and she had also brought him news of Rakhsh, so he could see nothing in it but good fortune. He ordered that a skilled priest go and ask her father for her hand.\n\nWhen the king heard the request he was glad and stood tall as a free cypress. He gave his daughter to the hero according to the custom and faith of the land, and with his consent and at his wish he drew up the marriage contract in proper form. When the daughter had been given to the champion, old and young alike rejoiced. In their happiness they scattered gold and called down blessings on him: may this new moon be auspicious for him, and may the heads of his ill-wishers be cut off. When she had become his companion in secret, that dark night passed long and slow for them."
     },
     {
       "id": "event-07",
@@ -2270,7 +2276,8 @@
           "role": "ancestor",
           "presence": "mentioned_only"
         }
-      ]
+      ],
+      "telling": "When the shining sun was about to cast its bright lasso from the high sky, Rostam gave her a seal-stone that he wore on his arm, a stone famous throughout the world. He told her to keep it: if fortune gave her a daughter, she should take it and sew it into the girl's hair under a lucky star; but if the stars brought a son, she should bind it on his arm as a sign of his father. Such a son would have the stature of Sam son of Nariman and the manhood and character of noble men; he would bring down the eagle from the clouds, and the sun itself would not dare shine harshly on him.\n\nAll that night he stayed with the moon-faced woman and talked with her of many things. When the bright sun rose in the sky and adorned the earth with its light, he took her in his arms to say farewell and kissed her eyes and head many times. The fairy-faced woman turned from him weeping, her heart full of grief and pain.\n\nThen the noble king came to Rostam and asked how he had slept and rested. After this he gave him the good news of Rakhsh, and the hero's heart rejoiced. He went to the horse, stroked him and saddled him, glad of Rakhsh and grateful to the king, and departed."
     },
     {
       "id": "event-08",
@@ -2319,7 +2326,8 @@
           "role": "ancestor",
           "presence": "mentioned_only"
         }
-      ]
+      ],
+      "telling": "When nine months had passed for the king's daughter, a son was born to her, shining like the moon. One would have said he was the mighty Rostam himself, or the lion Sam, or Nariman. When he began to laugh and his face grew bright, Tahmineh named him Sohrab.\n\nAt one month old he was like a child of a year, and his chest was as broad as that of Rostam, son of Zal. At three he took up the polo stick, and at five he had the heart for arrows and spearheads. By the time he was ten, there was no one in that land who dared to test himself against him in combat."
     },
     {
       "id": "event-09",
@@ -2363,7 +2371,8 @@
           "role": "ruler to be kept unaware",
           "presence": "mentioned_only"
         }
-      ]
+      ],
+      "telling": "Sohrab came to his mother and asked her to speak to him plainly. Since he was taller than all his foster-brothers, so that his head seemed to reach the sky, of whose seed was he and of what lineage? What should he say when someone asked him about his father? If she kept this from him, he would not leave her alive in the world.\n\nHis mother told him to listen and be glad, and not to be angry. He was the son of the mighty Rostam, of the line of Dastan, Sam and Nariman; that was why his head stood higher than the sky, for he came of that famous stock. Since the Creator made the world, no rider like Rostam had appeared, and no one like Sam son of Nariman, whose head the turning heavens dared not touch.\n\nShe brought out a letter from the warlike Rostam and showed it to him in secret, together with three shining rubies set in three gold seals that his father had sent from Iran. She warned him that Afrasiab must not learn of this from beginning to end. And if his father learned that Sohrab had grown into such a proud champion, he would call him to his side, and his mother's heart would be wounded with grief."
     },
     {
       "id": "event-10",
@@ -2412,12 +2421,13 @@
           "role": "father in his plan",
           "presence": "mentioned_only"
         }
-      ]
+      ],
+      "telling": "Sohrab answered that no one in the world could keep such a thing hidden. The warlike great men of old and of today told tales of Rostam; why should a lineage so heroic be concealed from him? Now, he said, he would bring together a boundless army of warlike Turks.\n\nHe would drive Kay Kavus from his throne and cut off Tus's footing in Iran. He would give Rostam the throne, the mace and the crown and seat him in the place of King Kavus. Then he would go from Iran to Turan seeking battle, meet King Afrasiab face to face, take his throne and raise his spear-point above the sun. If Rostam was the father and he the son, no one else in the world should wear a crown: when sun and moon shine, why should a star raise its head? From every side an army gathered around him, men of noble birth and skilled with the sword."
     },
     {
       "id": "event-11",
       "label": "Afrasiab sends his captains",
-      "summary": "Afrasiab welcomes the news, chooses twelve thousand riders under Human and Barman and secretly orders that father and son must not learn of each other.",
+      "summary": "Afrasiab welcomes the news, chooses twelve thousand riders under Houman and Barman and secretly orders that father and son must not learn of each other.",
       "order": 11,
       "orderBasis": "narrative",
       "sourceIds": [
@@ -2461,12 +2471,13 @@
           "role": "subject of the plan",
           "presence": "mentioned_only"
         }
-      ]
+      ],
+      "telling": "Word reached Afrasiab that Sohrab had launched his ship on the water: a boy who still smelled of milk was thinking of sword and arrow, meant to wash the earth with his dagger and now sought war with Kavus. Many troops had gathered to him, and his merit had proved greater even than his birth. Afrasiab was pleased; he laughed and showed his joy. He chose from his army twelve thousand bold warriors, men who could wield a heavy mace, and gave them to Houman and Barman.\n\nTo these captains he spoke in secret: this must stay hidden. When the two champions came face to face, Rostam would surely seek some stratagem; the son must not learn who his father was, for then he would bind his heart and soul to him in love. Perhaps the old hero would be killed by this lion-hearted youth; after that, they were to deal with Sohrab too and bind him one night in a sleep from which he would not wake.\n\nThe two wakeful captains went to Sohrab bearing the king's gifts: ten horses and ten mules with saddles and loads, a turquoise throne and a crown of red stone, and a flattering letter. If Sohrab took the throne of Iran, it said, the world would rest from strife; Samangan, Iran and Turan were all one. Afrasiab would send him as many troops as he needed, and Houman and Barman were his to command. Sohrab rode out with his grandfather to meet them, and Houman marvelled at his shoulders and neck. When the young world-seeker had read the letter, he marched his army on at once, and no one, lion or leopard, could stand against him."
     },
     {
       "id": "event-12",
       "label": "Hojir falls at the White Castle",
-      "summary": "Sohrab's army reaches the White Castle; its keeper Hojir rides out alone, is thrown from the saddle, asks for quarter and is sent bound to Human.",
+      "summary": "Sohrab's army reaches the White Castle; its keeper Hojir rides out alone, is thrown from the saddle, asks for quarter and is sent bound to Houman.",
       "order": 12,
       "orderBasis": "narrative",
       "sourceIds": [
@@ -2505,7 +2516,8 @@
           "role": "young warrior at the castle",
           "presence": "mentioned_only"
         }
-      ]
+      ],
+      "telling": "There was a fortress called the White Castle, on which the hopes of the Iranians rested. Its keeper was Hojir, a seasoned warrior of strength and courage. Gostaham was still young then, though already bold and keen for battle, and there was a sister too, a renowned and proud rider. When Sohrab drew near the castle, the brave Hojir saw the army, mounted his swift horse and rode out alone towards the field of battle.\n\nWhen the warlike Sohrab saw him, he flared up, drew his sword of vengeance and charged out of his army like a lion. He asked Hojir why he had come alone to fight so foolishly, and who he was and of what lineage, for his mother would soon have cause to weep for him. Hojir answered that against a Turk he needed no ally: he was the brave captain Hojir, and he would cut off Sohrab's head, send it to the king of the world and bury his body in the mud.\n\nSohrab laughed at these words and rode straight at him. Their spears clashed so fast that one could not be told from the other. Hojir thrust his spear at Sohrab's waist, but the point found no hold. Sohrab turned his spear around and struck Hojir in the waist with the butt, lifted him from the saddle like the wind, dismounted and sat on his chest, ready to cut off his head. Hojir twisted aside, turned to the right and, despairing, begged for quarter. Sohrab let him go, gave him quarter and much advice, then had him bound and sent to Houman. When the people in the castle learned that Hojir had been taken prisoner, men and women raised a cry of grief."
     },
     {
       "id": "event-13",
@@ -2549,7 +2561,8 @@
           "role": "captive keeper",
           "presence": "mentioned_only"
         }
-      ]
+      ],
+      "telling": "When Gazhdaham's daughter learned that the leader of the castle was lost, she was so ashamed of Hojir's defeat that her rosy face turned black as pitch. Her name was Gordafarid, a woman who rode like a warrior and was renowned in battle. Without delay she put on armour, hid her hair under her mail, tied a Rumi helmet on her head and rode down from the castle like a lion, crying out like thunder for the warriors of the enemy to come and fight.\n\nSohrab laughed and said another wild ass had come into his trap. He armed himself and rode at her. She rained arrows on him; then, seeing him charge like fire, she came at him with her spear. Sohrab struck her on the belt, tore her mail and lifted her from the saddle like a ball, but she drew her sword, cut his spear in two and sat firm again. Seeing she was no match for him, she turned and fled, and as he caught up with her she pulled off her helmet. Her hair broke loose and her face shone like the sun: Sohrab knew she was a girl, and marvelled at what Iran's horsemen must be like if its daughters fought so.\n\nHe caught her by the waist with his lasso. Seeing no remedy but a ruse, she showed him her face and said that both armies were watching; if he was seen fighting a girl, his men would talk. Better to settle it quietly: the castle, its treasure and keeper were his, and there was no need for war. Captivated, Sohrab warned her not to break her word, for his mace could bring the walls down. She rode to the castle with him beside her, slipped in at the gate, and it was shut behind her.\n\nThe people praised her courage. Then she climbed the wall and mocked Sohrab in his saddle: why had he troubled himself? Turks would never find a mate in Iran. With such a build he could hardly be a Turk, she said, but when the king and Rostam heard of this army, none of his men would be left alive; he had better turn back to Turan."
     },
     {
       "id": "event-14",
@@ -2588,7 +2601,8 @@
           "role": "reported captive",
           "presence": "subject_of_report"
         }
-      ]
+      ],
+      "telling": "Sohrab was stung by her words, and angry that the castle had seemed so easily within his grasp. He had the lands below the castle plundered, then said the day was late and the fighting must wait; at dawn he would bring down the walls and they would feel the blows of battle. When Sohrab had turned back, old Gazhdaham called a scribe and sent a letter to the king by a swift messenger.\n\nAfter praising the Creator he wrote that a great army had come against them, led by a champion no more than twelve years old, taller than a cypress and with the chest of an elephant; he had never seen such an arm or such a mace. Brave Hojir had gone out against him and stayed in the saddle no longer than the blink of an eye; he was alive and now under the youth's protection. Gazhdaham had seen many Turkish riders but none like this one, who seemed Sam himself. If the king delayed, this youth would take the castle and no one could stop him.\n\nWhen the letter had been sealed that night, Gazhdaham sent off the messenger, telling him to ride so that no one in the enemy army would see him by morning. Then he loaded the baggage and led the people of the castle away by a hidden path towards Iran, abandoning the walls. When the sun rose over the dark hills, the Turks girded themselves, and Sohrab rode up to the walls spear in hand. He saw hardly anyone there; the gate was opened, and not one fighter was found in the castle. Those who remained came before him at his command, each seeking to save his life."
     },
     {
       "id": "event-15",
@@ -2663,7 +2677,8 @@
           "role": "subject of the letter",
           "presence": "subject_of_report"
         }
-      ]
+      ],
+      "telling": "When the letter reached the king, his heart was troubled by what he heard. He called the great men of the army, Tus, Gudarz son of Keshvad, Giv, Gorgin, Bahram and Farhad among them, read them the letter and questioned them, astonished. He said in private that this matter would weigh long on them: what were they to do, and who in Iran could match this man? They all agreed that Giv should go to Zabul, to the great champion, and tell Rostam that the royal throne was in danger, and summon him to this field, for he was the backbone of the army.\n\nThe king had a letter written to Rostam, praising him as the heart and back of Iran's warriors, the breaker of Hamavaran's chains and conqueror of Mazandaran, Iran's refuge in every evil. A grave matter had arisen, he wrote; Giv would come to him, and he should not delay day or night but set out from Zabul with his riders, for no one but Rostam could fight such a foe. He told Giv to ride like smoke, not to rest or sleep in Zabul, and to turn back the same day if he arrived by night. Giv rode without pause, and when he neared Zabulistan, Rostam came out with his army to meet him. Giv gave him the letter and told him of Sohrab.\n\nRostam read it, laughed and was astonished. That a rider like the great Sam should appear among the free-born would be no wonder, he said, but not among the Turks. He had a son by the daughter of the king of Samangan, but he was still a child and did not yet know that one must fight for honour; Rostam had sent gold and jewels to his mother, and the answer had come that the boy would soon grow tall. He told Giv they would rest a day and wet their dry lips before going to the king; this was no hard matter, and when the youth saw Rostam's banner from afar, his feast would turn to mourning.\n\nSo they turned to wine and grew drunk. The next morning Rostam, still heavy from drinking, put off the journey; on the second day he forgot to leave, and on the third he called for wine again without a thought of Kavus. On the fourth day Giv warned him that Kavus was hot-tempered and would not take this lightly; if they delayed in Zabul and turned to wine instead of war, the king would grow angry with them. Rostam told him not to worry, for no one on earth would dare to rage at them. Then he ordered Rakhsh saddled and the brazen trumpets sounded, and the riders of Zabul set out in helmet and mail."
     },
     {
       "id": "event-16",
@@ -2717,12 +2732,13 @@
           "role": "the threat discussed",
           "presence": "mentioned_only"
         }
-      ]
+      ],
+      "telling": "They came to the king's court with open hearts and bowed before him, but Kavus flew into a rage. He shouted at Giv, then cast off all shame and cried: who is Rostam to belittle my command? Take him and hang him alive. The assembly sat stunned as the king ordered Tus to hang them both. Tus took Rostam by the hand to lead him out, hoping to calm the storm, but Rostam told the king that each of his deeds was worse than the last and he was not fit to rule; let him hang Sohrab if he could. He struck Tus's hand so hard that Tus fell headlong, and strode out.\n\nMounting Rakhsh in his anger, Rostam declared that he was the lion-slayer and crown-giver; when he was angry, who was Kavus, and who was Tus to lay hands on him? He was the servant of the Creator alone. If Sohrab came to Iran, he said, neither great nor small would be left; let each of them save his own life, for they would not see him in Iran again. The nobles were grieved, for Rostam was their shepherd and they his flock, and they begged Gudarz to mend what had been broken.\n\nGudarz went to Kavus and asked what Rostam had done to deserve this. Had he forgotten Hamavaran and the demons of Mazandaran? Now that a wolf-like champion had come whom even Gazhdaham dreaded, whom else could he send against him? Whoever offends a warrior like Rostam lacks wisdom. The king knew he was right, regretted his words and asked Gudarz to go after Rostam and soothe him. Gudarz and the chiefs overtook the hero and told him that Kavus flared up and soon repented, and the Iranians were not to blame. Rostam replied that the saddle was his throne and the helmet his crown, and he feared no one but God.\n\nThen Gudarz said that people would now claim the hero had fled for fear of this Turk; let him not darken his name by turning his back on the king. Rostam was taken aback and said he would rather part from his body than know fear. He turned back and came to the king, who rose and begged forgiveness: hot temper was his nature, he said, and he had grown angry at the delay; now he was sorry. Rostam answered that the world was the king's and they were all his servants. Kavus said they would feast that day and make war tomorrow, and they drank to music until midnight."
     },
     {
       "id": "event-17",
       "label": "The Iranian host arrives",
-      "summary": "The king's army marches to the castle and pitches its tents; Human is alarmed, but Sohrab sees no equal among them and calls for wine.",
+      "summary": "The king's army marches to the castle and pitches its tents; Houman is alarmed, but Sohrab sees no equal among them and calls for wine.",
       "order": 17,
       "orderBasis": "narrative",
       "sourceIds": [
@@ -2771,7 +2787,8 @@
           "role": "invoked patron",
           "presence": "mentioned_only"
         }
-      ]
+      ],
+      "telling": "The next day the king ordered Giv and Tus to bind the drums on the elephants at dawn. He opened the treasury and gave out pay, the army mounted and the baggage was loaded: a hundred thousand armoured riders with shields came to the camp. The host moved from the city onto the plain until the air grew dark with its dust; pavilions and tents were pitched over two miles, and the earth was covered with hooves and elephants. Stage by stage they marched, the sky blue-black, the sea seething at the sound of the drums, spears and javelins flashing through the dust like fire behind a curtain of lapis, until they reached the gate of the castle.\n\nA loud cry came from the watchtower, and Sohrab was told that an army had come. He climbed the wall, looked out and pointed the boundless host out to Houman. When Houman saw it from afar, his heart filled with fear and he fell silent. Sohrab told him to clear such thoughts from his mind: in all this endless army he would not see one warrior with a heavy mace who would face him on the field. There were many weapons and many men, but he knew of no famous champion among them; by the fortune of Afrasiab he would turn the plain into a sea.\n\nSohrab did not let his heart be troubled. He came down from the wall in good spirits, called for a cup of wine from the cup-bearer and gave no more thought to the battle. On the other side, the royal pavilion was pitched on the plain before the castle, and there were so many tents, men and pavilions that no space was left on plain or hill."
     },
     {
       "id": "event-18",
@@ -2830,7 +2847,8 @@
           "role": "receives the report",
           "presence": "involved_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "When the sun had vanished and dark night spread its army over the plain, Rostam came to the king, girded for battle and full of the desire for vengeance. He asked leave to go out without crown or belt to see who this new world-ruler was, who his nobles were and who led them. Kavus told him this was a task for him, and wished him a wakeful heart and a sound body. Rostam put on Turkish clothes and hurried to the castle. As he came near he heard the Turks feasting, and he went inside like a lion among deer.\n\nHe saw Sohrab on his banquet throne, with Zhende Razm on one side and the brave riders Houman and Barman on the other. Sohrab seemed to fill the whole throne, like a fresh cypress; his arms were like a camel's thighs, his chest like an elephant's, his face blood-red. A hundred young Turkish warriors sat around him, praising him. Rostam watched from a distance. Zhende Razm went out on some errand, saw a tall stranger like a cypress, and asked him who he was, telling him to step into the light and show his face. Rostam struck him on the neck with one swift blow of his fist, and his soul left his body.\n\nAfter a while Sohrab noticed that Zhende Razm had not come back. His men went out, found him lying dead and returned crying out in grief. Sohrab hurried out with servants, candles and musicians and was astonished to see him so. He told his warriors that no one must sleep that night: a wolf had come among the flock. If the Creator helped him, he would take his lasso from his saddle and avenge Zhende Razm on the Iranians.\n\nOn his way back, Rostam met Giv, who was keeping watch for the Iranian army. Giv drew his mace and cried out like a drunken elephant, but Rostam laughed and called to him, and Giv, hearing his voice, came to him on foot and asked where he had been on foot in the dark night. Rostam told him what he had done. Then he went to the king and told him of the Turks' feast and of Sohrab, saying that no such man had ever risen among the Turks, straight as a cypress and like Sam the horseman, and of the blow that had killed Zhende Razm. Then they called for music and wine, and all night they prepared the army."
     },
     {
       "id": "event-19",
@@ -2899,7 +2917,8 @@
           "role": "the name sought",
           "presence": "subject_of_report"
         }
-      ]
+      ],
+      "telling": "When the sun cast its lasso upward, Sohrab put on his armour, mounted his dark horse with an Indian sword in his hand and a royal helmet on his head, and chose a high place from which he could see the Iranians. He had Hojir brought before him and told him that an arrow should fly straight: if he wanted to be freed and honoured, he must answer every question about Iran truthfully, and he would be given treasure and robes; if he lied, chains and prison would be his place. Hojir said he would tell all he knew; why should he lie?\n\nSohrab asked about each pavilion in turn. The seven-coloured one with leopard-skin tents, a hundred elephants and a sun banner with a golden moon, Hojir said, was the king of Iran's. The black one on the right wing with the elephant banner belonged to Tus son of Nowzar; the red one with the golden lion banner to Gudarz son of Keshvad; the one with the wolf banner to Giv, son of Gudarz; the white one of Rumi brocade with the ivory throne to Fariborz, the king's son; and the one with the boar banner to Gorazeh, of Giv's family.\n\nThen Sohrab asked about a green pavilion with a royal throne and the Kaviani star before it, where sat a champion who stood a span above all others, with a horse as tall as himself and a lasso hanging to his feet, under a dragon banner topped by a golden lion. Hojir said he was a famous man who had lately come from Chin to the king, and that he did not know his name, for he himself had been in the castle when the man arrived. Sohrab's heart grew sad that there was no sign of Rostam, though his mother had described his father to him; he saw, yet his eyes did not believe.\n\nSohrab pressed him: it was not right that he had said nothing of Rostam, for the world's champion could not stay hidden in the army. He promised Hojir riches for the truth and threatened his head if he kept the secret. Hojir thought that if he revealed Rostam to this mighty Turk, the youth might seek him out and kill him; better to die with a good name. So he told Sohrab that perhaps the hero had gone to Zabulistan, since it was the season for feasting, and that Sohrab need not seek a fight with him, for no one could overcome him easily. Sohrab mocked him for praising Rostam so much, saying the sea does not fear fire."
     },
     {
       "id": "event-20",
@@ -2968,7 +2987,8 @@
           "role": "recalled",
           "presence": "deceased_subject"
         }
-      ]
+      ],
+      "telling": "When Sohrab heard Hojir's harsh words, he turned his back on him, struck him a swift blow with the back of his hand and knocked him down. Then he put on his armour and a Chinese helmet, mounted his swift horse, seized his spear with a shout and rode into the field like a drunken elephant. None of the famous Iranians dared look at him; they gathered and said that this was a mighty warrior and that no one would dare to go out against him.\n\nSohrab cried out, calling on King Kavus by name: how was he faring on the field of battle? Why did he call himself Kay Kavus, when in war he had neither strength nor footing? He would roast the king's body on this spear. On the night Zhende Razm was killed, he said, he had sworn a solemn oath at the feast to leave not one spearman alive in Iran and to hang Kay Kavus alive. Who among the Iranians would come to face him? No one answered. Sohrab rode up to the royal pavilion, bent his spear, and tore out seventy of its stakes, so that part of the pavilion fell and trumpets sounded on every side.\n\nThe brave army scattered like wild asses before a lion's claws. Kavus, troubled, called for someone to take word to Rostam that this Turk had emptied the warriors' minds and that he had no rider to match him. Tus went with the message. Rostam said that every king who summoned him suddenly had offered treasure one day and a feast another, but from Kavus he had seen only the toil of war. He ordered Rakhsh saddled, and from his tent he saw Giv, Gorgin, Rohham and Tus hurrying, each urging the other on.\n\nRostam thought this was the work of Ahriman, and that such tumult could not be for one man alone. He put on his tiger-skin coat, girded his royal belt, mounted Rakhsh and set out, leaving Zavareh to guard the camp and the army, and his banner was carried with him as he went, angry and grim."
     },
     {
       "id": "event-21",
@@ -3002,7 +3022,8 @@
           "role": "Turanian champion",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "When Rostam saw Sohrab, with his mane and shoulders and a chest as broad as the warlike Sam's, he told him that they should move away from the armies and meet alone on the field. Sohrab rubbed his palms together and rode out from the ranks. He told the older man that, since no one else had come to fight him, the battle was now his; he would need no other ally from Iran, for Sohrab alone would be enough for him. There was no place for him on the field, he said: he was tall and broad-shouldered, but the years had wronged him, and he could not stand against a single blow of Sohrab's fist.\n\nRostam looked at the proud youth, at his grip, his shoulders and his long stirrups, and spoke gently: the ground is cold and dry, but words should be warm and soft. In his long life he had seen many battlefields and laid low many armies; many demons had perished fighting him, and he had never been broken. If Sohrab saw him in battle and lived, he would never again fear a crocodile; sea and mountain had seen what he had done against the champions of Turan, and the stars were his witness.\n\nSohrab said he wanted to ask him something, and that the answer must be the truth: he believed that this man was Rostam, of the famous line of Nariman. Rostam answered that he was not Rostam, nor of the line of Sam and Nariman: Rostam was a great champion, while he was a lesser man, with neither throne nor crown. Sohrab's hope turned to despair, and the bright day grew dark before him."
     },
     {
       "id": "event-22",
@@ -3041,12 +3062,13 @@
           "role": "feared for",
           "presence": "mentioned_only"
         }
-      ]
+      ],
+      "telling": "Sohrab rode into the field with spear on shoulder, still wondering at his mother's words. They marked out a narrow ground and fought with short spears until no binding or point was left on them. Then they turned their reins to the left and closed with Indian swords, striking sparks from the steel until the blades broke into pieces. Next they took up heavy maces, and the maces bent under their strength; the armour fell from their horses and the mail was torn from their bodies, until horses and riders were spent and neither could raise an arm. Their bodies streamed with sweat, their mouths were full of dust and their tongues split with thirst, and they stood apart from each other.\n\nThe poet marvels at the world: even beasts know their young, but men, through toil and greed, cannot tell an enemy from a son. Rostam said to himself that he had never seen such a crocodile come to battle; even his fight with the White Demon now seemed slight beside this young man who had barely seen the world. When the horses had rested, they strung their bows, but no arrow pierced their armour. Then they seized each other by the belt; Rostam, who could tear rock from a mountain, tried to shake Sohrab in the saddle, but the youth did not even stir.\n\nOnce more Sohrab drew his heavy mace and struck Rostam on the shoulder; Rostam twisted with pain but bore it bravely. Sohrab laughed and said that his opponent could not stand the blows of the brave, that his Rakhsh seemed a donkey in battle, and that an old man who acts young is a fool. Both were exhausted and turned away from each other. Then Rostam rode against the army of Turan like a leopard after prey and scattered it like a wolf among a flock, while Sohrab charged the Iranians and struck down many renowned men with his mace.\n\nFearing harm to Kavus, Rostam hurried back to his own camp and found Sohrab in the midst of his army, his weapons red with blood. He roared that the bloodthirsty Turk had no quarrel with the Iranian army, so why attack them all, like a wolf among sheep? Sohrab answered that the army of Turan had been blameless too, and that Rostam had attacked them first. Rostam said that night had fallen; the next day, at dawn, they would meet again with the sword of vengeance and see what the Creator willed."
     },
     {
       "id": "event-23",
       "label": "Counsel in the night",
-      "summary": "Sohrab and Human weigh the day; Rostam tells Kay Kavus of the young man's strength, then gives his brother Zavareh instructions for the morrow.",
+      "summary": "Sohrab and Houman weigh the day; Rostam tells Kay Kavus of the young man's strength, then gives his brother Zavareh instructions for the morrow.",
       "order": 23,
       "orderBasis": "narrative",
       "sourceIds": [
@@ -3105,12 +3127,13 @@
           "role": "named in the instructions",
           "presence": "mentioned_only"
         }
-      ]
+      ],
+      "telling": "They parted as the sky grew dark. Sohrab came back to his army in the night, worn out by the fighting, and asked Houman what that bold rider had done to them that day. Houman said that, by the king's command, the army had not moved; then a fierce man had come and fallen on their host as if he had just risen from drunkenness, or had prepared to fight it alone. Sohrab said that this man had killed none of their warriors, while he himself had killed many Iranians and soaked the earth in blood; now they should set the table and drive away care with wine.\n\nOn the other side Rostam asked Giv how Sohrab had fought that day. Giv said they had never seen such a warrior: he had ridden into the centre of the army seeking Tus, struck Gorgin so that his helmet fell, and no one but Rostam could match him; no single rider had dared to stand before him as he charged from the centre to the right wing. Rostam was troubled and went to King Kavus, who seated him close by.\n\nHe told the king that no unripe youth in the world had such courage and strength; he had tried him with mace, sword, arrow and lasso, and had seized his belt to throw him from the saddle as he had thrown many others, yet the youth had not moved, as a mountain does not move in the wind. Tomorrow he would have to try him in wrestling; he would strive, but did not know who would win. Kavus promised to rub his face on the ground in prayer that night.\n\nBack in his camp, Rostam ate and then told his brother Zavareh to keep a wakeful heart. At dawn he was to bring Rostam's army and banner and wait before the pavilion. If Rostam won, he would not linger on the field; but if things went otherwise, Zavareh was not to lament or act rashly, and no one was to seek battle: they were all to go home to Dastan in Zabulistan. He was to comfort Rostam's mother, for no one lives forever and whoever mounts a horse knocks at the door of death, and to tell Dastan not to turn from the king. Half the night they talked of Sohrab, and the other half was sleep."
     },
     {
       "id": "event-24",
       "label": "Suspicion and an offer of peace",
-      "summary": "Sohrab tells Human he suspects his opponent, and at dawn asks the champion to lay down arms and reveal his lineage; Rostam refuses.",
+      "summary": "Sohrab tells Houman he suspects his opponent, and at dawn asks the champion to lay down arms and reveal his lineage; Rostam refuses.",
       "order": 24,
       "orderBasis": "narrative",
       "sourceIds": [
@@ -3149,7 +3172,8 @@
           "role": "compared horse",
           "presence": "mentioned_only"
         }
-      ]
+      ],
+      "telling": "When the shining sun spread its wings and the black crow drew in its head, Rostam put on his tiger-skin coat, mounted his mighty horse with a lasso on his saddle and an Indian sword in his hand, and came to the field with an iron helmet on his head. On the other side, Sohrab had spent the night drinking with musicians and companions. He said to Houman that this lion of a man who fought him was no shorter than himself and showed no fear in battle; his chest, shoulders and neck were like his own, as if measured with the same cord.\n\nHe said he found in him the signs his mother had given, and that this made him waver: he believed the man was Rostam, for there were few such warriors in the world, and he must not wilfully go to war face to face with his father. Houman said that Rostam had come up against him many times in battle, and he had heard what that hero did with his heavy mace in the war of Mazandaran; this man's horse looked like Rakhsh, but did not have its stride and bearing.\n\nAt dawn Sohrab put on his armour, his head full of war and his heart full of feasting, and came to the field shouting, with an ox-headed mace in his hand. Smiling, as if he had spent the night with Rostam, he asked how his night had been and how he had risen, and said: throw down this mace and sword of vengeance and cast war and injustice to the ground. Let us sit together and brighten our gloomy faces with wine, and swear a pact before the Lord of the world to turn our hearts from fighting. My heart turns to you with love, and my face is wet with shame. Surely you come of heroic stock; tell me your lineage.\n\nRostam answered that they had never spoken like this; last night the talk had been of wrestling. He would not be deceived, nor was he a child even if Sohrab was young; he had girded himself to wrestle, and the end would be as the Lord of the world willed. He was not a man of words and tricks. Sohrab said such words from an old man were not pleasing: he had wished that Rostam might die in his bed when his time came, leaving others to build his tomb; but if his life was in Sohrab's hands, then by God's will they would join in combat."
     },
     {
       "id": "event-25",
@@ -3188,7 +3212,8 @@
           "role": "critic of the release",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "They dismounted from their war horses, came forward warily in mail and helmet, tied their horses to a rock and closed in to wrestle, their bodies running with blood and sweat. Sohrab struck out like a drunken elephant, lifted Rostam from the ground and threw him down, as a lion strikes a wild ass and brings it to its knees. He sat on the chest of the mighty hero, whose hands, face and mouth were full of dust, drew a gleaming dagger and was about to cut off his head.\n\nRostam spoke to him: you lion-catching, lasso-throwing hero, our custom is different, our faith is arranged otherwise. Among us, when a man wrestles with a great champion and first lays his back on the ground, he does not cut off his head, even in vengeance; only if he throws him a second time may he take his life, and so win the name of lion. By this ruse Rostam hoped to escape death from the dragon's claws.\n\nThe brave youth bowed to the old man's words, partly from his own heart, partly from fate, and surely from his generosity. He let him go and rode off over the plain like a lion passing deer, hunting and forgetting the man he had fought. When he was long in coming back, Houman came and asked about his opponent, and Sohrab told him all that had happened and all that Rostam had said. Houman told him he must be weary of life: he had caught a lion in his trap and let it go, and he should beware what this idle act would bring him in the next fight. He went back to his camp in anger, his heart full of worry for Sohrab.\n\nOnce freed, Rostam became like a blade of steel. He went to a running stream as one who has found his soul again, drank, washed his face, head and body, and turned first to the Creator, praying for victory and strength. Then he went back to the field, his heart full of thought and his face pale. Sohrab was galloping like a drunken elephant, lasso on his arm and bow in hand, shouting after wild asses. Rostam wondered at him and measured him for the fight. When Sohrab saw him, the wind of youth stirred in his heart, and he called out to the man who had escaped from the lion's claws."
     },
     {
       "id": "event-26",
@@ -3232,7 +3257,8 @@
           "role": "recalled escort",
           "presence": "deceased_subject"
         }
-      ]
+      ],
+      "telling": "Once again they tied their horses fast, while ill fortune turned above their heads, and they took hold of each other's belts to wrestle. When cruel fortune grows angry it turns hard rock to wax: proud Sohrab, for all the strength of his arm, seemed bound by the high heavens. Rostam, grim, reached out and seized the warrior's chest and neck, bent the brave youth's back, for his time had come and his strength failed, and threw him to the ground like a lion. Knowing that Sohrab would not stay beneath him, he swiftly drew his sharp blade and tore open the lion-hearted youth's breast.\n\nSohrab writhed and sighed, his thoughts of good and ill cut short. This came to me from myself, he said; I gave fate the key into your hand. You are blameless; this hunchbacked sky raised me up and killed me so soon. I went out for love of my father, whose signs my mother gave me. But even if you become a fish in the sea, or hide in the dark like night, or rise like a star into the sky, my father will take vengeance on you when he sees that my pillow is dust. One of these proud warriors will carry word to Rostam that Sohrab has been killed and cast down, while he was seeking him.\n\nWhen Rostam heard this, his head reeled and the world went dark before his eyes. When he came to himself he asked, groaning, what sign of Rostam Sohrab had. Sohrab answered: if you are Rostam, you have killed me in your wilfulness, though I tried in every way to guide you and your love never stirred. When the drums sounded at my door, my mother came weeping and bound a seal-stone on my arm as a keepsake of my father; now it has done its work, when nothing more can be done. She also sent a champion with me to point out my father, and when he was killed my fortune turned. Now loosen my armour and look at my body.\n\nWhen Rostam opened the armour and saw the seal-stone, he tore all his clothes and cried out to the brave young man killed by his own hand, shedding blood, tearing his hair, his head full of dust and his face full of tears. Sohrab told him that this was worse still: there was no use weeping now, nor in killing himself; it had happened as it was bound to happen."
     },
     {
       "id": "event-27",
@@ -3286,7 +3312,8 @@
           "role": "lord present",
           "presence": "involved_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "When the sun had turned from the top of the sky and Rostam had not come back from the plain, twenty watchful men rode out from the army to see what had happened on the field. They saw two horses standing there, and Rostam elsewhere covered in dust; not seeing the hero in the saddle, they thought he had been killed, and rode to Kavus with word that the throne of greatness had lost Rostam. A great cry rose from the army. Kavus had the drums sounded and told Tus to send a rider to the field: if Rostam was dead, who in Iran would dare face Sohrab? They would have to attack in force.\n\nAs the tumult rose, Sohrab said to Rostam that now that his day was over, everything had changed for the Turks. Let him use all his kindness so that the king would not lead his army against them: they had come towards Iran for his sake, and he had given them many promises and hopes. They must not suffer on their way; let Rostam look on them only with goodwill.\n\nRostam mounted Rakhsh, his face bloody and his lips full of cold sighs, and came before the army with a cry, his heart aching for what he had done. The Iranians thanked the Creator that he had come back alive, but seeing his torn clothes and the dust on his head, they asked what had happened. He told them the strange deed he had done, how he had hurt the one who was dearest to him, and they all cried out with him. He told the nobles that he had neither heart nor body left today; let none of them seek to fight the Turks, for the evil he had done that day was enough.\n\nThen he went back to his wounded son, and with him went the great men, Tus, Gudarz and Gostaham, and the whole army prayed that God might heal him. Rostam took a dagger to cut off his own head, but the nobles clung to him, tears of blood falling from their lashes. Gudarz said: what use is it now to raise smoke from the face of the earth? Whatever harm you do yourself will not ease that dear youth. If he is meant to live, he will live and you will stay with him; and if he is to leave this world, look and see who lives forever. We are all prey before death, one head under a crown, another under a helmet."
     },
     {
       "id": "event-28",
@@ -3330,7 +3357,8 @@
           "role": "wounded son",
           "presence": "subject_of_report"
         }
-      ]
+      ],
+      "telling": "Then the hero told Gudarz to go quickly and take a message from him to Kavus, and tell him what had befallen them. He had torn open his brave son's side with a dagger; may Rostam not live long. If the king remembered anything of Rostam's deeds, let him trouble his heart a little for Rostam's grief and send at once, with a cup of wine, some of the healing elixir that lay in his treasury, the remedy that makes the wounded whole. Perhaps, by the king's fortune, the youth would recover and stand before his throne as a servant, as Rostam himself did.\n\nGudarz went like the wind and gave Kavus the whole message. But Kavus answered that if such a mighty man stayed alive, Rostam's back would grow strong through him, and surely he would bring about the king's ruin. If any harm came to him from them even for a moment, he could repay it only with harm. How would that youth fit into the wide world, with such glory, such stature, such shoulders? Had Gudarz not heard him say: who is Kavus? If he is the king, who then is Tus? How could such a man ever stand before his throne or ride beneath his royal banner?\n\nWhen Gudarz heard this he turned back at once and came to Rostam like smoke. The king's ill nature, he said, was a barren tree that always bore the same fruit; Rostam would have to go to him himself and light up his dark soul."
     },
     {
       "id": "event-29",
@@ -3394,7 +3422,8 @@
           "role": "mother named in the lament",
           "presence": "mentioned_only"
         }
-      ]
+      ],
+      "telling": "Rostam ordered an attendant to spread a cloth by the stream, laid the youth on it there, and set off towards the king. He had turned his face to the road when a man came quickly after him with word that Sohrab had left this wide world and now asked of him a coffin, not a palace. The father started up and heaved a cold sigh, groaned and closed his eyes. He lamented the proud young warrior whose like sun and moon would never see again. Who had ever suffered what he had, to kill in his old age a young man of Sam's line? His hands deserved to be cut off; what father had ever done such a thing?\n\nHe wondered how he could face Zal and the gifted Rudabeh, what the warriors would say, what he would tell the youth's mother and how he could send anyone to her, and how he could explain why he had killed him without guilt. Who could have known that this dear child would grow so tall at such an age and come to war with an army? He ordered royal brocade drawn over his son's face; the youth had longed for a throne and a city, and a narrow coffin was his share.\n\nThey carried the coffin from the plain, and Rostam turned towards his own tent. They set fire to his pavilion, and his whole army threw dust on their heads; the tent, the seven-coloured brocade and the rich golden leopard throne were all put on the fire. Rostam cried out in grief for the young world-ruler, for his face, his stature, his courage and his judgment, parted from his mother and grieving his father. He shed blood, tore at the earth and rent his royal clothes, and all of Kavus's champions sat in the dust beside him.\n\nThe poet reflects that the turning sky holds a crown in one hand and a lasso in the other. Kavus told Rostam that everything, from Mount Alborz to a reed leaf, passes away, and no grief would bring back the one who was gone; how long would he weep? Rostam said that Sohrab had gone, but Houman and chiefs of Turan and Chin were still on the plain; let the king hold no hatred against them, and Zavareh would lead the army away by God's strength and the king's command. The king said that his heart was full of pain at Rostam's grief, and that whatever harm they had done Iran, he would not remember it."
     },
     {
       "id": "event-30",
@@ -3448,7 +3477,8 @@
           "role": "speaks counsel",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "From there the king led his army back to Iran, while Rostam stayed behind until Zavareh returned and brought him news of the departing army. When Zavareh came at dawn, Rostam set out at once and led his men towards Zabulistan. When word reached Dastan, all Sistan came out to meet him in grief and pain. Seeing the coffin, Dastan son of Sam dismounted from his horse with its golden harness; Rostam walked ahead on foot with his clothes torn and his heart wounded, and the warriors loosened their belts and laid their heads in the dust before the coffin.\n\nZal said it was a strange thing that Sohrab had taken up the heavy mace and become a marvel among the great; no mother would bear another like him. He wept as he spoke of Sohrab. In his own hall Rostam set the coffin down, opened it and drew back the shroud before his father and the nobles. It was as if smoke rose from the heavens; the great men tore their clothes. A lion seemed to sleep in that coffin: one would have said it was Sam himself, weary of battle. Rostam covered him again in yellow brocade and closed the narrow coffin.\n\nHe said that if he built a golden tomb and filled it with black musk, it would not last once he was gone; otherwise that would have been his wish. So he built him a tomb in the shape of a horse's hoof, and the whole world wept itself blind.\n\nThen Bahram, a man of fair words, spoke in counsel: do not grow attached to the dead, for you will not stay here long either; be ready and do not delay. Your father once gave you your turn, and it is fitting that your own turn should come to an end. This is how it is, and its secret has never been revealed; why seek in vain for the key? No one can open the locked door, and your life will blow away in the struggle."
     }
   ],
   "media": [

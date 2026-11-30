@@ -51,7 +51,7 @@
     "localDemoAllowed": true,
     "publicReleaseApproved": true,
     "revision": {
-      "number": 3,
+      "number": 4,
       "publishedAt": "2026-11-30"
     },
     "history": [
@@ -127,6 +127,83 @@
             "record": "media-met-449688",
             "recordKind": "media",
             "label": "Rostam shoots Shaghad through a plane tree",
+            "spoilerLevel": 4
+          }
+        ]
+      },
+      {
+        "number": 4,
+        "publishedAt": "2026-11-30",
+        "note": "Each step of the story is told in full, in several paragraphs, written from the saved text of its sources; summaries that said something the source does not were corrected (D-108).",
+        "changes": [
+          {
+            "kind": "changed",
+            "record": "event-01",
+            "recordKind": "event",
+            "label": "The birth of Shaghad",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "event-02",
+            "recordKind": "event",
+            "label": "The plot",
+            "spoilerLevel": 1
+          },
+          {
+            "kind": "changed",
+            "record": "event-03",
+            "recordKind": "event",
+            "label": "Shaghad in Zabulistan",
+            "spoilerLevel": 1
+          },
+          {
+            "kind": "changed",
+            "record": "event-04",
+            "recordKind": "event",
+            "label": "The king’s false apology",
+            "spoilerLevel": 2
+          },
+          {
+            "kind": "changed",
+            "record": "event-05",
+            "recordKind": "event",
+            "label": "The fall into the pit",
+            "spoilerLevel": 2
+          },
+          {
+            "kind": "changed",
+            "record": "event-06",
+            "recordKind": "event",
+            "label": "Shaghad unmasked",
+            "spoilerLevel": 3
+          },
+          {
+            "kind": "changed",
+            "record": "event-07",
+            "recordKind": "event",
+            "label": "The last arrow",
+            "spoilerLevel": 3
+          },
+          {
+            "kind": "changed",
+            "record": "event-08",
+            "recordKind": "event",
+            "label": "Zal’s mourning and the tomb",
+            "spoilerLevel": 4
+          },
+          {
+            "kind": "changed",
+            "record": "event-09",
+            "recordKind": "event",
+            "label": "Faramarz’s revenge",
+            "spoilerLevel": 4
+          },
+          {
+            "kind": "changed",
+            "record": "event-10",
+            "recordKind": "event",
+            "label": "Rudabeh’s grief",
             "spoilerLevel": 4
           }
         ]
@@ -929,7 +1006,8 @@
           "role": "land of his marriage",
           "presence": "setting"
         }
-      ]
+      ],
+      "telling": "In the household of Zal there was a slave-girl, a player of the lute and a singer, and one day she bore a son. The boy had the stature and the look of Sam the rider, and the whole famous family rejoiced in him.\n\nZal called the star-readers and wise men of Kashmir and Kabul, fire-worshippers and worshippers of God alike, and they came with their Roman tables and reckoned the sky. What they found astonished them. They told Zal that the heavens had no love for this child: when the handsome boy grew to manhood and the age of valour, he would destroy the seed of Sam son of Nariman, bring ruin on the house, fill all Sistan with lament and stir up the whole land of Iran, and make the days bitter for everyone.\n\nZal was grieved and turned to God, saying that God had made the turning sky and the stars, and praying that only good, ease and gladness might come of it. He named the child Shaghad. The mother kept him until he was weaned and grew lively, well-spoken and quick to learn. When he was of age, Zal sent him to the king of Kabul. Shaghad grew tall as a cypress, a bold rider with mace and lasso, and the lord of Kabul, delighted with him and thinking him fit for a royal crown, gave him his daughter for the sake of his lineage, with a rich dowry from his treasury."
     },
     {
       "id": "event-02",
@@ -968,7 +1046,8 @@
           "role": "intended victim",
           "presence": "mentioned_only"
         }
-      ]
+      ],
+      "telling": "Rostam’s name was on the lips of the great men of Iran and India, and every year he took from Kabul a tribute of one cowhide of coin. The lord of Kabul had believed that once Shaghad became his son-in-law, Rostam of Zabul would think no more of that money. But when the time of tribute came, it was taken as before, and all Kabul was stirred by it.\n\nShaghad was sullen over his brother’s doing and spoke of it to no one, except in secret to the king of Kabul. He said he was weary of the world: a brother who felt no shame before him was no brother of his, and there was no road of respect between them. Brother or stranger, wise man or madman, it was all one; let the two of them make a plan, catch Rostam in a snare and win a name by it. The two agreed, and lay awake all night until the sun rose over the mountain, plotting how to wipe Rostam’s name from the world and fill Zal’s eyes with tears.\n\nShaghad laid out the plan. The king should give a feast for the great men, and in the wine-drinking speak coldly to Shaghad and shame him before the company. Shaghad would go off in seeming disgrace to Zabulistan and complain of the lord of Kabul to his brother and father, until Rostam rose in anger and came to Kabul. Meanwhile the king was to choose a hunting ground on the way and have pits dug there to the measure of Rostam and Rakhsh, with long blades, spears and javelins fixed points upward in the bottom, a hundred pits rather than five, dug by a hundred trusty men; their mouths were to be covered, and the secret told to no one."
     },
     {
       "id": "event-03",
@@ -1017,7 +1096,8 @@
           "role": "home of Rostam",
           "presence": "setting"
         }
-      ]
+      ],
+      "telling": "The king set aside his better judgement and did as the foolish young man said. He summoned all the great men of Kabul and seated them at a fine table. When they had eaten, the hall was adorned, and wine, music and singers were brought. When their heads were full of royal wine, Shaghad stirred up a quarrel: he boasted before the king that in every gathering he held his head high, for who had a nobler line than one whose brother was Rostam and whose father was Zal? The king flared up as agreed: Shaghad was no seed of Sam, no brother or kin of Rostam; Zal had never spoken of him, and he was less than the lowest servant at Rostam’s door.\n\nShaghad, as if wounded, left for Zabul with a few men of Kabul. Zal welcomed him, struck by his stature, and sent him on to Rostam, who was glad to see him. Asked how things stood with the king of Kabul, Shaghad said the king had once been kind, but now drank, picked fights and had shamed him openly, complaining of the endless tribute to Sistan, saying Rostam was no better than they and that Shaghad was no son of Zal.\n\nRostam raged and swore he would take the king’s life for those words and put Shaghad on his throne. He kept Shaghad in honour for some days and chose renowned warriors to march from Zabul to Kabul. When all was ready, Shaghad came and said there was no need for war: if Rostam’s name were only written on water, no one in Kabul would sleep. He believed the king already regretted it and would come with many chiefs to beg pardon. Rostam agreed that no army was needed; Zavareh would be enough, with a hundred famous riders and a hundred men on foot."
     },
     {
       "id": "event-04",
@@ -1051,7 +1131,8 @@
           "role": "forgiving guest",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "As soon as the ill-starred Shaghad had left Kabul, the king hurried to the hunting plain with a troop of pit-diggers. Across the whole hunting ground, under the paths, pits were dug, with spears, javelins and swords of vengeance planted at the bottom, and their mouths hidden with brushwood so that neither man nor beast could see them. When Rostam set out, Shaghad sent a rider ahead to tell the king that Rostam was coming without an army, and that he should come out to meet him and ask for mercy.\n\nThe lord of Kabul came out of the city, his tongue full of words and his heart full of hatred and poison. When he saw Rostam he got down from his horse, took the Indian turban from his head and pulled the boots from his feet, and, weeping, laid his face in the black dust and begged pardon for what had happened with Shaghad: if a servant had been drunk and senseless and had behaved rebelliously, it would be fitting for Rostam to forgive him. He walked barefoot before Rostam, his head full of rancour and his heart full of schemes.\n\nRostam forgave him and even raised his rank, and told him to cover his head and feet and mount again. Near the city there was a green and pleasant place with a spring and trees, and there they set up thrones and held a joyful feast, with food, wine and musicians. Then the king said to Rostam that he had a place on this plain and mountain where game gathered everywhere, full of wild sheep, deer and wild asses, and that anyone with a swift horse could take them; no one should pass by that plain. Rostam was eager for the well-watered plain and its game."
     },
     {
       "id": "event-05",
@@ -1095,7 +1176,8 @@
           "role": "place of the pits",
           "presence": "setting"
         }
-      ]
+      ],
+      "telling": "The poet pauses here: when a man’s time comes, his heart turns and his judgement grows blind; the crocodile in the sea, the leopard on the plain, the gnat and the elephant are all alike in the grip of death. Rostam ordered Rakhsh saddled and the plain filled with falcons and hawks. He strung his royal bow and rode out over the plain with Shaghad, and Zavareh and a few of the company went with him. The hunters scattered over the ground, some toward the dug places and some toward the solid earth, and Zavareh and Rostam took the road where the pits lay.\n\nRakhsh caught the smell of the fresh-turned earth. He gathered himself up like a ball, sprang about in fear and tore the ground with his hooves. Still he went on along the road until he came between two pits. Rostam’s heart filled with anger at his horse, for his fate had covered the eye of his reason; he raised his whip and struck Rakhsh hard to drive him on.\n\nHemmed in between the two pits, the horse tried to break free, but both his feet went down into one of them. There was no hold to cling to and no room to fight: the bottom was full of spears and sharp blades, with no place for courage and no way of escape. They tore open the side of the great Rakhsh and the chest and legs of the great champion. By sheer strength Rostam dragged his body up and hauled himself from the bottom to the rim of the pit."
     },
     {
       "id": "event-06",
@@ -1139,7 +1221,8 @@
           "role": "avenger to come",
           "presence": "mentioned_only"
         }
-      ]
+      ],
+      "telling": "Wounded as he was, Rostam opened his eyes and saw the face of the ill-wisher Shaghad, and he understood that this snare was his doing and that the deceiver was his enemy. He said to him: unlucky, ill-omened man, by your deed a flourishing land is laid waste; you will regret these words and writhe for this evil, and you will not live to grow old. Go and stand with Faramarz, he told him, and be his true well-wisher with heart and soul.\n\nThe base Shaghad answered that the turning sky had given Rostam his due. Why did he reach so often for bloodshed, plunder and hanging on every side? He would take no more silver from Kabul, and kings would no longer fear him; the time had come for his days to end, killed in the trap of demons.\n\nJust then the lord of Kabul came riding in from the plain to the hunting ground and saw Rostam lying wounded, his wounds unbound. He asked what had befallen the famous champion on this plain, and offered to go at once and bring physicians, weeping tears of blood, so that the wounds might heal.\n\nRostam answered him: man of evil stock and schemes, the time of physicians is over for me; do not shed false tears over me. You too will not last long; no one passes living to the sky. I have no more glory than Jamshid, whom Bivar sawed in half, nor than Fereydun and Kay Qobad; Garuy Zereh cut the throat of Siavash with a dagger when his hour came. All those kings of Iran, lions in battle, have gone, and we stayed a little longer. Faramarz, my son, will come and demand my blood of you."
     },
     {
       "id": "event-07",
@@ -1178,7 +1261,8 @@
           "role": "brother who dies",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "Then Rostam turned to the vile Shaghad. Now that this evil had come upon him, he said, let Shaghad take his bow out of the quiver, string it and lay it before him with two arrows: a lion hunting on the plain might come upon him lying here wounded, and a bow would be of use. Better that than to be torn apart by a fierce lion, lying in the dust.\n\nShaghad came and drew the bow, strung it and pulled it once, then laid it before Rostam laughing, glad at the death of his brother. With great effort Rostam took up the bow and, wounded as he was, set an arrow to it. His brother was terribly afraid of it and looked for a shield for his body. He saw before him a plane tree, very old, hollow in the middle yet still in leaf, and the man of impure mind hid behind it.\n\nRostam, seeing this, raised his hand and, wounded as he was, loosed the arrow; it sewed the tree and his brother together. At the moment of his going his heart blazed up. Shaghad groaned behind the wound, and Rostam cut his pain short. Then Rostam said: thanks be to God, whom I have known all my years, that with my soul already at my lips, the day did not turn to night on my revenge; You gave me strength to take my vengeance on this faithless man before my death. He said this, and the life went out of his body, and the company wept bitterly over him. Zavareh died in another pit, and of the great and small among their riders none was left."
     },
     {
       "id": "event-08",
@@ -1217,7 +1301,8 @@
           "role": "place of the tomb",
           "presence": "setting"
         }
-      ]
+      ],
+      "telling": "Of all those famous men a single rider escaped, sometimes on foot and sometimes mounted. When he reached Zabulistan he told them that the raging elephant had become one with the dust, and Zavareh too, and his men; not one rider had escaped the evil of the treacherous. A cry rose from Zabulistan against the ill-wisher and the king of Kabul. Zal poured dust over his shoulders and tore his face and breast, crying that he wanted no garment but a shroud. Shaghad, cursed and ill-starred, had torn up this royal tree from its root: who would have thought a fox could plot against an elephant? And he began a long dirge for his son, asking where his courage, wisdom and great banner had gone.\n\nThen Zal sent Faramarz with an army to make war on the king and bring back the body from the pit. Faramarz found Kabul without a single nobleman; the whole city had fled, weeping. He went to the hunting ground where the pits had been dug, and seeing his father’s face he roared like a lion. He swore by God, by his father’s soul and by the dust of Nariman and Sam that his body would wear nothing but armour until he had taken vengeance on that faithless company and everyone who had a hand in it.\n\nThey brought planks and thrones, washed the blood from Rostam’s body, burned ambergris and saffron, sewed up his wounds, poured rosewater on his head and camphor on his body and wrapped him in brocade. His body was too large for two thrones; a fine coffin of teak was made, with golden nails and ivory figures, its seams sealed with pitch. They drew Zavareh from another pit and prepared him likewise, and Rakhsh too was lifted out, washed and covered, and loaded on an elephant.\n\nFrom Kabul to Zabulistan the land was full of clamour, men and women standing along the way; the two coffins were passed from hand to hand and reached Zabul in ten days and nights. In a garden they built a tomb whose top rose into the clouds, set two golden thrones in it, laid the hero there and strewed musk mixed with roses at his feet, and everyone asked why he now wanted musk and ambergris, and no longer feasts, armour or giving. Then they closed the door of the tomb and turned back."
     },
     {
       "id": "event-09",
@@ -1261,7 +1346,8 @@
           "role": "land punished",
           "presence": "setting"
         }
-      ]
+      ],
+      "telling": "When Faramarz had kept the mourning for Rostam, he led the army out to the plain, opened his father’s house and equipped the troops from his treasury. At dawn the trumpets, drums and Indian bells sounded, and an army marched from Zabul to Kabul so great that the sun vanished from the world. When the king of Kabul heard of it, he gathered his scattered forces and came out against Faramarz; elephants and dust filled the field, a dark wind rose and earth could not be told from sky.\n\nFaramarz rode at the head of his army with his eyes fixed on the king. When the drums sounded from both sides, he threw himself with a small band upon the centre; the air went dark with the dust of riders, and the lord of Kabul was taken prisoner. His great army broke; the warriors of Zabul fell on them like wolves from every side, and so many of the men of India and Sind were killed that the dust of the field turned to mud, and the rest abandoned land, home, wives and children.\n\nFaramarz brought the bloodied king, bound in an elephant’s litter, to the hunting ground where the pits had been dug, with forty of his kinsmen. He had a strip torn from the king’s back down to the bone and sinew and hung him head down in the pit, his body full of dust and his mouth of blood. The forty kinsmen he put on the fire. Then he went to Shaghad, lit a fire like a mountain and burned Shaghad, the plane tree and the ground together.\n\nBefore leading the army back to Zabulistan he made another nobleman king of Kabul, and none of that family remained there who did not obey his sword. Zabulistan and Bost were full of lament, no one with an untorn garment; they came before Faramarz with torn breasts, and for a year Sistan was in mourning, all in black and blue."
     },
     {
       "id": "event-10",
@@ -1295,7 +1381,8 @@
           "role": "husband who counsels",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "One day Rudabeh said to Zal that he should lament for the grief and loss of Rostam: surely, as long as the world had lit the day, no one had seen a darker one. Zal answered her, calling her a woman of little sense, that the pain of going without food would pass like this. Rudabeh flared up and swore that her body would know neither sleep nor food until her soul might see the soul of Rostam in that other company.\n\nFor a week she kept herself from eating, for in her heart she held a secret bond with Rostam’s soul. From not eating her eyes darkened and her delicate body grew thin; wherever she went a few attendants followed her for fear of harm. At the end of the week her reason left her, and in her helplessness her mourning turned into a strange feast. At the hour of sleep she went into the garden and saw a dead snake in the water; she seized its twisting head and wanted to make a meal of it.\n\nAn attendant snatched the snake from Rudabeh’s hand and they took her in their arms, drew her away from that unclean place, carried her to her hall and seated her in her place. They brought a table and food, and she ate everything until she was full, and they spread soft bedding under her.\n\nWhen her mind came back, she told Zal that his words had been joined with wisdom: whoever has no food or sleep finds grief for the dead and feasting the same. Rostam had gone and they would go after him; let them trust in the justice of the Creator. She gave all she had kept hidden to the poor, and prayed to the Lord of the world to wash Rostam’s soul of sin, give him a place in paradise and let him reap there the fruit of what he had sown here."
     }
   ],
   "media": [

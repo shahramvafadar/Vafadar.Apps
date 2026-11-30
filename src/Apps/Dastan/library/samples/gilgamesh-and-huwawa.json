@@ -314,7 +314,8 @@
           "role": "servant",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "The lord Gilgamesh once made up his mind to set off for the mountain where the man lives. He called his servant Enkidu and told him why. Since no man can pass beyond the final end of life, he said, he wanted to go into the mountains and establish his renown there. Where renown could be won, he would win his own; and where none could be won, he would establish the renown of the gods.\n\nEnkidu answered with caution. If his master meant to set off into the mountains that very day, he said, the sun god Utu should hear of it from them first. A decision that concerns the mountains, and above all the Mountains of Cedar-felling, is the business of youthful Utu, and so Utu must be told before anything else is done."
     },
     {
       "id": "event-02",
@@ -348,7 +349,8 @@
           "role": "god prayed to",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "Following Enkidu's advice, Gilgamesh took a white kid and clasped a brown kid, an animal for sacrifice, close to his breast. Holding a holy staff before his face, he called up to Utu in heaven: he wished to set off into the mountains, into the Mountains of Cedar-felling, and he asked the god to be his helper. From heaven Utu answered: the young man was already noble in his own right, so what did he want with the mountains?\n\nGilgamesh begged the god to listen. In his city, he said, people were dying and hearts were full of distress. He had craned his neck over the city wall and seen corpses floating in the water, so many that the river almost overflowed. The same would happen to him too; that is the way of things. No one is tall enough to reach heaven, no one wide enough to stretch across the mountains. Since no one passes beyond the end of life, he would go to the mountains and set up his name there, or else the name of the gods."
     },
     {
       "id": "event-03",
@@ -382,7 +384,8 @@
           "role": "hero",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "Utu accepted Gilgamesh's tears as a fitting gift and, as a compassionate one should, turned to him with compassion. He gave him seven warriors, sons of a single mother. The eldest had lion's paws and eagle's talons; others were like snakes and dragons, one blazed with fire, one beat against the mountains like a flood, and the seventh flashed like lightning that none could turn aside. They would guide him through the mountain valleys. Gilgamesh, the feller of cedars, was filled with joy.\n\nIn his city he had the horn sounded: whoever had a household should go to his household, and whoever had a mother should go to his mother, but unmarried men like himself should join him. Fifty such men came to his side. He went to the blacksmith and had weapons and axes cast, and to the shady plantations, where he had ebony, halub, apricot and box trees felled. The seven warriors would lead him through the valleys."
     },
     {
       "id": "event-04",
@@ -421,7 +424,8 @@
           "role": "mountains",
           "presence": "setting"
         }
-      ]
+      ],
+      "telling": "Gilgamesh crossed the first mountain range, but his intuition did not lead him to the cedars there. Range after range he crossed, and still the cedars did not catch his eye. Only when he had crossed the seventh range did his intuition lead him to find them. He did not need to ask anyone, nor did he need to search any further.\n\nThere the lord Gilgamesh began to chop at the cedars, while Enkidu lopped off their branches, and the men who had come with them stacked the timber in piles. The felling did not go unnoticed: Huwawa, startled in his lair, began to send out his terrors against them."
     },
     {
       "id": "event-05",
@@ -455,7 +459,8 @@
           "role": "sleeper",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "Then Gilgamesh was overcome by sleep, and a heavy longing for sleep came over Enkidu too. The men of the city who had come with them lay sprawled at his feet like puppies. Enkidu woke from a dream, shuddering. He rubbed his eyes; everywhere there was an eerie silence. He touched Gilgamesh but could not rouse him; he spoke to him, and he did not answer.\n\nEnkidu called out to the young lord of Kulaba: how long would he sleep? The shadows were falling over the mountains, the evening twilight lay over them, and Utu was already going down to his mother. The young men of the city should not have to wait at the foot of the hills, nor their mothers twist string in the city square. He thrust his hard words into Gilgamesh's ear and rubbed oil over his chest from a cloth.\n\nGilgamesh rose like a bull on the great earth and shouted at him. By the life of his mother Ninsun and his father, holy Lugalbanda, was he to lie as if still asleep on his mother's lap? And he swore a second time by them both: until he had discovered whether that being was a man or a god, he would not turn back towards the city the steps he had set towards the mountains."
     },
     {
       "id": "event-06",
@@ -494,7 +499,8 @@
           "role": "one described",
           "presence": "mentioned_only"
         }
-      ]
+      ],
+      "telling": "Enkidu tried to soften his master's resolve. Gilgamesh had not really seen that being, he said, but Enkidu had seen him before, and he feared him. His mouth was a dragon's maw, his face a lion's snarl, his chest like a raging flood; no one dared approach his brow, which devoured the reed-beds. Let his master go on into the mountains; Enkidu would go back to the city. If he told Gilgamesh's mother her son was alive, she would laugh, but afterwards he would have to tell her he was dead, and she would weep.\n\nGilgamesh answered that two people together will not perish. A grappling-pole does not sink, a three-ply cloth cannot be cut, and when the Magan boat went down, its pole was still saved. If each helped the other, what could anyone do against them? They should go after the being and see him. Enkidu cried out that there would be terror and begged him to turn back, but Gilgamesh would not.\n\nHuwawa, before a man could come near, was already at his house among the cedars. His look was the look of death, the shake of his head full of reproach, and he told the young man that he would never return to the city of his mother. Fear and terror ran through Gilgamesh's sinews and feet, and he could not move them from the path."
     },
     {
       "id": "event-07",
@@ -528,7 +534,8 @@
           "role": "guardian disarmed",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "Huwawa spoke to Gilgamesh with praise: heroic bearer of a sceptre, noble glory of the gods, angry bull ready for a fight, his mother had known how to bear sons. He should not be afraid, but rest his hand on the ground. Gilgamesh rested his hand on the ground and answered him.\n\nBy the life of his mother Ninsun and his father, holy Lugalbanda, he said, no one knew where in the mountains Huwawa lived, and all would like to know. He had brought him his big sister, En-me-barage-si, to be his wife in the mountains. And again he swore: he had brought his little sister, Ma-tur, to be his concubine. Let Huwawa hand over his terrors; he wanted to become his kinsman.\n\nThen Huwawa handed over his first terror, and the men of the city began to lop off branches and bundle them at the foot of the hills. Some copies tell how Gilgamesh asked again and again, offering flour that is food of the gods and cool water, big shoes and tiny shoes, and crystal and lapis from the mountains, and each time Huwawa gave up another terror, until the seventh was handed over."
     },
     {
       "id": "event-08",
@@ -562,7 +569,8 @@
           "role": "one struck",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "When Huwawa had handed over his seventh terror, Gilgamesh found himself right beside him. He crept up on him from behind, slowly, as one approaches a snake. He made as if to kiss him, but instead struck him on the cheek with his fist.\n\nHuwawa bared his teeth at him and furrowed his brows. In some copies Gilgamesh then threw a halter over him as over a captured wild bull and tied up his arms like a captive's, and Huwawa wept."
     },
     {
       "id": "event-09",
@@ -596,7 +604,8 @@
           "role": "captive",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "Huwawa tugged at Gilgamesh's hand and asked to speak to Utu. He told the sun god that he had never known a mother who bore him nor a father who raised him; he had been born in the mountains, and it was Utu who had brought him up. Yet Gilgamesh had sworn to him by heaven, by earth and by the mountains.\n\nHuwawa clutched Gilgamesh's hand and threw himself down before him. Then Gilgamesh's noble heart took pity on him. He turned to his servant Enkidu and said: let the captured bird run home, let the captured man return to his mother's embrace."
     },
     {
       "id": "event-10",
@@ -630,7 +639,8 @@
           "role": "guardian killed",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "Enkidu answered his master with the same high praise Huwawa had used, calling him a heroic bearer of the sceptre and cherished lord of Unug. But one so exalted and yet so lacking in judgment, he said, would be devoured by a fate he never understood. The very idea that a captured bird should run home, or a captured man return to his mother: then Gilgamesh himself would never get back to the city that bore him.\n\nHuwawa turned to Enkidu and asked why he spoke such hateful words to Gilgamesh. As he was speaking, Enkidu, full of rage and anger, cut his throat. In some copies it is the two of them who do it. Then he put Huwawa's head in a leather bag."
     },
     {
       "id": "event-11",
@@ -669,7 +679,8 @@
           "role": "servant",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "They came before Enlil and kissed the ground before him. Then they threw down the leather bag, tipped out the head and set it before the god. In one copy Enlil and Ninlil are both present when it is brought.\n\nWhen Enlil saw the head of Huwawa, he spoke angrily to Gilgamesh. Why had he acted in this way? Huwawa should have sat before them. He should have eaten the bread that they ate and drunk the water that they drank, and he should have been honoured beside them."
     },
     {
       "id": "event-12",
@@ -703,7 +714,8 @@
           "role": "the dead",
           "presence": "mentioned_only"
         }
-      ]
+      ],
+      "telling": "From his seat Enlil gave away the heavenly auras of Huwawa. The copies disagree about their order, but in one arrangement he gave the first aura to the fields, the second to the rivers, the third to the reed-beds and the fourth to the lions. The fifth he gave to the palace, the sixth to the forests and the seventh to Nungal, the goddess of prisoners.\n\nWhat became of the rest of his terror is lost in a broken line. The poem closes with praise: mighty Gilgamesh, the cherished one, be praised, and praise to Nisaba, goddess of writing. One copy praises Enkidu as well."
     }
   ],
   "media": []

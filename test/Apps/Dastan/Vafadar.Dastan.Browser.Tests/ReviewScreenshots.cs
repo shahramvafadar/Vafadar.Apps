@@ -10,7 +10,7 @@ namespace Vafadar.Dastan.Browser.Tests;
 /// </summary>
 public sealed class ReviewScreenshots(LibraryBrowserSite site) : IClassFixture<LibraryBrowserSite>
 {
-    public static TheoryData<string, int> Views => new() { { "en", 375 }, { "fa", 375 }, { "en", 1280 }, { "fa", 1280 } };
+    public static TheoryData<string, int> Views => new() { { "en", 375 }, { "fa", 375 }, { "en", 1280 }, { "fa", 1280 }, { "en", 1920 }, { "fa", 1920 } };
 
     [Theory]
     [MemberData(nameof(Views))]
@@ -31,12 +31,22 @@ public sealed class ReviewScreenshots(LibraryBrowserSite site) : IClassFixture<L
             ("iran", $"/{language}/subject-ancient-iran"),
             ("compare-pick", $"/{language}/compare#choose"),
             ("iran-china-rome", $"/{language}/compare/iran-china-rome?from=-200&to=700"),
+            ("story-step", $"/{language}/story-rostam-sohrab/story?step=2#reading"),
+            ("story-list", $"/{language}/story-rostam-sohrab/story"),
+            ("collection", $"/{language}/story-rostam-sohrab"),
+            ("entity", $"/{language}/story-rostam-sohrab/entity/character-rostam"),
+            ("gallery", $"/{language}/story-reign-bahram-v/gallery"),
+            ("timeline", $"/{language}/subject-ancient-iran/timeline"),
+            ("places", $"/{language}/subject-ancient-iran/places"),
+            ("evidence", $"/{language}/story-rostam-sohrab/evidence/entity/character-rostam"),
+            ("search", $"/{language}/search?q=rostam"),
+            ("terms", $"/{language}/terms"),
         };
         foreach (var (name, address) in pages)
         {
             await page.GotoAsync(address);
             await page.WaitForLoadStateAsync(LoadState.NetworkIdle);
-            await page.ScreenshotAsync(new PageScreenshotOptions { Path = Path.Combine(folder, $"{name}-{language}-{width}.png"), FullPage = name is "start" or "library" });
+            await page.ScreenshotAsync(new PageScreenshotOptions { Path = Path.Combine(folder, $"{name}-{language}-{width}.png"), FullPage = true });
             Assert.False(await page.EvaluateAsync<bool>("() => document.documentElement.scrollWidth > window.innerWidth"), $"{address} at {width}: {await page.EvaluateAsync<string>(BrowserSite.WiderThanPage)}");
         }
     }

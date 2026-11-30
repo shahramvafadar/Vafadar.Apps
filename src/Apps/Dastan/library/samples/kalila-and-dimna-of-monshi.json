@@ -977,12 +977,13 @@
           "role": "teller",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "The king of India turns to his Brahman and asks him for a parable. He wants to hear of two who are friends to each other, and of how a treacherous talebearer, by stirring trouble between them, shakes the foundation of that friendship until it ends in enmity and parting.\n\nThe Brahman answers that whenever two friends fall prey to the meddling of a wicked go-between, a rift between them is certain. Then he begins the tale that shows it, and it opens not with the friends themselves but with a merchant and his sons."
     },
     {
       "id": "event-02",
       "label": "The ox left behind",
-      "summary": "A merchant travelling with his ox Shanzaba leaves him stuck in the mud with a hired man, who soon tires of waiting and abandons him; in time Shanzaba recovers.",
+      "summary": "A merchant’s eldest son, travelling with two oxen, leaves one of them, Shanzaba, stuck in the mud with a hired man, who soon tires of waiting and abandons him; in time Shanzaba recovers.",
       "order": 2,
       "orderBasis": "narrative",
       "sourceIds": [
@@ -1011,7 +1012,8 @@
           "role": "ox",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "A wealthy merchant sees his grown sons turn away from work and squander his wealth, and he admonishes them: whoever seeks a good life must earn honestly, guard what he earns, spend it wisely and protect himself from mishap. The sons take the lesson to heart, and the eldest sets out on a long trading journey with two oxen, one named Shanzaba and the other Nandaba.\n\nOn the road they come to a mire and Shanzaba sinks into it. They pull him out with effort, but he cannot move. The merchant leaves a hired man behind to tend him and bring him on once he has regained his strength. The man stays a single day, grows weary, abandons the ox where he lies and tells the merchant that Shanzaba has died. Left alone, Shanzaba slowly recovers. In search of pasture he wanders on until he reaches a meadow rich with every kind of plant and flower, with clear pools scattered across it, and he is pleased with it and stays."
     },
     {
       "id": "event-03",
@@ -1045,7 +1047,8 @@
           "role": "frightened lion",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "As the proverb says, when you find good pasture, stay there. Shanzaba stays in the meadow for some time, living in safety and plenty, and he regains his strength and grows fat. Ease and plenty go to his head, and in high spirits he lets out a great, loud bellow.\n\nNearby lives a lion with many wild beasts and beasts of prey about him, all following his command. He is young and proud and relies on his own judgement alone. He has never seen an ox nor heard such a voice. As soon as the bellow reaches his ears, fear takes hold of him. Not wanting the other beasts to know he is afraid, he stays where he is and does not stir in any direction."
     },
     {
       "id": "event-04",
@@ -1084,7 +1087,8 @@
           "role": "king",
           "presence": "mentioned_only"
         }
-      ]
+      ],
+      "telling": "Among the lion's followers are two jackals, one named Kalila and the other Dimna, both very shrewd. Dimna is the greedier and the more ambitious of the two. He asks Kalila what he makes of the king, who has settled in one place and given up all movement and liveliness.\n\nKalila answers that this question is none of his business. At the king's gate they live in peace and find their food; they are not of the rank that may speak with kings and expect a hearing. Whoever forces himself into work that does not suit him, he warns, will meet the fate of the monkey.\n\nAsked what that fate was, Kalila tells of a monkey who watched a carpenter split a log by driving in one wedge and pulling out the other. When the carpenter stepped away, the monkey sat on the log and pulled the wedge too soon; the two halves closed on him, and the carpenter, returning, beat him until he died. Hence the saying that carpentry is no work for a monkey."
     },
     {
       "id": "event-05",
@@ -1124,7 +1128,8 @@
           "role": "king who welcomes",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "Dimna tells the lion that he should not give this creature so much weight, and offers to go and bring him, so that he may become an obedient servant to the king. Pleased, the lion orders him to do it. Dimna goes boldly to the ox and tells him that the lion has sent for him: if he comes promptly he will be pardoned for having kept away so long; if he hesitates, Dimna will return at once and report it.\n\nShanzaba asks who this lion is, and hearing that he is the king of the beasts, he is frightened. He says he will come if Dimna gives him courage and assures him of his safety. Dimna makes a firm pledge to him, and together they go to the lion.\n\nThe lion greets the ox warmly and asks how he came there. Shanzaba tells his story, and the lion invites him to stay and enjoy his kindness. The ox gladly binds himself to his service. The lion keeps him close, tests his judgement and finds him wise, until he makes him his confidant and raises him above the whole army and all his courtiers."
     },
     {
       "id": "event-06",
@@ -1163,7 +1168,8 @@
           "role": "ox slandered",
           "presence": "mentioned_only"
         }
-      ]
+      ],
+      "telling": "Dimna has told the lion a parable, and now draws its lesson: in the matter of Shanzaba, haste is necessary. A powerful king, he says, acts before the chance slips away and the means are lost. The lion replies that he understands, but he cannot believe Shanzaba would plot treachery and repay all his kindness with ingratitude, for he has shown him nothing but good.\n\nDimna answers that this is exactly so, and that the king's excessive generosity is what has made the ox insolent. A base servant, he argues, stays loyal only until he reaches the rank he hoped for; then he reaches for more and turns to wrongdoing. A crooked nature cannot be made straight, just as a scorpion's sting returns to its nature however long it is bound.\n\nHe presses on: whoever makes his bed of fire and his pillow of a snake will not sleep in peace. A wise ruler, seeing enmity in a friend and arrogance in a servant, must act before the enemy finds his chance, for an enemy grows stronger with delay. Give the snake time, he warns, and it becomes a dragon."
     },
     {
       "id": "event-07",
@@ -1197,7 +1203,8 @@
           "role": "plotter",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "Dimna returns to Kalila cheerful and bright-faced, and when Kalila asks how far he has taken his scheme, he answers that all is going beautifully. The two then go to the lion. By chance the ox arrives at the same moment. The lion, seeing him, stands up straight, growls and lashes his tail like a snake. Shanzaba understands that the lion means to attack him; reflecting that a king's servant lives like one who shares a house with a snake and a bed with a lion, he prepares to fight. The lion springs out, and blood flows on both sides.\n\nKalila turns to Dimna and tells him to look at the grim result of his cunning. Dimna asks what grim end he means. Kalila lists it: the lion's suffering, the stain of a broken pledge, the ox's death and his blood shed for nothing, the scattering of the army, and Dimna's own failure, since he had claimed he could manage the affair gently.\n\nKalila goes on to rebuke him at length. Counsel, he says, ranks above courage, and the most foolish of men is the one who drives his master into battle without need. He has long seen Dimna's vanity and love of rank, and knows that he wants no one else near the lion. Yet he admits that his words are useless, since they will not move him, and he begins a parable to show it."
     },
     {
       "id": "event-08",
@@ -1231,7 +1238,8 @@
           "role": "ox killed",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "Kalila is still telling Dimna that his company must be avoided, that bad company breeds misery as good company breeds happiness, when the lion has already finished with the ox. Seeing Shanzaba lying in his blood, the lion's fury cools and he reflects. What a loss, he says to himself, of so much wisdom and skill; he does not know whether he was right, or whether those who brought him word about the ox were honest or treacherous. He has only wounded himself, and regret will not help.\n\nDimna sees the signs of remorse in him, breaks off his talk with Kalila and steps forward. Why such thoughts, he asks, on so happy and blessed a day, with the king victorious and his enemy lying in disgrace? The lion answers that whenever he remembers Shanzaba's service and wisdom, pity and sorrow overcome him; the ox was the support of his army.\n\nDimna replies that the king owes no pity to that ungrateful traitor and should take joy in his victory. A wise ruler, he says, cuts off even a finger bitten by a snake to save the rest of the body. Hearing this, the lion is calmed for the moment."
     },
     {
       "id": "event-09",
@@ -1270,7 +1278,8 @@
           "role": "grieving son",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "The leopard has heard every word that passed between Kalila and Dimna. He goes to the lion's mother and first asks her to promise that what he says will stay hidden. Once she has pledged it, he tells her all he heard: Kalila's warnings and Dimna's own admission.\n\nThe next day the lion's mother visits her son and finds him grieving. He tells her that the killing of Shanzaba and the memory of his loyal service will not leave his mind. She answers that his own heart is the best witness: his unease shows that he acted without certain proof. He admits he has searched for a crime to justify the killing, yet the more he thinks, the better his opinion of the ox becomes. He wants to investigate, and asks her to tell him if she knows anything.\n\nShe says she has heard something but cannot reveal it, because one of his courtiers asked her to keep it secret. The lion argues that hiding the secret of wrongdoers is to share in the wrong. She fears both the anger of the one who trusted her and the loss of everyone's trust, and the lion agrees not to force her, asking only for a hint. She reminds him that forgiveness is praised, but not for crimes whose harm spreads through the realm and emboldens other wrongdoers."
     },
     {
       "id": "event-10",
@@ -1310,7 +1319,8 @@
           "role": "king who orders",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "Dimna has been pleading his case before the lion, saying that he does not speak from fear of death, but that a king cannot rule without servants, and good servants are not found every day. The lion's mother sees that her son is listening to him with favour, and she grows uneasy that these gilded lies may be believed, for Dimna is warm-spoken and smooth-tongued. Saying that silence before an argument is a kind of agreement, she rises in anger.\n\nThe lion orders Dimna bound, handed to the judges and imprisoned until his case is examined. His mother returns and urges him to have Dimna killed quickly, before his clever words free him. The lion answers that courtiers are always jealous of one another, and he does not know whether the general agreement against Dimna comes from good counsel or from enmity. He will not act in haste or kill him until a full inquiry is made.\n\nWhen Dimna is taken to prison with heavy chains on him, brotherly feeling moves Kalila, and he visits him in secret. At the sight of him he weeps, saying life will have no pleasure for him now. He reminds Dimna how often he warned him. Dimna admits that greed for rank weakened his judgement and that he has sown this trouble himself; he fears most that Kalila may be accused because of their friendship. Kalila advises him to confess and repent, and Dimna says he will think it over."
     },
     {
       "id": "event-11",
@@ -1339,7 +1349,8 @@
           "role": "brother who dies",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "Kalila goes home sick and full of sorrow. He lies down on his bed, troubled by every kind of grief, and tosses in pain until that same night his belly swells and his breath fails, and he dies. Another beast, imprisoned with Dimna and sleeping nearby, has woken at the voices of Kalila and Dimna. He listened to their whole conversation and remembered it, yet said nothing to anyone.\n\nThe next day the lion's mother raises the matter again, saying that to let the wicked live is to kill the good. The lion orders the judges to hurry with Dimna's case and to make the inquiry in public. The judges gather the court and the people, and the judge's deputy asks everyone present to say what they know of Dimna's guilt. All fall silent, unwilling to speak on mere suspicion when a life is at stake. Dimna then declares that he is innocent and warns that whoever condemns him without certainty will suffer like a false physician."
     },
     {
       "id": "event-12",
@@ -1373,7 +1384,8 @@
           "role": "judge",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "The records of the inquiry are written down and sent to the lion, who shows them to his mother. She warns him that the accursed jackal has become suspicious, and that from now on his cunning will be turned against the king himself. Her words weigh heavily on the lion, and he asks her who told her, so that he may have grounds for killing Dimna. She says she cannot reveal a secret entrusted to her, but will ask permission.\n\nShe calls the leopard and reminds him of all the favours the king has shown him, saying it is his duty to repay them by giving his testimony and to help the wronged. The leopard declares himself ready, and before the lion and the assembled court he repeats the conversation of Kalila and Dimna as he heard it.\n\nWhen this spreads, the beast who had overheard the two in prison sends word that he too has testimony, and he tells what passed between them there. Asked why he had kept silent, he answers that a judgement cannot stand on a single witness, and he would not cause suffering for no purpose. On these two testimonies judgment goes against Dimna. The lion has him bound and closely held, and his food withheld, until he dies of hunger and thirst. Such is the end of deceit and wrongdoing."
     }
   ],
   "media": []

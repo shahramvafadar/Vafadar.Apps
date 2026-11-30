@@ -1329,6 +1329,7 @@ internal sealed partial class PilotReader(PilotSampleOptions options, List<strin
         var id = Named(record);
         var label = record.Text("label");
         var summary = record.Text("summary");
+        var telling = record.Text("telling", required: false);
         var order = record.Integer("order");
         if (order < 1)
         {
@@ -1416,6 +1417,7 @@ internal sealed partial class PilotReader(PilotSampleOptions options, List<strin
             Id = new EventId(id),
             Label = Localized(label, $"events/{id}/label"),
             Summary = Localized(summary, $"events/{id}/summary"),
+            Telling = telling is null ? null : Localized(telling, $"events/{id}/telling"),
             Time = new Occurrence(NarrativePosition.Of(story.Value.Value, NarrativeOrder.Presentation, order.Value)),
             Associations = associations.ToImmutable(),
             CondensesSeveralScenes = condenses,
@@ -2089,7 +2091,7 @@ internal sealed partial class PilotReader(PilotSampleOptions options, List<strin
     [
         new("entities", ["label", "summary"], Facts: true),
         new("relations", ["label", "note"]),
-        new("events", ["label", "summary"], Roles: true),
+        new("events", ["label", "summary", "telling"], Roles: true),
         new("media", ["label", "caption", "altText"], Places: true),
         new("dated", ["label", "summary", "explanation"]),
         new("threads", ["label", "summary"], Notes: true),

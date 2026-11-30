@@ -50,6 +50,7 @@ it is written and when it is finished. Nothing here is reviewed or released by w
 | B8 | Places people can have been at: a small collection of real universities and organisations, so that "where you were" has entries to choose | Done 2026-11-24 (`library/samples/places.json`, twelve institutions, with its Persian) |
 | B9 | The owner's family tree, written into the owner's account on the owner's machine – never into the repository | Waits for the owner's account – the command is there (A5) |
 | B10 | Persian for all of the above | Done 2026-11-24 with each item (drafts, not reviewed) |
+| B11 | Illustrations of the stories made for Dastan: for the steps of the stories read one at a time, pictures of the project's own (not paintings of a museum). Some steps get one, others none. Each is taken in as `original_project_content` with its `depictedEventIds`, its description in English and Persian and the sizes of the intake; the page shows it beside the telling, half and half (D-108 – the page is built and tested with test data) | Planned – the owner decides when and how the pictures are made (owner's word of 2026-11-30) |
 
 The passes after this first one – the further stories of the Shahnameh, the histories into late antiquity, the
 neighbours, other works, pictures and comparisons – are planned in [the content roadmap](content-roadmap.md). By

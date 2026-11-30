@@ -587,7 +587,7 @@
       "kinds": [
         "hero"
       ],
-      "label": "Human",
+      "label": "Houman",
       "summary": "Piran’s brother and champion, who fights Tus until night.",
       "sourceIds": [
         "src-ganjoor-kamoos-s03"
@@ -1104,7 +1104,8 @@
           "role": "court",
           "presence": "setting"
         }
-      ]
+      ],
+      "telling": "When the army came back by the road past the fortress of Kalat, every man was full of remorse for the fight with Forud. They came before Kay Khosrow ashamed, their arms folded like servants, knowing that the king's brother had been killed without guilt. The king looked at them in anger, his eyes full of blood, and turned to God: only shame before the Just One, he said, kept him from raising a thousand gallows on the field and hanging Tus and everyone who had stood with him.\n\nHe had told Tus not to go by way of Kalat, where Forud lived with his mother, a prince and a warrior. Why had that reckless, witless man led the army to the fortress? Now heaven had turned its favour from Tus and the army, and evil had come upon the house of Gudarz because of him. Kay Khosrow mourned Forud, son of Siavash, strong of heart and skilled with mace and sword, killed without guilt just as his father had been, and by the hand of his own commander.\n\nThe king called Tus base and worthless and said he deserved nothing better than a dungeon. Torn between grief for his brother and the old vengeance for his father, he dismissed the army in disgrace, tears of blood running from his lashes, and shut his door against them."
     },
     {
       "id": "event-02",
@@ -1148,7 +1149,8 @@
           "role": "counsellor set over the army",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "The nobles of Iran went into mourning, and the champions went to Rostam's door. This had been bound to happen, they said; who had meant to fight Forud, or even known his name and lineage? When Tus's son was killed, and his son-in-law Rivniz too, the heads of the warriors had reeled with sorrow. Let Rostam plead with the young king, so that he might turn from his anger against the army.\n\nAt nightfall Rostam came to the king and kissed the ground. No one dies without a cause, he said; the army had not known the king's brother was there, Tus was hot-tempered rather than wise, and he had seen his own son Zarasp and Rivniz killed before his eyes. It was no wonder he had blazed up, and a king should not hold a grudge. Kay Khosrow answered that his heart was full of grief for that young man, but Rostam's counsel was a balm for his soul.\n\nTus came to beg pardon, kissed the ground and blessed the king. His heart was full of sorrow for what he had done, he said; if the king forgave him, he would go and take revenge for this shame, bear all the army's hardship himself, and wear nothing but a helmet on his head from then on. The king was glad. At dawn he spoke to the nobles of the old feud with Tur and Salm and the blood of the house of Gudarz, and they all swore to give their lives in battle. Then he seated Giv beside him, praised him, and ordered that Tus should not lead the elephants and drums to war without Giv's counsel."
     },
     {
       "id": "event-03",
@@ -1192,12 +1194,13 @@
           "role": "border",
           "presence": "setting"
         }
-      ]
+      ],
+      "telling": "The king gave Tus the banner of Kaveh, as was the custom of kings, and an astrologer chose a lucky day for setting out. The army passed before the king like a black mountain; the dust of the horses' hooves rose like a cloud, and the world turned purple with armour and banners. So Tus marched with elephants and drums until he reached the river Shahd, and sent a swift camel rider to Piran to say that he had come ready for war.\n\nPiran was deeply troubled. He rode out with his chosen horsemen to see the Iranian army, drew up his ranks on the far side of the river and sent greetings to Tus. Through a smooth-tongued messenger he reminded him of all the kindness he had shown Farangis and the young king, and of how he had cried out with grief for Siavash; now, he said, the antidote had turned to poison for him.\n\nTus was moved and answered that Piran's kindness was written on his face: let him free himself from this war, come over to Iran with his men, and the king would reward him and make him a champion. Gudarz, Giv and the other nobles said the same. Piran replied that he thought of Tus day and night and would bring all his kin to Iran. But his words were hollow. That very night he sent a rider to Afrasiab: the Iranian army had come, he had sent them many deceiving words, and the king should send chosen warriors at once. Afrasiab gathered a host so great that the sun was darkened, and on the tenth day it reached Piran."
     },
     {
       "id": "event-04",
       "label": "Tus kills Arzhang",
-      "summary": "Piran breaks his word and comes to the river with Afrasiab’s army. Arzhang son of Zereh challenges the Iranians; Tus asks his name and strikes off his head, and Human tells the Turanians to wait for the general attack.",
+      "summary": "Piran breaks his word and comes to the river with Afrasiab’s army. Arzhang son of Zereh challenges the Iranians; Tus asks his name and strikes off his head, and Houman tells the Turanians to wait for the general attack.",
       "order": 4,
       "orderBasis": "narrative",
       "sourceIds": [
@@ -1231,12 +1234,13 @@
           "role": "Turanian champion",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "When the army had rested a day, Piran turned from his promise and his pact and marched fast to the bank of the river Shahd. A scout brought the news to Tus: Piran knew no language but deceit. The banner of the faithless one appeared, and the Turanian ranks lined the river. Tus drew up his army with elephants and drums, and the two hosts met like mountains. The dust hid the sun, swords and javelins flashed like tulips in the night, heads rang under the maces like anvils, and many a noble body lay in blood and earth.\n\nA renowned Turanian warrior named Arzhang rode out, raised the dust of the field and challenged the Iranians. Tus saw him from afar, roared and drew his sword. He asked the son of Zereh his name and who among the Turks stood with him. Arzhang answered that he was the warlike lion who would make the earth bright with Tus's blood. Tus wasted no words in reply: he struck him on the head and helmet with his blade, so that it seemed his body had never borne a head.\n\nTrumpets and drums sounded from the Iranian army, crying victory for Tus. Piran grieved, and the Turanian champions drew their swords and maces, eager to fall on the Iranians together. But Houman told them to wait: if an Iranian came out to fight, they would send one man against him; they should not rush into battle that day. When the army moved from its place and the drum sounded from the royal tent, then they would all draw their maces and fight in a mass."
     },
     {
       "id": "event-05",
-      "label": "Tus and Human",
-      "summary": "Human comes out and he and Tus trade words of counsel and hatred, then fight with maces until a cloud of dust darkens the day; Human escapes when his belt breaks and his horse is shot, and night parts the armies.",
+      "label": "Tus and Houman",
+      "summary": "Houman comes out and he and Tus trade words of counsel and hatred, then fight with maces until a cloud of dust darkens the day; Houman escapes when his belt breaks and his horse is shot, and night parts the armies.",
       "order": 5,
       "orderBasis": "narrative",
       "sourceIds": [
@@ -1265,12 +1269,13 @@
           "role": "fighter",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "Houman mounted his horse, which seemed made of iron, and came before the army with a gleaming javelin in his hand. Tus moved out to meet him and taunted him: the tree of vengeance had borne him no fruit; he had seen what happened to Arzhang, and now he too had come for revenge. Houman answered that Tus should not seek more than his share. A commander should stay in the centre and hold the banner, and send his champions to fight. If Tus were killed, it would be a misfortune for all his army; after Rostam son of Zal, Houman said, he had seen no warrior to match him.\n\nTus replied that he was both commander and fighter, and gave Houman his own counsel: the king had told him that Piran must not be harmed, for he had raised the king and loved him, so Houman should not throw his life away. Houman answered that he must obey his own king, though Piran himself did not fight from desire. Then Giv rode up angrily and told Tus to talk to this deceiver only with the sword. Houman cursed the house of Gudarz, and Tus said the fight was between Houman and himself.\n\nThey took up heavy maces and charged each other until the dust darkened the day like night. The maces bent like bows, the swords broke into pieces, and they seized each other by the belt, but neither could unseat the other. Houman's belt broke; he sprang away and mounted a fresh horse. Tus took his bow and rained arrows on him until Houman's horse was wounded and fell; Houman covered himself with his shield, and his men brought him another mount. Night fell and parted them. Houman told the Turanians that dawn would bring their day, while Tus marvelled all night at the man who had fought him like a raging elephant."
     },
     {
       "id": "event-06",
       "label": "The snow of Bazur",
-      "summary": "At Piran’s bidding the sorcerer Bazur goes up a mountain and brings snow, wind and cold in midsummer; the Iranians’ hands freeze on their spears, and Human charges. A wise man shows Rohham the peak, and Rohham cuts off the sorcerer’s hand; the sky clears.",
+      "summary": "At Piran’s bidding the sorcerer Bazur goes up a mountain and brings snow, wind and cold in midsummer; the Iranians’ hands freeze on their spears, and Houman charges. A wise man shows Rohham the peak, and Rohham cuts off the sorcerer’s hand; the sky clears.",
       "order": 6,
       "orderBasis": "narrative",
       "sourceIds": [
@@ -1310,7 +1315,8 @@
           "role": "attacker",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "At dawn both armies formed their lines. Houman told his men to charge with swords alone, without bows or spears, while Tus, fearing that the enemy outnumbered them two hundred to one, kept his army close to the foot of the mountain. As the dust darkened the sky, Tus told Gudarz that an astrologer had warned him that this day blood would rain until three watches of the night had passed, and that he feared the enemy would win. Champions of both sides were chosen and paired against each other, and Tus set a wall of foot soldiers with shields and spears before his horsemen.\n\nAmong the Turks was a man named Bazur, skilled in sorcery and deceit. Piran told him to go up to the peak of the mountain and bring snow, cold and a roaring wind upon the Iranians. Though it was midsummer, as soon as Bazur reached the mountain a blizzard came down, and the spearmen's hands froze on their spears. Piran ordered a charge, and Houman fell on them like a demon. So many Iranians were killed that the field became a sea of blood and snow, with horsemen lying face down and no room left to move.\n\nThe Iranian leaders cried to God, who is above all magic, to rescue them from this snow and cold. Then a wise man came and showed Rohham the peak where Bazur worked his spells. Rohham rode out of the army, tucked the skirt of his mail into his belt and climbed the mountain on foot. The sorcerer came at him with a steel mace, but Rohham drew his sword and cut off his hand. A wind rose like the day of resurrection and swept away the dark clouds; Rohham came down carrying the sorcerer's hand, and the sun showed its face again."
     },
     {
       "id": "event-07",
@@ -1349,12 +1355,13 @@
           "role": "refuge",
           "presence": "setting"
         }
-      ]
+      ],
+      "telling": "Then the Iranians saw the field like a sea of blood, covered with their dead, headless bodies and bodiless heads. Gudarz told Tus that neither elephants nor drums were left and they should all draw their swords and die fighting. Tus answered that the air was clear now and the cold wind gone; Gudarz should hold the banner in the centre while he himself went to fight, and if he fell, Gudarz should lead the army back to the king. A death with a name, he said, was better than reproach.\n\nThe battle flared again, but fortune had turned from the Iranians, and many of the men behind the leaders fled. A priest warned Tus that no fighters were left at his back. Tus sent Giv to turn the army back, and as darkness fell he ordered a retreat to a resting place. Piran told his army that few Iranians were left and that at dawn they would finish them, and the Turanians spent the night with harps and music.\n\nIn the Iranian camp fathers mourned their sons, and all night they gathered the wounded and bound their wounds. Many of the house of Gudarz were wounded, killed or captured. Gudarz tore his clothes, poured dust on his head and lamented that he had lived to see so many sons slain before him, among them Bahram. Tus too wept blood. He ordered the dead to be buried, the baggage sent toward Mount Hamavan, and a rider sent to the king in the hope that he would send Rostam. Then the army set out, grieving and unfed, day and night."
     },
     {
       "id": "event-08",
       "label": "Besieged on Hamavan",
-      "summary": "The Iranians hold the mountain; Human chases them with thirty thousand riders, and Piran surrounds Hamavan with armies from every side and cuts off their fodder.",
+      "summary": "The Iranians hold the mountain; Houman chases them with thirty thousand riders, and Piran surrounds Hamavan with armies from every side and cuts off their fodder.",
       "order": 8,
       "orderBasis": "narrative",
       "sourceIds": [
@@ -1394,7 +1401,8 @@
           "role": "besieged mountain",
           "presence": "setting"
         }
-      ]
+      ],
+      "telling": "When the army reached Mount Hamavan, Tus told Giv, who had not slept or eaten for three days, to rest, for Piran would surely follow. The wounded were carried up, sentries were posted and the mountain became their stronghold. At dawn the Turanians found only empty tents on the battlefield. Piran wanted to wait for the great army gathering with Afrasiab, but Houman argued that the Iranians had fled in helplessness and must not be allowed to reach their king and return with Rostam. Piran agreed, and Lahhak, sent ahead with two hundred riders, found the Iranians on Hamavan.\n\nPiran sent Houman with thirty thousand chosen horsemen. At sunrise the Iranian lookout saw the dust, and Tus armed and drew up his men before the mountain. Houman mocked Gudarz and Tus for hiding on a rock like mountain sheep and threatened to turn their fortress into a sea of blood. But he sent word to Piran that things were not as they had thought: the whole mountain was full of soldiers.\n\nPiran came by night and surrounded the mountain with dust. He called to Tus that the house of Gudarz had lost its leaders and that Tus would fall into the trap. Tus called this a lie and said he had come to the mountain because fodder was scarce, and that the king, Zal and Rostam would soon come. Piran sent troops on every side and closed the way to fodder. He refused Houman's call for an assault: hunger would bring them to beg for mercy. Gudarz told Tus that there was food for only three days, and they agreed on a night attack; Tus gave the wings to Bizhan, Shidush and Kharrad and the banner to Gostaham."
     },
     {
       "id": "event-09",
@@ -1443,7 +1451,8 @@
           "role": "champion remembered",
           "presence": "mentioned_only"
         }
-      ]
+      ],
+      "telling": "Tus, Giv and Gudarz, with a few chiefs, laid their heavy maces on their shoulders, went down toward Piran and struck the centre of his army like fire. The field became a sea of blood and a great cry rose: the commander's banner was split in two. Houman, hearing the uproar, mounted a black Arab horse, saw the dead and the stunned, and shouted at his men for keeping no watch. There were three hundred of them for every Iranian; let them close every road and take the Iranians alive.\n\nThe three Iranians were surrounded in the dark, where neither star nor moon could be seen. Tus told Giv and Rohham that their lives were surely lost unless God saved them, and the three charged together like angry lions. In that hour they remembered Rostam, who had always done justice in battle, and Shidush, Bizhan and Gostaham, and wished that some of the Iranian army were with them; Rostam and Zal were far away in Zabulistan.\n\nBut the champions on the mountain grew uneasy that their leaders were so long away, and following the sound of the drums, they came down to help. When Houman saw that help had come for Tus, the fight went on until dawn, and then both sides drew back, the Iranians to the narrow mountain. Tus praised the horsemen and said that a letter must be written to the king telling him everything, so that Rostam would come to their aid; a swift rider was sent to Kay Khosrow. Houman told Piran that this day had not gone as he wished, but once his men had rested he would fight a battle the sun and moon had never seen."
     },
     {
       "id": "event-10",
@@ -1482,7 +1491,8 @@
           "role": "leader of the vanguard",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "When word reached Kay Khosrow that Piran had won and that the army had withdrawn to Mount Hamavan, with the hall of Gudarz emptied of its heroes, he summoned Rostam and the wise men of Iran. He told Rostam he feared the long fortune of the kingdom was turning downward, and praised him as the support of crown and throne, the slayer of the White Demon. Giv, Gudarz, Tus and the others were fleeing the Turks with hearts full of blood; many of the house of Gudarz lay dead, and the rest were wounded on Hamavan, praying that Rostam would come. On the dark night he read the letter he had wept blood, the king said, and for three days he had told no one but God.\n\nRostam answered that he had served Iran ever since Kay Qobad put on the crown, through deserts, darkness, demons, dragons and the wars of Turan and Mazandaran, without a single day of rest. The king was new and he was his servant: he would gird himself and turn this evil from the Iranians, for his own heart was wounded by the losses of the house of Gudarz.\n\nThe king wept, opened his treasury and gave everything to Rostam. He told him to take thirty thousand swordsmen of Zabulistan and Kabulistan and to give Fariborz son of Kavus an army to lead the vanguard. Rostam paid the troops and told Fariborz to ride day and night to Tus and tell him to avoid rash battle and gain time; Rostam would follow like the wind. At sunrise the trumpets sounded, the king rode two farsangs with him, and Rostam marched two stages in one, resting neither day nor night."
     },
     {
       "id": "event-11",
@@ -1521,7 +1531,8 @@
           "role": "ally of Turan",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "One night Tus dreamed that a shining candle rose from the water, and on it was an ivory throne with Siavash seated upon it, smiling, telling him to keep the Iranians where they were, for he would be victorious. Tus woke glad and told Gudarz that Rostam would soon arrive. The armies faced each other on the mountain, but no one came out to fight. Piran told Houman not to hurry: the Iranians held a dry rock where their horses smelled thorns as if they were musk; let hunger break them. Tus, seeing food run low, resolved with his chiefs to attack at dawn rather than live in fear.\n\nAt sunrise a messenger came to Piran from Afrasiab: a countless army was coming. First the Khaqan of Chin, whose throne the earth could hardly bear, strong as a hundred lions; then from beyond the river a tall, moon-faced chief named Kamus, who would wipe out the names of Gudarz and Tus, with armies from Sepijab to the plain of Rum. Riders brought more news to Piran: from Kashmir to beyond the Shahd came banners and elephants, the Khaqan, Manshur whose sword struck down warriors, and Kamus whose eye had never seen defeat, with many kings and peoples more. Piran, who had been as if dead, came to life.\n\nPiran rode to meet the allies and was amazed at their tents. The Khaqan embraced him and asked about the Iranians, and Piran said they had nothing but bare rock and had fled to Hamavan. On the mountain, Tus feared what the silence of the Turks meant, while Giv urged trust in God. From the lookout Gudarz saw a dark dust rise on the road from Iran with many banners, and the watchman said that army would reach Hamavan next morning; Gudarz rejoiced. But Bizhan, sent up the peak, saw the Turanian side covered with an army beyond counting, and Tus, grieved, told his chiefs that their only remedy was a night attack, even if it cost their lives."
     },
     {
       "id": "event-12",
@@ -1571,7 +1582,8 @@
           "role": "besieged noble",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "When night fell, the watchman ran to Tus: an army had come from Iran, from the king. Tus laughed with his chiefs and said that now help had come they would not rush into battle; Rostam would arrive with God's strength. At dawn the Khaqan gathered his chiefs and, with Piran's agreement, rode out on decked elephants to view the Iranians on Hamavan. Kamus, Manshur, Bivard and Shangal went with him. The Khaqan admired the Iranian horsemen, and Piran said he had never seen such warriors.\n\nPiran advised resting three days, then wearing the Iranians down by turns, day and night. Kamus scorned the delay: with so many men, why wait? They should attack at once, sweep the mountain, then march on Iran and leave neither throne nor king, nor house nor beast. The Khaqan said there was no better counsel, and all agreed to Kamus's plan, preparing the army through the night.\n\nAt sunrise the lookout told Gudarz that an army was near. Gudarz rode toward the dust and saw the banner of Fariborz son of Kavus, leader of the vanguard. They embraced and wept for the fallen, and Gudarz asked where Rostam was. Fariborz said Rostam was right behind him and had ordered them not to fight until his banner appeared. When the Turanians learned of this new army, Kamus told Piran he need not fear Rostam: he would destroy him first. The Turanian chiefs scorned Fariborz, though Piran was sick at heart. On Hamavan, Tus was glad at the news of Rostam, and his men urged him to wait for him rather than attack."
     },
     {
       "id": "event-13",
@@ -1615,7 +1627,8 @@
           "role": "arriving champion",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "At sunrise a shout rose from the tent of Kamus, who led the Turanian charge in mail and helmet. From the Iranian lookout came word that the Turanian host had drawn near, and that Rostam's banner was seen far off. Gudarz sent word to Fariborz, who joined Tus and Giv, and the Iranians drew up their ranks on the mountain. Kamus brought his army to the foot of Hamavan like a flood, laughed, and called for any Iranian who dared face him.\n\nGiv drew his bow and showered him with arrows, but Kamus hid beneath his shield, then came at Giv with his spear and struck him at the waist; Giv kept his seat and his sword cut the spear in two. Tus saw from the centre that Giv was facing a great warrior and rode to his aid. Kamus fought both of them; Tus's horse gave out, and Tus fought on foot with his spear. Two champions and one rider battled until the sun went down, and night parted Kamus and Tus.\n\nIn the dark the lookout saw many lights on the plain: Rostam had come. Gudarz went down, and when he saw Rostam and his dragon banner, both dismounted, embraced and wept for the dead of the house of Gudarz. Tus, Giv and the army came too. Rostam's heart was wounded by their losses, and he girded himself for vengeance. In his tent the chiefs told him of the Khaqan, Shangal, Manshur and above all Kamus, a tree whose fruit was mace and sword.\n\nAt dawn Houman saw the new tents with the dragon banner and told Piran he believed Rostam had come; Piran said that if so, the allies were lost. But Kamus told him not to fear Rostam and to bring out his army. The Khaqan took the centre, Kamus the right, Piran the left. Rostam told the Iranians that Rakhsh was weary from the march, so they must help him this day. From the peak he viewed the countless host, came down unafraid, and the battle began across two farsangs of plain."
     },
     {
       "id": "event-14",
@@ -1659,7 +1672,8 @@
           "role": "onlooker",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "A Turanian champion named Ashkbus roared like a drum and came out seeking an Iranian opponent. Rohham rode out in helmet and mail. Ashkbus could not pierce his armour with arrows, and when they fought with maces, Rohham grew weary of the Kushanian, turned and made for the mountain. Tus began to ride out from the centre, but Rostam told him to keep the centre in order: he would fight on foot himself. Rostam slung his strung bow on his arm, thrust some arrows in his belt and called to Ashkbus that his opponent had come.\n\nAshkbus laughed and asked his name, and who would weep over his headless body. Rostam answered that his mother had named him Ashkbus's death. Ashkbus mocked him for fighting without a horse, and Rostam said Tus had sent him on foot to take Ashkbus's horse from him; one footman like him was worth five hundred such riders. He shot an arrow into the chest of Ashkbus's horse, which fell, and laughed at him to sit and rest beside his noble mount. Ashkbus, trembling and pale, rained arrows on him in vain. Rostam chose one poplar arrow with a steel head and four eagle feathers, drew it to his ear and loosed it; it struck Ashkbus in the chest and passed through his spine, and he died on the spot.\n\nThe Khaqan sent a rider to pull out the arrow, soaked with blood to the feathers, and the army took it for a spear. Looking at it, his young heart grew old. He asked Piran who this man was, and Piran did not know. Kamus said a footman like this must be the Sistani of whom Piran had spoken. Piran described Rostam, his tiger skin and his horse Rakhsh, and Kamus swore not to unsaddle his horse until he had fought him. That night the allies held council in the Khaqan's tent and resolved on all-out battle."
     },
     {
       "id": "event-15",
@@ -1698,7 +1712,8 @@
           "role": "master of Alvay",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "At dawn the armies of both lands stirred. The Khaqan told his allies that this day must not pass in delay like the last, and they placed the whole army under his command. On the other side Rostam told the Iranians that their losses were few compared with the enemy's, and that the Turks had gone pale since Ashkbus fell. He had shod Rakhsh that morning and meant to redden his blade; let them gird themselves, for crowns and earrings awaited them. He put on his mail and his tiger-skin coat and helmet and mounted Rakhsh. Kamus took the Turanian right, the lord of Hind the left and the Khaqan the centre; Fariborz, Gudarz and Tus held the Iranian lines.\n\nThe first to ride between the lines was Kamus, roaring like a mad elephant with an ox-headed mace in his hand. Where, he demanded, was the warrior on foot who had sought battle with champions? Tus, Rohham and Giv had seen him fight, and none of the Iranians felt the will to face him; they were like deer and he like a leopard.\n\nThen a man of Zabul named Alvay drew his sword. He carried Rostam's spear and never left his side, and had learned from him the mace, the arrow and the spear through long toil. Rostam warned him to be watchful against this Turk and not to drown in his own skill; to take a drop to the deep sea was madness. Alvay rode against Kamus, who came at him like a wolf, struck him with his spear, lifted him from the saddle, threw him easily to the ground and trampled him under his horse's hooves until the earth was red."
     },
     {
       "id": "event-16",
@@ -1737,7 +1752,8 @@
           "role": "champion taken and killed",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "Rostam was grieved for Alvay. He untied his coiled lasso from the saddle straps and rode out roaring like a mad elephant, the lasso on his arm and a heavy mace in his hand. Kamus told him not to puff himself up over a rope of sixty coils. Rostam answered that a lion roars when it sees its prey; Kamus had begun this feud by killing a noble Iranian, and now he called the lasso a rope, but he would soon feel its grip. Fate had driven him from Kushan, and here there would not even be earth left for him.\n\nKamus spurred his horse and swung his sword at Rostam's neck, but the blade struck Rakhsh's neck, cutting through the horse armour without hurting him. Rostam coiled the lasso, threw it and caught Kamus round the middle, then urged Rakhsh on like an eagle. Kamus pressed with his thighs and strained to break the rawhide, but he lost his senses and the rope held. Rostam wheeled Rakhsh, dragged him from the saddle and dashed him to the ground.\n\nRostam came and bound him in the coils of the lasso, his hands tied behind his back like stone, telling him that his sorcery and magic were over and he would never again see the lands of Kushan and Chin. He carried him under his arm to the Iranian army and told the champions that this man had meant to ruin Iran, Zabulistan and Kabulistan; how did they wish to kill him? He threw him down before them, and the champions came and cut his body to pieces with their swords. So ended the war of Kamus, who had come to take lives and lost his own."
     }
   ],
   "media": [
@@ -2031,7 +2047,7 @@
     {
       "id": "media-met-452636",
       "type": "image",
-      "label": "The combat of Tus and Human",
+      "label": "The combat of Tus and Houman",
       "url": "../media/media-met-452636-file.jpg",
       "sourceUrl": "https://www.metmuseum.org/art/collection/search/452636",
       "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
@@ -2070,10 +2086,10 @@
         "src-met-452636",
         "src-met-open-access"
       ],
-      "catalogTitle": "\"The Combat of Tus and Human,\" Folio from a Shahnama (Book of Kings)",
+      "catalogTitle": "\"The Combat of Tus and Houman,\" Folio from a Shahnama (Book of Kings)",
       "accessionNumber": "1974.290.11",
       "creditLine": "Bequest of Monroe C. Gutman, 1974",
-      "caption": "A manuscript painting of the combat of Tus and Human, ca. 1330–40.",
+      "caption": "A manuscript painting of the combat of Tus and Houman, ca. 1330–40.",
       "altText": "Manuscript painting: a narrow band at the foot of the page shows two groups of helmeted horsemen charging at each other, one lifting a sword, another holding a round shield. Above, four columns of Persian script fill the page, with a heading in red.",
       "altTextStatus": "project_authored_after_visual_review",
       "deliveryStatus": "bundled_local_image_open_access_cc0",

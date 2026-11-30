@@ -183,16 +183,17 @@ public sealed class ChartTests(BrowserSite site) : IClassFixture<BrowserSite>
             () => {
                 const stage = [...document.querySelectorAll('.stage')].find(candidate => candidate.getClientRects().length > 0).getBoundingClientRect();
                 const text = document.querySelector('main h1').getBoundingClientRect();
-                return [stage.left, innerWidth - stage.right, stage.height, innerHeight, text.width];
+                const main = document.querySelector('main'); const style = getComputedStyle(main);
+                return [stage.left, innerWidth - stage.right, stage.height, innerHeight, text.width, main.clientWidth - parseFloat(style.paddingLeft) - parseFloat(style.paddingRight)];
             }
             """);
 
         // Not a column in the middle of the page: at most the margin of the page is left at each side, and the
-        // stage is as high as the window is, less that margin. What is read keeps the width of a column of text.
+        // stage is as high as the window is, less that margin. What is read takes the width of the page as well (D-108).
         Assert.InRange(sizes[0], 0, 17);
         Assert.InRange(sizes[1], 0, 17);
         Assert.InRange(sizes[2], sizes[3] - 33 - (width <= 640 ? 60 : 0), sizes[3] - (width <= 640 ? 60 : 0));
-        Assert.True(sizes[4] <= 704.5, $"The heading is {sizes[4]} px wide.");
+        Assert.True(sizes[4] >= sizes[5] - 2, $"The heading is {sizes[4]} px wide on a page of {sizes[5]} px.");
         Assert.False(await ScrollsSideways(page), "The page scrolls sideways.");
     }
 

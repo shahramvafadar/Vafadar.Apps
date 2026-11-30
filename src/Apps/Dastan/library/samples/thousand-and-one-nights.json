@@ -393,7 +393,8 @@
           "role": "brother",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "Long ago there was a king of the house of Sasan in the islands of India and China, lord of armies, guards and servants. He left two sons, both knights and brave men, the elder the better horseman. The elder, King Shahryar, succeeded to the empire and ruled with such justice that all the people of his capital and kingdom loved him. He made his younger brother, Shah Zaman, king of Samarcand, and for twenty years each ruled his own realm fairly and in great contentment.\n\nAt the end of the twentieth year Shahryar longed to see his brother again. His vizier advised against making the journey himself and proposed a letter and gifts instead. So the king prepared horses with jewelled saddles, slaves and costly cloth, and wrote of his love and his wish to see his brother before he died. The vizier set out on the fourth day and travelled without resting.\n\nNear Samarcand he sent word ahead, and Shah Zaman had his lords ride out a full day to meet him. In the palace the vizier delivered the letter. Shah Zaman read it, grasped its meaning and said he would obey his beloved brother, but would first give the vizier three days of hospitality."
     },
     {
       "id": "event-02",
@@ -422,7 +423,8 @@
           "role": "betrayed king",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "On the fourth day Shah Zaman gathered rich gifts for his brother, made his chief vizier viceroy, and pitched his camp within sight of the city, ready to leave next morning. But at midnight he remembered something he had left in the palace, a string of jewels meant as a gift, and went back alone and in secret. In his own chamber he found the queen, his wife, asleep in the arms of a cook from the kitchens.\n\nThe world went black before his eyes. If this happened while he was still in sight of the city, he thought, what would she do during his long absence? He drew his sword, killed them both with one blow, left them where they lay and returned to the camp without telling anyone. Then he ordered the march to begin at once.\n\nBut he could not stop brooding on his wife's betrayal, asking himself again and again how she could do this to him and bring about her own death. His grief grew until his colour turned yellow, his body weakened and he seemed close to a deadly illness. The vizier shortened the stages and did what he could to comfort him. Shahryar came out with his lords to meet him and decorated the city, but seeing his brother's changed face he asked what was wrong. Shah Zaman kept his secret and blamed the hardships of the journey and the change of water and air."
     },
     {
       "id": "event-03",
@@ -456,7 +458,8 @@
           "role": "king betrayed",
           "presence": "mentioned_only"
         }
-      ]
+      ],
+      "telling": "Shahryar lodged his brother in a palace overlooking the pleasure garden, and thinking that he pined for his home and kingdom, left him in peace. When the sickness continued, Shah Zaman spoke only of an inward wound, and still did not tell what he had seen. Doctors treated him for a whole month, but their potions did nothing. Then Shahryar went out to hunt, hoping his brother would come, but Shah Zaman begged to stay quietly behind.\n\nNext morning Shah Zaman sat at one of the lattice windows overlooking the gardens, sighing over his wife's betrayal. A private door of the palace opened, and out came his brother's queen, wonderfully beautiful, with twenty slave girls. He drew back and watched unseen. By the fountain it appeared that half the company were disguised men, and the queen called out to a slave named Saeed, who dropped from a tree and took her in his arms, while the others paired off. They stayed until the day waned, then went back in and closed the door.\n\nShah Zaman said to himself that his own calamity was lighter than this: his brother was the greater king, yet this went on in his very palace. It showed, he thought, that no man was safe from such betrayal. So he put away his grief. At supper he ate with appetite for the first time in long, slept soundly, and in the following days regained his health and strength."
     },
     {
       "id": "event-04",
@@ -495,7 +498,8 @@
           "role": "jinni",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "Ten days later Shahryar returned and saw with wonder that his brother's colour had come back. He pressed him to explain both his sickness and his recovery. Shah Zaman told of his wife's betrayal and begged to be spared the rest, but Shahryar insisted, and at last he told everything he had seen in the garden. Shahryar, choked with rage, said he could not believe it unless he saw it himself. So he announced another hunt, left his vizier in his place in the camp, and the two brothers crept back in disguise to the palace and sat at the lattice at dawn. Everything happened again as before.\n\nShahryar cried out that only in solitude can a man be safe from this vile world. The brothers left their kingdoms by a private door to wander the earth until they found someone who had suffered the like. By a spring on the shore of the sea a black pillar rose from the waves; it was a huge Jinni carrying a crystal coffer, and they hid in a tree. From a casket with seven steel locks he drew a beautiful young woman, laid his head on her lap and fell asleep.\n\nShe saw the kings, threatened to wake the Ifrit unless they came down, and forced them to lie with her. Then she showed them a string of five hundred and seventy seal rings, taken from men who had done the same, and asked for theirs. The Ifrit, she said, had carried her off on her wedding night and kept her locked at the bottom of the sea to keep her chaste, not knowing that no guard can hold a woman against her will. The brothers fled, saying that since a far mightier being had met a greater misfortune, they would go home and never marry again."
     },
     {
       "id": "event-05",
@@ -529,7 +533,8 @@
           "role": "vizier",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "The brothers rode back to Shahryar's camp, which they reached on the morning of the third day. Shahryar gave a robe of honour to the vizier who had sat in his place and ordered an immediate return to the city. Seated on his throne, he summoned his chief vizier, the father of two daughters, and commanded him to take the queen and put her to death for breaking her faith, and the vizier did so. Then the king went with his sword into the women's quarters and killed the concubines and the slaves who had been with them.\n\nHe swore a binding oath that every wife he married he would take to his bed at night and have killed the next morning, to make sure of his honour, for he said there had never been one faithful woman on earth. Shah Zaman asked leave to go home and travelled back to his own country.\n\nThen Shahryar ordered his vizier to bring him a bride each night. The first was the beautiful daughter of an emir, and at dawn the king had her beheaded; the vizier obeyed out of fear. So it went on for three years, until the people cried out against the king and cursed him, mothers wept and parents fled with their daughters, and no young woman was left in the city. When the king again demanded a bride, the vizier searched and found none, and went home in sorrow, fearing for his own life."
     },
     {
       "id": "event-06",
@@ -563,7 +568,8 @@
           "role": "father",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "The vizier had two daughters, Shahrazad and Dunyazad. The elder, Shahrazad, had read the books, annals and legends of earlier kings and the stories of past peoples; it was said she had gathered a thousand books of histories. She knew the poets by heart, had studied philosophy and the sciences, and was pleasant and courteous, wise and witty, well read and well bred.\n\nThat day she asked her father why he looked so changed and burdened with care, reminding him with a verse that sorrow does not last. He told her everything that had passed between him and the king. Then she asked how long this slaughter of women was to go on, and said she had a plan to save both sides from destruction.\n\nShe asked him to give her in marriage to King Shahryar: either she would live, or she would be a ransom for the daughters of the land and the cause of their deliverance. Her father cried out in anger that she should not throw her life into such danger, that one without experience falls easily into misfortune. But she insisted that she must do this good deed, and if the king killed her she would die a ransom for others. When he asked what good that would do her, she answered that it must be, come what may."
     },
     {
       "id": "event-07",
@@ -597,7 +603,8 @@
           "role": "daughter",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "The vizier, angry again, warned her that the same might befall her as befell the bull and the ass. He told her of a rich farmer to whom God had given the gift of understanding beasts, on pain of death if he revealed it. He overheard his bull complain to his ass of endless toil, and the ass advise the bull to feign sickness. The next day the bull lay down and would not eat, so the farmer had the ass yoked to the plough in his place, and it was beaten all day. The ass repented of his advice and resolved to trick the bull back to work.\n\nShahrazad still insisted, and her father threatened to do to her what the farmer did to his wife. The ass, he went on, told the bull that the master meant to send him to the butcher, and the bull leapt up eagerly next morning. Watching this, the farmer laughed aloud, and his wife demanded the reason, even if it cost him his life. Worn out, he called their families to make his will. But he heard his cock tell a dog that a man who could not manage one wife did not deserve to live; so he took mulberry twigs and beat his wife until she swore never to ask again.\n\nThe vizier said he would do the same to his daughter unless she gave up her plan. Shahrazad answered firmly that no tale would change her purpose. If he refused, she would go up to the king herself and tell him that her father had grudged him such a bride."
     },
     {
       "id": "event-08",
@@ -636,7 +643,8 @@
           "role": "listener",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "Weary of arguing, the vizier went to King Shahryar and told him everything. The king was astonished, for he had made a special exception of the vizier's daughter, and he reminded him of his oath: after this night he would order her death, and if the vizier did not carry it out he would die in her place. The vizier answered that she had chosen this herself and would not listen. The king was glad and told him to bring her that night. The vizier went home and told his daughter, praying that God would not leave him desolate by her loss, but Shahrazad rejoiced.\n\nShe prepared everything and gave instructions to her younger sister Dunyazad: when Shahrazad sent for her, Dunyazad was to ask her for a new and delightful story to pass the waking hours. That tale, she said, would be their deliverance, God willing, and would turn the king from his bloody custom. Dunyazad agreed gladly.\n\nThat night the vizier brought Shahrazad to the king. When the king took her to his bed she wept, and said she wished to take leave of her younger sister before dawn. He sent for Dunyazad, who sat at the foot of the couch. At midnight Shahrazad woke and signalled to her sister, and Dunyazad asked for a story. Shahrazad said she would gladly tell one if the king allowed. The king, who happened to be sleepless and restless, told her to go on, and so on the first night she began the tale of a merchant and a jinni."
     },
     {
       "id": "event-09",
@@ -670,7 +678,8 @@
           "role": "king",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "Shahrazad told of a merchant who, resting under a tree, threw away date stones and killed the son of a jinni by chance. The jinni gave him a year to settle his affairs, and on New Year's Day the merchant came back to the same place to die. Three old men joined him there, one leading a gazelle, one with two black hounds, one with a mule. When the jinni appeared with drawn sword, the first old man offered to tell the story of his gazelle in return for a third of the merchant's blood, and began.\n\nHe told how the gazelle was his cousin and wife, who had used sorcery to turn his concubine and her son into a heifer and a calf, and how, at the great festival, he was brought the heifer to sacrifice. Now he stood before the weeping calf, knife in hand, when Shahrazad saw the dawn of day and stopped her permitted say.\n\nDunyazad praised the tale as fair and sweet, and Shahrazad answered that it was nothing to what she could tell the next night, if she lived and the king spared her. The king said to himself that he would not kill her until he had heard the rest. The day broke; the king went to his hall of audience, and the vizier came with his daughter's shroud under his arm. But the king gave his orders until evening and said nothing to him of what had happened, and the vizier wondered greatly."
     }
   ],
   "media": []

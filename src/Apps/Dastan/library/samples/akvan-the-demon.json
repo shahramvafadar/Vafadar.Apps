@@ -518,7 +518,8 @@
           "role": "court",
           "presence": "setting"
         }
-      ]
+      ],
+      "telling": "One morning Kay Khosrow had his garden made as bright as spring, and the great men of the court sat with him: Gudarz and Rostam, Gostaham and Barzin, Giv and Rahham, Gorgin and Kharrad. An hour into the day a herdsman came in from the plain with strange news. An onager had appeared among the herds, he said, loose like a lion slipped from its chain.\n\nIts coat was the colour of the sun, as if the sky had washed it in liquid gold, and a line as black as musk ran from its mane to its tail. It was as big as a stallion, with legs like four maces, and like a fierce lion it tore the manes of the horses apart.\n\nThe king understood at once that this was no onager, for no onager can overpower a horse. He turned to Rostam and asked him to take this labour upon himself as well, but to be on his guard, for it might be Ahriman bent on harm. Rostam answered that with the king’s fortune no servant of his throne need fear: neither demon nor lion nor dragon would escape his sharp sword."
     },
     {
       "id": "event-02",
@@ -557,7 +558,8 @@
           "role": "horse",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "Rostam rode out like a lion to the hunt, a lasso in his hand and Rakhsh beneath him, to the plain where the herdsman kept his herds and where the onager roamed. For three days he searched the meadow, circling the horses. On the fourth he saw it racing across the plain, passing by him like the north wind: a shining golden creature, and inside that hide a hideous thing.\n\nRostam spurred Rakhsh, but as he came close he changed his mind. This one should not be killed with a dagger, he thought; he would catch it in the loop of his lasso and bring it alive to the king. He threw his royal lasso to bind its head, but the moment the onager saw the rope it vanished from his sight.\n\nThen Rostam knew that this was no onager, and that against it he needed cunning, not strength. It could be none other than Akvan the demon; a wise man had once told him this was its haunt. He resolved to make its yellow hide run with blood. Soon it appeared on the plain again. Rostam strung his bow and loosed an arrow like fire, but as he drew, the onager vanished once more."
     },
     {
       "id": "event-03",
@@ -591,7 +593,8 @@
           "role": "sleeping champion",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "Rostam galloped on across that wide plain until three days and three nights had passed. He longed for water and for bread, and his head nodded with sleep against the pommel of his saddle. At last he came to a spring as clear as rosewater. He dismounted, let Rakhsh drink, and his own eyes, worn out with weariness, gave way to sleep.\n\nHe kept his lasso on his arm and his tiger-skin coat on, his belt drawn tight. He loosened the girth of his royal saddle and laid the saddle under his head as a pillow, spread the saddle-cloth by the water and left Rakhsh to graze. There he slept, overcome by the toil of the chase.\n\nAkvan saw him sleeping from afar. He turned into a wind and came to him, cut out the ground all around him and lifted him, earth and all, from the plain into the sky. Rostam woke troubled, his wise head full of thoughts of battle. As he stirred, Akvan spoke to him: let the mighty hero make a wish, where he would like to be thrown from the air, into the water or onto the mountain, far from his companions."
     },
     {
       "id": "event-04",
@@ -625,7 +628,8 @@
           "role": "demon",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "Rostam saw that he was in the grip of a contrary demon and reasoned with himself. If he threw him onto the mountains, his body and bones would be broken; the sea would be better, even if fish made their breasts his shroud. But if he asked for the sea, this evil one would throw him onto the mountain, for whatever a demon does, it does the wrong way round.\n\nSo he answered with a saying of a sage of Chin: whoever loses his life in water, his soul never sees Sorush in paradise, but stays here in misery and never reaches the other world. Throw me onto the mountain, he said, so that tigers and lions may see the claws of a brave man.\n\nHearing this, Akvan let out a roar toward the sea, saying he would throw him where he would stay hidden in both worlds, and cast him into the deep sea to be food for the fish. As Rostam fell from the air into the water, he drew his sharp sword. The sea monsters that came at him were thrown into confusion by his blows; with his left hand and his feet he swam, and with the other hand he cleared his way through his enemies.\n\nWithout a moment’s delay he pushed on bravely and climbed out onto the dry land. There he praised the Creator who had saved his body from harm, rested, unfastened his belt, laid his tiger-skin coat beside a spring, and when his lasso and weapons had dried he put on his armour again."
     },
     {
       "id": "event-05",
@@ -669,7 +673,8 @@
           "role": "pasture",
           "presence": "setting"
         }
-      ]
+      ],
+      "telling": "Rostam came back to the spring where he had slept, furious at that evil demon, but Rakhsh was no longer in the meadow. In anger he took up saddle and bridle and followed Rakhsh’s tracks on foot until evening. Before him lay a meadow full of thickets and running water, with francolins and doves calling everywhere. There the keeper of Afrasiab’s horses lay asleep in the woods, while Rakhsh, wild as a demon, ran neighing among the mares.\n\nRostam threw his royal lasso and caught Rakhsh’s head in the loop. He rubbed the dust from him and saddled him, remembering God the giver of good, put on the bridle and mounted, his hand on his sharp sword. Then, calling on God’s name, he drove off the whole herd before him.\n\nThe herdsman woke in alarm at the noise of the horses and called the riders who were with him. They mounted, took their lassos and bows, and wondered who would dare to come into this meadow among so many horsemen. They rode hotly after him, meaning to tear the skin from his back. When Rostam saw them coming he drew his sword, roared like a lion and called out his name: he was Rostam, son of Dastan son of Sam. With his sword he killed two thirds of them, and the herdsman turned and fled."
     },
     {
       "id": "event-06",
@@ -703,7 +708,8 @@
           "role": "champion",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "At that very time Afrasiab came in haste to see his horses at the place where every year the herdsman let the herd graze by that water. He came with two thousand renowned warriors, with wine and music, to lighten his thoughts. But when he reached the meadows he found no sign of horses or herdsman. A clamour rose from the plain, horses running over one another, and far off the hoofprints of Rakhsh could be seen.\n\nThe herdsman reached the king of Turan and told him the marvel he had seen: Rostam alone had taken the herd from the plain, killed many of them and gone on. The Turks raised an outcry. This avenger had come to fight alone; they must take up their weapons, for this was no longer a jest. What shame, that a single man should come at them for blood and drive off a whole herd. So the commander, with four elephants and the army, set off after Rostam.\n\nWhen they came near, Rostam took his bow from his arm and fell upon them, raining arrows and steel like hail from a cloud. When sixty brave men had fallen he turned from the sword to the mace and rained blows that split helmets apart, and killed forty more. The commander grieved and turned his back. Rostam took from him his four white elephants, and the army lost all hope. He pursued them for two farsangs, then turned back with the elephants, the herd and all the baggage he had seized."
     },
     {
       "id": "event-07",
@@ -737,7 +743,8 @@
           "role": "demon slain",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "Rostam came striding back to the spring, his heart still eager for battle, and there Akvan met him once more. Have you not had your fill of fighting, the demon taunted him: you escaped the sea and the jaws of the monsters, and now you come back to the plain writhing for battle.\n\nWhen Rostam heard these words he roared like a lion in battle. He loosed his coiled lasso from the saddle-straps and threw it, and the demon was caught by the middle. Twisting in the saddle, Rostam raised his heavy mace like a blacksmith’s hammer and brought it down on the demon’s head like a raging elephant, crushing head and brain. Then he drew his gleaming dagger and cut off its head, praising the Creator who had given him victory and strength.\n\nHere the poet turns to the reader. Understand the demon as a wicked man, he says, one who does not give thanks to God; whoever leaves the path of humanity should be counted among the demons, not among men. If reason will not believe these tales, perhaps it has not truly heard their meaning. And if Akvan was simply a mighty champion, broad of arm and tall, then call him a hero rather than a demon. Who knows, the poet asks, how many rises and falls this long age still brings, how many feasts and how many battles?"
     },
     {
       "id": "event-08",
@@ -771,7 +778,8 @@
           "role": "returning champion",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "When Rostam had cut off the demon’s head he mounted his elephant-like steed and drove before him the whole herd and the baggage the Turks had left behind; the world seemed adorned by his passing. News reached the king that Rostam was returning in glory: he had gone out to catch an onager in his lasso and had come back with a demon and elephants in his grasp. Kay Khosrow made ready to go out and meet him; the champions put on their crowns, and the king’s banner was carried out with trumpets, great elephants and bells.\n\nWhen Rostam saw the royal banner coming toward him he dismounted and kissed the ground, while the army’s cries, horns and drums rang out. The king bade him mount Rakhsh again, and together they went to the palace. Rostam shared the herd among the Iranians, kept only Rakhsh for himself and sent the elephants to the king’s elephant stables. The hall was adorned for a week with wine, music and minstrels, and over the wine Rostam told the king about Akvan: he had never seen an onager so fine, but when his dagger tore its skin there was a head like an elephant’s, long hair, a mouth full of boar’s tusks, blue eyes and black lips, a body no one could bear to look at.\n\nKay Khosrow set down his cup in wonder and praised the Creator who had made such a champion. For two weeks they feasted. Then Rostam said he longed to see Zal, son of Sam, and would return soon to the court, for the vengeance of Siavash must be prepared and could not be set aside for elephants and herds. The king opened his treasury and sent him ten cups of jewels, five royal garments woven with gold, Rumi slaves with golden belts, servants with golden collars, carpets, an ivory throne, brocade, gold coins and a turquoise crown, asking him to stay one more day. Rostam stayed and drank, and at dawn set out; the king rode two farsangs with him, embraced him in farewell and turned back."
     }
   ],
   "media": [

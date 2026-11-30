@@ -413,6 +413,12 @@ public sealed class StoryEvent
     /// <summary>Gets the short description.</summary>
     public required LocalizedText Summary { get; init; }
 
+    /// <summary>
+    /// Gets the step told in full, in paragraphs separated by an empty line (D-108), or <see langword="null"/> where the
+    /// editors wrote only the summary. The reader of the story shows it in place of the summary.
+    /// </summary>
+    public LocalizedText? Telling { get; init; }
+
     /// <summary>Gets when the event takes place, as stated.</summary>
     public required TemporalExpression Time { get; init; }
 

@@ -55,7 +55,7 @@
     "localDemoAllowed": true,
     "publicReleaseApproved": true,
     "revision": {
-      "number": 3,
+      "number": 4,
       "publishedAt": "2026-11-30"
     },
     "history": [
@@ -117,6 +117,230 @@
             "record": "media-met-452114",
             "recordKind": "media",
             "label": "Fereydun embraces Manuchehr",
+            "spoilerLevel": 5
+          }
+        ]
+      },
+      {
+        "number": 4,
+        "publishedAt": "2026-11-30",
+        "note": "Each step of the story is told in full, in several paragraphs, written from the saved text of its sources; summaries that said something the source does not were corrected (D-108).",
+        "changes": [
+          {
+            "kind": "changed",
+            "record": "event-01",
+            "recordKind": "event",
+            "label": "Three sons",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "event-02",
+            "recordKind": "event",
+            "label": "Jandal's search",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "event-03",
+            "recordKind": "event",
+            "label": "Sarv takes counsel",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "event-04",
+            "recordKind": "event",
+            "label": "Sarv's answer",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "event-05",
+            "recordKind": "event",
+            "label": "A father's counsel",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "event-06",
+            "recordKind": "event",
+            "label": "The brides",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "event-07",
+            "recordKind": "event",
+            "label": "The world divided",
+            "spoilerLevel": 1
+          },
+          {
+            "kind": "changed",
+            "record": "event-08",
+            "recordKind": "event",
+            "label": "Salm's envy",
+            "spoilerLevel": 1
+          },
+          {
+            "kind": "changed",
+            "record": "event-09",
+            "recordKind": "event",
+            "label": "A harsh message",
+            "spoilerLevel": 1
+          },
+          {
+            "kind": "changed",
+            "record": "event-10",
+            "recordKind": "event",
+            "label": "Fereydun's reply",
+            "spoilerLevel": 1
+          },
+          {
+            "kind": "changed",
+            "record": "event-11",
+            "recordKind": "event",
+            "label": "Iraj chooses peace",
+            "spoilerLevel": 1
+          },
+          {
+            "kind": "changed",
+            "record": "event-12",
+            "recordKind": "event",
+            "label": "A letter and a journey",
+            "spoilerLevel": 2
+          },
+          {
+            "kind": "changed",
+            "record": "event-13",
+            "recordKind": "event",
+            "label": "The army looks at Iraj",
+            "spoilerLevel": 2
+          },
+          {
+            "kind": "changed",
+            "record": "event-14",
+            "recordKind": "event",
+            "label": "The death of Iraj",
+            "spoilerLevel": 2
+          },
+          {
+            "kind": "changed",
+            "record": "event-15",
+            "recordKind": "event",
+            "label": "The golden coffin",
+            "spoilerLevel": 2
+          },
+          {
+            "kind": "changed",
+            "record": "event-16",
+            "recordKind": "event",
+            "label": "Mah-Afarid's child",
+            "spoilerLevel": 3
+          },
+          {
+            "kind": "changed",
+            "record": "event-17",
+            "recordKind": "event",
+            "label": "Manuchehr",
+            "spoilerLevel": 3
+          },
+          {
+            "kind": "changed",
+            "record": "event-18",
+            "recordKind": "event",
+            "label": "An offer of atonement",
+            "spoilerLevel": 3
+          },
+          {
+            "kind": "changed",
+            "record": "event-19",
+            "recordKind": "event",
+            "label": "Fereydun refuses",
+            "spoilerLevel": 3
+          },
+          {
+            "kind": "changed",
+            "record": "event-20",
+            "recordKind": "event",
+            "label": "The brothers march",
+            "spoilerLevel": 3
+          },
+          {
+            "kind": "changed",
+            "record": "event-21",
+            "recordKind": "event",
+            "label": "Manuchehr leads the army",
+            "spoilerLevel": 4
+          },
+          {
+            "kind": "changed",
+            "record": "event-22",
+            "recordKind": "event",
+            "label": "Tur's taunt",
+            "spoilerLevel": 4
+          },
+          {
+            "kind": "changed",
+            "record": "event-23",
+            "recordKind": "event",
+            "label": "The night proclamation",
+            "spoilerLevel": 4
+          },
+          {
+            "kind": "changed",
+            "record": "event-24",
+            "recordKind": "event",
+            "label": "The first battle",
+            "spoilerLevel": 4
+          },
+          {
+            "kind": "changed",
+            "record": "event-25",
+            "recordKind": "event",
+            "label": "The night raid",
+            "spoilerLevel": 4
+          },
+          {
+            "kind": "changed",
+            "record": "event-26",
+            "recordKind": "event",
+            "label": "A head for Fereydun",
+            "spoilerLevel": 4
+          },
+          {
+            "kind": "changed",
+            "record": "event-27",
+            "recordKind": "event",
+            "label": "The fortress taken by a ring",
+            "spoilerLevel": 5
+          },
+          {
+            "kind": "changed",
+            "record": "event-28",
+            "recordKind": "event",
+            "label": "The death of Salm",
+            "spoilerLevel": 5
+          },
+          {
+            "kind": "changed",
+            "record": "event-29",
+            "recordKind": "event",
+            "label": "Mercy for the defeated",
+            "spoilerLevel": 5
+          },
+          {
+            "kind": "changed",
+            "record": "event-30",
+            "recordKind": "event",
+            "label": "Manuchehr crowned",
+            "spoilerLevel": 5
+          },
+          {
+            "kind": "changed",
+            "record": "event-31",
+            "recordKind": "event",
+            "label": "The death of Fereydun",
             "spoilerLevel": 5
           }
         ]
@@ -1964,7 +2188,8 @@
           "role": "youngest son",
           "presence": "involved_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "When Fereydun had passed his fiftieth year, three dear sons were born to him. By the fortune of the world's ruler all three were of royal stock and fit for a golden crown. They grew as tall as cypresses, their faces bright as spring, and in everything they resembled their father the king.\n\nTwo of the three were born of the pure Shahrnaz; the youngest was the son of fair-faced Arnavaz. Out of tenderness their father had not yet given them names, and so the three young princes went unnamed, though they were already grown enough to stride out before the elephants."
     },
     {
       "id": "event-02",
@@ -2013,7 +2238,8 @@
           "role": "kingdom of Sarv",
           "presence": "setting"
         }
-      ]
+      ],
+      "telling": "Fereydun called before him Jandal, the most trusted of his nobles, a man of many skills and devoted to the king in every task. He told him to travel the world and choose three maidens of high birth: three sisters of one mother and one father, fair, pure and royal, worthy of his three sons, and so alike in height and face that no one could tell them apart.\n\nJandal, wakeful of heart, clear of mind and smooth of tongue, set out with a few companions who wished him well. He went from land to land, asking and listening, and wherever a great man kept a daughter behind the curtain he quietly learned her name and repute. Among all the wealthy lords he found no one fit to join Fereydun's line, until he came to Sarv, the wise and noble king of Yemen, and found there three daughters just as Fereydun had asked.\n\nHe approached the king gracefully, kissed the ground and praised him. Sarv asked what message he brought. Jandal said he was a humble servant from Iran bringing Fereydun's greeting: Fereydun had a thriving kingdom, treasure and strength, and three sons worthy of the throne who lacked nothing. He had learned that Sarv kept three pure daughters behind the curtain, still unnamed, as his own sons were, and he wished the two noble lines to be joined. Sarv was to answer as he saw fit."
     },
     {
       "id": "event-03",
@@ -2047,7 +2273,8 @@
           "role": "feared king",
           "presence": "mentioned_only"
         }
-      ]
+      ],
+      "telling": "When the king of Yemen heard the message he wilted like jasmine torn from water. He said to himself that if these eyes did not see his daughters before him, bright day would turn to dark night; yet he had to answer. He asked the envoy for time, saying there was no need to hurry and that he had matters to weigh, gave him lodging and then shut his court and sat alone with his crowding thoughts.\n\nHe called many seasoned chiefs from the plain of the spear-bearers and laid the whole secret before them. His three daughters, he said, were three bright candles of his line, and Fereydun had spread a fine trap to take them from his sight. To say yes with an empty heart would be a lie unworthy of a king; to give them away would set his heart on fire; to refuse would be to turn from the command of the lord of the earth, and he had heard what Zahhak had suffered at that man's hands.\n\nThe chiefs answered one by one that he should not be moved by every wind. If Fereydun ruled the world, they were not slaves with rings in their ears; speech and struggle were their way, rein and spear their creed. If his daughters were dear to him, he should keep his own counsel; and if he feared this king and sought a way out, he should ask Fereydun for costly things that no one could ever accomplish. Sarv listened, but could see neither beginning nor end to the matter."
     },
     {
       "id": "event-04",
@@ -2086,7 +2313,8 @@
           "role": "king who receives the answer",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "Sarv called Fereydun's envoy and spoke at length and graciously. He said he was the lesser of Fereydun and would obey whatever he commanded. Let the king know that though he himself was great, his three sons were dear to him, as a son is dear to any king; Sarv measured that love by his own love for his daughters. Were the king to ask for his eyes, or for the plain of heroes and the throne of Yemen, he would hold them cheaper than his three children.\n\nYet if this was the king's desire, no step could be taken except at his command. His daughters would leave his house when he had seen Fereydun's three princes with his own eyes. Let all three come to him: his dark city would grow bright, his heart would rejoice to see them, he would look into their wakeful souls and see whether their hearts were full of justice. Then he would take their hands in trust, give them his three daughters according to his own custom, and send them swiftly back to the king.\n\nJandal heard the answer, kissed the throne as was fitting and left the hall full of praise. He turned his face towards the king of the world, and when he reached Fereydun he told him all he had said and all he had heard."
     },
     {
       "id": "event-05",
@@ -2135,7 +2363,8 @@
           "role": "king they are to meet",
           "presence": "mentioned_only"
         }
-      ]
+      ],
+      "telling": "The king of the world called his three sons in private and laid before them all that concerned Jandal's journey and his own plan. The king of Yemen, he said, was a head of assemblies, a cypress casting a wide shade. He had no son; his three daughters, like unpierced pearls, were his crown, and even an angel would bow before such brides. Fereydun had asked their father for them on his sons' behalf, and now they must go to him and judge wisely in every matter, great or small.\n\nHe told them to be eloquent and very alert, to listen closely to the king of Yemen, to answer his words well and to give sound counsel when he questioned them. One raised by a king, he said, must be nothing but upright: well-spoken, clear of heart, pure of faith, foresighted in every task, his tongue adorned with truth. If they heeded him they would be glad, for the king of Yemen was a deep thinker whose like was not found in any assembly. The three noble sons, their hearts set on their father's words, went out from Fereydun full of knowledge and resource. What else but judgment and learning could suit sons raised by such a father?"
     },
     {
       "id": "event-06",
@@ -2189,7 +2418,8 @@
           "role": "kingdom of Sarv",
           "presence": "setting"
         }
-      ]
+      ],
+      "telling": "The three went home swift as the wind and slept that night glad and confident. At sunrise they made ready, took mobads with them and set out with an army like the sky, every man of them renowned. When Sarv learned they were coming he arrayed his own host, bright as a pheasant's plumage, and sent a great company ahead to meet them, wise strangers and kinsmen alike.\n\nThe three princes entered Yemen and its men and women poured out to greet them, scattering jewels and saffron and mixing musk with wine. The horses' manes were wet with musk and wine, and gold coins were strewn beneath their hooves. The king of Yemen prepared a seat of state, his nobles gathered, and he opened his old treasuries. Then he brought his three sun-faced daughters, fair as a garden of paradise, with crowns and untouched treasure, and gave all three to the princes.\n\nIn his heart, out of bitterness, Sarv said that ill had come to him from Fereydun, and that the fault was his own, for his line had given daughters and not sons. Before all the mobads he said aloud that a moon is fitly matched with a king, and that he had given his three daughters according to his custom so that the princes would guard them like their eyes and hold them dear as life. Then he cried out, loaded the strangers' baggage on mighty camels with litters gleaming with Yemen's jewels, and the clear-sighted young men turned their faces towards Fereydun."
     },
     {
       "id": "event-07",
@@ -2248,7 +2478,8 @@
           "role": "share of Iraj",
           "presence": "setting"
         }
-      ]
+      ],
+      "telling": "Fereydun brought out what had long been hidden and divided the world into three parts: one was Rum and the West, the second the land of the Turks and Chin, the third the plain of heroes and the land of Iran. First he looked to Salm, and all of Rum and the West seemed fitting for him. He told him to choose an army, and Salm marched proudly to the West, set foot on a royal throne and was called lord of the West.\n\nNext Fereydun gave Tur the land of Turan and made him master of the Turks and of Chin. An army was assigned to him; Tur led it away, sat on his royal throne, girded himself and opened his hand in generosity, and the nobles scattered jewels over him and hailed him as king of Turan.\n\nWhen the turn came to Iraj, his father chose him as king of Iran. He gave him Iran and the plain of the spear-bearers, the royal throne and the crown of chiefs, the seat, the seal and the ivory throne, for the crown was fitting for him. So all three sat in peace and joy, like fortunate marchlords of noble birth."
     },
     {
       "id": "event-08",
@@ -2292,7 +2523,8 @@
           "role": "envied brother",
           "presence": "mentioned_only"
         }
-      ]
+      ],
+      "telling": "A long time passed, and fate kept its secret. Wise Fereydun grew old, and his strength waned as all things weaken with age. As darkness crept into affairs, the great began to grow bold. Salm's heart stirred within him and his ways and thoughts changed; his heart drowned in greed, and he sat in counsel over it. His father's division did not please him, for it had given the golden throne to the youngest son.\n\nWith his heart full of rancour and his brow knotted, he sent a messenger to Tur, king of the Turks and Chin. They had been three sons fit for the throne, he said, and the youngest had risen above them by fortune. He himself was the eldest in years and wisdom, yet crown and throne had passed him by; they would befit no one but Tur. It was right that both should grieve, for their father had wronged them: he had given Iran and the plain of heroes to Iraj, Rum and the West to Salm, and the land of the Turks and Chin to Tur. There was no sense in such a division.\n\nThe messenger came to Tur and told him everything, and Tur's empty head filled with wind. He flared up like a lion and answered that their father had deceived them in their youth: he had planted a tree with his own hand whose water was blood and whose leaves were bitter. The two brothers must meet face to face, take wise counsel and send a smooth-tongued envoy to the king. In such a matter there must be no patience and no delay."
     },
     {
       "id": "event-09",
@@ -2336,7 +2568,8 @@
           "role": "brother they want removed",
           "presence": "mentioned_only"
         }
-      ]
+      ],
+      "telling": "When the messenger brought back Tur's answer, the hidden purpose lay bare. One brother set out from Rum, the other from Chin, honey mixed with poison. They met and talked both openly and in secret, and chose a sharp-witted mobad, eloquent, perceptive and of good memory. Clearing the place of strangers, they took counsel, and Salm began, washing his eyes of all shame before his father.\n\nHe told the envoy to ride fast and, at Fereydun's palace, first give greetings from both sons. Then he was to say that the king should fear God in both worlds: the young may hope for old age, but white hair never turns black again, and his time in this narrow world was running short. God had given him the whole world, and he had shaped its ways to his own desire, seeking only crookedness and making no just division. He had three wise and brave sons, yet saw merit in only one: one he had set in the dragon's breath, another he had raised to the clouds, and the third wore the crown at his side, delighting his eyes.\n\nThey were no less than Iraj by mother or father, Salm went on, nor unworthy of the throne. Let the king take the crown from that worthless head and give him only a corner of the world, to sit hidden, wounded like them. Otherwise Salm would bring the riders of the Turks and Chin and the vengeful warriors of Rum, an army of mace-bearers, and destroy Iran and Iraj. The mobad heard the harsh message, kissed the ground and turned to go."
     },
     {
       "id": "event-10",
@@ -2380,7 +2613,8 @@
           "role": "son rebuked",
           "presence": "mentioned_only"
         }
-      ]
+      ],
+      "telling": "The mobad mounted and rode like fire stirred by the wind until he reached Fereydun's court. He saw a lofty hall whose top was lost in the clouds and whose breadth ran from mountain to mountain. Nobles sat at the door; on one side lions and leopards were chained, on the other war elephants, and the roar of the warriors rose like a lion's. When the watchmen announced a proud envoy, the king ordered the curtain raised. The envoy saw Fereydun, tall as a cypress, his face like the sun, his hair white as camphor around a red rose, smiling and gentle of speech.\n\nFereydun seated him beside himself, asked first whether his two sons were well, and then about the hardships of the long road. The envoy answered that all lived by the king's name, but that he was an unworthy servant bringing a harsh message from angry senders, and he himself was blameless. At the king's command he repeated every word. Fereydun listened and his blood boiled. He said he had expected no better from them: no greatness comes from bad stock. Let those two foolish devils know that they had shown their true nature, without shame before him or fear of God.\n\nHis own hair had once been black as pitch, he said, and the sky that had bent his back would bend theirs too. He swore by God, by the sun and the earth, by throne and crown, that he had done them no wrong. He had divided the world after long counsel with sages, astrologers and mobads, seeking only what was right and in fear of God, wishing to entrust the throne to his three fortunate sons. If the demon had turned their hearts, let them see whether the Creator would approve: what one sows, one reaps.\n\nHis own time to leave the world had come, he said, not a time for anger. But whoever sends a brother into the dust deserves not to be called of pure stock. The world had seen many like them and would yield to no one; let them seek what would save them on the day of reckoning. The envoy heard him out, kissed the ground and rode away as if he had joined the wind."
     },
     {
       "id": "event-11",
@@ -2424,7 +2658,8 @@
           "role": "hostile brother",
           "presence": "mentioned_only"
         }
-      ]
+      ],
+      "telling": "When Salm's envoy had gone, the king sat down and opened his heart. He called his beloved Iraj and told him everything: his two warlike sons had turned their faces from the West towards them; their stars made them glad of evil deeds, and their lands were harsh nurseries. If Iraj met the sword with love, he would lose his head in the quarrel. If he valued his life, he should prepare, open his treasury and make ready, and strike before he was struck, with no ally but harmlessness and truth.\n\nIraj looked at his loving father and answered that fortune passes over them like the wind, so why should a wise man grieve? In the beginning there is treasure, in the end hardship, and then departure from this passing world.\n\nWhen our bed is dust and our pillow a brick, why plant a tree today that drinks blood and bears the fruit of hatred? He wanted no crown, throne or diadem. With the king's leave he would go to his brothers in haste and without an army, and tell them that they were dear to him as his own body and soul, that they should not hold anger against the king, and that they should remember what the world had done to Jamshid. He would rather bring their hearts to peace than bring vengeance.\n\nThe king said that his brothers sought war while Iraj sought a feast, and that such a wise answer befitted him, since his heart had chosen kinship with them. Yet when a man holds his life cheap and lays it in a dragon's mouth, what can he expect but poison? If this was his resolve, he should make ready and take a few attendants from the army. Fereydun would write a letter to the brothers from the pain of his heart, hoping to see Iraj safe again, for his soul was lit by the sight of him."
     },
     {
       "id": "event-12",
@@ -2468,7 +2703,8 @@
           "role": "addressee",
           "presence": "mentioned_only"
         }
-      ]
+      ],
+      "telling": "The king of the earth wrote a letter to the lord of the West and the master of Chin. He began with praise of God, who is and always will be, and addressed it to two suns risen high, two warriors and kings of the earth, shining like gems among the royal line. It came, he wrote, from one who had seen the world in every guise, to whom hidden things had been revealed, a wielder of sword and mace who wanted no crown, treasure or throne for himself, but only peace and comfort for his three sons after long hardship.\n\nTheir brother, he wrote, who had pained their hearts though he had never spoken a harsh word, had come in haste because of their grievance, longing to see them. He had cast aside kingship and chosen them, as befitted the noble; he had stepped down from the throne, mounted the saddle and girded himself to serve them. Since he was the youngest, it was right to cherish him. Let them hold him dear and be glad together, and after some days send him back to his father with honour. The letter was sealed with the king's seal, and Iraj took the road from the palace with a few companions, young and old, as the journey required."
     },
     {
       "id": "event-13",
@@ -2507,7 +2743,8 @@
           "role": "brother who plots",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "When Iraj drew near, he knew nothing of his brothers' dark intent. They came out to meet him in state with their army before them, and on seeing his face they put on a warmer look. Two quarrelsome men and one gentle one exchanged greetings that did not come from the heart, two hearts full of rancour and one at peace, and the three went together into the royal pavilion.\n\nThe whole army gazed at Iraj and saw that he was worthy of throne and crown. Their hearts grew restless with love for him and their eyes were full of his face. The soldiers broke into pairs and whispered his name: this was the one who deserved to be king, and no one else was fit for the crown of greatness.\n\nSalm watched the army from the edge and his head grew heavy. He went back to camp with his heart full of hatred, his brows knotted, cleared the pavilion and sat with Tur in counsel. He asked Tur whether he had not seen how the armies of both kings had gone out to meet Iraj one way and come back another, never once taking their eyes off him. His heart was already torn over Iran, he said, and now the armies of both lands would call no one else king. Unless Tur tore Iraj up by the root, Iraj would pull him down from his high throne. So they rose and spent the whole night devising their plan."
     },
     {
       "id": "event-14",
@@ -2551,7 +2788,8 @@
           "role": "father to whom the head is sent",
           "presence": "mentioned_only"
         }
-      ]
+      ],
+      "telling": "At dawn the two set off towards Iraj's pavilion, their hearts warm for the deed and their eyes washed of shame. Iraj saw them coming and ran to meet them, full of love, and they went together into the tent, where the talk turned to why and how. Tur asked why, if Iraj was the youngest, he should wear the crown of greatness: Iran and the royal throne for him, while Tur stood girded at the gate of the Turks, and the eldest toiled in the West while Iraj sat crowned on treasure. Their father's division had favoured only the youngest.\n\nIraj gave a purer answer. If Tur wanted his heart's desire, he said, he should seek peace. He wanted neither Iran nor the West nor Chin, nor any kingdom or wide land; greatness that ends in darkness is to be wept over, and however high fortune lifts a man, his last pillow is a brick. He had had enough of crown and throne and gave them up to his brothers. Let there be no hatred and no quarrel between them; humility was his only way.\n\nTur frowned; the words did not please him, and truth meant nothing to him. In a rage he leapt up again and again, seized the heavy golden chair and struck the crowned prince on the head. Iraj begged for his life: had Tur no fear of God and no shame before their father? Let him not make himself a murderer; Iraj would be content with a corner of the world and would never be seen again. Why gird himself for a brother's blood and burn their old father's heart? He had the world he wanted; let him spill no blood.\n\nTur made no answer. He drew a gleaming dagger, wrapped Iraj in a cloak of blood and tore open his royal breast, and the tall cypress fell. With the dagger he cut the crowned head from the body, filled it with musk and ambergris and sent it to their old father with the words: here is the head of the one to whom the crown of our forefathers passed; give him crown or throne now. Then the two unjust brothers went home, one to the Turks and one to Rum."
     },
     {
       "id": "event-15",
@@ -2585,7 +2823,8 @@
           "role": "mourned son",
           "presence": "deceased_subject"
         }
-      ]
+      ],
+      "telling": "Fereydun kept his eyes on the road, and the army and the crown longed for the prince. Unaware of what had happened, he had a turquoise throne made and set jewels in the crown, and preparations were made to go out and meet Iraj with wine, harps and singers, drums and elephants, while every land was decked out. The king and the army were already in the saddle when a dark cloud of dust rose on the road. Out of it came a camel bearing a grieving rider, who cried out in sorrow and held a golden coffin in his arms.\n\nPale and lamenting, he came before Fereydun. They lifted the lid, and when he drew out the silk, the severed head of Iraj appeared. Fereydun fell from his horse into the dust, and the whole army tore their garments. They turned back from the welcome with banners torn and drums overturned, the faces of the nobles dark as ebony, the elephants and horses daubed with indigo, the commander and his men on foot with dust on their heads.\n\nThey went to Iraj's garden, where kings had feasted. Fereydun held his son's head in his arms and looked at the empty throne, the pool, the cypresses and the flowering trees. He tore his face and hair, girded himself with a bloodied belt, set fire to the hall, uprooted the rose garden and burned the cypresses.\n\nThen, with the head in his lap, he turned to God: let Him look on this innocent, whose head was cut off before his father's eyes; let Him burn the hearts of the two unjust ones so that they see only dark days. He asked to be granted time enough for a renowned man of Iraj's seed to arise and gird himself for vengeance; after that the earth might take him. He wept so long that grass grew around him; the earth was his bed and the dust his pillow, and his bright eyes grew dark. The whole land mourned with him in black and blue, and so many days passed that they counted life itself as death."
     },
     {
       "id": "event-16",
@@ -2639,7 +2878,8 @@
           "role": "son who is born",
           "presence": "involved_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "Some time passed in this way. Then the king looked into the women's quarters of Iraj and saw a lovely maidservant named Mah-Afarid, whom Iraj had loved dearly. It so happened that she was carrying his child. When the king of the world learned that this fair one bore a child in secret, he rejoiced; his heart filled with hope, and he promised himself vengeance for his son.\n\nWhen her time came, Mah-Afarid gave birth to a daughter. The whole household took up her upbringing, and she grew up in comfort and dignity; from head to foot she looked as though she were Iraj himself. When she was grown and of an age to marry, her face like the Pleiades and her hair like musk, her grandfather chose Pashang as her husband and gave her to him. Some time went by, and she bore a son worthy of throne and crown."
     },
     {
       "id": "event-17",
@@ -2693,7 +2933,8 @@
           "role": "remembered forebear",
           "presence": "deceased_subject"
         }
-      ]
+      ],
+      "telling": "As soon as the boy was parted from his mother, they hurried him to his great-grandfather, and the mobad told Fereydun to rejoice and look on Iraj. The king's lips filled with laughter, as if Iraj had come back to life. He took the noble child on his knee and prayed that this day be blessed and the hearts of their ill-wishers be torn out. As he remembered the Creator, God forgave him and gave him back his sight. Fereydun looked at the world made bright again and at the newcomer's face, and said that from a pure mother and father a worthy branch had borne fruit, bright wine from a noble cup. He named the child Manuchehr.\n\nHe raised him so tenderly that not even the wind was allowed to pass over him: an attendant carried him and never let his foot touch the ground, musk lay beneath his feet and a brocade parasol shaded his head. So the years went by without harm, and the king taught him every art that kings need. As the old king's eyes and heart were opened, the army too rallied to the boy.\n\nFereydun gave him his golden throne, his heavy mace and the turquoise crown, a pavilion of seven-coloured brocade with leopard-skin tents, Arab horses with golden harness, Indian swords in golden sheaths, armour, helmets and Rumi mail, bows, arrows, shields and javelins, all the treasures he had gathered with toil, and handed the keys to Manuchehr's treasurer. He summoned the champions of the army and the nobles of the land, who came with hearts bent on vengeance, hailed Manuchehr as king and scattered emeralds over his crown. It was a great festival, with leaders such as Qaren, son of Kaveh, and Shiruy at the head of the army."
     },
     {
       "id": "event-18",
@@ -2747,7 +2988,8 @@
           "role": "leads in the envoy",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "The news reached Salm and Tur that the royal throne shone again. The hearts of both unjust men filled with dread, for their star seemed to be sinking. They sat in anxious thought and agreed that they must find a remedy and send someone to Fereydun with an apology. They chose a pure-hearted, eloquent man and pleaded with him earnestly. They opened the treasury of the West, loaded elephants with a golden crown and jewels, filled wagons with musk, ambergris, brocade, gold coins and silk, and sent gifts for every man at the king's court.\n\nThe envoy arrived in splendour. Fereydun had his throne decked with Chinese brocade and sat on it with crown, torque and earrings, with Manuchehr at his side, crowned and holding a golden mace, and the nobles standing in two golden rows. Shapur led the envoy in; he ran forward on foot, bowed his head and rubbed his face on the ground, and the king gave him a golden seat.\n\nThe envoy praised the king and delivered the message of the two murderers, hiding every truth. The two brothers, he said, wept for shame before their father and repented their sin. The wise say that whoever does evil is punished and lives in grief, as they did.\n\nIt had been written for them by fate, from which even lion and dragon cannot escape; the demon had also stolen their fear of God. They begged forgiveness and laid their sin to ignorance, to the turning sky and to the demon. If the king's heart was cleansed of vengeance, let him send Manuchehr with a great army to them, that they might stand before him as servants forever, give him crown and treasure, and pay the price of his grandfather's blood in gold, brocade, crowns and belts."
     },
     {
       "id": "event-19",
@@ -2816,7 +3058,8 @@
           "role": "banner of the army",
           "presence": "object_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "When the king of the world had heard the message of his two impure sons, he answered the envoy: how can anyone hide the sun? The hidden hearts of those two vile men were clearer than the sun itself. He had heard every word; now let the envoy hear the answer. Let him tell those two shameless ones that idle words are worth nothing and that he would say no more of this.\n\nIf love for Manuchehr had risen in them, Fereydun asked, where was the body of the renowned Iraj, which had become food for beasts while his head lay in a narrow coffin? Having finished with Iraj, they now plotted against Manuchehr. They would see his face only at the head of an army, with a steel helmet on his head, mace in hand and the Kaviani banner before him, the earth turned purple by the hooves of his horses. With him would come the commander Qaren, Shapur and other swordsmen, Shiruy the lion-slayer, Sam son of Nariman, and Sarv of Yemen as counsellor.\n\nThe tree that had grown from Iraj's blood, he said, they would wash in blood. Until now no one had sought that vengeance, for it had not been fitting for him to raise his hand in war against his own sons. But from the tree the enemy had cut down, a strong branch had grown tall, and it would come like a raging lion, girded for its father's vengeance. The envoy, hearing these terrible words and seeing Manuchehr in his seat, wilted, rose trembling and mounted his horse at once."
     },
     {
       "id": "event-20",
@@ -2865,7 +3108,8 @@
           "role": "land they march on",
           "presence": "setting"
         }
-      ]
+      ],
+      "telling": "The envoy rode back like a gusting wind, his head full of the answer and his heart full of doubt. Reaching the West, he found the brothers' pavilion pitched on the plain and the two kings sitting together in secret. He was led in, and they questioned him about the new king, the throne, Fereydun and his army and warriors, about who the great men and the counsellor were, and how rich the treasury was.\n\nThe envoy said that Fereydun's court was like a joyful spring: its soil was ambergris and its bricks gold, its hall rose to the stars, and lions and elephants stood on either hand. He had seen a turquoise throne and on it a king like the moon, with hair like camphor and a face like rose petals, as though Jamshid lived again.\n\nManuchehr, tall as a cypress, sat at the king's right hand as if he were the king's tongue and heart; before him stood Qaren, and Sarv of Yemen sat at the left as counsellor, with Garshasp as treasurer. The armies stood in two ranks with golden maces, led by champions like Shiruy and Shapur, and if they marched, mountains would become plains. Their hearts were full of vengeance and they wanted nothing but war. He also repeated what Fereydun had said.\n\nThe two men's faces turned dark with pain. They deliberated without finding head or tail, until Tur said to Salm that peace and joy must now be put aside. That lion's cub must not be allowed to grow sharp teeth: with Fereydun as his teacher he could not remain unskilled. They must make ready for war at once. Riders went out, armies were raised in Chin and the West, and the two murderers led a vast host, clad in mail and helmets and with war elephants, from the West towards Iran."
     },
     {
       "id": "event-21",
@@ -2944,7 +3188,8 @@
           "role": "behind the enemy",
           "presence": "setting"
         }
-      ]
+      ],
+      "telling": "When the army drew near Iran, word reached Fereydun, and he ordered Manuchehr to lead the host out onto the plain. The old king told him that patience, wit and judgment bring even a lion from the wilderness into the trap, and that evil-doers are in the end undone by their own deeds. Manuchehr answered that he would put on his Rumi mail and not take it off, that he would raise the dust of the army to the sun in seeking vengeance, and that he knew no man in the enemy's ranks who would dare to face him.\n\nFereydun ordered Qaren to lead the army out. The royal pavilion was carried forth and the auspicious banner raised; the army moved off group by group until plain and mountain seethed like the sea and the dust darkened the day. Two rows of war elephants stretched for two miles, some bearing golden thrones, and from Tamisha the army went out onto the plain: Qaren with a host of armoured riders and heavy maces, all girded for the vengeance of Iraj, with the Kaviani banner before them.\n\nManuchehr and Qaren came out of the forest of Narvan and drew up the army on the broad plain. Manuchehr gave the left wing to Garshasp and the right to Sam with Qobad, and took the centre himself with Sarv, shining like the moon among his men, while Qaren led the army. News reached Tur and Salm that the Iranians were ready for battle; they too drew up their great army, full of hatred, on the field of war, with the fortress of Alanan behind them."
     },
     {
       "id": "event-22",
@@ -2988,7 +3233,8 @@
           "role": "forefather named",
           "presence": "deceased_subject"
         }
-      ]
+      ],
+      "telling": "Qobad rode forward with the vanguard, and when Tur learned of it he came up swift as the wind. He told Qobad to go to Manuchehr and say to him: you fatherless new king, if it was a daughter who came of Iraj's line, who gave you sword, mace and armour?\n\nQobad answered that he would deliver the message just as Tur had spoken it. But if Tur thought longer and let wisdom sit with his heart, he would see that a terrible task lay before him and would come to fear his own rash words. It would be no wonder if the beasts wept for the brothers day and night, for from the forest of Narvan to Chin stood warriors bent on vengeance, and when they saw the violet blades and the Kaviani banner, their hearts would burst with dread.\n\nQobad returned to the king and told him what he had heard. Manuchehr laughed and said that only a fool would speak so. He gave thanks to the Lord of both worlds, who knows what is hidden and what is open, and who knows that Iraj is his forefather; blessed Fereydun was his witness. When they came to battle, he said, his lineage and nature would be made plain, and by the Lord of sun and moon he would not leave Tur his power for long. Then he ordered the table spread, with music and wine."
     },
     {
       "id": "event-23",
@@ -3022,7 +3268,8 @@
           "role": "counsellor at his side",
           "presence": "involved_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "When the bright world grew dark and the sentries spread out around the plain, a cry went up from the front of the army, where Qaren stood with Sarv, the king of Yemen, at his side as counsellor. It called on the renowned men of the king to strive, for this was a war against Ahriman, a war of grief, vengeance and blood. They were to stay girded and awake, all of them under the protection of the Lord of the world.\n\nWhoever was killed on this field, the herald cried, would go to paradise washed clean of sin; and whoever shed the blood of the army of Chin and Rum and took their land would keep a good name forever, and would receive diadem and throne from the king, gold from the commander and good fortune from the Creator. When the white day appeared, every man was to gird himself with mace and Kabul dagger, hold his own place in the line and not step out before another.\n\nThe chiefs of the army, bold leaders all, lined up before their lion-hearted commander and told him that they were his servants and lived only for the king. Whatever he commanded they would do, and they would make the earth run with blood like the river Jeyhun. Then they returned to their tents, their heads full of the coming fight."
     },
     {
       "id": "event-24",
@@ -3061,7 +3308,8 @@
           "role": "enemy leader",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "When dawn broke through the dark night, Manuchehr rose from the centre of the army in armour and Rumi helmet, sword in hand. The whole army raised a shout and lifted their spears to the clouds, frowning with anger as they swept over the ground. The king arrayed left and right, centre and wings as was needed, and the earth seemed to rock like a ship on the water. The drum was struck on the back of a war elephant, the ground shook like the Nile, kettle-drummers marched before the elephants, and trumpets and horns sounded as if at a feast.\n\nThe two hosts moved like mountains and the battle cry rose from both sides. The plain became a sea of blood, as if the whole earth had sprouted tulips, and the legs of the elephants stood in blood like pillars of coral. The upper hand was with Manuchehr all that day, until dark night lifted its head and the shining sun disappeared.\n\nFortune does not stay the same: sometimes it is honey, sometimes poison. The hearts of Tur and Salm boiled, and they turned their minds to a night attack. When night gave way to day, no one came out to fight, and the two warlike brothers held back and waited."
     },
     {
       "id": "event-25",
@@ -3100,7 +3348,8 @@
           "role": "commander left with the army",
           "presence": "involved_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "When half the bright day had passed, the hearts of the two warlike brothers burned with vengeance. They laid their plan together: when night fell they would make a night attack and fill the whole plain with blood. But Manuchehr's spies learned of it and hurried to him, telling him to have the army mount. Manuchehr listened and, being shrewd, turned to a stratagem.\n\nHe entrusted the whole army to Qaren and chose a place of ambush, taking with him thirty thousand renowned and dagger-wielding warriors. When the night grew dark, Tur came with a hundred thousand men, girded for battle, his raid prepared and his bows drawn. But he found the Iranian army in its place and its bright banner raised before it. He had no choice but to fight; a shout rose, the dust of the riders darkened the air, and steel flashed like lightning.\n\nThen the king rose from his ambush, and Tur had no way out on either side. He turned his rein and fled, and a great cry went up from the army. Manuchehr, bent on vengeance, rode hard behind him and overtook him. He hurled his spear into Tur's back, and the dagger fell from Tur's fist; Manuchehr lifted him from the saddle like the wind and dashed him to the ground. He cut off his head on the spot, left his body to the beasts and went back to his camp."
     },
     {
       "id": "event-26",
@@ -3144,7 +3393,8 @@
           "role": "remembered son",
           "presence": "deceased_subject"
         }
-      ]
+      ],
+      "telling": "Manuchehr wrote a letter to King Fereydun, dipping his pen in musk and ambergris. He began with the name of the Creator, the lord of goodness, purity and justice, who alone takes a man's hand in hardship, and then praised Fereydun, master of crown and mace, of justice, faith and royal glory.\n\nHe wrote that he had come safely to the field, drawn up the army and sought vengeance. Three heavy battles had been fought in three days, by night and by day: the enemy had tried a night raid, and the Iranians had laid an ambush. When he heard that Tur was preparing the raid, he set an ambush behind him and left nothing in his fist but wind.\n\nWhen Tur turned from the fight, Manuchehr pursued and overtook him, drove his spear through his armour, lifted him from the saddle, flung him down and cut off his head. That head he now sent to his great-grandfather, just as Tur had once contemptuously laid the head of King Iraj in a golden coffin; and next, he wrote, he would deal with Salm.\n\nA rider set out swift as the wind. The messenger came ashamed, for he was bringing a son's severed head to the king of Iran, and Fereydun's eyes filled with warm tears: even when a son turns from the right way, a father's love is greater than his anger; yet the sin had been too heavy for any apology, and the avenger was a hero. The messenger set Tur's head before him, and Fereydun asked the just Lord to bless Manuchehr."
     },
     {
       "id": "event-27",
@@ -3203,7 +3453,8 @@
           "role": "fortress",
           "presence": "setting"
         }
-      ]
+      ],
+      "telling": "Word of the battle and of Tur's fall reached Salm. Behind his army stood a stronghold that rose to the sky, and he planned to fall back to it, since fortune has its ups and downs. Qaren thought about the same thing: now that Salm had turned from the fight, that fortress would be his refuge, and they should block his way. If he reached the sea fortress, no one could ever uproot him, for it had a tower whose head was in the clouds, raised by craft out of the depths of the water, and treasure of every kind stored within.\n\nQaren said he must go quickly with a stratagem. If the king agreed, let him entrust a strong force to him, with the royal banner and Tur's ring. That dark night the host set out from the land towards the sea. Qaren left the army near the shore in the charge of Shiruy and told him that he would go in disguise to the keeper of the fortress as a messenger and show him the seal of the ring. Once inside, he would raise a banner and flash his blades, and they were then to rush the fortress together.\n\nHe rode alone to the fortress and spoke with the keeper, who saw the seal. He said he came from Tur, who bade the keeper rest neither day nor night, for Manuchehr's banner and army were coming towards the fortress, and he was to stand with this messenger and guard it well. The keeper saw the ring and opened the gate; he saw what was shown and not the secret behind it, and all day long he suspected nothing.\n\nWhen night gave way to day, Qaren raised a banner bright as the moon and gave the signal. Shiruy saw it, charged and seized the gate, and by the time the sun was high there was neither fortress nor keeper left, only smoke rising to the clouds, the sea black as pitch and the plain running with blood."
     },
     {
       "id": "event-28",
@@ -3242,7 +3493,8 @@
           "role": "brother avenged",
           "presence": "deceased_subject"
         }
-      ]
+      ],
+      "telling": "Emptied of his vengeance, the man who had sought it fled towards the fortress, with Manuchehr's army charging after him. But when Salm reached the shore, he found no ship on that crossing. The plain was so full of the dead and wounded that it was hard to make one's way across it.\n\nFull of anger, the new commander mounted his swift horse, threw off its armour and galloped on until he came close to the king of Rum. He cried out to him: you unjust, ill-starred man, you killed your brother for a crown; now you have found the crown, how far will you run? He had brought him crown and throne, he said; Fereydun had prepared a new seat for him. The tree Salm had nurtured had borne its fruit, and he would now have it in his lap: if it bore thorns, he had planted them himself, and if silk, he had spun it himself.\n\nSpeaking so, Manuchehr drove his horse on and drew level with him. He struck one swift blow at Salm's neck with his sword, and the royal body was cut in two. He ordered the head to be taken up and raised on a spear to the clouds, and the army stood amazed at such strength and such a warrior's arm."
     },
     {
       "id": "event-29",
@@ -3281,7 +3533,8 @@
           "role": "source of the treasure",
           "presence": "setting"
         }
-      ]
+      ],
+      "telling": "Salm's whole army scattered like a flock before a storm, fleeing in bands across plain, sea and mountain. They chose a wise man of pure mind and fair speech to go to Manuchehr and speak for them. He said they were humble men who would not tread the earth except at the king's command: some of them owned herds, others fields and houses. They had come to this battlefield as an army, not seeking vengeance of their own will, and now they were all the king's servants, their hearts full of loyalty to him.\n\nIf the king wanted war and bloodshed, the man said, they had no strength to fight; they would bring their innocent heads to him, and he could do with their lives as he pleased. Manuchehr listened in wonder and answered that he would cast his own desire into the dust and raise up his good name. Whatever was not of God's way but of Ahriman and the hand of evil he would keep far from his sight.\n\nWhether they had been his enemies or his friends, now that the Giver of victory had given him power, the guilty had been parted from the innocent: it was a day of justice, injustice had ended, and their leaders were spared from killing. Let them seek peace and lay down their weapons.\n\nA cry went out from the royal pavilion that no more blood should be shed in vain, for the fortune of the cruel had been overthrown. They brought all their arms and gear to the son of Pashang, and Manuchehr treated them kindly and gave each a place according to his rank. Then he sent the seasoned Shiruy to the fortress to gather the treasure he found there and bring it to the king's court on the backs of elephants."
     },
     {
       "id": "event-30",
@@ -3330,7 +3583,8 @@
           "role": "seat of Fereydun",
           "presence": "setting"
         }
-      ]
+      ],
+      "telling": "Manuchehr ordered the brazen drums and horns to sound and the pavilion to be struck, and led the army from the sea onto the plain and from the plain towards Fereydun. As he drew near Tamisha, his great-grandfather longed to see him. Trumpets sounded and the whole army moved: elephants bearing turquoise thrones, golden litters hung with Chinese brocade, banners of every colour, until the world turned red, yellow and violet. Like a dark cloud from the Caspian, the host came on by way of Sari.\n\nFereydun came out on the road to meet it, with the men of Gilan like loosed lions in golden torques and the Iranian warriors behind him, elephants and lions before the army. When Manuchehr's army saw the shining banner, it drew up in line. The young commander, a new tree heavy with new fruit, dismounted from his horse, kissed the ground and called down blessings on the crown, the throne and the seal.\n\nFereydun had him mount again, kissed him and wiped his face with his hand. Then he turned his face to the sky and said: You, just Judge, told me that I am a just judge and a helper of the wronged in their hardship; You have given me both justice and judgment, both crown and ring. He ordered Manuchehr to sit on the golden throne wearing the crown. Shiruy arrived at the court with the treasure, and Fereydun had Manuchehr give all of it to the army."
     },
     {
       "id": "event-31",
@@ -3379,7 +3633,8 @@
           "role": "mourned son",
           "presence": "deceased_subject"
         }
-      ]
+      ],
+      "telling": "When all this was done, fortune turned and the leaf of the royal tree withered. Fereydun withdrew from crown and throne and set before him the heads of his three sons. His heart full of blood and his cheeks wet with tears, he stayed so until his time came to an end. Fereydun passed away and only his name remained, and a long age went by; a good name and uprightness are what profit a man in the end.\n\nManuchehr set the royal crown on his head and girded himself with the bloodied belt of mourning. In the manner of kings he built a tomb of red gold and lapis lazuli, placed an ivory throne within it and hung a crown above the throne. They went in to bid farewell as custom and faith required, and then they closed the door of the tomb on the king. So that great man left the world in sorrow; the world is all mockery and wind, and no wise man is made glad by it."
     }
   ],
   "media": [

@@ -47,8 +47,8 @@
     "localDemoAllowed": true,
     "publicReleaseApproved": true,
     "revision": {
-      "number": 1,
-      "publishedAt": "2026-11-29"
+      "number": 2,
+      "publishedAt": "2026-11-30"
     },
     "history": [
       {
@@ -56,6 +56,125 @@
         "publishedAt": "2026-11-29",
         "note": "The first publication, on the owner's decision D-104.",
         "changes": []
+      },
+      {
+        "number": 2,
+        "publishedAt": "2026-11-30",
+        "note": "Each step of the story is told in full, in several paragraphs, written from the saved text of its sources; summaries that said something the source does not were corrected (D-108).",
+        "changes": [
+          {
+            "kind": "changed",
+            "record": "event-01",
+            "recordKind": "event",
+            "label": "The king of Erech",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "event-02",
+            "recordKind": "event",
+            "label": "Enkidu is made",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "event-03",
+            "recordKind": "event",
+            "label": "The hunter and the woman",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "event-04",
+            "recordKind": "event",
+            "label": "Friends",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "event-05",
+            "recordKind": "event",
+            "label": "Khumbaba overcome",
+            "spoilerLevel": 1
+          },
+          {
+            "kind": "changed",
+            "record": "event-06",
+            "recordKind": "event",
+            "label": "Ishtar refused",
+            "spoilerLevel": 1
+          },
+          {
+            "kind": "changed",
+            "record": "event-07",
+            "recordKind": "event",
+            "label": "The bull of heaven",
+            "spoilerLevel": 1
+          },
+          {
+            "kind": "changed",
+            "record": "event-08",
+            "recordKind": "event",
+            "label": "The death of Enkidu",
+            "spoilerLevel": 2
+          },
+          {
+            "kind": "changed",
+            "record": "event-09",
+            "recordKind": "event",
+            "label": "Gilgamesh wanders",
+            "spoilerLevel": 2
+          },
+          {
+            "kind": "changed",
+            "record": "event-10",
+            "recordKind": "event",
+            "label": "Siduri",
+            "spoilerLevel": 2
+          },
+          {
+            "kind": "changed",
+            "record": "event-11",
+            "recordKind": "event",
+            "label": "Across the waters of death",
+            "spoilerLevel": 3
+          },
+          {
+            "kind": "changed",
+            "record": "event-12",
+            "recordKind": "event",
+            "label": "The story of the Deluge",
+            "spoilerLevel": 3
+          },
+          {
+            "kind": "changed",
+            "record": "event-13",
+            "recordKind": "event",
+            "label": "The sleep",
+            "spoilerLevel": 3
+          },
+          {
+            "kind": "changed",
+            "record": "event-14",
+            "recordKind": "event",
+            "label": "The plant and the serpent",
+            "spoilerLevel": 3
+          },
+          {
+            "kind": "changed",
+            "record": "event-15",
+            "recordKind": "event",
+            "label": "Back at the walls of Erech",
+            "spoilerLevel": 3
+          },
+          {
+            "kind": "changed",
+            "record": "event-16",
+            "recordKind": "event",
+            "label": "The spirit of Enkidu",
+            "spoilerLevel": 3
+          }
+        ]
       }
     ]
   },
@@ -467,7 +586,8 @@
           "role": "city",
           "presence": "setting"
         }
-      ]
+      ],
+      "telling": "The epic opens with praise of Gilgamesh's knowledge and wisdom. He saw everything, learned everything and understood everything; he searched out the hidden mysteries of wisdom and knew the history of all that happened before the Deluge. He travelled far over sea and land and did mighty deeds, and afterwards he carved on a tablet of stone an account of all he had done and suffered.\n\nHe built the wall of Erech, founded the holy temple of E-Anna and carried out other great works of building. He was more than a man: his body was made of the flesh of the gods, and two-thirds of him were god and one-third man. The lines that described his appearance are lost.\n\nAs shepherd, that is king, of Erech he drove the people to toil beyond measure, and his demands brought them to such misery that they cried out to the gods. They begged the gods to create a king who could hold Gilgamesh in check and set them free from him."
     },
     {
       "id": "event-02",
@@ -496,7 +616,8 @@
           "role": "wild man",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "The gods heard the prayer of the men of Erech and commanded the goddess Aruru to create a rival to Gilgamesh. The goddess agreed. Having planned in her mind what kind of being she would make, she washed her hands, took a piece of clay, spat upon it and shaped a male creature like the god Anu.\n\nHis whole body was covered with hair, and the hair of his head was long like a woman's. He seemed to be clothed in leaves, like a goddess of growing things, and he was unlike the people of the land in every way. His name was Enkidu. He lived in the forests on the hills, ate herbs like the gazelle, drank with the wild cattle and herded with the beasts of the field. He was huge in stature and unbeatable in strength, and he became master of all the creatures of the forests where he lived."
     },
     {
       "id": "event-03",
@@ -535,7 +656,8 @@
           "role": "king who advises",
           "presence": "mentioned_only"
         }
-      ]
+      ],
+      "telling": "One day a hunter went out to catch game. He dug pits, laid nets and made his usual preparations, but after three days he found his pits filled in and his nets smashed, and he saw Enkidu setting free the beasts that had been caught. Terrified, the hunter hurried home and told his father. On his father's advice he went to Erech and reported to Gilgamesh what had happened.\n\nGilgamesh advised him to do what the father had already suggested: to hire a temple woman and take her out to the forest, so that Enkidu would be caught by her beauty and stay with her. The hunter found a woman willing to help draw Enkidu out of the forests, set out with her and sat down at the place where the beasts came to drink.\n\nOn the second day, when the beasts came to drink with Enkidu among them, the woman did as the hunter had told her. When Enkidu saw her cast aside her veil, he left his beasts and came to her, and stayed with her six days and seven nights. Then he went back to the animals he had lived among, but as soon as the gazelles caught his scent they fled, and the wild cattle vanished into the woods. His knees gave way and he fainted from shame; when he came to himself, he returned to the woman."
     },
     {
       "id": "event-04",
@@ -569,7 +691,8 @@
           "role": "friend",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "The woman spoke flattering words to Enkidu and asked why he wandered with the wild beasts in the desert. She wanted to take him back with her to Erech, where Anu and Ishtar dwelt and where mighty Gilgamesh reigned. Enkidu listened and went with her to her city, where she told him of the wisdom, power and might of Gilgamesh. Before he arrived, Gilgamesh had already been warned of his coming in two dreams, which he told to his mother Ninsunna.\n\nAt first the ways of the city were strange to Enkidu, but the woman taught him to eat bread, drink beer, wear clothes and anoint his body. He went out to hunt, caught gazelles, killed panthers and gained a name as a mighty hunter and good shepherd. Gilgamesh noticed him and at first disliked his rough looks and manners, but when the citizens praised his strength he made friends with him, rejoiced in him and planned an expedition with him.\n\nThe tablet that tells this is badly broken. In one fragment Gilgamesh wished to visit the goddess Ishkhara, and Enkidu, fearing her influence, tried to stop him by force. A violent quarrel broke out and the two heroes fought; Enkidu prevailed, and Gilgamesh seems to have given up the visit. So the two mighty heroes became great friends."
     },
     {
       "id": "event-05",
@@ -613,7 +736,8 @@
           "role": "forest",
           "presence": "setting"
         }
-      ]
+      ],
+      "telling": "Enkidu cursed the woman who had brought him from the wild, but the sun god Shamash called to him from heaven: she had given him food fit for a god and wine fit for a king, dressed him splendidly and given him noble Gilgamesh as his friend, who gave him a seat of honour beside him and made the princes of the earth kiss his feet. At these words Enkidu's heart grew calm. He then told Gilgamesh a terrible dream: a being with eagle's talons seized him and carried him down to the dark house of Irkalla, from which no one returns, where the dwellers eat dust and live in darkness. Gilgamesh set honey and butter on a table before Shamash.\n\nThe two went to the temple to consult Gilgamesh's mother Ninsunna. She burned incense and asked Shamash why he had given her son a heart that could never be still, and she spoke of the dangerous expedition against the mighty king Khumbaba, hoping it might be prevented. But Gilgamesh was determined, and the two set out at once for the mountains where the cedars grew.\n\nThey reached the cedar forest and gazed in awe at the height and thickness of the trees. The god Bel had set Khumbaba to guard them, a being whose voice was like a storm's roar and whose breath was like a gale. Seeing how dense and threatening the forest was, Enkidu tried to turn Gilgamesh back, in vain. On the way he had two or three dreams, which Gilgamesh read as signs of their success. The broken text does not show how the fight went, but they overcame Khumbaba and returned to Erech in triumph."
     },
     {
       "id": "event-06",
@@ -647,7 +771,8 @@
           "role": "king who refuses",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "Back in Erech, Gilgamesh washed his armour and cleaned his weapons, dressed his hair and let it fall down his back. He threw off his dirty garments, put on clean ones, bound on the royal head-cloth and put on his crown. Then the eyes of the goddess Ishtar fell on his beauty, and she called him to be her lover and her man.\n\nShe promised him a chariot of lapis lazuli and gold with golden wheels, drawn every day by mighty horses. He would come into their house in the scent of cedar; those who sit on thrones would kiss his feet, and kings and lords would bow before him and bring him the tribute of mountain and plain. His flocks would bear twins, and no beast would equal the one under his yoke.\n\nGilgamesh answered with a long speech recounting the misfortunes of all who had become her lovers. Her love, he said, was a door that lets in wind and storm, a fortress that crushes the warriors within. Which lover had she loved for long, which of her shepherds had flourished? He reminded her of Tammuz, the love of her youth, for whom she ordains wailing year after year, and of the bird with broken wings, the lion destroyed and the horse driven to death with whip and spur. If she loved him, would she not treat him as she had treated them?"
     },
     {
       "id": "event-07",
@@ -691,7 +816,8 @@
           "role": "goddess",
           "presence": "mentioned_only"
         }
-      ]
+      ],
+      "telling": "Filled with rage, Ishtar went up to heaven and complained to her father Anu and her mother Antu that Gilgamesh had cursed her and laid bare all her wicked deeds. She demanded that Anu create a mighty bull of heaven to destroy Gilgamesh, and threatened to work destruction if he refused. Anu made the bull of heaven and sent it to Erech, where it killed great numbers of people. At last Enkidu and Gilgamesh went out against it. Enkidu seized it by the tail, Gilgamesh struck deadly blows between its neck and horns, and together they killed it.\n\nWhen Ishtar heard of it, she rushed onto the battlements of Erech and cursed Gilgamesh. Enkidu tore a piece of flesh from the bull's right side and threw it at her, saying that if he could fight her he would treat her as he had treated the bull. Ishtar gathered her temple women and made lament over it.\n\nGilgamesh called the craftsmen of Erech, who marvelled at the horns: they weighed thirty minas of lapis lazuli and could hold six measures of oil. He hung them in the temple of Lugalbanda, made an offering, and with Enkidu washed his hands in the Euphrates. As they walked through the streets the people crowded to see them, and when Gilgamesh asked who was splendid among men, the women of the palace cried that it was Gilgamesh. In his palace he held a great festival."
     },
     {
       "id": "event-08",
@@ -725,7 +851,8 @@
           "role": "mourner",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "On the night of the festival Enkidu had a dream, and he rose and told it to Gilgamesh. The beginning of the tablet that held it is lost, and scholars differ about what it contained, but the dream seems to have foretold disaster for Enkidu. A fragment tells of his sickness. Its cause is not known; it says only that he took to his bed and lay there ten days, that his illness then grew worse, and that on the twelfth day he died.\n\nWhen Gilgamesh was told that his brave friend, his companion in so many fights, was dead, he could not believe it and thought he must be asleep. He called Enkidu his brave friend, the panther of the desert, and recalled their hunts in the mountains, the bull of heaven and Khumbaba in the cedar forest. Then he asked him what kind of sleep had seized him, that he stared blankly and did not hear.\n\nBut Enkidu did not move, and when Gilgamesh touched his breast, his heart was still. Gilgamesh laid a covering over him as carefully as over a bride, turned away from the body, and in his grief roared like a raging lion and like a lioness robbed of her cubs."
     },
     {
       "id": "event-09",
@@ -759,7 +886,8 @@
           "role": "ancestor sought",
           "presence": "mentioned_only"
         }
-      ]
+      ],
+      "telling": "In bitter grief Gilgamesh wandered over the country, lamenting his beloved companion. He thought: I too shall die, and shall I not then be like Enkidu? Sorrow had entered his soul, and it was fear of death that drove him across the land. His burning wish was to escape death. He remembered his ancestor Uta-Napishtim, son of Ubara-Tutu, who had been made a god and immortal, and resolved to go to him and learn the secret of everlasting life.\n\nHe did not know where Uta-Napishtim lived and expected danger on the way. He would travel quickly, he said, reach the mountain passes by night, and if lions terrified him, he would lift his head and call on Sin and on Ishtar, who listened to his prayers. Going west, he was attacked, by men or beasts, but overcame them and came to Mount Mashu, where the sun was thought to rise and set.\n\nThe approach was guarded by Scorpion-men whose look was enough to kill a mortal and made mountains collapse. Gilgamesh was struck with fear and the colour left his face, but he took courage and bowed. A Scorpion-man told his wife that the body of the one coming was the flesh of the gods, and she answered that two-thirds of him was god. He received Gilgamesh kindly, heard that he sought Uta-Napishtim, and warned him that no man had ever passed through the dark region of that mountain, a journey of twelve double-hours."
     },
     {
       "id": "event-10",
@@ -793,7 +921,8 @@
           "role": "goddess",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "Undismayed, Gilgamesh took the road through the mountain. Every hour the darkness grew thicker, but he struggled on, and at the end of the twelfth hour he came out into bright daylight. He entered a lovely garden full of trees laden with rich fruit, and there he saw the tree of the gods.\n\nIn that land stood the palace of the goddess Siduri, who wore a girdle and sat on a throne by the sea. Gilgamesh made for it to find help for his journey. When she saw him coming, travel-stained and dressed in the ragged skin of some animal, she took him for an unwelcome visitor and had her door shut against him. He managed to speak with her, asked why she had closed her door, and threatened to smash the bolt and break the door down.\n\nSiduri asked him why his cheeks were wasted, his face bowed down and his heart sad, why there was lamenting in his heart. He looked, she said, like one who had come from far away, his face burnt by the sun, perhaps a runaway fleeing the country. Gilgamesh answered that death had taken his dear friend Enkidu, the panther of the desert, who had crossed the mountains with him, overcome Khumbaba and slain the bull of heaven. He had wept over him six days and nights before letting him be buried. He was afraid of death, and his friend's fate weighed on him; his beloved friend had become dust, and must he too not lie down and never rise again?"
     },
     {
       "id": "event-11",
@@ -827,7 +956,8 @@
           "role": "boatman",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "Gilgamesh asked Siduri the way to Uta-Napishtim: if it could be done he would cross the sea, and if not he would go by land. She answered that there was no crossing; no one since earliest times had crossed that sea except the hero Shamash, the sun. The passage was hard, and at its far end lay the deep Waters of Death. What would he do when he reached them? Yet she told him that Ur-Shanabi, the boatman of Uta-Napishtim, was there; let him cross with him if he could, and if not, come back.\n\nGilgamesh found Ur-Shanabi, who questioned him as Siduri had, and Gilgamesh answered him in the same way and asked him the road to Uta-Napishtim. The boatman told him to take his axe, go down into the forest and cut poles sixty cubits long. Gilgamesh did so and came back with them.\n\nThen he went up into the boat with Ur-Shanabi, and they sailed for a month and fifteen days. On the third day they reached the Waters of Death, and Ur-Shanabi warned Gilgamesh not to touch them with his hand. So they crossed the waters that no one else had passed."
     },
     {
       "id": "event-12",
@@ -861,7 +991,8 @@
           "role": "listener",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "Uta-Napishtim had seen the boat coming and, finding something strange in it, went down to the shore to see who the newcomers were. He asked Gilgamesh the same questions Siduri and Ur-Shanabi had asked, and Gilgamesh answered as before: he had set out to visit Uta-Napishtim the remote, crossed hard mountains and the sea, been driven from Siduri's door in his ragged clothes, and lived on lions, panthers, jackals and wild goats, wearing their skins.\n\nThe opening of Uta-Napishtim's reply is broken, but he spoke of Gilgamesh's father and mother and warned him that nothing on earth lasts. Mammitum, who arranges destinies, has settled with the Anunnaki the death and the life of men, and no one may learn the day of his death or escape it.\n\nThen Uta-Napishtim told Gilgamesh the story of the Deluge, and how he himself had come to be made a god and immortal by the gods. The text used here does not repeat that story in this place; it notes only that Uta-Napishtim told it."
     },
     {
       "id": "event-13",
@@ -895,7 +1026,8 @@
           "role": "tester",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "When Uta-Napishtim had finished the story of the Deluge, he turned to Gilgamesh himself. Which of the gods, he asked, would gather Gilgamesh to himself so that he might find the life he sought? Let him not lie down to sleep for six days and seven nights.\n\nBut as soon as Gilgamesh sat down, drowsiness overpowered him and he fell fast asleep. Uta-Napishtim, somewhat amused, showed his wife how even the mighty hero could not resist sleep. She felt sorry for the weary man and urged that he be helped to return home. Uta-Napishtim told her to bake bread for him, and each day for six days she carried a loaf to the ship and laid it on the deck where Gilgamesh lay sleeping.\n\nOn the seventh day, as she brought the loaf, Uta-Napishtim touched Gilgamesh, and the hero woke with a start. He admitted that sleep had overcome him and left him unable to move."
     },
     {
       "id": "event-14",
@@ -934,7 +1066,8 @@
           "role": "companion",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "Still troubled by the thought of death and eager to escape it, Gilgamesh asked his host what he should do and where he should go. On Uta-Napishtim's advice he came to an agreement with the boatman Ur-Shanabi and made ready to cross the sea again on his way home. Before he left, Uta-Napishtim told him of a plant that grew at the bottom of the sea, and seems to have led him to believe it would give him everlasting life.\n\nGilgamesh tied heavy stones to his feet and let himself down into the sea through an opening in the floor of the boat. On the sea bed he saw the plant, plucked it and came back up. He showed it to Ur-Shanabi: it was a marvellous plant that would give a man his heart's desire. Its name was \"The old man becomes young again\", and he would eat of it to win back his lost youth and take it home to his walled city of Erech.\n\nOn the way back they passed a pool whose water was very cold, and Gilgamesh dived in to bathe. While he was in the water a serpent found the plant by its smell and swallowed it. When Gilgamesh saw what had happened he cursed aloud, sat down and wept, tears running down his cheeks, mourning his wasted toil and the heart's blood spent for nothing. Weary and disheartened, he went on his way with his companion."
     },
     {
       "id": "event-15",
@@ -973,7 +1106,8 @@
           "role": "city",
           "presence": "setting"
         }
-      ]
+      ],
+      "telling": "Weary and downcast, Gilgamesh struggled on with his companion Ur-Shanabi, and at last the two of them came to the walled city of Erech, the city whose great wall Gilgamesh himself had built.\n\nThen Gilgamesh told Ur-Shanabi to go up on the wall and examine its brickwork from the foundations to the battlements, and to see whether the plans he had made for it had been carried out while he was away."
     },
     {
       "id": "event-16",
@@ -1007,7 +1141,8 @@
           "role": "spirit raised",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "The last tablet is badly broken, but it seems that Gilgamesh did not give up hope of finding the secret of everlasting life. Having failed to find it on earth, he tried to seek it in the kingdom of the dead. The priests he consulted told him the conditions under which he might enter the underworld, but he could not fulfil what they required, and so he could not go there.\n\nHe then thought that if he could speak with his dead friend Enkidu, he might learn from him what he wanted to know. He begged Bel to raise up Enkidu's spirit, but Bel gave no answer; he appealed to Sin, and Sin too was silent. Then he turned to Ea, who took pity on him and ordered the warrior god Nergal to bring up the spirit of Enkidu.\n\nNergal opened a hole in the ground, and through it the spirit of Enkidu rose into this world like a breath of wind. Gilgamesh began to question it, but gained little knowledge or comfort. The last lines seem to say that the spirit of an unburied man finds no rest in the earth, and that the spirit of one who has no friends wanders the streets, eating the scraps of food thrown out from the cooking pots."
     }
   ],
   "media": []

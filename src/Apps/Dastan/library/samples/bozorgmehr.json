@@ -598,7 +598,8 @@
           "role": "dreamer",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "Do not count a dream as nothing, the poet warns: it is a share of prophecy, above all when a king of the world sees it, for bright souls see in sleep all that is to be, like fire upon water. One night the young king Kesra Anushirvan, wise and wakeful, dreamed that before his throne a royal tree grew up. His heart rejoiced at it, and he called for wine, music and minstrels.\n\nBut there on that throne of ease and delight, beside him, sat a boar with sharp tusks. It settled down to drink and asked for Anushirvan’s own cup. When the sun rose and larks sang on every side, Kesra sat upon his throne downcast, his heart heavy with what he had seen.\n\nThe interpreters of dreams were called and the wise men seated before the throne, and the king told them his dream. Not one of them gave an answer, for none had any knowledge of such a thing; it was better to admit ignorance than to earn blame. Finding no answer from the learned, the troubled king turned to other means. He sent men of rank out in every direction, each with a purse of ten thousand dirhams, to seek out a wise interpreter anywhere in the world; whoever could read the king’s dream and bring its hidden meaning to light would receive the purse."
     },
     {
       "id": "event-02",
@@ -643,7 +644,8 @@
           "role": "city",
           "presence": "setting"
         }
-      ]
+      ],
+      "telling": "A capable priest went out in every direction. One of the nobles, Azadsarv, rode from Kesra’s court to Marv and searched the whole city until he came upon a priest with the Zand and Avesta, teaching boys the Zand sternly and with a loud voice. Among them was an older boy, devoted to the Zand and Avesta, whom they called Bozorgmehr, his face bent lovingly over his book. Azadsarv turned his horse aside and asked the teacher about the king’s dream. That is not my work, the teacher said; of all knowledge, the Zand is my companion.\n\nBozorgmehr listened, and his face lit up. This is my quarry, he told his master; reading dreams is my work. The teacher shouted at him to mind his own book, but the envoy said perhaps the boy did know. Tell him what you know, the master said; but Bozorgmehr answered that he would say it only before the king, when he was seated in his presence. So the envoy gave him a horse, money and all he needed, and the two of them rode out of Marv together, talking of the king, his commands and his glory.\n\nThey came to a place with water, and at the hour of food and rest they dismounted under a tree. After eating, Bozorgmehr lay down in the shade with a cloak drawn over his face. His companion was still awake, and he saw a spotted snake pull the cloak from the sleeper, sniff him hard from head to foot, and then glide gently away toward the tree. As the black snake reached the top of the tree, the boy woke, and at the sound the creature vanished into the slender branches.\n\nThe envoy was amazed and called on God’s name again and again, saying to himself that this clever boy would rise to great heights. They hurried on from that grove to the king. The envoy went ahead to Kesra’s throne, told him he had found among the scholars of Marv a boy and brought him in haste, and recounted what the boy had said and the marvel of the black snake."
     },
     {
       "id": "event-03",
@@ -678,12 +680,13 @@
           "role": "king",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "Kesra called the boy before him and told him the dream at length. Hearing it, the young sage found his tongue: in the king’s house, he said, among the beauties of his women’s quarters, there was a young man who had dressed himself as a woman. Let the place be cleared of strangers so that no one could slip away, and let the women walk past the king one by one; then they would ask that bold, unworthy man how he had come into the lion’s den.\n\nThe palace was cleared and its doors made fast, and the women of the king’s quarters walked before him, fragrant and adorned, graceful and modest. No such man was seen among them, and Kesra flared up like a raging lion. It cannot be, the interpreter said; there is a youth among the women. Let them walk more slowly and uncover their faces. They passed again, while everyone thought the dream an idle fancy, and then a young man appeared among them, tall as a cypress and royal of face, trembling like a willow and despairing of his life.\n\nThere were seventy maids in that chamber. One of them, the daughter of a great man of Chach, had this youth with her, who followed her everywhere like a servant. Asked who he was, she said he was her younger brother by the same mother, and had dressed this way out of shame before the king, not daring to look at him. Kesra was astonished at both of them, then grew angry and told the executioner that the two must be laid in the earth. The executioner led them away behind the king’s curtain and hanged them in the women’s quarters.\n\nThe king gave the interpreter of the dream a purse, a horse and fine clothing, amazed at his knowledge and taking the measure of his words. His name was written in the king’s register among the priests who show the way. So the name of Bozorgmehr began to shine, the turning sky showed him its face, his fortune grew day by day, and the king’s heart rejoiced in him."
     },
     {
       "id": "event-04",
       "label": "The assemblies of wisdom",
-      "summary": "Bozorgmehr’s name grows; the king keeps seventy learned men at court, and in seven assemblies Bozorgmehr answers their questions on fate, virtue, kingship, knowledge and the service of the king, and all wonder that a young man has such greatness.",
+      "summary": "Bozorgmehr’s name grows; the king keeps seventy learned men at court, and in six assemblies Bozorgmehr answers their questions on fate, virtue, kingship, knowledge and the service of the king, and all wonder that a young man has such greatness.",
       "order": 4,
       "orderBasis": "narrative",
       "sourceIds": [
@@ -719,7 +722,8 @@
           "role": "king",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "Kesra was just and his mind was rich with learning. He kept priests and wise men of every science at his court; seventy men of eloquence always lived there, and whenever he was free of affairs he asked them for new words of wisdom. Bozorgmehr was still young then, but he learned from them all until he surpassed the philosophers. One day, after a meal, the king bade the sages speak. Bozorgmehr rose, asked leave, and said that a bright soul says much in few words; that truth is strength and lies come from weakness; that a wise enemy is better than an ignorant friend. The whole assembly marvelled that so young a man had such greatness.\n\nWeek after week the king called the sages again, and each time they turned to Bozorgmehr. Asked about fate, he said that one man toils day and night and still finds his living hard, while another without merit sleeps on fortune’s throne with blossoms falling on him: what is given cannot be won by striving. Asked what is best in a man, he named gentleness, generosity and giving without hope of reward; the rich man, he said, is the one who is content. At another sitting he taught that greatness comes from merit, not birth: if a rose has no scent, do not seek it for its colour.\n\nAt yet another assembly the chief priest and Yazdgerd the scribe questioned him on what grows by being lessened, on the faults that trouble the heart, envy and slander among them, and on the qualities of a man fit to stand before a king: wise, silent from evil, patient, truthful and loyal. The king’s heart bloomed like a spring rose, and he ordered a new rank, money and a robe of honour for him.\n\nAt last Kesra asked him how the king should be served. Serving the king, Bozorgmehr answered, is the path of faith: there must be no delay in his commands, for he is the world’s rest; like fire he burns in anger and shines when pleased, and like the sea he holds both sand and pearls. Kesra was delighted. Each time he said ‘well done’, four purses were given, and for ‘well done, well done’ forty, each holding ten thousand dirhams; and the treasurer brought the purses to Bozorgmehr."
     },
     {
       "id": "event-05",
@@ -754,7 +758,8 @@
           "role": "silent counsellor",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "In those days Kesra rode out from Ctesiphon to hunt. He galloped across the plain after wild sheep and deer until the game scattered and he grew tired. He came from the open plain to a meadow with trees, grass and shade, and Bozorgmehr rode with him out of duty and affection. The king dismounted gently to close his eyes on the grass. None of his attendants was there; only that one companion stayed with him, and the king lay down in the meadow with his head in Bozorgmehr’s lap.\n\nOn his arm the king always wore an armlet set with jewels, and now his arm was bare. A black bird came down from the clouds and flew to the king’s pillow. It looked at the armlet, saw the jewels and no one near; the army was spread around the meadow hunting, and the king lay asleep alone. The bird tore open the seams of the armlet, swallowed the jewels one by one, the fine pearls and yellow rubies, and flew up from the king’s pillow and vanished.\n\nBozorgmehr was stricken by this and stood helpless before the turning sky; he understood that a fall had come close, that fortune was turning to deceit and menace. When the king woke and saw him biting his lip, he supposed Bozorgmehr had used his sleep to work against him. He called him a dog and asked who had told him that a man’s nature could be hidden: he was neither Ormazd nor Bahman, but made of earth, wind and fire. For all the king’s harsh words, Bozorgmehr answered nothing but a cold sigh; the wise man stayed silent in his dread.\n\nKesra mounted in anger and rode back to his palace without once opening his eyes to the road, the whole way biting his lip at the sage. He dismounted, muttered for a while, and ordered that a prison be made for the wise man in the palace. There Bozorgmehr sat, and the king’s affection for him was broken."
     },
     {
       "id": "event-06",
@@ -788,7 +793,8 @@
           "role": "king",
           "presence": "mentioned_only"
         }
-      ]
+      ],
+      "telling": "Bozorgmehr had a young kinsman who served Kesra and spoke freely with him. One day Bozorgmehr asked him how he served the king. The young man said that when he poured water over the king’s hands after a meal, a few drops had fallen on the ground, and the king had looked at him so harshly that his hand went weak. Bozorgmehr told him to pour slowly and gently, without haste, and not to pull the ewer away while the king rinsed his lips. The next day the servant did exactly as he had been told, and the king asked who had taught him. Bozorgmehr, he answered.\n\nKesra sent him back with a question: why had the sage, from such height and honour, chosen lowness and a quarrel with the wicked? Bozorgmehr answered that his state was far better than the king’s. Enraged, the king had him chained in a dark pit. Again he asked how the foolish man fared, and again the answer came: my day is easier than the king’s. Then the king had a narrow iron oven made, lined with arrowheads and nails, and shut the sage inside, so that he had no rest by day and no sleep by night.\n\nOn the fourth day the king sent to ask how his body felt now, in a shirt of sharp nails. My day is better than Anushirvan’s, came the reply. The king turned pale and sent a truthful man with an executioner to demand an answer worth hearing, or face the sword. Bozorgmehr, grieving, said that fortune had never shown him its face: whether with treasure and throne or in bitter hardship, we both must pack our belongings in the end; neither state lasts, and hardship is passed through easily, while the hearts of crowned kings are full of fear.\n\nThe king was wounded by this answer, and Bozorgmehr was taken from that narrow place back to his own palace, by the order of a pure-hearted minister. Time passed, and Bozorgmehr’s face grew lined with care, his heart grew narrower and thinner, and from grief and brooding his two eyes went dark."
     },
     {
       "id": "event-07",
@@ -828,12 +834,13 @@
           "role": "blind sage",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "At that time the Caesar sent an envoy to the king with a letter, gifts and a casket fastened with a strong lock. His message was this: the king has many champions, wise men and pure-hearted priests; let them say what is hidden in this casket without touching the lock. If they tell the truth, the Caesar would send tribute as is their custom; but if the sharp-witted priests could not, the king must ask no tribute of Rum and send no army against it. Kesra answered that nothing is hidden from God, and by His glory he would find the answer and bring forward a man of pure judgement; meanwhile the envoy should rest and enjoy himself for a week.\n\nThen the king summoned his great men and sages. Each of them looked at the casket and its keyless lock from every side, but all of them gave up and admitted their ignorance. Kesra grieved at their helplessness and said to himself that Bozorgmehr would solve this riddle of the turning sky. Pained for the sage, he frowned and his cheeks turned pale. He sent the sage a robe from the treasury and a choice horse with his own saddle, and a message: the high sky had ordained that some harm should come to you from me; now the Caesar has sent a golden casket sealed with a lock and musk that has closed every sharp mind, and perhaps the soul of Bozorgmehr can see its secret.\n\nHearing this, Bozorgmehr’s old pain stirred again. He came out of prison, washed his head and body and first prayed before God, still afraid of the king’s anger, though he was innocent. When the sun rose, his eyes now dark, he asked a wise companion to look at whoever came toward them on the road and to ask about her state, without asking her name. A beautiful woman passed, and when asked, she said she had a husband and a child. A second said she had a husband but no child. A third said she had never had a husband. Bozorgmehr listened, thought, and rode on.\n\nWhen he was brought before the king, Kesra grieved to see that the sage’s eyes no longer saw, sighed deeply and asked his pardon for the wrong he had done to an innocent man. Then he spoke of the Caesar and the locked casket. Bozorgmehr wished the king lasting light and said: let an assembly be gathered with the casket before the king and the great men; by the strength of God who gave him thought, he would tell everything inside it without touching lock or casket. If his eyes had darkened, his heart was bright."
     },
     {
       "id": "event-08",
       "label": "Three pearls",
-      "summary": "Before the assembly Bozorgmehr says without touching the casket that it holds three pearls, one pierced, one half-pierced and one untouched – and so it is. He explains the black bird and the king’s dream, and the king asks his pardon and restores him.",
+      "summary": "Before the assembly Bozorgmehr says without touching the casket that it holds three pearls, one pierced, one half-pierced and one untouched – and so it is. Seeing the king grieve over his harshness, Bozorgmehr recounts the armlet, the black bird and the king’s dream, and says that what fate has written must be borne.",
       "order": 8,
       "orderBasis": "narrative",
       "sourceIds": [
@@ -863,7 +870,8 @@
           "role": "king who repents",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "The king rejoiced at these words and his heart grew fresh as a spring rose. He called for the envoy and the casket, summoned all the priests and nobles and seated many learned men before the sage. Then he told the envoy to deliver his message and ask for the answer. The Rumi repeated the Caesar’s words: let the wakeful great men of the court look at this casket with its lock, seal and mark and say clearly what is hidden inside; if they could, Rum would send tribute, and if they failed, they would ask no tribute of those lands.\n\nBozorgmehr praised the king and thanked the Lord of sun and moon, who alone knows what is open and what is secret. Then he said that in the casket were three shining pearls inside a covering: one pierced, one half-pierced, and the third never touched by iron. The Rumi sage brought the key and Anushirvan looked: hidden inside was a small box, in it a fold of silk, and in the silk three jewels, exactly as the sage of Iran had said, the first pierced, the second half-pierced and the third untouched.\n\nAll the priests called out in praise and scattered jewels over the wise man, and the king filled his mouth with fine pearls. But Kesra’s heart was heavy over what had passed; his face clouded as he asked himself why he had been so harsh to a man from whom he had seen only love and loyalty. Seeing the king’s sorrow, Bozorgmehr told him everything that had happened, the armlet and the black bird, the thought of the jewels and the king’s dream.\n\nThis was bound to happen, he said; regret and grief are of no use. When the sky brings good and evil, king, priest and Bozorgmehr alike must bear what God has sown in the stars and written on our brows. He wished the king joy and freedom from grief, and spoke of how a king’s court is adorned by his minister: the king’s work is hunting and war, wine, gifts, justice and feasting, while the minister’s heart labours over the household, the treasury and the army."
     }
   ],
   "media": [

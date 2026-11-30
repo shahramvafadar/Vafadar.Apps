@@ -59,7 +59,7 @@
     "localDemoAllowed": true,
     "publicReleaseApproved": true,
     "revision": {
-      "number": 3,
+      "number": 4,
       "publishedAt": "2026-11-30"
     },
     "history": [
@@ -100,6 +100,125 @@
             "record": "media-met-452639",
             "recordKind": "media",
             "label": "The combat of Rostam and Kafur",
+            "spoilerLevel": 6
+          }
+        ]
+      },
+      {
+        "number": 4,
+        "publishedAt": "2026-11-30",
+        "note": "Each step of the story is told in full, in several paragraphs, written from the saved text of its sources; summaries that said something the source does not were corrected (D-108).",
+        "changes": [
+          {
+            "kind": "changed",
+            "record": "character-human",
+            "recordKind": "entity",
+            "label": "Houman",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "event-01",
+            "recordKind": "event",
+            "label": "The Khaqan hears of Kamus",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "event-02",
+            "recordKind": "event",
+            "label": "The death of Changesh",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "event-03",
+            "recordKind": "event",
+            "label": "Houman comes unnamed",
+            "spoilerLevel": 1
+          },
+          {
+            "kind": "changed",
+            "record": "event-04",
+            "recordKind": "event",
+            "label": "Piran before Rostam",
+            "spoilerLevel": 1
+          },
+          {
+            "kind": "changed",
+            "record": "event-05",
+            "recordKind": "event",
+            "label": "Peace refused",
+            "spoilerLevel": 2
+          },
+          {
+            "kind": "changed",
+            "record": "event-06",
+            "recordKind": "event",
+            "label": "Shangal flees",
+            "spoilerLevel": 2
+          },
+          {
+            "kind": "changed",
+            "record": "event-07",
+            "recordKind": "event",
+            "label": "Saveh and Gahar",
+            "spoilerLevel": 2
+          },
+          {
+            "kind": "changed",
+            "record": "event-08",
+            "recordKind": "event",
+            "label": "The Khaqan offers peace",
+            "spoilerLevel": 3
+          },
+          {
+            "kind": "changed",
+            "record": "event-09",
+            "recordKind": "event",
+            "label": "The Khaqan bound",
+            "spoilerLevel": 3
+          },
+          {
+            "kind": "changed",
+            "record": "event-10",
+            "recordKind": "event",
+            "label": "Letters of victory",
+            "spoilerLevel": 4
+          },
+          {
+            "kind": "changed",
+            "record": "event-11",
+            "recordKind": "event",
+            "label": "Afrasiab’s grief",
+            "spoilerLevel": 4
+          },
+          {
+            "kind": "changed",
+            "record": "event-12",
+            "recordKind": "event",
+            "label": "Kafur of Bidad",
+            "spoilerLevel": 5
+          },
+          {
+            "kind": "changed",
+            "record": "event-13",
+            "recordKind": "event",
+            "label": "Puladvand",
+            "spoilerLevel": 5
+          },
+          {
+            "kind": "changed",
+            "record": "event-14",
+            "recordKind": "event",
+            "label": "Afrasiab flees to Chin",
+            "spoilerLevel": 6
+          },
+          {
+            "kind": "changed",
+            "record": "event-15",
+            "recordKind": "event",
+            "label": "The return to Kay Khosrow",
             "spoilerLevel": 6
           }
         ]
@@ -537,7 +656,7 @@
       "kinds": [
         "hero"
       ],
-      "label": "Human",
+      "label": "Houman",
       "summary": "Piran’s brother, a champion of Turan whose soul is weary of war.",
       "sourceIds": [
         "src-ganjoor-khaghan-s01"
@@ -1114,7 +1233,7 @@
     {
       "id": "event-01",
       "label": "The Khaqan hears of Kamus",
-      "summary": "The Khaqan hears that Kamus was killed in the lasso; the army weeps, Human says his soul is weary of war, and Changesh offers to take revenge first on the rider with the lasso.",
+      "summary": "The Khaqan hears that Kamus was killed in the lasso; the army weeps, Houman says his soul is weary of war, and Changesh offers to take revenge first on the rider with the lasso.",
       "order": 1,
       "orderBasis": "narrative",
       "sourceIds": [
@@ -1148,7 +1267,8 @@
           "role": "volunteer",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "The poet begins by bidding the wise reader keep only the name of God on his tongue, for He guides through good and ill, and our days pass on toward another dwelling. Then news reached the Khaqan of Chin that Kamus had been killed on the field of vengeance. For the men of Kushan, Shughnan and Balkh the day turned dark and bitter, and they asked one another who this warrior was, and who in the world could be his match.\n\nHuman told Piran that his soul was weary of war that day: there had been no warrior in the world like Kamus, and if such a man could be caught in a lasso, this rider could seize an elephant by the head and dash it to the ground. The whole army came weeping to the Khaqan and begged him to find out, through his spies, who this lion-hearted man was; then they would all give their lives in battle. The Khaqan told Piran that this was his own grief, not knowing who could catch an elephant in a noose. Yet death has no remedy, he said; all are born to die.\n\nThe Khaqan vowed to bring Kamus's killer down in a lasso and turn Iran into a river, to please Afrasiab. He gathered many renowned swordsmen and said they must find where this archer and lasso-thrower stood and learn his city and name. Then a proud rider named Changesh stepped forward: if the man was a lion, he would kill him alone, take vengeance for Kamus first and then make his name known. The Khaqan blessed him and promised him jewels enough that he would never need to toil again."
     },
     {
       "id": "event-02",
@@ -1187,12 +1307,13 @@
           "role": "horse",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "Changesh rode off like a blazing fire, drew a poplar arrow from his quiver as he neared the Iranians and cried that this was his field: where was the man who had taken Kamus, who threw now a lasso and now an arrow? Rostam mounted Rakhsh with his mace and answered that he was that lion-slayer, and Changesh would soon lie in the dust like Kamus. Changesh asked his name and lineage, so that he would know whose blood he shed. Rostam replied that his name was death to Changesh, and he should wash his hands of his head.\n\nChangesh strung his bow and let his arrows fly like a cloud. Seeing that they might pierce his mail, Rostam lifted his shield over his head and told the bold rider to wait: his head would soon have its fill of fighting. Then Changesh looked properly at Rostam, tall as a cypress, his horse like a piece of mountain, and said to himself that flight was better than fighting. He wheeled his horse toward his own army.\n\nRostam spurred Rakhsh after him like fire and caught up with him while both armies watched in wonder. He seized the tail of Changesh's horse and held it until the rider, overcome, threw himself to the ground. His helmet fell off and he begged for mercy, but Rostam struck him down and cut his head from his body, and the nobles of Iran praised their champion. Rostam stayed between the two lines with a shining javelin in his hand."
     },
     {
       "id": "event-03",
-      "label": "Human comes unnamed",
-      "summary": "Human comes to Rostam without his name and speaks of peace. Rostam answers that peace means giving up those who shed the blood of Siavash, Garsivaz first; Human brings word to Piran and the Khaqan that the rider is Rostam.",
+      "label": "Houman comes unnamed",
+      "summary": "Houman comes to Rostam without his name and speaks of peace. Rostam answers that peace means giving up those who shed the blood of Siavash, Garsivaz first; Houman brings word to Piran and the Khaqan that the rider is Rostam.",
       "order": 3,
       "orderBasis": "narrative",
       "sourceIds": [
@@ -1221,7 +1342,8 @@
           "role": "who demands the guilty",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "The Khaqan, troubled, asked Houman to go and find out the champion's name. Houman said he was no anvil and no elephant, yet he would go. He changed his helmet, banner, horse, armour and shield, rode up to Rostam and spoke to him gently: he had never seen such a warrior, and he loved a brave man; would Rostam tell him his name, his land and his lineage? Rostam asked why Houman did not first give his own name and why he came with such smooth words.\n\nIf he wanted peace, Rostam said, let him look to who had shed the blood of Siavash. Let them send back those guilty of that innocent blood, with the men, horses and wealth taken from Iran, and he would end the war and ask Kay Khosrow to wash the vengeance from his heart. First of them was Garsivaz, then Garui son of Zereh and the rest, and the two-faced lords of the house of Viseh: Houman, Lahhak, Farshidvard, Kalbad and Nastihan. Otherwise he would renew the old war.\n\nHuman trembled like a leaf to hear his own family named. He said his name was Kuhgush son of Buspas, from Vahr, and asked again for Rostam's name. Rostam told him not to seek it, but to send Piran to him, for his heart burned for Piran, who alone among the Turks was generous and grieved for Siavash. Houman hurried to Piran: this lion-hearted man was Rostam of Zabul, and they must weep for this army. Piran went to the Khaqan and said that since Kamus's death he had suspected the man was Rostam; he would go and see what he wanted. The Khaqan told him to speak gently, accept gifts if Rostam wanted peace, and otherwise they would fight him together."
     },
     {
       "id": "event-04",
@@ -1260,7 +1382,8 @@
           "role": "boaster",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "Piran, torn with fear, came to the Iranian line and asked what the champion wanted of him. When Rostam learned his name, he named himself, Rostam of Zabul, and sent Piran greetings, and greetings from Farangis, Afrasiab's daughter. Piran greeted him in turn and asked after Zavareh, Faramarz and Zal. Then he poured out his grievance: he had planted a tree whose fruit was bitter and whose leaves were blood. Siavash had held him like a father; he had saved Farangis from her father and hidden her in his house, and since Siavash's death mourning had never left his home. Caught between two kings, he could not escape Afrasiab, and if Afrasiab ordered war he must lead his army. Peace, he said, was better than war.\n\nRostam answered that he had seen nothing but honesty from Piran. There were two ways to peace: bind and send to the king those guilty of the king's blood, or come with Rostam to Kay Khosrow and receive tenfold what he left behind. Piran thought to himself that the guilty were Afrasiab's own kin and great lords, and that this could not be. He said he would carry the words to the Khaqan, Manshur and Shangal and send to Afrasiab. Among his own kin he warned that this was Rostam, and that the land would be ruined.\n\nIn the Khaqan's tent Kamus's kinsmen were lamenting and swearing revenge on Rostam. Piran told the Khaqan who Rostam was and urged counsel. But Shangal, king of Hind, scorned such fear of one Sistani: at dawn they would rain arrows on him. The army took heart. On the Iranian side Rostam spoke to his chiefs about Piran's kindness to Siavash and Kay Khosrow; Gudarz warned that Piran's words were all deceit, as before. Rostam said he would trust first, and fight if Piran broke his word.\n\nAt dawn the armies formed: Gudarz on the right, Fariborz on the left, Tus in the centre, with Rostam before them; the Khaqan in the centre among elephants, Kandar and Gahar on the wings. Piran rode to Shangal and reminded him of his boast, and Shangal swore to cut Rostam to pieces with arrows. He split his army in three, with thirty thousand riders on each wing and decked elephants in the centre. Piran, cheered, told Houman to stay behind the Khaqan with two hundred riders."
     },
     {
       "id": "event-05",
@@ -1294,7 +1417,8 @@
           "role": "angry champion",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "Piran rode back to the place where Rostam stood, dismounted and blessed him. He had carried Rostam's message to old and young, he said, and spoken of peace and of war, praising all his valour. In the end the lords had answered that they could give treasure, gold and wealth, whatever he wished, but they could not hand over the guilty; the guilty were Afrasiab's own kin, and every one of them was a great lord with throne and crown. An army had come from Chin, Saqlab, Khotan and Turan, so how should Afrasiab want peace? Piran had been reproached, and the king of Hind wanted to fight Rostam with bow and sword.\n\nRostam was furious. With such bonds and deceits, he said, how would Piran stand on the day of terror? The king had often spoken of his lies, and Gudarz had told of his tricks; now Rostam had seen for himself that Piran was false from head to foot, rolling in his own blood. He had hoped Piran would leave that unjust land and come to a young and kindly king who would treat him like a father. Piran replied with flattery that his heart and soul were under Rostam's command, and that he would take counsel that night. Then he went back to the centre of the Turanian host, his tongue full of lies and his soul full of hatred.\n\nRostam told the Iranians to fill their hearts with vengeance, for a great battle was at hand. An astrologer had foretold a battle between two mountains in which the world would be emptied of men; but whoever came against them, he would bind his hands with his lasso, if heaven helped him. If his time came in battle, he would not die at a feast; a name must endure. The army answered that his command was higher than the moon. The two armies closed like a black cloud raining swords and arrows, the plain ran with blood, and old Gudarz said he had never seen or heard of such a battle."
     },
     {
       "id": "event-06",
@@ -1328,7 +1452,8 @@
           "role": "champion",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "Shangal roared before his army that he was the slayer of champions: where was the Sistani? He would make his spear straight against him. When his voice reached Rostam, he saw him and answered that he had asked nothing more of God than that some stranger from that great host would dare to fight him; neither Saqlab nor Hind would remain.\n\nRostam rode up to Shangal and called him base-born: it was Zal the Golden who had named him Rostam, so why did Shangal call him Sistani? That Sistani was now his death, and his helmet and mail would be his shroud. They circled each other between the lines; then Rostam struck him with his spear, lifted him from the saddle and threw him headlong to the ground, then rode over him and reached for his sword. Turanian champions rushed in with poisoned blades, and Shangal escaped with his life, for his mail and armour saved him. He said that this was no man; no one in the world could match him; he was a mad elephant on a mountain, and no one should fight a dragon alone.\n\nThe Khaqan reproached Shangal that his talk had been different that morning, and ordered the whole army to surround the champion. Rostam broke the left wing of the men of Chin; wherever his dagger fell, headless bodies lay. They pressed around him so thickly that the sun was hidden by spears, swords, maces and arrows, but he cut ten spears in two with a single blow, while the Iranians fought behind him. The field was covered with the dead of Chin, Shughnan, Hind, Saqlab and Herat. Rostam told the Iranians that he would take the elephants, throne and crown from the Chinese and give them to Iran, and ordered them to sound the drums and charge when he moved."
     },
     {
       "id": "event-07",
@@ -1368,7 +1493,8 @@
           "role": "slayer",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "Rostam rode like a mad elephant toward the right wing with an ox-headed mace, struck first at Kandar and tore the whole wing apart. A kinsman of Kamus named Saveh came against him with an Indian sword, circling him and demanding vengeance for Kamus: now Rostam would see the waves of the Nile. Rostam raised his heavy mace and brought it down on his head and helmet; his soul left his body, and it seemed his body had never had a head. Rakhsh rode over him and no trace of Saveh remained. Rostam threw down the banner of Kushan, and no one stood before him.\n\nFrom the right he turned to the left wing, where Gahar of Gahan stood with his black banner. Gahar roared that he would take vengeance for the Turks of Chin on the Sistani and rode out, but when he came near and saw Rostam's helmet, he sighed and thought that fighting a mad elephant was like diving into the Nile; a timely flight was better. He fled toward the centre while the armies watched. Rostam chased him, struck him at the belt with his spear, tore his armour and threw him down like a leaf in the wind, and brought down his blue-black banner. Gudarz and Tus came with the royal banner and drums, and the Iranians cried out in triumph.\n\nRostam called for a hundred riders and swore that if any Iranian fled he would cut off his head. Leading the charge against the Khaqan, he cried that the elephants, ivory throne and crown belonged to Kay Khosrow, and that the kings should give their hands to be bound. The Khaqan cursed him as a Sistani, and his men loosed a storm of arrows. Gudarz sent Rohham with two hundred archers to guard Rostam's back and Giv to find Piran and Houman. Rostam told Rohham he feared Rakhsh was tired, untied his lasso and, wherever he threw it, plucked chiefs from their saddles, and the Iranians bound them and led them toward the mountain."
     },
     {
       "id": "event-08",
@@ -1402,7 +1528,8 @@
           "role": "champion who refuses",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "From the back of his elephant the Khaqan looked out and saw the plain like the waters of the Nile, and on it a mountain-like elephant whose name was Rostam, the binder of demons. He chose a man from his army who knew the speech of Iran and sent him to that lion-hearted man with a message: do not be so fierce in battle. The men of Chaghan, Shughnan, Chin and Vahr, the king of Khotan and the king of Chin had no share in this feud; Rostam had no quarrel with strangers. It was Afrasiab who had gathered the world and brought this evil upon himself. No one was free of greed and pride, and peace was better than war.\n\nThe envoy came to Rostam and said that since his battle was over, he should seek a feast now; he surely had no grudge against the Khaqan for what had passed. If the Khaqan turned back, let Rostam turn back too, for the fighting was finished now that Kamus had died by his hand.\n\nRostam answered that he wanted the elephants, the crown and the ivory throne. The Khaqan had set out to plunder Iran; what use was pleading now? When he saw the army had come to fight, his haste had turned to delay. The envoy warned him not to give away a deer he had not yet caught, for no one knows how fortune will turn. At this Rostam spurred Rakhsh and cried that he was the lion-slayer, the giver of crowns, with a lasso on his arm: this was no day for tricks, and what was the Khaqan of Chin to his lasso, or a raging lion to his bonds?"
     },
     {
       "id": "event-09",
@@ -1451,7 +1578,8 @@
           "role": "river",
           "presence": "setting"
         }
-      ]
+      ],
+      "telling": "Rostam threw his twisted lasso, binding the leaders of the riders one after another. When he came near the white elephant, the king of Chin despaired of his life. The noose left Rostam's hand and fell over the Khaqan's head; he was pulled down from the elephant and dashed to the ground, his arms were bound, and he was driven on foot to the river Shahd, with no elephant, crown, throne or litter. Such is the way of this deceiving world. Then Rostam took up his mace, the field grew so crowded with dead that even an ant could hardly pass, a black wind rose, and the enemy fled into the desert.\n\nPiran saw how swiftly fortune had turned: Manshur, Fartus and the Khaqan were gone and the great banners lay in the dust. He told Nastihan and Kalbad to hide their swords, lowered his black banner, and they fled by road and byway. Giv plundered the right wing and searched for Piran but could not find him. The Iranians came back to the mountain with Rostam, weary and bloodied, so stained that they did not know one another until they washed.\n\nRostam told them to bow before God, for not one of their chiefs was lost. He spoke of how he had hurried from Iran, grieved for Bahram and Rivniz, and how, seeing the Khaqan and above all Kamus, he had thought his own end had come; then they drank to the king. At dawn, finding the Turks gone, Rostam raged at the Iranians for keeping no watch, and ordered the spoils gathered: gold, jewels, thrones and arms. He chose leading men from every land with the elephants and treasure to send to the king, and asked Fariborz son of Kavus, of royal blood, to carry his letter with the captives. Fariborz said he was ready."
     },
     {
       "id": "event-10",
@@ -1491,7 +1619,8 @@
           "role": "messenger",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "Rostam called a scribe and had a royal letter written in Pahlavi with ambergris. It began with praise of God, then of the king. He had come by the king's command between two mountains, he wrote, where the armies of two lands had gathered, a hundred thousand swordsmen more than his own: men of Kushan, Shughnan, Chin and Hind, with tents and elephants from Kashmir to the river Shahd. For forty days they had fought, and forty farsangs of ground had turned to mud with blood. All the kings who wore crowns he had taken from their elephants in his lasso, and now he meant to march on.\n\nFariborz set out with the captive king, the elephants and a thousand camels; Rostam rode with him a while and wept at parting. Then Rostam marched two stages across the desert, telling Tus, Gudarz and Giv that this time he would seize the schemer who had brought armies from Chin, Saqlab and Hind, and they camped by a forest where envoys came from every land with gifts.\n\nWhen Fariborz reached the king and kissed the ground, Kay Khosrow looked at the captives, elephants and wounded, took off his crown, dismounted and rolled in the dust before God. A tyrant had made him fatherless, he said, and God had saved him; he thanked God, not men, and prayed that God would not take Rostam's life from him. He wrote back praising God and Rostam: no one whose champion was Rostam could fail to stay young. He sent robes, a hundred slaves, a hundred horses with golden saddles, camels loaded with brocade, rings and a crown, and gifts for the chiefs. He sent Fariborz back with them and ordered that there be no rest, food or sleep until Afrasiab was caught in Rostam's lasso."
     },
     {
       "id": "event-11",
@@ -1530,7 +1659,8 @@
           "role": "resting place",
           "presence": "setting"
         }
-      ]
+      ],
+      "telling": "News reached Afrasiab that fire had risen from the sea: Kamus, Manshur and the Khaqan of Chin had been broken. An army had come from Iran, they had fought for forty days, and in the end not one rider of that countless host was left in fighting order; the great lords had been bound and thrown on elephants, and Piran had fled toward Khotan. Rostam was at the head of the army now drawing near. Afrasiab's heart filled with pain and his head with smoke.\n\nHe summoned his priests and counsellors and told them that a warlike army had broken that great host, and that grief for Kamus and the Khaqan had bound him to the ground. If Rostam led them, nothing would be left in this land; he had seen what Rostam had done, and what his mace had done to the king of Mazandaran. The lords answered together that the armies of Saqlab and Chin had fought Iran but none of their own army was lost; why fear Rostam? All are born to die, and if they girded themselves for vengeance no Iranian would survive. Afrasiab chose an eloquent man, called his champions, opened his treasury and gave them gold.\n\nMeanwhile Fariborz reached Rostam, glad, bringing the king's robes and a jewelled crown. Rostam rejoiced, and the chiefs gathered and blessed him, saying that they were all his servants. From there the army marched gladly to Sughd, and Rostam stayed two weeks, hunting wild asses and drinking wine."
     },
     {
       "id": "event-12",
@@ -1584,12 +1714,13 @@
           "role": "fortress taken",
           "presence": "setting"
         }
-      ]
+      ],
+      "telling": "One stage further the army came to a city called Bidad, a fortress whose lord, Kafur, was said to feed on human flesh, so that fair-faced young people vanished from it. Rostam sent Gostaham with three thousand armoured riders against it. Kafur put on his armour, and all the city came out with him like leopards, strong men and lasso-throwers. Gostaham ordered his men to shoot, but Kafur said that an anvil takes no mark from arrows and told his men to use sword, mace and lasso. Many Iranians were killed, and Gostaham sent Bizhan to tell Rostam to come at once.\n\nRostam came like a wind from the black mountain, saw the Iranian dead and told Kafur his struggle was over. Kafur flung a sword at him like an arrow, but Rostam held up his shield; Kafur threw a lasso toward Tus, and Rostam struck him on the head with his mace and shattered head, helmet and neck. The defenders shut the gate and called from the wall that this fortress had been built by Tur son of Fereydun with great labour; it was full of arms and food, and he would toil for years in vain. Rostam attacked from four sides, shot down everyone who showed his head on the wall, then had the foot of the wall dug out, propped with posts, smeared with black naphtha and set alight. Half the wall collapsed, the defenders fled and the city was taken, with many killed and captured and much treasure.\n\nRostam washed and gave thanks to God, and the chiefs praised him; Giv rode with ten thousand men toward Khotan and returned with captives and spoils. When Afrasiab heard that his land was being ruined, he feared Rostam, whom he remembered from his youth, but his men urged him to fight. He sent Farghar to spy on the Iranians and told his son Shideh that he might send his treasures away and cross the sea of Chin if Rostam prevailed. Then he had Piran write to Puladvand for help, offering half his crown and treasure, and Shideh carried the letter. Puladvand came with his army; at first he said he could not face the Rostam who had taken Mazandaran, but he would harry him while the army attacked, and when drunk he boasted that he would cut the Zabuli to pieces."
     },
     {
       "id": "event-13",
       "label": "Puladvand",
-      "summary": "Puladvand lassoes Tus and Giv and cuts down the banner of Kaveh. Rostam goes against him; they agree to wrestle, and Rostam lifts him and throws him to the ground; the demon survives, flees to Afrasiab and leads his army away.",
+      "summary": "Puladvand lifts Tus from the saddle by his belt, catches Giv in his lasso and cuts down the banner of Kaveh. Rostam goes against him; they agree to wrestle, and Rostam lifts him and throws him to the ground; the demon survives, flees to Afrasiab and leads his army away.",
       "order": 13,
       "orderBasis": "narrative",
       "sourceIds": [
@@ -1628,7 +1759,8 @@
           "role": "wrestler",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "At sunrise the armies formed, with Puladvand before the Turanians, strong of body with a lasso on his arm. Rostam, in his tiger skin, charged the right wing and threw down many Turks. Then Puladvand untied his lasso and closed with Tus, seized him by the belt, lifted him from the saddle and dashed him to the ground. Giv rode in like a lion, and Puladvand's lasso caught him by the head. Rohham and Bizhan came to bind the demon's hands, but he threw them both down and trampled them; then he went to the banner of Kaveh and cut it in two with his dagger. Gudarz, thinking he had lost both his sons, took off his belt and helmet and wailed.\n\nRostam trembled with anger and rode at Puladvand, who boasted that Rostam would never see his king again. Puladvand threw his lasso, but Rostam ducked his neck and cut the noose with his sword, then struck him on the head with his mace so that his eyes went dark. Rostam prayed that if his cause were not just, Puladvand might take his life, but if Afrasiab were the unjust one, God should not take away his strength, for without him no one in Iran would survive.\n\nThey agreed to wrestle, with an oath that no one from either army would come to help. Shideh told his father this was surely the demon-binding Rostam. Afrasiab rode up and told Puladvand to stab Rostam in the belly with his dagger if he threw him. Giv saw the broken oath, but Rostam said he alone was the fighter here. He seized Puladvand, lifted him over his neck and dashed him to the ground, and the Iranians cried that the demon was dead. But when Rostam rode away, Puladvand, still alive, fled to Afrasiab, lay senseless a while, and then led his army away. Piran told Afrasiab that he had warned him, that no one was left beside him, and that he should take his chosen men toward the sea."
     },
     {
       "id": "event-14",
@@ -1667,7 +1799,8 @@
           "role": "land of refuge",
           "presence": "setting"
         }
-      ]
+      ],
+      "telling": "Afrasiab saw that his hand was too short for this battle. When Rostam came, he said, he had no footing, and the only course was to go beyond Chin, if anyone could find room on the earth. His men left his banner where it stood, and he went off swiftly toward Chin and Machin.\n\nThe Iranian army fell on the Turanians. Rostam told his men to put away spears and arrows and fight with sword and mace, and the field became so full of dead that no road could be seen. Part of the Turanian host came asking for quarter and part fled along the roads; like a flock without a shepherd they were scattered, and the plain was covered with bodies.\n\nThen Rostam said there had been killing enough, for the poison of time is meant for others too; time brings now poison and now the antidote. He told them to take off their war clothes: why bind your heart to this passing house? Choose harmlessness and wine, eat what you have, do not grieve, do not hurt anyone for money and do no wrong while you can. He gathered the gold and jewels of the field and sent them to the king with slaves, horses, swords and helmets, took his own share and gave the rest to the army. They searched everywhere for the king of Turan, but no trace of Afrasiab was found, on mountain or sea, on dry land or water."
     },
     {
       "id": "event-15",
@@ -1706,7 +1839,8 @@
           "role": "home",
           "presence": "setting"
         }
-      ]
+      ],
+      "telling": "The army loaded camels and herds with the arms, crowns and thrones of Turan and set out for Iran with trumpets and bells. When the king heard that Rostam was coming, a great cry of joy rose from the city and the court; drums announced the coming of the lord of the mace and tiger skin. Kay Khosrow's heart became like paradise. He had elephants led out, decked with musk, wine and saffron, their drivers crowned and wearing earrings, and he came out to meet Rostam with music while coins and amber were scattered.\n\nRostam dismounted and bowed; the king embraced him for a long while, then had him mount and rode with his hand in his, asking why he had stayed away so long. With Tus, Fariborz, Gudarz, Giv, Rohham and Gorgin they went to the palace, where the king sat on his golden throne with Rostam beside him. When the king asked about the war, Gudarz said the story was long; first wine and rest. At the feast the king asked about Afrasiab and Puladvand, the wrestling and the twisted lasso, and Gudarz told him that no mother had borne a rider like Rostam, and recounted the wrestling and how the demon had escaped with his life.\n\nThe king rejoiced and blessed Rostam. For a week they feasted, and singers made songs of Rostam's deeds; Rostam stayed a month with the king. Then he said he longed to see Zal. The king opened his treasury and sent him rubies, a crown, rings, gold, fine cloth, maidservants, golden trays of musk and aloes, golden shoes and a golden mace set with jewels. He rode two stages with him, and when he grew tired of the long road, Rostam bowed, bade him farewell and went home to Zabulistan. The poet closes the war of Kamus, glad that he has added Puladvand's bond to the others."
     }
   ],
   "media": [
