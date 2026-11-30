@@ -108,5 +108,14 @@ Merge commit 947e9a24, one check of the public check runs:
   HTTP 502 from `snapshot.ubuntu.com` for the `noble-updates` and `noble-security` indexes of the pinned
   snapshot and HTTP 200 a minute later; this is a plausible cause, not an established one. The gate was not
   changed. The result of the next run of the lane is recorded in `eng/native/sqlcipher/README.md`.
+* On the following commit ee86c2c4 (documentation only) "Windows build" (141890277318) and the native Windows
+  job (141890278635) succeeded again on installation 18.12.12412.261, and the Android job (141890277848)
+  failed again in the same step after eight minutes. So that failure is not a single transient event. The
+  package step of the pinned snapshot (`apt-get update` and the installation of the host packages) was
+  repeated in a disposable container on the development machine and succeeded; the cause lies elsewhere in
+  the restoration of the host image or in `Test-ContainerWorkspace.ps1` and is not established. It is an
+  open problem of the Android lane, independent of the Windows installation, and nothing was weakened for it.
+* "Libraries and tests" and CodeQL for C# completed successfully on 947e9a24, so every job of the CI
+  workflow succeeded on that commit.
 * "Android build" and the three browser jobs of Dastan succeeded; "Libraries and tests" and CodeQL for C#
   were still running at that check.

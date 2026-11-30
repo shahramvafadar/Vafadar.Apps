@@ -33,7 +33,9 @@ candidate.12 is not a consumer identity.
 On merge commit 947e9a24 the CI job "Windows build" (141874780609) and the ordinary native Windows job
 (141874782178) both received installation 18.12.12412.261, built from source and reproduced every pinned
 entry of candidate.11. The Android job of that run (141874781714) failed while restoring the reviewed Linux
-host image, before any native build and without a change to its inputs; its log was not read.
+host image, before any native build and without a change to its inputs; its log was not read. On ee86c2c4 both
+Windows jobs succeeded again (141890277318, 141890278635) and the Android job (141890277848) failed again in
+the same step; this open problem of the Android lane is independent of the Windows installation.
 [Evidence and limits](../../../src/Apps/Zanance/docs/quality/hosted-installation-18-12-12412-windows-producer.md) (D-1241).
 
 ## Producer request for MSVC 14.52.37025 (candidate.11)
