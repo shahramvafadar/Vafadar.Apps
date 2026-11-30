@@ -12,6 +12,7 @@
   "compilerExecutableSha256": "87b094e4fb3c646247b8eb515b5daa4fd73f991fe7cc42e98c0c9e3d3805d6fb",
   "compilerToolsVersion": "14.52.37025",
   "hostedInstallationVersions": [
-    "18.12.12405.243"
+    "18.12.12405.243",
+    "18.12.12412.261"
   ]
 }

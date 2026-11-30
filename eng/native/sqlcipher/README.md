@@ -21,6 +21,17 @@ Two equal fresh outputs, the schema and diagnostic gates and the actual package 
 installation is bound to the identical existing package or needs an immutable variant of its own. The
 compiler hashes, the signature, tool set and SDK predicates and `inputs.lock.json` are unchanged.
 
+On commit c44e8137 all five producer attempts (jobs 141861004674, 141861004753, 141861004470, 141861004685,
+141861004699) received the requested installation and completed every step. Each built two fresh outputs
+with SHA-256 `2648334b7bf285e697571c486dbeb2d729d9ba57f7f6b8be99661643e841c87c`, found the diagnostics equal
+to the recorded inventory of tool set 14.52.37025, passed the schema qualification and exported the same
+package (`e9bc56c0a7a5963f4329a75caee4fe47e48a10ef8c65a170fa987077dca63bb6`). Library, manifest, targets and
+notices are byte-identical to pinned candidate.11; the nuspec differs in its version field only. Therefore,
+as in D-683, only the installation is added to `hostedInstallationVersions` of
+`windows.hosted20261116.package.contents.json`. Candidate.11 and its five entry hashes are unchanged, and
+candidate.12 is not a consumer identity.
+[Evidence and limits](../../../src/Apps/Zanance/docs/quality/hosted-installation-18-12-12412-windows-producer.md) (D-1241).
+
 ## Producer request for MSVC 14.52.37025 (candidate.11)
 
 Hosted image `windows-2025-vs2026` 20261116.315 carries installation 18.12.12405.243 with the MSVC
