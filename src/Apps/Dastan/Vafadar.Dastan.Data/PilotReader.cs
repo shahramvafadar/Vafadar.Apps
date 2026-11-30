@@ -131,7 +131,9 @@ internal sealed partial class PilotReader(PilotSampleOptions options, List<strin
     private static readonly FrozenDictionary<string, AltTextStatus> AltTextNames = Names(
         ("not_prepared_image_not_cleared", AltTextStatus.NotPrepared),
         ("draft_pending_visual_review", AltTextStatus.DraftPendingReview),
-        ("project_authored_for_exact_diagram", AltTextStatus.ProjectAuthored));
+        ("project_authored_for_exact_diagram", AltTextStatus.ProjectAuthored),
+        // Written by the project after looking at the picture itself, not at its catalogue record (D-107).
+        ("project_authored_after_visual_review", AltTextStatus.ProjectAuthored));
 
     private static readonly FrozenDictionary<string, Era> EraNames = Names(
         ("CE", Era.CommonEra),

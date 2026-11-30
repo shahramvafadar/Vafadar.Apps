@@ -2390,7 +2390,7 @@
       "id": "media-met-446290",
       "type": "image",
       "label": "Rostam overpowers the king of Hamavaran",
-      "url": "https://images.metmuseum.org/CRDImages/is/original/DP215771.jpg",
+      "url": "../media/media-met-446290-file.jpg",
       "sourceUrl": "https://www.metmuseum.org/art/collection/search/446290",
       "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
       "rights": {
@@ -2423,7 +2423,7 @@
         "calendarStatus": "not_specified_in_catalogue_metadata"
       },
       "spoilerLevel": 5,
-      "status": "external_reference_metadata_verified",
+      "status": "local_file_taken_from_holder",
       "sourceIds": [
         "src-met-446290",
         "src-met-open-access"
@@ -2432,9 +2432,9 @@
       "accessionNumber": "13.160.2",
       "creditLine": "Rogers Fund, 1913",
       "caption": "A manuscript painting of Rostam overpowers the king of Hamavaran, late 15th century.",
-      "altText": "Manuscript painting catalogued as \"Rustam Overpowers the King of Hamavaran\"; detailed visual description pending image review.",
-      "altTextStatus": "draft_pending_visual_review",
-      "deliveryStatus": "external_reference_only_not_bundled",
+      "altText": "A folio painting: Rostam, in a striped tiger-skin coat, rides an armoured horse and lifts a man bodily from his saddle, holding him above his head. Soldiers with banners and bows watch from behind a hill against a blue sky, and a trumpeter blows a long horn at the right. Persian verse runs above and below.",
+      "altTextStatus": "project_authored_after_visual_review",
+      "deliveryStatus": "bundled_local_image_open_access_cc0",
       "digitalCaptureDate": null,
       "uploadDate": null,
       "publicationDate": null,
@@ -2442,13 +2442,27 @@
       "demoRenderEligibility": {
         "allowed": false,
         "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      },
+      "sizes": [
+        {
+          "width": 320,
+          "url": "../media/media-met-446290-file-480.jpg"
+        },
+        {
+          "width": 801,
+          "url": "../media/media-met-446290-file-1200.jpg"
+        }
+      ],
+      "publicRenderEligibility": {
+        "allowed": true,
+        "reason": "Verified open access (CC0) of The Met; the file was taken in from the museum and described after looking at it, on the owner's instruction of 2026-11-30 (owner input R01)."
       }
     },
     {
       "id": "media-met-452634",
       "type": "image",
       "label": "Kay Kavus falls from the sky",
-      "url": "https://images.metmuseum.org/CRDImages/is/original/DP108558.jpg",
+      "url": "../media/media-met-452634-file.jpg",
       "sourceUrl": "https://www.metmuseum.org/art/collection/search/452634",
       "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
       "rights": {
@@ -2480,7 +2494,7 @@
         "calendarStatus": "not_specified_in_catalogue_metadata"
       },
       "spoilerLevel": 5,
-      "status": "external_reference_metadata_verified",
+      "status": "local_file_taken_from_holder",
       "sourceIds": [
         "src-met-452634",
         "src-met-open-access"
@@ -2489,9 +2503,9 @@
       "accessionNumber": "1974.290.9",
       "creditLine": "Bequest of Monroe C. Gutman, 1974",
       "caption": "A manuscript painting of Kay Kavus falls from the sky, ca. 1330–40.",
-      "altText": "Manuscript painting catalogued as \"Kai Kavus Falls from the Sky\"; detailed visual description pending image review.",
-      "altTextStatus": "draft_pending_visual_review",
-      "deliveryStatus": "external_reference_only_not_bundled",
+      "altText": "Manuscript painting: on a red ground, Kay Kavus tumbles head-down beneath a flying throne carried by four large birds, with pieces of meat hanging from poles. Two pairs of men stand on either side looking on and pointing. Columns of Persian script frame the painting above and below.",
+      "altTextStatus": "project_authored_after_visual_review",
+      "deliveryStatus": "bundled_local_image_open_access_cc0",
       "digitalCaptureDate": null,
       "uploadDate": null,
       "publicationDate": null,
@@ -2499,13 +2513,27 @@
       "demoRenderEligibility": {
         "allowed": false,
         "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      },
+      "sizes": [
+        {
+          "width": 309,
+          "url": "../media/media-met-452634-file-480.jpg"
+        },
+        {
+          "width": 773,
+          "url": "../media/media-met-452634-file-1200.jpg"
+        }
+      ],
+      "publicRenderEligibility": {
+        "allowed": true,
+        "reason": "Verified open access (CC0) of The Met; the file was taken in from the museum and described after looking at it, on the owner's instruction of 2026-11-30 (owner input R01)."
       }
     },
     {
       "id": "media-met-452130",
       "type": "image",
       "label": "Kay Kavus rises to the sky",
-      "url": "https://images.metmuseum.org/CRDImages/is/original/DP107137.jpg",
+      "url": "../media/media-met-452130-file.jpg",
       "sourceUrl": "https://www.metmuseum.org/art/collection/search/452130",
       "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
       "rights": {
@@ -2538,7 +2566,7 @@
         "calendarStatus": "not_specified_in_catalogue_metadata"
       },
       "spoilerLevel": 5,
-      "status": "external_reference_metadata_verified",
+      "status": "local_file_taken_from_holder",
       "sourceIds": [
         "src-met-452130",
         "src-met-open-access"
@@ -2547,9 +2575,9 @@
       "accessionNumber": "1970.301.21",
       "creditLine": "Gift of Arthur A. Houghton Jr., 1970",
       "caption": "A manuscript painting of Kay Kavus rises to the sky, ca. 1525–30.",
-      "altText": "Manuscript painting catalogued as \"Kai Kavus Ascends to the Sky\"; detailed visual description pending image review.",
-      "altTextStatus": "draft_pending_visual_review",
-      "deliveryStatus": "external_reference_only_not_bundled",
+      "altText": "Manuscript painting: Kay Kavus sits in a golden throne-cage under a red canopy, lifted into a deep blue sky by four white eagles tied to its corners. Courtiers on the pink ground below gaze upward, some pointing, and one man lies on the ground. Persian verses sit in panels above and below.",
+      "altTextStatus": "project_authored_after_visual_review",
+      "deliveryStatus": "bundled_local_image_open_access_cc0",
       "digitalCaptureDate": null,
       "uploadDate": null,
       "publicationDate": null,
@@ -2557,6 +2585,20 @@
       "demoRenderEligibility": {
         "allowed": false,
         "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      },
+      "sizes": [
+        {
+          "width": 327,
+          "url": "../media/media-met-452130-file-480.jpg"
+        },
+        {
+          "width": 818,
+          "url": "../media/media-met-452130-file-1200.jpg"
+        }
+      ],
+      "publicRenderEligibility": {
+        "allowed": true,
+        "reason": "Verified open access (CC0) of The Met; the file was taken in from the museum and described after looking at it, on the owner's instruction of 2026-11-30 (owner input R01)."
       }
     }
   ]

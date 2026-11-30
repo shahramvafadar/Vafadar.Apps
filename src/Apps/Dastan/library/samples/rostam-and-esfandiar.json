@@ -2282,7 +2282,7 @@
       "id": "media-met-448279",
       "type": "image",
       "label": "Rostam speaks with Esfandiar",
-      "url": "https://images.metmuseum.org/CRDImages/is/original/DP215881.jpg",
+      "url": "../media/media-met-448279-file.jpg",
       "sourceUrl": "https://www.metmuseum.org/art/collection/search/448279",
       "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
       "rights": {
@@ -2315,7 +2315,7 @@
         "calendarStatus": "not_specified_in_catalogue_metadata"
       },
       "spoilerLevel": 2,
-      "status": "external_reference_metadata_verified",
+      "status": "local_file_taken_from_holder",
       "sourceIds": [
         "src-met-448279",
         "src-met-open-access"
@@ -2324,9 +2324,9 @@
       "accessionNumber": "29.160.21",
       "creditLine": "H. O. Havemeyer Collection, Gift of Horace Havemeyer, 1929",
       "caption": "A manuscript painting of Rostam speaks with Esfandiar, dated 741 AH/1341 CE.",
-      "altText": "Manuscript painting catalogued as \"Rustam Discoursing with Isfandiyar\"; detailed visual description pending image review.",
-      "altTextStatus": "draft_pending_visual_review",
-      "deliveryStatus": "external_reference_only_not_bundled",
+      "altText": "Manuscript painting: Rostam and Esfandiar sit facing each other in richly gilded robes, Esfandiar on a seat at left and Rostam, wearing an animal-skin cloak, gesturing at right, each with helmeted companions standing behind. Columns of Persian script with red headings surround the scene.",
+      "altTextStatus": "project_authored_after_visual_review",
+      "deliveryStatus": "bundled_local_image_open_access_cc0",
       "digitalCaptureDate": null,
       "uploadDate": null,
       "publicationDate": null,
@@ -2334,13 +2334,27 @@
       "demoRenderEligibility": {
         "allowed": false,
         "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      },
+      "sizes": [
+        {
+          "width": 396,
+          "url": "../media/media-met-448279-file-480.jpg"
+        },
+        {
+          "width": 990,
+          "url": "../media/media-met-448279-file-1200.jpg"
+        }
+      ],
+      "publicRenderEligibility": {
+        "allowed": true,
+        "reason": "Verified open access (CC0) of The Met; the file was taken in from the museum and described after looking at it, on the owner's instruction of 2026-11-30 (owner input R01)."
       }
     },
     {
       "id": "media-met-452767",
       "type": "image",
       "label": "Rostam slays Esfandiar",
-      "url": "https://images.metmuseum.org/CRDImages/is/original/DP215924.jpg",
+      "url": "../media/media-met-452767-file.jpg",
       "sourceUrl": "https://www.metmuseum.org/art/collection/search/452767",
       "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
       "rights": {
@@ -2373,7 +2387,7 @@
         "calendarStatus": "not_specified_in_catalogue_metadata"
       },
       "spoilerLevel": 6,
-      "status": "external_reference_metadata_verified",
+      "status": "local_file_taken_from_holder",
       "sourceIds": [
         "src-met-452767",
         "src-met-open-access"
@@ -2382,9 +2396,9 @@
       "accessionNumber": "1975.192.26",
       "creditLine": "Gift of Richard Ettinghausen, 1975",
       "caption": "A manuscript painting of Rostam slays Esfandiar, 1666–67.",
-      "altText": "Manuscript painting catalogued as \"Rustam Slays Esfandiyar\"; detailed visual description pending image review.",
-      "altTextStatus": "draft_pending_visual_review",
-      "deliveryStatus": "external_reference_only_not_bundled",
+      "altText": "Manuscript painting: two mounted warriors clash at close quarters, a young rider in orange on a blue horse and an older bearded rider in a leopard-skin coat on a red horse, as onlookers peer from behind the hills. A red heading and columns of Persian script fill the page above and below.",
+      "altTextStatus": "project_authored_after_visual_review",
+      "deliveryStatus": "bundled_local_image_open_access_cc0",
       "digitalCaptureDate": null,
       "uploadDate": null,
       "publicationDate": null,
@@ -2392,13 +2406,27 @@
       "demoRenderEligibility": {
         "allowed": false,
         "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      },
+      "sizes": [
+        {
+          "width": 317,
+          "url": "../media/media-met-452767-file-480.jpg"
+        },
+        {
+          "width": 793,
+          "url": "../media/media-met-452767-file-1200.jpg"
+        }
+      ],
+      "publicRenderEligibility": {
+        "allowed": true,
+        "reason": "Verified open access (CC0) of The Met; the file was taken in from the museum and described after looking at it, on the owner's instruction of 2026-11-30 (owner input R01)."
       }
     },
     {
       "id": "media-met-448938",
       "type": "image",
       "label": "The funeral of Esfandiar",
-      "url": "https://images.metmuseum.org/CRDImages/is/original/DP238058.jpg",
+      "url": "../media/media-met-448938-file.jpg",
       "sourceUrl": "https://www.metmuseum.org/art/collection/search/448938",
       "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
       "rights": {
@@ -2430,7 +2458,7 @@
         "calendarStatus": "not_specified_in_catalogue_metadata"
       },
       "spoilerLevel": 6,
-      "status": "external_reference_metadata_verified",
+      "status": "local_file_taken_from_holder",
       "sourceIds": [
         "src-met-448938",
         "src-met-open-access"
@@ -2439,9 +2467,9 @@
       "accessionNumber": "33.70",
       "creditLine": "Purchase, Joseph Pulitzer Bequest, 1933",
       "caption": "A manuscript painting of the funeral of Esfandiar, 1330s.",
-      "altText": "Manuscript painting catalogued as \"The Funeral of Isfandiyar,\" Folio from a Shahnama (Book of Kings); detailed visual description pending image review.",
-      "altTextStatus": "draft_pending_visual_review",
-      "deliveryStatus": "external_reference_only_not_bundled",
+      "altText": "Manuscript painting: a long golden coffin is carried between two horses through a crowd of mourners with loose hair, who raise their arms, beat their heads and weep. Birds fly across a blue band of sky above; panels of Persian script and a heading frame the scene top and bottom.",
+      "altTextStatus": "project_authored_after_visual_review",
+      "deliveryStatus": "bundled_local_image_open_access_cc0",
       "digitalCaptureDate": null,
       "uploadDate": null,
       "publicationDate": null,
@@ -2449,6 +2477,20 @@
       "demoRenderEligibility": {
         "allowed": false,
         "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      },
+      "sizes": [
+        {
+          "width": 349,
+          "url": "../media/media-met-448938-file-480.jpg"
+        },
+        {
+          "width": 873,
+          "url": "../media/media-met-448938-file-1200.jpg"
+        }
+      ],
+      "publicRenderEligibility": {
+        "allowed": true,
+        "reason": "Verified open access (CC0) of The Met; the file was taken in from the museum and described after looking at it, on the owner's instruction of 2026-11-30 (owner input R01)."
       }
     },
     {
@@ -2524,7 +2566,7 @@
       "id": "media-met-452163",
       "type": "image",
       "label": "Rostam and Esfandiar begin their combat",
-      "url": "https://images.metmuseum.org/CRDImages/is/original/DP107169.jpg",
+      "url": "../media/media-met-452163-file.jpg",
       "sourceUrl": "https://www.metmuseum.org/art/collection/search/452163",
       "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
       "rights": {
@@ -2557,7 +2599,7 @@
         "calendarStatus": "not_specified_in_catalogue_metadata"
       },
       "spoilerLevel": 6,
-      "status": "external_reference_metadata_verified",
+      "status": "local_file_taken_from_holder",
       "sourceIds": [
         "src-met-452163",
         "src-met-open-access"
@@ -2566,9 +2608,9 @@
       "accessionNumber": "1970.301.54",
       "creditLine": "Gift of Arthur A. Houghton Jr., 1970",
       "caption": "A manuscript painting of Rostam and Esfandiar begin their combat, ca. 1530–35.",
-      "altText": "Manuscript painting catalogued as \"Rustam and Isfandiyar Begin Their Combat\"; detailed visual description pending image review.",
-      "altTextStatus": "draft_pending_visual_review",
-      "deliveryStatus": "external_reference_only_not_bundled",
+      "altText": "A folio painting: two horsemen face each other on a pale blue plain, one on a black horse raising a curved sword, the other, Rostam in an animal-skin helmet, on a pale horse behind a round shield. Broken spears lie on the ground between them. Panels of Persian verse sit above and below.",
+      "altTextStatus": "project_authored_after_visual_review",
+      "deliveryStatus": "bundled_local_image_open_access_cc0",
       "digitalCaptureDate": null,
       "uploadDate": null,
       "publicationDate": null,
@@ -2576,13 +2618,27 @@
       "demoRenderEligibility": {
         "allowed": false,
         "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      },
+      "sizes": [
+        {
+          "width": 324,
+          "url": "../media/media-met-452163-file-480.jpg"
+        },
+        {
+          "width": 810,
+          "url": "../media/media-met-452163-file-1200.jpg"
+        }
+      ],
+      "publicRenderEligibility": {
+        "allowed": true,
+        "reason": "Verified open access (CC0) of The Met; the file was taken in from the museum and described after looking at it, on the owner's instruction of 2026-11-30 (owner input R01)."
       }
     },
     {
       "id": "media-met-454875",
       "type": "image",
       "label": "Rostam shoots Esfandiar in the eye",
-      "url": "https://images.metmuseum.org/CRDImages/is/original/DP215911.jpg",
+      "url": "../media/media-met-454875-file.jpg",
       "sourceUrl": "https://www.metmuseum.org/art/collection/search/454875",
       "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
       "rights": {
@@ -2615,7 +2671,7 @@
         "calendarStatus": "not_specified_in_catalogue_metadata"
       },
       "spoilerLevel": 6,
-      "status": "external_reference_metadata_verified",
+      "status": "local_file_taken_from_holder",
       "sourceIds": [
         "src-met-454875",
         "src-met-open-access"
@@ -2624,9 +2680,9 @@
       "accessionNumber": "2003.330.2",
       "creditLine": "Purchase, Gifts in memory of Richard S. Perkins, and funds from various donors, 2003",
       "caption": "A manuscript painting of Rostam shoots Esfandiar in the eye, ca. 1330–40.",
-      "altText": "Manuscript painting catalogued as \"Rustam Shoots Isfandiyar in the Eye\"; detailed visual description pending image review.",
-      "altTextStatus": "draft_pending_visual_review",
-      "deliveryStatus": "external_reference_only_not_bundled",
+      "altText": "Manuscript painting: on a blue ground between trees, a rider on a tawny horse draws his bow toward a rider on a black horse, while a winged figure flies above. A dark smudged area of damage covers much of the right side. Columns of Persian script with a red heading fill the page below.",
+      "altTextStatus": "project_authored_after_visual_review",
+      "deliveryStatus": "bundled_local_image_open_access_cc0",
       "digitalCaptureDate": null,
       "uploadDate": null,
       "publicationDate": null,
@@ -2634,13 +2690,27 @@
       "demoRenderEligibility": {
         "allowed": false,
         "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      },
+      "sizes": [
+        {
+          "width": 296,
+          "url": "../media/media-met-454875-file-480.jpg"
+        },
+        {
+          "width": 740,
+          "url": "../media/media-met-454875-file-1200.jpg"
+        }
+      ],
+      "publicRenderEligibility": {
+        "allowed": true,
+        "reason": "Verified open access (CC0) of The Met; the file was taken in from the museum and described after looking at it, on the owner's instruction of 2026-11-30 (owner input R01)."
       }
     },
     {
       "id": "media-met-452164",
       "type": "image",
       "label": "Rostam slays Esfandiar",
-      "url": "https://images.metmuseum.org/CRDImages/is/original/DP107170.jpg",
+      "url": "../media/media-met-452164-file.jpg",
       "sourceUrl": "https://www.metmuseum.org/art/collection/search/452164",
       "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
       "rights": {
@@ -2673,7 +2743,7 @@
         "calendarStatus": "not_specified_in_catalogue_metadata"
       },
       "spoilerLevel": 6,
-      "status": "external_reference_metadata_verified",
+      "status": "local_file_taken_from_holder",
       "sourceIds": [
         "src-met-452164",
         "src-met-open-access"
@@ -2682,9 +2752,9 @@
       "accessionNumber": "1970.301.55",
       "creditLine": "Gift of Arthur A. Houghton Jr., 1970",
       "caption": "A manuscript painting of Rostam slays Esfandiar, ca. 1525–30.",
-      "altText": "Manuscript painting catalogued as \"Rustam Slays Isfandiyar\"; detailed visual description pending image review.",
-      "altTextStatus": "draft_pending_visual_review",
-      "deliveryStatus": "external_reference_only_not_bundled",
+      "altText": "Manuscript painting: Esfandiar slumps over the neck of his armoured horse, struck by an arrow, while a man on foot reaches toward him; Rostam on a pale horse gestures from the right. Standard-bearers and a rider watch from the hills under a blue sky. Panels of Persian script frame the top and bottom.",
+      "altTextStatus": "project_authored_after_visual_review",
+      "deliveryStatus": "bundled_local_image_open_access_cc0",
       "digitalCaptureDate": null,
       "uploadDate": null,
       "publicationDate": null,
@@ -2692,6 +2762,20 @@
       "demoRenderEligibility": {
         "allowed": false,
         "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      },
+      "sizes": [
+        {
+          "width": 330,
+          "url": "../media/media-met-452164-file-480.jpg"
+        },
+        {
+          "width": 826,
+          "url": "../media/media-met-452164-file-1200.jpg"
+        }
+      ],
+      "publicRenderEligibility": {
+        "allowed": true,
+        "reason": "Verified open access (CC0) of The Met; the file was taken in from the museum and described after looking at it, on the owner's instruction of 2026-11-30 (owner input R01)."
       }
     }
   ]

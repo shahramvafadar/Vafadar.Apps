@@ -628,7 +628,7 @@
       "id": "media-met-452662",
       "type": "image",
       "label": "The execution of Mazdak",
-      "url": "https://images.metmuseum.org/CRDImages/is/original/DP108584.jpg",
+      "url": "../media/media-met-452662-file.jpg",
       "sourceUrl": "https://www.metmuseum.org/art/collection/search/452662",
       "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
       "rights": {
@@ -661,7 +661,7 @@
         "calendarStatus": "not_specified_in_catalogue_metadata"
       },
       "spoilerLevel": 2,
-      "status": "external_reference_metadata_verified",
+      "status": "local_file_taken_from_holder",
       "sourceIds": [
         "src-met-452662",
         "src-met-open-access"
@@ -670,9 +670,9 @@
       "accessionNumber": "1974.290.37",
       "creditLine": "Bequest of Monroe C. Gutman, 1974",
       "caption": "A manuscript painting of the execution of Mazdak, ca. 1330–40.",
-      "altText": "Manuscript painting catalogued as \"The Execution of Mazdak\"; detailed visual description pending image review.",
-      "altTextStatus": "draft_pending_visual_review",
-      "deliveryStatus": "external_reference_only_not_bundled",
+      "altText": "A folio painting on a red ground set between columns of Persian script: at the left, pairs of bare legs stick up out of the earth; in the centre stands an arched doorway; at the right, a man hangs upside down from a wooden gallows while two robed and turbaned men watch.",
+      "altTextStatus": "project_authored_after_visual_review",
+      "deliveryStatus": "bundled_local_image_open_access_cc0",
       "digitalCaptureDate": null,
       "uploadDate": null,
       "publicationDate": null,
@@ -680,6 +680,20 @@
       "demoRenderEligibility": {
         "allowed": false,
         "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      },
+      "sizes": [
+        {
+          "width": 318,
+          "url": "../media/media-met-452662-file-480.jpg"
+        },
+        {
+          "width": 796,
+          "url": "../media/media-met-452662-file-1200.jpg"
+        }
+      ],
+      "publicRenderEligibility": {
+        "allowed": true,
+        "reason": "Verified open access (CC0) of The Met; the file was taken in from the museum and described after looking at it, on the owner's instruction of 2026-11-30 (owner input R01)."
       }
     }
   ]

@@ -964,7 +964,7 @@
       "id": "media-met-452664",
       "type": "image",
       "label": "Bozorgmehr masters the game of chess",
-      "url": "https://images.metmuseum.org/CRDImages/is/original/DP108586.jpg",
+      "url": "../media/media-met-452664-file.jpg",
       "sourceUrl": "https://www.metmuseum.org/art/collection/search/452664",
       "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
       "rights": {
@@ -996,7 +996,7 @@
         "calendarStatus": "not_specified_in_catalogue_metadata"
       },
       "spoilerLevel": 2,
-      "status": "external_reference_metadata_verified",
+      "status": "local_file_taken_from_holder",
       "sourceIds": [
         "src-met-452664",
         "src-met-open-access"
@@ -1005,9 +1005,9 @@
       "accessionNumber": "1974.290.39",
       "creditLine": "Bequest of Monroe C. Gutman, 1974",
       "caption": "A manuscript painting of Bozorgmehr masters the game of chess, ca. 1330–40.",
-      "altText": "Manuscript painting catalogued as \"Buzurjmihr Masters the Game of Chess\"; detailed visual description pending image review.",
-      "altTextStatus": "draft_pending_visual_review",
-      "deliveryStatus": "external_reference_only_not_bundled",
+      "altText": "Manuscript painting: a king sits on a red throne surrounded by attendants, while Bozorgmehr, in a white turban, kneels before a chessboard and points to the pieces; an old bearded man leans in at the left. Columns of Persian script fill the page above and around the painting.",
+      "altTextStatus": "project_authored_after_visual_review",
+      "deliveryStatus": "bundled_local_image_open_access_cc0",
       "digitalCaptureDate": null,
       "uploadDate": null,
       "publicationDate": null,
@@ -1015,13 +1015,27 @@
       "demoRenderEligibility": {
         "allowed": false,
         "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      },
+      "sizes": [
+        {
+          "width": 297,
+          "url": "../media/media-met-452664-file-480.jpg"
+        },
+        {
+          "width": 742,
+          "url": "../media/media-met-452664-file-1200.jpg"
+        }
+      ],
+      "publicRenderEligibility": {
+        "allowed": true,
+        "reason": "Verified open access (CC0) of The Met; the file was taken in from the museum and described after looking at it, on the owner's instruction of 2026-11-30 (owner input R01)."
       }
     },
     {
       "id": "media-met-449000",
       "type": "image",
       "label": "Bozorgmehr masters the game of chess",
-      "url": "https://images.metmuseum.org/CRDImages/is/original/DP159356.jpg",
+      "url": "../media/media-met-449000-file.jpg",
       "sourceUrl": "https://www.metmuseum.org/art/collection/search/449000",
       "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
       "rights": {
@@ -1053,7 +1067,7 @@
         "calendarStatus": "not_specified_in_catalogue_metadata"
       },
       "spoilerLevel": 2,
-      "status": "external_reference_metadata_verified",
+      "status": "local_file_taken_from_holder",
       "sourceIds": [
         "src-met-449000",
         "src-met-open-access"
@@ -1062,9 +1076,9 @@
       "accessionNumber": "34.24.1",
       "creditLine": "Purchase, Joseph Pulitzer Bequest, 1934",
       "caption": "A manuscript painting of Bozorgmehr masters the game of chess, ca. 1300–30.",
-      "altText": "Manuscript painting catalogued as \"Buzurgmihr Masters the Game of Chess\"; detailed visual description pending image review.",
-      "altTextStatus": "draft_pending_visual_review",
-      "deliveryStatus": "external_reference_only_not_bundled",
+      "altText": "Manuscript painting: a crowned king sits enthroned at the centre of his court against a gold ground, while Bozorgmehr, in a white turban and blue robe, sits before a chessboard and studies the pieces. Courtiers and guards with bows stand around them. Columns of Persian script fill the page.",
+      "altTextStatus": "project_authored_after_visual_review",
+      "deliveryStatus": "bundled_local_image_open_access_cc0",
       "digitalCaptureDate": null,
       "uploadDate": null,
       "publicationDate": null,
@@ -1072,13 +1086,27 @@
       "demoRenderEligibility": {
         "allowed": false,
         "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      },
+      "sizes": [
+        {
+          "width": 406,
+          "url": "../media/media-met-449000-file-480.jpg"
+        },
+        {
+          "width": 1014,
+          "url": "../media/media-met-449000-file-1200.jpg"
+        }
+      ],
+      "publicRenderEligibility": {
+        "allowed": true,
+        "reason": "Verified open access (CC0) of The Met; the file was taken in from the museum and described after looking at it, on the owner's instruction of 2026-11-30 (owner input R01)."
       }
     },
     {
       "id": "media-met-447301",
       "type": "image",
       "label": "Gav and Talkhand in battle",
-      "url": "https://images.metmuseum.org/CRDImages/is/original/DP215841.jpg",
+      "url": "../media/media-met-447301-file.jpg",
       "sourceUrl": "https://www.metmuseum.org/art/collection/search/447301",
       "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
       "rights": {
@@ -1111,7 +1139,7 @@
         "calendarStatus": "not_specified_in_catalogue_metadata"
       },
       "spoilerLevel": 2,
-      "status": "external_reference_metadata_verified",
+      "status": "local_file_taken_from_holder",
       "sourceIds": [
         "src-met-447301",
         "src-met-open-access"
@@ -1120,9 +1148,9 @@
       "accessionNumber": "20.120.242",
       "creditLine": "The Grinnell Collection, Bequest of William Milne Grinnell, 1920",
       "caption": "A manuscript painting of Gav and Talkhand in battle, ca. 1430–40.",
-      "altText": "Manuscript painting catalogued as \"Gav and Talhand in Battle\"; detailed visual description pending image review.",
-      "altTextStatus": "draft_pending_visual_review",
-      "deliveryStatus": "external_reference_only_not_bundled",
+      "altText": "A painting without text: two armies clash on a pale ground. Two war elephants, one at the left and one at the right, each carry a canopied seat with a crowned figure beneath a parasol, while helmeted horsemen fight with lances, swords and bows and arrows fly between them.",
+      "altTextStatus": "project_authored_after_visual_review",
+      "deliveryStatus": "bundled_local_image_open_access_cc0",
       "digitalCaptureDate": null,
       "uploadDate": null,
       "publicationDate": null,
@@ -1130,13 +1158,27 @@
       "demoRenderEligibility": {
         "allowed": false,
         "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      },
+      "sizes": [
+        {
+          "width": 460,
+          "url": "../media/media-met-447301-file-480.jpg"
+        },
+        {
+          "width": 1151,
+          "url": "../media/media-met-447301-file-1200.jpg"
+        }
+      ],
+      "publicRenderEligibility": {
+        "allowed": true,
+        "reason": "Verified open access (CC0) of The Met; the file was taken in from the museum and described after looking at it, on the owner's instruction of 2026-11-30 (owner input R01)."
       }
     },
     {
       "id": "media-met-452180",
       "type": "image",
       "label": "Bozorgmehr masters the Indian game of chess",
-      "url": "https://images.metmuseum.org/CRDImages/is/original/DP245149.jpg",
+      "url": "../media/media-met-452180-file.jpg",
       "sourceUrl": "https://www.metmuseum.org/art/collection/search/452180",
       "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
       "rights": {
@@ -1168,7 +1210,7 @@
         "calendarStatus": "not_specified_in_catalogue_metadata"
       },
       "spoilerLevel": 2,
-      "status": "external_reference_metadata_verified",
+      "status": "local_file_taken_from_holder",
       "sourceIds": [
         "src-met-452180",
         "src-met-open-access"
@@ -1177,9 +1219,9 @@
       "accessionNumber": "1970.301.71",
       "creditLine": "Gift of Arthur A. Houghton Jr., 1970",
       "caption": "A manuscript painting of Bozorgmehr masters the Indian game of chess, ca. 1530–35.",
-      "altText": "Manuscript painting catalogued as \"Buzurjmihr Masters the Hindu Game of Chess\"; detailed visual description pending image review.",
-      "altTextStatus": "draft_pending_visual_review",
-      "deliveryStatus": "external_reference_only_not_bundled",
+      "altText": "Manuscript painting: under a patterned canopy, a king sits on a golden throne while courtiers and sages kneel and stand around him. In the foreground two men sit on either side of a chessboard on the carpet, one reaching toward the pieces. Panels of Persian script sit above and below.",
+      "altTextStatus": "project_authored_after_visual_review",
+      "deliveryStatus": "bundled_local_image_open_access_cc0",
       "digitalCaptureDate": null,
       "uploadDate": null,
       "publicationDate": null,
@@ -1187,13 +1229,27 @@
       "demoRenderEligibility": {
         "allowed": false,
         "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      },
+      "sizes": [
+        {
+          "width": 322,
+          "url": "../media/media-met-452180-file-480.jpg"
+        },
+        {
+          "width": 805,
+          "url": "../media/media-met-452180-file-1200.jpg"
+        }
+      ],
+      "publicRenderEligibility": {
+        "allowed": true,
+        "reason": "Verified open access (CC0) of The Met; the file was taken in from the museum and described after looking at it, on the owner's instruction of 2026-11-30 (owner input R01)."
       }
     },
     {
       "id": "media-met-449001",
       "type": "image",
       "label": "Bozorgmehr explains backgammon to the Raja of India",
-      "url": "https://images.metmuseum.org/CRDImages/is/original/DP215664.jpg",
+      "url": "../media/media-met-449001-file.jpg",
       "sourceUrl": "https://www.metmuseum.org/art/collection/search/449001",
       "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
       "rights": {
@@ -1225,7 +1281,7 @@
         "calendarStatus": "not_specified_in_catalogue_metadata"
       },
       "spoilerLevel": 2,
-      "status": "external_reference_metadata_verified",
+      "status": "local_file_taken_from_holder",
       "sourceIds": [
         "src-met-449001",
         "src-met-open-access"
@@ -1234,9 +1290,9 @@
       "accessionNumber": "34.24.2",
       "creditLine": "Purchase, Joseph Pulitzer Bequest, 1934",
       "caption": "A manuscript painting of Bozorgmehr explains backgammon to the Raja of India, ca. 1300–30.",
-      "altText": "Manuscript painting catalogued as \"Buzurjmihr Explains the Game of Backgammon (Nard) to the Raja of Hind\"; detailed visual description pending image review.",
-      "altTextStatus": "draft_pending_visual_review",
-      "deliveryStatus": "external_reference_only_not_bundled",
+      "altText": "Manuscript painting: on a gold ground, the Raja of India is seated among his dark-skinned courtiers while Bozorgmehr, in a blue robe and white turban, kneels and lays out a backgammon board; turbaned companions sit behind him. Columns of Persian script fill the page above and below.",
+      "altTextStatus": "project_authored_after_visual_review",
+      "deliveryStatus": "bundled_local_image_open_access_cc0",
       "digitalCaptureDate": null,
       "uploadDate": null,
       "publicationDate": null,
@@ -1244,13 +1300,27 @@
       "demoRenderEligibility": {
         "allowed": false,
         "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      },
+      "sizes": [
+        {
+          "width": 388,
+          "url": "../media/media-met-449001-file-480.jpg"
+        },
+        {
+          "width": 970,
+          "url": "../media/media-met-449001-file-1200.jpg"
+        }
+      ],
+      "publicRenderEligibility": {
+        "allowed": true,
+        "reason": "Verified open access (CC0) of The Met; the file was taken in from the museum and described after looking at it, on the owner's instruction of 2026-11-30 (owner input R01)."
       }
     },
     {
       "id": "media-met-452665",
       "type": "image",
       "label": "The first combat of Gav and Talkhand",
-      "url": "https://images.metmuseum.org/CRDImages/is/original/DP108587.jpg",
+      "url": "../media/media-met-452665-file.jpg",
       "sourceUrl": "https://www.metmuseum.org/art/collection/search/452665",
       "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
       "rights": {
@@ -1283,7 +1353,7 @@
         "calendarStatus": "not_specified_in_catalogue_metadata"
       },
       "spoilerLevel": 2,
-      "status": "external_reference_metadata_verified",
+      "status": "local_file_taken_from_holder",
       "sourceIds": [
         "src-met-452665",
         "src-met-open-access"
@@ -1292,9 +1362,9 @@
       "accessionNumber": "1974.290.40",
       "creditLine": "Bequest of Monroe C. Gutman, 1974",
       "caption": "A manuscript painting of the first combat of Gav and Talkhand, ca. 1330–40.",
-      "altText": "Manuscript painting catalogued as \"The First Combat of Gav and Talhand\"; detailed visual description pending image review.",
-      "altTextStatus": "draft_pending_visual_review",
-      "deliveryStatus": "external_reference_only_not_bundled",
+      "altText": "Manuscript painting: on a red ground, two war elephants, one grey and one white, meet head-on, each carrying crowned riders and archers drawing bows; severed heads lie between them. Columns of Persian script fill the page above and below the scene.",
+      "altTextStatus": "project_authored_after_visual_review",
+      "deliveryStatus": "bundled_local_image_open_access_cc0",
       "digitalCaptureDate": null,
       "uploadDate": null,
       "publicationDate": null,
@@ -1302,6 +1372,20 @@
       "demoRenderEligibility": {
         "allowed": false,
         "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      },
+      "sizes": [
+        {
+          "width": 322,
+          "url": "../media/media-met-452665-file-480.jpg"
+        },
+        {
+          "width": 806,
+          "url": "../media/media-met-452665-file-1200.jpg"
+        }
+      ],
+      "publicRenderEligibility": {
+        "allowed": true,
+        "reason": "Verified open access (CC0) of The Met; the file was taken in from the museum and described after looking at it, on the owner's instruction of 2026-11-30 (owner input R01)."
       }
     }
   ]

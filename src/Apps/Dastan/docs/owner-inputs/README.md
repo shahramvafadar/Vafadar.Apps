@@ -113,4 +113,6 @@ correction, since a statement of the site rests on its source.
 
 ## Answered
 
-* Nothing yet.
+* **R01** (2026-11-30): the owner allowed the download. All 121 files were fetched from the addresses of the
+  list and taken in; 120 paintings are described and shown. One record is a folio of text without a painting
+  (`media-met-699516`) and stays a reference. The originals lie in `.local/inbox/R01/`. Decision D-107.
