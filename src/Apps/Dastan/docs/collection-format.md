@@ -560,7 +560,7 @@ not say what each has to do with the step.
 | `sourceIds`, `spoilerLevel` | As for every record |
 | `url` | Optional. The file, as a path relative to the collection's file with forward slashes (`../media/x.png`), inside `content/`; or an `https` address of a file that is not shown from here |
 | `sourceUrl` | Optional: the public page of the item, an `https` address. An item that may not be shown and has this page stands in the galleries as a **reference**: its catalogue record and a link to the page, without a picture ([ADR 0006](adr/0006-media-delivery.md), addendum) |
-| `altText`, `altTextStatus` | Optional: the text alternative and its state – `not_prepared_image_not_cleared`, `draft_pending_visual_review` or `project_authored_for_exact_diagram` |
+| `altText`, `altTextStatus` | Optional: the text alternative and its state – `not_prepared_image_not_cleared`, `draft_pending_visual_review`, `project_authored_for_exact_diagram` (a diagram of the project, described from what it draws) or `project_authored_after_visual_review` (a picture of a holder, described after looking at the picture itself) |
 | `depictedEntityIds`, `depictedEventIds`, `relatedRelationIds` | Optional lists: whom and what the item shows |
 | `themeIds` | Optional list: the themes the item is gathered under – entities of the type `Theme`, each once, none of a later stage than the item. See "A theme of the gallery" |
 | `posterUrl`, `captions` (`language`, `url`), `transcriptUrl` with `transcriptFormat` `text/plain` (a `.txt` file), `renditions` (`format`, `url` – the same item in another format), `sizes` (`width`, `url` – for an image: the same picture narrower, in pixels; each narrower than the image, no width twice; the tool writes them when an image is brought in), `durationSeconds`, `audioTrack`, `dimensions` (`width`, `height`) | Optional; local paths like `url` |
@@ -570,7 +570,9 @@ not say what each has to do with the step.
 
 What may be shown: only an item of `original_project_content` that is allowed for the demonstration and has its
 file; an image then needs a text alternative with the state `project_authored_for_exact_diagram`, a video its
-playing time, captions and a transcript. An item without established permission has no file.
+playing time, captions and a transcript. An item without established permission has no file. To everybody
+(`publicRenderEligibility`) an item of `original_project_content` or of verified open access is shown, with its
+local file; an image of a holder needs a text alternative `project_authored_after_visual_review`.
 
 `creationDate`: `label` (the date as the catalogue words it), `precision` (`year` or `day`), `approximate`
 (`true` for "about"), `era` (`CE` or `BCE`), and `year` for the precision `year` or `date` (`yyyy-MM-dd`) for

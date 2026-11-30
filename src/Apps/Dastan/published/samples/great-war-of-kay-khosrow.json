@@ -59,7 +59,7 @@
     "localDemoAllowed": true,
     "publicReleaseApproved": true,
     "revision": {
-      "number": 2,
+      "number": 3,
       "publishedAt": "2026-11-30"
     },
     "history": [
@@ -93,6 +93,48 @@
             "record": "media-met-452641",
             "recordKind": "media",
             "label": "Kay Khosrow wrestles with Shideh",
+            "spoilerLevel": 6
+          },
+          {
+            "kind": "changed",
+            "record": "media-met-452158",
+            "recordKind": "media",
+            "label": "Kay Khosrow defeats the army of Makran",
+            "spoilerLevel": 6
+          }
+        ]
+      },
+      {
+        "number": 3,
+        "publishedAt": "2026-11-30",
+        "note": "The paintings of the Metropolitan Museum are shown, each with a description of what it shows, written after looking at it (D-107).",
+        "changes": [
+          {
+            "kind": "changed",
+            "record": "media-met-452646",
+            "recordKind": "media",
+            "label": "Kay Khosrow slays Afrasiab",
+            "spoilerLevel": 6
+          },
+          {
+            "kind": "changed",
+            "record": "media-met-449004",
+            "recordKind": "media",
+            "label": "Kay Khosrow enthroned with a sword",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "media-met-452641",
+            "recordKind": "media",
+            "label": "Kay Khosrow wrestles with Shideh",
+            "spoilerLevel": 6
+          },
+          {
+            "kind": "changed",
+            "record": "media-met-452157",
+            "recordKind": "media",
+            "label": "The night battle of Kay Khosrow and Afrasiab",
             "spoilerLevel": 6
           },
           {
@@ -2400,7 +2442,7 @@
       "id": "media-met-452646",
       "type": "image",
       "label": "Kay Khosrow slays Afrasiab",
-      "url": "https://images.metmuseum.org/CRDImages/is/original/DP108570.jpg",
+      "url": "../media/media-met-452646-file.jpg",
       "sourceUrl": "https://www.metmuseum.org/art/collection/search/452646",
       "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
       "rights": {
@@ -2433,7 +2475,7 @@
         "calendarStatus": "not_specified_in_catalogue_metadata"
       },
       "spoilerLevel": 6,
-      "status": "external_reference_metadata_verified",
+      "status": "local_file_taken_from_holder",
       "sourceIds": [
         "src-met-452646",
         "src-met-open-access"
@@ -2442,9 +2484,9 @@
       "accessionNumber": "1974.290.21",
       "creditLine": "Bequest of Monroe C. Gutman, 1974",
       "caption": "A manuscript painting of Kay Khosrow slays Afrasiab, ca. 1330–40.",
-      "altText": "Manuscript painting catalogued as \"Kai Khusrau Slays Afrasiyab\"; detailed visual description pending image review.",
-      "altTextStatus": "draft_pending_visual_review",
-      "deliveryStatus": "external_reference_only_not_bundled",
+      "altText": "A folio painting on a red ground: Kay Khosrow, in mail armour and a plumed helmet, strikes with his sword at a bare-chested Afrasiab, who sits on the ground while an attendant holds him by the hair. Other figures stand on both sides. A red heading and columns of Persian script fill the page above.",
+      "altTextStatus": "project_authored_after_visual_review",
+      "deliveryStatus": "bundled_local_image_open_access_cc0",
       "digitalCaptureDate": null,
       "uploadDate": null,
       "publicationDate": null,
@@ -2452,13 +2494,27 @@
       "demoRenderEligibility": {
         "allowed": false,
         "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      },
+      "sizes": [
+        {
+          "width": 336,
+          "url": "../media/media-met-452646-file-480.jpg"
+        },
+        {
+          "width": 839,
+          "url": "../media/media-met-452646-file-1200.jpg"
+        }
+      ],
+      "publicRenderEligibility": {
+        "allowed": true,
+        "reason": "Verified open access (CC0) of The Met; the file was taken in from the museum and described after looking at it, on the owner's instruction of 2026-11-30 (owner input R01)."
       }
     },
     {
       "id": "media-met-449004",
       "type": "image",
       "label": "Kay Khosrow enthroned with a sword",
-      "url": "https://images.metmuseum.org/CRDImages/is/original/DP215666.jpg",
+      "url": "../media/media-met-449004-file.jpg",
       "sourceUrl": "https://www.metmuseum.org/art/collection/search/449004",
       "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
       "rights": {
@@ -2490,7 +2546,7 @@
         "calendarStatus": "not_specified_in_catalogue_metadata"
       },
       "spoilerLevel": 0,
-      "status": "external_reference_metadata_verified",
+      "status": "local_file_taken_from_holder",
       "sourceIds": [
         "src-met-449004",
         "src-met-open-access"
@@ -2499,9 +2555,9 @@
       "accessionNumber": "34.24.5",
       "creditLine": "Purchase, Joseph Pulitzer Bequest, 1934",
       "caption": "A manuscript painting of Kay Khosrow enthroned with a sword, ca. 1300–30.",
-      "altText": "Manuscript painting catalogued as \"Kai Khusrau Enthroned Holding a Sword\"; detailed visual description pending image review.",
-      "altTextStatus": "draft_pending_visual_review",
-      "deliveryStatus": "external_reference_only_not_bundled",
+      "altText": "Manuscript painting: on a gold ground, a crowned Kay Khosrow sits holding a long sword beside a crowned elder, with attendants behind them; at right a bare-chested captive is held while a man raises a sword above him. Persian script runs above and below, within dark and blue mounting borders.",
+      "altTextStatus": "project_authored_after_visual_review",
+      "deliveryStatus": "bundled_local_image_open_access_cc0",
       "digitalCaptureDate": null,
       "uploadDate": null,
       "publicationDate": null,
@@ -2509,13 +2565,27 @@
       "demoRenderEligibility": {
         "allowed": false,
         "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      },
+      "sizes": [
+        {
+          "width": 412,
+          "url": "../media/media-met-449004-file-480.jpg"
+        },
+        {
+          "width": 1030,
+          "url": "../media/media-met-449004-file-1200.jpg"
+        }
+      ],
+      "publicRenderEligibility": {
+        "allowed": true,
+        "reason": "Verified open access (CC0) of The Met; the file was taken in from the museum and described after looking at it, on the owner's instruction of 2026-11-30 (owner input R01)."
       }
     },
     {
       "id": "media-met-452641",
       "type": "image",
       "label": "Kay Khosrow wrestles with Shideh",
-      "url": "https://images.metmuseum.org/CRDImages/is/original/DP108565.jpg",
+      "url": "../media/media-met-452641-file.jpg",
       "sourceUrl": "https://www.metmuseum.org/art/collection/search/452641",
       "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
       "rights": {
@@ -2548,7 +2618,7 @@
         "calendarStatus": "not_specified_in_catalogue_metadata"
       },
       "spoilerLevel": 6,
-      "status": "external_reference_metadata_verified",
+      "status": "local_file_taken_from_holder",
       "sourceIds": [
         "src-met-452641",
         "src-met-open-access"
@@ -2557,9 +2627,9 @@
       "accessionNumber": "1974.290.16",
       "creditLine": "Bequest of Monroe C. Gutman, 1974",
       "caption": "A manuscript painting of Kay Khosrow wrestles with Shideh, ca. 1330–40.",
-      "altText": "Manuscript painting catalogued as \"Kai Khusrau Wrestles with Shida\"; detailed visual description pending image review.",
-      "altTextStatus": "draft_pending_visual_review",
-      "deliveryStatus": "external_reference_only_not_bundled",
+      "altText": "Manuscript painting: Kay Khosrow has thrown Shideh to the ground and kneels over him; on either side a mounted warrior in mail and helmet looks on, one holding a spear. Tall columns of Persian script fill the page above the painting.",
+      "altTextStatus": "project_authored_after_visual_review",
+      "deliveryStatus": "bundled_local_image_open_access_cc0",
       "digitalCaptureDate": null,
       "uploadDate": null,
       "publicationDate": null,
@@ -2567,13 +2637,27 @@
       "demoRenderEligibility": {
         "allowed": false,
         "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      },
+      "sizes": [
+        {
+          "width": 330,
+          "url": "../media/media-met-452641-file-480.jpg"
+        },
+        {
+          "width": 825,
+          "url": "../media/media-met-452641-file-1200.jpg"
+        }
+      ],
+      "publicRenderEligibility": {
+        "allowed": true,
+        "reason": "Verified open access (CC0) of The Met; the file was taken in from the museum and described after looking at it, on the owner's instruction of 2026-11-30 (owner input R01)."
       }
     },
     {
       "id": "media-met-452157",
       "type": "image",
       "label": "The night battle of Kay Khosrow and Afrasiab",
-      "url": "https://images.metmuseum.org/CRDImages/is/original/DP107163.jpg",
+      "url": "../media/media-met-452157-file.jpg",
       "sourceUrl": "https://www.metmuseum.org/art/collection/search/452157",
       "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
       "rights": {
@@ -2606,7 +2690,7 @@
         "calendarStatus": "not_specified_in_catalogue_metadata"
       },
       "spoilerLevel": 6,
-      "status": "external_reference_metadata_verified",
+      "status": "local_file_taken_from_holder",
       "sourceIds": [
         "src-met-452157",
         "src-met-open-access"
@@ -2615,9 +2699,9 @@
       "accessionNumber": "1970.301.48",
       "creditLine": "Gift of Arthur A. Houghton Jr., 1970",
       "caption": "A manuscript painting of the night battle of Kay Khosrow and Afrasiab, ca. 1525–30.",
-      "altText": "Manuscript painting catalogued as \"The Night Battle of Kai Khusrau and Afrasiyab\"; detailed visual description pending image review.",
-      "altTextStatus": "draft_pending_visual_review",
-      "deliveryStatus": "external_reference_only_not_bundled",
+      "altText": "A folio painting: two armies of helmeted horsemen, many on armoured horses, clash on a pale blue plain; archers draw bows and lances cross at the centre. Trumpeters and standard-bearers stand on the hills behind. Columns of Persian script fill the upper part, within a gold-flecked margin.",
+      "altTextStatus": "project_authored_after_visual_review",
+      "deliveryStatus": "bundled_local_image_open_access_cc0",
       "digitalCaptureDate": null,
       "uploadDate": null,
       "publicationDate": null,
@@ -2625,13 +2709,27 @@
       "demoRenderEligibility": {
         "allowed": false,
         "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      },
+      "sizes": [
+        {
+          "width": 325,
+          "url": "../media/media-met-452157-file-480.jpg"
+        },
+        {
+          "width": 813,
+          "url": "../media/media-met-452157-file-1200.jpg"
+        }
+      ],
+      "publicRenderEligibility": {
+        "allowed": true,
+        "reason": "Verified open access (CC0) of The Met; the file was taken in from the museum and described after looking at it, on the owner's instruction of 2026-11-30 (owner input R01)."
       }
     },
     {
       "id": "media-met-452158",
       "type": "image",
       "label": "Kay Khosrow defeats the army of Makran",
-      "url": "https://images.metmuseum.org/CRDImages/is/original/DP107164.jpg",
+      "url": "../media/media-met-452158-file.jpg",
       "sourceUrl": "https://www.metmuseum.org/art/collection/search/452158",
       "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
       "rights": {
@@ -2664,7 +2762,7 @@
         "calendarStatus": "not_specified_in_catalogue_metadata"
       },
       "spoilerLevel": 6,
-      "status": "external_reference_metadata_verified",
+      "status": "local_file_taken_from_holder",
       "sourceIds": [
         "src-met-452158",
         "src-met-open-access"
@@ -2673,9 +2771,9 @@
       "accessionNumber": "1970.301.49",
       "creditLine": "Gift of Arthur A. Houghton Jr., 1970",
       "caption": "A manuscript painting of Kay Khosrow defeats the army of Makran, ca. 1525–30.",
-      "altText": "Manuscript painting catalogued as \"Kai Khusrau Defeats the Army of Makran\"; detailed visual description pending image review.",
-      "altTextStatus": "draft_pending_visual_review",
-      "deliveryStatus": "external_reference_only_not_bundled",
+      "altText": "A folio painting: a crowded battle fills the page, with masses of horsemen in helmets clashing under banners, trumpeters on the hills and fallen soldiers lying in the foreground. Panels of Persian verse sit along the top and in the lower left corner.",
+      "altTextStatus": "project_authored_after_visual_review",
+      "deliveryStatus": "bundled_local_image_open_access_cc0",
       "digitalCaptureDate": null,
       "uploadDate": null,
       "publicationDate": null,
@@ -2683,6 +2781,20 @@
       "demoRenderEligibility": {
         "allowed": false,
         "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      },
+      "sizes": [
+        {
+          "width": 331,
+          "url": "../media/media-met-452158-file-480.jpg"
+        },
+        {
+          "width": 826,
+          "url": "../media/media-met-452158-file-1200.jpg"
+        }
+      ],
+      "publicRenderEligibility": {
+        "allowed": true,
+        "reason": "Verified open access (CC0) of The Met; the file was taken in from the museum and described after looking at it, on the owner's instruction of 2026-11-30 (owner input R01)."
       }
     }
   ]

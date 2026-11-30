@@ -34,7 +34,7 @@ timing budgets recorded, not enforced. CI on `main` is checked once after the me
 | Captions of pictures in 21 collections | content | names with their capital letter again | – | – | – | yes – revision 2 |
 | What the owner is asked to deliver | [owner inputs](owner-inputs/README.md), R01–R08 | – | – | – | – | – |
 | End of the Cretaceous (deep time) | content | checker, 20 quotes matched, second review | – | released by decision D-104, not read statement by statement | – | yes – revision 1 |
-| Museum images (121 CC0) | records only | – | – | rights metadata verified | files not fetched | no |
+| Museum images (121 CC0) | 120 paintings taken in, three sizes; one folio of text stays a reference (D-107) | content checker | – | rights metadata verified; each described after looking at it | yes | yes – next revision |
 | Readiness apart from liveness | yes | yes – database away and back | – | – | yes | no |
 | Backup and restore of database, photos and keys (F06) | runbook | drill passed in the test container | – | – | not tried on a server | – |
 | Release and withdrawal by restart | as before | single collection; several not tried | – | – | yes | – |

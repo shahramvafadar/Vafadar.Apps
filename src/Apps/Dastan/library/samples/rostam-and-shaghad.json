@@ -1221,7 +1221,7 @@
       "id": "media-met-452655",
       "type": "image",
       "label": "Rostam falls into the pit of spears",
-      "url": "https://images.metmuseum.org/CRDImages/is/original/sf1974-290-30a.jpg",
+      "url": "../media/media-met-452655-file.jpg",
       "sourceUrl": "https://www.metmuseum.org/art/collection/search/452655",
       "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
       "rights": {
@@ -1254,7 +1254,7 @@
         "calendarStatus": "not_specified_in_catalogue_metadata"
       },
       "spoilerLevel": 4,
-      "status": "external_reference_metadata_verified",
+      "status": "local_file_taken_from_holder",
       "sourceIds": [
         "src-met-452655",
         "src-met-open-access"
@@ -1263,9 +1263,9 @@
       "accessionNumber": "1974.290.30",
       "creditLine": "Bequest of Monroe C. Gutman, 1974",
       "caption": "A manuscript painting of Rostam falls into the pit of spears, ca. 1330–40.",
-      "altText": "Manuscript painting catalogued as \"Rustam Falls in the Spear-Lined Pit\"; detailed visual description pending image review.",
-      "altTextStatus": "draft_pending_visual_review",
-      "deliveryStatus": "external_reference_only_not_bundled",
+      "altText": "Manuscript painting: within a domed mound, Rostam in a red helmet is trapped in a pit while his horse Rakhsh lies wounded in the hollow below. A man in red stands at the left edge beside the trees. Columns of Persian script fill the page above and below.",
+      "altTextStatus": "project_authored_after_visual_review",
+      "deliveryStatus": "bundled_local_image_open_access_cc0",
       "digitalCaptureDate": null,
       "uploadDate": null,
       "publicationDate": null,
@@ -1273,13 +1273,27 @@
       "demoRenderEligibility": {
         "allowed": false,
         "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      },
+      "sizes": [
+        {
+          "width": 326,
+          "url": "../media/media-met-452655-file-480.jpg"
+        },
+        {
+          "width": 814,
+          "url": "../media/media-met-452655-file-1200.jpg"
+        }
+      ],
+      "publicRenderEligibility": {
+        "allowed": true,
+        "reason": "Verified open access (CC0) of The Met; the file was taken in from the museum and described after looking at it, on the owner's instruction of 2026-11-30 (owner input R01)."
       }
     },
     {
       "id": "media-met-452656",
       "type": "image",
       "label": "Rostam avenges his own death",
-      "url": "https://images.metmuseum.org/CRDImages/is/original/DP108578.jpg",
+      "url": "../media/media-met-452656-file.jpg",
       "sourceUrl": "https://www.metmuseum.org/art/collection/search/452656",
       "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
       "rights": {
@@ -1312,7 +1326,7 @@
         "calendarStatus": "not_specified_in_catalogue_metadata"
       },
       "spoilerLevel": 4,
-      "status": "external_reference_metadata_verified",
+      "status": "local_file_taken_from_holder",
       "sourceIds": [
         "src-met-452656",
         "src-met-open-access"
@@ -1321,9 +1335,9 @@
       "accessionNumber": "1974.290.31",
       "creditLine": "Bequest of Monroe C. Gutman, 1974",
       "caption": "A manuscript painting of Rostam avenges his own death, ca. 1330–40.",
-      "altText": "Manuscript painting catalogued as \"Rustam Avenges his Own Impending Death\"; detailed visual description pending image review.",
-      "altTextStatus": "draft_pending_visual_review",
-      "deliveryStatus": "external_reference_only_not_bundled",
+      "altText": "A folio painting on a red ground: at the left, a man stands behind a large tree trunk, pinned to it by an arrow. At the right, Rostam in mail armour sits on his horse, which has fallen into a pit, and turns toward the tree. Columns of Persian script fill the page above and below.",
+      "altTextStatus": "project_authored_after_visual_review",
+      "deliveryStatus": "bundled_local_image_open_access_cc0",
       "digitalCaptureDate": null,
       "uploadDate": null,
       "publicationDate": null,
@@ -1331,13 +1345,27 @@
       "demoRenderEligibility": {
         "allowed": false,
         "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      },
+      "sizes": [
+        {
+          "width": 333,
+          "url": "../media/media-met-452656-file-480.jpg"
+        },
+        {
+          "width": 832,
+          "url": "../media/media-met-452656-file-1200.jpg"
+        }
+      ],
+      "publicRenderEligibility": {
+        "allowed": true,
+        "reason": "Verified open access (CC0) of The Met; the file was taken in from the museum and described after looking at it, on the owner's instruction of 2026-11-30 (owner input R01)."
       }
     },
     {
       "id": "media-met-452165",
       "type": "image",
       "label": "Rostam avenges his own death",
-      "url": "https://images.metmuseum.org/CRDImages/is/original/DP107171.jpg",
+      "url": "../media/media-met-452165-file.jpg",
       "sourceUrl": "https://www.metmuseum.org/art/collection/search/452165",
       "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
       "rights": {
@@ -1370,7 +1398,7 @@
         "calendarStatus": "not_specified_in_catalogue_metadata"
       },
       "spoilerLevel": 4,
-      "status": "external_reference_metadata_verified",
+      "status": "local_file_taken_from_holder",
       "sourceIds": [
         "src-met-452165",
         "src-met-open-access"
@@ -1379,9 +1407,9 @@
       "accessionNumber": "1970.301.56",
       "creditLine": "Gift of Arthur A. Houghton Jr., 1970",
       "caption": "A manuscript painting of Rostam avenges his own death, ca. 1525–30.",
-      "altText": "Manuscript painting catalogued as \"Rustam Avenges His Own Impending Death\"; detailed visual description pending image review.",
-      "altTextStatus": "draft_pending_visual_review",
-      "deliveryStatus": "external_reference_only_not_bundled",
+      "altText": "Manuscript painting: Rostam, wounded in a pit lined with spears beside his fallen horse, looses an arrow at Shaghad, who hides behind a large tree trunk at left near a red horse. Columns of Persian script frame the painting, within a gold-flecked margin.",
+      "altTextStatus": "project_authored_after_visual_review",
+      "deliveryStatus": "bundled_local_image_open_access_cc0",
       "digitalCaptureDate": null,
       "uploadDate": null,
       "publicationDate": null,
@@ -1389,13 +1417,27 @@
       "demoRenderEligibility": {
         "allowed": false,
         "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      },
+      "sizes": [
+        {
+          "width": 323,
+          "url": "../media/media-met-452165-file-480.jpg"
+        },
+        {
+          "width": 808,
+          "url": "../media/media-met-452165-file-1200.jpg"
+        }
+      ],
+      "publicRenderEligibility": {
+        "allowed": true,
+        "reason": "Verified open access (CC0) of The Met; the file was taken in from the museum and described after looking at it, on the owner's instruction of 2026-11-30 (owner input R01)."
       }
     },
     {
       "id": "media-met-449688",
       "type": "image",
       "label": "Rostam shoots Shaghad through a plane tree",
-      "url": "https://images.metmuseum.org/CRDImages/is/original/DP215676.jpg",
+      "url": "../media/media-met-449688-file.jpg",
       "sourceUrl": "https://www.metmuseum.org/art/collection/search/449688",
       "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
       "rights": {
@@ -1428,7 +1470,7 @@
         "calendarStatus": "not_specified_in_catalogue_metadata"
       },
       "spoilerLevel": 4,
-      "status": "external_reference_metadata_verified",
+      "status": "local_file_taken_from_holder",
       "sourceIds": [
         "src-met-449688",
         "src-met-open-access"
@@ -1437,9 +1479,9 @@
       "accessionNumber": "40.38.2",
       "creditLine": "Samuel D. Lee Fund, 1940",
       "caption": "A manuscript painting of Rostam shoots Shaghad through a plane tree, dated 887 AH/1482 CE.",
-      "altText": "Manuscript painting catalogued as \"Rustam Shoots His Half-brother Shaghad through a Plane Tree\"; detailed visual description pending image review.",
-      "altTextStatus": "draft_pending_visual_review",
-      "deliveryStatus": "external_reference_only_not_bundled",
+      "altText": "Manuscript painting: Rostam, wounded and sitting on his horse in a dark pit lined with upright spears, draws his bow toward Shaghad, who hides behind a plane tree at the right with an arrow piercing the trunk. Panels of Persian script frame the painting above and below.",
+      "altTextStatus": "project_authored_after_visual_review",
+      "deliveryStatus": "bundled_local_image_open_access_cc0",
       "digitalCaptureDate": null,
       "uploadDate": null,
       "publicationDate": null,
@@ -1447,6 +1489,20 @@
       "demoRenderEligibility": {
         "allowed": false,
         "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      },
+      "sizes": [
+        {
+          "width": 319,
+          "url": "../media/media-met-449688-file-480.jpg"
+        },
+        {
+          "width": 797,
+          "url": "../media/media-met-449688-file-1200.jpg"
+        }
+      ],
+      "publicRenderEligibility": {
+        "allowed": true,
+        "reason": "Verified open access (CC0) of The Met; the file was taken in from the museum and described after looking at it, on the owner's instruction of 2026-11-30 (owner input R01)."
       }
     }
   ]

@@ -1447,7 +1447,7 @@
       "id": "media-met-452659",
       "type": "image",
       "label": "The funeral of Eskandar",
-      "url": "https://images.metmuseum.org/CRDImages/is/original/DP108581.jpg",
+      "url": "../media/media-met-452659-file.jpg",
       "sourceUrl": "https://www.metmuseum.org/art/collection/search/452659",
       "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
       "rights": {
@@ -1479,7 +1479,7 @@
         "calendarStatus": "not_specified_in_catalogue_metadata"
       },
       "spoilerLevel": 5,
-      "status": "external_reference_metadata_verified",
+      "status": "local_file_taken_from_holder",
       "sourceIds": [
         "src-met-452659",
         "src-met-open-access"
@@ -1488,9 +1488,9 @@
       "accessionNumber": "1974.290.34",
       "creditLine": "Bequest of Monroe C. Gutman, 1974",
       "caption": "A manuscript painting of the funeral of Eskandar, ca. 1330–40.",
-      "altText": "Manuscript painting catalogued as \"The Funeral of Iskandar\"; detailed visual description pending image review.",
-      "altTextStatus": "draft_pending_visual_review",
-      "deliveryStatus": "external_reference_only_not_bundled",
+      "altText": "Manuscript painting: mourners gather around a long wooden coffin; one figure leans over it, another in blue bends close, and at the left a seated mourner tears at long hair while a companion stands behind. Columns of Persian script fill the page above, beside and below the painting.",
+      "altTextStatus": "project_authored_after_visual_review",
+      "deliveryStatus": "bundled_local_image_open_access_cc0",
       "digitalCaptureDate": null,
       "uploadDate": null,
       "publicationDate": null,
@@ -1498,13 +1498,27 @@
       "demoRenderEligibility": {
         "allowed": false,
         "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      },
+      "sizes": [
+        {
+          "width": 334,
+          "url": "../media/media-met-452659-file-480.jpg"
+        },
+        {
+          "width": 836,
+          "url": "../media/media-met-452659-file-1200.jpg"
+        }
+      ],
+      "publicRenderEligibility": {
+        "allowed": true,
+        "reason": "Verified open access (CC0) of The Met; the file was taken in from the museum and described after looking at it, on the owner's instruction of 2026-11-30 (owner input R01)."
       }
     },
     {
       "id": "media-met-451407",
       "type": "image",
       "label": "Elias and Khezr at the fountain of life",
-      "url": "https://images.metmuseum.org/CRDImages/is/original/sf57-51-28r.jpg",
+      "url": "../media/media-met-451407-file.jpg",
       "sourceUrl": "https://www.metmuseum.org/art/collection/search/451407",
       "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
       "rights": {
@@ -1536,7 +1550,7 @@
         "calendarStatus": "not_specified_in_catalogue_metadata"
       },
       "spoilerLevel": 3,
-      "status": "external_reference_metadata_verified",
+      "status": "local_file_taken_from_holder",
       "sourceIds": [
         "src-met-451407",
         "src-met-open-access"
@@ -1545,9 +1559,9 @@
       "accessionNumber": "57.51.28",
       "creditLine": "Cora Timken Burnett Collection of Persian Miniatures and Other Persian Art Objects, Bequest of Cora Timken Burnett, 1956",
       "caption": "A manuscript painting of Elias and Khezr at the fountain of life, late 15th century.",
-      "altText": "Manuscript painting catalogued as \"Elias and Khizr at the Fountain of Life'; detailed visual description pending image review.",
-      "altTextStatus": "draft_pending_visual_review",
-      "deliveryStatus": "external_reference_only_not_bundled",
+      "altText": "Manuscript painting: Elias and Khezr, each with a flaming golden halo, kneel facing each other on a dark hill strewn with flowers, their horses waiting at either side. A crowned rider and two companions look on from the hilltop. Panels of Persian script sit above and below.",
+      "altTextStatus": "project_authored_after_visual_review",
+      "deliveryStatus": "bundled_local_image_open_access_cc0",
       "digitalCaptureDate": null,
       "uploadDate": null,
       "publicationDate": null,
@@ -1555,13 +1569,23 @@
       "demoRenderEligibility": {
         "allowed": false,
         "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      },
+      "sizes": [
+        {
+          "width": 334,
+          "url": "../media/media-met-451407-file-480.jpg"
+        }
+      ],
+      "publicRenderEligibility": {
+        "allowed": true,
+        "reason": "Verified open access (CC0) of The Met; the file was taken in from the museum and described after looking at it, on the owner's instruction of 2026-11-30 (owner input R01)."
       }
     },
     {
       "id": "media-met-454876",
       "type": "image",
       "label": "Eskandar slays the monster of Habash",
-      "url": "https://images.metmuseum.org/CRDImages/is/original/DP215912.jpg",
+      "url": "../media/media-met-454876-file.jpg",
       "sourceUrl": "https://www.metmuseum.org/art/collection/search/454876",
       "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
       "rights": {
@@ -1593,7 +1617,7 @@
         "calendarStatus": "not_specified_in_catalogue_metadata"
       },
       "spoilerLevel": 5,
-      "status": "external_reference_metadata_verified",
+      "status": "local_file_taken_from_holder",
       "sourceIds": [
         "src-met-454876",
         "src-met-open-access"
@@ -1602,9 +1626,9 @@
       "accessionNumber": "2003.330.3",
       "creditLine": "Purchase, Gifts in memory of Richard S. Perkins, and funds from various donors, 2003",
       "caption": "A manuscript painting of Eskandar slays the monster of Habash, ca. 1330–40.",
-      "altText": "Manuscript painting catalogued as \"Iskandar Slays the Habash Monster\"; detailed visual description pending image review.",
-      "altTextStatus": "draft_pending_visual_review",
-      "deliveryStatus": "external_reference_only_not_bundled",
+      "altText": "A damaged folio: below columns of Persian script, a small painting shows a grey horned beast standing among red and gold rocks beneath a golden sun with long rays. The left part of the painting is covered by text panels and worn away.",
+      "altTextStatus": "project_authored_after_visual_review",
+      "deliveryStatus": "bundled_local_image_open_access_cc0",
       "digitalCaptureDate": null,
       "uploadDate": null,
       "publicationDate": null,
@@ -1612,13 +1636,27 @@
       "demoRenderEligibility": {
         "allowed": false,
         "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      },
+      "sizes": [
+        {
+          "width": 294,
+          "url": "../media/media-met-454876-file-480.jpg"
+        },
+        {
+          "width": 736,
+          "url": "../media/media-met-454876-file-1200.jpg"
+        }
+      ],
+      "publicRenderEligibility": {
+        "allowed": true,
+        "reason": "Verified open access (CC0) of The Met; the file was taken in from the museum and described after looking at it, on the owner's instruction of 2026-11-30 (owner input R01)."
       }
     },
     {
       "id": "media-met-452045",
       "type": "image",
       "label": "Eskandar kills the monster of Habash",
-      "url": "https://images.metmuseum.org/CRDImages/is/original/DP215673.jpg",
+      "url": "../media/media-met-452045-file.jpg",
       "sourceUrl": "https://www.metmuseum.org/art/collection/search/452045",
       "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
       "rights": {
@@ -1650,7 +1688,7 @@
         "calendarStatus": "not_specified_in_catalogue_metadata"
       },
       "spoilerLevel": 5,
-      "status": "external_reference_metadata_verified",
+      "status": "local_file_taken_from_holder",
       "sourceIds": [
         "src-met-452045",
         "src-met-open-access"
@@ -1659,9 +1697,9 @@
       "accessionNumber": "69.74.5",
       "creditLine": "Rogers Fund, 1969",
       "caption": "A manuscript painting of Eskandar kills the monster of Habash, ca. 1300–1330.",
-      "altText": "Manuscript painting catalogued as \"Iskandar Kills the Habash Monster\"; detailed visual description pending image review.",
-      "altTextStatus": "draft_pending_visual_review",
-      "deliveryStatus": "external_reference_only_not_bundled",
+      "altText": "Manuscript painting: among flowering trees, Eskandar and his mounted companions attack a pale horned beast with spears, swords and arrows, several arrows already lodged in its body. Columns of Persian script with two headings frame the painting above and below.",
+      "altTextStatus": "project_authored_after_visual_review",
+      "deliveryStatus": "bundled_local_image_open_access_cc0",
       "digitalCaptureDate": null,
       "uploadDate": null,
       "publicationDate": null,
@@ -1669,13 +1707,27 @@
       "demoRenderEligibility": {
         "allowed": false,
         "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      },
+      "sizes": [
+        {
+          "width": 373,
+          "url": "../media/media-met-452045-file-480.jpg"
+        },
+        {
+          "width": 932,
+          "url": "../media/media-met-452045-file-1200.jpg"
+        }
+      ],
+      "publicRenderEligibility": {
+        "allowed": true,
+        "reason": "Verified open access (CC0) of The Met; the file was taken in from the museum and described after looking at it, on the owner's instruction of 2026-11-30 (owner input R01)."
       }
     },
     {
       "id": "media-met-452657",
       "type": "image",
       "label": "Eskandar before the Brahmins",
-      "url": "https://images.metmuseum.org/CRDImages/is/original/DP108579.jpg",
+      "url": "../media/media-met-452657-file.jpg",
       "sourceUrl": "https://www.metmuseum.org/art/collection/search/452657",
       "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
       "rights": {
@@ -1707,7 +1759,7 @@
         "calendarStatus": "not_specified_in_catalogue_metadata"
       },
       "spoilerLevel": 5,
-      "status": "external_reference_metadata_verified",
+      "status": "local_file_taken_from_holder",
       "sourceIds": [
         "src-met-452657",
         "src-met-open-access"
@@ -1716,9 +1768,9 @@
       "accessionNumber": "1974.290.32",
       "creditLine": "Bequest of Monroe C. Gutman, 1974",
       "caption": "A manuscript painting of Eskandar before the Brahmins, ca. 1330–40.",
-      "altText": "Manuscript painting catalogued as \"Iskandar in the Presence of the Brahmins\"; detailed visual description pending image review.",
-      "altTextStatus": "draft_pending_visual_review",
-      "deliveryStatus": "external_reference_only_not_bundled",
+      "altText": "Manuscript painting: Eskandar and his companions, one holding a sword, stand at the left facing a group of seated Brahmins, pale bearded figures in simple robes. The painting forms a band across the lower part of a page filled with columns of Persian script.",
+      "altTextStatus": "project_authored_after_visual_review",
+      "deliveryStatus": "bundled_local_image_open_access_cc0",
       "digitalCaptureDate": null,
       "uploadDate": null,
       "publicationDate": null,
@@ -1726,13 +1778,27 @@
       "demoRenderEligibility": {
         "allowed": false,
         "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      },
+      "sizes": [
+        {
+          "width": 316,
+          "url": "../media/media-met-452657-file-480.jpg"
+        },
+        {
+          "width": 789,
+          "url": "../media/media-met-452657-file-1200.jpg"
+        }
+      ],
+      "publicRenderEligibility": {
+        "allowed": true,
+        "reason": "Verified open access (CC0) of The Met; the file was taken in from the museum and described after looking at it, on the owner's instruction of 2026-11-30 (owner input R01)."
       }
     },
     {
       "id": "media-met-452658",
       "type": "image",
       "label": "Eskandar speaks with the bird on the mountain",
-      "url": "https://images.metmuseum.org/CRDImages/is/original/DP108580.jpg",
+      "url": "../media/media-met-452658-file.jpg",
       "sourceUrl": "https://www.metmuseum.org/art/collection/search/452658",
       "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
       "rights": {
@@ -1764,7 +1830,7 @@
         "calendarStatus": "not_specified_in_catalogue_metadata"
       },
       "spoilerLevel": 5,
-      "status": "external_reference_metadata_verified",
+      "status": "local_file_taken_from_holder",
       "sourceIds": [
         "src-met-452658",
         "src-met-open-access"
@@ -1773,9 +1839,9 @@
       "accessionNumber": "1974.290.33",
       "creditLine": "Bequest of Monroe C. Gutman, 1974",
       "caption": "A manuscript painting of Eskandar speaks with the bird on the mountain, ca. 1330–40.",
-      "altText": "Manuscript painting catalogued as \"Iskandar Speaks with the Bird on the Mountain\"; detailed visual description pending image review.",
-      "altTextStatus": "draft_pending_visual_review",
-      "deliveryStatus": "external_reference_only_not_bundled",
+      "altText": "Manuscript painting: on a red ground, a crowned Eskandar stands among rounded, patterned hills, a sword at his side and hands raised, between two tall vessels; a feathered form edges in at the upper right. Columns of Persian script and a heading fill the page.",
+      "altTextStatus": "project_authored_after_visual_review",
+      "deliveryStatus": "bundled_local_image_open_access_cc0",
       "digitalCaptureDate": null,
       "uploadDate": null,
       "publicationDate": null,
@@ -1783,6 +1849,20 @@
       "demoRenderEligibility": {
         "allowed": false,
         "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      },
+      "sizes": [
+        {
+          "width": 322,
+          "url": "../media/media-met-452658-file-480.jpg"
+        },
+        {
+          "width": 806,
+          "url": "../media/media-met-452658-file-1200.jpg"
+        }
+      ],
+      "publicRenderEligibility": {
+        "allowed": true,
+        "reason": "Verified open access (CC0) of The Met; the file was taken in from the museum and described after looking at it, on the owner's instruction of 2026-11-30 (owner input R01)."
       }
     }
   ]

@@ -1745,7 +1745,7 @@
       "id": "media-met-451784",
       "type": "image",
       "label": "Rostam fighting Ashkbus",
-      "url": "https://images.metmuseum.org/CRDImages/is/original/DP215761.jpg",
+      "url": "../media/media-met-451784-file.jpg",
       "sourceUrl": "https://www.metmuseum.org/art/collection/search/451784",
       "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
       "rights": {
@@ -1778,7 +1778,7 @@
         "calendarStatus": "not_specified_in_catalogue_metadata"
       },
       "spoilerLevel": 6,
-      "status": "external_reference_metadata_verified",
+      "status": "local_file_taken_from_holder",
       "sourceIds": [
         "src-met-451784",
         "src-met-open-access"
@@ -1787,9 +1787,9 @@
       "accessionNumber": "65.7.4",
       "creditLine": "Purchase, Rogers Fund and Joseph V. McMullan Gift, 1965",
       "caption": "A manuscript painting of Rostam fighting Ashkbus, 1560–80.",
-      "altText": "Manuscript painting catalogued as \"Rustam Fighting Ashkabus\"; detailed visual description pending image review.",
-      "altTextStatus": "draft_pending_visual_review",
-      "deliveryStatus": "external_reference_only_not_bundled",
+      "altText": "Manuscript painting: on an open plain between two massed armies, Rostam, on foot in a tiger-skin tunic and animal-head helmet, draws his bow against Ashkbus, who rides a black horse and turns to shoot back. Banners rise into the margin above; panels of Persian script sit at top and bottom.",
+      "altTextStatus": "project_authored_after_visual_review",
+      "deliveryStatus": "bundled_local_image_open_access_cc0",
       "digitalCaptureDate": null,
       "uploadDate": null,
       "publicationDate": null,
@@ -1797,13 +1797,27 @@
       "demoRenderEligibility": {
         "allowed": false,
         "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      },
+      "sizes": [
+        {
+          "width": 314,
+          "url": "../media/media-met-451784-file-480.jpg"
+        },
+        {
+          "width": 784,
+          "url": "../media/media-met-451784-file-1200.jpg"
+        }
+      ],
+      "publicRenderEligibility": {
+        "allowed": true,
+        "reason": "Verified open access (CC0) of The Met; the file was taken in from the museum and described after looking at it, on the owner's instruction of 2026-11-30 (owner input R01)."
       }
     },
     {
       "id": "media-met-447307",
       "type": "image",
       "label": "Bazur the sorcerer raises darkness and a storm",
-      "url": "https://images.metmuseum.org/CRDImages/is/original/DP159386.jpg",
+      "url": "../media/media-met-447307-file.jpg",
       "sourceUrl": "https://www.metmuseum.org/art/collection/search/447307",
       "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
       "rights": {
@@ -1835,7 +1849,7 @@
         "calendarStatus": "not_specified_in_catalogue_metadata"
       },
       "spoilerLevel": 6,
-      "status": "external_reference_metadata_verified",
+      "status": "local_file_taken_from_holder",
       "sourceIds": [
         "src-met-447307",
         "src-met-open-access"
@@ -1844,9 +1858,9 @@
       "accessionNumber": "20.120.248",
       "creditLine": "The Grinnell Collection, Bequest of William Milne Grinnell, 1920",
       "caption": "A manuscript painting of Bazur the sorcerer raises darkness and a storm, ca. 1430–40.",
-      "altText": "Manuscript painting catalogued as \"Bazur, the Magician, Raises up Darkness and a Storm\"; detailed visual description pending image review.",
-      "altTextStatus": "draft_pending_visual_review",
-      "deliveryStatus": "external_reference_only_not_bundled",
+      "altText": "A painting without text: armoured horsemen charge across a pink plain toward the right, while a massive dark grey cloud rolls over the rocky landscape. At the upper right, a dark figure in a blue cloak stands among the rocks, and a soldier at the lower right blows a long trumpet.",
+      "altTextStatus": "project_authored_after_visual_review",
+      "deliveryStatus": "bundled_local_image_open_access_cc0",
       "digitalCaptureDate": null,
       "uploadDate": null,
       "publicationDate": null,
@@ -1854,13 +1868,27 @@
       "demoRenderEligibility": {
         "allowed": false,
         "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      },
+      "sizes": [
+        {
+          "width": 480,
+          "url": "../media/media-met-447307-file-480.jpg"
+        },
+        {
+          "width": 1200,
+          "url": "../media/media-met-447307-file-1200.jpg"
+        }
+      ],
+      "publicRenderEligibility": {
+        "allowed": true,
+        "reason": "Verified open access (CC0) of The Met; the file was taken in from the museum and described after looking at it, on the owner's instruction of 2026-11-30 (owner input R01)."
       }
     },
     {
       "id": "media-met-452637",
       "type": "image",
       "label": "The combat of Rostam and Ashkbus",
-      "url": "https://images.metmuseum.org/CRDImages/is/original/DP108561.jpg",
+      "url": "../media/media-met-452637-file.jpg",
       "sourceUrl": "https://www.metmuseum.org/art/collection/search/452637",
       "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
       "rights": {
@@ -1893,7 +1921,7 @@
         "calendarStatus": "not_specified_in_catalogue_metadata"
       },
       "spoilerLevel": 6,
-      "status": "external_reference_metadata_verified",
+      "status": "local_file_taken_from_holder",
       "sourceIds": [
         "src-met-452637",
         "src-met-open-access"
@@ -1902,9 +1930,9 @@
       "accessionNumber": "1974.290.12",
       "creditLine": "Bequest of Monroe C. Gutman, 1974",
       "caption": "A manuscript painting of the combat of Rostam and Ashkbus, ca. 1330–40.",
-      "altText": "Manuscript painting catalogued as \"The Combat of Rustam and Ashkabus\"; detailed visual description pending image review.",
-      "altTextStatus": "draft_pending_visual_review",
-      "deliveryStatus": "external_reference_only_not_bundled",
+      "altText": "Manuscript painting: on a purple ground, Rostam on foot draws a great bow, while a white horse falls pierced by arrows and a rider on a brown horse throws up his arms at left; an armoured figure with a round shield stands at right. Columns of Persian script fill the page above and below.",
+      "altTextStatus": "project_authored_after_visual_review",
+      "deliveryStatus": "bundled_local_image_open_access_cc0",
       "digitalCaptureDate": null,
       "uploadDate": null,
       "publicationDate": null,
@@ -1912,13 +1940,27 @@
       "demoRenderEligibility": {
         "allowed": false,
         "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      },
+      "sizes": [
+        {
+          "width": 330,
+          "url": "../media/media-met-452637-file-480.jpg"
+        },
+        {
+          "width": 825,
+          "url": "../media/media-met-452637-file-1200.jpg"
+        }
+      ],
+      "publicRenderEligibility": {
+        "allowed": true,
+        "reason": "Verified open access (CC0) of The Met; the file was taken in from the museum and described after looking at it, on the owner's instruction of 2026-11-30 (owner input R01)."
       }
     },
     {
       "id": "media-met-452149",
       "type": "image",
       "label": "The combat of Rostam and Ashkbus",
-      "url": "https://images.metmuseum.org/CRDImages/is/original/DP107155.jpg",
+      "url": "../media/media-met-452149-file.jpg",
       "sourceUrl": "https://www.metmuseum.org/art/collection/search/452149",
       "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
       "rights": {
@@ -1951,7 +1993,7 @@
         "calendarStatus": "not_specified_in_catalogue_metadata"
       },
       "spoilerLevel": 6,
-      "status": "external_reference_metadata_verified",
+      "status": "local_file_taken_from_holder",
       "sourceIds": [
         "src-met-452149",
         "src-met-open-access"
@@ -1960,9 +2002,9 @@
       "accessionNumber": "1970.301.40",
       "creditLine": "Gift of Arthur A. Houghton Jr., 1970",
       "caption": "A manuscript painting of the combat of Rostam and Ashkbus, ca. 1525–30.",
-      "altText": "Manuscript painting catalogued as \"The Combat of Rustam and Ashkabus\"; detailed visual description pending image review.",
-      "altTextStatus": "draft_pending_visual_review",
-      "deliveryStatus": "external_reference_only_not_bundled",
+      "altText": "Manuscript painting: on a green hillside, Rostam on foot draws his bow against Ashkbus, who stands beside his fallen red horse with an arrow on the string. Two armies with banners and trumpets watch from the hills above. Panels of Persian script frame the top and bottom.",
+      "altTextStatus": "project_authored_after_visual_review",
+      "deliveryStatus": "bundled_local_image_open_access_cc0",
       "digitalCaptureDate": null,
       "uploadDate": null,
       "publicationDate": null,
@@ -1970,13 +2012,27 @@
       "demoRenderEligibility": {
         "allowed": false,
         "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      },
+      "sizes": [
+        {
+          "width": 328,
+          "url": "../media/media-met-452149-file-480.jpg"
+        },
+        {
+          "width": 820,
+          "url": "../media/media-met-452149-file-1200.jpg"
+        }
+      ],
+      "publicRenderEligibility": {
+        "allowed": true,
+        "reason": "Verified open access (CC0) of The Met; the file was taken in from the museum and described after looking at it, on the owner's instruction of 2026-11-30 (owner input R01)."
       }
     },
     {
       "id": "media-met-452636",
       "type": "image",
       "label": "The combat of Tus and Human",
-      "url": "https://images.metmuseum.org/CRDImages/is/original/DP108560.jpg",
+      "url": "../media/media-met-452636-file.jpg",
       "sourceUrl": "https://www.metmuseum.org/art/collection/search/452636",
       "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
       "rights": {
@@ -2009,7 +2065,7 @@
         "calendarStatus": "not_specified_in_catalogue_metadata"
       },
       "spoilerLevel": 6,
-      "status": "external_reference_metadata_verified",
+      "status": "local_file_taken_from_holder",
       "sourceIds": [
         "src-met-452636",
         "src-met-open-access"
@@ -2018,9 +2074,9 @@
       "accessionNumber": "1974.290.11",
       "creditLine": "Bequest of Monroe C. Gutman, 1974",
       "caption": "A manuscript painting of the combat of Tus and Human, ca. 1330–40.",
-      "altText": "Manuscript painting catalogued as \"The Combat of Tus and Human,\" Folio from a Shahnama (Book of Kings); detailed visual description pending image review.",
-      "altTextStatus": "draft_pending_visual_review",
-      "deliveryStatus": "external_reference_only_not_bundled",
+      "altText": "Manuscript painting: a narrow band at the foot of the page shows two groups of helmeted horsemen charging at each other, one lifting a sword, another holding a round shield. Above, four columns of Persian script fill the page, with a heading in red.",
+      "altTextStatus": "project_authored_after_visual_review",
+      "deliveryStatus": "bundled_local_image_open_access_cc0",
       "digitalCaptureDate": null,
       "uploadDate": null,
       "publicationDate": null,
@@ -2028,6 +2084,20 @@
       "demoRenderEligibility": {
         "allowed": false,
         "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      },
+      "sizes": [
+        {
+          "width": 331,
+          "url": "../media/media-met-452636-file-480.jpg"
+        },
+        {
+          "width": 828,
+          "url": "../media/media-met-452636-file-1200.jpg"
+        }
+      ],
+      "publicRenderEligibility": {
+        "allowed": true,
+        "reason": "Verified open access (CC0) of The Met; the file was taken in from the museum and described after looking at it, on the owner's instruction of 2026-11-30 (owner input R01)."
       }
     }
   ]

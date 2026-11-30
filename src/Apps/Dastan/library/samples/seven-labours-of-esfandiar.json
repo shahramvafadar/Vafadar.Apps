@@ -1515,7 +1515,7 @@
       "id": "media-met-452650",
       "type": "image",
       "label": "Esfandiar’s second labour: the lions",
-      "url": "https://images.metmuseum.org/CRDImages/is/original/DP112110.jpg",
+      "url": "../media/media-met-452650-file.jpg",
       "sourceUrl": "https://www.metmuseum.org/art/collection/search/452650",
       "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
       "rights": {
@@ -1547,7 +1547,7 @@
         "calendarStatus": "not_specified_in_catalogue_metadata"
       },
       "spoilerLevel": 5,
-      "status": "external_reference_metadata_verified",
+      "status": "local_file_taken_from_holder",
       "sourceIds": [
         "src-met-452650",
         "src-met-open-access"
@@ -1556,9 +1556,9 @@
       "accessionNumber": "1974.290.25",
       "creditLine": "Bequest of Monroe C. Gutman, 1974",
       "caption": "A manuscript painting of Esfandiar’s second labour: the lions, ca. 1330–40.",
-      "altText": "Manuscript painting catalogued as \"Isfandiyar's Second Course: He Slays the Lions\"; detailed visual description pending image review.",
-      "altTextStatus": "draft_pending_visual_review",
-      "deliveryStatus": "external_reference_only_not_bundled",
+      "altText": "Manuscript painting: Esfandiar, in red armour on a black horse, thrusts a sword into one of two yellow lions beneath a red-trunked tree, while the other lion turns toward him. Columns of Persian script fill the page above and below the narrow scene.",
+      "altTextStatus": "project_authored_after_visual_review",
+      "deliveryStatus": "bundled_local_image_open_access_cc0",
       "digitalCaptureDate": null,
       "uploadDate": null,
       "publicationDate": null,
@@ -1566,13 +1566,27 @@
       "demoRenderEligibility": {
         "allowed": false,
         "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      },
+      "sizes": [
+        {
+          "width": 335,
+          "url": "../media/media-met-452650-file-480.jpg"
+        },
+        {
+          "width": 837,
+          "url": "../media/media-met-452650-file-1200.jpg"
+        }
+      ],
+      "publicRenderEligibility": {
+        "allowed": true,
+        "reason": "Verified open access (CC0) of The Met; the file was taken in from the museum and described after looking at it, on the owner's instruction of 2026-11-30 (owner input R01)."
       }
     },
     {
       "id": "media-met-452651",
       "type": "image",
       "label": "Esfandiar’s third labour: the dragon",
-      "url": "https://images.metmuseum.org/CRDImages/is/original/DP108574.jpg",
+      "url": "../media/media-met-452651-file.jpg",
       "sourceUrl": "https://www.metmuseum.org/art/collection/search/452651",
       "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
       "rights": {
@@ -1605,7 +1619,7 @@
         "calendarStatus": "not_specified_in_catalogue_metadata"
       },
       "spoilerLevel": 5,
-      "status": "external_reference_metadata_verified",
+      "status": "local_file_taken_from_holder",
       "sourceIds": [
         "src-met-452651",
         "src-met-open-access"
@@ -1614,9 +1628,9 @@
       "accessionNumber": "1974.290.26",
       "creditLine": "Bequest of Monroe C. Gutman, 1974",
       "caption": "A manuscript painting of Esfandiar’s third labour: the dragon, ca. 1330–40.",
-      "altText": "Manuscript painting catalogued as \"Isfandiyar's Third Course: He Slays a Dragon\"; detailed visual description pending image review.",
-      "altTextStatus": "draft_pending_visual_review",
-      "deliveryStatus": "external_reference_only_not_bundled",
+      "altText": "A folio painting on a red ground: Esfandiar, in mail armour, rides a black horse toward the right side of a great coiling dragon, whose pale scaly body twists across the left of the scene. Columns of Persian script fill the page above and below.",
+      "altTextStatus": "project_authored_after_visual_review",
+      "deliveryStatus": "bundled_local_image_open_access_cc0",
       "digitalCaptureDate": null,
       "uploadDate": null,
       "publicationDate": null,
@@ -1624,13 +1638,27 @@
       "demoRenderEligibility": {
         "allowed": false,
         "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      },
+      "sizes": [
+        {
+          "width": 334,
+          "url": "../media/media-met-452651-file-480.jpg"
+        },
+        {
+          "width": 836,
+          "url": "../media/media-met-452651-file-1200.jpg"
+        }
+      ],
+      "publicRenderEligibility": {
+        "allowed": true,
+        "reason": "Verified open access (CC0) of The Met; the file was taken in from the museum and described after looking at it, on the owner's instruction of 2026-11-30 (owner input R01)."
       }
     },
     {
       "id": "media-met-452160",
       "type": "image",
       "label": "Esfandiar’s third labour: the dragon",
-      "url": "https://images.metmuseum.org/CRDImages/is/original/DP107166.jpg",
+      "url": "../media/media-met-452160-file.jpg",
       "sourceUrl": "https://www.metmuseum.org/art/collection/search/452160",
       "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
       "rights": {
@@ -1663,7 +1691,7 @@
         "calendarStatus": "not_specified_in_catalogue_metadata"
       },
       "spoilerLevel": 5,
-      "status": "external_reference_metadata_verified",
+      "status": "local_file_taken_from_holder",
       "sourceIds": [
         "src-met-452160",
         "src-met-open-access"
@@ -1672,9 +1700,9 @@
       "accessionNumber": "1970.301.51",
       "creditLine": "Gift of Arthur A. Houghton Jr., 1970",
       "caption": "A manuscript painting of Esfandiar’s third labour: the dragon, ca. 1530.",
-      "altText": "Manuscript painting catalogued as \"Isfandiyar's Third Course: He Slays a Dragon\"; detailed visual description pending image review.",
-      "altTextStatus": "draft_pending_visual_review",
-      "deliveryStatus": "external_reference_only_not_bundled",
+      "altText": "Manuscript painting: a dark green dragon rears from swirling pale rocks at left toward a horse-drawn carriage with a large wheel, with Esfandiar inside; the horses carry spears. Mounted warriors and a standing figure wait on the hill at upper right. Panels of Persian script frame the scene.",
+      "altTextStatus": "project_authored_after_visual_review",
+      "deliveryStatus": "bundled_local_image_open_access_cc0",
       "digitalCaptureDate": null,
       "uploadDate": null,
       "publicationDate": null,
@@ -1682,13 +1710,27 @@
       "demoRenderEligibility": {
         "allowed": false,
         "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      },
+      "sizes": [
+        {
+          "width": 326,
+          "url": "../media/media-met-452160-file-480.jpg"
+        },
+        {
+          "width": 814,
+          "url": "../media/media-met-452160-file-1200.jpg"
+        }
+      ],
+      "publicRenderEligibility": {
+        "allowed": true,
+        "reason": "Verified open access (CC0) of The Met; the file was taken in from the museum and described after looking at it, on the owner's instruction of 2026-11-30 (owner input R01)."
       }
     },
     {
       "id": "media-met-452652",
       "type": "image",
       "label": "Esfandiar’s fourth labour: the sorceress",
-      "url": "https://images.metmuseum.org/CRDImages/is/original/DP108575.jpg",
+      "url": "../media/media-met-452652-file.jpg",
       "sourceUrl": "https://www.metmuseum.org/art/collection/search/452652",
       "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
       "rights": {
@@ -1721,7 +1763,7 @@
         "calendarStatus": "not_specified_in_catalogue_metadata"
       },
       "spoilerLevel": 5,
-      "status": "external_reference_metadata_verified",
+      "status": "local_file_taken_from_holder",
       "sourceIds": [
         "src-met-452652",
         "src-met-open-access"
@@ -1730,9 +1772,9 @@
       "accessionNumber": "1974.290.27",
       "creditLine": "Bequest of Monroe C. Gutman, 1974",
       "caption": "A manuscript painting of Esfandiar’s fourth labour: the sorceress, ca. 1330–40.",
-      "altText": "Manuscript painting catalogued as \"Isfandiyar's Fourth Course: He Slays a Sorceress\"; detailed visual description pending image review.",
-      "altTextStatus": "draft_pending_visual_review",
-      "deliveryStatus": "external_reference_only_not_bundled",
+      "altText": "Manuscript painting: Esfandiar sits beneath a tree playing a lute while a woman in a purple robe and veil stands before him; a saddled black horse waits at the left and a white bird rests in a small pool. Columns of Persian script fill the page above and below, with a red heading.",
+      "altTextStatus": "project_authored_after_visual_review",
+      "deliveryStatus": "bundled_local_image_open_access_cc0",
       "digitalCaptureDate": null,
       "uploadDate": null,
       "publicationDate": null,
@@ -1740,13 +1782,27 @@
       "demoRenderEligibility": {
         "allowed": false,
         "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      },
+      "sizes": [
+        {
+          "width": 348,
+          "url": "../media/media-met-452652-file-480.jpg"
+        },
+        {
+          "width": 870,
+          "url": "../media/media-met-452652-file-1200.jpg"
+        }
+      ],
+      "publicRenderEligibility": {
+        "allowed": true,
+        "reason": "Verified open access (CC0) of The Met; the file was taken in from the museum and described after looking at it, on the owner's instruction of 2026-11-30 (owner input R01)."
       }
     },
     {
       "id": "media-met-452161",
       "type": "image",
       "label": "Esfandiar’s fourth labour: the sorceress",
-      "url": "https://images.metmuseum.org/CRDImages/is/original/DP107167.jpg",
+      "url": "../media/media-met-452161-file.jpg",
       "sourceUrl": "https://www.metmuseum.org/art/collection/search/452161",
       "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
       "rights": {
@@ -1779,7 +1835,7 @@
         "calendarStatus": "not_specified_in_catalogue_metadata"
       },
       "spoilerLevel": 5,
-      "status": "external_reference_metadata_verified",
+      "status": "local_file_taken_from_holder",
       "sourceIds": [
         "src-met-452161",
         "src-met-open-access"
@@ -1788,9 +1844,9 @@
       "accessionNumber": "1970.301.52",
       "creditLine": "Gift of Arthur A. Houghton Jr., 1970",
       "caption": "A manuscript painting of Esfandiar’s fourth labour: the sorceress, ca. 1525–30.",
-      "altText": "Manuscript painting catalogued as \"Isfandiyar's Fourth Course: He Slays a Sorceress\"; detailed visual description pending image review.",
-      "altTextStatus": "draft_pending_visual_review",
-      "deliveryStatus": "external_reference_only_not_bundled",
+      "altText": "A folio painting: in a rocky lilac landscape, Esfandiar in armour stands over a slain figure lying face down by a dark stream, while companions watch and mounted soldiers with banners gather at right. A musical instrument and a vessel rest by the rocks. Persian script frames the scene.",
+      "altTextStatus": "project_authored_after_visual_review",
+      "deliveryStatus": "bundled_local_image_open_access_cc0",
       "digitalCaptureDate": null,
       "uploadDate": null,
       "publicationDate": null,
@@ -1798,13 +1854,27 @@
       "demoRenderEligibility": {
         "allowed": false,
         "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      },
+      "sizes": [
+        {
+          "width": 320,
+          "url": "../media/media-met-452161-file-480.jpg"
+        },
+        {
+          "width": 800,
+          "url": "../media/media-met-452161-file-1200.jpg"
+        }
+      ],
+      "publicRenderEligibility": {
+        "allowed": true,
+        "reason": "Verified open access (CC0) of The Met; the file was taken in from the museum and described after looking at it, on the owner's instruction of 2026-11-30 (owner input R01)."
       }
     },
     {
       "id": "media-met-452653",
       "type": "image",
       "label": "Esfandiar’s fifth labour: the Simorgh",
-      "url": "https://images.metmuseum.org/CRDImages/is/original/DP108576.jpg",
+      "url": "../media/media-met-452653-file.jpg",
       "sourceUrl": "https://www.metmuseum.org/art/collection/search/452653",
       "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
       "rights": {
@@ -1837,7 +1907,7 @@
         "calendarStatus": "not_specified_in_catalogue_metadata"
       },
       "spoilerLevel": 5,
-      "status": "external_reference_metadata_verified",
+      "status": "local_file_taken_from_holder",
       "sourceIds": [
         "src-met-452653",
         "src-met-open-access"
@@ -1846,9 +1916,9 @@
       "accessionNumber": "1974.290.28",
       "creditLine": "Bequest of Monroe C. Gutman, 1974",
       "caption": "A manuscript painting of Esfandiar’s fifth labour: the Simorgh, ca. 1330–40.",
-      "altText": "Manuscript painting catalogued as \"Isfandiyar's Fifth Course: He Slays the Simurgh\"; detailed visual description pending image review.",
-      "altTextStatus": "draft_pending_visual_review",
-      "deliveryStatus": "external_reference_only_not_bundled",
+      "altText": "A folio painting on a deep blue ground: Esfandiar, in a helmet and mail, sits inside a wheeled box drawn by a black horse, beneath a tree with gold leaves. At the right, the Simorgh, a huge bird with flame-like red and gold feathers, swoops toward him. A large heading and columns of Persian script fill the page above.",
+      "altTextStatus": "project_authored_after_visual_review",
+      "deliveryStatus": "bundled_local_image_open_access_cc0",
       "digitalCaptureDate": null,
       "uploadDate": null,
       "publicationDate": null,
@@ -1856,6 +1926,20 @@
       "demoRenderEligibility": {
         "allowed": false,
         "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      },
+      "sizes": [
+        {
+          "width": 328,
+          "url": "../media/media-met-452653-file-480.jpg"
+        },
+        {
+          "width": 820,
+          "url": "../media/media-met-452653-file-1200.jpg"
+        }
+      ],
+      "publicRenderEligibility": {
+        "allowed": true,
+        "reason": "Verified open access (CC0) of The Met; the file was taken in from the museum and described after looking at it, on the owner's instruction of 2026-11-30 (owner input R01)."
       }
     },
     {
@@ -1880,7 +1964,7 @@
       "depictedContext": {
         "kind": "later_artwork_of_literary_narrative",
         "worldId": "world-shahnameh",
-        "scope": "A later manuscript painting of a scene of this story, catalogued by the museum as “Fifth Joust, The Death of Simurgh by the Hands of Isfandiyar”.",
+        "scope": "A folio of text of this story, catalogued by the museum as “Fifth Joust, The Death of Simurgh by the Hands of Isfandiyar”; both of its sides, as the museum shows them, hold verse and decorated margins only, no painting.",
         "calendarDate": null
       },
       "creationDate": {
@@ -1895,7 +1979,7 @@
         "calendarStatus": "not_specified_in_catalogue_metadata"
       },
       "spoilerLevel": 5,
-      "status": "external_reference_metadata_verified",
+      "status": "external_reference_metadata_verified_text_folio",
       "sourceIds": [
         "src-met-699516",
         "src-met-open-access"
@@ -1903,9 +1987,9 @@
       "catalogTitle": "\"Fifth Joust, The Death of Simurgh by the Hands of Isfandiyar,\" Folio from a Shahnama (Book of Kings)",
       "accessionNumber": "2015.796.54",
       "creditLine": "Bequest of Carolyn Kane, 2015",
-      "caption": "A manuscript painting of Esfandiar’s fifth labour: the death of the Simorgh, 16th century.",
-      "altText": "Manuscript painting catalogued as \"Fifth Joust, The Death of Simurgh by the Hands of Isfandiyar,\" Folio from a Shahnama (Book of Kings); detailed visual description pending image review.",
-      "altTextStatus": "draft_pending_visual_review",
+      "caption": "A folio of text from a manuscript of the Shahnameh with the verses of Esfandiar’s fifth labour, the death of the Simorgh; neither side of it holds a painting, 16th century.",
+      "altText": "A manuscript folio without a painting: four columns of Persian verse with a small heading panel, set within wide margins decorated with gold drawings of flowers and scrolling vines.",
+      "altTextStatus": "project_authored_after_visual_review",
       "deliveryStatus": "external_reference_only_not_bundled",
       "digitalCaptureDate": null,
       "uploadDate": null,
@@ -1920,7 +2004,7 @@
       "id": "media-met-452162",
       "type": "image",
       "label": "Esfandiar’s sixth labour: through the snow",
-      "url": "https://images.metmuseum.org/CRDImages/is/original/DP107168.jpg",
+      "url": "../media/media-met-452162-file.jpg",
       "sourceUrl": "https://www.metmuseum.org/art/collection/search/452162",
       "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
       "rights": {
@@ -1952,7 +2036,7 @@
         "calendarStatus": "not_specified_in_catalogue_metadata"
       },
       "spoilerLevel": 5,
-      "status": "external_reference_metadata_verified",
+      "status": "local_file_taken_from_holder",
       "sourceIds": [
         "src-met-452162",
         "src-met-open-access"
@@ -1961,9 +2045,9 @@
       "accessionNumber": "1970.301.53",
       "creditLine": "Gift of Arthur A. Houghton Jr., 1970",
       "caption": "A manuscript painting of Esfandiar’s sixth labour: through the snow, ca. 1525–30.",
-      "altText": "Manuscript painting catalogued as \"Isfandiyar's Sixth Course: He Comes Through the Snow\"; detailed visual description pending image review.",
-      "altTextStatus": "draft_pending_visual_review",
-      "deliveryStatus": "external_reference_only_not_bundled",
+      "altText": "Manuscript painting: a camp of domed tents in a grey, snow-covered landscape, with camels and a horse at the edges; men struggle against the cold, some huddling by a small fire and others raising their hands. Snow lies on the slope at the upper right. Panels of Persian script frame the top and bottom.",
+      "altTextStatus": "project_authored_after_visual_review",
+      "deliveryStatus": "bundled_local_image_open_access_cc0",
       "digitalCaptureDate": null,
       "uploadDate": null,
       "publicationDate": null,
@@ -1971,6 +2055,20 @@
       "demoRenderEligibility": {
         "allowed": false,
         "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      },
+      "sizes": [
+        {
+          "width": 329,
+          "url": "../media/media-met-452162-file-480.jpg"
+        },
+        {
+          "width": 822,
+          "url": "../media/media-met-452162-file-1200.jpg"
+        }
+      ],
+      "publicRenderEligibility": {
+        "allowed": true,
+        "reason": "Verified open access (CC0) of The Met; the file was taken in from the museum and described after looking at it, on the owner's instruction of 2026-11-30 (owner input R01)."
       }
     }
   ]

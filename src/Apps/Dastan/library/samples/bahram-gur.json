@@ -1562,7 +1562,7 @@
       "id": "media-met-451411",
       "type": "image",
       "label": "Bahram Gur hunting with Azadeh",
-      "url": "https://images.metmuseum.org/CRDImages/is/original/DT200631.jpg",
+      "url": "../media/media-met-451411-file.jpg",
       "sourceUrl": "https://www.metmuseum.org/art/collection/search/451411",
       "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
       "rights": {
@@ -1594,7 +1594,7 @@
         "calendarStatus": "not_specified_in_catalogue_metadata"
       },
       "spoilerLevel": 0,
-      "status": "external_reference_metadata_verified",
+      "status": "local_file_taken_from_holder",
       "sourceIds": [
         "src-met-451411",
         "src-met-open-access"
@@ -1603,9 +1603,9 @@
       "accessionNumber": "57.51.32",
       "creditLine": "Cora Timken Burnett Collection of Persian Miniatures and Other Persian Art Objects, Bequest of Cora Timken Burnett, 1956",
       "caption": "A manuscript painting of Bahram Gur hunting with Azadeh, dated 753 AH/1352 CE.",
-      "altText": "Manuscript painting catalogued as \"Bahram Gur Hunting with Azada\"; detailed visual description pending image review.",
-      "altTextStatus": "draft_pending_visual_review",
-      "deliveryStatus": "external_reference_only_not_bundled",
+      "altText": "Manuscript painting: on a red ground, Bahram Gur rides a camel and draws his bow, while Azadeh lies fallen beneath the camel's feet. A deer stands among the rocks at left and birds sit in a tree at right. Columns of Persian script fill the page above and below the painting.",
+      "altTextStatus": "project_authored_after_visual_review",
+      "deliveryStatus": "bundled_local_image_open_access_cc0",
       "digitalCaptureDate": null,
       "uploadDate": null,
       "publicationDate": null,
@@ -1613,13 +1613,27 @@
       "demoRenderEligibility": {
         "allowed": false,
         "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      },
+      "sizes": [
+        {
+          "width": 353,
+          "url": "../media/media-met-451411-file-480.jpg"
+        },
+        {
+          "width": 882,
+          "url": "../media/media-met-451411-file-1200.jpg"
+        }
+      ],
+      "publicRenderEligibility": {
+        "allowed": true,
+        "reason": "Verified open access (CC0) of The Met; the file was taken in from the museum and described after looking at it, on the owner's instruction of 2026-11-30 (owner input R01)."
       }
     },
     {
       "id": "media-met-452046",
       "type": "image",
       "label": "Bahram Gur and the daughters of Barzin",
-      "url": "https://images.metmuseum.org/CRDImages/is/original/DP159353.jpg",
+      "url": "../media/media-met-452046-file.jpg",
       "sourceUrl": "https://www.metmuseum.org/art/collection/search/452046",
       "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
       "rights": {
@@ -1651,7 +1665,7 @@
         "calendarStatus": "not_specified_in_catalogue_metadata"
       },
       "spoilerLevel": 0,
-      "status": "external_reference_metadata_verified",
+      "status": "local_file_taken_from_holder",
       "sourceIds": [
         "src-met-452046",
         "src-met-open-access"
@@ -1660,9 +1674,9 @@
       "accessionNumber": "69.74.6",
       "creditLine": "Rogers Fund, 1969",
       "caption": "A manuscript painting of Bahram Gur and the daughters of Barzin, 1300–1330.",
-      "altText": "Manuscript painting catalogued as \"Bahram Gur Entertained by the Daughters of Barzin\"; detailed visual description pending image review.",
-      "altTextStatus": "draft_pending_visual_review",
-      "deliveryStatus": "external_reference_only_not_bundled",
+      "altText": "Manuscript painting: Bahram Gur, crowned and in gold, sits beneath flowering trees on a gold ground while the daughters of Barzin entertain him, one dancing and others playing music; attendants stand at the left. Columns of Persian script fill the page above and below.",
+      "altTextStatus": "project_authored_after_visual_review",
+      "deliveryStatus": "bundled_local_image_open_access_cc0",
       "digitalCaptureDate": null,
       "uploadDate": null,
       "publicationDate": null,
@@ -1670,13 +1684,27 @@
       "demoRenderEligibility": {
         "allowed": false,
         "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      },
+      "sizes": [
+        {
+          "width": 389,
+          "url": "../media/media-met-452046-file-480.jpg"
+        },
+        {
+          "width": 972,
+          "url": "../media/media-met-452046-file-1200.jpg"
+        }
+      ],
+      "publicRenderEligibility": {
+        "allowed": true,
+        "reason": "Verified open access (CC0) of The Met; the file was taken in from the museum and described after looking at it, on the owner's instruction of 2026-11-30 (owner input R01)."
       }
     },
     {
       "id": "media-met-452660",
       "type": "image",
       "label": "Bahram Gur hunts the onager",
-      "url": "https://images.metmuseum.org/CRDImages/is/original/DP108582.jpg",
+      "url": "../media/media-met-452660-file.jpg",
       "sourceUrl": "https://www.metmuseum.org/art/collection/search/452660",
       "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
       "rights": {
@@ -1708,7 +1736,7 @@
         "calendarStatus": "not_specified_in_catalogue_metadata"
       },
       "spoilerLevel": 0,
-      "status": "external_reference_metadata_verified",
+      "status": "local_file_taken_from_holder",
       "sourceIds": [
         "src-met-452660",
         "src-met-open-access"
@@ -1717,9 +1745,9 @@
       "accessionNumber": "1974.290.35",
       "creditLine": "Bequest of Monroe C. Gutman, 1974",
       "caption": "A manuscript painting of Bahram Gur hunts the onager, ca. 1330–40.",
-      "altText": "Manuscript painting catalogued as \"Bahram Gur Hunts the Onager\"; detailed visual description pending image review.",
-      "altTextStatus": "draft_pending_visual_review",
-      "deliveryStatus": "external_reference_only_not_bundled",
+      "altText": "Manuscript painting: below four columns of Persian script, a small scene shows a tan onager collapsing under a flowering tree, pierced by arrows, beside a stream. At the edge, a rider's head in a cap is partly visible; further text panels cut into the painting.",
+      "altTextStatus": "project_authored_after_visual_review",
+      "deliveryStatus": "bundled_local_image_open_access_cc0",
       "digitalCaptureDate": null,
       "uploadDate": null,
       "publicationDate": null,
@@ -1727,13 +1755,27 @@
       "demoRenderEligibility": {
         "allowed": false,
         "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      },
+      "sizes": [
+        {
+          "width": 327,
+          "url": "../media/media-met-452660-file-480.jpg"
+        },
+        {
+          "width": 817,
+          "url": "../media/media-met-452660-file-1200.jpg"
+        }
+      ],
+      "publicRenderEligibility": {
+        "allowed": true,
+        "reason": "Verified open access (CC0) of The Met; the file was taken in from the museum and described after looking at it, on the owner's instruction of 2026-11-30 (owner input R01)."
       }
     },
     {
       "id": "media-met-452171",
       "type": "image",
       "label": "Bahram Gur pins the coupling onagers",
-      "url": "https://images.metmuseum.org/CRDImages/is/original/DP107175.jpg",
+      "url": "../media/media-met-452171-file.jpg",
       "sourceUrl": "https://www.metmuseum.org/art/collection/search/452171",
       "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
       "rights": {
@@ -1765,7 +1807,7 @@
         "calendarStatus": "not_specified_in_catalogue_metadata"
       },
       "spoilerLevel": 1,
-      "status": "external_reference_metadata_verified",
+      "status": "local_file_taken_from_holder",
       "sourceIds": [
         "src-met-452171",
         "src-met-open-access"
@@ -1774,9 +1816,9 @@
       "accessionNumber": "1970.301.62",
       "creditLine": "Gift of Arthur A. Houghton Jr., 1970",
       "caption": "A manuscript painting of Bahram Gur pins the coupling onagers, ca. 1530–35.",
-      "altText": "Manuscript painting catalogued as \"Bahram Gur Pins the Coupling Onagers\"; detailed visual description pending image review.",
-      "altTextStatus": "draft_pending_visual_review",
-      "deliveryStatus": "external_reference_only_not_bundled",
+      "altText": "A folio painting: Bahram Gur, bow in hand, gallops on a dark red horse across a pale blue plain among running onagers. Mounted companions watch from the left and from a rocky hill under a gold sky, beside a tree and a winding stream. Panels of Persian verse sit at the top right and along the bottom.",
+      "altTextStatus": "project_authored_after_visual_review",
+      "deliveryStatus": "bundled_local_image_open_access_cc0",
       "digitalCaptureDate": null,
       "uploadDate": null,
       "publicationDate": null,
@@ -1784,13 +1826,27 @@
       "demoRenderEligibility": {
         "allowed": false,
         "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      },
+      "sizes": [
+        {
+          "width": 322,
+          "url": "../media/media-met-452171-file-480.jpg"
+        },
+        {
+          "width": 804,
+          "url": "../media/media-met-452171-file-1200.jpg"
+        }
+      ],
+      "publicRenderEligibility": {
+        "allowed": true,
+        "reason": "Verified open access (CC0) of The Met; the file was taken in from the museum and described after looking at it, on the owner's instruction of 2026-11-30 (owner input R01)."
       }
     },
     {
       "id": "media-met-452661",
       "type": "image",
       "label": "Bahram Gur slays a dragon",
-      "url": "https://images.metmuseum.org/CRDImages/is/original/DP108583.jpg",
+      "url": "../media/media-met-452661-file.jpg",
       "sourceUrl": "https://www.metmuseum.org/art/collection/search/452661",
       "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
       "rights": {
@@ -1822,7 +1878,7 @@
         "calendarStatus": "not_specified_in_catalogue_metadata"
       },
       "spoilerLevel": 4,
-      "status": "external_reference_metadata_verified",
+      "status": "local_file_taken_from_holder",
       "sourceIds": [
         "src-met-452661",
         "src-met-open-access"
@@ -1831,9 +1887,9 @@
       "accessionNumber": "1974.290.36",
       "creditLine": "Bequest of Monroe C. Gutman, 1974",
       "caption": "A manuscript painting of Bahram Gur slays a dragon, ca. 1330–40.",
-      "altText": "Manuscript painting catalogued as \"Bahram Gur Slays a Dragon\"; detailed visual description pending image review.",
-      "altTextStatus": "draft_pending_visual_review",
-      "deliveryStatus": "external_reference_only_not_bundled",
+      "altText": "Manuscript painting: Bahram Gur, in a blue robe, drives his sword into a coiled dragon beneath a tree, while his grey horse waits at right. A pale damaged patch covers part of the dragon. Columns of Persian script and a heading surround the narrow painting.",
+      "altTextStatus": "project_authored_after_visual_review",
+      "deliveryStatus": "bundled_local_image_open_access_cc0",
       "digitalCaptureDate": null,
       "uploadDate": null,
       "publicationDate": null,
@@ -1841,13 +1897,27 @@
       "demoRenderEligibility": {
         "allowed": false,
         "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      },
+      "sizes": [
+        {
+          "width": 332,
+          "url": "../media/media-met-452661-file-480.jpg"
+        },
+        {
+          "width": 830,
+          "url": "../media/media-met-452661-file-1200.jpg"
+        }
+      ],
+      "publicRenderEligibility": {
+        "allowed": true,
+        "reason": "Verified open access (CC0) of The Met; the file was taken in from the museum and described after looking at it, on the owner's instruction of 2026-11-30 (owner input R01)."
       }
     },
     {
       "id": "media-met-452763",
       "type": "image",
       "label": "Bahram Gur slays the dragon",
-      "url": "https://images.metmuseum.org/CRDImages/is/original/DP215769.jpg",
+      "url": "../media/media-met-452763-file.jpg",
       "sourceUrl": "https://www.metmuseum.org/art/collection/search/452763",
       "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
       "rights": {
@@ -1879,7 +1949,7 @@
         "calendarStatus": "not_specified_in_catalogue_metadata"
       },
       "spoilerLevel": 4,
-      "status": "external_reference_metadata_verified",
+      "status": "local_file_taken_from_holder",
       "sourceIds": [
         "src-met-452763",
         "src-met-open-access"
@@ -1888,9 +1958,9 @@
       "accessionNumber": "1975.192.22",
       "creditLine": "Gift of Richard Ettinghausen, 1975",
       "caption": "A manuscript painting of Bahram Gur slays the dragon, second half 17th century.",
-      "altText": "Manuscript painting catalogued as \"Bahram Gur Slays the Dragon\"; detailed visual description pending image review.",
-      "altTextStatus": "draft_pending_visual_review",
-      "deliveryStatus": "external_reference_only_not_bundled",
+      "altText": "Manuscript painting: Bahram Gur, in an orange coat, gallops on a black horse with his bow while an orange spotted dragon, pierced by an arrow, writhes on the ground below. Animals peer from rocky hills behind; panels of Persian script run along the top and right side.",
+      "altTextStatus": "project_authored_after_visual_review",
+      "deliveryStatus": "bundled_local_image_open_access_cc0",
       "digitalCaptureDate": null,
       "uploadDate": null,
       "publicationDate": null,
@@ -1898,13 +1968,27 @@
       "demoRenderEligibility": {
         "allowed": false,
         "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      },
+      "sizes": [
+        {
+          "width": 291,
+          "url": "../media/media-met-452763-file-480.jpg"
+        },
+        {
+          "width": 728,
+          "url": "../media/media-met-452763-file-1200.jpg"
+        }
+      ],
+      "publicRenderEligibility": {
+        "allowed": true,
+        "reason": "Verified open access (CC0) of The Met; the file was taken in from the museum and described after looking at it, on the owner's instruction of 2026-11-30 (owner input R01)."
       }
     },
     {
       "id": "media-met-452174",
       "type": "image",
       "label": "Bahram Gur slays the rhino-wolf",
-      "url": "https://images.metmuseum.org/CRDImages/is/original/DP107178.jpg",
+      "url": "../media/media-met-452174-file.jpg",
       "sourceUrl": "https://www.metmuseum.org/art/collection/search/452174",
       "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
       "rights": {
@@ -1936,7 +2020,7 @@
         "calendarStatus": "not_specified_in_catalogue_metadata"
       },
       "spoilerLevel": 4,
-      "status": "external_reference_metadata_verified",
+      "status": "local_file_taken_from_holder",
       "sourceIds": [
         "src-met-452174",
         "src-met-open-access"
@@ -1945,9 +2029,9 @@
       "accessionNumber": "1970.301.65",
       "creditLine": "Gift of Arthur A. Houghton Jr., 1970",
       "caption": "A manuscript painting of Bahram Gur slays the rhino-wolf, ca. 1530–35.",
-      "altText": "Manuscript painting catalogued as \"Bahram Gur Slays the Rhino-Wolf\"; detailed visual description pending image review.",
-      "altTextStatus": "draft_pending_visual_review",
-      "deliveryStatus": "external_reference_only_not_bundled",
+      "altText": "A folio painting: Bahram Gur, on a galloping chestnut horse, shoots an arrow into a dark horned beast with flame-like markings that bursts out beyond the frame. Companions on horseback watch from the hills above; panels of Persian script sit at top and bottom, within a gold-flecked margin.",
+      "altTextStatus": "project_authored_after_visual_review",
+      "deliveryStatus": "bundled_local_image_open_access_cc0",
       "digitalCaptureDate": null,
       "uploadDate": null,
       "publicationDate": null,
@@ -1955,13 +2039,27 @@
       "demoRenderEligibility": {
         "allowed": false,
         "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      },
+      "sizes": [
+        {
+          "width": 326,
+          "url": "../media/media-met-452174-file-480.jpg"
+        },
+        {
+          "width": 814,
+          "url": "../media/media-met-452174-file-1200.jpg"
+        }
+      ],
+      "publicRenderEligibility": {
+        "allowed": true,
+        "reason": "Verified open access (CC0) of The Met; the file was taken in from the museum and described after looking at it, on the owner's instruction of 2026-11-30 (owner input R01)."
       }
     },
     {
       "id": "media-met-452172",
       "type": "image",
       "label": "Bahram Gur advances by stealth against the Khaqan",
-      "url": "https://images.metmuseum.org/CRDImages/is/original/DP107176.jpg",
+      "url": "../media/media-met-452172-file.jpg",
       "sourceUrl": "https://www.metmuseum.org/art/collection/search/452172",
       "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
       "rights": {
@@ -1994,7 +2092,7 @@
         "calendarStatus": "not_specified_in_catalogue_metadata"
       },
       "spoilerLevel": 4,
-      "status": "external_reference_metadata_verified",
+      "status": "local_file_taken_from_holder",
       "sourceIds": [
         "src-met-452172",
         "src-met-open-access"
@@ -2003,9 +2101,9 @@
       "accessionNumber": "1970.301.63",
       "creditLine": "Gift of Arthur A. Houghton Jr., 1970",
       "caption": "A manuscript painting of Bahram Gur advances by stealth against the Khaqan, ca. 1530–35.",
-      "altText": "Manuscript painting catalogued as \"Bahram Gur Advances by Stealth against the Khaqan,\" Folio 577v  from the Shahnama (Book of Kings) of Shah Tahmasp; detailed visual description pending image review.",
-      "altTextStatus": "draft_pending_visual_review",
-      "deliveryStatus": "external_reference_only_not_bundled",
+      "altText": "A folio painting: Bahram Gur, crowned and holding a mace, rides a chestnut horse at the centre of a column of horsemen. Soldiers with banners and spears crowd behind a pale blue hill, and men on foot stand at the left. Panels of Persian verse run across the top and bottom of the painting.",
+      "altTextStatus": "project_authored_after_visual_review",
+      "deliveryStatus": "bundled_local_image_open_access_cc0",
       "digitalCaptureDate": null,
       "uploadDate": null,
       "publicationDate": null,
@@ -2013,13 +2111,27 @@
       "demoRenderEligibility": {
         "allowed": false,
         "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      },
+      "sizes": [
+        {
+          "width": 320,
+          "url": "../media/media-met-452172-file-480.jpg"
+        },
+        {
+          "width": 801,
+          "url": "../media/media-met-452172-file-1200.jpg"
+        }
+      ],
+      "publicRenderEligibility": {
+        "allowed": true,
+        "reason": "Verified open access (CC0) of The Met; the file was taken in from the museum and described after looking at it, on the owner's instruction of 2026-11-30 (owner input R01)."
       }
     },
     {
       "id": "media-met-452173",
       "type": "image",
       "label": "The Khaqan captive before Bahram Gur",
-      "url": "https://images.metmuseum.org/CRDImages/is/original/DP107177.jpg",
+      "url": "../media/media-met-452173-file.jpg",
       "sourceUrl": "https://www.metmuseum.org/art/collection/search/452173",
       "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
       "rights": {
@@ -2052,7 +2164,7 @@
         "calendarStatus": "not_specified_in_catalogue_metadata"
       },
       "spoilerLevel": 4,
-      "status": "external_reference_metadata_verified",
+      "status": "local_file_taken_from_holder",
       "sourceIds": [
         "src-met-452173",
         "src-met-open-access"
@@ -2061,9 +2173,9 @@
       "accessionNumber": "1970.301.64",
       "creditLine": "Gift of Arthur A. Houghton Jr., 1970",
       "caption": "A manuscript painting of the Khaqan captive before Bahram Gur, ca. 1530–35.",
-      "altText": "Manuscript painting catalogued as \"The Khaqan Captive Before Bahram Gur\"; detailed visual description pending image review.",
-      "altTextStatus": "draft_pending_visual_review",
-      "deliveryStatus": "external_reference_only_not_bundled",
+      "altText": "Manuscript painting: on a lilac plain, the captive Khaqan in a long robe is led on foot among soldiers with spears, while horsemen in patterned armour ride past and archers shoot from the rocks above. Panels of Persian script sit above the painting, within a wide gold-flecked margin.",
+      "altTextStatus": "project_authored_after_visual_review",
+      "deliveryStatus": "bundled_local_image_open_access_cc0",
       "digitalCaptureDate": null,
       "uploadDate": null,
       "publicationDate": null,
@@ -2071,13 +2183,27 @@
       "demoRenderEligibility": {
         "allowed": false,
         "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      },
+      "sizes": [
+        {
+          "width": 326,
+          "url": "../media/media-met-452173-file-480.jpg"
+        },
+        {
+          "width": 814,
+          "url": "../media/media-met-452173-file-1200.jpg"
+        }
+      ],
+      "publicRenderEligibility": {
+        "allowed": true,
+        "reason": "Verified open access (CC0) of The Met; the file was taken in from the museum and described after looking at it, on the owner's instruction of 2026-11-30 (owner input R01)."
       }
     },
     {
       "id": "media-met-449005",
       "type": "image",
       "label": "Bahram Gur wrestles at the court of Shangal",
-      "url": "https://images.metmuseum.org/CRDImages/is/original/DP215667.jpg",
+      "url": "../media/media-met-449005-file.jpg",
       "sourceUrl": "https://www.metmuseum.org/art/collection/search/449005",
       "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
       "rights": {
@@ -2110,7 +2236,7 @@
         "calendarStatus": "not_specified_in_catalogue_metadata"
       },
       "spoilerLevel": 4,
-      "status": "external_reference_metadata_verified",
+      "status": "local_file_taken_from_holder",
       "sourceIds": [
         "src-met-449005",
         "src-met-open-access"
@@ -2119,9 +2245,9 @@
       "accessionNumber": "34.24.6",
       "creditLine": "Purchase, Joseph Pulitzer Bequest, 1934",
       "caption": "A manuscript painting of Bahram Gur wrestles at the court of Shangal, ca. 1300–30.",
-      "altText": "Manuscript painting catalogued as \"Bahram Gur Exhibiting his Prowess in Wrestling at the Court of Shangul, King of India\"; detailed visual description pending image review.",
-      "altTextStatus": "draft_pending_visual_review",
-      "deliveryStatus": "external_reference_only_not_bundled",
+      "altText": "Manuscript painting: before King Shangal enthroned at the left among his courtiers, Bahram Gur, bare-chested in red trousers, has thrown a wrestler to the ground; other bare-chested wrestlers stand at the right. Columns of Persian script fill the page above and below the painting.",
+      "altTextStatus": "project_authored_after_visual_review",
+      "deliveryStatus": "bundled_local_image_open_access_cc0",
       "digitalCaptureDate": null,
       "uploadDate": null,
       "publicationDate": null,
@@ -2129,13 +2255,27 @@
       "demoRenderEligibility": {
         "allowed": false,
         "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      },
+      "sizes": [
+        {
+          "width": 384,
+          "url": "../media/media-met-449005-file-480.jpg"
+        },
+        {
+          "width": 960,
+          "url": "../media/media-met-449005-file-1200.jpg"
+        }
+      ],
+      "publicRenderEligibility": {
+        "allowed": true,
+        "reason": "Verified open access (CC0) of The Met; the file was taken in from the museum and described after looking at it, on the owner's instruction of 2026-11-30 (owner input R01)."
       }
     },
     {
       "id": "media-met-449216",
       "type": "image",
       "label": "Bahram Gur meets a princess",
-      "url": "https://images.metmuseum.org/CRDImages/is/original/DP215763.jpg",
+      "url": "../media/media-met-449216-file.jpg",
       "sourceUrl": "https://www.metmuseum.org/art/collection/search/449216",
       "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
       "rights": {
@@ -2167,7 +2307,7 @@
         "calendarStatus": "not_specified_in_catalogue_metadata"
       },
       "spoilerLevel": 4,
-      "status": "external_reference_metadata_verified",
+      "status": "local_file_taken_from_holder",
       "sourceIds": [
         "src-met-449216",
         "src-met-open-access"
@@ -2176,9 +2316,9 @@
       "accessionNumber": "38.13",
       "creditLine": "Rogers Fund, 1938",
       "caption": "A manuscript painting of Bahram Gur meets a princess, mid-16th century.",
-      "altText": "Manuscript painting catalogued as \"Meeting of Bahram Gur with a Princess\"; detailed visual description pending image review.",
-      "altTextStatus": "draft_pending_visual_review",
-      "deliveryStatus": "external_reference_only_not_bundled",
+      "altText": "Manuscript painting: Bahram Gur, crowned and riding a black horse, meets a group of women veiled in white in a flowering landscape. Horsemen ride behind him, men watch over the hills against a gold sky, and attendants bring trays of fruit. Panels of Persian script sit in the corners.",
+      "altTextStatus": "project_authored_after_visual_review",
+      "deliveryStatus": "bundled_local_image_open_access_cc0",
       "digitalCaptureDate": null,
       "uploadDate": null,
       "publicationDate": null,
@@ -2186,6 +2326,20 @@
       "demoRenderEligibility": {
         "allowed": false,
         "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      },
+      "sizes": [
+        {
+          "width": 332,
+          "url": "../media/media-met-449216-file-480.jpg"
+        },
+        {
+          "width": 831,
+          "url": "../media/media-met-449216-file-1200.jpg"
+        }
+      ],
+      "publicRenderEligibility": {
+        "allowed": true,
+        "reason": "Verified open access (CC0) of The Met; the file was taken in from the museum and described after looking at it, on the owner's instruction of 2026-11-30 (owner input R01)."
       }
     }
   ]

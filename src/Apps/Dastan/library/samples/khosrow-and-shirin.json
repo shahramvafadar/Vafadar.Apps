@@ -702,7 +702,7 @@
       "id": "media-met-449003",
       "type": "image",
       "label": "The nobles and priests advise Khosrow Parviz about Shirin",
-      "url": "https://images.metmuseum.org/CRDImages/is/original/DP215665.jpg",
+      "url": "../media/media-met-449003-file.jpg",
       "sourceUrl": "https://www.metmuseum.org/art/collection/search/449003",
       "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
       "rights": {
@@ -735,7 +735,7 @@
         "calendarStatus": "not_specified_in_catalogue_metadata"
       },
       "spoilerLevel": 2,
-      "status": "external_reference_metadata_verified",
+      "status": "local_file_taken_from_holder",
       "sourceIds": [
         "src-met-449003",
         "src-met-open-access"
@@ -744,9 +744,9 @@
       "accessionNumber": "34.24.4",
       "creditLine": "Purchase, Joseph Pulitzer Bequest, 1934",
       "caption": "A manuscript painting of the nobles and priests advise Khosrow Parviz about Shirin, ca. 1300–30.",
-      "altText": "Manuscript painting catalogued as \"The Nobles and Mubids Advise Khusrau Parviz about Shirin\"; detailed visual description pending image review.",
-      "altTextStatus": "draft_pending_visual_review",
-      "deliveryStatus": "external_reference_only_not_bundled",
+      "altText": "Manuscript painting: Khosrow Parviz, crowned and robed in gold, sits enthroned at the centre of a broad scene, flanked by seated, bearded counsellors in turbans and standing courtiers in hats against a gold ground. Six columns of Persian script fill the page above.",
+      "altTextStatus": "project_authored_after_visual_review",
+      "deliveryStatus": "bundled_local_image_open_access_cc0",
       "digitalCaptureDate": null,
       "uploadDate": null,
       "publicationDate": null,
@@ -754,6 +754,20 @@
       "demoRenderEligibility": {
         "allowed": false,
         "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      },
+      "sizes": [
+        {
+          "width": 394,
+          "url": "../media/media-met-449003-file-480.jpg"
+        },
+        {
+          "width": 985,
+          "url": "../media/media-met-449003-file-1200.jpg"
+        }
+      ],
+      "publicRenderEligibility": {
+        "allowed": true,
+        "reason": "Verified open access (CC0) of The Met; the file was taken in from the museum and described after looking at it, on the owner's instruction of 2026-11-30 (owner input R01)."
       }
     }
   ]

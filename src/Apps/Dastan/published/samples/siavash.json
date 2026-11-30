@@ -55,7 +55,7 @@
     "localDemoAllowed": true,
     "publicReleaseApproved": true,
     "revision": {
-      "number": 2,
+      "number": 3,
       "publishedAt": "2026-11-30"
     },
     "history": [
@@ -117,6 +117,90 @@
             "record": "media-met-452136",
             "recordKind": "media",
             "label": "Siavash and Jarira wedded",
+            "spoilerLevel": 5
+          },
+          {
+            "kind": "changed",
+            "record": "media-met-452139",
+            "recordKind": "media",
+            "label": "Rostam blames Kay Kavus for the death of Siavash",
+            "spoilerLevel": 5
+          }
+        ]
+      },
+      {
+        "number": 3,
+        "publishedAt": "2026-11-30",
+        "note": "The paintings of the Metropolitan Museum are shown, each with a description of what it shows, written after looking at it (D-107).",
+        "changes": [
+          {
+            "kind": "changed",
+            "record": "media-met-450576",
+            "recordKind": "media",
+            "label": "The fire ordeal of Siavash",
+            "spoilerLevel": 1
+          },
+          {
+            "kind": "changed",
+            "record": "media-met-451414",
+            "recordKind": "media",
+            "label": "Siavash plays polo before Afrasiab",
+            "spoilerLevel": 3
+          },
+          {
+            "kind": "changed",
+            "record": "media-met-452138",
+            "recordKind": "media",
+            "label": "Siavash tells Farangis his nightmare",
+            "spoilerLevel": 5
+          },
+          {
+            "kind": "changed",
+            "record": "media-met-452129",
+            "recordKind": "media",
+            "label": "The marriage of Sudabeh and Kay Kavus",
+            "spoilerLevel": 1
+          },
+          {
+            "kind": "changed",
+            "record": "media-met-452132",
+            "recordKind": "media",
+            "label": "Siavash accused by Sudabeh before Kay Kavus",
+            "spoilerLevel": 5
+          },
+          {
+            "kind": "changed",
+            "record": "media-met-452133",
+            "recordKind": "media",
+            "label": "Sudabeh’s second accusation is judged",
+            "spoilerLevel": 5
+          },
+          {
+            "kind": "changed",
+            "record": "media-met-452134",
+            "recordKind": "media",
+            "label": "Kay Kavus rebukes Siavash in a letter",
+            "spoilerLevel": 5
+          },
+          {
+            "kind": "changed",
+            "record": "media-met-452135",
+            "recordKind": "media",
+            "label": "Siavash plays polo before Afrasiab",
+            "spoilerLevel": 5
+          },
+          {
+            "kind": "changed",
+            "record": "media-met-452136",
+            "recordKind": "media",
+            "label": "Siavash and Jarira wedded",
+            "spoilerLevel": 5
+          },
+          {
+            "kind": "changed",
+            "record": "media-met-452137",
+            "recordKind": "media",
+            "label": "The wedding of Siavash and Farangis",
             "spoilerLevel": 5
           },
           {
@@ -3879,7 +3963,7 @@
       "id": "media-met-450576",
       "type": "image",
       "label": "The fire ordeal of Siavash",
-      "url": "https://images.metmuseum.org/CRDImages/is/original/DP164658.jpg",
+      "url": "../media/media-met-450576-file.jpg",
       "sourceUrl": "https://www.metmuseum.org/art/collection/search/450576",
       "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
       "rights": {
@@ -3911,7 +3995,7 @@
         "calendarStatus": "not_specified_in_catalogue_metadata"
       },
       "spoilerLevel": 1,
-      "status": "external_reference_metadata_verified",
+      "status": "local_file_taken_from_holder",
       "sourceIds": [
         "src-met-450576",
         "src-met-open-access"
@@ -3920,9 +4004,9 @@
       "accessionNumber": "45.150",
       "creditLine": "Rogers Fund, 1945",
       "caption": "A manuscript painting of the fire ordeal of Siavash, dated 887 AH/1482 CE.",
-      "altText": "Manuscript painting catalogued as \"The Fire Ordeal of Siyavush\"; detailed visual description pending image review.",
-      "altTextStatus": "draft_pending_visual_review",
-      "deliveryStatus": "external_reference_only_not_bundled",
+      "altText": "Manuscript painting: Siavash, robed in white, rides a black horse through a great blaze of golden flames. From a palace window at left a crowned king and a woman look on, and men watch from behind a hill. Columns of Persian script sit above and below.",
+      "altTextStatus": "project_authored_after_visual_review",
+      "deliveryStatus": "bundled_local_image_open_access_cc0",
       "digitalCaptureDate": null,
       "uploadDate": null,
       "publicationDate": null,
@@ -3930,13 +4014,27 @@
       "demoRenderEligibility": {
         "allowed": false,
         "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      },
+      "sizes": [
+        {
+          "width": 314,
+          "url": "../media/media-met-450576-file-480.jpg"
+        },
+        {
+          "width": 785,
+          "url": "../media/media-met-450576-file-1200.jpg"
+        }
+      ],
+      "publicRenderEligibility": {
+        "allowed": true,
+        "reason": "Verified open access (CC0) of The Met; the file was taken in from the museum and described after looking at it, on the owner's instruction of 2026-11-30 (owner input R01)."
       }
     },
     {
       "id": "media-met-451414",
       "type": "image",
       "label": "Siavash plays polo before Afrasiab",
-      "url": "https://images.metmuseum.org/CRDImages/is/original/sf57-51-35r.jpg",
+      "url": "../media/media-met-451414-file.jpg",
       "sourceUrl": "https://www.metmuseum.org/art/collection/search/451414",
       "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
       "rights": {
@@ -3969,7 +4067,7 @@
         "calendarStatus": "not_specified_in_catalogue_metadata"
       },
       "spoilerLevel": 3,
-      "status": "external_reference_metadata_verified",
+      "status": "local_file_taken_from_holder",
       "sourceIds": [
         "src-met-451414",
         "src-met-open-access"
@@ -3978,9 +4076,9 @@
       "accessionNumber": "57.51.35",
       "creditLine": "Cora Timken Burnett Collection of Persian Miniatures and Other Persian Art Objects, Bequest of Cora Timken Burnett, 1956",
       "caption": "A manuscript painting of Siavash plays polo before Afrasiab, dated 741 AH/1341 CE.",
-      "altText": "Manuscript painting catalogued as \"Siyavush Displays his Skill at Polo before Afrasiyab,\" Folio from a Shahnama (Book of Kings); detailed visual description pending image review.",
-      "altTextStatus": "draft_pending_visual_review",
-      "deliveryStatus": "external_reference_only_not_bundled",
+      "altText": "A folio painting: in a band along the bottom of the page, crowded horsemen in helmets and caps ride with polo sticks on a red-patched ground, with spectators at both ends. Six columns of Persian script, with a heading in the middle, fill the page above.",
+      "altTextStatus": "project_authored_after_visual_review",
+      "deliveryStatus": "bundled_local_image_open_access_cc0",
       "digitalCaptureDate": null,
       "uploadDate": null,
       "publicationDate": null,
@@ -3988,13 +4086,23 @@
       "demoRenderEligibility": {
         "allowed": false,
         "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      },
+      "sizes": [
+        {
+          "width": 400,
+          "url": "../media/media-met-451414-file-480.jpg"
+        }
+      ],
+      "publicRenderEligibility": {
+        "allowed": true,
+        "reason": "Verified open access (CC0) of The Met; the file was taken in from the museum and described after looking at it, on the owner's instruction of 2026-11-30 (owner input R01)."
       }
     },
     {
       "id": "media-met-452138",
       "type": "image",
       "label": "Siavash tells Farangis his nightmare",
-      "url": "https://images.metmuseum.org/CRDImages/is/original/DP107145.jpg",
+      "url": "../media/media-met-452138-file.jpg",
       "sourceUrl": "https://www.metmuseum.org/art/collection/search/452138",
       "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
       "rights": {
@@ -4027,7 +4135,7 @@
         "calendarStatus": "not_specified_in_catalogue_metadata"
       },
       "spoilerLevel": 5,
-      "status": "external_reference_metadata_verified",
+      "status": "local_file_taken_from_holder",
       "sourceIds": [
         "src-met-452138",
         "src-met-open-access"
@@ -4036,9 +4144,9 @@
       "accessionNumber": "1970.301.29",
       "creditLine": "Gift of Arthur A. Houghton Jr., 1970",
       "caption": "A manuscript painting of Siavash tells Farangis his nightmare, ca. 1525–30.",
-      "altText": "Manuscript painting catalogued as \"Siyavush Recounts His Nightmare to Farangis\"; detailed visual description pending image review.",
-      "altTextStatus": "draft_pending_visual_review",
-      "deliveryStatus": "external_reference_only_not_bundled",
+      "altText": "Manuscript painting: Siavash and Farangis sit together on a canopied throne in a palace chamber, attended by servants below. At left, a courtyard with a red railing, a flowering tree and figures at a doorway, and a woman looking out from a window above. Panels of Persian script and an illuminated heading sit at the top.",
+      "altTextStatus": "project_authored_after_visual_review",
+      "deliveryStatus": "bundled_local_image_open_access_cc0",
       "digitalCaptureDate": null,
       "uploadDate": null,
       "publicationDate": null,
@@ -4046,13 +4154,27 @@
       "demoRenderEligibility": {
         "allowed": false,
         "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      },
+      "sizes": [
+        {
+          "width": 331,
+          "url": "../media/media-met-452138-file-480.jpg"
+        },
+        {
+          "width": 826,
+          "url": "../media/media-met-452138-file-1200.jpg"
+        }
+      ],
+      "publicRenderEligibility": {
+        "allowed": true,
+        "reason": "Verified open access (CC0) of The Met; the file was taken in from the museum and described after looking at it, on the owner's instruction of 2026-11-30 (owner input R01)."
       }
     },
     {
       "id": "media-met-452129",
       "type": "image",
       "label": "The marriage of Sudabeh and Kay Kavus",
-      "url": "https://images.metmuseum.org/CRDImages/is/original/DP107136.jpg",
+      "url": "../media/media-met-452129-file.jpg",
       "sourceUrl": "https://www.metmuseum.org/art/collection/search/452129",
       "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
       "rights": {
@@ -4085,7 +4207,7 @@
         "calendarStatus": "not_specified_in_catalogue_metadata"
       },
       "spoilerLevel": 1,
-      "status": "external_reference_metadata_verified",
+      "status": "local_file_taken_from_holder",
       "sourceIds": [
         "src-met-452129",
         "src-met-open-access"
@@ -4094,9 +4216,9 @@
       "accessionNumber": "1970.301.20",
       "creditLine": "Gift of Arthur A. Houghton Jr., 1970",
       "caption": "A manuscript painting of the marriage of Sudabeh and Kay Kavus, ca. 1525–30.",
-      "altText": "Manuscript painting catalogued as \"The Marriage of Sudaba and Kai Kavus\"; detailed visual description pending image review.",
-      "altTextStatus": "draft_pending_visual_review",
-      "deliveryStatus": "external_reference_only_not_bundled",
+      "altText": "Manuscript painting: Kay Kavus and Sudabeh sit side by side on a platform beneath a large patterned tent, while courtiers, musicians and servants gather around them in an open landscape. A decorated heading and Persian verses fill the top of the page.",
+      "altTextStatus": "project_authored_after_visual_review",
+      "deliveryStatus": "bundled_local_image_open_access_cc0",
       "digitalCaptureDate": null,
       "uploadDate": null,
       "publicationDate": null,
@@ -4104,13 +4226,27 @@
       "demoRenderEligibility": {
         "allowed": false,
         "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      },
+      "sizes": [
+        {
+          "width": 327,
+          "url": "../media/media-met-452129-file-480.jpg"
+        },
+        {
+          "width": 817,
+          "url": "../media/media-met-452129-file-1200.jpg"
+        }
+      ],
+      "publicRenderEligibility": {
+        "allowed": true,
+        "reason": "Verified open access (CC0) of The Met; the file was taken in from the museum and described after looking at it, on the owner's instruction of 2026-11-30 (owner input R01)."
       }
     },
     {
       "id": "media-met-452132",
       "type": "image",
       "label": "Siavash accused by Sudabeh before Kay Kavus",
-      "url": "https://images.metmuseum.org/CRDImages/is/original/DP107139.jpg",
+      "url": "../media/media-met-452132-file.jpg",
       "sourceUrl": "https://www.metmuseum.org/art/collection/search/452132",
       "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
       "rights": {
@@ -4144,7 +4280,7 @@
         "calendarStatus": "not_specified_in_catalogue_metadata"
       },
       "spoilerLevel": 5,
-      "status": "external_reference_metadata_verified",
+      "status": "local_file_taken_from_holder",
       "sourceIds": [
         "src-met-452132",
         "src-met-open-access"
@@ -4153,9 +4289,9 @@
       "accessionNumber": "1970.301.23",
       "creditLine": "Gift of Arthur A. Houghton Jr., 1970",
       "caption": "A manuscript painting of Siavash accused by Sudabeh before Kay Kavus, ca. 1530–35.",
-      "altText": "Manuscript painting catalogued as \"Siyavush Stands Accused by Sudaba before Kai Kavus\"; detailed visual description pending image review.",
-      "altTextStatus": "draft_pending_visual_review",
-      "deliveryStatus": "external_reference_only_not_bundled",
+      "altText": "A folio painting: in an ornate palace hall, a king sits on a raised throne while a woman stands before him; courtiers wait on a tiled terrace and one bows low at left. A garden with cypresses and blossoming trees lies beyond a railing. Panels of Persian script frame the scene.",
+      "altTextStatus": "project_authored_after_visual_review",
+      "deliveryStatus": "bundled_local_image_open_access_cc0",
       "digitalCaptureDate": null,
       "uploadDate": null,
       "publicationDate": null,
@@ -4163,13 +4299,27 @@
       "demoRenderEligibility": {
         "allowed": false,
         "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      },
+      "sizes": [
+        {
+          "width": 326,
+          "url": "../media/media-met-452132-file-480.jpg"
+        },
+        {
+          "width": 815,
+          "url": "../media/media-met-452132-file-1200.jpg"
+        }
+      ],
+      "publicRenderEligibility": {
+        "allowed": true,
+        "reason": "Verified open access (CC0) of The Met; the file was taken in from the museum and described after looking at it, on the owner's instruction of 2026-11-30 (owner input R01)."
       }
     },
     {
       "id": "media-met-452133",
       "type": "image",
       "label": "Sudabeh’s second accusation is judged",
-      "url": "https://images.metmuseum.org/CRDImages/is/original/DP107141.jpg",
+      "url": "../media/media-met-452133-file.jpg",
       "sourceUrl": "https://www.metmuseum.org/art/collection/search/452133",
       "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
       "rights": {
@@ -4203,7 +4353,7 @@
         "calendarStatus": "not_specified_in_catalogue_metadata"
       },
       "spoilerLevel": 5,
-      "status": "external_reference_metadata_verified",
+      "status": "local_file_taken_from_holder",
       "sourceIds": [
         "src-met-452133",
         "src-met-open-access"
@@ -4212,9 +4362,9 @@
       "accessionNumber": "1970.301.24",
       "creditLine": "Gift of Arthur A. Houghton Jr., 1970",
       "caption": "A manuscript painting of Sudabeh’s second accusation is judged, ca. 1525–30.",
-      "altText": "Manuscript painting catalogued as \"Sudaba's Second Accusation Against Siyavush is Judged\"; detailed visual description pending image review.",
-      "altTextStatus": "draft_pending_visual_review",
-      "deliveryStatus": "external_reference_only_not_bundled",
+      "altText": "A folio painting: in an ornate palace hall, a king sits on a high throne while scholars on a carpet before him read from papers and courtiers stand by. At the right, a woman looks out from a balcony above a flowering garden, and men gather at a doorway below. Persian verse and an illuminated heading sit at the top.",
+      "altTextStatus": "project_authored_after_visual_review",
+      "deliveryStatus": "bundled_local_image_open_access_cc0",
       "digitalCaptureDate": null,
       "uploadDate": null,
       "publicationDate": null,
@@ -4222,13 +4372,27 @@
       "demoRenderEligibility": {
         "allowed": false,
         "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      },
+      "sizes": [
+        {
+          "width": 326,
+          "url": "../media/media-met-452133-file-480.jpg"
+        },
+        {
+          "width": 814,
+          "url": "../media/media-met-452133-file-1200.jpg"
+        }
+      ],
+      "publicRenderEligibility": {
+        "allowed": true,
+        "reason": "Verified open access (CC0) of The Met; the file was taken in from the museum and described after looking at it, on the owner's instruction of 2026-11-30 (owner input R01)."
       }
     },
     {
       "id": "media-met-452134",
       "type": "image",
       "label": "Kay Kavus rebukes Siavash in a letter",
-      "url": "https://images.metmuseum.org/CRDImages/is/original/DP107200.jpg",
+      "url": "../media/media-met-452134-file.jpg",
       "sourceUrl": "https://www.metmuseum.org/art/collection/search/452134",
       "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
       "rights": {
@@ -4261,7 +4425,7 @@
         "calendarStatus": "not_specified_in_catalogue_metadata"
       },
       "spoilerLevel": 5,
-      "status": "external_reference_metadata_verified",
+      "status": "local_file_taken_from_holder",
       "sourceIds": [
         "src-met-452134",
         "src-met-open-access"
@@ -4270,9 +4434,9 @@
       "accessionNumber": "1970.301.25",
       "creditLine": "Gift of Arthur A. Houghton Jr., 1970",
       "caption": "A manuscript painting of Kay Kavus rebukes Siavash in a letter, ca. 1525–30.",
-      "altText": "Manuscript painting catalogued as \"Kai Kavus Upbraids Siyavush in a Letter\"; detailed visual description pending image review.",
-      "altTextStatus": "draft_pending_visual_review",
-      "deliveryStatus": "external_reference_only_not_bundled",
+      "altText": "Manuscript painting: in an arched palace hall with tiled walls, Kay Kavus sits on a golden hexagonal throne, his face darkened, surrounded by seated courtiers, while a man in red stands before him and another kneels. Panels of Persian script sit above and below, within a gold-flecked margin.",
+      "altTextStatus": "project_authored_after_visual_review",
+      "deliveryStatus": "bundled_local_image_open_access_cc0",
       "digitalCaptureDate": null,
       "uploadDate": null,
       "publicationDate": null,
@@ -4280,13 +4444,27 @@
       "demoRenderEligibility": {
         "allowed": false,
         "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      },
+      "sizes": [
+        {
+          "width": 336,
+          "url": "../media/media-met-452134-file-480.jpg"
+        },
+        {
+          "width": 839,
+          "url": "../media/media-met-452134-file-1200.jpg"
+        }
+      ],
+      "publicRenderEligibility": {
+        "allowed": true,
+        "reason": "Verified open access (CC0) of The Met; the file was taken in from the museum and described after looking at it, on the owner's instruction of 2026-11-30 (owner input R01)."
       }
     },
     {
       "id": "media-met-452135",
       "type": "image",
       "label": "Siavash plays polo before Afrasiab",
-      "url": "https://images.metmuseum.org/CRDImages/is/original/DP107142.jpg",
+      "url": "../media/media-met-452135-file.jpg",
       "sourceUrl": "https://www.metmuseum.org/art/collection/search/452135",
       "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
       "rights": {
@@ -4319,7 +4497,7 @@
         "calendarStatus": "not_specified_in_catalogue_metadata"
       },
       "spoilerLevel": 5,
-      "status": "external_reference_metadata_verified",
+      "status": "local_file_taken_from_holder",
       "sourceIds": [
         "src-met-452135",
         "src-met-open-access"
@@ -4328,9 +4506,9 @@
       "accessionNumber": "1970.301.26",
       "creditLine": "Gift of Arthur A. Houghton Jr., 1970",
       "caption": "A manuscript painting of Siavash plays polo before Afrasiab, ca. 1525–30.",
-      "altText": "Manuscript painting catalogued as \"Siyavush Plays Polo before Afrasiyab\"; detailed visual description pending image review.",
-      "altTextStatus": "draft_pending_visual_review",
-      "deliveryStatus": "external_reference_only_not_bundled",
+      "altText": "Manuscript painting: horsemen with long polo sticks gallop across a sandy field, chasing a small ball, while Afrasiab and his retinue watch from a hilltop at the upper right, with trumpeters beside them. A decorated heading and panels of Persian script sit at the top.",
+      "altTextStatus": "project_authored_after_visual_review",
+      "deliveryStatus": "bundled_local_image_open_access_cc0",
       "digitalCaptureDate": null,
       "uploadDate": null,
       "publicationDate": null,
@@ -4338,13 +4516,27 @@
       "demoRenderEligibility": {
         "allowed": false,
         "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      },
+      "sizes": [
+        {
+          "width": 327,
+          "url": "../media/media-met-452135-file-480.jpg"
+        },
+        {
+          "width": 818,
+          "url": "../media/media-met-452135-file-1200.jpg"
+        }
+      ],
+      "publicRenderEligibility": {
+        "allowed": true,
+        "reason": "Verified open access (CC0) of The Met; the file was taken in from the museum and described after looking at it, on the owner's instruction of 2026-11-30 (owner input R01)."
       }
     },
     {
       "id": "media-met-452136",
       "type": "image",
       "label": "Siavash and Jarira wedded",
-      "url": "https://images.metmuseum.org/CRDImages/is/original/DP107143.jpg",
+      "url": "../media/media-met-452136-file.jpg",
       "sourceUrl": "https://www.metmuseum.org/art/collection/search/452136",
       "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
       "rights": {
@@ -4377,7 +4569,7 @@
         "calendarStatus": "not_specified_in_catalogue_metadata"
       },
       "spoilerLevel": 5,
-      "status": "external_reference_metadata_verified",
+      "status": "local_file_taken_from_holder",
       "sourceIds": [
         "src-met-452136",
         "src-met-open-access"
@@ -4386,9 +4578,9 @@
       "accessionNumber": "1970.301.27",
       "creditLine": "Gift of Arthur A. Houghton Jr., 1970",
       "caption": "A manuscript painting of Siavash and Jarira wedded, ca. 1525–30.",
-      "altText": "Manuscript painting catalogued as \"Siyavush and Jarira Wedded\"; detailed visual description pending image review.",
-      "altTextStatus": "draft_pending_visual_review",
-      "deliveryStatus": "external_reference_only_not_bundled",
+      "altText": "A folio painting: in a richly decorated palace, a couple sits together on a canopied throne, while in the courtyard musicians, dancers and guests celebrate. Women watch from a high balcony and windows. Panels of Persian script and an illuminated heading frame the scene.",
+      "altTextStatus": "project_authored_after_visual_review",
+      "deliveryStatus": "bundled_local_image_open_access_cc0",
       "digitalCaptureDate": null,
       "uploadDate": null,
       "publicationDate": null,
@@ -4396,13 +4588,27 @@
       "demoRenderEligibility": {
         "allowed": false,
         "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      },
+      "sizes": [
+        {
+          "width": 329,
+          "url": "../media/media-met-452136-file-480.jpg"
+        },
+        {
+          "width": 822,
+          "url": "../media/media-met-452136-file-1200.jpg"
+        }
+      ],
+      "publicRenderEligibility": {
+        "allowed": true,
+        "reason": "Verified open access (CC0) of The Met; the file was taken in from the museum and described after looking at it, on the owner's instruction of 2026-11-30 (owner input R01)."
       }
     },
     {
       "id": "media-met-452137",
       "type": "image",
       "label": "The wedding of Siavash and Farangis",
-      "url": "https://images.metmuseum.org/CRDImages/is/original/DP107144.jpg",
+      "url": "../media/media-met-452137-file.jpg",
       "sourceUrl": "https://www.metmuseum.org/art/collection/search/452137",
       "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
       "rights": {
@@ -4435,7 +4641,7 @@
         "calendarStatus": "not_specified_in_catalogue_metadata"
       },
       "spoilerLevel": 5,
-      "status": "external_reference_metadata_verified",
+      "status": "local_file_taken_from_holder",
       "sourceIds": [
         "src-met-452137",
         "src-met-open-access"
@@ -4444,9 +4650,9 @@
       "accessionNumber": "1970.301.28",
       "creditLine": "Gift of Arthur A. Houghton Jr., 1970",
       "caption": "A manuscript painting of the wedding of Siavash and Farangis, ca. 1525–30.",
-      "altText": "Manuscript painting catalogued as \"The Wedding of Siyavush and Farangis\"; detailed visual description pending image review.",
-      "altTextStatus": "draft_pending_visual_review",
-      "deliveryStatus": "external_reference_only_not_bundled",
+      "altText": "A folio painting: in the arched central chamber of a palace, Siavash and Farangis embrace on a couch, with vessels and candlesticks set before them. Women watch from a window and gather at the lower left; at the right, musicians sit in a garden and a man climbs a flowering tree. Persian verse frames the scene.",
+      "altTextStatus": "project_authored_after_visual_review",
+      "deliveryStatus": "bundled_local_image_open_access_cc0",
       "digitalCaptureDate": null,
       "uploadDate": null,
       "publicationDate": null,
@@ -4454,13 +4660,27 @@
       "demoRenderEligibility": {
         "allowed": false,
         "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      },
+      "sizes": [
+        {
+          "width": 331,
+          "url": "../media/media-met-452137-file-480.jpg"
+        },
+        {
+          "width": 826,
+          "url": "../media/media-met-452137-file-1200.jpg"
+        }
+      ],
+      "publicRenderEligibility": {
+        "allowed": true,
+        "reason": "Verified open access (CC0) of The Met; the file was taken in from the museum and described after looking at it, on the owner's instruction of 2026-11-30 (owner input R01)."
       }
     },
     {
       "id": "media-met-452139",
       "type": "image",
       "label": "Rostam blames Kay Kavus for the death of Siavash",
-      "url": "https://images.metmuseum.org/CRDImages/is/original/DP107146.jpg",
+      "url": "../media/media-met-452139-file.jpg",
       "sourceUrl": "https://www.metmuseum.org/art/collection/search/452139",
       "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
       "rights": {
@@ -4493,7 +4713,7 @@
         "calendarStatus": "not_specified_in_catalogue_metadata"
       },
       "spoilerLevel": 5,
-      "status": "external_reference_metadata_verified",
+      "status": "local_file_taken_from_holder",
       "sourceIds": [
         "src-met-452139",
         "src-met-open-access"
@@ -4502,9 +4722,9 @@
       "accessionNumber": "1970.301.30",
       "creditLine": "Gift of Arthur A. Houghton Jr., 1970",
       "caption": "A manuscript painting of Rostam blames Kay Kavus for the death of Siavash, ca. 1525–30.",
-      "altText": "Manuscript painting catalogued as \"Rustam Blames Kai Kavus for the Death of Siyavush\"; detailed visual description pending image review.",
-      "altTextStatus": "draft_pending_visual_review",
-      "deliveryStatus": "external_reference_only_not_bundled",
+      "altText": "Manuscript painting: in a palace, Kay Kavus sits on a golden throne, his face darkened, while Rostam in armour stands before him; courtiers gather in the courtyard and figures look down from balconies among flowering trees. An illuminated heading and Persian script sit above, within a gold-flecked margin.",
+      "altTextStatus": "project_authored_after_visual_review",
+      "deliveryStatus": "bundled_local_image_open_access_cc0",
       "digitalCaptureDate": null,
       "uploadDate": null,
       "publicationDate": null,
@@ -4512,6 +4732,20 @@
       "demoRenderEligibility": {
         "allowed": false,
         "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      },
+      "sizes": [
+        {
+          "width": 325,
+          "url": "../media/media-met-452139-file-480.jpg"
+        },
+        {
+          "width": 812,
+          "url": "../media/media-met-452139-file-1200.jpg"
+        }
+      ],
+      "publicRenderEligibility": {
+        "allowed": true,
+        "reason": "Verified open access (CC0) of The Met; the file was taken in from the museum and described after looking at it, on the owner's instruction of 2026-11-30 (owner input R01)."
       }
     }
   ]

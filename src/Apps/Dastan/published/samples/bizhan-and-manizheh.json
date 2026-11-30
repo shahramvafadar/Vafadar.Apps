@@ -51,7 +51,7 @@
     "localDemoAllowed": true,
     "publicReleaseApproved": true,
     "revision": {
-      "number": 2,
+      "number": 3,
       "publishedAt": "2026-11-30"
     },
     "history": [
@@ -65,6 +65,48 @@
         "number": 2,
         "publishedAt": "2026-11-30",
         "note": "The names at the start of the captions of the pictures are written with their capital letter again.",
+        "changes": [
+          {
+            "kind": "changed",
+            "record": "media-met-447794",
+            "recordKind": "media",
+            "label": "Bizhan slaughters the wild boars of Irman",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "media-met-448280",
+            "recordKind": "media",
+            "label": "Bizhan slaughters the wild boars of Irman",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "media-met-452643",
+            "recordKind": "media",
+            "label": "Bizhan slaughters the wild boars of Irman",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "media-met-452151",
+            "recordKind": "media",
+            "label": "Bizhan invited through Manizheh’s nurse",
+            "spoilerLevel": 4
+          },
+          {
+            "kind": "changed",
+            "record": "media-met-451782",
+            "recordKind": "media",
+            "label": "Rostam rescues Bizhan from the pit",
+            "spoilerLevel": 4
+          }
+        ]
+      },
+      {
+        "number": 3,
+        "publishedAt": "2026-11-30",
+        "note": "The paintings of the Metropolitan Museum are shown, each with a description of what it shows, written after looking at it (D-107).",
         "changes": [
           {
             "kind": "changed",
@@ -1510,7 +1552,7 @@
       "id": "media-met-447794",
       "type": "image",
       "label": "Bizhan slaughters the wild boars of Irman",
-      "url": "https://images.metmuseum.org/CRDImages/is/original/DP223860.jpg",
+      "url": "../media/media-met-447794-file.jpg",
       "sourceUrl": "https://www.metmuseum.org/art/collection/search/447794",
       "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
       "rights": {
@@ -1542,7 +1584,7 @@
         "calendarStatus": "not_specified_in_catalogue_metadata"
       },
       "spoilerLevel": 0,
-      "status": "external_reference_metadata_verified",
+      "status": "local_file_taken_from_holder",
       "sourceIds": [
         "src-met-447794",
         "src-met-open-access"
@@ -1551,9 +1593,9 @@
       "accessionNumber": "25.68.1",
       "creditLine": "Fletcher Fund, 1925",
       "caption": "A manuscript painting of Bizhan slaughters the wild boars of Irman, ca. 1300–30.",
-      "altText": "Manuscript painting catalogued as \"Bizhan Slaughters the Wild Boars of Irman\"; detailed visual description pending image review.",
-      "altTextStatus": "draft_pending_visual_review",
-      "deliveryStatus": "external_reference_only_not_bundled",
+      "altText": "A folio painting: below six columns of Persian script, Bizhan on a black horse swings his sword at a wild boar in a thicket of trees on a gold ground. Other boars lie slain at the left and the right.",
+      "altTextStatus": "project_authored_after_visual_review",
+      "deliveryStatus": "bundled_local_image_open_access_cc0",
       "digitalCaptureDate": null,
       "uploadDate": null,
       "publicationDate": null,
@@ -1561,13 +1603,27 @@
       "demoRenderEligibility": {
         "allowed": false,
         "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      },
+      "sizes": [
+        {
+          "width": 394,
+          "url": "../media/media-met-447794-file-480.jpg"
+        },
+        {
+          "width": 986,
+          "url": "../media/media-met-447794-file-1200.jpg"
+        }
+      ],
+      "publicRenderEligibility": {
+        "allowed": true,
+        "reason": "Verified open access (CC0) of The Met; the file was taken in from the museum and described after looking at it, on the owner's instruction of 2026-11-30 (owner input R01)."
       }
     },
     {
       "id": "media-met-448280",
       "type": "image",
       "label": "Bizhan slaughters the wild boars of Irman",
-      "url": "https://images.metmuseum.org/CRDImages/is/original/DT214817.jpg",
+      "url": "../media/media-met-448280-file.jpg",
       "sourceUrl": "https://www.metmuseum.org/art/collection/search/448280",
       "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
       "rights": {
@@ -1599,7 +1655,7 @@
         "calendarStatus": "not_specified_in_catalogue_metadata"
       },
       "spoilerLevel": 0,
-      "status": "external_reference_metadata_verified",
+      "status": "local_file_taken_from_holder",
       "sourceIds": [
         "src-met-448280",
         "src-met-open-access"
@@ -1608,9 +1664,9 @@
       "accessionNumber": "29.160.22",
       "creditLine": "H. O. Havemeyer Collection, Gift of Horace Havemeyer, 1929",
       "caption": "A manuscript painting of Bizhan slaughters the wild boars of Irman, dated 741 AH/1341 CE.",
-      "altText": "Manuscript painting catalogued as \"Bizhan Slaughters the Wild Boars of Irman\"; detailed visual description pending image review.",
-      "altTextStatus": "draft_pending_visual_review",
-      "deliveryStatus": "external_reference_only_not_bundled",
+      "altText": "Manuscript painting: in a red band across the top of the page, Bizhan, mounted and armoured with a quiver of arrows, strikes with his sword at a herd of grey wild boars. Six columns of Persian script fill the page below.",
+      "altTextStatus": "project_authored_after_visual_review",
+      "deliveryStatus": "bundled_local_image_open_access_cc0",
       "digitalCaptureDate": null,
       "uploadDate": null,
       "publicationDate": null,
@@ -1618,13 +1674,27 @@
       "demoRenderEligibility": {
         "allowed": false,
         "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      },
+      "sizes": [
+        {
+          "width": 391,
+          "url": "../media/media-met-448280-file-480.jpg"
+        },
+        {
+          "width": 977,
+          "url": "../media/media-met-448280-file-1200.jpg"
+        }
+      ],
+      "publicRenderEligibility": {
+        "allowed": true,
+        "reason": "Verified open access (CC0) of The Met; the file was taken in from the museum and described after looking at it, on the owner's instruction of 2026-11-30 (owner input R01)."
       }
     },
     {
       "id": "media-met-452643",
       "type": "image",
       "label": "Bizhan slaughters the wild boars of Irman",
-      "url": "https://images.metmuseum.org/CRDImages/is/original/DP108567.jpg",
+      "url": "../media/media-met-452643-file.jpg",
       "sourceUrl": "https://www.metmuseum.org/art/collection/search/452643",
       "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
       "rights": {
@@ -1656,7 +1726,7 @@
         "calendarStatus": "not_specified_in_catalogue_metadata"
       },
       "spoilerLevel": 0,
-      "status": "external_reference_metadata_verified",
+      "status": "local_file_taken_from_holder",
       "sourceIds": [
         "src-met-452643",
         "src-met-open-access"
@@ -1665,9 +1735,9 @@
       "accessionNumber": "1974.290.18",
       "creditLine": "Bequest of Monroe C. Gutman, 1974",
       "caption": "A manuscript painting of Bizhan slaughters the wild boars of Irman, ca. 1330–40.",
-      "altText": "Manuscript painting catalogued as \"Bizhan Slaughters the Wild Boars of Irman\"; detailed visual description pending image review.",
-      "altTextStatus": "draft_pending_visual_review",
-      "deliveryStatus": "external_reference_only_not_bundled",
+      "altText": "Manuscript painting: on a red ground, Bizhan in mail armour stabs a charging wild boar with a sword while another boar rushes beside it among tall plants; his dark horse stands behind him. The narrow painting crosses a page of Persian text in columns, with headings above and below.",
+      "altTextStatus": "project_authored_after_visual_review",
+      "deliveryStatus": "bundled_local_image_open_access_cc0",
       "digitalCaptureDate": null,
       "uploadDate": null,
       "publicationDate": null,
@@ -1675,13 +1745,27 @@
       "demoRenderEligibility": {
         "allowed": false,
         "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      },
+      "sizes": [
+        {
+          "width": 323,
+          "url": "../media/media-met-452643-file-480.jpg"
+        },
+        {
+          "width": 808,
+          "url": "../media/media-met-452643-file-1200.jpg"
+        }
+      ],
+      "publicRenderEligibility": {
+        "allowed": true,
+        "reason": "Verified open access (CC0) of The Met; the file was taken in from the museum and described after looking at it, on the owner's instruction of 2026-11-30 (owner input R01)."
       }
     },
     {
       "id": "media-met-452151",
       "type": "image",
       "label": "Bizhan invited through Manizheh’s nurse",
-      "url": "https://images.metmuseum.org/CRDImages/is/original/DP261445.jpg",
+      "url": "../media/media-met-452151-file.jpg",
       "sourceUrl": "https://www.metmuseum.org/art/collection/search/452151",
       "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
       "rights": {
@@ -1714,7 +1798,7 @@
         "calendarStatus": "not_specified_in_catalogue_metadata"
       },
       "spoilerLevel": 4,
-      "status": "external_reference_metadata_verified",
+      "status": "local_file_taken_from_holder",
       "sourceIds": [
         "src-met-452151",
         "src-met-open-access"
@@ -1723,9 +1807,9 @@
       "accessionNumber": "1970.301.42",
       "creditLine": "Gift of Arthur A. Houghton Jr., 1970",
       "caption": "A manuscript painting of Bizhan invited through Manizheh’s nurse, ca. 1525–30.",
-      "altText": "Manuscript painting catalogued as \"Bizhan Receives an Invitation through Manizha's Nurse\"; detailed visual description pending image review.",
-      "altTextStatus": "draft_pending_visual_review",
-      "deliveryStatus": "external_reference_only_not_bundled",
+      "altText": "A folio painting: in a lilac meadow with blossoming trees, a woman in a long yellow robe speaks to Bizhan, who sits beneath a tree beside his black horse. Above on a hillside, a woman sits enthroned under a patterned canopy with attendants. Panels of Persian script frame the scene.",
+      "altTextStatus": "project_authored_after_visual_review",
+      "deliveryStatus": "bundled_local_image_open_access_cc0",
       "digitalCaptureDate": null,
       "uploadDate": null,
       "publicationDate": null,
@@ -1733,13 +1817,27 @@
       "demoRenderEligibility": {
         "allowed": false,
         "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      },
+      "sizes": [
+        {
+          "width": 329,
+          "url": "../media/media-met-452151-file-480.jpg"
+        },
+        {
+          "width": 822,
+          "url": "../media/media-met-452151-file-1200.jpg"
+        }
+      ],
+      "publicRenderEligibility": {
+        "allowed": true,
+        "reason": "Verified open access (CC0) of The Met; the file was taken in from the museum and described after looking at it, on the owner's instruction of 2026-11-30 (owner input R01)."
       }
     },
     {
       "id": "media-met-451782",
       "type": "image",
       "label": "Rostam rescues Bizhan from the pit",
-      "url": "https://images.metmuseum.org/CRDImages/is/original/DP215759.jpg",
+      "url": "../media/media-met-451782-file.jpg",
       "sourceUrl": "https://www.metmuseum.org/art/collection/search/451782",
       "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
       "rights": {
@@ -1772,7 +1870,7 @@
         "calendarStatus": "not_specified_in_catalogue_metadata"
       },
       "spoilerLevel": 4,
-      "status": "external_reference_metadata_verified",
+      "status": "local_file_taken_from_holder",
       "sourceIds": [
         "src-met-451782",
         "src-met-open-access"
@@ -1781,9 +1879,9 @@
       "accessionNumber": "65.7.2",
       "creditLine": "Purchase, Rogers Fund and Joseph V. McMullan Gift, 1965",
       "caption": "A manuscript painting of Rostam rescues Bizhan from the pit, 1560–80.",
-      "altText": "Manuscript painting catalogued as \"Rustam rescues Bizhan from the Pit\"; detailed visual description pending image review.",
-      "altTextStatus": "draft_pending_visual_review",
-      "deliveryStatus": "external_reference_only_not_bundled",
+      "altText": "A folio painting: Rostam bends over a dark pit and draws up a rope, by which a bare-chested man climbs out of a second, deeper pit below. A veiled woman stands to the right, warriors in helmets gesture on both sides, and horses wait at the upper left. Panels of Persian verse frame the top and bottom.",
+      "altTextStatus": "project_authored_after_visual_review",
+      "deliveryStatus": "bundled_local_image_open_access_cc0",
       "digitalCaptureDate": null,
       "uploadDate": null,
       "publicationDate": null,
@@ -1791,6 +1889,20 @@
       "demoRenderEligibility": {
         "allowed": false,
         "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      },
+      "sizes": [
+        {
+          "width": 300,
+          "url": "../media/media-met-451782-file-480.jpg"
+        },
+        {
+          "width": 751,
+          "url": "../media/media-met-451782-file-1200.jpg"
+        }
+      ],
+      "publicRenderEligibility": {
+        "allowed": true,
+        "reason": "Verified open access (CC0) of The Met; the file was taken in from the museum and described after looking at it, on the owner's instruction of 2026-11-30 (owner input R01)."
       }
     }
   ]

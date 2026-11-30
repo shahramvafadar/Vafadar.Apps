@@ -88,4 +88,26 @@ public sealed class ReleaseSiteTests
         Assert.Equal(HttpStatusCode.OK, corrected.Status);
         Assert.Contains("revision 2", corrected.Html, StringComparison.OrdinalIgnoreCase);
     }
+
+    [Fact]
+    public async Task A_painting_of_the_museum_is_shown_to_everybody_with_its_description()
+    {
+        // D-107: the pictures of the Metropolitan Museum with verified open access are taken in and shown; a folio
+        // without a painting stays a reference.
+        if (!Directory.Exists(Path.Combine(ReleaseSite.Folder, "samples")))
+        {
+            return;
+        }
+
+        using var site = new ReleaseSite();
+        var painting = await site.Visitor().Get("/en/story-reign-bahram-v/media/media-met-451411");
+        Assert.Equal(HttpStatusCode.OK, painting.Status);
+        var image = System.Text.RegularExpressions.Regex.Match(painting.Html, "<img src=\"([^\"]*media-met-451411/file)\"");
+        Assert.True(image.Success);
+        Assert.Contains("rides a camel", painting.Html, StringComparison.Ordinal);
+
+        var address = System.Net.WebUtility.HtmlDecode(image.Groups[1].Value);
+        var picture = await site.Visitor().Get(address.StartsWith('/') ? address : $"/en/{address}");
+        Assert.Equal(HttpStatusCode.OK, picture.Status);
+    }
 }

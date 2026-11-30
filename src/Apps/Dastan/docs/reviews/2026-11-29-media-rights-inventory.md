@@ -7,7 +7,7 @@ may not be shown stays a reference to its holder (`MediaReference`).
 
 | State | Records | What it means for delivery |
 |---|---:|---|
-| Museum image, metadata verified open access (CC0, The Met) | 121 | Eligible. No local file and no derivatives yet: not delivered. Needs the files fetched from the Met and sized (owner action) |
+| Museum image, metadata verified open access (CC0, The Met) | 121 | Eligible. *Since 2026-11-30 (D-107): 120 taken in with sizes of 480 and 1,200 pixels, described after looking at each, and shown to everybody; one is a folio of text without a painting and stays a reference* |
 | Original project drawing (maps, family diagrams) | 19 | Delivered from `library/media`; labelled as drawings of the project, not historical likenesses |
 | Permission not verified | 8 | Reference only: catalogue record and link to the holder, no image delivered |
 
@@ -68,8 +68,8 @@ Total 148 records; 146 carry written alternative text.
 
 ## What remains
 
-* **Fetching the eligible files.** The 121 CC0 museum images need their files downloaded from the Met (each
-  original is several megabytes) and the smaller sizes the site serves. This is a decision about repository/storage
-  size and a download, recorded on the owner’s list; until then these items are counted, not delivered.
+* **Fetching the eligible files.** Done on 2026-11-30 on the owner's answer to R01 (D-107): the originals (406 MB)
+  lie in the git-ignored inbox; the site keeps each picture at most 1,600 pixels on its longer side with sizes of
+  480 and 1,200 beside it (about 110 MB for the 120 shown).
 * **Items not verified** stay references until an editor records the permission of the image itself.
 * Four pictures that showed a later scene were moved to that stage (see the spoiler review of 2026-11-29).

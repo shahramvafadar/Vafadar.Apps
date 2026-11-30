@@ -3069,7 +3069,7 @@
       "id": "media-met-449008",
       "type": "image",
       "label": "The birth of Zal",
-      "url": "https://images.metmuseum.org/CRDImages/is/original/DP215767.jpg",
+      "url": "../media/media-met-449008-file.jpg",
       "sourceUrl": "https://www.metmuseum.org/art/collection/search/449008",
       "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
       "rights": {
@@ -3102,7 +3102,7 @@
         "calendarStatus": "not_specified_in_catalogue_metadata"
       },
       "spoilerLevel": 0,
-      "status": "external_reference_metadata_verified",
+      "status": "local_file_taken_from_holder",
       "sourceIds": [
         "src-met-449008",
         "src-met-open-access"
@@ -3111,9 +3111,9 @@
       "accessionNumber": "34.72",
       "creditLine": "Harris Brisbane Dick Fund, 1934",
       "caption": "A manuscript painting of the birth of Zal, dated 985 AH/1576–77 CE.",
-      "altText": "Manuscript painting catalogued as \"Birth of Zal\"; detailed visual description pending image review.",
-      "altTextStatus": "draft_pending_visual_review",
-      "deliveryStatus": "external_reference_only_not_bundled",
+      "altText": "Manuscript painting: a nurse kneels before Sam, enthroned in a garden, and shows him the newborn Zal wrapped in blue; courtiers stand and sit around them among flowering trees and a cypress on a gold and green ground. Panels of Persian script run along the top and right margin.",
+      "altTextStatus": "project_authored_after_visual_review",
+      "deliveryStatus": "bundled_local_image_open_access_cc0",
       "digitalCaptureDate": null,
       "uploadDate": null,
       "publicationDate": null,
@@ -3121,13 +3121,27 @@
       "demoRenderEligibility": {
         "allowed": false,
         "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      },
+      "sizes": [
+        {
+          "width": 332,
+          "url": "../media/media-met-449008-file-480.jpg"
+        },
+        {
+          "width": 831,
+          "url": "../media/media-met-449008-file-1200.jpg"
+        }
+      ],
+      "publicRenderEligibility": {
+        "allowed": true,
+        "reason": "Verified open access (CC0) of The Met; the file was taken in from the museum and described after looking at it, on the owner's instruction of 2026-11-30 (owner input R01)."
       }
     },
     {
       "id": "media-met-452627",
       "type": "image",
       "label": "Zal in the Simorgh’s nest",
-      "url": "https://images.metmuseum.org/CRDImages/is/original/DP108551.jpg",
+      "url": "../media/media-met-452627-file.jpg",
       "sourceUrl": "https://www.metmuseum.org/art/collection/search/452627",
       "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
       "rights": {
@@ -3160,7 +3174,7 @@
         "calendarStatus": "not_specified_in_catalogue_metadata"
       },
       "spoilerLevel": 0,
-      "status": "external_reference_metadata_verified",
+      "status": "local_file_taken_from_holder",
       "sourceIds": [
         "src-met-452627",
         "src-met-open-access"
@@ -3169,9 +3183,9 @@
       "accessionNumber": "1974.290.2",
       "creditLine": "Bequest of Monroe C. Gutman, 1974",
       "caption": "A manuscript painting of Zal in the Simorgh’s nest, ca. 1330–40.",
-      "altText": "Manuscript painting catalogued as \"Zal in the Simurgh's Nest\"; detailed visual description pending image review.",
-      "altTextStatus": "draft_pending_visual_review",
-      "deliveryStatus": "external_reference_only_not_bundled",
+      "altText": "Manuscript painting: a large, colourful bird with a red head, the Simorgh, perches beside a pale infant, Zal, seated on a craggy peak, while a figure lies asleep below and rabbits run at the foot. Columns of Persian script fill the rest of the page.",
+      "altTextStatus": "project_authored_after_visual_review",
+      "deliveryStatus": "bundled_local_image_open_access_cc0",
       "digitalCaptureDate": null,
       "uploadDate": null,
       "publicationDate": null,
@@ -3179,13 +3193,27 @@
       "demoRenderEligibility": {
         "allowed": false,
         "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      },
+      "sizes": [
+        {
+          "width": 335,
+          "url": "../media/media-met-452627-file-480.jpg"
+        },
+        {
+          "width": 837,
+          "url": "../media/media-met-452627-file-1200.jpg"
+        }
+      ],
+      "publicRenderEligibility": {
+        "allowed": true,
+        "reason": "Verified open access (CC0) of The Met; the file was taken in from the museum and described after looking at it, on the owner's instruction of 2026-11-30 (owner input R01)."
       }
     },
     {
       "id": "media-met-451781",
       "type": "image",
       "label": "The birth of Rostam",
-      "url": "https://images.metmuseum.org/CRDImages/is/original/sf65-7-1r.jpg",
+      "url": "../media/media-met-451781-file.jpg",
       "sourceUrl": "https://www.metmuseum.org/art/collection/search/451781",
       "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
       "rights": {
@@ -3218,7 +3246,7 @@
         "calendarStatus": "not_specified_in_catalogue_metadata"
       },
       "spoilerLevel": 5,
-      "status": "external_reference_metadata_verified",
+      "status": "local_file_taken_from_holder",
       "sourceIds": [
         "src-met-451781",
         "src-met-open-access"
@@ -3227,9 +3255,9 @@
       "accessionNumber": "65.7.1",
       "creditLine": "Purchase, Rogers Fund and Joseph V. McMullan Gift, 1965",
       "caption": "A manuscript painting of the birth of Rostam, 1560–80.",
-      "altText": "Manuscript painting catalogued as \"Birth of Rustam\"; detailed visual description pending image review.",
-      "altTextStatus": "draft_pending_visual_review",
-      "deliveryStatus": "external_reference_only_not_bundled",
+      "altText": "A folio painting: in a palace courtyard, a woman lies on the floor surrounded by many attending women, while a man bends over her and a bearded man in red and an older man stand at the left. Another woman sits under a pavilion in a garden at the upper left. Persian verse sits above and below.",
+      "altTextStatus": "project_authored_after_visual_review",
+      "deliveryStatus": "bundled_local_image_open_access_cc0",
       "digitalCaptureDate": null,
       "uploadDate": null,
       "publicationDate": null,
@@ -3237,13 +3265,27 @@
       "demoRenderEligibility": {
         "allowed": false,
         "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      },
+      "sizes": [
+        {
+          "width": 290,
+          "url": "../media/media-met-451781-file-480.jpg"
+        },
+        {
+          "width": 726,
+          "url": "../media/media-met-451781-file-1200.jpg"
+        }
+      ],
+      "publicRenderEligibility": {
+        "allowed": true,
+        "reason": "Verified open access (CC0) of The Met; the file was taken in from the museum and described after looking at it, on the owner's instruction of 2026-11-30 (owner input R01)."
       }
     },
     {
       "id": "media-met-452629",
       "type": "image",
       "label": "Sam comes to see Rostam",
-      "url": "https://images.metmuseum.org/CRDImages/is/original/DP108553.jpg",
+      "url": "../media/media-met-452629-file.jpg",
       "sourceUrl": "https://www.metmuseum.org/art/collection/search/452629",
       "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
       "rights": {
@@ -3276,7 +3318,7 @@
         "calendarStatus": "not_specified_in_catalogue_metadata"
       },
       "spoilerLevel": 5,
-      "status": "external_reference_metadata_verified",
+      "status": "local_file_taken_from_holder",
       "sourceIds": [
         "src-met-452629",
         "src-met-open-access"
@@ -3285,9 +3327,9 @@
       "accessionNumber": "1974.290.4",
       "creditLine": "Bequest of Monroe C. Gutman, 1974",
       "caption": "A manuscript painting of Sam comes to see Rostam, ca. 1330–40.",
-      "altText": "Manuscript painting catalogued as \"Sam Comes to Inspect Rustam\"; detailed visual description pending image review.",
-      "altTextStatus": "draft_pending_visual_review",
-      "deliveryStatus": "external_reference_only_not_bundled",
+      "altText": "Manuscript painting: on a red ground, armoured riders sit on an elephant at left with a small child figure among them, while Sam and his armoured companions approach on horseback from the right. Columns of Persian script with a heading fill the page above and below.",
+      "altTextStatus": "project_authored_after_visual_review",
+      "deliveryStatus": "bundled_local_image_open_access_cc0",
       "digitalCaptureDate": null,
       "uploadDate": null,
       "publicationDate": null,
@@ -3295,6 +3337,20 @@
       "demoRenderEligibility": {
         "allowed": false,
         "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      },
+      "sizes": [
+        {
+          "width": 322,
+          "url": "../media/media-met-452629-file-480.jpg"
+        },
+        {
+          "width": 806,
+          "url": "../media/media-met-452629-file-1200.jpg"
+        }
+      ],
+      "publicRenderEligibility": {
+        "allowed": true,
+        "reason": "Verified open access (CC0) of The Met; the file was taken in from the museum and described after looking at it, on the owner's instruction of 2026-11-30 (owner input R01)."
       }
     },
     {
@@ -3371,7 +3427,7 @@
       "id": "media-met-452041",
       "type": "image",
       "label": "Zal restored to Sam by the Simorgh",
-      "url": "https://images.metmuseum.org/CRDImages/is/original/sf69-74-1a.jpg",
+      "url": "../media/media-met-452041-file.jpg",
       "sourceUrl": "https://www.metmuseum.org/art/collection/search/452041",
       "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
       "rights": {
@@ -3405,7 +3461,7 @@
         "calendarStatus": "not_specified_in_catalogue_metadata"
       },
       "spoilerLevel": 0,
-      "status": "external_reference_metadata_verified",
+      "status": "local_file_taken_from_holder",
       "sourceIds": [
         "src-met-452041",
         "src-met-open-access"
@@ -3414,9 +3470,9 @@
       "accessionNumber": "69.74.1",
       "creditLine": "Rogers Fund, 1969",
       "caption": "A manuscript painting of Zal restored to Sam by the Simorgh, ca. 1300–30.",
-      "altText": "Manuscript painting catalogued as \"Zal is Restored to his Father Sam by the Simurgh\"; detailed visual description pending image review.",
-      "altTextStatus": "draft_pending_visual_review",
-      "deliveryStatus": "external_reference_only_not_bundled",
+      "altText": "Manuscript painting: the great multicoloured Simorgh spreads its wings over rocks at the left, having set down the young Zal, who stands bare-headed before Sam; attendants with a black horse and a tall spear stand at the right. Columns of Persian script fill the page above, with a heading.",
+      "altTextStatus": "project_authored_after_visual_review",
+      "deliveryStatus": "bundled_local_image_open_access_cc0",
       "digitalCaptureDate": null,
       "uploadDate": null,
       "publicationDate": null,
@@ -3424,13 +3480,23 @@
       "demoRenderEligibility": {
         "allowed": false,
         "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      },
+      "sizes": [
+        {
+          "width": 374,
+          "url": "../media/media-met-452041-file-480.jpg"
+        }
+      ],
+      "publicRenderEligibility": {
+        "allowed": true,
+        "reason": "Verified open access (CC0) of The Met; the file was taken in from the museum and described after looking at it, on the owner's instruction of 2026-11-30 (owner input R01)."
       }
     },
     {
       "id": "media-met-452116",
       "type": "image",
       "label": "Rudabeh lets down her tresses",
-      "url": "https://images.metmuseum.org/CRDImages/is/original/DP107194.jpg",
+      "url": "../media/media-met-452116-file.jpg",
       "sourceUrl": "https://www.metmuseum.org/art/collection/search/452116",
       "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
       "rights": {
@@ -3463,7 +3529,7 @@
         "calendarStatus": "not_specified_in_catalogue_metadata"
       },
       "spoilerLevel": 5,
-      "status": "external_reference_metadata_verified",
+      "status": "local_file_taken_from_holder",
       "sourceIds": [
         "src-met-452116",
         "src-met-open-access"
@@ -3472,9 +3538,9 @@
       "accessionNumber": "1970.301.7",
       "creditLine": "Gift of Arthur A. Houghton Jr., 1970",
       "caption": "A manuscript painting of Rudabeh lets down her tresses, ca. 1525.",
-      "altText": "Manuscript painting catalogued as \"Rudaba Makes a Ladder of Her Tresses\"; detailed visual description pending image review.",
-      "altTextStatus": "draft_pending_visual_review",
-      "deliveryStatus": "external_reference_only_not_bundled",
+      "altText": "A folio painting: from the rooftop of a tiled palace, Rudabeh leans over the parapet and lets down her long dark hair toward Zal, who stands below on a lilac hillside looking up, an armed attendant beside him. Women watch from a window. Panels of Persian script frame the scene.",
+      "altTextStatus": "project_authored_after_visual_review",
+      "deliveryStatus": "bundled_local_image_open_access_cc0",
       "digitalCaptureDate": null,
       "uploadDate": null,
       "publicationDate": null,
@@ -3482,13 +3548,27 @@
       "demoRenderEligibility": {
         "allowed": false,
         "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      },
+      "sizes": [
+        {
+          "width": 323,
+          "url": "../media/media-met-452116-file-480.jpg"
+        },
+        {
+          "width": 807,
+          "url": "../media/media-met-452116-file-1200.jpg"
+        }
+      ],
+      "publicRenderEligibility": {
+        "allowed": true,
+        "reason": "Verified open access (CC0) of The Met; the file was taken in from the museum and described after looking at it, on the owner's instruction of 2026-11-30 (owner input R01)."
       }
     },
     {
       "id": "media-met-452115",
       "type": "image",
       "label": "Rudabeh’s maids return to the palace",
-      "url": "https://images.metmuseum.org/CRDImages/is/original/DP107122.jpg",
+      "url": "../media/media-met-452115-file.jpg",
       "sourceUrl": "https://www.metmuseum.org/art/collection/search/452115",
       "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
       "rights": {
@@ -3520,7 +3600,7 @@
         "calendarStatus": "not_specified_in_catalogue_metadata"
       },
       "spoilerLevel": 5,
-      "status": "external_reference_metadata_verified",
+      "status": "local_file_taken_from_holder",
       "sourceIds": [
         "src-met-452115",
         "src-met-open-access"
@@ -3529,9 +3609,9 @@
       "accessionNumber": "1970.301.6",
       "creditLine": "Gift of Arthur A. Houghton Jr., 1970",
       "caption": "A manuscript painting of Rudabeh’s maids return to the palace, ca. 1525.",
-      "altText": "Manuscript painting catalogued as \"Rudaba's Maids Return to the Palace\"; detailed visual description pending image review.",
-      "altTextStatus": "draft_pending_visual_review",
-      "deliveryStatus": "external_reference_only_not_bundled",
+      "altText": "A folio painting: before a tall palace with towers, windows and balconies, a group of young women carrying flowers approaches a man in green seated at a gateway. Women look out from the windows above, and flowering trees rise against a night-blue sky. Panels of Persian verse are set into the scene.",
+      "altTextStatus": "project_authored_after_visual_review",
+      "deliveryStatus": "bundled_local_image_open_access_cc0",
       "digitalCaptureDate": null,
       "uploadDate": null,
       "publicationDate": null,
@@ -3539,13 +3619,27 @@
       "demoRenderEligibility": {
         "allowed": false,
         "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      },
+      "sizes": [
+        {
+          "width": 325,
+          "url": "../media/media-met-452115-file-480.jpg"
+        },
+        {
+          "width": 813,
+          "url": "../media/media-met-452115-file-1200.jpg"
+        }
+      ],
+      "publicRenderEligibility": {
+        "allowed": true,
+        "reason": "Verified open access (CC0) of The Met; the file was taken in from the museum and described after looking at it, on the owner's instruction of 2026-11-30 (owner input R01)."
       }
     },
     {
       "id": "media-met-452120",
       "type": "image",
       "label": "Mehrab’s anger at Sindokht",
-      "url": "https://images.metmuseum.org/CRDImages/is/original/DP107127.jpg",
+      "url": "../media/media-met-452120-file.jpg",
       "sourceUrl": "https://www.metmuseum.org/art/collection/search/452120",
       "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
       "rights": {
@@ -3578,7 +3672,7 @@
         "calendarStatus": "not_specified_in_catalogue_metadata"
       },
       "spoilerLevel": 5,
-      "status": "external_reference_metadata_verified",
+      "status": "local_file_taken_from_holder",
       "sourceIds": [
         "src-met-452120",
         "src-met-open-access"
@@ -3587,9 +3681,9 @@
       "accessionNumber": "1970.301.11",
       "creditLine": "Gift of Arthur A. Houghton Jr., 1970",
       "caption": "A manuscript painting of Mehrab’s anger at Sindokht, ca. 1525–30.",
-      "altText": "Manuscript painting catalogued as \"Mihrab Vents His Anger Upon Sindukht\"; detailed visual description pending image review.",
-      "altTextStatus": "draft_pending_visual_review",
-      "deliveryStatus": "external_reference_only_not_bundled",
+      "altText": "Manuscript painting: in a palace chamber, Mehrab and Sindokht sit facing each other on a raised platform, with women attendants below. At right, beyond a column, a man stands in a doorway and soldiers gather in a garden where a groom leads a horse. An illuminated heading and Persian script sit above.",
+      "altTextStatus": "project_authored_after_visual_review",
+      "deliveryStatus": "bundled_local_image_open_access_cc0",
       "digitalCaptureDate": null,
       "uploadDate": null,
       "publicationDate": null,
@@ -3597,13 +3691,27 @@
       "demoRenderEligibility": {
         "allowed": false,
         "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      },
+      "sizes": [
+        {
+          "width": 325,
+          "url": "../media/media-met-452120-file-480.jpg"
+        },
+        {
+          "width": 812,
+          "url": "../media/media-met-452120-file-1200.jpg"
+        }
+      ],
+      "publicRenderEligibility": {
+        "allowed": true,
+        "reason": "Verified open access (CC0) of The Met; the file was taken in from the museum and described after looking at it, on the owner's instruction of 2026-11-30 (owner input R01)."
       }
     },
     {
       "id": "media-met-452121",
       "type": "image",
       "label": "Sam seals his pact with Sindokht",
-      "url": "https://images.metmuseum.org/CRDImages/is/original/DP107128.jpg",
+      "url": "../media/media-met-452121-file.jpg",
       "sourceUrl": "https://www.metmuseum.org/art/collection/search/452121",
       "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
       "rights": {
@@ -3636,7 +3744,7 @@
         "calendarStatus": "not_specified_in_catalogue_metadata"
       },
       "spoilerLevel": 5,
-      "status": "external_reference_metadata_verified",
+      "status": "local_file_taken_from_holder",
       "sourceIds": [
         "src-met-452121",
         "src-met-open-access"
@@ -3645,9 +3753,9 @@
       "accessionNumber": "1970.301.12",
       "creditLine": "Gift of Arthur A. Houghton Jr., 1970",
       "caption": "A manuscript painting of Sam seals his pact with Sindokht, ca. 1525–30.",
-      "altText": "Manuscript painting catalogued as \"Sam Seals His Pact with Sindukht\"; detailed visual description pending image review.",
-      "altTextStatus": "draft_pending_visual_review",
-      "deliveryStatus": "external_reference_only_not_bundled",
+      "altText": "Manuscript painting: in a richly tiled palace room, Sam sits on a carpet and clasps hands with Sindokht in an orange robe; beside them a courtyard and gate are crowded with attendants and horsemen, and servants carry vessels. Panels of Persian script frame the top and bottom.",
+      "altTextStatus": "project_authored_after_visual_review",
+      "deliveryStatus": "bundled_local_image_open_access_cc0",
       "digitalCaptureDate": null,
       "uploadDate": null,
       "publicationDate": null,
@@ -3655,13 +3763,27 @@
       "demoRenderEligibility": {
         "allowed": false,
         "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      },
+      "sizes": [
+        {
+          "width": 325,
+          "url": "../media/media-met-452121-file-480.jpg"
+        },
+        {
+          "width": 812,
+          "url": "../media/media-met-452121-file-1200.jpg"
+        }
+      ],
+      "publicRenderEligibility": {
+        "allowed": true,
+        "reason": "Verified open access (CC0) of The Met; the file was taken in from the museum and described after looking at it, on the owner's instruction of 2026-11-30 (owner input R01)."
       }
     },
     {
       "id": "media-met-452118",
       "type": "image",
       "label": "Manuchehr welcomes Sam but orders war on Mehrab",
-      "url": "https://images.metmuseum.org/CRDImages/is/original/DP107125.jpg",
+      "url": "../media/media-met-452118-file.jpg",
       "sourceUrl": "https://www.metmuseum.org/art/collection/search/452118",
       "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
       "rights": {
@@ -3694,7 +3816,7 @@
         "calendarStatus": "not_specified_in_catalogue_metadata"
       },
       "spoilerLevel": 5,
-      "status": "external_reference_metadata_verified",
+      "status": "local_file_taken_from_holder",
       "sourceIds": [
         "src-met-452118",
         "src-met-open-access"
@@ -3703,9 +3825,9 @@
       "accessionNumber": "1970.301.9",
       "creditLine": "Gift of Arthur A. Houghton Jr., 1970",
       "caption": "A manuscript painting of Manuchehr welcomes Sam but orders war on Mehrab, ca. 1525.",
-      "altText": "Manuscript painting catalogued as \"Manuchihr Welcomes Sam but Orders War upon Mihrab\"; detailed visual description pending image review.",
-      "altTextStatus": "draft_pending_visual_review",
-      "deliveryStatus": "external_reference_only_not_bundled",
+      "altText": "A folio painting: in a tall palace hall, Manuchehr sits crowned on a throne beside a seated guest in a plumed turban, while courtiers, servants and musicians gather on the terrace below. Women look down from balconies on both sides. Panels of Persian script frame the scene.",
+      "altTextStatus": "project_authored_after_visual_review",
+      "deliveryStatus": "bundled_local_image_open_access_cc0",
       "digitalCaptureDate": null,
       "uploadDate": null,
       "publicationDate": null,
@@ -3713,13 +3835,27 @@
       "demoRenderEligibility": {
         "allowed": false,
         "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      },
+      "sizes": [
+        {
+          "width": 324,
+          "url": "../media/media-met-452118-file-480.jpg"
+        },
+        {
+          "width": 810,
+          "url": "../media/media-met-452118-file-1200.jpg"
+        }
+      ],
+      "publicRenderEligibility": {
+        "allowed": true,
+        "reason": "Verified open access (CC0) of The Met; the file was taken in from the museum and described after looking at it, on the owner's instruction of 2026-11-30 (owner input R01)."
       }
     },
     {
       "id": "media-met-452119",
       "type": "image",
       "label": "Zal questions Sam about the house of Mehrab",
-      "url": "https://images.metmuseum.org/CRDImages/is/original/DP107126.jpg",
+      "url": "../media/media-met-452119-file.jpg",
       "sourceUrl": "https://www.metmuseum.org/art/collection/search/452119",
       "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
       "rights": {
@@ -3752,7 +3888,7 @@
         "calendarStatus": "not_specified_in_catalogue_metadata"
       },
       "spoilerLevel": 5,
-      "status": "external_reference_metadata_verified",
+      "status": "local_file_taken_from_holder",
       "sourceIds": [
         "src-met-452119",
         "src-met-open-access"
@@ -3761,9 +3897,9 @@
       "accessionNumber": "1970.301.10",
       "creditLine": "Gift of Arthur A. Houghton Jr., 1970",
       "caption": "A manuscript painting of Zal questions Sam about the house of Mehrab, ca. 1525–30.",
-      "altText": "Manuscript painting catalogued as \"Zal Questions Sam's Intentions Regarding the House of Mihrab\"; detailed visual description pending image review.",
-      "altTextStatus": "draft_pending_visual_review",
-      "deliveryStatus": "external_reference_only_not_bundled",
+      "altText": "A folio painting: inside a large white tent, a man sits on a throne and speaks with a young man seated beside him, while attendants sit nearby. Archers stand at the right, and riders, servants and women move across the hills behind the tent. Panels of Persian verse sit above and below.",
+      "altTextStatus": "project_authored_after_visual_review",
+      "deliveryStatus": "bundled_local_image_open_access_cc0",
       "digitalCaptureDate": null,
       "uploadDate": null,
       "publicationDate": null,
@@ -3771,13 +3907,27 @@
       "demoRenderEligibility": {
         "allowed": false,
         "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      },
+      "sizes": [
+        {
+          "width": 324,
+          "url": "../media/media-met-452119-file-480.jpg"
+        },
+        {
+          "width": 810,
+          "url": "../media/media-met-452119-file-1200.jpg"
+        }
+      ],
+      "publicRenderEligibility": {
+        "allowed": true,
+        "reason": "Verified open access (CC0) of The Met; the file was taken in from the museum and described after looking at it, on the owner's instruction of 2026-11-30 (owner input R01)."
       }
     },
     {
       "id": "media-met-452628",
       "type": "image",
       "label": "Zal brings Sam’s letter to Manuchehr",
-      "url": "https://images.metmuseum.org/CRDImages/is/original/DP108552.jpg",
+      "url": "../media/media-met-452628-file.jpg",
       "sourceUrl": "https://www.metmuseum.org/art/collection/search/452628",
       "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
       "rights": {
@@ -3810,7 +3960,7 @@
         "calendarStatus": "not_specified_in_catalogue_metadata"
       },
       "spoilerLevel": 5,
-      "status": "external_reference_metadata_verified",
+      "status": "local_file_taken_from_holder",
       "sourceIds": [
         "src-met-452628",
         "src-met-open-access"
@@ -3819,9 +3969,9 @@
       "accessionNumber": "1974.290.3",
       "creditLine": "Bequest of Monroe C. Gutman, 1974",
       "caption": "A manuscript painting of Zal brings Sam’s letter to Manuchehr, ca. 1330–40.",
-      "altText": "Manuscript painting catalogued as \"Zal delivers Sam's letter to Manuchihr\"; detailed visual description pending image review.",
-      "altTextStatus": "draft_pending_visual_review",
-      "deliveryStatus": "external_reference_only_not_bundled",
+      "altText": "Manuscript painting: on a gold ground, a crowned Manuchehr sits on a throne surrounded by courtiers and attendants, while Zal bows low before him at left. Columns of Persian script fill the page below the painting.",
+      "altTextStatus": "project_authored_after_visual_review",
+      "deliveryStatus": "bundled_local_image_open_access_cc0",
       "digitalCaptureDate": null,
       "uploadDate": null,
       "publicationDate": null,
@@ -3829,13 +3979,27 @@
       "demoRenderEligibility": {
         "allowed": false,
         "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      },
+      "sizes": [
+        {
+          "width": 319,
+          "url": "../media/media-met-452628-file-480.jpg"
+        },
+        {
+          "width": 796,
+          "url": "../media/media-met-452628-file-1200.jpg"
+        }
+      ],
+      "publicRenderEligibility": {
+        "allowed": true,
+        "reason": "Verified open access (CC0) of The Met; the file was taken in from the museum and described after looking at it, on the owner's instruction of 2026-11-30 (owner input R01)."
       }
     },
     {
       "id": "media-met-452117",
       "type": "image",
       "label": "Zal before the wise men",
-      "url": "https://images.metmuseum.org/CRDImages/is/original/DP107124.jpg",
+      "url": "../media/media-met-452117-file.jpg",
       "sourceUrl": "https://www.metmuseum.org/art/collection/search/452117",
       "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
       "rights": {
@@ -3867,7 +4031,7 @@
         "calendarStatus": "not_specified_in_catalogue_metadata"
       },
       "spoilerLevel": 5,
-      "status": "external_reference_metadata_verified",
+      "status": "local_file_taken_from_holder",
       "sourceIds": [
         "src-met-452117",
         "src-met-open-access"
@@ -3876,9 +4040,9 @@
       "accessionNumber": "1970.301.8",
       "creditLine": "Gift of Arthur A. Houghton Jr., 1970",
       "caption": "A manuscript painting of Zal before the wise men, ca. 1530–35.",
-      "altText": "Manuscript painting catalogued as \"Zal Consults the Magi\"; detailed visual description pending image review.",
-      "altTextStatus": "draft_pending_visual_review",
-      "deliveryStatus": "external_reference_only_not_bundled",
+      "altText": "Manuscript painting: Zal sits on a high throne beneath a large patterned canopy in a walled garden, with wise men in turbans seated on either side and attendants standing by; an old man approaches across the tiled courtyard past a pool. Panels of Persian script frame the top and bottom.",
+      "altTextStatus": "project_authored_after_visual_review",
+      "deliveryStatus": "bundled_local_image_open_access_cc0",
       "digitalCaptureDate": null,
       "uploadDate": null,
       "publicationDate": null,
@@ -3886,13 +4050,27 @@
       "demoRenderEligibility": {
         "allowed": false,
         "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      },
+      "sizes": [
+        {
+          "width": 322,
+          "url": "../media/media-met-452117-file-480.jpg"
+        },
+        {
+          "width": 806,
+          "url": "../media/media-met-452117-file-1200.jpg"
+        }
+      ],
+      "publicRenderEligibility": {
+        "allowed": true,
+        "reason": "Verified open access (CC0) of The Met; the file was taken in from the museum and described after looking at it, on the owner's instruction of 2026-11-30 (owner input R01)."
       }
     },
     {
       "id": "media-met-452123",
       "type": "image",
       "label": "Zal answers the riddles of the wise men",
-      "url": "https://images.metmuseum.org/CRDImages/is/original/DP107130.jpg",
+      "url": "../media/media-met-452123-file.jpg",
       "sourceUrl": "https://www.metmuseum.org/art/collection/search/452123",
       "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
       "rights": {
@@ -3924,7 +4102,7 @@
         "calendarStatus": "not_specified_in_catalogue_metadata"
       },
       "spoilerLevel": 5,
-      "status": "external_reference_metadata_verified",
+      "status": "local_file_taken_from_holder",
       "sourceIds": [
         "src-met-452123",
         "src-met-open-access"
@@ -3933,9 +4111,9 @@
       "accessionNumber": "1970.301.14",
       "creditLine": "Gift of Arthur A. Houghton Jr., 1970",
       "caption": "A manuscript painting of Zal answers the riddles of the wise men, ca. 1525.",
-      "altText": "Manuscript painting catalogued as \"Zal Expounds the Mysteries of the Magi\"; detailed visual description pending image review.",
-      "altTextStatus": "draft_pending_visual_review",
-      "deliveryStatus": "external_reference_only_not_bundled",
+      "altText": "A folio painting: under a canopy in a garden, a crowned king sits on a throne while Zal, seated before him, faces a group of bearded wise men in turbans. Courtiers and guards stand among blossoming trees and cypresses. Panels of Persian script frame the scene.",
+      "altTextStatus": "project_authored_after_visual_review",
+      "deliveryStatus": "bundled_local_image_open_access_cc0",
       "digitalCaptureDate": null,
       "uploadDate": null,
       "publicationDate": null,
@@ -3943,13 +4121,27 @@
       "demoRenderEligibility": {
         "allowed": false,
         "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      },
+      "sizes": [
+        {
+          "width": 328,
+          "url": "../media/media-met-452123-file-480.jpg"
+        },
+        {
+          "width": 819,
+          "url": "../media/media-met-452123-file-1200.jpg"
+        }
+      ],
+      "publicRenderEligibility": {
+        "allowed": true,
+        "reason": "Verified open access (CC0) of The Met; the file was taken in from the museum and described after looking at it, on the owner's instruction of 2026-11-30 (owner input R01)."
       }
     },
     {
       "id": "media-met-452122",
       "type": "image",
       "label": "The wise men approve Zal’s marriage",
-      "url": "https://images.metmuseum.org/CRDImages/is/original/DP107129.jpg",
+      "url": "../media/media-met-452122-file.jpg",
       "sourceUrl": "https://www.metmuseum.org/art/collection/search/452122",
       "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
       "rights": {
@@ -3981,7 +4173,7 @@
         "calendarStatus": "not_specified_in_catalogue_metadata"
       },
       "spoilerLevel": 5,
-      "status": "external_reference_metadata_verified",
+      "status": "local_file_taken_from_holder",
       "sourceIds": [
         "src-met-452122",
         "src-met-open-access"
@@ -3990,9 +4182,9 @@
       "accessionNumber": "1970.301.13",
       "creditLine": "Gift of Arthur A. Houghton Jr., 1970",
       "caption": "A manuscript painting of the wise men approve Zal’s marriage, ca. 1525–30.",
-      "altText": "Manuscript painting catalogued as \"The Shah's Wise Men Approve of Zal's Marriage\"; detailed visual description pending image review.",
-      "altTextStatus": "draft_pending_visual_review",
-      "deliveryStatus": "external_reference_only_not_bundled",
+      "altText": "A folio painting: in a tiled palace hall, a young king sits on a golden throne while wise men with books sit before him. Below, two more scholars read on the courtyard floor, attendants bring trays, and at the right men gather on a red balcony beside a garden of tall trees. Persian verse sits at the top.",
+      "altTextStatus": "project_authored_after_visual_review",
+      "deliveryStatus": "bundled_local_image_open_access_cc0",
       "digitalCaptureDate": null,
       "uploadDate": null,
       "publicationDate": null,
@@ -4000,6 +4192,20 @@
       "demoRenderEligibility": {
         "allowed": false,
         "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      },
+      "sizes": [
+        {
+          "width": 323,
+          "url": "../media/media-met-452122-file-480.jpg"
+        },
+        {
+          "width": 808,
+          "url": "../media/media-met-452122-file-1200.jpg"
+        }
+      ],
+      "publicRenderEligibility": {
+        "allowed": true,
+        "reason": "Verified open access (CC0) of The Met; the file was taken in from the museum and described after looking at it, on the owner's instruction of 2026-11-30 (owner input R01)."
       }
     },
     {

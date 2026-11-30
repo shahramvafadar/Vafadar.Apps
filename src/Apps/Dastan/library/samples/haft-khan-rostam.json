@@ -2716,7 +2716,7 @@
       "id": "media-met-452047",
       "type": "image",
       "label": "Rostam kills the White Demon",
-      "url": "https://images.metmuseum.org/CRDImages/is/original/sf69-74-7a.jpg",
+      "url": "../media/media-met-452047-file.jpg",
       "sourceUrl": "https://www.metmuseum.org/art/collection/search/452047",
       "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
       "rights": {
@@ -2749,7 +2749,7 @@
         "calendarStatus": "not_specified_in_catalogue_metadata"
       },
       "spoilerLevel": 5,
-      "status": "external_reference_metadata_verified",
+      "status": "local_file_taken_from_holder",
       "sourceIds": [
         "src-met-452047",
         "src-met-open-access"
@@ -2758,9 +2758,9 @@
       "accessionNumber": "69.74.7",
       "creditLine": "Rogers Fund, 1969",
       "caption": "A manuscript painting of Rostam kills the White Demon, ca. 1300–30.",
-      "altText": "Manuscript painting catalogued as \"Rustam Kills the White Div\"; detailed visual description pending image review.",
-      "altTextStatus": "draft_pending_visual_review",
-      "deliveryStatus": "external_reference_only_not_bundled",
+      "altText": "Manuscript painting: inside a dark cave, Rostam in armour kneels on the pale, horned White Demon and stabs him, while his spotted horse Rakhsh stands behind and a man in dark clothes waits at right. Columns of Persian script and a heading surround the painting.",
+      "altTextStatus": "project_authored_after_visual_review",
+      "deliveryStatus": "bundled_local_image_open_access_cc0",
       "digitalCaptureDate": null,
       "uploadDate": null,
       "publicationDate": null,
@@ -2768,13 +2768,23 @@
       "demoRenderEligibility": {
         "allowed": false,
         "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      },
+      "sizes": [
+        {
+          "width": 387,
+          "url": "../media/media-met-452047-file-480.jpg"
+        }
+      ],
+      "publicRenderEligibility": {
+        "allowed": true,
+        "reason": "Verified open access (CC0) of The Met; the file was taken in from the museum and described after looking at it, on the owner's instruction of 2026-11-30 (owner input R01)."
       }
     },
     {
       "id": "media-met-451783",
       "type": "image",
       "label": "Rostam slays the White Demon",
-      "url": "https://images.metmuseum.org/CRDImages/is/original/DP215760.jpg",
+      "url": "../media/media-met-451783-file.jpg",
       "sourceUrl": "https://www.metmuseum.org/art/collection/search/451783",
       "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
       "rights": {
@@ -2807,7 +2817,7 @@
         "calendarStatus": "not_specified_in_catalogue_metadata"
       },
       "spoilerLevel": 5,
-      "status": "external_reference_metadata_verified",
+      "status": "local_file_taken_from_holder",
       "sourceIds": [
         "src-met-451783",
         "src-met-open-access"
@@ -2816,9 +2826,9 @@
       "accessionNumber": "65.7.3",
       "creditLine": "Purchase, Rogers Fund and Joseph V. McMullan Gift, 1965",
       "caption": "A manuscript painting of Rostam slays the White Demon, 1560–80.",
-      "altText": "Manuscript painting catalogued as \"Rustam Slays the White Div\"; detailed visual description pending image review.",
-      "altTextStatus": "draft_pending_visual_review",
-      "deliveryStatus": "external_reference_only_not_bundled",
+      "altText": "Manuscript painting: Rostam raises his sword at the mouth of a dark cave, where the horned White Demon crouches. Other demons watch from trees and rocks in a colourful landscape, and a man waits beside two horses at the left. Small panels of Persian script cross the top and bottom.",
+      "altTextStatus": "project_authored_after_visual_review",
+      "deliveryStatus": "bundled_local_image_open_access_cc0",
       "digitalCaptureDate": null,
       "uploadDate": null,
       "publicationDate": null,
@@ -2826,13 +2836,27 @@
       "demoRenderEligibility": {
         "allowed": false,
         "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      },
+      "sizes": [
+        {
+          "width": 293,
+          "url": "../media/media-met-451783-file-480.jpg"
+        },
+        {
+          "width": 734,
+          "url": "../media/media-met-451783-file-1200.jpg"
+        }
+      ],
+      "publicRenderEligibility": {
+        "allowed": true,
+        "reason": "Verified open access (CC0) of The Met; the file was taken in from the museum and described after looking at it, on the owner's instruction of 2026-11-30 (owner input R01)."
       }
     },
     {
       "id": "media-met-452632",
       "type": "image",
       "label": "Rostam kills the White Demon",
-      "url": "https://images.metmuseum.org/CRDImages/is/original/DP108556.jpg",
+      "url": "../media/media-met-452632-file.jpg",
       "sourceUrl": "https://www.metmuseum.org/art/collection/search/452632",
       "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
       "rights": {
@@ -2865,7 +2889,7 @@
         "calendarStatus": "not_specified_in_catalogue_metadata"
       },
       "spoilerLevel": 5,
-      "status": "external_reference_metadata_verified",
+      "status": "local_file_taken_from_holder",
       "sourceIds": [
         "src-met-452632",
         "src-met-open-access"
@@ -2874,9 +2898,9 @@
       "accessionNumber": "1974.290.7",
       "creditLine": "Bequest of Monroe C. Gutman, 1974",
       "caption": "A manuscript painting of Rostam kills the White Demon, ca. 1330–40.",
-      "altText": "Manuscript painting catalogued as \"Rustam Kills the White Div\"; detailed visual description pending image review.",
-      "altTextStatus": "draft_pending_visual_review",
-      "deliveryStatus": "external_reference_only_not_bundled",
+      "altText": "Manuscript painting: in a dark cave mouth, Rostam, in a red helmet and mail, grips the pale, horned White Demon and drives a sword into it. His spotted horse Rakhsh stands beside tall, coloured rock peaks. Columns of Persian script fill the page above and below the narrow scene.",
+      "altTextStatus": "project_authored_after_visual_review",
+      "deliveryStatus": "bundled_local_image_open_access_cc0",
       "digitalCaptureDate": null,
       "uploadDate": null,
       "publicationDate": null,
@@ -2884,13 +2908,27 @@
       "demoRenderEligibility": {
         "allowed": false,
         "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      },
+      "sizes": [
+        {
+          "width": 320,
+          "url": "../media/media-met-452632-file-480.jpg"
+        },
+        {
+          "width": 801,
+          "url": "../media/media-met-452632-file-1200.jpg"
+        }
+      ],
+      "publicRenderEligibility": {
+        "allowed": true,
+        "reason": "Verified open access (CC0) of The Met; the file was taken in from the museum and described after looking at it, on the owner's instruction of 2026-11-30 (owner input R01)."
       }
     },
     {
       "id": "media-met-452766",
       "type": "image",
       "label": "Rostam’s seventh labour: the White Demon",
-      "url": "https://images.metmuseum.org/CRDImages/is/original/DP215923.jpg",
+      "url": "../media/media-met-452766-file.jpg",
       "sourceUrl": "https://www.metmuseum.org/art/collection/search/452766",
       "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
       "rights": {
@@ -2923,7 +2961,7 @@
         "calendarStatus": "not_specified_in_catalogue_metadata"
       },
       "spoilerLevel": 5,
-      "status": "external_reference_metadata_verified",
+      "status": "local_file_taken_from_holder",
       "sourceIds": [
         "src-met-452766",
         "src-met-open-access"
@@ -2932,9 +2970,9 @@
       "accessionNumber": "1975.192.25",
       "creditLine": "Gift of Richard Ettinghausen, 1975",
       "caption": "A manuscript painting of Rostam’s seventh labour: the White Demon, dated 1077 AH/1666–67 CE.",
-      "altText": "Manuscript painting catalogued as \"Rustam's Seventh Course: He Kills the White Div\",  Folio from a Shahnama (Book of Kings); detailed visual description pending image review.",
-      "altTextStatus": "draft_pending_visual_review",
-      "deliveryStatus": "external_reference_only_not_bundled",
+      "altText": "A folio painting: inside a dark cave, Rostam in his animal-skin helmet thrusts a dagger into the White Demon, a huge pale spotted figure sprawled on its back. Outside, a man in orange stands tied to a tree, and a rider appears at the upper left. Persian script, including a red heading, frames the scene.",
+      "altTextStatus": "project_authored_after_visual_review",
+      "deliveryStatus": "bundled_local_image_open_access_cc0",
       "digitalCaptureDate": null,
       "uploadDate": null,
       "publicationDate": null,
@@ -2942,13 +2980,27 @@
       "demoRenderEligibility": {
         "allowed": false,
         "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      },
+      "sizes": [
+        {
+          "width": 311,
+          "url": "../media/media-met-452766-file-480.jpg"
+        },
+        {
+          "width": 778,
+          "url": "../media/media-met-452766-file-1200.jpg"
+        }
+      ],
+      "publicRenderEligibility": {
+        "allowed": true,
+        "reason": "Verified open access (CC0) of The Met; the file was taken in from the museum and described after looking at it, on the owner's instruction of 2026-11-30 (owner input R01)."
       }
     },
     {
       "id": "media-met-447305",
       "type": "image",
       "label": "Rostam’s first labour: Rakhsh kills a lion",
-      "url": "https://images.metmuseum.org/CRDImages/is/original/DP215845.jpg",
+      "url": "../media/media-met-447305-file.jpg",
       "sourceUrl": "https://www.metmuseum.org/art/collection/search/447305",
       "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
       "rights": {
@@ -2980,7 +3032,7 @@
         "calendarStatus": "not_specified_in_catalogue_metadata"
       },
       "spoilerLevel": 2,
-      "status": "external_reference_metadata_verified",
+      "status": "local_file_taken_from_holder",
       "sourceIds": [
         "src-met-447305",
         "src-met-open-access"
@@ -2989,9 +3041,9 @@
       "accessionNumber": "20.120.246",
       "creditLine": "The Grinnell Collection, Bequest of William Milne Grinnell, 1920",
       "caption": "A manuscript painting of Rostam’s first labour: Rakhsh kills a lion, ca. 1430–40.",
-      "altText": "Manuscript painting catalogued as \"Rustam's First Course: Rakhsh Kills a Lion\"; detailed visual description pending image review.",
-      "altTextStatus": "draft_pending_visual_review",
-      "deliveryStatus": "external_reference_only_not_bundled",
+      "altText": "Manuscript painting: in a hilly landscape, the spotted chestnut horse Rakhsh bites and tramples a lion, while Rostam sleeps against a rock at right with his bow and quiver hung on a tree above him. A small panel of Persian script sits at the top, within a red border.",
+      "altTextStatus": "project_authored_after_visual_review",
+      "deliveryStatus": "bundled_local_image_open_access_cc0",
       "digitalCaptureDate": null,
       "uploadDate": null,
       "publicationDate": null,
@@ -2999,13 +3051,27 @@
       "demoRenderEligibility": {
         "allowed": false,
         "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      },
+      "sizes": [
+        {
+          "width": 480,
+          "url": "../media/media-met-447305-file-480.jpg"
+        },
+        {
+          "width": 1200,
+          "url": "../media/media-met-447305-file-1200.jpg"
+        }
+      ],
+      "publicRenderEligibility": {
+        "allowed": true,
+        "reason": "Verified open access (CC0) of The Met; the file was taken in from the museum and described after looking at it, on the owner's instruction of 2026-11-30 (owner input R01)."
       }
     },
     {
       "id": "media-met-452049",
       "type": "image",
       "label": "Rakhsh kills a lion while Rostam sleeps",
-      "url": "https://images.metmuseum.org/CRDImages/is/original/sf69-74-9a.jpg",
+      "url": "../media/media-met-452049-file.jpg",
       "sourceUrl": "https://www.metmuseum.org/art/collection/search/452049",
       "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
       "rights": {
@@ -3038,7 +3104,7 @@
         "calendarStatus": "not_specified_in_catalogue_metadata"
       },
       "spoilerLevel": 2,
-      "status": "external_reference_metadata_verified",
+      "status": "local_file_taken_from_holder",
       "sourceIds": [
         "src-met-452049",
         "src-met-open-access"
@@ -3047,9 +3113,9 @@
       "accessionNumber": "69.74.9",
       "creditLine": "Rogers Fund, 1969",
       "caption": "A manuscript painting of Rakhsh kills a lion while Rostam sleeps, ca. 1300–30.",
-      "altText": "Manuscript painting catalogued as \"Rakhsh Kills a Lion while Rustam is Asleep\"; detailed visual description pending image review.",
-      "altTextStatus": "draft_pending_visual_review",
-      "deliveryStatus": "external_reference_only_not_bundled",
+      "altText": "Manuscript page with two paintings: above, a pale horse bites a lion while Rostam lies asleep beside them among reeds; below, Rostam stands beside the horse. Columns of Persian script surround both paintings.",
+      "altTextStatus": "project_authored_after_visual_review",
+      "deliveryStatus": "bundled_local_image_open_access_cc0",
       "digitalCaptureDate": null,
       "uploadDate": null,
       "publicationDate": null,
@@ -3057,13 +3123,23 @@
       "demoRenderEligibility": {
         "allowed": false,
         "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      },
+      "sizes": [
+        {
+          "width": 394,
+          "url": "../media/media-met-452049-file-480.jpg"
+        }
+      ],
+      "publicRenderEligibility": {
+        "allowed": true,
+        "reason": "Verified open access (CC0) of The Met; the file was taken in from the museum and described after looking at it, on the owner's instruction of 2026-11-30 (owner input R01)."
       }
     },
     {
       "id": "media-met-446293",
       "type": "image",
       "label": "Rakhsh saves Rostam from a lion",
-      "url": "https://images.metmuseum.org/CRDImages/is/original/DP215775.jpg",
+      "url": "../media/media-met-446293-file.jpg",
       "sourceUrl": "https://www.metmuseum.org/art/collection/search/446293",
       "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
       "rights": {
@@ -3096,7 +3172,7 @@
         "calendarStatus": "not_specified_in_catalogue_metadata"
       },
       "spoilerLevel": 2,
-      "status": "external_reference_metadata_verified",
+      "status": "local_file_taken_from_holder",
       "sourceIds": [
         "src-met-446293",
         "src-met-open-access"
@@ -3105,9 +3181,9 @@
       "accessionNumber": "13.160.6",
       "creditLine": "Rogers Fund, 1913",
       "caption": "A manuscript painting of Rakhsh saves Rostam from a lion, late 15th century.",
-      "altText": "Manuscript painting catalogued as \"Rustam Saved by his Horse Rakhsh from an Attacking Lion\"; detailed visual description pending image review.",
-      "altTextStatus": "draft_pending_visual_review",
-      "deliveryStatus": "external_reference_only_not_bundled",
+      "altText": "Manuscript painting: Rostam lies asleep in tiger-striped armour beneath a blossoming tree, his quiver hung on a branch, while his horse Rakhsh rears to strike a lion crouching in the flowering grass below. Panels of Persian script sit above and below the scene.",
+      "altTextStatus": "project_authored_after_visual_review",
+      "deliveryStatus": "bundled_local_image_open_access_cc0",
       "digitalCaptureDate": null,
       "uploadDate": null,
       "publicationDate": null,
@@ -3115,13 +3191,27 @@
       "demoRenderEligibility": {
         "allowed": false,
         "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      },
+      "sizes": [
+        {
+          "width": 337,
+          "url": "../media/media-met-446293-file-480.jpg"
+        },
+        {
+          "width": 843,
+          "url": "../media/media-met-446293-file-1200.jpg"
+        }
+      ],
+      "publicRenderEligibility": {
+        "allowed": true,
+        "reason": "Verified open access (CC0) of The Met; the file was taken in from the museum and described after looking at it, on the owner's instruction of 2026-11-30 (owner input R01)."
       }
     },
     {
       "id": "media-met-452048",
       "type": "image",
       "label": "How Rostam found a spring",
-      "url": "https://images.metmuseum.org/CRDImages/is/original/DP164673.jpg",
+      "url": "../media/media-met-452048-file.jpg",
       "sourceUrl": "https://www.metmuseum.org/art/collection/search/452048",
       "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
       "rights": {
@@ -3154,7 +3244,7 @@
         "calendarStatus": "not_specified_in_catalogue_metadata"
       },
       "spoilerLevel": 2,
-      "status": "external_reference_metadata_verified",
+      "status": "local_file_taken_from_holder",
       "sourceIds": [
         "src-met-452048",
         "src-met-open-access"
@@ -3163,9 +3253,9 @@
       "accessionNumber": "69.74.8",
       "creditLine": "Rogers Fund, 1969",
       "caption": "A manuscript painting of how Rostam found a spring, ca. 1300–30.",
-      "altText": "Manuscript painting catalogued as \"How Rustam Found a Spring\"; detailed visual description pending image review.",
-      "altTextStatus": "draft_pending_visual_review",
-      "deliveryStatus": "external_reference_only_not_bundled",
+      "altText": "A folio with two paintings on gold grounds set among columns of Persian script. Above, a pale horned animal leaps over Rostam, who lies in a striped tiger-skin coat beside a lion among tall reeds. Below, Rostam walks beside his pale horse, with another figure at the left edge. A small heading sits between them.",
+      "altTextStatus": "project_authored_after_visual_review",
+      "deliveryStatus": "bundled_local_image_open_access_cc0",
       "digitalCaptureDate": null,
       "uploadDate": null,
       "publicationDate": null,
@@ -3173,13 +3263,27 @@
       "demoRenderEligibility": {
         "allowed": false,
         "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      },
+      "sizes": [
+        {
+          "width": 415,
+          "url": "../media/media-met-452048-file-480.jpg"
+        },
+        {
+          "width": 1037,
+          "url": "../media/media-met-452048-file-1200.jpg"
+        }
+      ],
+      "publicRenderEligibility": {
+        "allowed": true,
+        "reason": "Verified open access (CC0) of The Met; the file was taken in from the museum and described after looking at it, on the owner's instruction of 2026-11-30 (owner input R01)."
       }
     },
     {
       "id": "media-met-454874",
       "type": "image",
       "label": "Rostam’s third labour: the dragon",
-      "url": "https://images.metmuseum.org/CRDImages/is/original/DP215910.jpg",
+      "url": "../media/media-met-454874-file.jpg",
       "sourceUrl": "https://www.metmuseum.org/art/collection/search/454874",
       "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
       "rights": {
@@ -3212,7 +3316,7 @@
         "calendarStatus": "not_specified_in_catalogue_metadata"
       },
       "spoilerLevel": 5,
-      "status": "external_reference_metadata_verified",
+      "status": "local_file_taken_from_holder",
       "sourceIds": [
         "src-met-454874",
         "src-met-open-access"
@@ -3221,9 +3325,9 @@
       "accessionNumber": "2003.330.1",
       "creditLine": "Purchase, Gifts in memory of Richard S. Perkins, and funds from various donors, 2003",
       "caption": "A manuscript painting of Rostam’s third labour: the dragon, ca. 1330–40.",
-      "altText": "Manuscript painting catalogued as \"Rustam Fights the Dragon (Rustam's Third Course)\"; detailed visual description pending image review.",
-      "altTextStatus": "draft_pending_visual_review",
-      "deliveryStatus": "external_reference_only_not_bundled",
+      "altText": "Manuscript painting on a torn folio: a long purple dragon coils across the scene beside a horse, while Rostam, in a striped coat, stands at right raising a round shield. The painting is damaged and partly lost; columns of Persian script fill the page above and below.",
+      "altTextStatus": "project_authored_after_visual_review",
+      "deliveryStatus": "bundled_local_image_open_access_cc0",
       "digitalCaptureDate": null,
       "uploadDate": null,
       "publicationDate": null,
@@ -3231,13 +3335,27 @@
       "demoRenderEligibility": {
         "allowed": false,
         "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      },
+      "sizes": [
+        {
+          "width": 296,
+          "url": "../media/media-met-454874-file-480.jpg"
+        },
+        {
+          "width": 740,
+          "url": "../media/media-met-454874-file-1200.jpg"
+        }
+      ],
+      "publicRenderEligibility": {
+        "allowed": true,
+        "reason": "Verified open access (CC0) of The Met; the file was taken in from the museum and described after looking at it, on the owner's instruction of 2026-11-30 (owner input R01)."
       }
     },
     {
       "id": "media-met-452126",
       "type": "image",
       "label": "Rostam’s fourth labour: he cleaves a witch",
-      "url": "https://images.metmuseum.org/CRDImages/is/original/DP107133.jpg",
+      "url": "../media/media-met-452126-file.jpg",
       "sourceUrl": "https://www.metmuseum.org/art/collection/search/452126",
       "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
       "rights": {
@@ -3270,7 +3388,7 @@
         "calendarStatus": "not_specified_in_catalogue_metadata"
       },
       "spoilerLevel": 5,
-      "status": "external_reference_metadata_verified",
+      "status": "local_file_taken_from_holder",
       "sourceIds": [
         "src-met-452126",
         "src-met-open-access"
@@ -3279,9 +3397,9 @@
       "accessionNumber": "1970.301.17",
       "creditLine": "Gift of Arthur A. Houghton Jr., 1970",
       "caption": "A manuscript painting of Rostam’s fourth labour: he cleaves a witch, ca. 1525.",
-      "altText": "Manuscript painting catalogued as \"Rustam's Fourth Course, He Cleaves a Witch\"; detailed visual description pending image review.",
-      "altTextStatus": "draft_pending_visual_review",
-      "deliveryStatus": "external_reference_only_not_bundled",
+      "altText": "Manuscript painting: in a flowering meadow, Rostam, in a plumed helmet, seizes a dark-skinned witch with a rope as she struggles; his horse stands at the left and his belongings lie on the grass. An old figure watches from the rocks above. Persian verses sit in panels above and below.",
+      "altTextStatus": "project_authored_after_visual_review",
+      "deliveryStatus": "bundled_local_image_open_access_cc0",
       "digitalCaptureDate": null,
       "uploadDate": null,
       "publicationDate": null,
@@ -3289,13 +3407,27 @@
       "demoRenderEligibility": {
         "allowed": false,
         "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      },
+      "sizes": [
+        {
+          "width": 322,
+          "url": "../media/media-met-452126-file-480.jpg"
+        },
+        {
+          "width": 806,
+          "url": "../media/media-met-452126-file-1200.jpg"
+        }
+      ],
+      "publicRenderEligibility": {
+        "allowed": true,
+        "reason": "Verified open access (CC0) of The Met; the file was taken in from the museum and described after looking at it, on the owner's instruction of 2026-11-30 (owner input R01)."
       }
     },
     {
       "id": "media-met-447303",
       "type": "image",
       "label": "Rostam carries the king of Mazandaran to Kay Kavus",
-      "url": "https://images.metmuseum.org/CRDImages/is/original/DP215843.jpg",
+      "url": "../media/media-met-447303-file.jpg",
       "sourceUrl": "https://www.metmuseum.org/art/collection/search/447303",
       "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
       "rights": {
@@ -3329,7 +3461,7 @@
         "calendarStatus": "not_specified_in_catalogue_metadata"
       },
       "spoilerLevel": 5,
-      "status": "external_reference_metadata_verified",
+      "status": "local_file_taken_from_holder",
       "sourceIds": [
         "src-met-447303",
         "src-met-open-access"
@@ -3338,9 +3470,9 @@
       "accessionNumber": "20.120.244",
       "creditLine": "The Grinnell Collection, Bequest of William Milne Grinnell, 1920",
       "caption": "A manuscript painting of Rostam carries the king of Mazandaran to Kay Kavus, ca. 1430–40.",
-      "altText": "Manuscript painting catalogued as \"Rustam Carrying the King of Mazandaran to Kai Kavus\"; detailed visual description pending image review.",
-      "altTextStatus": "draft_pending_visual_review",
-      "deliveryStatus": "external_reference_only_not_bundled",
+      "altText": "Manuscript painting: inside a palace pavilion with red curtains and a patterned dome, a crowned king sits on a gold-backed throne beside a dark patterned oval object. Courtiers kneel and stand around him, one offering a dish, above a tiled floor with a pool of ducks. The square scene has no visible text.",
+      "altTextStatus": "project_authored_after_visual_review",
+      "deliveryStatus": "bundled_local_image_open_access_cc0",
       "digitalCaptureDate": null,
       "uploadDate": null,
       "publicationDate": null,
@@ -3348,13 +3480,27 @@
       "demoRenderEligibility": {
         "allowed": false,
         "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      },
+      "sizes": [
+        {
+          "width": 464,
+          "url": "../media/media-met-447303-file-480.jpg"
+        },
+        {
+          "width": 1159,
+          "url": "../media/media-met-447303-file-1200.jpg"
+        }
+      ],
+      "publicRenderEligibility": {
+        "allowed": true,
+        "reason": "Verified open access (CC0) of The Met; the file was taken in from the museum and described after looking at it, on the owner's instruction of 2026-11-30 (owner input R01)."
       }
     },
     {
       "id": "media-met-452128",
       "type": "image",
       "label": "The king of Mazandaran brought to Kay Kavus",
-      "url": "https://images.metmuseum.org/CRDImages/is/original/DP107199.jpg",
+      "url": "../media/media-met-452128-file.jpg",
       "sourceUrl": "https://www.metmuseum.org/art/collection/search/452128",
       "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
       "rights": {
@@ -3388,7 +3534,7 @@
         "calendarStatus": "not_specified_in_catalogue_metadata"
       },
       "spoilerLevel": 5,
-      "status": "external_reference_metadata_verified",
+      "status": "local_file_taken_from_holder",
       "sourceIds": [
         "src-met-452128",
         "src-met-open-access"
@@ -3397,9 +3543,9 @@
       "accessionNumber": "1970.301.19",
       "creditLine": "Gift of Arthur A. Houghton Jr., 1970",
       "caption": "A manuscript painting of the king of Mazandaran brought to Kay Kavus, ca. 1525–30.",
-      "altText": "Manuscript painting catalogued as \"Rustam Brings the Div King to Kai Kavus for Execution\"; detailed visual description pending image review.",
-      "altTextStatus": "draft_pending_visual_review",
-      "deliveryStatus": "external_reference_only_not_bundled",
+      "altText": "A folio painting: a ruler sits on a throne beneath a patterned canopy on a purple hillside, while Rostam, in an animal-skin helmet, stands before it. An executioner with a raised sword stands near slain bodies on the ground, and rows of soldiers and riders with banners watch. Persian verse sits above and below.",
+      "altTextStatus": "project_authored_after_visual_review",
+      "deliveryStatus": "bundled_local_image_open_access_cc0",
       "digitalCaptureDate": null,
       "uploadDate": null,
       "publicationDate": null,
@@ -3407,6 +3553,20 @@
       "demoRenderEligibility": {
         "allowed": false,
         "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      },
+      "sizes": [
+        {
+          "width": 325,
+          "url": "../media/media-met-452128-file-480.jpg"
+        },
+        {
+          "width": 813,
+          "url": "../media/media-met-452128-file-1200.jpg"
+        }
+      ],
+      "publicRenderEligibility": {
+        "allowed": true,
+        "reason": "Verified open access (CC0) of The Met; the file was taken in from the museum and described after looking at it, on the owner's instruction of 2026-11-30 (owner input R01)."
       }
     }
   ]

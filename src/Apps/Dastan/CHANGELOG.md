@@ -4,6 +4,8 @@ Changes a visitor or the owner can notice, newest first. Technical decisions are
 
 ## Unreleased
 
+- 120 manuscript paintings of the Metropolitan Museum are now shown in the galleries and on the pages of the
+  stories, each with a description of what it shows in English and Persian, written after looking at the picture.
 - A reader who goes on to the next part and finds no new step of the story is now told that they did move on, which
   part they are in, and that the content of this part is still being added – no longer that the step lies beyond
   where they chose to read.

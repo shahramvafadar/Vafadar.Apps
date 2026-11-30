@@ -3456,7 +3456,7 @@
       "id": "media-met-452419",
       "type": "image",
       "label": "Rostam lassoing Rakhsh",
-      "url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/452419/904434/main-image",
+      "url": "../media/media-met-452419-file.jpg",
       "sourceUrl": "https://www.metmuseum.org/art/collection/search/452419",
       "creator": "Painter not identified in the catalog record; Ferdowsi is credited as author of the underlying literary work.",
       "rights": {
@@ -3489,7 +3489,7 @@
         "calendarStatus": "not_specified_in_catalogue_metadata"
       },
       "spoilerLevel": 0,
-      "status": "external_reference_metadata_verified",
+      "status": "local_file_taken_from_holder",
       "sourceIds": [
         "src-met-452419",
         "src-met-open-access"
@@ -3498,9 +3498,9 @@
       "accessionNumber": "1972.285.2",
       "creditLine": "The Metropolitan Museum of Art, Rogers Fund, 1972.",
       "caption": "An approximately fifteenth-century manuscript illustration of an earlier episode involving Rostam and Rakhsh.",
-      "altText": "Manuscript illustration catalogued as Rostam lassoing Rakhsh; detailed visual description pending image review.",
-      "altTextStatus": "draft_pending_visual_review",
-      "deliveryStatus": "external_reference_only_not_bundled",
+      "altText": "Manuscript painting: Rostam, on foot with a sword at his belt, throws a lasso over a herd of horses of many colours galloping across a flowering meadow. Horsemen and onlookers watch from the hills above. Panels of Persian script sit at top and bottom.",
+      "altTextStatus": "project_authored_after_visual_review",
+      "deliveryStatus": "bundled_local_image_open_access_cc0",
       "digitalCaptureDate": null,
       "uploadDate": null,
       "publicationDate": null,
@@ -3508,13 +3508,23 @@
       "demoRenderEligibility": {
         "allowed": false,
         "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      },
+      "sizes": [
+        {
+          "width": 315,
+          "url": "../media/media-met-452419-file-480.jpg"
+        }
+      ],
+      "publicRenderEligibility": {
+        "allowed": true,
+        "reason": "Verified open access (CC0) of The Met; the file was taken in from the museum and described after looking at it, on the owner's instruction of 2026-11-30 (owner input R01)."
       }
     },
     {
       "id": "media-met-453265",
       "type": "image",
       "label": "Sohrab slain by Rostam",
-      "url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/453265/904428/main-image",
+      "url": "../media/media-met-453265-file.jpg",
       "sourceUrl": "https://www.metmuseum.org/art/collection/search/453265",
       "creator": "Painter not identified in the catalog record; Ferdowsi is credited as author of the underlying literary work.",
       "rights": {
@@ -3549,7 +3559,7 @@
         "calendarStatus": "not_specified_in_catalogue_metadata"
       },
       "spoilerLevel": 4,
-      "status": "external_reference_metadata_verified",
+      "status": "local_file_taken_from_holder",
       "sourceIds": [
         "src-met-453265",
         "src-met-open-access"
@@ -3558,9 +3568,9 @@
       "accessionNumber": "1985.404.1",
       "creditLine": "The Metropolitan Museum of Art, Gift of Jeffrey Kossak, The Kronos Collections, 1985.",
       "caption": "A manuscript illustration created around 1610, depicting the tragic encounter from the Shahnameh.",
-      "altText": "Manuscript illustration catalogued as Sohrab slain by Rostam; detailed visual description pending image review.",
-      "altTextStatus": "draft_pending_visual_review",
-      "deliveryStatus": "external_reference_only_not_bundled_or_runtime_tested",
+      "altText": "A folio painting: a grey-bearded Rostam kneels with clasped hands beside Sohrab, who lies wounded on the ground in an orange robe. Two richly harnessed horses stand at the left and right of a hilly landscape with a tree. Gold-flecked panels of Persian script, with a red heading, sit above and below.",
+      "altTextStatus": "project_authored_after_visual_review",
+      "deliveryStatus": "bundled_local_image_open_access_cc0",
       "digitalCaptureDate": null,
       "uploadDate": null,
       "publicationDate": null,
@@ -3568,6 +3578,16 @@
       "demoRenderEligibility": {
         "allowed": false,
         "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      },
+      "sizes": [
+        {
+          "width": 293,
+          "url": "../media/media-met-453265-file-480.jpg"
+        }
+      ],
+      "publicRenderEligibility": {
+        "allowed": true,
+        "reason": "Verified open access (CC0) of The Met; the file was taken in from the museum and described after looking at it, on the owner's instruction of 2026-11-30 (owner input R01)."
       }
     },
     {

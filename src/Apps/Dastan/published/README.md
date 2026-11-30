@@ -12,7 +12,8 @@ kinds.json      the list of kinds, and kinds.fa.json its Persian
 
 * Every statement was marked reviewed by the owner's decision, not read against its sources one by one; each
   record of a review says so. The evidence of the claims is in `library/evidence`.
-* Of the media, only the project's own drawings and video are shown to everybody. The museum images are records
+* Of the media, the project's own drawings and video are shown to everybody, and since 2026-11-30 120 paintings
+  of the Metropolitan Museum (CC0, D-107). The eight other museum images are records
   with a link to their holder: their files are not fetched and their rights are not established for showing.
 * The files here are written by the `revision` command and are never edited by hand. A correction is made in
   `library/`, reviewed, and published as revision 2 with `--previous` pointing to the file here

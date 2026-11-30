@@ -55,7 +55,7 @@
     "localDemoAllowed": true,
     "publicReleaseApproved": true,
     "revision": {
-      "number": 2,
+      "number": 3,
       "publishedAt": "2026-11-30"
     },
     "history": [
@@ -69,6 +69,27 @@
         "number": 2,
         "publishedAt": "2026-11-30",
         "note": "The names at the start of the captions of the pictures are written with their capital letter again.",
+        "changes": [
+          {
+            "kind": "changed",
+            "record": "media-met-452764",
+            "recordKind": "media",
+            "label": "Zahhak brought as a prisoner before Fereydun",
+            "spoilerLevel": 5
+          },
+          {
+            "kind": "changed",
+            "record": "media-met-452113",
+            "recordKind": "media",
+            "label": "Zahhak is told his fate",
+            "spoilerLevel": 3
+          }
+        ]
+      },
+      {
+        "number": 3,
+        "publishedAt": "2026-11-30",
+        "note": "The paintings of the Metropolitan Museum are shown, each with a description of what it shows, written after looking at it (D-107).",
         "changes": [
           {
             "kind": "changed",
@@ -3353,7 +3374,7 @@
       "id": "media-met-452764",
       "type": "image",
       "label": "Zahhak brought as a prisoner before Fereydun",
-      "url": "https://images.metmuseum.org/CRDImages/is/original/sf-1975-192-23r.jpg",
+      "url": "../media/media-met-452764-file.jpg",
       "sourceUrl": "https://www.metmuseum.org/art/collection/search/452764",
       "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
       "rights": {
@@ -3386,7 +3407,7 @@
         "calendarStatus": "not_specified_in_catalogue_metadata"
       },
       "spoilerLevel": 5,
-      "status": "external_reference_metadata_verified",
+      "status": "local_file_taken_from_holder",
       "sourceIds": [
         "src-met-452764",
         "src-met-open-access"
@@ -3395,9 +3416,9 @@
       "accessionNumber": "1975.192.23",
       "creditLine": "Gift of Richard Ettinghausen, 1975",
       "caption": "A manuscript painting of Zahhak brought as a prisoner before Fereydun, last quarter 15th century.",
-      "altText": "Manuscript painting catalogued as \"Zahhak Brought as a Prisoner before Faridun\"; detailed visual description pending image review.",
-      "altTextStatus": "draft_pending_visual_review",
-      "deliveryStatus": "external_reference_only_not_bundled",
+      "altText": "A folio painting: in a palace hall with a tiled blue wall and brick floor, Fereydun sits crowned on a throne while the bare-backed Zahhak, with dark shapes rising from his shoulders, is pushed forward on his knees by attendants. Guards stand at both sides.",
+      "altTextStatus": "project_authored_after_visual_review",
+      "deliveryStatus": "bundled_local_image_open_access_cc0",
       "digitalCaptureDate": null,
       "uploadDate": null,
       "publicationDate": null,
@@ -3405,13 +3426,23 @@
       "demoRenderEligibility": {
         "allowed": false,
         "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      },
+      "sizes": [
+        {
+          "width": 480,
+          "url": "../media/media-met-452764-file-480.jpg"
+        }
+      ],
+      "publicRenderEligibility": {
+        "allowed": true,
+        "reason": "Verified open access (CC0) of The Met; the file was taken in from the museum and described after looking at it, on the owner's instruction of 2026-11-30 (owner input R01)."
       }
     },
     {
       "id": "media-met-452113",
       "type": "image",
       "label": "Zahhak is told his fate",
-      "url": "https://images.metmuseum.org/CRDImages/is/original/DP107120.jpg",
+      "url": "../media/media-met-452113-file.jpg",
       "sourceUrl": "https://www.metmuseum.org/art/collection/search/452113",
       "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
       "rights": {
@@ -3443,7 +3474,7 @@
         "calendarStatus": "not_specified_in_catalogue_metadata"
       },
       "spoilerLevel": 3,
-      "status": "external_reference_metadata_verified",
+      "status": "local_file_taken_from_holder",
       "sourceIds": [
         "src-met-452113",
         "src-met-open-access"
@@ -3452,9 +3483,9 @@
       "accessionNumber": "1970.301.4",
       "creditLine": "Gift of Arthur A. Houghton Jr., 1970",
       "caption": "A manuscript painting of Zahhak is told his fate, ca. 1524.",
-      "altText": "Manuscript painting catalogued as \"Zahhak is Told His Fate\"; detailed visual description pending image review.",
-      "altTextStatus": "draft_pending_visual_review",
-      "deliveryStatus": "external_reference_only_not_bundled",
+      "altText": "Manuscript painting: in an ornate palace hall, Zahhak lies on a carpet before his canopied throne, surrounded by attendants and wise men; courtiers and guards fill the courtyard and a garden with cypresses at the right. Panels of Persian script frame the top and bottom.",
+      "altTextStatus": "project_authored_after_visual_review",
+      "deliveryStatus": "bundled_local_image_open_access_cc0",
       "digitalCaptureDate": null,
       "uploadDate": null,
       "publicationDate": null,
@@ -3462,6 +3493,20 @@
       "demoRenderEligibility": {
         "allowed": false,
         "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      },
+      "sizes": [
+        {
+          "width": 327,
+          "url": "../media/media-met-452113-file-480.jpg"
+        },
+        {
+          "width": 817,
+          "url": "../media/media-met-452113-file-1200.jpg"
+        }
+      ],
+      "publicRenderEligibility": {
+        "allowed": true,
+        "reason": "Verified open access (CC0) of The Met; the file was taken in from the museum and described after looking at it, on the owner's instruction of 2026-11-30 (owner input R01)."
       }
     },
     {

@@ -3636,7 +3636,7 @@
       "id": "media-met-447306",
       "type": "image",
       "label": "Bizhan drives Forud back into his fort",
-      "url": "https://images.metmuseum.org/CRDImages/is/original/DP246523.jpg",
+      "url": "../media/media-met-447306-file.jpg",
       "sourceUrl": "https://www.metmuseum.org/art/collection/search/447306",
       "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
       "rights": {
@@ -3669,7 +3669,7 @@
         "calendarStatus": "not_specified_in_catalogue_metadata"
       },
       "spoilerLevel": 5,
-      "status": "external_reference_metadata_verified",
+      "status": "local_file_taken_from_holder",
       "sourceIds": [
         "src-met-447306",
         "src-met-open-access"
@@ -3678,9 +3678,9 @@
       "accessionNumber": "20.120.247",
       "creditLine": "The Grinnell Collection, Bequest of William Milne Grinnell, 1920",
       "caption": "A manuscript painting of Bizhan drives Forud back into his fort, ca. 1430–40.",
-      "altText": "Manuscript painting catalogued as \"Bizhan Forces Farud to Retreat into his Fort\"; detailed visual description pending image review.",
-      "altTextStatus": "draft_pending_visual_review",
-      "deliveryStatus": "external_reference_only_not_bundled",
+      "altText": "Manuscript painting: Bizhan in armour strikes with a sword toward the doorway of a brick fort, where a figure stands within, while warriors crowd its battlements above. A rider on a white horse and a fallen brown horse lie on the green ground, with a gnarled tree on a gold sky.",
+      "altTextStatus": "project_authored_after_visual_review",
+      "deliveryStatus": "bundled_local_image_open_access_cc0",
       "digitalCaptureDate": null,
       "uploadDate": null,
       "publicationDate": null,
@@ -3688,13 +3688,27 @@
       "demoRenderEligibility": {
         "allowed": false,
         "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      },
+      "sizes": [
+        {
+          "width": 463,
+          "url": "../media/media-met-447306-file-480.jpg"
+        },
+        {
+          "width": 1158,
+          "url": "../media/media-met-447306-file-1200.jpg"
+        }
+      ],
+      "publicRenderEligibility": {
+        "allowed": true,
+        "reason": "Verified open access (CC0) of The Met; the file was taken in from the museum and described after looking at it, on the owner's instruction of 2026-11-30 (owner input R01)."
       }
     },
     {
       "id": "media-met-453267",
       "type": "image",
       "label": "The death of Forud",
-      "url": "https://images.metmuseum.org/CRDImages/is/original/DP215851.jpg",
+      "url": "../media/media-met-453267-file.jpg",
       "sourceUrl": "https://www.metmuseum.org/art/collection/search/453267",
       "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
       "rights": {
@@ -3726,7 +3740,7 @@
         "calendarStatus": "not_specified_in_catalogue_metadata"
       },
       "spoilerLevel": 5,
-      "status": "external_reference_metadata_verified",
+      "status": "local_file_taken_from_holder",
       "sourceIds": [
         "src-met-453267",
         "src-met-open-access"
@@ -3735,9 +3749,9 @@
       "accessionNumber": "1985.405.1",
       "creditLine": "Gift of Steven Kossak, The Kronos Collections, 1985",
       "caption": "A manuscript painting of the death of Forud, ca. 1610.",
-      "altText": "Manuscript painting catalogued as \"Death of Farud\"; detailed visual description pending image review.",
-      "altTextStatus": "draft_pending_visual_review",
-      "deliveryStatus": "external_reference_only_not_bundled",
+      "altText": "Manuscript painting: in a lilac landscape, a young warrior in gold armour lies dying with his head in the lap of a seated figure, while a crowned warrior in red stands nearby, hand raised to his face. A walled castle rises on the rocks behind; columns of Persian script on gold sit above and below.",
+      "altTextStatus": "project_authored_after_visual_review",
+      "deliveryStatus": "bundled_local_image_open_access_cc0",
       "digitalCaptureDate": null,
       "uploadDate": null,
       "publicationDate": null,
@@ -3745,13 +3759,27 @@
       "demoRenderEligibility": {
         "allowed": false,
         "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      },
+      "sizes": [
+        {
+          "width": 294,
+          "url": "../media/media-met-453267-file-480.jpg"
+        },
+        {
+          "width": 735,
+          "url": "../media/media-met-453267-file-1200.jpg"
+        }
+      ],
+      "publicRenderEligibility": {
+        "allowed": true,
+        "reason": "Verified open access (CC0) of The Met; the file was taken in from the museum and described after looking at it, on the owner's instruction of 2026-11-30 (owner input R01)."
       }
     },
     {
       "id": "media-met-452144",
       "type": "image",
       "label": "The Iranians mourn Forud and Jarira",
-      "url": "https://images.metmuseum.org/CRDImages/is/original/DP107151.jpg",
+      "url": "../media/media-met-452144-file.jpg",
       "sourceUrl": "https://www.metmuseum.org/art/collection/search/452144",
       "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
       "rights": {
@@ -3784,7 +3812,7 @@
         "calendarStatus": "not_specified_in_catalogue_metadata"
       },
       "spoilerLevel": 5,
-      "status": "external_reference_metadata_verified",
+      "status": "local_file_taken_from_holder",
       "sourceIds": [
         "src-met-452144",
         "src-met-open-access"
@@ -3793,9 +3821,9 @@
       "accessionNumber": "1970.301.35",
       "creditLine": "Gift of Arthur A. Houghton Jr., 1970",
       "caption": "A manuscript painting of the Iranians mourn Forud and Jarira, ca. 1525–30.",
-      "altText": "Manuscript painting catalogued as \"The Iranians Mourn Farud and Jarira\"; detailed visual description pending image review.",
-      "altTextStatus": "draft_pending_visual_review",
-      "deliveryStatus": "external_reference_only_not_bundled",
+      "altText": "A folio painting: in a richly tiled pink palace chamber, two bodies lie on a canopied bier while women look down from windows above. Warriors stand and kneel in mourning around it, and at the left more men, a horse and a tree fill a garden. Panels of Persian verse and an illuminated heading sit at the top.",
+      "altTextStatus": "project_authored_after_visual_review",
+      "deliveryStatus": "bundled_local_image_open_access_cc0",
       "digitalCaptureDate": null,
       "uploadDate": null,
       "publicationDate": null,
@@ -3803,13 +3831,27 @@
       "demoRenderEligibility": {
         "allowed": false,
         "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      },
+      "sizes": [
+        {
+          "width": 326,
+          "url": "../media/media-met-452144-file-480.jpg"
+        },
+        {
+          "width": 814,
+          "url": "../media/media-met-452144-file-1200.jpg"
+        }
+      ],
+      "publicRenderEligibility": {
+        "allowed": true,
+        "reason": "Verified open access (CC0) of The Met; the file was taken in from the museum and described after looking at it, on the owner's instruction of 2026-11-30 (owner input R01)."
       }
     },
     {
       "id": "media-met-452148",
       "type": "image",
       "label": "Giv slays Tazhav",
-      "url": "https://images.metmuseum.org/CRDImages/is/original/DP107154.jpg",
+      "url": "../media/media-met-452148-file.jpg",
       "sourceUrl": "https://www.metmuseum.org/art/collection/search/452148",
       "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
       "rights": {
@@ -3842,7 +3884,7 @@
         "calendarStatus": "not_specified_in_catalogue_metadata"
       },
       "spoilerLevel": 5,
-      "status": "external_reference_metadata_verified",
+      "status": "local_file_taken_from_holder",
       "sourceIds": [
         "src-met-452148",
         "src-met-open-access"
@@ -3851,9 +3893,9 @@
       "accessionNumber": "1970.301.39",
       "creditLine": "Gift of Arthur A. Houghton Jr., 1970",
       "caption": "A manuscript painting of Giv slays Tazhav, ca. 1525–30.",
-      "altText": "Manuscript painting catalogued as \"Giv Avenges Bahram by Slaying Tazhav\"; detailed visual description pending image review.",
-      "altTextStatus": "draft_pending_visual_review",
-      "deliveryStatus": "external_reference_only_not_bundled",
+      "altText": "Manuscript painting: a battlefield on a lilac ground strewn with fallen bodies and severed heads. At right Giv grapples Tazhav to the ground, at left a warrior in blue lies slumped, and tents and onlookers line the hill above. An illuminated heading and Persian script frame the scene.",
+      "altTextStatus": "project_authored_after_visual_review",
+      "deliveryStatus": "bundled_local_image_open_access_cc0",
       "digitalCaptureDate": null,
       "uploadDate": null,
       "publicationDate": null,
@@ -3861,13 +3903,27 @@
       "demoRenderEligibility": {
         "allowed": false,
         "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      },
+      "sizes": [
+        {
+          "width": 324,
+          "url": "../media/media-met-452148-file-480.jpg"
+        },
+        {
+          "width": 809,
+          "url": "../media/media-met-452148-file-1200.jpg"
+        }
+      ],
+      "publicRenderEligibility": {
+        "allowed": true,
+        "reason": "Verified open access (CC0) of The Met; the file was taken in from the museum and described after looking at it, on the owner's instruction of 2026-11-30 (owner input R01)."
       }
     },
     {
       "id": "media-met-452147",
       "type": "image",
       "label": "Bahram recovers the crown of Rivniz",
-      "url": "https://images.metmuseum.org/CRDImages/is/original/DP107153.jpg",
+      "url": "../media/media-met-452147-file.jpg",
       "sourceUrl": "https://www.metmuseum.org/art/collection/search/452147",
       "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
       "rights": {
@@ -3900,7 +3956,7 @@
         "calendarStatus": "not_specified_in_catalogue_metadata"
       },
       "spoilerLevel": 5,
-      "status": "external_reference_metadata_verified",
+      "status": "local_file_taken_from_holder",
       "sourceIds": [
         "src-met-452147",
         "src-met-open-access"
@@ -3909,9 +3965,9 @@
       "accessionNumber": "1970.301.38",
       "creditLine": "Gift of Arthur A. Houghton Jr., 1970",
       "caption": "A manuscript painting of Bahram recovers the crown of Rivniz, ca. 1525–30.",
-      "altText": "Manuscript painting catalogued as \"Bahram Recovers the Crown of Rivniz\"; detailed visual description pending image review.",
-      "altTextStatus": "draft_pending_visual_review",
-      "deliveryStatus": "external_reference_only_not_bundled",
+      "altText": "Manuscript painting: a dense battle of mounted warriors in helmets with spears and swords fills a pink hillside under a blue sky; a red banner flies at the upper left and fallen men lie in the foreground. Panels of Persian script sit at the top and bottom of the stepped frame.",
+      "altTextStatus": "project_authored_after_visual_review",
+      "deliveryStatus": "bundled_local_image_open_access_cc0",
       "digitalCaptureDate": null,
       "uploadDate": null,
       "publicationDate": null,
@@ -3919,13 +3975,27 @@
       "demoRenderEligibility": {
         "allowed": false,
         "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      },
+      "sizes": [
+        {
+          "width": 328,
+          "url": "../media/media-met-452147-file-480.jpg"
+        },
+        {
+          "width": 820,
+          "url": "../media/media-met-452147-file-1200.jpg"
+        }
+      ],
+      "publicRenderEligibility": {
+        "allowed": true,
+        "reason": "Verified open access (CC0) of The Met; the file was taken in from the museum and described after looking at it, on the owner's instruction of 2026-11-30 (owner input R01)."
       }
     },
     {
       "id": "media-met-452145",
       "type": "image",
       "label": "The drunken Iranian camp attacked by night",
-      "url": "https://images.metmuseum.org/CRDImages/is/original/DP107152.jpg",
+      "url": "../media/media-met-452145-file.jpg",
       "sourceUrl": "https://www.metmuseum.org/art/collection/search/452145",
       "creator": "Abu'l Qasim Firdausi; Ferdowsi is credited as author of the underlying literary work.",
       "rights": {
@@ -3957,7 +4027,7 @@
         "calendarStatus": "not_specified_in_catalogue_metadata"
       },
       "spoilerLevel": 5,
-      "status": "external_reference_metadata_verified",
+      "status": "local_file_taken_from_holder",
       "sourceIds": [
         "src-met-452145",
         "src-met-open-access"
@@ -3966,9 +4036,9 @@
       "accessionNumber": "1970.301.36",
       "creditLine": "Gift of Arthur A. Houghton Jr., 1970",
       "caption": "A manuscript painting of the drunken Iranian camp attacked by night, ca. 1525–30.",
-      "altText": "Manuscript painting catalogued as \"The Besotted Iranian Camp Attacked by Night\"; detailed visual description pending image review.",
-      "altTextStatus": "draft_pending_visual_review",
-      "deliveryStatus": "external_reference_only_not_bundled",
+      "altText": "A folio painting: a crowded camp of white domed tents and striped pavilions is overrun by attackers, with horsemen and foot soldiers fighting, falling and fleeing among the tents. Panels of Persian script sit at the top and bottom, within a gold-flecked margin.",
+      "altTextStatus": "project_authored_after_visual_review",
+      "deliveryStatus": "bundled_local_image_open_access_cc0",
       "digitalCaptureDate": null,
       "uploadDate": null,
       "publicationDate": null,
@@ -3976,6 +4046,20 @@
       "demoRenderEligibility": {
         "allowed": false,
         "reason": "External candidate remains excluded until delivery, visual description and applicable rights gates are satisfied."
+      },
+      "sizes": [
+        {
+          "width": 330,
+          "url": "../media/media-met-452145-file-480.jpg"
+        },
+        {
+          "width": 825,
+          "url": "../media/media-met-452145-file-1200.jpg"
+        }
+      ],
+      "publicRenderEligibility": {
+        "allowed": true,
+        "reason": "Verified open access (CC0) of The Met; the file was taken in from the museum and described after looking at it, on the owner's instruction of 2026-11-30 (owner input R01)."
       }
     }
   ]
