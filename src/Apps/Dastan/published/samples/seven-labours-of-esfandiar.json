@@ -55,7 +55,7 @@
     "localDemoAllowed": true,
     "publicReleaseApproved": true,
     "revision": {
-      "number": 3,
+      "number": 4,
       "publishedAt": "2026-11-30"
     },
     "history": [
@@ -187,6 +187,104 @@
             "record": "media-met-452162",
             "recordKind": "media",
             "label": "Esfandiar’s sixth labour: through the snow",
+            "spoilerLevel": 5
+          }
+        ]
+      },
+      {
+        "number": 4,
+        "publishedAt": "2026-11-30",
+        "note": "Each step of the story is told in full, in several paragraphs, written from the saved text of its sources; summaries that said something the source does not were corrected (D-108).",
+        "changes": [
+          {
+            "kind": "changed",
+            "record": "event-01",
+            "recordKind": "event",
+            "label": "The first stage: two wolves",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "event-02",
+            "recordKind": "event",
+            "label": "The second stage: two lions",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "event-03",
+            "recordKind": "event",
+            "label": "The third stage: the dragon",
+            "spoilerLevel": 1
+          },
+          {
+            "kind": "changed",
+            "record": "event-04",
+            "recordKind": "event",
+            "label": "The fourth stage: the witch",
+            "spoilerLevel": 1
+          },
+          {
+            "kind": "changed",
+            "record": "event-05",
+            "recordKind": "event",
+            "label": "The fifth stage: the Simorgh",
+            "spoilerLevel": 2
+          },
+          {
+            "kind": "changed",
+            "record": "event-06",
+            "recordKind": "event",
+            "label": "The sixth stage: the snow",
+            "spoilerLevel": 3
+          },
+          {
+            "kind": "changed",
+            "record": "event-07",
+            "recordKind": "event",
+            "label": "The seventh stage: the deep water",
+            "spoilerLevel": 3
+          },
+          {
+            "kind": "changed",
+            "record": "event-08",
+            "recordKind": "event",
+            "label": "The merchant’s disguise",
+            "spoilerLevel": 4
+          },
+          {
+            "kind": "changed",
+            "record": "event-09",
+            "recordKind": "event",
+            "label": "The sisters at the well",
+            "spoilerLevel": 4
+          },
+          {
+            "kind": "changed",
+            "record": "event-10",
+            "recordKind": "event",
+            "label": "The fire on the walls",
+            "spoilerLevel": 5
+          },
+          {
+            "kind": "changed",
+            "record": "event-11",
+            "recordKind": "event",
+            "label": "The death of Arjasp",
+            "spoilerLevel": 5
+          },
+          {
+            "kind": "changed",
+            "record": "event-12",
+            "recordKind": "event",
+            "label": "Andariman hanged, Turan burned",
+            "spoilerLevel": 5
+          },
+          {
+            "kind": "changed",
+            "record": "event-13",
+            "recordKind": "event",
+            "label": "Return to Goshtasp",
             "spoilerLevel": 5
           }
         ]
@@ -1156,7 +1254,8 @@
           "role": "land he sets out from",
           "presence": "setting"
         }
-      ]
+      ],
+      "telling": "The poet tells of the Brazen Fortress and of the road that Gorgsar showed Esfandiar. Esfandiar had set out from Balkh with bitter words on his tongue, and rode until two roads lay before him. There he pitched his tents, had a table laid with wine and music, and raised a golden cup to Goshtasp. Then he had the captive Gorgsar brought in, heartsick, and made him drink four golden cups one after another.\n\nHe promised Gorgsar the crown and throne and the whole land of the Turks if he told the truth, and safety for his kin; if he lied, he would cut him in two. Gorgsar swore to speak only the truth. Three roads, he said, led to the fortress that Arjasp called his place of war: one of three months, one of two, with grass and water, and a third of only seven days, so that the army would reach the fortress on the eighth. But that road was full of wolves, lions and dragons, a witch whose deceit was worse than any beast, the Simorgh, desert and bitter cold. Then came the fortress itself, its walls above the clouds, ringed by water, with fields, trees and mills inside, so that it could hold out for a hundred years.\n\nEsfandiar was silent for a while, then said there was no road for them but the short one. Gorgsar warned that no one had ever crossed these seven stages by strength or bluster. Esfandiar answered that if Gorgsar came along he would see a heart and strength like a demon’s; what would come first? Two wolves, said Gorgsar, male and female, each as big as an elephant, with tusks like an elephant’s and horns like a stag’s, hungry for a fight with lions.\n\nAt sunrise the drums sounded and the army marched toward Turan. Near the first stage Esfandiar gave the army into the care of Pashutan, saying that if harm came, it should come to him alone. He put on his armour and rode to the wolves. They charged him; he strung his bow, roared like a lion and rained arrows on them until they were weakened, then drew his sword and cut them apart, turning the earth to mud with their blood. He dismounted, washed his weapons and body, and turned his face to the sun, thanking God, who had given him wisdom, strength and skill. When Pashutan and the army came, they found him at prayer and marvelled."
     },
     {
       "id": "event-02",
@@ -1195,7 +1294,8 @@
           "role": "brother with the army",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "Gorgsar was full of grief at the death of the fighting wolves. Esfandiar had a golden table laid, and when they had eaten and called for wine, he had the prisoner brought in, trembling and in tears, gave him three cups and asked what wonder he would see next. Gorgsar answered that at the next stage a lion would come to fight him, a lion that even the crocodile could not withstand; on that lion’s road not even the boldest eagle would fly.\n\nEsfandiar laughed and told the hostile Turk that tomorrow he would see how boldly he went to fight the lion. When night fell he ordered the army on, and they marched through the dark, blessing him. At sunrise he came to the plain of the lions. He gave the army to Pashutan with much advice, saying he himself would fight.\n\nThere were two lions, a male and a female, and both came at him fiercely. As the male came in, Esfandiar struck it with his sword and split it from head to waist, so that the sand beneath turned red as coral. The lioness was terrified, but when she sprang at him in rage he struck her on the head and sent it rolling in the sand. He went into the water, washed his head and body and thanked the just and pure Judge who had destroyed the beasts by his hand. Then the army arrived; Pashutan saw the heads and manes of the lions, and they all praised Esfandiar as the hero of the earth, before returning to the tents for a feast."
     },
     {
       "id": "event-03",
@@ -1234,7 +1334,8 @@
           "role": "brother",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "Again Esfandiar had the ill-wishing Gorgsar brought before him and gave him three cups of ruby wine, asking what the next day would bring. Gorgsar said he could not know what lay ahead, but at the next stage there was something far greater: a dragon that could draw a fish up out of the sea with its breath, fire blazing from its jaws, its body like a mountain of granite. It would be right to turn back; did he not grudge his own life and his army? Esfandiar answered that he would drag Gorgsar along in chains and let him see how the dragon would not escape his sword.\n\nHe sent for carpenters and had a fine wooden carriage built, with sharp blades set all around it and a round chest on top. He harnessed two fine horses to it, sat in the chest to try it, armed with a Kabul dagger. When night came he rode on with the army, and the next day, giving the army to Pashutan, he sat in the chest and drove the horses toward the dragon.\n\nThe dragon heard the carriage from afar and rose like a black mountain, its eyes two springs of blood, fire coming from its mouth. Esfandiar took refuge in God. The horses tried to escape, but the dragon drew them in with its breath and swallowed horses and carriage. The blades lodged in its throat like a sword in a scabbard, and it spewed out a sea of blood and could not cast them out. Weakened, it slackened. Esfandiar came out of the chest with his sharp sword and split its brain; but the poisonous smoke rising from it struck him senseless, and he fell.\n\nPashutan came at once, and when Esfandiar opened his eyes he told the champions it was the smoke of the poison, not any wound, that had laid him low. He went to the water, put on new clothes from his treasurer and washed, then fell weeping in the dust before the pure Lord: who had killed this dragon, he asked, but one whom the Lord of the world supported? The army praised him and bowed to the ground before the Creator."
     },
     {
       "id": "event-04",
@@ -1273,7 +1374,8 @@
           "role": "guide",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "Gorgsar was full of pain that the man he had thought dead had come back to life. Esfandiar pitched his tents by the water, held a feast and had Gorgsar brought; he gave him three cups and laughed, mocking him about the dragon, and asked what the next stage held. Gorgsar said that tomorrow a witch would greet him, one who had seen many armies and never been troubled by anyone: when she wished she could turn the desert into a sea and spread herself as wide as the sun; kings called her a ghoul. He should turn back now, after his victory over the dragon. Esfandiar answered that he would break the backs and hearts of witches.\n\nThey marched through the night, and in the morning Esfandiar gave the army to Pashutan and went on alone with a golden cup full of wine and a lute. He came to a wood like paradise, with springs like rosewater everywhere. He sat by a spring, drank, took up the lute and sang that ill-starred Esfandiar never saw wine or a fair companion, only lions and dragons; if only God would grant him a beauty tall as a cypress with musky hair reaching to her feet.\n\nThe witch heard him and was glad: a lion had come into her trap with song and wine. Ugly and wrinkled as she was, she made herself by sorcery into a beautiful Turkish girl, her face like Chinese brocade, and sat down beside him on the grass. Esfandiar thanked God for granting him a beauty, and gave her a cup of musky wine.\n\nBut he had a fine steel chain hidden on him, which Zoroaster had brought from paradise to Goshtasp and tied on Esfandiar’s arm, so that no harm could reach him. He threw it around her neck so that her strength left her. She turned herself into a lion, and he reached for his sword, telling her she could not harm him even if she became a mountain of iron: let her show her true face. In the chain she became a ruined old hag, with hair white as snow and a dark face. He struck off her head with his dagger. As the witch died the sky went dark, a black wind and dust rose and hid the sun and moon. Esfandiar climbed a height and roared like thunder; Pashutan came with the army and praised him, and fire rose in Gorgsar’s heart."
     },
     {
       "id": "event-05",
@@ -1312,7 +1414,8 @@
           "role": "guide",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "Esfandiar rubbed his face on the ground before the Creator, pitched his tents in that wood and had Gorgsar brought bound. He gave him three cups of royal wine and told him to look at the old witch’s head hanging from a tree, she who could carry an army into the sea: what wonder would come next? Gorgsar answered that this stage was harder still. He would see a mountain whose top touched the sky and on it a commanding bird called the Simorgh, like a flying mountain made for battle. If it saw an elephant it would lift it into the clouds, a crocodile from the sea or a lion from the land, without effort. It had two young as big as itself, and when it spread its wings the earth lost its senses and the sun its light. He should turn back.\n\nEsfandiar laughed and said he would pin its wings with arrows, cut its chest with his Indian sword and bring its head down to the dust. They marched all night, and at sunrise he took the horses, the carriage and the chest again, gave the army to its commander and went ahead like the wind until he saw a mountain reaching into the air. He stopped in its shadow, thinking, and praised God by whose command the world stands.\n\nWhen the Simorgh saw the chest from afar, with the army and the sound of trumpets behind it, it came down from the mountain like a black cloud, darkening the sun and moon, meaning to seize the carriage in its claws as a leopard takes its prey. It struck the blades with both feet and both wings, and lost all its splendour. It struggled a while with claw and beak, then grew still. Its young, seeing this, fled crying with tears of blood. When the Simorgh was weakened and had washed the chest in its blood, Esfandiar came out of the chest roaring, in armour with his Indian sword, and struck it until it was cut to pieces.\n\nHe thanked God, who had given him the power over every beast and guided him to this good. The trumpets sounded and Pashutan came with the tents, the army and the nobles of Iran; the plain was covered with feathers from mountain to mountain, and they saw the king’s body covered with blood and praised him. Gorgsar, hearing of the victory, trembled and turned pale; and the young prince pitched his tents, spread brocade on the ground and sat down to feast."
     },
     {
       "id": "event-06",
@@ -1346,7 +1449,8 @@
           "role": "guide",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "Esfandiar had Gorgsar brought again and gave him three cups, saying: see, there is no Simorgh now, nor lion, wolf or dragon; what will stir up trouble at the next stage? Gorgsar answered that tomorrow there would be something against which a man would think neither of mace, bow nor sword, nor find a road to fight or to flee: snow a spear deep, in which he and his army would be trapped. Beyond that came a desert of thirty leagues of burning sand, where no bird, ant or locust passes, without a drop of water, and after forty leagues of that, the fortress, which a hundred thousand men could besiege for a hundred years in vain. Better to turn back, he said; it would be no wonder.\n\nThe Iranians, hearing this, were full of pain and asked Esfandiar not to go near such disaster: he had already crossed these stages as no king ever had, and could return victorious to the king, or seek his vengeance by another road. Esfandiar’s face clouded. They had come, he said, on account of advice from Iran, not for the sake of a great name; where were all the robes, the oaths and the promises? Let them go home if they wished; he wanted only battle, and his brother and his sons would be help enough. Seeing his anger, they came begging pardon and swore that no one would turn from the fight while one of them lived, and he praised them and promised them reward.\n\nThey marched on until they reached the stage on a pleasant spring day. But a fierce wind came down from the mountain, the world turned as black as a raven’s wing, and snow fell from the dark cloud for three days and nights. Esfandiar was helpless and told Pashutan that even he who had gone into the dragon’s breath could do nothing by strength now; let them all pray to God. Pashutan and the army prayed beyond measure, and at once a sweet wind came and carried the clouds away.\n\nThey stayed there three days, their tents soaked and their limbs numb with cold. On the fourth day Esfandiar told them to leave the baggage and take only weapons and water and food on the camels. In the night he heard cranes crying in the sky and sent angrily to Gorgsar: had he not said there was no water at this stage? Gorgsar answered that there were only salt springs or water bitter as poison, fit for birds and beasts. Esfandiar drove the army on, calling on God."
     },
     {
       "id": "event-07",
@@ -1385,12 +1489,13 @@
           "role": "fortress seen",
           "presence": "setting"
         }
-      ]
+      ],
+      "telling": "After the first watch of the night a clamour rose at the front. Esfandiar rode ahead and saw a deep water without bottom; the lead camel had already sunk into it, and Esfandiar seized it by the legs and pulled it out of the mud. He had Gorgsar brought in chains and asked why he had said there was no water here, when he had nearly drowned the whole army. Gorgsar answered that the death of the army was light to him like the sun and moon: what did he get from Esfandiar but chains and pain?\n\nEsfandiar opened his eyes wide in anger, but said instead that if he were victorious he would make Gorgsar ruler of the Brazen Fortress and of the whole kingdom, and harm none of his kin, if he spoke straight. Gorgsar, full of hope, kissed the ground and begged pardon. Asked for the ford, he said not even a feather or an arrow could cross with iron; but Esfandiar had his chains removed, and Gorgsar went into the water leading a camel by its rein. The army emptied their water-skins, and the horses and the army crossed safely to dry land, until the fortress was only ten leagues away.\n\nThere Esfandiar sat to drink, had his armour brought and called Gorgsar. Now that he had done well, he said, he should speak well too: when Esfandiar cut off Arjasp’s head and avenged Lohrasp, and took Kohram, who had killed Farshidvard, and Andariman, who had killed thirty-eight champions, and carried off their women and children, Gorgsar should be glad. Gorgsar’s heart tightened, and he cursed Esfandiar, wishing him an evil star and a body split by the dagger, lying in the dust. At that Esfandiar struck him with his Indian sword, split him from crown to chest and threw him into the water as food for the fish.\n\nThen he mounted and climbed a height to look at the fortress. He saw a plain fortress with iron walls, three leagues high and forty wide, so broad that four riders could ride abreast on top. He sighed and said it could not be taken: all their labour seemed wasted. Seeing two Turks with four hunting dogs on the plain, he went down, spear in hand, and asked about the fortress. They told him: thirty thousand swordsmen inside, all obedient to Arjasp, food enough for ten years, and a hundred thousand riders to be had from Chin and Machin. When they had spoken, he killed both of those simple men."
     },
     {
       "id": "event-08",
       "label": "The merchant’s disguise",
-      "summary": "Esfandiar leaves the army with Pashutan, to come at the sign of smoke by day or fire by night, and enters the fortress disguised as a merchant with a caravan, twenty champions hidden among its loads.",
+      "summary": "Esfandiar leaves the army with Pashutan, to come at the sign of smoke by day or fire by night, and enters the fortress disguised as a merchant with a caravan, a hundred and sixty champions hidden in eighty pairs of chests and twenty more driving the camels.",
       "order": 8,
       "orderBasis": "narrative",
       "sourceIds": [
@@ -1424,7 +1529,8 @@
           "role": "king deceived",
           "presence": "mentioned_only"
         }
-      ]
+      ],
+      "telling": "Esfandiar went back to his tent and cleared it of strangers. He told Pashutan that such a fortress could not be taken by war in many years; he would hold his own life cheap and use a stratagem. He would go into the fortress as a merchant, without saying he was a champion. Pashutan was to stay alert with lookouts: if the watchman saw smoke by day or a fire by night, he should know it was Esfandiar’s doing, march the army up in armour, raise Esfandiar’s banner in the centre and ride with the bull-headed mace so that men would take him for Esfandiar.\n\nHe had the camel-master bring a hundred red-haired camels, ten laden with gold coins, five with Chinese brocade, five with jewels, a golden throne and a crown. He had eighty pairs of chests made with hidden fastenings and chose a hundred and sixty champions to hide in them, while twenty of his famous swordsmen went at the head of the caravan as camel-drivers, in felt shoes and coarse wool, the loads full of gold and silver. So he rode to the fortress like a merchant.\n\nThe nobles of the fortress came out to meet him and asked what he carried; he said he must first see the king. He went before Arjasp with a bowl of royal jewels covered with silk, a horse and two robes of Chinese brocade, poured out coins before him, and said he was a merchant, his father a Turk and his mother of free birth, who traded between Turan and Iran. He had left his goods outside, trusting in the king’s protection; might the caravan enter the gate? Arjasp told him to be glad and fear nothing in all Turan, and gave him a broad house with a shop in front of the palace. The chests were carried in on men’s backs; when someone asked what was in them, the bearers said they carried their wits on their shoulders.\n\nThe next morning he brought Arjasp three trays of gold, musk and brocade and invited his treasurer to choose. Arjasp smiled, honoured him and asked his name; he said it was Kharrad, and Arjasp told him to come in whenever he wished without asking the doorkeeper. Asked for news of Esfandiar, he said some people said Esfandiar had quarrelled with his father, others that he had led an army from the fortress of Gonbadan by the road of the seven stages to seek vengeance on Arjasp. Arjasp laughed: no experienced man would say that; if even a vulture came by that road, let him be called Ahriman. Esfandiar opened his shop, and the fortress buzzed with the merchant’s trade."
     },
     {
       "id": "event-09",
@@ -1468,7 +1574,8 @@
           "role": "father cursed",
           "presence": "mentioned_only"
         }
-      ]
+      ],
+      "telling": "When the sun had passed noon and the buyers had gone, his two sisters came out of the palace into the street, weeping, with water jars on their shoulders, and came toward him, their eyes wet and covered with dust. Esfandiar, seeing them, was alarmed and hid his face under his coarse wool. Weeping, they begged the merchant: where had his caravan come from? What news was there of Iran, of Goshtasp and of Esfandiar? They were two daughters of a king, captives of an impious man, bareheaded and barefoot, carrying water, while their father slept soundly day and night.\n\nFrom under his cloak he shouted at them, so that they trembled: may Esfandiar never be born, nor anyone who speaks his name, and may unjust Goshtasp never see crown or belt again; could they not see he was only a merchant working for his bread? When Homay heard his voice, she knew it, and her heart came back to its place. She kept his secret, standing before him heartsick, tears running down her face. Esfandiar saw that she had recognized him, uncovered his face, his eyes full of tears, and told them both to keep their lips sealed for a few days: he had not come for trade but for this. Whoever had daughters carrying water, a son in grief and a father sleeping in comfort, he said, should call the sky his father and the earth his mother.\n\nThen he hurried to Arjasp and told him that on his way a storm had caught them at sea and he had vowed, if he escaped, to give a feast in every land for its great men and to give to the poor. Let the king honour him by sending the most famous men of his army to be his guests. Arjasp, pleased and full of pride, agreed. Kharrad said his house was small but the palace high: let them feast on the walls of the fortress, where he would light a fire as is the custom in the month of Mehr. Arjasp allowed it.\n\nEsfandiar carried a great deal of wood up to the roof, slaughtered horses and lambs, and the smoke from the wood on the walls hid the sky. When they had eaten he brought wine, and the cupbearers served it, until all the famous men went away drunk, each with a sprig of narcissus in his hand."
     },
     {
       "id": "event-10",
@@ -1517,7 +1624,8 @@
           "role": "slayer",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "When night fell he lit a fire whose heat seemed to burn the sky. The watchman, seeing fire by night where there had been smoke by day, ran back to Pashutan like the wind and told him. Pashutan said that a brave man is greater in cunning than elephant or lion, and blessed him. The brazen trumpets and drums sounded, and the army came from the plain toward the fortress, so that the sun was darkened by their dust.\n\nWhen word reached the fortress that an army had come, the whole fortress was full of the name of Esfandiar. Arjasp put on his armour and ordered Kohram the lion-taker to lead the army with drums, swords and arrows, and told Tarkhan to go quickly with ten thousand of the fortress’s champions and find out who these attackers were. Tarkhan came running with an interpreter and saw the army in armour, a black banner with a leopard on it, Pashutan in the centre with Esfandiar’s mace in his hand and on his famous horse, so that everyone took him for Esfandiar.\n\nThe armies clashed from both sides, and spears rained blood from the clouds. Nushazar went forward seeking battle, and Tarkhan came against him to bring his head to the dust; but Nushazar drew his sword and cut Tarkhan in two at the waist, and Kohram’s heart filled with fear. The two armies broke against each other until arrows clouded the sky over them, and Kohram fled back to the fortress.\n\nHe told his father that a great army had come from Iran with a mighty champion at its head: it was Esfandiar and no one else, with the same spear Arjasp had seen in the battle at the fortress of Gonbadan. Arjasp was grieved that the old feud was renewed, and ordered all the Turks out of the fortress onto the plain: leave none of them alive."
     },
     {
       "id": "event-11",
@@ -1561,7 +1669,8 @@
           "role": "freed sister",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "When the night grew darker, Esfandiar put on new armour and opened the chests, letting the hidden men out into the air. He brought them roast meat, wine and armour, gave each three cups and said: tonight is a night of danger; if we win a name here, it is deserved; fight like men and take refuge in God. He divided the champions into three: one band to fight inside the fortress, one to hold the gate, and the third to find the men who had been drinking with him the night before and cut off their heads. He himself, with twenty brave men, went to Arjasp’s gate, roaring like a lion.\n\nAt the noise of battle at the palace door, Homay ran out with her sister Behafarid, their faces wet with tears. Esfandiar told his sisters to hurry to his shop, where there was gold and silver, and not to stay in this fight, whether he lost his head or won a crown. Then, with his Indian sword in his fist, he killed every warrior he saw, until the hall was blocked with the wounded and the dead.\n\nArjasp woke to the uproar, put on his armour and Roman helmet and came out with a dagger in his hand, his heart full of blood. Esfandiar told him he would now get sword and coin from the merchant, a gift from Lohrasp sealed with Goshtasp’s seal. They fought hard, striking with sword and dagger at waist and head, until Esfandiar wore Arjasp down and no part of his body was whole; his elephant-like body fell, and Esfandiar cut off his head. A cry rose from the women’s quarters.\n\nEsfandiar had candles lit throughout the palace, gave the women’s quarters into the care of a eunuch without taking a thread from them, and sealed the treasury. He went to the stables, had the best Arabian horses saddled, set his sisters on horses and rode out with his hundred and sixty men, leaving a few Iranians in the fortress with orders to bolt the gate against the Turks and, when they judged he had reached the army, to have the watchman cry out from the tower and throw down the Turkish king’s head before the army. He came to Pashutan’s army, who praised him and marvelled at the young man’s daring."
     },
     {
       "id": "event-12",
@@ -1600,7 +1709,8 @@
           "role": "land burned",
           "presence": "setting"
         }
-      ]
+      ],
+      "telling": "When the moon sat on its silver throne and three watches of the dark night had passed, the watchman cried out loudly: Goshtasp is king, and fortunate! The Turks turned their ears to the cry, and Kohram’s heart was troubled. He said to Andariman: who would dare open his lips like this at a king’s pillow on such a night? The cries grew louder from every side, more than a watchman’s, and the army said the enemy was inside the house. Kohram, sick at heart, turned back to the fortress with his nobles, leaving the field in the night.\n\nEsfandiar followed behind them in armour with his bull-headed mace. When Kohram reached the walls and saw the Iranian army behind him, he said there was nothing left but to fight, and the two armies fell on each other until dawn. Then Esfandiar’s men on the walls threw down before the army the severed head of Arjasp, the shedder of Lohrasp’s blood. A cry rose from the Turanian army; Arjasp’s two sons wept as if burned on fire, and the warriors, asking who would now lead them, came forward to die in armour.\n\nThe field ran with blood up to the gate. When Esfandiar came forward, Kohram stood firm; they grappled, and Esfandiar seized Kohram by the belt, lifted him from the saddle and dashed him to the ground. His hands were bound and he was led away, and his army scattered. Maces fell like hail; few of the Turks of Chin were left, and those who came weeping to Esfandiar, throwing down helmet and mail, were given no quarter.\n\nThere was no king left in the land of Turan and no lord among the Turks of Chin. Esfandiar raised two tall gallows at the fortress gate, hung Andariman head down, and his brother too. He sent the army out in every direction and ordered fire set, until all the land of Turan was burned and no lord or rider was left anywhere in Chin or Turan; it was as if a black cloud had rained fire on that battlefield. Then he called the commanders and drank wine."
     },
     {
       "id": "event-13",
@@ -1645,7 +1755,8 @@
           "role": "sister brought home",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "Esfandiar called his scribe, who wrote with musk on parchment, beginning with praise of the Lord of the planets, of elephant and ant. He wrote to Goshtasp that he had travelled a road in Turan he would never bless; if he told it all, a young man would grow old with grief. In the Brazen Fortress nothing was left of Arjasp and Kohram but lament and mourning; he had given no one quarter. Swift camels carried the letter to Iran, and Goshtasp replied that he had planted a tree in the garden of paradise more fruitful than Fereydun’s. He praised the avenging of his grandfather, but reminded his son that a king’s body is precious and he should keep himself and his wisdom safe, and that bloodshed should not be his habit; he should come to court with his champions.\n\nEsfandiar gave out coins and shared all of Arjasp’s kin’s treasure among the army, until they were all rich. He gathered ten thousand camels and loaded Arjasp’s treasure: a thousand with gold coins, three hundred with brocade, thrones and crowns, a hundred with musk, ambergris and jewels, a hundred with crowns, and three hundred with Chinese cloth. With his sisters went a hundred beautiful women, and five of Arjasp’s veiled family, mourning: two sisters, two daughters and his mother. He set fire to the Brazen Fortress until the flames reached the sky, and threw down all its walls.\n\nHe sent his three sons on with the treasure by the desert road, warning them to cut down anyone who rebelled, and went himself by the seven stages to hunt. Where the cold had been, the air was now mild and the ground full of colour, as if spring had come. He waited two weeks with cheetahs and hawks for his sons and was angry at their delay, but laughed when they came and kissed the ground.\n\nAll Iran was adorned, with hangings on the walls and musk sprinkled from above. Goshtasp came out with the sages and priests to meet him; Esfandiar spurred his black horse and embraced his father, who marvelled at him and blessed him. In the palace Goshtasp adorned his hall and throne, and they drank to each other. When Goshtasp asked about the seven stages, his son said: let us read the account tomorrow, when you can hear it sober. Here the tale of the seven stages ends."
     }
   ],
   "media": [

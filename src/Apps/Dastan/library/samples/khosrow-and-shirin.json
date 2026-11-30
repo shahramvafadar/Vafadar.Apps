@@ -504,7 +504,8 @@
           "role": "king",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "Before he begins, the poet speaks of his own book. He has renewed the old tales of the righteous, he says, in some sixty thousand couplets, and few of them are weak; yet the king has not looked at these stories, for an envious slanderer and ill fortune have spoiled his work at court. He hopes that the king’s minister will read them, reward him and speak of him to the king, so that the seed of his labour may bear fruit.\n\nThen the old dehqan’s tale begins. Knowledge holds a man up, he says, and one must taste both grief and joy; young men do not gain wisdom without trial. When Parviz was still young and reckless, while his father lived, Shirin was his love on earth, as dear to him as the light of his own eyes. Among all the fair women and the daughters of great men, he wanted no one but her.\n\nFor a time, after he became king, Khosrow was parted from Shirin. He wandered the world without rest, for all his business then was the war with Bahram. And while Khosrow turned his mind from love for a while, the fair-faced Shirin wept night and day."
     },
     {
       "id": "event-02",
@@ -543,7 +544,8 @@
           "role": "priest of the wedding",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "One day Khosrow Parviz wished to go hunting, and he arrayed his hunt like the great kings before him. Horses with golden harness were led out; more than a thousand footmen marched with javelins, and as many more with staffs and swords, brocade over their mail. Behind them came falconers with hawks and falcons, riders, cheetah-keepers, seventy tamed lions and leopards in golden chains, a hundred hounds with golden collars, two thousand musicians on camels, tents and pavilions, young princes on horseback, slaves burning aloe-wood and ambergris in censers, youths carrying narcissus and saffron, and water-carriers sprinkling musk so that no dust would fall on the king.\n\nWhen Shirin heard that the army was coming with the king at its head, she put on a yellow musk-scented gown, over it a red Rumi brocade worked with jewels and gold, and on her head a royal crown, and went up onto the roof of the palace. She waited until Khosrow arrived, the tears running down her cheeks. When she saw his face she rose to her full height and spoke to him sweetly of their old days.\n\nIn Pahlavi she called out to him: O mighty lion, blessed lord, where now is all that love and those tears of blood, when the sight of Shirin was your only cure? Where are the nights we turned into day, the weeping eyes and smiling lips, where all our bonds, our vows and our oaths? As she spoke, tears ran down onto her robe, and Khosrow’s eyes too filled with tears and his face turned pale.\n\nHe sent her a horse with golden harness and forty Rumi servants to take her to his golden women’s quarters, the jewelled house, and went on to the hunt with wine and music. When he returned the city and the road were decorated for him. Shirin came out to him, kissed his feet and the ground before him, and Khosrow told the priest to think only good of them and to give this fair one to Khosrow; and he married her by the old custom."
     },
     {
       "id": "event-03",
@@ -582,7 +584,8 @@
           "role": "woman objected to",
           "presence": "mentioned_only"
         }
-      ]
+      ],
+      "telling": "When word reached the great men and the army that Shirin had entered Khosrow’s women’s quarters, the whole city was grieved, full of anxious thoughts and curses. For three days the nobles did not go to the king. On the fourth day, when the sun had risen, Khosrow sent for them and seated them in their places of honour. He told them that he had not seen them for several days and was troubled, and that their absence had grieved him.\n\nNo one answered him; every tongue was tied, and all who felt anger turned their eyes, one by one, to the chief priest. Seeing this, the priest rose and spoke. The king had come to the throne young, he said, and had seen and heard much good and evil in the world. Now the noble line had been stained and its greatness drained away: if the father is pure and the mother without virtue, purity will not come of it, and no one looks for straightness in what is crooked.\n\nTheir hearts were grieved, he said, by the great demon who had become the companion of the king. Were there no other woman in Iran worthy of his praise, still Shirin should not be in his women’s quarters. His forefathers, wise and upright men, had never told such a tale. The priest spoke at length, but the king gave no answer at all. At last the priest said that they would all come back early next morning, hoping then to have the king’s reply, since that day had already gone long in talk."
     },
     {
       "id": "event-04",
@@ -616,7 +619,8 @@
           "role": "priest answered",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "Next morning they rose at dawn and made ready to serve. One said the priest had not known how to speak; another that his words were wise; a third that the king would surely answer today. The priests came before the king and the nobles took their seats. Then a man came in carrying a bowl, passed before each of the great men one by one, and poured warm blood into it, then set it down gently before them.\n\nEveryone turned his face away from that bowl, and the assembly filled with murmuring. All looked at Khosrow, bewildered and afraid. The king asked the Iranians whose blood this was and why it had been put in the bowl. It is foul blood, the priest answered, and whoever sees it turns against it. When the priest had spoken, the man took the bowl up again and it passed from hand to hand.\n\nThey washed the bowl clean of blood with water and earth until it shone, then filled it with wine and scattered musk and rosewater over it, and the bowl gleamed like the sun. Khosrow asked the priest whether this was not the same bowl, only changed. May you live long, the priest replied: good has come out of evil; by your command hell has become paradise, and you have made an ugly thing fair.\n\nThen Khosrow said that in the city Shirin had been like that foul bowl, but now in his women’s quarters she was a bowl of wine, made fragrant by his own fragrance; it was through him that Shirin had first been ill spoken of, and she had sought no other noble. All the great men praised him: may the earth never be without his crown and throne, for what he makes better grows better."
     },
     {
       "id": "event-05",
@@ -655,7 +659,8 @@
           "role": "king",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "From then on the king’s greatness grew, as if the sun now shone where the moon had been. Yet Khosrow spent all his days with the Caesar’s daughter, Maryam, and it was she who was the first lady of his women’s quarters, set above all the others there. Shirin suffered because of Maryam; jealousy kept her cheeks always pale with grief.\n\nAt last Shirin gave Maryam poison, and so the renowned daughter of the Caesar’s line died. No one at court knew of this plot, for Shirin kept the secret to herself alone and told it to no one. When a full year had passed since Maryam’s death, the king gave the golden women’s quarters into Shirin’s keeping."
     },
     {
       "id": "event-06",
@@ -694,7 +699,8 @@
           "role": "father",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "When Shiruy reached sixteen he was taller than men of thirty. His father brought wise men to teach him so that he might grow skilled and renowned, and a priest watched over him night and day at the king’s command. One day the priest came to Shiruy and found him, as always, eager only for play. A book of Kalila lay before him; in his left hand he held the dried claw of a wolf, in his right the horn of a buffalo, and he struck the one against the other as he pleased.\n\nThe priest was troubled by this idle play, and the wolf’s claw and the buffalo horn seemed to him an evil omen, for he had seen the reading of the boy’s birth-stars and heard of it from the minister and the treasurer. He went to the chief priest and told him that play was the young prince’s constant companion, and the chief priest went quickly and told the king.\n\nKhosrow’s face turned pale on account of his son. The words of the star-reader weighed on him, and he wondered how the Creator would turn this. When twenty-three years of his reign had passed and Shiruy had grown strong, the king, vexed with him, made the young man’s own palace his prison. Those who were close to him and gave him counsel, and many others great and small, were put in heavy chains, more than three thousand in all.\n\nThe palaces were joined to one another and furnished with clothing, food, gifts and carpets. Servants were provided, and the king sent them wine and musicians; there was gold without end in the palace, and they had their meals and their music at the proper times. Forty men stood guard over them."
     }
   ],
   "media": [
@@ -716,9 +722,7 @@
         "character-khosrow-parviz",
         "character-chief-priest-of-khosrow"
       ],
-      "depictedEventIds": [
-        "event-03"
-      ],
+      "depictedEventIds": [],
       "depictedContext": {
         "kind": "later_artwork_of_literary_narrative",
         "worldId": "world-shahnameh",

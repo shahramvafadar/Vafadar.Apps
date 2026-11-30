@@ -805,7 +805,8 @@
           "role": "nymph",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "The poet asks the Muse to tell of the man of many turns who wandered far after Troy was sacked. All the others who survived the war and the sea are home by now; only Odysseus, longing for his wife and his country, is held by the nymph Calypso in her cave, for she wants him for her husband. Poseidon still hates him for blinding his son Polyphemus the Cyclops.\n\nWhile Poseidon is away among the Ethiopians, the gods meet on Olympus. Athena pleads for Odysseus, and Zeus agrees that it is time for him to go home. Athena proposes to send Hermes to Calypso, and goes herself to Ithaca to put heart into Odysseus' son Telemachus.\n\nShe arrives at the palace in the likeness of Mentes, a chief of the Taphians and an old friend of the family, and finds the suitors of Penelope feasting on the household's cattle. Telemachus welcomes the stranger and pours out his grief: his father is lost and his house is being eaten up. Athena advises him to call the people to assembly, then to sail to Pylos and Sparta for news of his father, and leaves him like a bird flying through the roof.\n\nThe bard Phemius is singing of the Achaeans' sad homecoming from Troy. Penelope comes down and asks him to stop, but Telemachus sends her back to her room and tells the suitors that tomorrow he will order them out of his house."
     },
     {
       "id": "event-02",
@@ -839,7 +840,8 @@
           "role": "island",
           "presence": "setting"
         }
-      ]
+      ],
+      "telling": "At dawn Telemachus calls the men of Ithaca to the meeting place, the first assembly since Odysseus sailed. He tells them of his two misfortunes: his father is lost, and the suitors are wasting his house day after day, slaughtering his sheep and cattle and drinking his wine. He dashes his staff to the ground in tears.\n\nAntinous answers that the fault is Penelope's. For three years she has deceived them, promising to marry once she finishes weaving a shroud for old Laertes, and unpicking the work every night until a maid betrayed her. Let her go back to her father and marry. Telemachus refuses to drive out his mother. Zeus sends two eagles that tear at each other above the crowd, and the old seer Halitherses reads them as a warning, but Eurymachus mocks him.\n\nTelemachus asks for a ship to go in search of news. Mentor rebukes the people for doing nothing, and the assembly breaks up. Praying by the shore, Telemachus is answered by Athena in Mentor's shape, who promises him a ship and crew. He has the old nurse Eurycleia prepare provisions and makes her swear to tell his mother nothing. That night he slips away, with Athena sitting beside him in the stern."
     },
     {
       "id": "event-03",
@@ -873,7 +875,8 @@
           "role": "old king",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "At sunrise they reach sandy Pylos, where the people are offering black bulls to Poseidon on the shore. Telemachus is shy of speaking to the old king, but Athena, still in Mentor's shape, encourages him. Nestor's son Peisistratus welcomes them, and Athena makes the first prayer.\n\nAfter the meal Telemachus asks Nestor for any news of his father. Nestor speaks of the years at Troy, of the quarrel between Agamemnon and Menelaos after the city fell, and of his own swift voyage home; of Odysseus he knows nothing since they parted. He tells how Aegisthus seduced Clytemnestra and killed Agamemnon, and how Orestes avenged him, and urges Telemachus to be as brave. Menelaos, he says, came home last of all from far countries, and Telemachus should go and ask him.\n\nAt nightfall Athena departs in the form of a sea eagle, and Nestor, knowing the goddess, prays to her. Next morning he sacrifices a heifer with gilded horns to Athena, and then sends Telemachus off by chariot with Peisistratus beside him. They drive all day, rest the night at Pherae, and reach the plain of Lacedaemon."
     },
     {
       "id": "event-04",
@@ -907,7 +910,8 @@
           "role": "host",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "In Lacedaemon they find Menelaos holding a double wedding feast for his son and daughter. He welcomes the strangers, and Telemachus whispers to Peisistratus that the palace glitters like the house of Zeus. Menelaos speaks of his wanderings and of his grief for the friends lost at Troy, above all Odysseus, and Telemachus weeps. Helen comes in, and she at once sees in the young man the likeness of Odysseus.\n\nHelen puts a drug that banishes sorrow into their wine, and she and Menelaos tell stories of Odysseus at Troy: how he slipped into the city disguised as a beggar, and how he held his comrades still inside the wooden horse. Next day Telemachus tells of the suitors, and Menelaos recounts how, becalmed in Egypt, he caught Proteus, the old man of the sea, who changed into a lion, a serpent and water before he would answer.\n\nProteus told him of the fates of the other Achaeans, of Agamemnon's murder, and that Odysseus was alive, held by Calypso on her island with no ship to take him home. Telemachus declines to stay longer. Meanwhile in Ithaca the suitors learn that he has gone and lay an ambush for his return. Penelope hears of it and weeps, until Athena sends her a dream of her sister to comfort her."
     },
     {
       "id": "event-05",
@@ -941,7 +945,8 @@
           "role": "nymph",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "Athena reminds the gods of Odysseus, and Zeus sends Hermes to Calypso's island with the word that he must be let go. Hermes finds the goddess at her loom in a cave among alders, poplars and cypresses, with vines and four springs around it. She protests that the gods begrudge goddesses their mortal lovers, but she obeys.\n\nOdysseus sits weeping on the shore, as he does every day. When Calypso tells him he may go, he suspects a trick until she swears an oath. She asks whether he would really leave her for a mortal wife; he answers that Penelope cannot compare with her, yet he longs for home. Over four days he fells trees with the axe she gives him and builds a raft, and on the fifth she sends him off with clothes, food, wine and a fair wind.\n\nFor seventeen days he sails by the stars, until the mountains of the Phaeacians appear. Then Poseidon, returning from the Ethiopians, sees him and raises a storm that wrecks the raft. The sea nymph Ino gives him her veil to keep him from drowning. For two days and nights he swims; at last he finds the mouth of a river, prays to its god, crawls ashore and falls asleep under two olive bushes, covered in fallen leaves."
     },
     {
       "id": "event-06",
@@ -975,7 +980,8 @@
           "role": "castaway",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "While Odysseus sleeps, Athena goes to the city of the Phaeacians and appears in a dream to Nausicaa, daughter of King Alcinous, in the likeness of a friend. She tells her that her wedding day may not be far off and that she should go and wash the household's clothes. In the morning Nausicaa asks her father for a wagon and mules and drives with her maids to the washing pools by the river.\n\nWhen the clothes are spread to dry the girls play at ball. The ball falls into the water, their cries wake Odysseus, and he comes out of the bushes naked and caked with brine, holding a leafy branch before him. The maids scatter, but Athena gives Nausicaa courage and she stands her ground. Odysseus, not daring to clasp her knees, speaks to her from a distance with careful flattery and asks for help.\n\nNausicaa has him given oil and clothes. He bathes in the river, and Athena makes him taller and handsomer, so that the girl admires him. She feeds him and tells him how to come to the city: he must follow the wagon only as far as the grove of Athena, so that no one gossips, and then go to the palace and appeal not to her father but to her mother. Odysseus prays to Athena in the grove."
     },
     {
       "id": "event-07",
@@ -1009,7 +1015,8 @@
           "role": "king",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "Nausicaa drives home, and Odysseus follows later. Athena meets him in the form of a young girl carrying a pitcher, wraps him in a mist so that no Phaeacian sees him, and tells him about Queen Arete, who is honoured by all and settles even the quarrels of men. He must win her favour.\n\nThe palace of Alcinous gleams with bronze walls, golden doors and silver lintels; gold and silver dogs made by Hephaestus guard it, and outside lies an orchard where fruit ripens all year round. Odysseus walks through the hall unseen, clasps Arete's knees, and only then does the mist fall away. He begs for passage home and sits down in the ashes by the hearth.\n\nAt an old counsellor's word, Alcinous raises him and seats him in a place of honour, and promises to give him passage. When the others have gone, Arete recognises the clothes he wears as her own work and asks who gave them to him. Odysseus tells how he came from Calypso's island, how his raft was wrecked and how Nausicaa helped him, without yet giving his name. Alcinous says he would gladly have such a man for his son-in-law, but promises an escort home tomorrow."
     },
     {
       "id": "event-08",
@@ -1043,7 +1050,8 @@
           "role": "listener who weeps",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "Alcinous calls the Phaeacians together, orders a ship and crew for the stranger and holds a feast. The blind bard Demodocus, whom the Muse loved yet gave both good and evil, sings of a quarrel between Odysseus and Achilles at Troy. Odysseus draws his purple mantle over his head and weeps, and only Alcinous notices; he proposes games.\n\nThe young Phaeacians run, wrestle, leap and box. Euryalus taunts the stranger as a merchant who knows nothing of sport. Stung, Odysseus seizes a discus heavier than theirs and throws it far beyond every mark, and boasts of his skill with the bow. Alcinous calms him, and Demodocus sings of how Hephaestus caught his wife Aphrodite with Ares in a net of fine chains and called the gods to laugh at them.\n\nGifts are gathered for the guest, and Euryalus makes amends with a sword. Nausicaa, standing by a pillar, bids him farewell and asks him to remember her. At supper Odysseus asks Demodocus to sing of the wooden horse; the bard sings how the Achaeans came out of it and sacked Troy, and how Odysseus went to the house of Deiphobus. Odysseus weeps again, like a woman over her husband's body. Alcinous stops the song and asks the stranger at last to say who he is and where he has wandered."
     },
     {
       "id": "event-09",
@@ -1077,7 +1085,8 @@
           "role": "giant blinded",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "Odysseus names himself at last: he is Odysseus, son of Laertes, from Ithaca. Then he begins the tale of his voyage home. From Troy the winds drove his ships to the Cicones, whose city they sacked but who then fell on them; then a storm carried them to the land of the Lotus-eaters, where the men who tasted the lotus forgot their homes and had to be dragged weeping back to the ships.\n\nNext they came to the land of the Cyclopes, who neither plough nor sow and have no assemblies. With twelve men and a skin of strong wine Odysseus entered a great cave full of cheeses and lambs. Its owner, the one-eyed giant Polyphemus, came home with his flocks, closed the mouth with a huge stone, asked who they were, and then seized two men, dashed them on the ground and ate them. He did the same the next morning and evening.\n\nOdysseus sharpened a stake of olive wood and hardened it in the fire, and gave the giant the wine. Asked his name, he said it was Noman. When the Cyclops lay drunk, they drove the glowing stake into his eye. His neighbours came at his cries, but when he shouted that Noman was killing him they went away. In the morning the blinded giant felt the backs of his sheep at the door, and the men escaped tied beneath their bellies, Odysseus clinging to the great ram.\n\nAs they rowed away Odysseus taunted the Cyclops and told him his real name. Polyphemus hurled rocks that almost struck the ship, and prayed to his father Poseidon to punish Odysseus."
     },
     {
       "id": "event-10",
@@ -1111,7 +1120,8 @@
           "role": "hero",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "Odysseus goes on with his tale. Aeolus, keeper of the winds, gave him all the stormy winds tied up in an ox-hide bag and a gentle west wind to carry him home. Ithaca was already in sight when Odysseus fell asleep, and his men, thinking the bag held gold, opened it. The winds blew them back to Aeolus, who drove them away as men hated by the gods. Then the giant Laestrygonians smashed every ship but Odysseus' own with rocks and speared the men like fish.\n\nWith one ship left they came to the island of Aeaea. Eurylochus led half the men to the house of the goddess Circe, among tame wolves and lions. She gave them a drugged drink, struck them with her wand and turned them into pigs; only Eurylochus, who stayed outside, escaped to tell the tale.\n\nOn his way to rescue them Odysseus met Hermes, who gave him a herb called moly to protect him from her drugs and told him what to do. Circe's potion had no power over him; he drew his sword, and she, recognising him, swore an oath not to harm him and turned his men back into men, younger and handsomer than before. They stayed with her a whole year. When the men urged him to go home, Circe told him that he must first visit the house of Hades to consult the seer Teiresias. As they left, the young Elpenor, asleep on the roof, fell to his death."
     },
     {
       "id": "event-11",
@@ -1145,7 +1155,8 @@
           "role": "seer",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "They sail to the edge of the world at the stream of Oceanus, to the land of the Cimmerians, where the sun never shines. There Odysseus digs a pit, pours offerings to the dead and cuts the throats of a ram and a ewe. The ghosts swarm up with a terrible cry, and he holds them back from the blood with his sword.\n\nFirst comes Elpenor, who begs to be buried. Then the seer Teiresias drinks the blood and tells him that Poseidon is angry with him, that he may still reach home if his men leave the cattle of the sun untouched on Thrinacia, and of trials that will await him even there. Then Odysseus' mother Anticleia drinks and knows him. She tells him that Penelope waits faithfully, that Telemachus holds the estate, that Laertes lives in grief on his farm, and that she herself died of longing for him. Three times he tries to embrace her, and three times she slips through his arms like a shadow.\n\nHe sees a procession of famous women. Then come the heroes of Troy: Agamemnon, who tells how his wife and Aegisthus murdered him; Achilles, who says he would rather be a labourer on earth than king of all the dead, and rejoices to hear of his son's courage; and Ajax, who still turns away in anger over Achilles' armour. Odysseus sees Minos, Orion, Tityos, Tantalus, Sisyphus and the shade of Heracles, until the crowd of ghosts grows so great that fear seizes him and he hurries back to his ship."
     },
     {
       "id": "event-12",
@@ -1174,7 +1185,8 @@
           "role": "survivor",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "Back on Aeaea they bury Elpenor, and Circe warns Odysseus of the dangers ahead: the Sirens, whose song lures sailors to their death, the clashing rocks, the monster Scylla with six heads in her cave on a cliff, the whirlpool Charybdis below a fig tree opposite, and the island of Thrinacia, where the cattle of the sun must not be touched.\n\nApproaching the Sirens, Odysseus stops his men's ears with wax and has them bind him to the mast. He hears their song promising knowledge of all things and begs to be untied, but the men row harder. Steering away from Charybdis, they pass close under Scylla, who snatches six of his men from the deck as they cry out to him.\n\nOdysseus wants to sail past Thrinacia, but Eurylochus persuades the weary crew to land. Contrary winds keep them there a month; their food runs out, and while Odysseus sleeps the men kill the best of the sun's cattle. The sun god complains to Zeus. When they put to sea, Zeus strikes the ship with a thunderbolt and all the men are drowned. Odysseus lashes the mast and keel together, is carried back to Charybdis, saves himself by clinging to the fig tree, and after nine days adrift reaches Calypso's island. Here he ends his tale."
     },
     {
       "id": "event-13",
@@ -1208,7 +1220,8 @@
           "role": "island",
           "presence": "setting"
         }
-      ]
+      ],
+      "telling": "The Phaeacians sit spellbound when he finishes. Alcinous orders more gifts, and the next day they are stowed in the ship. At sunset Odysseus takes leave of Alcinous and Arete, lies down in the stern and falls into a deep sleep like death, while the ship flies over the sea swifter than a falcon.\n\nAt dawn they reach the harbour of Phorcys on Ithaca, by a cave of the nymphs. The sailors lift him out still sleeping, lay him on the sand with his treasures under an olive tree, and go home. Poseidon, angry that the Phaeacians have carried his enemy, turns their ship to stone as it enters their own harbour.\n\nOdysseus wakes and does not know his own country, for Athena has spread a mist over it. He counts his treasures. Athena comes to him as a young shepherd and tells him that this is Ithaca; he answers with a long false story of being a fugitive from Crete. Smiling, she takes her own form and praises his cunning. She scatters the mist, they hide the treasures in the cave, and she tells him of the suitors who have been wooing his wife for three years. Then she withers his skin, takes the hair from his head and dresses him in rags, so that no one will know him, and goes to Sparta to bring Telemachus home."
     },
     {
       "id": "event-14",
@@ -1242,7 +1255,8 @@
           "role": "swineherd",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "Odysseus climbs the rough path through the woods to the steading of Eumaeus, the swineherd, who keeps his master's pigs in sties he built himself while Odysseus was away. The dogs rush at the stranger, and Eumaeus drives them off and takes him into his hut, saying that strangers and beggars come from Zeus.\n\nHe kills two young pigs for his guest and tells him how the suitors devour his master's herds without shame, and how much he loved Odysseus, whom he believes lost. When the beggar swears that Odysseus will return within the year, Eumaeus will not believe it; too many wanderers have deceived Penelope with such stories.\n\nAsked who he is, Odysseus tells a long invented tale: he is a Cretan who fought at Troy, went raiding in Egypt, was betrayed by a Phoenician and later by Thesprotian sailors, and on the way heard news of Odysseus. Eumaeus believes all of it except what he says of his master. In the evening the other herdsmen bring in the pigs and they feast. The night is cold, and Odysseus tells a story of a night ambush at Troy when he lacked a cloak; Eumaeus takes the hint and covers him with a heavy cloak, and goes out himself to sleep beside the boars."
     },
     {
       "id": "event-15",
@@ -1271,7 +1285,8 @@
           "role": "son",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "Athena goes to Lacedaemon, appears to Telemachus as he lies awake, and urges him to go home at once: his mother may be pressed to marry, and the suitors are lying in wait for his ship between Ithaca and Samos, so he must sail by night and go first to the swineherd's hut. At dawn Telemachus rouses Peisistratus, and they take leave of Menelaos.\n\nMenelaos gives him a mixing-bowl of silver and gold, and Helen a robe she made herself, for his bride to wear on her wedding day. As they leave, an eagle flies past carrying a goose, and Helen reads it as a sign that Odysseus will come home and take vengeance. At Pylos Telemachus asks Peisistratus to leave him at the ship, so as not to be delayed by Nestor's kindness. As he is about to sail, a seer named Theoclymenus, fleeing a killing, begs to come aboard, and Telemachus takes him.\n\nMeanwhile in the hut Odysseus tests Eumaeus by saying he will go and beg at the palace; Eumaeus begs him to stay. Asked how he came to Ithaca, the swineherd tells his story: he was a king's son on the island of Syra, carried off as a child by a Phoenician nurse and sold to Laertes. At dawn Telemachus lands, sends the ship on to the city and sets off alone towards the swineherd's hut."
     },
     {
       "id": "event-16",
@@ -1305,7 +1320,8 @@
           "role": "son",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "At dawn the dogs fawn on someone approaching, and Telemachus walks into the hut. Eumaeus drops the bowls he is mixing and kisses him as a father kisses a son come home from far away. Telemachus asks about the stranger and, ashamed that he cannot protect a guest in his own house, offers him clothes. Then he sends Eumaeus to tell Penelope privately that he is safe.\n\nWhen they are alone, Athena appears in the yard, seen only by Odysseus and the dogs, who whimper and slink away. She beckons him out, touches him with her golden wand and gives him back his clothes, his strength and his youth. Telemachus, seeing him changed, takes him for a god. Odysseus tells him that he is his father, and kisses him with tears. At first Telemachus cannot believe it, until Odysseus explains that Athena has made him look as she wishes. Then they throw their arms around each other and weep aloud like birds that have lost their young.\n\nThey begin to plan against the suitors: Telemachus is to go to the palace, and Odysseus will follow as a beggar; no one, not even Laertes or Penelope, must know. In the city the suitors' ambush ship comes back empty, and they consider killing Telemachus on land. Penelope rebukes Antinous for plotting against her son. Before Eumaeus returns, Athena turns Odysseus back into an old beggar."
     },
     {
       "id": "event-17",
@@ -1339,7 +1355,8 @@
           "role": "master",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "In the morning Telemachus goes to the city. Eurycleia and Penelope greet him with tears, and he tells his mother what Nestor and Menelaos said, and that his father is held by Calypso. The seer Theoclymenus declares that Odysseus is already in Ithaca.\n\nEumaeus leads the beggar to the town. On the way the goatherd Melanthius insults them and kicks Odysseus, who controls himself. At the gate of the palace, on a heap of dung, lies the old dog Argos, whom Odysseus bred before he left for Troy, now neglected and full of vermin. When he sees his master he wags his tail and drops his ears, but he has no strength to come to him. Odysseus wipes away a tear without Eumaeus noticing, and asks about the dog. Eumaeus tells him how swift Argos once was in the hunt. Then the dog, having seen his master again after twenty years, dies.\n\nInside, Odysseus begs from the suitors. Most give him something, but Antinous abuses him and throws a footstool that strikes him on the shoulder; he stands firm as a rock and says nothing. Even the other suitors blame Antinous. Penelope hears of it and asks to speak with the stranger, who may have news of her husband; he sends word that he will come in the evening, when the suitors are gone."
     },
     {
       "id": "event-18",
@@ -1368,7 +1385,8 @@
           "role": "beggar",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "A well-known vagrant of Ithaca named Iros, a big glutton with no strength in him, comes to the palace and tries to drive Odysseus from the doorway, threatening to knock his teeth out. Antinous delights in the quarrel and offers a goat's paunch to the winner. When Odysseus girds up his rags, the suitors marvel at his thighs and shoulders, and Iros begins to tremble. Odysseus strikes him only once, under the ear, so as not to reveal his strength, breaks his jaw and drags him out to sit by the gate.\n\nThe suitors laugh and cheer the stranger. Odysseus warns the kindly Amphinomus that the master of the house is not far off and that he should leave, but Amphinomus stays. Athena then makes Penelope wish to show herself to the suitors. She sleeps, the goddess makes her more beautiful, and she comes down, rebukes Telemachus for allowing a guest to be mistreated, and tells the suitors that true wooers bring gifts. Each of them sends for a rich present.\n\nIn the evening the maid Melantho insults Odysseus, and Eurymachus mocks his bald head and throws a footstool at him, which strikes the wine-pourer instead. Telemachus tells the suitors they are drunk and should go home, and at Amphinomus' word they depart for the night."
     },
     {
       "id": "event-19",
@@ -1402,7 +1420,8 @@
           "role": "master known",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "Left in the hall, Odysseus and Telemachus carry the weapons out of the hall into the storeroom, with Athena lighting their way. Then Penelope comes down and sits by the fire to question the stranger. She tells him how she has longed for her husband, how she put off the suitors for three years with the web she wove by day and unpicked by night, and how she can now find no further escape.\n\nOdysseus tells her that he is a Cretan who once entertained Odysseus on his way to Troy, and describes the purple cloak and golden brooch he wore. Penelope weeps, for she gave him those things herself. He tells her that Odysseus is alive and near, and will soon be home; she cannot believe it, but orders that the stranger be cared for. He refuses the young maids and asks for an old woman to wash his feet.\n\nEurycleia washes him, remarking how like her master he is. As she holds his leg she feels the scar a boar gave him long ago when he hunted on Parnassus with his grandfather Autolycus, and she knows him. She lets the foot fall into the basin and is about to cry out, but Odysseus seizes her by the throat and makes her swear silence. Penelope, whose attention Athena has turned away, notices nothing. She tells him a dream of an eagle killing her geese, and says that tomorrow she will set the suitors a contest: whoever strings Odysseus' bow and shoots through twelve axes, she will follow him."
     },
     {
       "id": "event-20",
@@ -1431,7 +1450,8 @@
           "role": "sleeper",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "Odysseus lies down in the porch on an undressed bullock's hide, with sheepskins from the suitors' feasts over him, and cannot sleep. He sees the maids slipping out to the suitors laughing, and his heart growls within him like a bitch over her pups, but he tells it to endure, as it endured in the Cyclops' cave. Athena comes to him and promises her help, and pours sleep over him. Upstairs Penelope wakes weeping and prays to Artemis for death rather than a lesser husband.\n\nAt dawn Odysseus asks Zeus for a sign; Zeus thunders from a clear sky, and a woman grinding corn prays that this may be the suitors' last meal. The household prepares for a feast day. Melanthius insults Odysseus again, but the cowherd Philoetius greets him kindly and says he still hopes for his master's return.\n\nAt the feast Ctesippus throws an ox's hoof at the beggar, which misses, and Telemachus rebukes him. Athena sets the suitors laughing wildly, their meat seems dabbled with blood and their eyes fill with tears. The seer Theoclymenus cries out that he sees the hall full of ghosts and the walls running with blood. The suitors mock him, and he leaves the house."
     },
     {
       "id": "event-21",
@@ -1465,7 +1485,8 @@
           "role": "beggar",
           "presence": "mentioned_only"
         }
-      ]
+      ],
+      "telling": "Athena puts it into Penelope's mind to bring out the bow. She goes to the storeroom and takes down the great bow that Iphitus once gave Odysseus as a token of friendship, and weeps over it. Then she carries it into the hall with the quiver and the iron axes, and tells the suitors that she will marry whoever strings it most easily and shoots through all twelve axes. Eumaeus and Philoetius weep at the sight of their master's bow.\n\nTelemachus sets up the axes in a straight trench and tries the bow himself. Three times he fails, and the fourth time he would have strung it, but his father signs to him to stop. The suitors try one after another: Leiodes cannot bend it, and even after they warm and grease it, Eurymachus fails and groans with shame. Antinous proposes that they put it off until the next day.\n\nMeanwhile Odysseus follows the swineherd and the cowherd outside, asks whether they would side with Odysseus if he returned, and, hearing their answer, shows them the scar to prove who he is. He tells Eumaeus to give him the bow and have the women's doors locked, and Philoetius to bar the gate of the court. Back inside, he asks to try the bow. The suitors are indignant, but Penelope says the stranger should have his chance, and Telemachus sends her to her room. Odysseus strings the bow as easily as a bard fits a string to his lyre, plucks it so that it sings like a swallow, and, still seated, shoots an arrow through every axe."
     },
     {
       "id": "event-22",
@@ -1499,7 +1520,8 @@
           "role": "son",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "Odysseus strips off his rags and springs onto the threshold with the bow and the quiver. His first arrow strikes Antinous in the throat as he lifts a goblet of wine. The suitors leap up and look to the walls for weapons, but find none. Then Odysseus tells them who he is and that they have devoured his house, courted his wife while he lived, and feared neither gods nor men.\n\nEurymachus blames everything on Antinous and offers repayment, but Odysseus will accept nothing, and shoots him down as he charges. Telemachus kills Amphinomus and runs to bring armour for his father, Eumaeus and Philoetius. Through a door left open, the goatherd Melanthius brings armour to the suitors, until the two herdsmen catch him and tie him up in the storeroom.\n\nAthena comes in the likeness of Mentor, then flies up to the roof as a swallow and turns the suitors' spears aside, and they are cut down one after another in the hall. The bard Phemius and the herald Medon beg for their lives, and Telemachus speaks for them, so Odysseus spares them. Then he calls Eurycleia, who wants to cry out in triumph, but he forbids her to exult over the dead. The faithless maids are made to carry out the bodies and clean the hall, and then they and Melanthius are put to death. Odysseus purifies the house with fire and sulphur, and the faithful women come and embrace him."
     },
     {
       "id": "event-23",
@@ -1538,7 +1560,8 @@
           "role": "nurse",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "Eurycleia hurries upstairs, laughing, to wake Penelope: her husband is home and has killed the suitors. Penelope thinks the old woman has gone mad, and then that some god must have done it. She comes down and sits facing Odysseus across the firelight, looking at him in silence, sometimes knowing him and sometimes not, in his rags. Telemachus reproaches her for her hard heart, but she answers that if this is Odysseus they have secret signs that only they know.\n\nOdysseus has the household bathe and dress and the bard strike up a dance, so that passers-by will think a wedding is being held and news of the killings will not spread yet. Athena makes him handsome again. Then Penelope tests him: she tells Eurycleia to move the bed out of their room. Odysseus is angered, for he built that bed himself around the trunk of a living olive tree, and no one could move it without cutting the tree.\n\nAt this Penelope's knees give way. She runs to him, throws her arms around his neck and asks him not to be angry that she was wary, for she feared being deceived. They weep in each other's arms, and Athena holds back the dawn. Odysseus tells her what Teiresias foretold about his remaining wanderings, and they go to bed; afterwards he tells her all his adventures. In the morning he arms himself with Telemachus and the two herdsmen and goes out to the country."
     },
     {
       "id": "event-24",
@@ -1572,7 +1595,8 @@
           "role": "father",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "Hermes leads the ghosts of the suitors down to Hades, where Agamemnon and Achilles are speaking together. Agamemnon recalls Achilles' funeral at Troy. The ghost of Amphimedon, one of the suitors, tells how they died, and Agamemnon praises Penelope's faithfulness, contrasting it with the crime of his own wife.\n\nOdysseus and his companions reach the farm of his old father Laertes. Odysseus sends the others into the house and finds the old man alone, digging round a plant in the vineyard, in a patched, dirty tunic. He decides to test him first, and says he is a stranger who once entertained Odysseus. Laertes weeps and pours dust on his grey head, and Odysseus can bear it no longer. He tells him who he is, shows him the scar, and names the trees Laertes gave him as a boy, thirteen pears, ten apples and forty figs. Laertes faints in his arms with joy.\n\nAt the farm they eat together, and the old servant Dolius and his sons greet their master. Meanwhile in the city the families bury the suitors, and Eupeithes, father of Antinous, urges them to take vengeance. They arm and march on the farm. Athena, given leave by Zeus, puts strength into Laertes, who kills Eupeithes with a spear. Then Athena cries out to both sides to stop, Zeus casts a thunderbolt, and the goddess, in the likeness of Mentor, makes peace between them."
     }
   ],
   "media": []

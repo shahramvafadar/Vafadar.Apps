@@ -39,8 +39,8 @@
     "localDemoAllowed": true,
     "publicReleaseApproved": true,
     "revision": {
-      "number": 1,
-      "publishedAt": "2026-11-29"
+      "number": 2,
+      "publishedAt": "2026-11-30"
     },
     "history": [
       {
@@ -48,6 +48,34 @@
         "publishedAt": "2026-11-29",
         "note": "The first publication, on the owner's decision D-104.",
         "changes": []
+      },
+      {
+        "number": 2,
+        "publishedAt": "2026-11-30",
+        "note": "Each step of the story is told in full, in several paragraphs, written from the saved text of its sources; summaries that said something the source does not were corrected (D-108).",
+        "changes": [
+          {
+            "kind": "changed",
+            "record": "event-01",
+            "recordKind": "event",
+            "label": "The herb that raises the dead",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "event-02",
+            "recordKind": "event",
+            "label": "The riddle explained",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "event-03",
+            "recordKind": "event",
+            "label": "The book in Pahlavi",
+            "spoilerLevel": 1
+          }
+        ]
       }
     ]
   },
@@ -357,7 +385,8 @@
           "role": "land of the herb",
           "presence": "setting"
         }
-      ]
+      ],
+      "telling": "At the court of Kesra, who gathered learned men of every art around his throne, there was a physician named Borzuy, eloquent and skilled in many sciences. One day, at the hour of audience, he came before the king and said that he had been reading a book of the Indians. It was written there that on a mountain of India grows a herb, fine as Roman silk, which a wise guide can gather and mix; scattered over a dead man, it makes him speak again at once.\n\nBorzuy asked leave to make the hard journey and find this wonder. The king doubted that such a thing could be, but agreed that it should be tested. He gave Borzuy a letter for the Rai of India, opened his treasury and loaded three hundred camels with gold coins, brocade, silk, musk and crowns as gifts. The Rai received the envoy kindly, said that all his kingdom stood at Kesra's service, and gave him a worthy lodging.\n\nThe next morning the Rai called his wise physicians, and they went with Borzuy to the mountains. On foot he crossed the whole range, choosing every herb, dry and fresh, withered and shining, and scattered them on the dead. Not one dead man came back to life. Borzuy understood that this power belongs to the living, everlasting Lord alone. His heart burned with shame before the king, for the hardship of the road and the treasure he had brought, and he was angry at the writer who had set such empty words down."
     },
     {
       "id": "event-02",
@@ -391,7 +420,8 @@
           "role": "seeker",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "Troubled, Borzuy asked the learned men of India whether they knew anyone wiser than themselves in that gathering. They answered together that there was an old sage among them, greater than all of them in years and in wisdom. Borzuy begged them to add this last kindness to all their help and lead him to that man, hoping he might be the one to rescue him from his trouble.\n\nThey brought him to the old sage, and Borzuy told him all his labours, the writing he had found and everything the experts had said. The old man answered that he too had once read those words and had hurried after the same wish, and when nothing came of it he had been forced to seek another meaning.\n\nThe herb, he said, is the man of eloquent speech, and the mountain is knowledge, which always stands high and firm. The dead body is the man without knowledge, for it is by knowledge that a man is truly alive. The herb is a book called Kalila, a book that shows the way to wisdom, and it could be found in the Rai's treasury. Hearing this, Borzuy was filled with joy; all his hardship blew away like wind. He blessed the old man and set out for the king's court as swiftly as fire."
     },
     {
       "id": "event-03",
@@ -430,7 +460,8 @@
           "role": "king",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "Borzuy came before the Rai with praises and asked for the book called Kalila, kept sealed in the royal treasury. The request troubled the king, for no one had ever asked for it before; yet he would refuse Kesra nothing, even body or soul. He allowed Borzuy to read it only in his presence, so that no one could say it had been copied. Each day Borzuy learned a chapter by heart, and whenever he sent a letter to his king he secretly wrote a chapter of Kalila into it, until the whole book had reached Kesra.\n\nThen Borzuy took his leave. The Rai gave him a robe of honour, armlets, earrings, a jewelled collar and an Indian sword, and he returned joyfully to Kesra and told him that knowledge had appeared in place of the herb. The king said Kalila had brought his soul to life and gave Borzuy the key of the treasury. Borzuy chose nothing but a royal robe, saying that it would honour him and dismay his enemies.\n\nHis one wish was that, when Bozorgmehr wrote out the book, the first chapter should tell of Borzuy's labour, so that it would not be forgotten after his death. The king granted it, and Bozorgmehr wrote it in Pahlavi, the only script of that time, with a chapter on Borzuy at its head. The book stayed honoured in the treasury until, under al-Ma'mun, it was turned into Arabic; later, at the command of the ruler Nasr and his minister, it was written in Persian and read to Rudaki, who set it into verse."
     }
   ],
   "media": []

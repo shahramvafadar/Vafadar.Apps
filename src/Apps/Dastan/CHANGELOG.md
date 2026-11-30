@@ -7,8 +7,13 @@ Changes a visitor or the owner can notice, newest first. Technical decisions are
 - Every page is now as wide as every other – wider than before, so that a large screen is used – and its text,
   cards, comparisons and charts take the whole width instead of a narrow column in the middle.
 - A step of a story read on its own is now told in full, in several paragraphs, in English and Persian.
-- 107 paintings of the Metropolitan Museum now stand beside the step of the story they show: the text on one half
-  of the page, the picture on the other; on a phone the picture stands above the text.
+- Thirty-five stories, a new revision each: all 617 steps are told in full in English and Persian, written from
+  the saved text of their sources; 24 short summaries that said something the source does not were corrected
+  (who has Gorgin bound, the six sessions of Bozorgmehr, the order in which Farshidvard and Lahhak die, …), and
+  Turan's commander is written Houman everywhere.
+- A step read on its own can now stand beside an illustration of it – the text on one half of the page, the
+  illustration on the other, on a phone above the text. The stories are to be illustrated for Dastan; until then no
+  step has one.
 - 120 manuscript paintings of the Metropolitan Museum are now shown in the galleries and on the pages of the
   stories, each with a description of what it shows in English and Persian, written after looking at the picture.
 - A reader who goes on to the next part and finds no new step of the story is now told that they did move on, which

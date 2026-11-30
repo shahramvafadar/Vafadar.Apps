@@ -320,10 +320,12 @@
 
     // What a step says, in the list and in the reading view alike: its summary, who and what are part of it and
     // how, its sources and its pictures. `back` is where the page of its sources leads back to.
-    // The first picture of the collection that shows a step and whose file the site holds, or null.
+    // The illustration of a step: the first picture of the project's own that shows the step and whose file the
+    // site holds, or null. Only the project's own pictures stand beside the telling – the owner has the stories
+    // illustrated for Dastan (D-108); a painting of a museum stays in the gallery of the step.
     private (MediaItem Item, string File)? Picture(StoryStep step) =>
         Visitor.Projection!.Gallery(step.Event.Id)?.Items
-            .Where(item => item.Kind == MediaKind.Image && Site.ContentFile(item.File) is not null)
+            .Where(item => item.Kind == MediaKind.Image && item.Rights.Status == RightsStatus.OriginalProjectContent && Site.ContentFile(item.File) is not null)
             .Select(item => ((MediaItem Item, string File)?)(item, MediaAddress.File(Site.Collection, item.Id)))
             .FirstOrDefault();
 

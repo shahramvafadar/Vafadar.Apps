@@ -55,7 +55,7 @@
     "localDemoAllowed": true,
     "publicReleaseApproved": true,
     "revision": {
-      "number": 3,
+      "number": 4,
       "publishedAt": "2026-11-30"
     },
     "history": [
@@ -104,6 +104,258 @@
             "recordKind": "media",
             "label": "Zahhak is told his fate",
             "spoilerLevel": 3
+          }
+        ]
+      },
+      {
+        "number": 4,
+        "publishedAt": "2026-11-30",
+        "note": "Each step of the story is told in full, in several paragraphs, written from the saved text of its sources; summaries that said something the source does not were corrected (D-108).",
+        "changes": [
+          {
+            "kind": "changed",
+            "record": "event-01",
+            "recordKind": "event",
+            "label": "Jamshid takes the throne",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "event-02",
+            "recordKind": "event",
+            "label": "The crafts and the four groups",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "event-03",
+            "recordKind": "event",
+            "label": "The new day",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "event-04",
+            "recordKind": "event",
+            "label": "Jamshid's pride",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "event-05",
+            "recordKind": "event",
+            "label": "Mardas and his son",
+            "spoilerLevel": 1
+          },
+          {
+            "kind": "changed",
+            "record": "event-06",
+            "recordKind": "event",
+            "label": "Iblis binds Zahhak by an oath",
+            "spoilerLevel": 1
+          },
+          {
+            "kind": "changed",
+            "record": "event-07",
+            "recordKind": "event",
+            "label": "The pit in the garden",
+            "spoilerLevel": 1
+          },
+          {
+            "kind": "changed",
+            "record": "event-08",
+            "recordKind": "event",
+            "label": "The new cook",
+            "spoilerLevel": 1
+          },
+          {
+            "kind": "changed",
+            "record": "event-09",
+            "recordKind": "event",
+            "label": "Two serpents",
+            "spoilerLevel": 1
+          },
+          {
+            "kind": "changed",
+            "record": "event-10",
+            "recordKind": "event",
+            "label": "The physician's counsel",
+            "spoilerLevel": 1
+          },
+          {
+            "kind": "changed",
+            "record": "event-11",
+            "recordKind": "event",
+            "label": "Iran turns to Zahhak",
+            "spoilerLevel": 2
+          },
+          {
+            "kind": "changed",
+            "record": "event-12",
+            "recordKind": "event",
+            "label": "Jamshid gives up the throne",
+            "spoilerLevel": 2
+          },
+          {
+            "kind": "changed",
+            "record": "event-13",
+            "recordKind": "event",
+            "label": "The end of Jamshid",
+            "spoilerLevel": 2
+          },
+          {
+            "kind": "changed",
+            "record": "event-14",
+            "recordKind": "event",
+            "label": "The daughters of Jamshid",
+            "spoilerLevel": 2
+          },
+          {
+            "kind": "changed",
+            "record": "event-15",
+            "recordKind": "event",
+            "label": "Armayel and Garmayel",
+            "spoilerLevel": 2
+          },
+          {
+            "kind": "changed",
+            "record": "event-16",
+            "recordKind": "event",
+            "label": "The dream of Zahhak",
+            "spoilerLevel": 3
+          },
+          {
+            "kind": "changed",
+            "record": "event-17",
+            "recordKind": "event",
+            "label": "The prophecy of Zirak",
+            "spoilerLevel": 3
+          },
+          {
+            "kind": "changed",
+            "record": "event-18",
+            "recordKind": "event",
+            "label": "Birth of Fereydun and death of Abtin",
+            "spoilerLevel": 3
+          },
+          {
+            "kind": "changed",
+            "record": "event-19",
+            "recordKind": "event",
+            "label": "Faranak and the meadow",
+            "spoilerLevel": 3
+          },
+          {
+            "kind": "changed",
+            "record": "event-20",
+            "recordKind": "event",
+            "label": "To Mount Alborz",
+            "spoilerLevel": 3
+          },
+          {
+            "kind": "changed",
+            "record": "event-21",
+            "recordKind": "event",
+            "label": "Fereydun learns of his father",
+            "spoilerLevel": 3
+          },
+          {
+            "kind": "changed",
+            "record": "event-22",
+            "recordKind": "event",
+            "label": "The testimony",
+            "spoilerLevel": 4
+          },
+          {
+            "kind": "changed",
+            "record": "event-23",
+            "recordKind": "event",
+            "label": "Kaveh at the court",
+            "spoilerLevel": 4
+          },
+          {
+            "kind": "changed",
+            "record": "event-24",
+            "recordKind": "event",
+            "label": "The banner of Kaveh",
+            "spoilerLevel": 4
+          },
+          {
+            "kind": "changed",
+            "record": "event-25",
+            "recordKind": "event",
+            "label": "The forging of the mace",
+            "spoilerLevel": 4
+          },
+          {
+            "kind": "changed",
+            "record": "event-26",
+            "recordKind": "event",
+            "label": "Setting out",
+            "spoilerLevel": 4
+          },
+          {
+            "kind": "changed",
+            "record": "event-27",
+            "recordKind": "event",
+            "label": "Crossing the river",
+            "spoilerLevel": 5
+          },
+          {
+            "kind": "changed",
+            "record": "event-28",
+            "recordKind": "event",
+            "label": "Into the palace",
+            "spoilerLevel": 5
+          },
+          {
+            "kind": "changed",
+            "record": "event-29",
+            "recordKind": "event",
+            "label": "The daughters of Jamshid freed",
+            "spoilerLevel": 5
+          },
+          {
+            "kind": "changed",
+            "record": "event-30",
+            "recordKind": "event",
+            "label": "Kondrow's report",
+            "spoilerLevel": 5
+          },
+          {
+            "kind": "changed",
+            "record": "event-31",
+            "recordKind": "event",
+            "label": "The city rises",
+            "spoilerLevel": 5
+          },
+          {
+            "kind": "changed",
+            "record": "event-32",
+            "recordKind": "event",
+            "label": "Zahhak is struck down",
+            "spoilerLevel": 5
+          },
+          {
+            "kind": "changed",
+            "record": "event-33",
+            "recordKind": "event",
+            "label": "The new order",
+            "spoilerLevel": 5
+          },
+          {
+            "kind": "changed",
+            "record": "event-34",
+            "recordKind": "event",
+            "label": "Bound in Damavand",
+            "spoilerLevel": 5
+          },
+          {
+            "kind": "changed",
+            "record": "event-35",
+            "recordKind": "event",
+            "label": "Fereydun crowned",
+            "spoilerLevel": 5
           }
         ]
       }
@@ -1924,7 +2176,8 @@
           "role": "kingdom",
           "presence": "setting"
         }
-      ]
+      ],
+      "telling": "Jamshid, the worthy son, girds himself with his father's counsel and climbs onto that blessed throne. In the manner of the Kayanian kings a crown of gold is set on his head, and with the glory of kingship upon him the whole world becomes his servant.\n\nThe times grow calm and free of quarrel. Demons, birds and peris stand under his command, the honour of the world grows through him and the royal throne shines because of him. He declares that he holds the divine glory and is at once king and priest. He promises to keep the hands of the wicked from evil and to lead souls towards the light."
     },
     {
       "id": "event-02",
@@ -1953,7 +2206,8 @@
           "role": "king who teaches the crafts",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "Jamshid first turns to the tools of war. With his royal glory he softens iron and makes helmets, mail, breastplates, swords and horse armour, and he spends fifty years on this work and stores up its fruits. For the next fifty years he thinks of clothing: from linen, silk and fine hair he makes rich brocade and fur, and teaches people to spin, to weave the weft into the warp, to wash and to sew.\n\nThen he gathers the craftsmen of every company and spends another fifty years setting people into four groups. The priests he separates and gives the mountain as their place of worship. The warriors, by whom the throne stands and the name of manhood endures, sit on another side. The third group farm, sow and reap their own bread, free men who owe thanks to no one. The fourth are the craftsmen, whose minds are always busy with their work. Each group receives its fitting rank, so that everyone knows his measure.\n\nHe orders the demons to mix earth with water; they shape bricks and raise walls with stone and plaster, building bathhouses, tall palaces and halls of shelter. From hard rock he draws out gems such as ruby, silver and gold, and he brings back fragrances – balsam, camphor, musk, aloes, ambergris and rosewater. He reveals medicine and the cure of the sick, and then crosses the waters by ship from land to land, labouring fifty years more."
     },
     {
       "id": "event-03",
@@ -1982,7 +2236,8 @@
           "role": "king on the flying throne",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "When all these works are done, Jamshid rises higher still. With his royal glory he has a throne made and sets many gems into it; whenever he wishes, the demons lift it from the plain into the sky, and the king sits upon it in the air like the shining sun.\n\nThe world gathers around that throne, amazed at his fortune. People scatter jewels over Jamshid and call that day the new day, the first of the new year, the day of Hormoz in the month of Farvardin, when the earth rests from toil. The great men adorn themselves with joy and call for wine, cups and musicians, and the poet says this blessed feast has come down to us as a keepsake of those kings.\n\nSo the work goes on for three hundred years, and in that time no one sees death. People know nothing of pain or evil, the demons stand girded like servants and obey men, and the world is full of the sound of music and delight."
     },
     {
       "id": "event-04",
@@ -2016,7 +2271,8 @@
           "role": "kingdom",
           "presence": "setting"
         }
-      ]
+      ],
+      "telling": "Time passes in this way and people see nothing but good from the Creator. The whole world is the servant of the king who sits in glory. But Jamshid looks upon his throne of greatness and sees no one in the world but himself. The king who knew God grows proud, turns from God and becomes ungrateful.\n\nHe summons the honoured men of his army and speaks at length to the aged nobles. He tells them he knows no world but himself: skill appeared in the world through him, no throne ever saw a king as famous, he adorned the world as he wished, their food, sleep and peace come from him, and who could say any other is king? The priests all bow their heads, and no one dares to ask why or how.\n\nAs soon as these words are spoken, the divine glory turns away from him and the world fills with murmuring. The poet warns that whoever becomes ungrateful to God is seized with fear from every side. The day grows dark for Jamshid and his world-illuminating glory begins to wane."
     },
     {
       "id": "event-05",
@@ -2055,7 +2311,8 @@
           "role": "land of Mardas",
           "presence": "setting"
         }
-      ]
+      ],
+      "telling": "In that same age there lives a man from the plains of the spear-bearing riders, a king and a good man at once, who fears the Lord of the world. His name is Mardas, and in justice and generosity he stands highest of all. Of every kind of milking beast he owns a thousand: cows, Arab horses, goats and ewes, all entrusted to honest milkmaids, and anyone in need may come and take of their milk.\n\nThis pure-hearted man has one son, who has not the least share of kindness. His name is Zahhak: bold, but light-minded and impure. He is also called Bivarasp, for in the old Pahlavi tongue bivar means ten thousand, and he owns ten thousand Arab horses with golden bridles. Two parts of every day and night he spends in the saddle, out of pride rather than hatred."
     },
     {
       "id": "event-06",
@@ -2094,7 +2351,8 @@
           "role": "father whose place is sought",
           "presence": "mentioned_only"
         }
-      ]
+      ],
+      "telling": "One morning Iblis comes to Zahhak in the guise of a well-wisher and turns the young man's heart from the path of good. First he asks for a pledge: only then will he speak openly. The young man obeys and swears never to reveal his secret and to hear whatever he says.\n\nThen Iblis tells him there is no need for any other master in the house while such a son lives. The old man lingers too long; Zahhak should seize his rank and wealth, for the throne suits him, and if he keeps faith with this counsel he will be king of the world. Zahhak's heart fills with pain at the thought of his father's blood, and he answers that this is not fitting and asks for some other advice.\n\nIblis warns him that if he turns from his oath, the oath will remain on his neck, he will be disgraced and his father will remain honoured. So the Arab is caught in the snare and gives in. He asks Iblis to tell him the way and promises not to turn from his counsel, and Iblis promises to find the means and raise him to the sun."
     },
     {
       "id": "event-07",
@@ -2138,7 +2396,8 @@
           "role": "land he now rules",
           "presence": "setting"
         }
-      ]
+      ],
+      "telling": "Inside the palace grounds the king has a delightful garden. Every night before dawn the noble Mardas rises to worship; he washes his head and body in secret in the garden, and a servant goes with him carrying a lamp. On that path Iblis digs a deep pit, covers it with brushwood and smooths over the way. The lord of the Arabs comes into the garden in the dark, falls into the pit and is broken, and so the good, God-fearing man dies. He had raised his son with tenderness and toil, rejoiced in him and given him treasure, yet the son of evil nature consents to his father's blood.\n\nThe poet adds that he has heard from the wise that even a fierce son does not dare his father's blood, and that some hidden secret lies with the mother. By this ruse the base and unjust Zahhak takes his father's place, puts on the crown of the Arabs and rules over their profit and loss."
     },
     {
       "id": "event-08",
@@ -2172,7 +2431,8 @@
           "role": "king who is fed",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "Seeing that his words have taken hold, Iblis lays the foundation of a new evil. He tells Zahhak that by turning to him he has gained all his heart's desire, and if he keeps faith again, the whole world, beasts, men, birds and fish, will be his. Then he devises a strange ruse: he makes himself into an eloquent, clear-sighted young man and comes to Zahhak full of praise, saying he is a renowned and skilled cook. Zahhak welcomes him, and his minister hands him the keys of the royal kitchen.\n\nIn those days people did not eat much meat. The cook brings in meat of every bird and beast, meaning to raise the king on blood like a lion and make him bold and obedient. First he serves yolk of egg, and Zahhak tastes it and praises him. The next day he brings partridge and white pheasant, and the light-minded king gives him his heart.\n\nOn the third day he spreads the table with fowl and lamb, and on the fourth he serves the back of a young calf seasoned with saffron and rosewater, with old wine and pure musk. Zahhak eats and marvels at the clever man."
     },
     {
       "id": "event-09",
@@ -2206,7 +2466,8 @@
           "role": "king afflicted",
           "presence": "involved_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "Zahhak tells the cook to say what he wishes for. The cook answers that his heart is full of love for the king and his soul lives on the sight of his face; he has one request, though he is not worthy of it: that the king let him kiss his shoulders and lay his eyes and face upon them.\n\nZahhak, not knowing what lies hidden in this, grants it and says it will raise the cook's name. The demon, like a companion, kisses the king's shoulders and then vanishes into the earth, a wonder no one in the world had seen. From the two shoulders grow two black serpents.\n\nZahhak is stricken and seeks a remedy on every side. In the end the serpents are cut off, but like branches of a tree they grow again from the king's shoulders. Wise physicians gather, each tells his tale and tries every art, but none can find a cure for that affliction."
     },
     {
       "id": "event-10",
@@ -2240,7 +2501,8 @@
           "role": "king who is counselled",
           "presence": "involved_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "Then Iblis hurries to Zahhak once more, this time in the shape of a physician, and speaks to him with wisdom. He says that this was bound to happen; the king should leave the serpents alone and not try to cut them, for nothing will be gained by that.\n\nInstead he should prepare food for them and calm them by feeding them. No other remedy is to be sought: they must be given nothing but human brains, and perhaps this nourishment will in the end kill them. The poet asks the reader to consider what Iblis sought by this talk. His aim, he says, was to devise a hidden plan by which the world would be emptied of people."
     },
     {
       "id": "event-11",
@@ -2284,7 +2546,8 @@
           "role": "land of Zahhak",
           "presence": "setting"
         }
-      ]
+      ],
+      "telling": "After that a great uproar rises in Iran, and war and tumult break out on every side. The bright white day turns black and people break their bond with Jamshid. The divine glory grows dark upon him and he leans towards crookedness and folly. On every side a lord appears, a seeker of fame from every province, each with an army ready for war, their hearts emptied of love for Jamshid. One by one armies set out from Iran and take the road towards the Arabs.\n\nThey have heard that there is a lord there, a fearsome king with the form of a dragon. All the riders of Iran, seeking a king, turn their faces to Zahhak. They hail his kingship and call him king of the land of Iran."
     },
     {
       "id": "event-12",
@@ -2318,7 +2581,8 @@
           "role": "king who flees",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "The dragon-like king comes swiftly as the wind and sets the crown upon his head in the land of Iran. From Iran and from the Arabs he chooses an army of brave men from every country, and turns his face towards the throne of Jamshid, closing the world around him like a ring.\n\nWhen Jamshid's fortune falters, the new master of the world presses hard upon him. Jamshid goes away and leaves to him the throne and the crown, the greatness and the diadem, the treasure and the army. For a hundred years no one in the world sees him. The name of king still rests upon him, but he himself has vanished from sight."
     },
     {
       "id": "event-13",
@@ -2357,7 +2621,8 @@
           "role": "where Jamshid is found",
           "presence": "setting"
         }
-      ]
+      ],
+      "telling": "In the hundredth year Jamshid, the king who had strayed from the faith, appears one day by the sea of Chin. He had hidden himself from the dragon's evil, yet in the end he does not escape it. Zahhak suddenly seizes him and grants him not a moment's delay: he has him sawn in two from end to end, and so the world is rid of him. That royal throne and all its splendour are gone, snatched away by time like a straw drawn to amber. Seven hundred years have passed over Jamshid, in which he brought forth good and evil alike.\n\nThe poet then asks what use is a long life when the world will not reveal its secret. It nurtures you with honey and sweetness and lets you hear only soft words; you think it has spread its love and will never show you an evil face, so you rejoice in it and open your heart to it. Then it plays a cunning trick and fills your heart with pain and blood. He says his heart is weary of this passing house and asks God to release him soon from its toil."
     },
     {
       "id": "event-14",
@@ -2401,7 +2666,8 @@
           "role": "their father",
           "presence": "deceased_subject"
         }
-      ]
+      ],
+      "telling": "When Zahhak becomes king of the world, a thousand years gather upon his reign and the whole age turns towards him. The deeds of the wise are hidden and the desires of the mad spread far; skill is despised and sorcery honoured, truth is hidden and harm is open. The hands of the demons reach far into evil, and no one speaks of good except in secret.\n\nTwo pure women are brought out of the house of Jamshid, trembling like willow leaves. They are Jamshid's two daughters, crowns among noble ladies: one veiled maiden named Shahrnaz, the other the chaste Arnavaz. They are taken to Zahhak's palace and handed over to the dragon-like king. He raises them in the ways of sorcery and teaches them crookedness and ill nature. The poet says he knew how to teach nothing but crookedness, killing, plunder and burning."
     },
     {
       "id": "event-15",
@@ -2440,7 +2706,8 @@
           "role": "king who demands the sacrifices",
           "presence": "mentioned_only"
         }
-      ]
+      ],
+      "telling": "Every night the cook brings two young men, whether humble or of noble stock, to the king's palace as a remedy for the king; he kills them and takes out their brains to feed the dragon. Two pure and pious men of royal descent, Armayel the devout and Garmayel the far-sighted, talk together one day about the unjust king, his army and his evil custom of food. One says they should go to the king as cooks and find some way to bring out at least one of the two whose blood is shed.\n\nThey become cooks, learn the dishes and their measures, and secretly take over the king's kitchen. When the hour of bloodshed comes, the executioners drag in two young men and throw them down before the cooks. Their hearts ache and their eyes fill with blood as they look at each other over the king's injustice. They kill one of the two, since they know no other way, take the brain of a sheep and mix it with his, and so make the dragon's food.\n\nThe other they spare and tell him to hide himself, never to live in a settled town, but to take the plains and mountains as his share. In this way they save thirty young men a month. When two hundred have gathered, unknown to anyone, the cooks give them some goats and sheep and send them into the wilderness. The poem says the Kurds descend from that stock and have no longing for settled places. It adds that Zahhak, when he wished, would take one of the warriors and kill him, and any beautiful maiden behind the curtain he made his servant, against all faith and custom."
     },
     {
       "id": "event-16",
@@ -2484,7 +2751,8 @@
           "role": "mountain in the dream",
           "presence": "setting"
         }
-      ]
+      ],
+      "telling": "When forty years of Zahhak's reign remain, he lies asleep one night in the royal palace beside Arnavaz. In his dream three warriors suddenly appear from the palace of kings, two elder and a younger one between them, tall as cypresses and bearing the glory of the Kayanian kings. The youngest, girded and moving like a king, holds an ox-headed mace. He rushes at Zahhak, strikes him, throws a halter round his neck and drags him at a run all the way to Mount Damavand, with a crowd following behind.\n\nZahhak writhes as though his heart were torn by terror and cries out so loudly in his sleep that the hall of a hundred columns shakes. The sun-faced women leap up, and Arnavaz asks him what has happened, that he, lying safe in his own house, is so afraid for his life when the seven lands, beasts and men obey him. He answers that such a marvel should stay hidden, for if they heard it they would despair of his life. She insists that he open the secret to them, since there is no evil without a remedy, and he tells them the whole dream.\n\nArnavaz tells him not to let this go unanswered but to seek a remedy. The world lies under his ring; let him gather the great men of every land, the star-readers and enchanters, tell everything to the mobads, search out the truth and learn in whose hands his life lies, whether man, demon or peri. Once he knows, he can find a remedy and need not fear in vain. The proud king likes her words."
     },
     {
       "id": "event-17",
@@ -2528,7 +2796,8 @@
           "role": "foretold weapon",
           "presence": "object_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "At dawn Zahhak summons every wise and wakeful mobad from the land, tells them his dream in secret and asks when his time will end and who will have his crown and throne. The mobads' lips are dry and their faces wet; they whisper among themselves that if they tell the truth their lives are at stake, and if they do not, they must give up their lives now. For three days no one dares to speak.\n\nOn the fourth day the king grows furious and threatens them: either they will hang alive or they will reveal what is to come. Among them is one clear-sighted man named Zirak, foremost of the mobads. Grown desperate and fearless, he tells Zahhak to empty his head of pride, for every man is born to die and many kings before him have passed the world to others. Someone named Afaridun, not yet born, will take his throne; he will grow tall as a cypress, raise a steel mace and strike him on the head with an ox-headed mace, seize him and bind him in disgrace.\n\nWhen Zahhak asks why this man should bind him and what his grudge is, Zirak answers that no one does evil without cause: Zahhak's hand will take the life of his father, and a cow named Barmayeh, who will be the child's nurse, will also perish by his hand; for this he will take up the ox-headed mace. Hearing this, Zahhak falls from his throne and faints. When he recovers, he searches the whole world, openly and in secret, for any sign of Fereydun, and finds no rest, sleep or food."
     },
     {
       "id": "event-18",
@@ -2572,7 +2841,8 @@
           "role": "king who has him killed",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "A long time passes and the dragon-like king is pressed hard. Then the blessed Fereydun is born, and the world takes on a new order. He grows like a slender cypress and the glory of kings shines from him; he has the glory of Jamshid and is like the shining sun, needed by the world as rain and fitting for the soul as knowledge. The turning heavens become kind to him.\n\nIn the same time the cow called Barmayeh, finest of all cattle, is born, coming from its mother like a peacock with a fresh colour on every hair. Wise men, star-readers and mobads gather around it, for no one has ever seen such a cow nor heard of one from the old and experienced.\n\nMeanwhile Zahhak fills the earth with talk as he searches the world for the child. Fereydun's father Abtin finds the earth too narrow for him; weary of himself, he flees and suddenly falls into the lion's jaws. Some of Zahhak's wicked guards come upon him one day, seize him, carry him off bound like a cheetah, and Zahhak brings his days to an end."
     },
     {
       "id": "event-19",
@@ -2616,7 +2886,8 @@
           "role": "nurse",
           "presence": "involved_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "Fereydun's wise mother sees what evil has befallen her husband. Her name is Faranak; she is blessed, and her heart is full of love for Fereydun. Branded with grief and wounded by fortune, she hurries to the meadow where the famous cow Barmayeh lives, its body adorned as if with ornaments.\n\nBefore the keeper of that meadow she cries out and weeps tears of blood. She begs him to take her suckling child under his protection for a while, to receive him from his mother as a father would and to raise him on the milk of that wondrous cow. If he wants a reward, she says, her very life is his, and she will pledge it for whatever he desires.\n\nThe guardian of the grove and the fine cow answers the pure-minded woman that he will stand before her son like a servant and follow her counsel. For three years that wise and watchful protector feeds the child on the cow's milk."
     },
     {
       "id": "event-20",
@@ -2675,7 +2946,8 @@
           "role": "land Faranak names as hers",
           "presence": "setting"
         }
-      ]
+      ],
+      "telling": "Zahhak does not tire of his search, and the world fills with talk of the cow. Faranak runs back to the meadow and tells the protector that a God-given thought has come to her by way of wisdom: there is no other way, for her son and her sweet life are one. She will cut her tie with this land of sorcerers and go as far as the border of Hindustan, vanish from among the people and carry her fair-faced child to Mount Alborz.\n\nSwift as a courier she brings her son, like birds, to that high mountain peak. A man of religion lives there, free of the cares of the world. Faranak tells him that she is a mourner from the land of Iran and that her precious son will one day be the head of an assembly; he must be the boy's guardian and tremble for his life like a father. The good man accepts the child and never lets a cold wind touch him.\n\nNews of the cow Barmayeh and the meadow reaches the ill-starred Zahhak. He comes in his rage like a maddened elephant, strikes down Barmayeh and kills every beast he finds there, emptying the place. Then he hurries to Fereydun's house and searches it thoroughly, but finds no one. He sets fire to the hall and brings the tall palace down."
     },
     {
       "id": "event-21",
@@ -2739,7 +3011,8 @@
           "role": "where he grew up",
           "presence": "setting"
         }
-      ]
+      ],
+      "telling": "When Fereydun has passed twice eight years, he comes down from Mount Alborz to the plain, goes to his mother and asks her to reveal what has been hidden: who was his father, who is he, of what stock, and what should he say of himself among people? Faranak tells him that in the land of Iran there was a man named Abtin, of royal seed, wakeful, wise, brave and harmless, descended from the hero Tahmuras, who remembered his forefathers one by one. He was Fereydun's father and her good husband, and her bright days were only with him.\n\nWhen the sorcerer Zahhak reached out for Fereydun's life, she kept the boy hidden and passed many evil days. His father, that noble young man, gave his bright soul for him: two serpents had grown from Zahhak's shoulders and laid waste to Iran, and they emptied his father's head of its brain to feed that dragon. At last she went to a grove where she found a cow like a joyful spring, all colour and pattern, and its keeper sitting like a king. She gave him the boy for a long time, and he grew strong as a leopard from that peacock-coloured cow's milk. When word reached the king, she carried him off suddenly; Zahhak came, killed that kind and speechless nurse, and razed their house to the dust.\n\nHearing this, Fereydun boils with anger, his heart full of pain and his brow knit with rage. He answers that a lion becomes bold only through trial; the sorcerer has done what he has done, and now he must take up the sword, go at God's command and raise the dust from Zahhak's palace.\n\nHis mother tells him this is not wise: he cannot stand alone against the whole world. Zahhak has the crown and throne and armies girded to obey him; he can call a hundred thousand fighters from every land. Vengeance has other ways, she says; he should not see the world through the eyes of youth, for whoever drinks the wine of youth sees only himself and loses his head in that drunkenness."
     },
     {
       "id": "event-22",
@@ -2778,7 +3051,8 @@
           "role": "feared enemy",
           "presence": "mentioned_only"
         }
-      ]
+      ],
+      "telling": "Day and night Zahhak speaks the name of Fereydun. Though he stands at the height of power, fear of a fall fills his heart with dread of him. One day, seated on his ivory throne with a turquoise crown on his head, he summons the great men of every land to strengthen his kingdom.\n\nHe tells the mobads that he has a hidden enemy, as the wise well know, young in years but great in knowledge, a bold and mighty hero of bad stock. Though the enemy is young, the mobad's proverb says that a foe, however small and weak, must not be trodden underfoot carelessly. He does not hold this enemy light; he fears the turns of fortune and wants a larger army of men, demons and peris mixed together, and they must agree with him, for he has no patience in this matter.\n\nThen he says a testimony must be written, declaring that the king has sown nothing but the seed of goodness, speaks nothing but truth and wants no lessening of justice. Out of fear of the king all the honest men agree, and young and old alike are forced to write their witness on the dragon's testimony."
     },
     {
       "id": "event-23",
@@ -2822,7 +3096,8 @@
           "role": "testimony torn apart",
           "presence": "object_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "At that very moment a cry for justice rises from the king's gate. The wronged man is called in and seated before the nobles, and the king asks him with a frowning face who has wronged him. He cries out, beats his head and says: I am Kaveh, seeking justice from the king. He is a harmless blacksmith, and fire rains on his head from the king. Even if Zahhak has a dragon's form, he must give judgment: if the seven lands are his, why should all the pain and hardship fall to them? Let him explain how the lot has fallen so often on Kaveh, that his sons' brains must be given to the king's serpents.\n\nThe king is astonished at these words. Kaveh's son is returned to him, and they seek his goodwill kindly. Then the king orders Kaveh to put his witness on the testimony. Kaveh reads it through and turns to the elders of the land, crying that they are the helpers of a demon, their hearts cut off from fear of God, and have turned their faces towards hell by giving their hearts to his words. He will never witness this testimony nor fear the king. He leaps up trembling, tears the testimony apart and tramples it underfoot, then leaves the hall crying out into the street, his precious son before him.\n\nThe nobles praise the king and ask why that raw-spoken Kaveh may stand before him like an equal, tear their testimony and his pledge and defy his command. The famous king answers that they should hear a strange thing: when Kaveh appeared at the gate and his voice reached his ears, it was as if a mountain of iron rose up between them in the hall. He does not know what may come of this, for no one knows the secrets of heaven."
     },
     {
       "id": "event-24",
@@ -2861,7 +3136,8 @@
           "role": "banner",
           "presence": "object_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "When Kaveh comes out of the king's gate, the market crowd gathers around him. He cries out and calls the whole world to justice. He takes the piece of leather that smiths tie over their legs when they strike with the hammer and raises it on the point of a spear, and dust rises from the bazaar. He marches on, spear in hand, crying to the God-worshipping nobles that whoever longs for Fereydun and wants to free his heart from Zahhak's bondage should come, for this lord is Ahriman and an enemy of the Creator at heart.\n\nThrough that worthless piece of hide, friend is told apart from foe. The brave man walks in front and a great host gathers behind him. He knows where Fereydun is, and he goes straight there. He reaches the gate of the new lord, they see him, and a roar goes up.\n\nWhen the prince sees the hide on the spear, he takes it as a good omen. He adorns it with Roman brocade, sets gems on it and a golden figure, raises it over his head like the moon, and hangs from it streamers of red, yellow and violet, naming it the Kaviani banner. From then on, every king who takes the throne and puts the crown on his head hangs new jewels on that worthless leather of the smiths, until with rich brocade and silk the Kaviani standard becomes like a sun in the dark night that fills the world with hope."
     },
     {
       "id": "event-25",
@@ -2910,7 +3186,8 @@
           "role": "mace that is forged",
           "presence": "object_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "The world turns a while longer, keeping hidden what is to be. Seeing that the world has turned upside down under Zahhak, Fereydun comes to his mother girded and wearing the Kayanian cap. He tells her he must go to war, and she should do nothing but pray, worship the Creator and know that all strength comes from Him.\n\nTears pour from his mother's eyes and with a bleeding heart she calls on the Judge. She tells God that she entrusts her son to Him, asks Him to turn evil from his life forever and to clear the world of the foolish.\n\nFereydun quickly prepares to leave and hides his plans from everyone. He has two brothers, both older than he: one named Kianush, the other the joyful Purmayeh. He tells them to be glad, for the heavens turn only towards good and the crown of greatness will return to them. They should bring skilled smiths, for a heavy mace must be made.\n\nThe brothers hurry to the smiths' bazaar, and every smith who seeks a name comes to Fereydun. He takes a compass and draws for them on the ground the figure of the mace, shaped like the head of a buffalo. The smiths set to work, and when the heavy mace is finished they bring it to him, shining like the sun. He is pleased with the steelworkers' work, gives them clothes, silver and gold, and promises them much more: if he puts the dragon under the earth, he will wash the dust from their heads."
     },
     {
       "id": "event-26",
@@ -2959,7 +3236,8 @@
           "role": "city by the camp",
           "presence": "setting"
         }
-      ]
+      ],
+      "telling": "Fereydun raises his head to the sun and girds himself tightly for vengeance for his father. He sets out joyfully on the day of Khordad, under a good star and a world-brightening omen. An army gathers at his gate, and the top of his standard reaches into the clouds.\n\nTowering elephants and buffaloes carry provisions before the army. Kianush and Purmayeh ride at the king's side, wishing him well as younger brothers would. He travels stage by stage like the wind, his head full of vengeance and his heart full of justice. He turns his face towards the Arvand Rud, as a seeker of the crown would. The poet explains that if the reader does not know the old tongue, in Arabic the Arvand is called the Dejleh. At the next stage the noble king halts on the bank of the Dejleh by the city of Baghdad."
     },
     {
       "id": "event-27",
@@ -2998,7 +3276,8 @@
           "role": "destination",
           "presence": "setting"
         }
-      ]
+      ],
+      "telling": "Coming near the Arvand Rud, Fereydun sends greetings to the river keepers and tells their chief to launch boats at once and carry him and his army across, leaving none behind, so that he may pass over the water quickly by ship and skiff.\n\nThe river keeper does not bring the boats and does not do as Fereydun says. He answers that the king of the world has told him in secret not to let even a gnat across unless it first has a pass and a proper seal.\n\nHearing this, Fereydun grows angry and has no fear of that deep water. He girds his royal waist, mounts his swift steed, and with his head set on vengeance and battle drives his rose-coloured horse into the water. His companions all gird themselves and plunge into the river after him; their wind-footed horses sink in the water up to the saddles. They reach dry land, eager for vengeance, and turn towards Bayt al-Moqaddas, which in the old tongue was called Kang-dezh-hukht; in Arabic, the poem says, know it as the Holy House, and know it as the palace Zahhak had raised."
     },
     {
       "id": "event-28",
@@ -3038,7 +3317,8 @@
           "role": "city of the palace",
           "presence": "setting"
         }
-      ]
+      ],
+      "telling": "As they come from the plain towards the city, Fereydun looks from a mile away and sees a royal palace in the town, shining like Jupiter in the sky, a place of joy, rest and love, its hall seeming higher than Saturn, as if it would touch the stars. He knows this is the dragon's house, the seat of greatness and wealth.\n\nHe tells his companions that whoever can raise such a lofty place from the dark earth must, he fears, share some hidden secret with the world; they must hasten rather than delay. With that he grips his heavy mace and gives rein to his swift horse. He bursts upon the palace guards like a fire, lifting the mace from his saddle as though he would roll up the earth, and not one of the gatekeepers is left standing. Calling on the Creator, the young hero rides on horseback into the great palace.\n\nThe talisman Zahhak had made rises with its head to the sky; Fereydun brings it down, seeing in it something made in a name other than God's. The sorcerers in the hall are all famous, fierce demons, and he strikes their heads down with his heavy mace. Then he sits on the seat of the sorcery-worshipper, sets his foot on Zahhak's throne, takes the royal crown and claims the place."
     },
     {
       "id": "event-29",
@@ -3092,7 +3372,8 @@
           "role": "where Zahhak has gone",
           "presence": "setting"
         }
-      ]
+      ],
+      "telling": "From Zahhak's private chambers Fereydun brings out the black-haired, sun-faced women. He has them first wash their heads, cleanses their souls of those darknesses, shows them the path of the pure Judge and purifies them of their defilement, for they had been raised by idol-worshippers and were bewildered like the drunk.\n\nThen the daughters of Jamshid, weeping, speak to him. They wish him long life and ask what star he is, what fruit, from which tree's branch, that he has come so boldly into the lion's den; they have suffered so much from this mindless sorcerer and never saw anyone with the courage even to think of his throne. Fereydun answers that neither throne nor fortune stays with anyone forever. He is the son of the fortunate Abtin, whom Zahhak seized and cruelly killed; he has come for vengeance, for his father and for the cow Barmayeh that nursed him, and he will strike Zahhak's head with this ox-headed mace without mercy.\n\nWhen Arnavaz hears this, the secret opens in her heart. She says he is King Afaridun, who will destroy sorcery, in whose hands Zahhak's life lies. They two, of royal seed, have submitted to him out of fear of death; he calls them his mates, the mates of a serpent.\n\nFereydun vows to cut the dragon from the earth and asks where he is. They tell him Zahhak has gone to Hindustan to bind sorcerers, beheading innocents by the thousand, terrified by a seer's word that his throne would be taken. He spills the blood of beasts, men and women into a basin, hoping to wash his head and body in blood and overturn the astrologers' omen; tormented by the two serpents he moves from land to land, and it is now nearly time for him to return."
     },
     {
       "id": "event-30",
@@ -3146,7 +3427,8 @@
           "role": "where Zahhak is",
           "presence": "setting"
         }
-      ]
+      ],
+      "telling": "While the land is empty of Zahhak, a wealthy steward keeps his treasure, throne and house, a strangely devoted manager named Kondrow. He comes running into the palace and sees a new crowned king seated calmly in the high place, tall as a cypress with a moon-like face, Shahrnaz on one side and Arnavaz on the other, the city full of his army and girded men lined up at his door. Kondrow neither panics nor asks questions; he goes forward praying, bows, and praises the new king as worthy of kingship.\n\nFereydun calls him close and tells him to bring the trappings of the royal throne, wine and musicians, to fill the cups and spread the table, and to gather those worthy to feast with him. Kondrow does all this, and Fereydun puts grief aside and holds a fitting feast that night. When the world has grown quiet, Kondrow slips away, mounts a fast horse and rides to Zahhak. He tells him all he saw and heard: three proud men with an army have come from another land, and the youngest, tall as a cypress, with a mace like a mountain, rode into the palace, sat on the throne, undid all Zahhak's spells and struck down every man and demon in the hall.\n\nZahhak says it may be a guest, and one should be glad. Kondrow answers that a guest with an ox-headed mace who sits boldly in his place and wipes his name from crown and belt is no guest. When Zahhak tells him to stop wailing, Kondrow asks what a guest is doing in his women's chambers, sitting with the daughters of Jamshid, holding Shahrnaz's face in one hand and Arnavaz's lips in the other.\n\nZahhak flies into a rage like a wolf, curses him harshly and says he will never again be keeper of his house. Kondrow replies that Zahhak himself will have no share of that fortune: how can he give him the stewardship of the city when he has lost the seat of greatness? An enemy sits on his throne with an ox-headed mace in hand, has taken his beloved and his place, and Zahhak had better find a remedy."
     },
     {
       "id": "event-31",
@@ -3185,7 +3467,8 @@
           "role": "city at war",
           "presence": "setting"
         }
-      ]
+      ],
+      "telling": "The lord of the world, Zahhak, boils at this talk and sets out at once. When night falls he orders the saddles put on his swift horses and comes rushing with a great army, all fierce demons and warriors. By a hidden way he seizes the roofs and doors of the palace and turns his head to vengeance.\n\nWhen Fereydun's army learns of this, they all turn towards that hidden way, leap from their war horses and engage in that narrow place. Every roof and door is full of the city's people, all who have any skill in fighting; they all long for Fereydun, for they have bled from Zahhak's cruelty. Bricks fall from the walls and stones from the roofs, and in the streets swords, arrows and darts pour down like hail from a black cloud, until there is no place left on the ground to set a foot.\n\nAll the young men of the city, and the old men skilled in war, go over to Fereydun's army and break free of Zahhak's spells. A cry rises from the fire temple: even if a beast sat on the throne as king, they would all obey him, young and old, and never turn from his word; they do not want Zahhak, that impure dragon-shouldered one, on the throne. Soldiers and townsmen alike join the battle like a mountain, and a dark dust rises from the bright city until the sun turns blue."
     },
     {
       "id": "event-32",
@@ -3234,7 +3517,8 @@
           "role": "weapon that strikes",
           "presence": "object_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "Then Zahhak looks for a way out. He leaves the army and turns towards the palace, covering his whole body in iron so that no one in the crowd will know him. With a long lasso in his hand he climbs to the roof of the high palace and sees Shahrnaz there, her dark eyes full of enchantment, talking in secret with Fereydun, her cheeks like day and her hair like night, her lips open in curses against Zahhak.\n\nThe fire of jealousy rises in his brain. He throws his lasso down into the hall and, thinking neither of the throne nor of his precious life, comes down from the roof with a gleaming dagger in his hand, thirsty for the blood of the fair-faced women. As soon as his foot touches the ground, Fereydun comes at him like the wind, grips the ox-headed mace and strikes him on the head, shattering his helmet.\n\nAt once the blessed Sorush arrives in haste and tells him not to strike, for Zahhak's time has not come. Broken as he is, he should bind him like a stone and take him to where two mountains close in; in the mountains his bonds will be best, and no kin or ally of his can reach him. Hearing this, Fereydun does not delay: he makes a lasso of lion's hide and swiftly binds Zahhak's hands and waist so tightly that not even a raging elephant could loosen it."
     },
     {
       "id": "event-33",
@@ -3268,7 +3552,8 @@
           "role": "mountain he came from",
           "presence": "setting"
         }
-      ]
+      ],
+      "telling": "Fereydun sits on Zahhak's golden throne and casts aside his ugly customs. He has it cried at the gate that all who have wakeful minds should no longer carry the gear of war, for this is not how one seeks name and honour. Soldiers and craftsmen must not both pursue the same skill: one is a worker, the other bears the mace, and each has his own fitting work. If each seeks the other's task, the whole earth will be in turmoil. The impure one, whose deeds the world feared, is now in chains; they should live long and happily and go back joyfully to their own labour.\n\nAll hear the king's words. Then the nobles of the city, all who have a share of crown or treasure, come with joy and gifts, their hearts ready for his command. The wise Fereydun welcomes them, gives each a place according to his rank, counsels them, praises them and remembers the Creator.\n\nHe tells them this is his place, and their land shines under a good star, for pure God raised him from among the people on Mount Alborz so that by the power of his mace the world might be freed from the dragon's evil. Since the Giver of good has shown mercy, they must keep to the path of goodness. He is the master of the whole world and cannot sit in one place; otherwise he would stay and spend many days with them. The nobles kiss the dust before him and the sound of drums rises from the gate."
     },
     {
       "id": "event-34",
@@ -3317,7 +3602,8 @@
           "role": "place of the chains",
           "presence": "setting"
         }
-      ]
+      ],
+      "telling": "The army marches out of the city in waves. They carry Zahhak bound and despised, thrown across the back of a camel. Fereydun drives him on in this way as far as Shirkhan; the poet remarks that hearing this one should call the world old, for many ages have passed over mountain and plain and many more will pass.\n\nFereydun leads him bound tightly into the mountains, meaning to bring his head low there. At that moment the blessed Sorush comes and whispers a secret in his ear: he should take this captive, bound as he is, swiftly to Mount Damavand, and take no one with him but those he cannot do without, who would stand by him in hard times.\n\nFereydun brings Zahhak swiftly as a courier to Mount Damavand and binds him there. He chooses a narrow place in the mountain and looks into a cave whose bottom cannot be seen. He brings heavy nails and fixes them where they will not touch the brain, and binds his hands fast against the mountain so that he may remain long in hardship. So he chains him, hanging there, the blood of his heart dripping to the ground. Zahhak's name becomes like dust and the world is cleansed of his evil; he remains in his chains, cut off from all his kin and allies."
     },
     {
       "id": "event-35",
@@ -3366,7 +3652,8 @@
           "role": "his seat",
           "presence": "setting"
         }
-      ]
+      ],
+      "telling": "When Fereydun becomes master of the world, he knows no other king but himself. In the manner of the Kayanian kings he adorns the crown, the throne of greatness and the royal palace, and on the blessed first day of the month of Mehr he puts the Kayanian crown on his head. The age is freed from evil, everyone takes the path of God, hearts are emptied of quarrels, and a new feast is held by custom: the wise sit joyfully with ruby cups, fires are lit and ambergris and saffron burned. The poet says the celebration of Mehregan is his way, and that he reigned for five hundred years without laying the foundation of a single evil day.\n\nFaranak does not know that her son has become king of the world, until news comes from her fortunate son that he is crowned. She washes her head and body in prayer, puts her face to the dust before God, curses Zahhak and praises the Creator. Then for a whole week she secretly gives to everyone in need and keeps their secret, telling no one. The next week she prepares a feast, adorns her house like a garden and makes all the proud nobles her guests.\n\nThen she opens the treasures she had kept hidden, clothes, royal jewels, Arab horses with golden bridles, armour, helmets, javelins, swords, crowns and belts, and loads them on camels and sends them to her son with a tongue full of blessings. The king accepts them and praises his mother. The great men of the army and the experienced from every corner come to the king, pour gold and jewels on his crown and pray for his reign.\n\nAfter that Fereydun travels around the world, seeing what is open and what is hidden; wherever he finds injustice or a land not flourishing, he binds the hand of evil with good and makes the world like paradise, planting cypress and rose in place of weeds. From Amol he goes to Tamisha and settles in that famous forest."
     }
   ],
   "media": [

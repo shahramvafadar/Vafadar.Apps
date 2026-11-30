@@ -110,4 +110,30 @@ public sealed class ReleaseSiteTests
         var picture = await site.Visitor().Get(address.StartsWith('/') ? address : $"/en/{address}");
         Assert.Equal(HttpStatusCode.OK, picture.Status);
     }
+
+    [Theory]
+    [InlineData("en", "Rostam saw that he was in the grip of a contrary demon")]
+    [InlineData("fa", "رستم دید که در چنگ دیوی واژگونه‌کار گرفتار است")]
+    public async Task A_step_read_on_its_own_is_told_in_full_and_a_painting_of_a_museum_stays_in_its_gallery(string language, string begins)
+    {
+        // D-108: a step is told in several paragraphs. Beside it stands only an illustration of the project's own –
+        // the owner has the stories illustrated later – so the painting of the museum that shows Rostam thrown into
+        // the sea is not put beside the fourth step; the reader reads that far.
+        if (!Directory.Exists(Path.Combine(ReleaseSite.Folder, "samples")))
+        {
+            return;
+        }
+
+        using var site = new ReleaseSite();
+        var visitor = site.Visitor();
+        await visitor.Post("/preferences/reading", $"/{language}/story-akvan/story", ("collection", "story-akvan"), ("level", "3"), ("returnUrl", $"/{language}/story-akvan/story?step=4"));
+        var step = await visitor.Get($"/{language}/story-akvan/story?step=4");
+
+        Assert.Equal(HttpStatusCode.OK, step.Status);
+        Assert.DoesNotContain("reader-picture", step.Html, StringComparison.Ordinal);
+        var telling = System.Text.RegularExpressions.Regex.Match(step.Html, "<div class=\"telling\"[^>]*>(.*?)</div>", System.Text.RegularExpressions.RegexOptions.Singleline);
+        Assert.True(telling.Success);
+        Assert.True(System.Text.RegularExpressions.Regex.Matches(telling.Groups[1].Value, "<p>").Count >= 2);
+        Assert.Contains(begins, System.Net.WebUtility.HtmlDecode(telling.Groups[1].Value), StringComparison.Ordinal);
+    }
 }

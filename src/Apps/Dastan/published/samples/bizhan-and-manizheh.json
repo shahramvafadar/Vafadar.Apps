@@ -51,7 +51,7 @@
     "localDemoAllowed": true,
     "publicReleaseApproved": true,
     "revision": {
-      "number": 3,
+      "number": 4,
       "publishedAt": "2026-11-30"
     },
     "history": [
@@ -141,6 +141,111 @@
             "record": "media-met-451782",
             "recordKind": "media",
             "label": "Rostam rescues Bizhan from the pit",
+            "spoilerLevel": 4
+          }
+        ]
+      },
+      {
+        "number": 4,
+        "publishedAt": "2026-11-30",
+        "note": "Each step of the story is told in full, in several paragraphs, written from the saved text of its sources; summaries that said something the source does not were corrected (D-108).",
+        "changes": [
+          {
+            "kind": "changed",
+            "record": "event-01",
+            "recordKind": "event",
+            "label": "The Armanians ask for help",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "event-02",
+            "recordKind": "event",
+            "label": "The boars killed",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "event-03",
+            "recordKind": "event",
+            "label": "Manizheh’s garden",
+            "spoilerLevel": 1
+          },
+          {
+            "kind": "changed",
+            "record": "event-04",
+            "recordKind": "event",
+            "label": "Bizhan seized",
+            "spoilerLevel": 1
+          },
+          {
+            "kind": "changed",
+            "record": "event-05",
+            "recordKind": "event",
+            "label": "Piran pleads; the pit",
+            "spoilerLevel": 1
+          },
+          {
+            "kind": "changed",
+            "record": "event-06",
+            "recordKind": "event",
+            "label": "Gorgin returns alone",
+            "spoilerLevel": 2
+          },
+          {
+            "kind": "changed",
+            "record": "event-07",
+            "recordKind": "event",
+            "label": "Rostam summoned",
+            "spoilerLevel": 2
+          },
+          {
+            "kind": "changed",
+            "record": "event-08",
+            "recordKind": "event",
+            "label": "Gorgin’s plea and the plan",
+            "spoilerLevel": 2
+          },
+          {
+            "kind": "changed",
+            "record": "event-09",
+            "recordKind": "event",
+            "label": "The merchant in Khotan",
+            "spoilerLevel": 3
+          },
+          {
+            "kind": "changed",
+            "record": "event-10",
+            "recordKind": "event",
+            "label": "Manizheh and the ring",
+            "spoilerLevel": 3
+          },
+          {
+            "kind": "changed",
+            "record": "event-11",
+            "recordKind": "event",
+            "label": "The stone lifted",
+            "spoilerLevel": 4
+          },
+          {
+            "kind": "changed",
+            "record": "event-12",
+            "recordKind": "event",
+            "label": "The night attack on Afrasiab",
+            "spoilerLevel": 4
+          },
+          {
+            "kind": "changed",
+            "record": "event-13",
+            "recordKind": "event",
+            "label": "The battle with Afrasiab",
+            "spoilerLevel": 4
+          },
+          {
+            "kind": "changed",
+            "record": "event-14",
+            "recordKind": "event",
+            "label": "The return to Kay Khosrow",
             "spoilerLevel": 4
           }
         ]
@@ -981,7 +1086,8 @@
           "role": "the troubled land",
           "presence": "setting"
         }
-      ]
+      ],
+      "telling": "When Kay Khosrow had set out to avenge his father and much of the world had come under his hand, he sat one day at a feast with his champions: Fariborz son of Kavus, Gostaham, Gudarz, Farhad, Giv, Gorgin son of Milad, Shapur, Tus, Rohham and Bizhan, all with royal wine in their hands. A chamberlain came in and announced that the people of Arman, from the border between Iran and Turan, were at the gate, come a long way to ask for justice.\n\nThey were brought in, bowed to the ground and told their trouble. Near their land, toward Iran, lay a forest that had been their pasture, full of fields and fruit trees. Now boars beyond counting had taken it over, with tusks like elephants and bodies like mountains; they tore up the crops and the trees and harmed the herds, and the whole land of Arman was worn out by them.\n\nThe king was moved. He had a golden tray heaped with jewels and ten fine horses with golden bridles, branded with the name of Kavus, brought before the assembly, and asked which of his champions would go to that forest and cut off the boars’ heads for the reward. No one answered except Bizhan son of Giv, who stepped forward and offered himself.\n\nGiv, worried, warned his son that a young man without experience should not walk a road he had never travelled. Bizhan was stung and told the king not to doubt him: he was young but old in judgement. The king rejoiced, blessed him, and told Gorgin son of Milad to go with him as guide and helper, since Bizhan did not know the way to Turan."
     },
     {
       "id": "event-02",
@@ -1020,7 +1126,8 @@
           "role": "forest",
           "presence": "setting"
         }
-      ]
+      ],
+      "telling": "Bizhan set out from the king’s gate with cheetahs and hawks, and on the long road the two hunted as they went, so that the plain seemed to them like a garden. When Bizhan set eyes on the forest his blood boiled with anger. He told Gorgin either to go in with him or to stand aside by the pool, and to be ready with his mace when the boars came crashing out. Gorgin answered that this was not the bargain made with the king: Bizhan had taken the jewels and the gold, and Bizhan had girded himself for this fight.\n\nBizhan was astonished at this answer, but he went into the forest like a lion. He strung his bow and loosed arrows like falling leaves, then went after the boars with a tempered dagger. They charged him, tearing the ground with their tusks until sparks seemed to fly; one huge boar ripped his mail, but Bizhan struck it in the middle with his dagger and split its elephant-like body in two. The rest grew timid as foxes, their bodies bleeding and their hearts sick of fighting.\n\nBizhan cut off their heads and tied them to his saddle-straps, so that he could take the tusks to the king and show the champions of Iran what he had done; the headless bodies were so heavy that the buffalo were worn out dragging them. Then Gorgin came out of a corner of the forest, saw the whole wood dark with blood, praised Bizhan and made a show of gladness."
     },
     {
       "id": "event-03",
@@ -1069,7 +1176,8 @@
           "role": "land entered",
           "presence": "setting"
         }
-      ]
+      ],
+      "telling": "But in his heart Gorgin was pained by Bizhan’s deed and feared his own disgrace, and Ahriman twisted his heart into planning harm. He showed Bizhan kindness, and when they sat down with wine, praised him as a fighter without equal in Iran or Turan. Then he told him of a festive place two days’ ride away on the edge of Turan, a green plain of woods, gardens and streams, where at this season Manizheh, the daughter of Afrasiab, held a feast with the veiled daughters of Turan. If they rode there, he said, they might seize a few of those fair girls and win honour with the king. Bizhan was young, and his blood was stirred.\n\nThey camped near the place, and when Gorgin knew the princess had arrived, he described the feast again. Bizhan decided to go ahead and look at it from afar. He put on the shining cap he wore at feasts, Kay Khosrow’s torque and earrings, Giv’s jewelled armlet and a gleaming Roman tunic with a feather of the homa in his crown, and rode to the wood, where he stopped under a tall cypress near the tents to keep out of the sun.\n\nManizheh saw him from her tent and her heart was set ablaze. She sent her nurse to ask whether he was Siavash come back to life or a fairy, and why he did not come to the feast. Bizhan told the nurse he was neither, but Bizhan son of Giv from Iran, who had come for the boars and had heard of this feast, and he promised her gifts if she would bring him to the princess. Manizheh answered at once that he should come. She took him in her arms, had his feet washed with musk and rosewater, and they feasted for three days and nights with music and wine.\n\nWhen it was time to leave, Manizheh could not bear to part with him. She had a servant mix a sleeping drug into his drink, laid him in a litter and, covering him with a veil, brought him secretly by night into her quarters in Afrasiab’s palace. When Bizhan woke and found himself there in her arms, he cried out to God against Gorgin, who had led him into this. Manizheh told him to be glad and leave the past to the wind: men meet both feasting and battle. And they spent their days in music with fair companions."
     },
     {
       "id": "event-04",
@@ -1108,7 +1216,8 @@
           "role": "captive",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "After some time the doorkeeper got wind of it. He looked into the matter from the beginning, found out who the stranger was, where he came from and why he had come to Turan, and, fearing for his own life if he kept silent, ran to the king of the Turks and told him that his daughter had chosen a mate from Iran. Afrasiab shook like a willow in the wind and wept blood: a king who has a daughter behind the curtain is ill-starred, he said, and the best son-in-law for one is the grave.\n\nOn the advice of his commander Qarakhan, who warned that hearing is not the same as seeing, he sent Garsivaz with alert riders to surround the palace and bring whoever he found there in bonds. Garsivaz heard music and revelry, broke open the bolted door and found Bizhan among three hundred singing girls. Bizhan, without horse or armour, drew the dagger he always kept in his boot and blocked the doorway, naming himself and warning that he would cut off many Turanian heads; but if Garsivaz would take him to the king and plead for him, he would go. Garsivaz swore oaths, took the dagger from him by agreement and bound him.\n\nBefore Afrasiab, Bizhan told a tale: he had come to hunt boars, had fallen asleep under a cypress, and a fairy had carried him off and set him in a passing litter beside a sleeping princess, who knew nothing of it until the palace; Manizheh was not to blame. Afrasiab mocked him: the warrior who sought fame with sword and lasso now stood bound like a woman, telling dreams like a drunkard. Bizhan offered to fight a thousand Turks one by one if given a horse and mace.\n\nEnraged, Afrasiab ordered Garsivaz to raise a gallows before the gate and hang him alive, so that no Iranian would dare look toward Turan again. As they dragged him out, Bizhan said he feared not death but the shame of dying on the gallows unwounded, and asked the wind to carry word of his plight to the king of Iran."
     },
     {
       "id": "event-05",
@@ -1162,12 +1271,13 @@
           "role": "the prison",
           "presence": "object_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "God took pity on his youth. While the gallows was being set in the ground, Piran son of Viseh appeared from afar. He saw the road full of Turks, a tall gallows with a noose, and Bizhan naked with his hands bound behind him, his mouth dry and his face drained of colour. Hearing his story, Piran wept, ordered them to wait, and went to Afrasiab.\n\nHe stood before the throne like a servant until the king laughed and asked what he wanted, offering gold, jewels or a kingdom. Piran said he wanted nothing for himself; but he had once warned the king not to kill Siavash, and the killing had made enemies of Rostam and Tus and brought ruin on Turan. If Bizhan’s blood were shed now, the dust of vengeance would rise again: no one knew better than the king what Giv, Rostam and Gudarz were. Afrasiab answered that Bizhan had shamed him before Iran and Turan through his wayward daughter, and if Bizhan went free everyone would mock him. Piran then proposed that he bind Bizhan in heavy chains instead: whoever lay in the king’s prison was forgotten, and the Iranians would learn from it.\n\nAfrasiab agreed. He ordered Garsivaz to chain Bizhan from head to foot with nails hammered by smiths, throw him head down into a dark pit, and cover its mouth with the huge stone of Akvan the demon, dragged by elephants from the forest of China. Then Garsivaz was to plunder Manizheh’s palace, strip her of crown and wealth and drive her barefoot to the pit, to be the companion and comfort of the man she had chosen.\n\nAll this was done. Manizheh wandered the plain weeping for a day and a night, then came to the pit and made an opening through which she could reach in. From then on, each day at sunrise, she begged bread from door to door, brought it to the hole of the pit, gave it to Bizhan, and wept."
     },
     {
       "id": "event-06",
       "label": "Gorgin returns alone",
-      "summary": "Gorgin waits a week, then returns without Bizhan and tells a false tale. Giv mourns and has him put in chains; Kay Khosrow looks into his world-revealing cup and sees Bizhan alive in the pit.",
+      "summary": "Gorgin waits a week, then returns without Bizhan and tells a false tale. Giv mourns and Kay Khosrow has Gorgin put in chains; then the king looks into his world-revealing cup and sees Bizhan alive in the pit.",
       "order": 6,
       "orderBasis": "narrative",
       "sourceIds": [
@@ -1211,7 +1321,8 @@
           "role": "the one seen",
           "presence": "mentioned_only"
         }
-      ]
+      ],
+      "telling": "Gorgin waited a week on the road, but Bizhan did not return. He searched everywhere, washing his face with tears, regretting what he had done to his companion. At last he saw Bizhan’s horse coming out of the meadow with a broken bridle and its saddle hanging upside down, and he understood that Afrasiab had harmed him. He caught the horse and rode back to Iran without rest.\n\nGiv, hearing that his son had not come back with Gorgin, rode out to meet him, swearing to cut off his head if he came alone. Gorgin threw himself in the dust and told a false tale: after the boar fight, a wonderful wild ass had appeared, and when Bizhan lassoed it, it dragged him away in a cloud of dust; he had searched and found only the horse, and feared it had been the White Demon. Giv fell from his horse, tore his clothes and hair and poured dust on his head. He saw through the lie, but decided that killing Gorgin would only please Ahriman and would not help Bizhan, and went to the king for justice.\n\nKay Khosrow comforted Giv, saying the priests had told him he would lead the army against Turan to avenge Siavash and that Bizhan would be at his side. When Gorgin came before the king with the boars’ tusks, he could give no straight answer; the king drove him from the throne and had him put in heavy chains. He sent riders out everywhere, and told Giv that if no news came he would wait until Farvardin, then pray before God and look into his world-revealing cup, in which the seven lands could be seen.\n\nNo trace was found. At Nowruz the king put on a Roman robe, prayed before the Creator, then took up the cup in which the sky and the seven lands appeared. Searching every land, he came to the land of the Gorgsars and saw Bizhan there in a pit, bound in heavy chains and wishing for death, and a girl of royal birth serving him. He told Giv with a smile that his son was alive, and that only Rostam could free him; Giv should ride to Nimruz day and night and carry his letter to Rostam."
     },
     {
       "id": "event-07",
@@ -1251,7 +1362,8 @@
           "role": "champion summoned",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "Kay Khosrow called his scribe and had a letter written to Rostam, praising him as the memorial of the king’s ancestors, the one who had cleansed the world of the demons of Mazandaran and loosed every knot. Now a task had come that suited him: Gudarz and Giv placed their hope in him, for Giv had no son but Bizhan. Let him come at once with Giv, so that together they might find a way, and take whatever men and treasure he needed.\n\nGiv rode to Zabulistan, travelling two days’ distance in one. Zal saw him coming pale and distraught and welcomed him; Rostam returned from hunting and Giv, weeping, told him all that had happened, gave him the letter and told him of Gorgin’s doing. Rostam wept for Bizhan and swore he would not take the saddle off Rakhsh until he had Bizhan’s hand in his and his chains broken. He kept Giv three days in feasting with Zal, Zavareh and Faramarz, and on the fourth set out with a hundred riders of Zabul.\n\nNear the capital Giv rode ahead to tell the king. Kay Khosrow sent Gudarz, Tus, Farhad and most of the champions out to meet Rostam. Rostam came before the king, bowed and blessed him by the names of all the guardian spirits of the months.\n\nThe king had his throne set in the garden under a tree of silver with branches of ruby and gold and fruits filled with musk, and seated Rostam there. He asked him to find a way for Bizhan and take whatever he needed. Rostam kissed the ground and said his mother had borne him to bear the king’s burdens; he would go wherever the king commanded, and wanted neither commander nor army: the key to such a bond was cunning, not the mace. The nobles blessed him, and they drank with the king in the spring garden."
     },
     {
       "id": "event-08",
@@ -1290,7 +1402,8 @@
           "role": "king",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "When Gorgin heard that Rostam had come, he knew the key to his grief had arrived. He sent Rostam a message: the crooked dome of the sky had put out the lamp of his heart and led him into darkness; what was written had happened. He would throw himself into the fire before the king if he could be forgiven; if Rostam asked the young king for him, he would come running like a mountain sheep and roll in the dust before Bizhan.\n\nRostam sighed and sent back a stern answer: when desire masters reason, no one escapes its grip; Gorgin had played the old fox and not seen the hunter’s snare. It was not fitting to carry his name to the king for such a foolish wish, yet since he was helpless, Rostam would ask the king to pardon him. If Bizhan was freed, Gorgin would be freed too; if not, Rostam himself would be the first to demand vengeance on him.\n\nAfter a day and a night, Rostam pleaded for Gorgin before the king. Kay Khosrow said he had sworn by throne and crown that Gorgin would see nothing but suffering until Bizhan was free; but when Rostam reminded him of Gorgin’s long service, he gave him to Rostam and released him from his chains. Then the king asked how Rostam meant to go about the task, for he feared that Afrasiab, a creature of whims, might hurry to take Bizhan’s life.\n\nRostam said he would do it in secret: the key to such a bond was deception. He would go dressed as a merchant, with jewels, gold and silver, and stay patiently in Turan. The king opened his old treasuries, and Rostam loaded a hundred camels with gold coins and a hundred with silver. He had a thousand riders chosen, and seven champions to guard them and the wealth: Gorgin, Zangeh son of Shavaran, Gostaham, Gorazeh, Foruhel, Farhad and Rohham, with Ashkash. They laid aside their crowns and finery and prepared as was needed."
     },
     {
       "id": "event-09",
@@ -1329,7 +1442,8 @@
           "role": "city",
           "presence": "setting"
         }
-      ]
+      ],
+      "telling": "At dawn the champions girded themselves and set out from the king’s gate with drums on the elephants, Rostam tall as a cypress at their head with mace in hand and lasso on his saddle. When they reached the border of Turan, Rostam told the army to stay there, ready for battle, and not to move unless he lost his life. He and the seven champions put on merchants’ clothes of coarse wool, untied their silver belts, and went on as a caravan full of colour and scent: seven horses, Rakhsh among them, a hundred camels laden with jewels and a hundred with clothing, with the clamour of bells.\n\nThey came near Khotan, and men and women came out to look. Piran was returning from the hunt, and Rostam met him on the road. He filled a golden cup with jewels, covered it with brocade, adorned ten fine horses and went to Piran’s gate. God had so changed his face that Piran did not know him. Asked who he was, Rostam said he was a merchant from Iran who bought and sold all kinds of things, and hoped for Piran’s protection; then he laid the cup and the Arabian horses before him.\n\nPiran, seeing the jewels, praised him, seated him on a turquoise throne and told him to live in the city in safety and peace; no one would trouble him, and he should bring out his wares and stay in the house of Piran’s son as if he were kin. Rostam answered that they would rather stay with the caravan, lest a jewel go missing among so many people. Piran let him choose a place; Rostam took a house, set down his goods, and word spread that a jeweller had come from Iran. Buyers of brocade, carpets and gems came from every side, and as soon as the sun rose each day, the market opened at his shop."
     },
     {
       "id": "event-10",
@@ -1373,7 +1487,8 @@
           "role": "the sign",
           "presence": "object_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "Manizheh heard of the caravan and came running into the city, barefoot, her eyes full of tears. She blessed the merchant and asked for news of the king’s champions, of Giv and Gudarz: had no word of Bizhan reached Iran? A young man of Gudarz’s line lay in a pit, his feet worn by chains and his hands by smiths’ nails, the pit full of his blood, and she could not sleep for his groaning. Rostam was afraid of her words and drove her away harshly: he knew neither the king nor Giv nor Gudarz, and she was spoiling his trade.\n\nShe wept and said she had not expected such coldness: was it the custom of Iran not to answer the poor? Rostam softened, had food set before her and asked her story. She said she was Manizheh, daughter of Afrasiab, once never seen by the sun, now running from door to door for barley bread for Bizhan, who saw neither sun nor moon; if the merchant passed through Iran, let him tell Giv or Rostam that Bizhan was in great danger. Rostam asked why she did not have nobles plead with her father. Then he had a roast fowl wrapped in soft bread, and with a hand light as a fairy’s hid his ring inside it, and told her to take it to the pit.\n\nBizhan, unwrapping the food, found the ring, read the name engraved on its turquoise seal, and laughed aloud. Manizheh asked what this laughter meant; Bizhan made her swear to keep a secret, which grieved her, since she had given up everything for him. Then he told her the jeweller had come to Turan for his sake, and sent her to ask him secretly: are you the lord of Rakhsh? Rostam, understanding that Bizhan had trusted her, answered: yes, the lord of Rakhsh has come from Zabul for him. Let her gather wood by day and, when night falls, light a fire at the pit so that he could find the way.\n\nManizheh ran back with the message, and Bizhan prayed to God for justice and thanked her for all she had given up, promising to serve her if he was freed. Manizheh hurried to gather wood, climbed a tree to watch the sun, and when darkness fell and the world grew still, she lit a fire that burned the eye of the night, listening for the sound of Rakhsh’s hooves."
     },
     {
       "id": "event-11",
@@ -1422,7 +1537,8 @@
           "role": "the pit",
           "presence": "object_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "Rostam put on his armour, prayed to God for strength for this deed, and had the seven champions arm and saddle their horses. Guided by the fire, he rode ahead until he reached the stone of Akvan over the pit. He told the seven to clear the stone from the pit’s mouth. They dismounted and strained at it until they ran with sweat, but the stone did not move.\n\nThen Rostam got down from Rakhsh, tucked the skirt of his mail into his belt, asked God for strength, seized the stone, lifted it and hurled it into the forest of China, so that the earth shook. He called down to Bizhan, asking how he had come to drink from the cup of poison when all his life had been sweet. Bizhan answered from the dark pit that when he heard Rostam’s voice, all the world’s poison turned to sweetness: his house was iron below and stone above.\n\nRostam said he had one wish: that Bizhan forgive Gorgin son of Milad and put away his anger. Bizhan answered that Rostam did not know what Gorgin had done to him; if he ever set eyes on him, he would take his revenge. Rostam replied that if Bizhan would not listen, he would leave him chained in the pit and ride home. At that Bizhan cried out that he would bear this too: he forgave Gorgin and his heart was at rest.\n\nRostam let down his lasso and drew him up, chains and all, naked, with long hair and nails, wasted, bloodied and pale. Rostam cried out at the sight, broke the chains with his hands and took him to the house with Manizheh, where he had him washed and dressed. Gorgin came, rubbed his face in the dust and begged pardon, and Bizhan did not repay his wrong. Rostam sent the baggage ahead with Ashkash and told Bizhan to go with him and Manizheh, for that night they would take vengeance on Afrasiab at his gate. Bizhan answered that he would ride in front, since the vengeance was for him."
     },
     {
       "id": "event-12",
@@ -1461,7 +1577,8 @@
           "role": "freed champion",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "Rostam rode with the seven champions, having left the baggage with the quick-witted Ashkash. They let their reins fall, drew their swords of vengeance and reached Afrasiab’s gate at the hour of sleep and rest. Suddenly there was killing and seizing, flashing swords and a rain of arrows, and many heads were parted from their bodies.\n\nFrom the entrance Rostam called out: sweet be your sleep! You slept on your throne while Bizhan lay in the pit; I am Rostam of Zabul, son of Zal; this is no time for sleep. I have broken the door of your prison, whose guard was a heavy stone, and freed Bizhan’s head and feet from his chains. Bizhan too shouted to the Turk of evil stock to remember how he had stood bound before his throne, and to see him now unbound on the plain.\n\nAfrasiab, roused, clutched at his clothes and ordered his men to block the way, and from every side there was clamour and running, until blood flowed in streams at his door. Every Turanian who came forward fell, and Afrasiab fled from his palace. Rostam entered and shared out the carpets and brocade; the champions took the fair servants by the hand, and fine horses with leopard-skin saddles. They loaded up and did not linger in Turan. Rostam, worn out by the road, sent word to the army on the border to draw their swords, for he was sure Afrasiab would gather a great host. Manizheh sat in a tent with a maid to serve her."
     },
     {
       "id": "event-13",
@@ -1495,7 +1612,8 @@
           "role": "victor",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "When the sun rose over the mountain, the riders of Turan made ready and the city roared. The great men of Turan came to Afrasiab’s gate, bowed to the ground and said this shame had gone too far: because of Bizhan, the Iranians would no longer count them as men but call them women in armour. Afrasiab raged like a leopard, ordered Piran to sound the drums, and an army marched out so great that the earth seemed like a sea.\n\nThe lookout told Rostam the world had gone black with riders. Rostam was not afraid. He sent the baggage away with Manizheh, armed himself, and from a height roared like a lion that a fox could not match a lion’s claws. He drew up his line: Ashkash and Gostaham on the right, Rohham and Zangeh on the left, himself and Bizhan in the centre. Afrasiab, seeing Rostam at the head of the army, was grieved; he put Piran on his left, Human on his right and Garsivaz and Shideh in the centre. Rostam rode around the field mocking him as a disgrace to his army, who always showed his back in battle and would not escape him alive on this plain.\n\nAfrasiab trembled, then urged his men on with promises of crowns and treasure. The drums sounded, the dust darkened the sun, and maces fell like hail. Wherever Rostam turned Rakhsh, heads flew; he fell on the centre like a wolf and scattered the great army. Gorgin, Rohham and Farhad broke the Turanian left; Ashkash came in from the right and sought vengeance on Garsivaz; Bizhan fought in the centre as if it were a feast. The field ran with blood and the banner of Turan fell.\n\nWhen Afrasiab saw his fortune turned and his champions dead, he threw down his Indian sword, mounted a fresher horse and fled toward Turan with his closest men. Rostam pursued him for two leagues, raining maces and arrows on his army, and a thousand Turanian warriors were taken alive. He returned to camp, shared the spoils among the army, loaded the rest on elephants and turned victorious toward the king."
     },
     {
       "id": "event-14",
@@ -1544,7 +1662,8 @@
           "role": "father",
           "presence": "mentioned_only"
         }
-      ]
+      ],
+      "telling": "When the news reached the king that the lion had returned victorious from the forest, that Bizhan was free and the army of Turan broken, Kay Khosrow rubbed his face on the ground before the Creator. Gudarz and Giv hurried to him, and the king ordered the army out to meet Rostam, with drums and trumpets, leopards and lions on chains, and the banners of Gudarz and Tus. When Rostam appeared, Gudarz and Giv dismounted and thanked him: he had made their whole house his servants, for through him they had found their lost son.\n\nNear the city the king himself came out to meet him. Rostam dismounted and bowed, weary from the long road, and the king embraced him. Rostam took Bizhan by the hand and gave him over to the king and his father, then brought the thousand Turanian captives in chains. The king blessed him, and blessed Zal, Zabulistan and Iran for having such a champion; to Giv he said God had given him back his son by Rostam’s hand. A feast was laid, and the champions left the palace drunk.\n\nAt dawn Rostam asked leave to go home. The king gave him a royal robe and cap woven with jewels, a cup full of gems, a hundred horses, a hundred camels and a hundred servants with golden torques; Rostam put on the royal cap and belt, blessed the king and set out for Sistan, and the king gave gifts to each of the champions who had gone with him.\n\nThen the king called Bizhan, who told him all about the narrow prison and Manizheh’s suffering. The king was moved for the princess, and ordered a hundred robes of Roman brocade, a crown, ten purses of gold, servants and carpets to be given to her. He told Bizhan to take them to her, never to hurt her or speak coldly to her, and to pass his days with her in joy, for this is how the turning world behaves: it lifts one up and casts another down, and raises one from the pit to the throne."
     }
   ],
   "media": [

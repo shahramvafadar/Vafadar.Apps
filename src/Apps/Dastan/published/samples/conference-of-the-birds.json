@@ -43,8 +43,8 @@
     "localDemoAllowed": true,
     "publicReleaseApproved": true,
     "revision": {
-      "number": 1,
-      "publishedAt": "2026-11-29"
+      "number": 2,
+      "publishedAt": "2026-11-30"
     },
     "history": [
       {
@@ -52,6 +52,132 @@
         "publishedAt": "2026-11-29",
         "note": "The first publication, on the owner's decision D-104.",
         "changes": []
+      },
+      {
+        "number": 2,
+        "publishedAt": "2026-11-30",
+        "note": "Each step of the story is told in full, in several paragraphs, written from the saved text of its sources; summaries that said something the source does not were corrected (D-108).",
+        "changes": [
+          {
+            "kind": "changed",
+            "record": "event-01",
+            "recordKind": "event",
+            "label": "The birds gather",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "event-02",
+            "recordKind": "event",
+            "label": "The hoopoe names the Simorgh",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "event-03",
+            "recordKind": "event",
+            "label": "A feather in China",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "event-04",
+            "recordKind": "event",
+            "label": "The nightingale’s excuse",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "event-05",
+            "recordKind": "event",
+            "label": "The parrot’s excuse",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "event-06",
+            "recordKind": "event",
+            "label": "The peacock’s excuse",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "event-07",
+            "recordKind": "event",
+            "label": "The other birds’ excuses",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "event-08",
+            "recordKind": "event",
+            "label": "The hoopoe chosen",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "event-09",
+            "recordKind": "event",
+            "label": "The valley of quest",
+            "spoilerLevel": 1
+          },
+          {
+            "kind": "changed",
+            "record": "event-10",
+            "recordKind": "event",
+            "label": "The valley of love",
+            "spoilerLevel": 1
+          },
+          {
+            "kind": "changed",
+            "record": "event-11",
+            "recordKind": "event",
+            "label": "The valley of knowledge",
+            "spoilerLevel": 1
+          },
+          {
+            "kind": "changed",
+            "record": "event-12",
+            "recordKind": "event",
+            "label": "The valley of detachment",
+            "spoilerLevel": 1
+          },
+          {
+            "kind": "changed",
+            "record": "event-13",
+            "recordKind": "event",
+            "label": "The valley of unity",
+            "spoilerLevel": 1
+          },
+          {
+            "kind": "changed",
+            "record": "event-14",
+            "recordKind": "event",
+            "label": "The valley of bewilderment",
+            "spoilerLevel": 1
+          },
+          {
+            "kind": "changed",
+            "record": "event-15",
+            "recordKind": "event",
+            "label": "The valley of poverty",
+            "spoilerLevel": 1
+          },
+          {
+            "kind": "changed",
+            "record": "event-16",
+            "recordKind": "event",
+            "label": "Thirty birds arrive",
+            "spoilerLevel": 2
+          },
+          {
+            "kind": "changed",
+            "record": "event-17",
+            "recordKind": "event",
+            "label": "The thirty birds see the Simorgh",
+            "spoilerLevel": 2
+          }
+        ]
       }
     ]
   },
@@ -1995,7 +2121,8 @@
           "role": "bird of the assembly",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "The poet opens by greeting the birds one by one, each with a hint of the path it must take. He welcomes the hoopoe, guide and messenger of every valley, who went as far as Sheba and knew the speech of Solomon. He greets the parrot in its fiery collar, the strutting partridge, the falcon, the nightingale in the garden of love, the peacock burned by the seven-headed snake, the turtle-dove, the ring-dove and the golden bird, urging each to free itself from its lower self.\n\nThen the birds of the world, all those that were seen and those that were hidden, came together in one assembly. They said that in these times no city in the world is without a ruler. How is it, then, that their own realm has no king? It cannot go on like this any longer. They agreed that they should help one another and set out together in search of a king, for when a country has no ruler, there is no order or discipline left among its troops. So all of them came to one place, each seeking a sovereign."
     },
     {
       "id": "event-02",
@@ -2029,7 +2156,8 @@
           "role": "king spoken of",
           "presence": "mentioned_only"
         }
-      ]
+      ],
+      "telling": "Then the hoopoe came into the middle of the gathering, restless and full of longing, wearing the robe of the path and the crown of truth. He told the birds that he was the messenger of the divine court and the courier of the unseen. He had travelled with Solomon, carried his letter and shared his secrets; when he was absent for a moment, Solomon sent everyone to look for him. For years he had crossed sea and land, valleys and mountains. He knew his king, but he could not go to him alone.\n\nIf you come with me, he said, you will become intimates of that king and his court. We have a king beyond dispute, behind the mountain called Qaf. His name is the Simorgh, the sultan of the birds; he is near to us, while we are far, far from him. He dwells in a sanctuary of glory; no tongue can name him, and before him hang hundreds of thousands of veils of light and darkness. No knowledge or vision has ever grasped his perfection.\n\nThe way, he warned, is long and the sea deep, with much land and sea on the road; do not imagine it is short. It needs a lion of a man. We will go bewildered, weeping and laughing; if we find a trace of him, that will be something, and if not, life without him is a shame. Wash your hands of life and scatter your soul on this road, he said, and the beloved may scatter his on you."
     },
     {
       "id": "event-03",
@@ -2058,7 +2186,8 @@
           "role": "king who passes",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "The hoopoe told them how it all began. The Simorgh, in a wonder, once passed over China in the middle of the night, revealing himself, and in the midst of China a feather fell from him. Every land was stirred by it. Everyone took a pattern from that feather, and whoever saw the pattern was set to work. That feather is still in the picture gallery of China; hence the saying, seek knowledge even if it be in China. Had the image of his feather not appeared, there would not be all this tumult in the world; every work of creation is a trace of it.\n\nSince his description has neither beginning nor end, the hoopoe said, it is not fitting to say more. Whoever among you is a traveller on this road, set your head to the way and step forward. All the birds there grew restless at the glory of that king; longing for him worked in their souls, and each grew impatient.\n\nThey resolved to set out and came forward, lovers of him and enemies of themselves. But because the road was so long and far, each of them felt troubled at the thought of going. Though each was ready in his own way, every one of them now offered a different excuse."
     },
     {
       "id": "event-04",
@@ -2092,7 +2221,8 @@
           "role": "answerer",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "The nightingale came forward, drunk with love, beyond being and not-being. In each of his thousand songs there was a meaning, and beneath every meaning a world of secrets; his cries left the other birds speechless. The secrets of love end with me, he said; all night I repeat the song of love. The lament in the reed and the moan of the harp come from me; gardens are full of my clamour and lovers' hearts boil because of me.\n\nWhen my beloved scatters her musky scent over the world in spring, he said, my heart delights in her and my troubles dissolve; when she disappears, the nightingale falls silent. Not everyone understands my secret, but the rose surely does. I am so lost in love for the rose that I am wiped out of my own being. A nightingale cannot bear the Simorgh; the love of a rose is enough for him. When she blooms, she smiles at me alone.\n\nThe hoopoe answered him: you who are stuck in outward form, stop boasting of this love for a beautiful face. Love of the rose has given you many thorns. Though the rose is lovely, her beauty fades within a week, and a love that ends in decline brings weariness to the perfect. Her smile keeps you lamenting day and night. Leave the rose, for every spring she laughs at you, not with you; be ashamed."
     },
     {
       "id": "event-05",
@@ -2126,7 +2256,8 @@
           "role": "answerer",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "Then the parrot came, with a mouth full of sugar, in a pistachio-green robe with a golden collar. Wherever there was greenery, it came from his feathers; in speaking he scattered sugar. Every hard-hearted nobody, he complained, builds an iron cage for one like me. I am left in this iron prison, melting with longing for the water of Khizr.\n\nI am the Khizr of the birds, he said, and that is why I wear green; perhaps I may drink the water of Khizr. I cannot bear the presence of the Simorgh; one drink from the spring of Khizr is enough for me. I will set my head to the road like one possessed and wander everywhere, and when I find a trace of the water of life, I will gain a kingdom in servitude.\n\nThe hoopoe answered: you who have no sign of true fortune, whoever does not give up his soul is no man. The soul is useful to you only so that for one moment it may be worthy of the beloved. You want the water of life and you love your life; go, you are all kernel and no husk. What will you do with your soul? Scatter it on the beloved; on the beloved's road, give up your soul like men."
     },
     {
       "id": "event-06",
@@ -2160,7 +2291,8 @@
           "role": "answerer",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "After that the peacock came, painted in gold, the patterns of his feathers not a hundred but a hundred thousand. Like a bride he began to display himself, every feather a new show. Since the painter of the unseen drew my image, he said, the painters of China have bitten their fingers. Though I am the Gabriel of the birds, an ill thing befell me by fate: the ugly snake became my companion, and I fell in disgrace from paradise.\n\nWhen they took my private place from me, he said, my own feet became shackles. Now I want a guide to lead me out of this dark place back to the garden of paradise. I am not one who can reach the sultan; it is enough for me to reach his gate. What does the Simorgh care for me? The high heaven is place enough for me. I have no other work in the world than to be let into paradise once more.\n\nThe hoopoe answered: you who have lost your way, whoever wishes a house from the king, tell me, is it better to be near the king or to have a house? Paradise full of desire is the house of the self; the house of the heart is the seat of truth. The presence of God is a great sea, and the gardens of paradise are a small drop. Why hurry to a single dewdrop when you can reach the sea? Whoever has become the whole has no business with the part: seek the whole, be the whole."
     },
     {
       "id": "event-07",
@@ -2190,7 +2322,8 @@
           "role": "answerer",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "After that the other birds, one after another, offered their excuses, a handful of the ignorant. Each made some excuse out of ignorance, if not from the seat of honour then from the doorway. The poet says he will not repeat them one by one, for it would take too long; each excuse was narrow and lame. How could such birds ever catch the Simorgh? Whoever truly seeks him must let go of his own soul.\n\nHearing all this, the birds questioned the hoopoe. We are weak and helpless, they said, without wings or feathers, body or strength; how will we ever reach the lofty Simorgh? What is our relation to him? He is Solomon and we are a beggar ant. The hoopoe answered: you who gain nothing, how can love be good in the faint-hearted? When the Simorgh unveiled his face like the sun, he cast hundreds of thousands of shadows on the earth, and every bird in the world is his shadow; once you know this, you know your kinship with him.\n\nThen the hoopoe said that whoever falls in love does not think of his life. When a lover gives up his soul, it does not matter whether he was an ascetic or a sinner. The soul is the barrier on the road: sacrifice it, then open your eyes and see. Love stands above unbelief and faith; love needs pain and heart's blood. Step forward like men and do not fear, he urged; even if a hundred obstacles suddenly fall on you, there is no fear when they fall on this road."
     },
     {
       "id": "event-08",
@@ -2219,7 +2352,8 @@
           "role": "guide chosen",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "When the birds heard these words, they all gave up their lives at once. The Simorgh took the peace from their hearts, and love made them one, though they were a hundred thousand. They made a firm resolve to set out and stood ready for the road. But they said that now they needed a leader to bind and loose for them and guide them, for one cannot travel such a road by one's own whim; they would obey him with their souls and do whatever he said.\n\nAt last they said that no one was ruler among them, so they would cast lots, and whoever the lot fell on would be the greatest among the small. At these words the clamour died down and all the birds fell silent; once the matter was left to the lot, the restless grew calm. They cast lots, and the lot fell rightly on the hoopoe in love. They made him their guide and swore that he was their master, leader and guide on this road: his word would be law, and they would hold back neither body nor soul from him. Then they set the crown on his head.\n\nHundreds of thousands of birds came onto the road. When the beginning of the valley came into view, a cry rose from them to the moon; awe of the road fell on their souls and fire into their hearts. They had washed their hands of life, their load was heavy and the road long. Strangely, the road was empty, with neither good nor evil in it, all silence and stillness. A traveller asked why the road was empty, and the hoopoe answered: because of your clamour."
     },
     {
       "id": "event-09",
@@ -2248,7 +2382,8 @@
           "role": "guide",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "When you come down into the valley of quest, the hoopoe says, a hundred hardships come before you at every moment, and a hundred trials in every breath. Here the parrot of heaven is no more than a fly. You must strive for years, for here states are overturned. You must throw away all you own and stake it all; you must pass through your own blood and come out of everything.\n\nWhen nothing you knew remains in your hands, you must cleanse your heart of all that exists. When your heart is cleansed of attributes, the light of the divine essence begins to shine on it, and when that light appears, a single quest in your heart becomes a thousand. Even if fire, or a hundred harsh valleys, appear on the way, the seeker, mad with longing, throws himself into the fire like a moth.\n\nThe seeker asks his cupbearer for a sip of wine, and when he drinks it, he forgets both worlds. Drowned in the sea yet still thirsty, he asks his own soul for the beloved's secret, and in his longing to know it he does not fear the soul-devouring dragon. If unbelief and faith both come before him, he accepts them, if only a door may open; and once it opens, there is neither unbelief nor faith, for beyond that door there is neither this nor that."
     },
     {
       "id": "event-10",
@@ -2277,7 +2412,8 @@
           "role": "guide",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "After this, the hoopoe says, comes the valley of love: whoever reaches it drowns in fire. In this valley there should be nothing but fire, and whoever is not fire, may his life be joyless. The lover is the one who is like fire, burning, swift and unruly. Not for a moment does he think of consequences; gladly he throws a hundred worlds into the fire. For a moment he knows neither unbelief nor faith, neither doubt nor certainty; good and bad are alike on his road.\n\nWhatever he has, he stakes it all at once and takes joy in union with the beloved now. Others are promised tomorrow; for him it is here and now. Until he burns himself completely, how can he escape grief? He writhes in burning until he suddenly reaches his place, like a fish thrown onto the plain that flops about hoping to fall back into the sea.\n\nHere love is fire and reason is smoke; when love comes, reason quickly flees. Reason is no master in the madness of love. If an unseen eye is given to you, you will see where love comes from, and the very atoms of the world will share their secrets with you; but with the eye of reason you will never see love's beginning or end. Love needs one who has fallen into the work and a free soul. You, the hoopoe says, are neither, and are not fit for love; a living heart is needed on this road, ready to scatter a hundred souls with every breath."
     },
     {
       "id": "event-11",
@@ -2306,7 +2442,8 @@
           "role": "guide",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "After that, the hoopoe says, the valley of knowledge appears before you, without beginning or end. Here everyone goes a different way, for there are so many roads. No path is the same as another: the traveller of the body is one thing and the traveller of the soul another, and both body and soul are always rising and falling between lack and perfection. So many roads appear, each according to the measure of the one who walks it. How can a spider keep pace with an elephant? Each one's journey goes as far as his own perfection, and each one's nearness matches his state.\n\nBecause the journeys differ, no two birds fly the same way, and so knowledge differs too: one finds the prayer niche, another the idol. But when the sun of knowledge shines from this high sky, each one sees according to his capacity and finds his true place. The secrets of every atom become clear to him, and the furnace of this world becomes a rose garden. He sees the kernel, not the husk, and sees nothing but the Friend in every atom.\n\nHundreds of thousands are lost, the hoopoe says, before one becomes a true seer of secrets. A perfect one with a great soul is needed to dive into this deep sea. If you taste the secrets, a new longing comes to you at every moment; here thirst is endless. Even if you stretch your hand to the throne of God, do not stop for an hour from asking for more. Drown yourself in the sea of knowing, or else pour the dust of the road on your head; if you have no joy of union, at least rise and mourn the separation."
     },
     {
       "id": "event-12",
@@ -2335,7 +2472,8 @@
           "role": "guide",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "After this, the hoopoe says, comes the valley of detachment, where there is neither claim nor meaning. A wind of self-sufficiency blows from it and overturns a whole country in a breath. Here the seven seas are a single pool and the seven fires a single spark; the eight paradises are a dead thing and the seven hells as cold as ice. Here an ant receives the food of a hundred elephants at every breath for no reason, and while a crow fills its crop, no one is left alive in a hundred caravans.\n\nHundreds of thousands of angels burned in grief so that a lamp might be lit for Adam; hundreds of thousands of bodies were emptied of life so that Noah might become the reaper in this presence; hundreds of thousands of gnats fell on an army so that Abraham might come through; hundreds of thousands of children were beheaded so that Moses might gain sight; hundreds of thousands put on the girdle of unbelief so that Jesus might become the keeper of secrets; hundreds of thousands of souls were plundered so that Mohammad might make his night journey to heaven.\n\nHere nothing new or old has any worth; act, or do not act. If you have seen a world of burning hearts, count it a dream. If thousands of souls have sunk into this sea, a dewdrop has fallen into the endless ocean. If the heavens and stars are scattered piece by piece, count it a leaf fallen from a tree. If the two worlds are wholly gone, it is as if a grain of sand had vanished from the earth; if all the bodies are poured into the dust, what matter if one animal hair is gone?"
     },
     {
       "id": "event-13",
@@ -2364,7 +2502,8 @@
           "role": "guide",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "After this, the hoopoe says, comes the valley of unity, the station of solitude and stripping away. When travellers enter this wilderness, all of them raise their heads from a single collar. Whether you see many numbers or few, on this road they are one in one.\n\nWhen the one is many times within the one, that one within one is wholly one. But the One that is the Unique is not the one that comes to you in counting; that One is beyond singleness, while this one is within number. So turn your gaze away from the beginningless past and the endless future. When the beginningless is lost, the endless is lost as well, and what remains between them? When all of it is nothing, the hoopoe says, how could there be two principles but a tangle?"
     },
     {
       "id": "event-14",
@@ -2393,7 +2532,8 @@
           "role": "guide",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "After this, the hoopoe says, comes the valley of bewilderment, where the work is always pain and regret. Here every breath is like a sword and every moment a sorrow; there are sighs, pain and burning, and it is day and night and neither night nor day. From the root of every hair, without any sword, blood drips and writes 'alas'. The man of this place is a frozen fire, or ice burnt by pain.\n\nWhen the bewildered one reaches here, he stands astonished and loses his way. Whatever unity had written on his soul is lost from him, and he himself is lost too. If they ask him whether he is drunk or not, whether he is or is not, inside or outside, on the edge or hidden, perishing or remaining, or both, or neither, he says: I know nothing at all, and I do not even know that I do not know. I am a lover, he says, but I do not know of whom. I am neither a Muslim nor an unbeliever; what then am I? I have no knowledge even of my love; my heart is both full of love and empty."
     },
     {
       "id": "event-15",
@@ -2422,7 +2562,8 @@
           "role": "guide",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "After this, the hoopoe says, comes the valley of poverty and annihilation, where it is not fitting to speak. It is forgetfulness itself: lameness, deafness and senselessness. Here you see hundreds of thousands of your everlasting shadows lost in a single sun. When the universal sea begins to move, what pattern can remain upon it? Both worlds are only an image on that sea, and whoever says otherwise is deluded. Whoever is lost in the sea of the whole is lost forever and at rest.\n\nThe heart in this sea of peace finds nothing but lostness. If they bring it back from this lostness, it sees the work of creation and many secrets are given to it. When seasoned travellers and true men went down into this field of pain, to be lost was the first step; what came after, no one can say, for no one took a second step. Since all were lost in the first step, count them as lifeless, even if they had become men.\n\nWhen aloes wood and firewood go into the fire, both become ash in the same place; in form they are the same, but in quality there is a great difference. If something impure is lost in the sea of the whole, it remains in its own qualities, in disgrace; but if something pure is in this sea, it ceases to be, and is beautiful in that very not-being. It is not, and yet it is; how can that be? This, the hoopoe says, lies beyond the imagination of reason."
     },
     {
       "id": "event-16",
@@ -2456,7 +2597,8 @@
           "role": "king sought",
           "presence": "mentioned_only"
         }
-      ]
+      ],
+      "telling": "At the hoopoe's words the birds of the valley bowed their heads in heart's blood; all of them understood that this bow was not for the arm of a handful of weaklings. Their souls grew restless, and many died miserably right there. The rest set out in longing. For years they went up and down, and a long life was spent on the road; what they met on it, no one can describe.\n\nIn the end, out of that whole army, very few found the way to the court. Some drowned in the sea; some vanished; some died of thirst on high mountains; some had their feathers burned and hearts roasted by the sun; some were destroyed by leopards and lions on the way; some were lost in the claws of beasts of prey; some died of thirst in the desert; some killed themselves madly for a grain; some fell sick and stayed behind; some stopped to marvel at the wonders of the road; some gave themselves up to pleasure and forgot the quest.\n\nOf the hundreds of thousands, only thirty arrived: without wings or feathers, sick and weak, hearts broken. They saw a presence beyond description, where a hundred thousand suns, moons and stars danced like motes; and they lamented that they were nothing there. Then the herald of glory came out and asked who they were and why they had come. We have come, they said, so that the Simorgh may be our king; of thousands, thirty have reached the court. The herald answered that, with or without them, he is the eternal king, and told them to turn back. They despaired, yet said that even humiliation from him would not be shame."
     },
     {
       "id": "event-17",
@@ -2490,7 +2632,8 @@
           "role": "king seen",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "Then they were given a written record. Like Joseph's brothers, who were shown the deed of their own sale and could not read it, the thirty birds looked at the page and found written there everything they had ever done: they too had thrown their Joseph into the well and sold him. Their souls turned to pure shame and dust. When they were wholly cleansed, they found life from the light of the presence; everything they had done and left undone was wiped from their hearts.\n\nThe sun of nearness shone on them, and in its radiance, from the reflection of the Simorgh's face, they saw the Simorgh. When the thirty birds looked, without doubt these thirty birds were that Simorgh. Bewildered, they saw themselves as the whole Simorgh: the Simorgh was the thirty birds, ever. When they looked at the Simorgh, it was the Simorgh there; when they looked at themselves, they were the Simorgh; and when they looked at both together, there was only one Simorgh.\n\nWithout a tongue they asked for the secret, and without a tongue came the answer: this presence is a mirror like the sun, and whoever comes sees himself in it; you came as thirty birds, and thirty appeared in this mirror. No eye reaches us, it said; all those valleys you crossed were in our acts. Be lost in us, so that in us you may find yourselves. They were lost in him forever, the shadow lost in the sun. Here the poet's words end: neither traveller nor guide remained, and they became the way."
     }
   ],
   "media": []

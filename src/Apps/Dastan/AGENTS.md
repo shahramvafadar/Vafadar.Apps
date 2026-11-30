@@ -56,6 +56,9 @@ for Dastan is added here in the same commit as the work it came with.
   Only the fields of a form stay narrower. Do not hold a block of text to a column in the middle of a page, and do
   not give a grid of cards empty columns. Look at a changed page at 1,920 px as well, not only up to 1,280 px:
   `WidePageBrowserTests` asks it of every page, a person still has to look.
+* **A step is illustrated only by Dastan's own pictures** (2026-11-30, D-108): the reader of a story can show a step
+  beside its illustration, but the pictures are made for Dastan later (backlog B11). Do not link paintings of a museum
+  or other found pictures to steps to fill the space; build the possibility, not the content, unless the owner asks.
 * **An empty place says why** (2026-11-30, D-105): where content is not there yet, the page says that this is no
   fault of the site and that the library is still growing (`ContentGrowing`); a reader who went on and finds no new
   step is told that they moved on and that this part is still being filled. A visitor must never have to wonder

@@ -1758,7 +1758,8 @@
           "role": "spoken of",
           "presence": "mentioned_only"
         }
-      ]
+      ],
+      "telling": "Khosrow had a close companion named Shapur, who had travelled the world from the West to Lahore. He was a painter so gifted that his figures seemed to come alive, and his touch so light that he could draw on water. One day he kissed the ground before the prince's throne and asked leave to tell a little of what he knew. Khosrow bade him speak.\n\nBeyond the mountains, Shapur said, near the sea of Darband, rules a woman of royal blood whose authority stretches from Arran to Armen. She has no husband, lives in joy, and for her greatness she is called Mahin Banu. She moves her court with the seasons, and she has one niece and no other heir: a girl like a fairy, with dark eyes and a silver form. Her lips are sweet and her name is sweet as well: Shirin. Seventy noble maidens serve her, riding and hunting as boldly as men.\n\nMahin Banu also keeps a horse swifter than the wind, black as night and named Shabdiz, chained by the foot with gold. Never, said Shapur, had he seen anyone sweeter than Shirin, nor heard of a horse like Shabdiz. At his words love woke in Khosrow and rest left him. After some days of longing he called Shapur in private and asked him to finish what he had begun: go, find that idol, see whether her heart is open, and if it takes an impression like wax, set Khosrow's seal on it."
     },
     {
       "id": "event-02",
@@ -1798,7 +1799,8 @@
           "role": "setting",
           "presence": "setting"
         }
-      ]
+      ],
+      "telling": "Shapur kissed the ground and promised not to rest until he had brought Khosrow's beloved; if he failed, he would at least bring back word. He crossed desert after desert to the mountains of Armen, where the fair company spent the summer. It was the season of fresh green, and he lodged in an ancient stone monastery among old monks, one of whom told him of a black rock in a nearby cave from which, it was said, the line of Shabdiz had sprung.\n\nShapur painted a portrait of Khosrow and hung it where Shirin and her companions came to rest. Twice she saw it, and twice it was taken away. On the third occasion the maidens, after a night of wine on the plain, flew in a single day to the green meadow by the monastery, a place of soft breezes and birdsong. There the painter set out his first picture once more.\n\nShirin sat down with her companions to drink, and once again her loving eye fell on the image that was the peace of her soul. Amazed, she rose, took the picture in her own hands, saw in it a reflection of herself and lost herself for a while. Her companions, seeing her so troubled, understood that this was no fairy's trick, praised the portrait and vowed to help her learn whose it was. They drank before the picture, and she kissed the ground before it with every cup. She set a maiden on the road to ask every passer-by about it, but no one could tell her, and Shirin wept in sorrow."
     },
     {
       "id": "event-03",
@@ -1837,7 +1839,8 @@
           "role": "aunt she leaves",
           "presence": "mentioned_only"
         }
-      ]
+      ],
+      "telling": "At dawn Shirin came out and told her companions with a smile that she wished to ride out to the plain and try her luck at the hunt. The maidens dressed like young pages, as was their custom, and rode out around her across meadow after meadow. At last they gave their horses the rein. Shirin, on Shabdiz, was a swift rider on a swifter horse; she drew ahead and left them all behind. They thought her horse had bolted, not knowing that she had chosen to go.\n\nThey searched for her until nightfall and found no trace, then returned in despair to Mahin Banu's court and told her what had happened. The queen came down from her throne, threw dust on her head and wept all night for Shirin as for a lost child, asking where she had gone and whom she had chosen over them. In the morning her army offered to ride after her, but Mahin Banu refused. She had dreamed that her falcon flew from her hand and later returned, and she said that no one could follow the dust of Shabdiz; she would wait patiently for news.\n\nMeanwhile Shirin rode day and night towards Khosrow's land, dressed like a page, asking for news as she went, through mountain and plain, by road and off it. For fourteen days she travelled, worn and covered in dust. At dawn one morning she came upon a meadow like paradise with a clear spring in it. Seeing no one anywhere, she dismounted and tied up her horse."
     },
     {
       "id": "event-04",
@@ -1871,7 +1874,8 @@
           "role": "woman in the spring",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "Meanwhile, in Khosrow's own land, trouble had arisen. An enemy had struck coins in Khosrow's name and spread them through the cities, and his father, alarmed, began to think of seizing and imprisoning the young prince. The sage Bozorg Omid warned Khosrow that his star was in decline and advised him to go away for a while. Before leaving, Khosrow told the women of his palace that he was going hunting; if a guest came, a girl on a black horse, they should welcome her, and if she wished it, build her a palace in the plain.\n\nThen he set out for Armen with a few companions, riding hard. At the very place where Shirin was bathing, his horses grew tired, and he ordered his men to stop. Alone, he walked into the meadow and saw a woman in the clear water of the spring, wrapped in blue silk to the waist, combing her hair. He did not know who she was; seeing her, he was overcome.\n\nShirin, her eyes veiled by her hair, did not see him at first. When she did, she trembled for shame like the moon in the water and spread her hair over her body. Khosrow, out of chivalry, turned his eyes away. She quickly came out, dressed, mounted Shabdiz and rode off, wondering whether this young man could be her beloved, though he wore no royal dress. When Khosrow looked back she was gone. He searched for her in vain, lamented that he had let his chance slip, wondered whether she had been a fairy, and finally rode on in despair towards Armen."
     },
     {
       "id": "event-05",
@@ -1905,7 +1909,8 @@
           "role": "royal city",
           "presence": "setting"
         }
-      ]
+      ],
+      "telling": "When it became known that, by God's decree, Hormoz's kingship had come to ruin, the young prince, at a most fortunate hour, returned to his royal city and sat on the throne. His heart was captive to Shirin, but to abandon the kingdom would have been a fault.\n\nSo on one side he kept the realm in order, and on the other he kept his thoughts on his beloved. He brought prosperity to the land and freed it from strife, and he gave such justice to the oppressed that people forgot even the justice of Anushirvan. When state affairs allowed, he turned again to pleasure, hunting and feasting morning and night.\n\nWhen longing for his beloved grew strong, he asked the palace guardians about her. They told him that some time ago the lovely guest had left the palace, and that they did not know where Shapur had taken her, nor why he had done so without the king's order. Khosrow was astonished by fortune's turns and could do nothing. All that remained to him of Shirin was Shabdiz, and the swift black horse became his comfort: in memory of the moon he made do with the night-coloured steed."
     },
     {
       "id": "event-06",
@@ -1939,7 +1944,8 @@
           "role": "fugitive king",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "A strong plan, the poet says, is worth more than a hundred swordsmen. When Bahram, strong in counsel, learned that Khosrow had become ruler of the world, he himself began to desire the royal crown. He also spread the accusation that Khosrow had blinded his father Hormoz, not knowing that it was grief, as with Jacob for Joseph, that had taken the father's sight.\n\nBahram wrote secret letters to everyone, painting the young king in the ugliest colours: this boy is not fit to rule; he has killed his father; a cup of wine is dearer to him than a brother's blood; he would give away a province for a song; he is still burning with love for Shirin. Better to put him in chains, he urged; block his way with your swords, for I am coming like a lion.\n\nBy this scheme Bahram turned the people against the king. Khosrow saw his fortune in confusion and his subjects turning away from him. He tried to hold on with gold, but when the enemy brought his army and the people rose up, the king, without support, left his throne for the back of Shabdiz. In that turmoil he saved his head, which was worth more than the crown, and left the crown without a king. By many tricks and winding roads he reached Azarbaijan, and from there he made for Mughan, with love for that idol still in his heart."
     },
     {
       "id": "event-07",
@@ -1973,7 +1979,8 @@
           "role": "princess at the hunt",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "As Khosrow hunted across the plain, bringing down game on every side, a cloud of dust rose from the other direction. Shirin, with her merry companions, had come out to hunt that same day. The two hunters met in one place, like two archers each taking the other as a target. They gazed at each other until tears ran from their eyes; Khosrow could not leave Shirin, and Shabdiz would not pass her horse.\n\nThey asked each other for signs, and when they heard each other's names, both fell from the saddle to the ground. After a while they raised their heads, wept, and spoke a little of good and bad; there was much to say, but they chose patience and few words. They mounted again, and riders came from every side. Everyone who arrived stared at them, unable to tell Khosrow from Shirin, and word spread that here were Solomon and Belqis.\n\nWhen the troops had gathered on the mountainside, Shirin said to Khosrow that, though the whole world was his, there was nearby a lodging that the king himself had once given them, and if he would honour it, his servant would be proud. Khosrow answered that he would come gladly. Shirin sent riders ahead to tell Mahin Banu. The queen, understanding what was happening, came out to welcome the king with gifts, scattered treasure over the sun and the moon, lodged Khosrow in a splendid palace and sent him royal provisions."
     },
     {
       "id": "event-08",
@@ -2007,7 +2014,8 @@
           "role": "king who asks",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "It was a night in spring, bright as day with moonlight, with wine flowing in the shade of the willows and birdsong and the cupbearer's calls driving away the sorrow of separation. After some rounds of wine the companions grew drowsy and left, and the gathering was free of strangers. Khosrow, losing his patience, took hold of his beloved's curls, kissed her lips and begged her: whatever is past is past; there is no one here but you and me; give me one hour, for how long must my hope wait while you hold back?\n\nShirin answered sweetly that it would not be fitting for someone like her to share the bed of a king, and that if she was coy, it was because eating sugar in the heat brings harm. She held him off with grace, refusing with one eye and consoling with the other. Khosrow pressed her again with long pleas: if not union, then at least a kiss. Shirin warned him not to break his word: half the world is for pleasure, the other half for a good name; why should two good names be ruined?\n\nAt dawn Khosrow, still drunk, caught her in a tight embrace, but Shirin struggled free and reproached him. While your kingship is lame, she said, your wishes will come with difficulty. Seek fortune first; I am already here. Your crown and throne are in the hands of another. Take the kingdom back into your hands, and I shall be yours if fortune is with us; until then, if I can help, I will, and if not, I will raise my hands in prayer."
     },
     {
       "id": "event-09",
@@ -2046,7 +2054,8 @@
           "role": "bride",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "Shirin's words set Khosrow on fire, and in anger he mounted Shabdiz. I am going, he said; good night to you. He would not sleep again, he declared, until he had done what he must; her love had cost him his crown, and now, having made him drunk, she told him to rise and fight his wakeful enemies. Very well, he would fight, but only once he was out of the pit. Since she had given him leave, he would go.\n\nHe set out by way of Gilan, his heart full of resentment towards Shirin, bound for Rome. On the road he had no rest for fear of Bahram's men. He came to a monastery whose monk, a reader of the stars, gave him counsel and taught him much wisdom. From there he hurried to the sea, and then rode straight on to Constantinople, to the Caesar.\n\nThe Caesar received him with great honour, reading good fortune in his coming. Seeing that fortune itself had come to his door, he placed his throne and crown at Khosrow's service, and he was so pleased with him in the faith of Jesus that he gave him his daughter Maryam. At their royal wedding many conditions were agreed between the two kings. The poet does not retell how the Caesar's army was arrayed with Niyatus, since another poet has already told it."
     },
     {
       "id": "event-10",
@@ -2085,7 +2094,8 @@
           "role": "realm",
           "presence": "setting"
         }
-      ]
+      ],
+      "telling": "After Mahin Banu's death the kingship passed to Shirin, and her rule shone like the moon. Her subjects rejoiced in her justice and all prisoners were set free. She lifted oppression from the wronged, abolished the tolls at every gate and took no tax from any farmer. Under her justice, it was said, the wolf drank beside the sheep, and the land grew so fertile that one grain yielded a hundred.\n\nYet her heart was restless, for she had no news of Khosrow. She asked every caravan for word of him. When she learned that he had raised his throne to the skies again, she gave thanks with gifts and scattering of jewels. But she was troubled by Maryam, who, jealous and hard-hearted, had made Khosrow swear in Rome that he would bind himself in love to no one else. Hearing this, Shirin found her own breath turned bitter.\n\nFor the year she ruled, she harmed not even an ant, but her heart was in turmoil, and she feared that her distraction would stain the honour of her justice. So she entrusted the kingdom to a trusted servant, packed her belongings, and with Shapur, a few of her maidens, much silk and gold and great herds, went to her castle. Khosrow knew that his beloved was near, but for fear of Maryam, who watched him day and night, he could neither bring her nor go to her, and had to content himself with messages."
     },
     {
       "id": "event-11",
@@ -2124,7 +2134,8 @@
           "role": "beloved",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "In the wild valley where Shirin now lived, she liked no food better than milk. But the herds had to graze far away, because the valley was full of poisonous oleander, and bringing milk from so far was a burden on her servants. One night, as she sat troubled by this, Shapur, who sat with her, understood her worry and told her of a master builder: a young man named Farhad, skilled in geometry and stonework, who could cut hard granite like wax. The two of them, Shapur said, had been fellow students under one master in China.\n\nShapur found Farhad and brought him to Shirin's hall. In came the mountain-cutter, tall and strong as an elephant, and stood outside the curtain. Then Shirin spoke from behind it, in a voice so sweet that birds and fish would fall asleep to it. At the sound of her words Farhad's blood boiled; he sighed and fell to the ground like one struck down. Shirin calmed him with her words and told him what she wished: a channel of stone from the herds to the palace, so that her servants might drink the milk the shepherds drew.\n\nFarhad was so overcome that he heard her words but could not understand them, and had to ask the attendants what she wanted. Then he set to work with his axe. In a single month he cut a channel through the rock from the pastures to the palace, ending in a basin so finely built that not a hair would fit in its joints. Shirin came, marvelled, praised him, and gave him her precious earrings as a reward. Farhad scattered them at her feet and went off weeping into the plain."
     },
     {
       "id": "event-12",
@@ -2158,7 +2169,8 @@
           "role": "lover who answers",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "Khosrow called his rival before him and questioned him. Where are you from, he asked. From the capital of friendship, Farhad answered. And what is their craft there? They buy sorrow and sell their souls. Selling one's soul is not courteous. For lovers it is nothing strange. How does your love for Shirin stand? It is greater than my sweet life. When will you cleanse your heart of her? When I lie asleep in the earth. And if someone else wins her? Then iron eats stone.\n\nSo the dialogue went on. If you cannot reach her? I can see the moon from afar. If she asks for all you have? I pray to God that she will. Give up this love. Friends do not do such things. Be patient. How can one be patient without a soul? Forget her, for she is mine. How could poor Farhad do that? And if I so much as look at her? Then I would burn the world with a sigh.\n\nKhosrow, unable to answer him, told his companions he had never met so quick a tongue. Having found gold useless with him, he tried him with stone. There is a mountain on our road, he said, through which a passage must be cut; no one can do it but you. Farhad agreed, on condition that, once the work was done, Khosrow would give up Shirin. Khosrow, furious, nearly struck him, but then, thinking the task impossible, swore to the condition. He pointed him to the mountain now called Bisotun, and Farhad hurried there, girded himself, and first carved on the rock images of Shirin and of the king on Shabdiz."
     },
     {
       "id": "event-13",
@@ -2192,7 +2204,8 @@
           "role": "mountain",
           "presence": "setting"
         }
-      ]
+      ],
+      "telling": "When Farhad had finished carving the images on the rock face, he did not rest from morning until night, cutting the mountain in memory of his beloved. With every stroke he brought down a great piece of rock, so that people were amazed. As he worked he spoke to the mountain: though you are hard stone, be generous and break apart for my sake, or else I swear by my beloved that as long as there is life in me I will not stop fighting you.\n\nAt nightfall he would go to the image of Shirin, kiss its feet, weep before it and beg forgiveness. Then he would climb to the top of the mountain, look towards his beloved's palace and plead with her: give hope to the hopeless, remember a stranger. I know you do not think of me, he said, while your heart is glad with Khosrow. I am alone on this ridge, with no friend to raise me if I fall and no one to straighten my pillow if I die. He even said he suspected that whoever had set him this task wanted his death.\n\nWhen the night withdrew and the army of day raised its banner, he sharpened his axe again and struck the mountain. By night he shed tears like jewels and by day he split stone, until stone and jewels were mixed in his mind. The tale of Farhad's mountain-cutting spread through the world, and stonecutters came from every land to watch him, biting their fingers in wonder at his strength."
     },
     {
       "id": "event-14",
@@ -2231,7 +2244,8 @@
           "role": "mountain",
           "presence": "setting"
         }
-      ]
+      ],
+      "telling": "Khosrow had a thousand informants watching Shirin, and they reported everything. They told him that since Farhad had seen her, his strength had grown fearsome: he brought down a mountain with every blow, and if he kept on like this for a month, he would cut a road right through the mountain. Khosrow grew uneasy, for he had sworn to give up Shirin if the work was finished. He asked the wise old men what to do. They advised him to send a messenger to tell Farhad that Shirin had suddenly died; perhaps then his hand would fall idle.\n\nThey found a harsh, sour-faced man, taught him his wicked words, promised him gold and threatened him with iron, and sent him to Bisotun. He found Farhad cutting the mountain like a raging elephant, reciting verses in memory of Shirin. Why do you waste your life like this, the man asked. For the name of my beloved, Farhad said, sweet-tongued Shirin, a hundred times sweeter to me than life.\n\nThe man sighed and said: Shirin is dead, and Farhad does not know. Alas for that cypress, fallen to the wind of death; they washed her with tears and laid her in the earth. When this reached Farhad's ears, he fell from the mountain like a mountain. He drew a cold sigh and lamented that he had toiled and died in toil without seeing any comfort; his lamp had gone out, and he would run to find Shirin in the other world. He cried out Shirin's name, kissed the earth in her memory and gave up his life. It is said he had flung his axe, and from its handle, which was of pomegranate wood, a pomegranate tree grew."
     },
     {
       "id": "event-15",
@@ -2270,7 +2284,8 @@
           "role": "widower",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "The poet reminds us that every deed is repaid in the end. After Khosrow had sent Shirin a mocking letter over Farhad's death, it happened by God's decree that Maryam's reign came to its end. Some say that Shirin gave her poison; the poet says rather that it was Shirin's resentful will that carried her from the world. Khosrow felt freed, but for the sake of Maryam's rank he observed full mourning, did not sit on the throne and wore only black.\n\nWhen Shirin heard the news, it was both rose and thorn to her. She was glad in one way, for she was freed from jealousy, and sad in another, for she was wise and feared what fortune might bring. For Khosrow's sake she held back from rejoicing for a month. Then she decided to answer his letter, and had her scribe set down the words she had long held in her heart.\n\nThe letter began in praise of God, who sometimes gives ease and sometimes pain, and then turned to the king with sweet mockery. If the king's bride is under the earth, he has other brides, so why worry? The king tires quickly anyway, and will soon set his eyes on another garden. Do not grieve, drink wine and be happy; if one gazelle has left the plain, there are many more like her. If a cypress has gone from the world's garden, may you remain. Grieve not for Maryam, so long as Jesus remains."
     },
     {
       "id": "event-16",
@@ -2304,7 +2319,8 @@
           "role": "woman of Isfahan",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "One day Khosrow held court with kings from China to Rome and from Ray to Isfahan drinking to his health. After some rounds of wine he set modesty aside and asked where in the world the fairest women were found. One praised Rome, another Khotan, another Armen, another Kashmir. Then one said that a woman named Shakar in Isfahan was fit for the banquets of kings: her smile sweeter than sugar, her beauty enough to make a hundred Josephs groan. Her only fault, he said, was that she was too free with everyone, drinking with all like a tulip.\n\nKhosrow was taken with her, thinking he might drive out one sweetness with another. After a year of keeping it to himself, he went to Isfahan and found her house. Alone with one servant, he knocked; he was welcomed, and Shakar served him wine until he grew drowsy. Then she slipped away and sent in a maid who resembled her, and the king, deceived, spent the night with the maid. Next morning Shakar told him that his breath had an odour, and advised him to eat lilies and garlic for a year.\n\nA year later he returned, and the same thing happened; this time Shakar told him that he had once had a guest like him, but with bad breath. When Khosrow asked about her own fault, she swore that no one had ever shared her bed: it was her maids who kept company with guests. The elders of Isfahan confirmed her purity. Pleased, Khosrow summoned her, married her according to custom and took her back to Madain. Yet Shakar could not take Shirin's place, and his heart still burned for Shirin."
     },
     {
       "id": "event-17",
@@ -2344,7 +2360,8 @@
           "role": "companion",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "One morning Khosrow felt like hunting and set out in great state, with kings walking at his stirrup, banners flying, drums sounding, a hundred and fifty water-carriers washing the road with rosewater, and gold scattered at every step. For a week he hunted through mountain and plain; then he turned his reins towards Shirin's castle and camped a league from it. It was winter and a cold wind blew. In the morning, after some wine, he rode drunk to her castle with a few close companions.\n\nShirin, warned that Khosrow was coming unannounced, feared for her honour. She had her gate shut and set guards on it, but spread silk along the road and scattered gold. From the roof she watched him come and fainted at the sight; when she came to, she thought that if she let him in, her name would be ruined, and if she did not, she could not bear the parting. Khosrow found an iron gate set in stone and sent a message: why do you shut your door on a guest? Open it, I will beg your pardon myself.\n\nShirin had a silk pavilion set up facing the castle, with a golden chair, and sent word that he should sit there; she herself would come to the roof and they would say what had to be said. Adorned in red silk with jewels, she appeared on the wall, kissed the ground and scattered rubies and pearls over him. Then came long exchanges in which she rejected him. At night, in snow and rain, Khosrow rode away weeping. In his tent only Shapur remained with him, and when Khosrow complained bitterly of her harshness, Shapur consoled him: lovers' anger is like lightning; be patient, for the night is pregnant with what the morning may bring."
     },
     {
       "id": "event-18",
@@ -2384,7 +2401,8 @@
           "role": "royal city",
           "presence": "setting"
         }
-      ]
+      ],
+      "telling": "Reconciled at last, Khosrow prepared a procession for his bride so splendid that the sun hid its own adornment for shame: a thousand young camels, a thousand horses with jewelled trappings, a thousand mules, thousands of lovely maidens in silk, chests full of pearls, and golden litters like peacocks. From Bisotun to the arch of Gara, the road was crowded with this train. With gold and gems scattered all the way, they brought Shirin from her castle with every honour.\n\nWhen Shirin's litter came to Madain, the earth there grew rich with treasure; at every step the king scattered gifts at her feet. He summoned the priests and wise men and told them of Shirin: she had been his companion and friend, she had kept herself pure through all their love, and it was right to make her his wife. All praised the decision. Khosrow took Shirin's hand and had the priest bind their marriage according to the ancient custom.\n\nOn the wedding night Khosrow drank so much that he had to be carried in. To test him, Shirin sent in an old woman decked out as a bride; the king, drunk as he was, saw a crow in place of a phoenix and pushed her away. Then Shirin came out from behind the curtains in all her beauty, and he fell asleep at the sight. At dawn he woke to find his beloved beside him, and the two were united at last. A month of celebration followed. Khosrow gave Shirin's maidens in marriage to Shapur, Nakisa, Barbad and Bozorg Omid, and granted all of Mahin Banu's realm to Shapur."
     },
     {
       "id": "event-19",
@@ -2423,7 +2441,8 @@
           "role": "mother",
           "presence": "mentioned_only"
         }
-      ]
+      ],
+      "telling": "Khosrow, having learned wisdom, now ruled the world in freedom. By Maryam he had one son, ill-tempered and with foul breath like a lion, named Shiruy. The poet has heard that this murderous child, when he was about nine years old, said at Shirin's wedding: if only Shirin were my wife. The king's house was filled with smoke because of him, and Khosrow was never pleased with him.\n\nKhosrow told Bozorg Omid that his heart was weary of this perverse son; he feared his ill-starred nature, which even his own mother had not been safe from, and he was kind neither to his father nor to Shirin nor to his brothers. Bozorg Omid answered that, whatever trouble he caused, he was still a part of the king, and it was not right to make an enemy of one's own son; youth made him wild, and age would tame him.\n\nAfter this Khosrow decided to retire to the fire temple and live like a priest. Once he had moved there, Shiruy sat on the throne like a drunken lion, drinking wine and keeping a watchful eye on his father from afar. In the end he had Khosrow put in chains in a corner of the world, leaving no one with him but Shirin. Khosrow was so glad of her that he said that in a hundred chains he was free. Shirin consoled him day and night with gentle words: fortune brings joy and sorrow by turns; a cheerful face is needed for a while; as long as you are here, all good fortune is mine."
     },
     {
       "id": "event-20",
@@ -2462,7 +2481,8 @@
           "role": "wife at his side",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "It was a dark night, the moon's light hidden. Khosrow lay with his chained feet resting on Shirin's silver legs; she rubbed the chafed skin, kissed his feet and told him gentle stories until he slept, and then sleep took her too. The two lay sleeping while heaven stayed awake.\n\nThen a demon-faced man without a trace of mercy came down through the skylight, like a thief looking for the king's bed. Sword in hand, he came to Khosrow's pillow, tore open his side and put out the candle; then he slipped out through the skylight like an eagle. The king woke in his blood, his side torn open, and was parched with thirst. He thought of waking Shirin to ask for water, but said to himself that this kind woman had gone many nights without sleep; if she saw this, she would never sleep again for weeping. Better that he die and she sleep. So he gave up his life in bitterness without waking her.\n\nOnly when so much blood had flowed that it reached her did Shirin wake. She lifted the cover, saw a sea of blood and cried out. She wept for a while, then washed the king's body with rosewater, musk and camphor, prepared him as kings are prepared, and adorned herself anew. Shiruy, who wanted Shirin for himself, secretly sent her word: bear your grief for a week, then I will make you mistress of everything and give you the keys to all my treasures. Shirin, furious, deceived him with an answer that would keep him patient, and gave away all of Khosrow's belongings to the poor for the sake of his soul."
     },
     {
       "id": "event-21",
@@ -2496,7 +2516,8 @@
           "role": "king mourned",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "In the morning they laid Khosrow in a royal litter of aloes wood set with pearls and jewels, and the kings carried it on their shoulders to the tomb, the great men walking on foot around it. Barbad had cut off his own fingers in grief; Bozorg Omid trembled like a willow leaf and cried out: where is the support of the kings of Iran? Behind the litter came the slaves and maidens with their heads uncovered, and among them Shirin walked like a cypress.\n\nShe wore jewelled earrings, her curls over her shoulders, kohl in her eyes and henna on her hands like a bride, a yellow veil on her head and red silk on her body. Following the king's litter, she seemed almost to dance, so that everyone thought she was not grieving for Khosrow; Shiruy too believed her heart was turning to him. Thus she went all the way to the domed tomb.\n\nWhen the litter was set down inside and the great men stood facing each other, Shirin went into the tomb as a servant, shut the door on the people and went to the king's litter with a dagger in her hand. She uncovered his wound, kissed it, and in the very same place struck herself with the dagger. She took the king in her arms, lips to lips, and called out so that all could hear: soul has joined soul and body body. The nobles praised her; they laid the two crowned ones side by side, sealed the door of the tomb, and wrote that no one but Shirin had ever killed herself for another."
     }
   ],
   "media": []

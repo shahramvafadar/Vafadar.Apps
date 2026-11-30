@@ -4366,7 +4366,7 @@ ul.statements .evidence-link {
   font-size: var(--step-2);
 }
 
-.reader-text > p:not(.meta):not(.note),
+.reader-text > p:not(.meta):not(.note):not(:has(> a:only-child)),
 .reader-text .telling p {
   font-size: var(--step-1);
 }

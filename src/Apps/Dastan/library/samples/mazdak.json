@@ -440,7 +440,8 @@
           "role": "kingdom in famine",
           "presence": "setting"
         }
-      ]
+      ],
+      "telling": "A man named Mazdak came to the court, eloquent, learned and full of purpose, a man of weight who traded in knowledge, and the brave Qobad listened to him. He became the king's minister and was made guardian and keeper of the treasury.\n\nThen drought struck. The clouds vanished from the sky and no one in Iran saw snow or rain, so that food grew scarce for great and small alike. The nobles of the land gathered at Qobad's door, each of them speaking of water and bread. Mazdak told them that the king would show them a way to hope, and he hurried in to the ruler.\n\nHe asked leave to put a single question to the king, if he would answer it briefly, and Qobad told him to speak. Suppose, said Mazdak, a man has been bitten by a snake and his life is about to leave his body, while another man has the antidote but the one who was bitten gets none of it. What does a man deserve who holds twenty dirhams' weight of antidote and withholds it? The king answered that the holder of the antidote is a murderer: he should be killed for the bitten man's blood when he is brought to the gate like an enemy."
     },
     {
       "id": "event-02",
@@ -474,7 +475,8 @@
           "role": "king who questions",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "Mazdak rose and went out to those who were crying for help. He told them he had questioned the king on every side, and that they should wait until early morning, when he would show them the way to justice. They went away and came back at dawn, their faces scratched and wasted with grief. When Mazdak saw them at the door, he ran in again to the king.\n\nHe asked whether he might speak once more, and the king told him to speak freely, for his words were useful. Suppose, said Mazdak, a man is bound fast in chains and his food is withheld until he dies helplessly. What is the punishment for the one who had bread and left the prisoner to perish, when the prisoner was a wise and pious man? The king answered that the one who withheld bread should be killed, for he has blood on his neck. Mazdak kissed the ground and walked out, and told the crowd at the gate: wherever grain is hidden, give it up to plunder in the streets and the city, so that each of you may have his share.\n\nEveryone who was hungry ran to plunder the grain, from the city's granaries and from Qobad's own, until not a single grain was left. The king's agents went to him and reported that the royal granary had been plundered and that the blame lay with Mazdak. Qobad called him in and spoke of it. Mazdak answered that he had only repeated to the people what he had heard from the king: the holder of the antidote is guilty, and no one would call to account whoever shed his blood. For a hungry man bread is the antidote; a man who is full has no need of it. If you are a just king, he said, grain is of no use in a granary while so many people die of hunger."
     },
     {
       "id": "event-03",
@@ -508,7 +510,8 @@
           "role": "king who converts",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "Qobad's heart was troubled by his words, yet his mind was sharpened by his talk of justice. After that he questioned Mazdak and heard his answers, and found his heart and soul full of his teaching. Under Mazdak's words everything the prophets and the just priests and sages had said was twisted, and his talk went beyond all measure. A great crowd gathered around him, and many people left the right path.\n\nHe taught that whoever was rich should be made equal with the poor; no one should have more than another, for the rich and the poor are like warp and weft. The world must be made even in goods; why should the rich seek more? Wives, houses and goods are to be shared, and the poor man is the equal of the rich. I will set this right with the pure faith, he said, so that height and hollow become plain; and whoever holds any faith but this is cursed by God and by me.\n\nEvery poor man, grown man or child, joined him. He took from one and gave to another, and the wise were left helpless before his words. When Qobad heard this he accepted his faith and rejoiced in his teaching; he seated Mazdak at his right hand, and the army no longer knew where the priest stood. All the poor, and even those who lived by their own toil, went over to him. His faith spread anew through the world and no one dared oppose him, and the rich, pressed hard, gave up what they had to the poor."
     },
     {
       "id": "event-04",
@@ -547,7 +550,8 @@
           "role": "king",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "One morning Mazdak came from his house to the king and said that many leaders of the world, followers of their faith and pure-hearted people under their rule, stood at the gate; would the king receive them? Qobad ordered the chamberlain to admit them. Mazdak said the place was too narrow for so great a host; the king should go out to the plain and look on them there. The king had his throne carried out of the palace onto the plain, and a hundred thousand of Mazdak's followers came out joyfully before him.\n\nThen Mazdak told the king that Kesra was not of their faith, and that it was not right for him to turn away from it: he should be made to sign a pledge to turn back from the evil road. Five things, he said, turn men from the right path: envy, hatred, anger, need and, fifth, greed. If you master these five demons, the way of the Lord of the world will appear to you.\n\nWives and wealth are what give rise to them and have diminished the good faith in the world; so wives and wealth must be held in common, since from these two come envy, greed and need, which join with anger and hatred. With these words Mazdak took Kesra's hand, and the king of Iran was amazed.\n\nKesra pulled his hand away from him in anger and turned his eyes from Mazdak in fury. Qobad asked Mazdak, smiling, what he knew of Kesra's faith, and Mazdak said that Kesra did not know this straight path and was not of their faith. The king asked Kesra whether he would turn from the better faith. Kesra answered that when he had time he would show that this belief was crooked from end to end, and when its crookedness was laid bare, the truth would shine before the king. Mazdak asked how many days he wanted. Five months, said Kesra; in the sixth he would answer before the king. On this they agreed and parted, and the king went back to his palace."
     },
     {
       "id": "event-05",
@@ -586,7 +590,8 @@
           "role": "king who gives him up",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "Kesra sent men everywhere to find learned men who could help. Messengers went to Khorreh-Ardashir, where old Hormozd lived, and Mehr-Azar the Persian came to court from Estakhr with thirty companions. The seekers of knowledge sat together and talked over every matter, great and small, and in the end these wise men of long learning entrusted the argument to Kesra. Kesra then went to Qobad and said the time had come to plead for the good faith. If Mazdak spoke the truth and the faith of Zoroaster was the poorer, he would accept his faith with his whole soul, and Mazdak alone would be the guide. But if Mazdak spoke falsely and did not seek the way of pure God, then Qobad should hand him over, with all who followed him. He took Zarmehr, Khordad, Farayin, Bandui and Behzad as witnesses, and went home to keep his word.\n\nAt dawn, when the sun showed its crown, the king's son rode with the priests and sages, and they came in due form to the king's palace, ready to speak and to seek the right road. Mazdak came before Qobad to open the debate. Before the assembly Kesra said to him: you have made a new faith full of harm, holding wives and wealth in common. How will a son know who his father is, or a father know his son? If all people in the world are alike, there will be neither small nor great. Who will seek to serve, and how can there be any leadership? When a man dies, whose will his place and goods be, if the laborer and the king are made equal? The world will be laid waste by this teaching, and such evil must not come to Iran. If all are masters, who will be the workman? If all have treasure, who will keep the treasury?\n\nNo bringer of a faith ever said such a thing, Kesra told him; you have been hiding madness. You are leading all people to hell and do not count an evil deed as evil. When Qobad heard the priest's words, he was shaken and gave him his due, and the noble Kesra had his support while the heart of the faithless man was troubled. The whole assembly cried out that Mazdak must not stand beside the crowned king: he was ruining the faith of God and had no place in this famous court.\n\nThe king turned away from that faith and his head filled with regret for what he had done. At once he handed Mazdak over to Kesra, with all who held to his way, saying that not one of those who followed this faith should keep the marrow in his bones or the skin on his body. There were a hundred thousand famous men on that evil road, and the king told his son: do with these leaders whatever you will, and speak to me no more of Mazdak."
     },
     {
       "id": "event-06",
@@ -620,7 +625,8 @@
           "role": "teacher put to death",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "At Kesra's court there was a garden whose wall rose higher than a hillside. All around it he had trenches dug, and he scattered Mazdak's followers among them: they were planted like trees, feet upward and heads packed tight into the earth below.\n\nThen Kesra told Mazdak to go to the gate of the noble garden and see trees such as no one had ever seen, nor heard of from the wise men of old. Mazdak went and opened the garden gate, thinking he might see a fruitful lawn. The moment he saw it his senses left him, and a cry broke from him against his will.\n\nKesra ordered a tall gallows to be raised and a twisted rope let down from it. He hung the ill-fated man on it alive, head downward, and afterwards killed him with a rain of arrows. If you have sense, the poet says, do not take Mazdak's road. The great men became secure again in their wealth, their wives and children and their well-kept gardens."
     }
   ],
   "media": [
@@ -642,9 +648,7 @@
         "character-mazdak",
         "character-kesra-anushirvan"
       ],
-      "depictedEventIds": [
-        "event-06"
-      ],
+      "depictedEventIds": [],
       "depictedContext": {
         "kind": "later_artwork_of_literary_narrative",
         "worldId": "world-shahnameh",

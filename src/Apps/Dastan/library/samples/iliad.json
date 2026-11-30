@@ -981,7 +981,8 @@
           "role": "captive taken",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "Chryses, a priest of Apollo, comes to the Achaean ships with a great ransom to free his captive daughter. The host is willing, but Agamemnon drives the old man away with threats. Chryses prays to his god, and Apollo comes down from Olympus in anger and shoots his arrows into the camp; for nine days the pyres of the dead burn.\n\nOn the tenth day Achilles calls the army together. The seer Kalkhas, once Achilles has promised to protect him, says that the god is angry because the priest was dishonoured, and that the girl must be given back without ransom. Agamemnon rises in fury. He will give her up, he says, but he will not be left without a prize, and if the Achaeans do not find him one he will take it himself.\n\nThe quarrel grows. Achilles reminds him that he has no feud of his own with the Trojans and threatens to sail home; Agamemnon answers that he will take Briseis, Achilles' own prize. Achilles half draws his sword, but Athena, seen by him alone, holds him back. He swears instead that the day will come when the Achaeans miss him. Old Nestor tries in vain to make peace.\n\nOdysseus takes the priest's daughter home by ship, and the plague is lifted. Agamemnon's heralds come for Briseis; Achilles bids Patroclus hand her over and then sits weeping by the sea. His mother Thetis rises from the water, hears his grief and goes up to Zeus, who nods his consent to honour her son."
     },
     {
       "id": "event-02",
@@ -1015,7 +1016,8 @@
           "role": "dreamer",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "That night Zeus sends a lying dream to Agamemnon in the likeness of Nestor. It tells him that the gods are now of one mind and that he may take Troy at once. Agamemnon wakes believing it, calls the elders and tells them of the dream, but first, he says, he will test the army by telling it to go home.\n\nThe test goes wrong: the men rush cheering to their ships to launch them. Athena sends Odysseus among them, and he takes Agamemnon's sceptre and drives the soldiers back to the assembly. Only Thersites, the ugliest man in the host, keeps railing at the king, until Odysseus beats him with the sceptre and the army laughs.\n\nOdysseus reminds the men of the sign they saw at Aulis, a serpent that ate eight sparrows and their mother, which meant they would fight nine years and take the city in the tenth. Nestor tells Agamemnon to array the men by tribes and clans. They sacrifice and eat, and the host streams out over the plain of the Skamandros.\n\nThe poet then names the leaders and the ships of every people that came against Troy; Achilles' men stay idle by their ships. In the city, Iris brings the news, and Hector leads the Trojans and their many allies out to meet them."
     },
     {
       "id": "event-03",
@@ -1054,7 +1056,8 @@
           "role": "rescuer",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "As the two armies come together, Alexandros steps out in front of the Trojans and challenges the best of the Achaeans. When he sees Menelaos leap from his chariot to meet him, he shrinks back into the ranks. Hector shames him, and Alexandros proposes that he and Menelaos fight alone, the winner to take Helen and all her wealth, and the war to end. Menelaos agrees.\n\nWhile heralds fetch Priam for the oaths, Helen is called to the wall. The old men of Troy marvel at her beauty, and Priam gently asks her to name the Achaean chiefs: she points out Agamemnon, Odysseus and huge Ajax. Priam swears the oaths with Agamemnon over the sacrifice and drives back to the city, unwilling to watch.\n\nAlexandros' spear fails to pierce Menelaos' shield; Menelaos' sword shatters on his helmet. He seizes the helmet by its crest and drags him towards the Achaeans, but Aphrodite breaks the strap, snatches Alexandros away in a thick mist and sets him down in his own room. She summons Helen, who reproaches the goddess and then her husband, yet stays with him. On the field Agamemnon declares that the victory is Menelaos'."
     },
     {
       "id": "event-04",
@@ -1088,7 +1091,8 @@
           "role": "target",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "On Olympus Zeus teases Hera and Athena, and wonders aloud whether the war might end in peace. Hera will not hear of it; she would even let him destroy cities dear to her, if only Troy falls. Zeus gives way and sends Athena down to make the Trojans break their oath first.\n\nAthena takes the shape of Laodokos, son of Antenor, and finds the archer Pandaros. She tempts him with the glory and the gifts he would win from Alexandros if he killed Menelaos. Pandaros is persuaded. He strings his great bow of horn, takes a winged arrow from his quiver, prays to Apollo and shoots. Athena turns the arrow aside so that it strikes Menelaos at his belt and draws blood, but does not kill him.\n\nAgamemnon is struck with grief and swears that the oath-breakers will pay. The healer Machaon draws out the arrow and dresses the wound. As the Trojans advance, Agamemnon goes through the ranks, praising some leaders and rebuking others, Odysseus and Diomedes among them. Then the armies close, and the first men fall on either side."
     },
     {
       "id": "event-05",
@@ -1122,7 +1126,8 @@
           "role": "goddess wounded",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "Athena fills Diomedes with strength and daring, and he storms across the plain like a river in flood. Pandaros wounds him in the shoulder with an arrow, but Diomedes prays, and Athena makes him whole again and lifts the mist from his eyes so that he can tell gods from men. He is to fight no god, she says, except Aphrodite.\n\nPandaros and Aeneas drive at him together. Pandaros is killed, and Diomedes crushes Aeneas' hip with a great stone. Aphrodite throws her arms around her son to carry him off, and Diomedes, knowing her for a weak goddess, thrusts his spear into her delicate hand. The ichor, the blood of the gods, flows; she drops Aeneas and flees to Olympus in Ares' chariot, where her mother Dione comforts her and Zeus tells her that war is not her business.\n\nApollo rescues Aeneas, and Ares rouses the Trojans; the Achaeans give ground. Hera and Athena come down to help them. Athena takes the place of Diomedes' charioteer, and with her beside him he wounds Ares himself, who roars and goes up to Olympus to complain, only to be rebuked by his father."
     },
     {
       "id": "event-06",
@@ -1161,7 +1166,8 @@
           "role": "setting",
           "presence": "setting"
         }
-      ]
+      ],
+      "telling": "With the gods gone from the field the Achaeans press the Trojans hard. The seer Helenos urges Hector to go into the city and have the queen and the elder women offer a robe to Athena and pray her to keep Diomedes from Ilion. Meanwhile, on the plain, Diomedes and the Lycian Glaukos meet, discover that their grandfathers were guest-friends, and exchange armour instead of fighting.\n\nIn the city Hector sends his mother to Athena's temple, where the women offer the robe, though the goddess does not grant their prayer. He finds Alexandros polishing his weapons in his room and shames him into returning to the fight. Helen asks Hector to sit and rest, but he will not stay.\n\nHe looks for Andromache and finds her at the Scaean gates with the nurse and their little son. She begs him to stay on the wall and not leave her a widow. He answers that he would be ashamed to hang back. When he reaches for the child, the boy shrinks from the nodding plume of his helmet; Hector laughs, lays the helmet on the ground, kisses his son and prays that he may one day be greater than his father. He comforts his wife and goes back, and Alexandros joins him on the way."
     },
     {
       "id": "event-07",
@@ -1195,7 +1201,8 @@
           "role": "champion",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "Athena and Apollo agree to halt the general fighting for a day with a single combat, and the seer Helenos tells Hector of their plan. Hector has both armies sit down and challenges any Achaean champion to fight him, on condition that the loser's body be given back for burial.\n\nAt first no one stirs. Menelaos rises, but Agamemnon holds him back, and old Nestor shames the chiefs until nine of them stand up. They cast lots in a helmet, and the lot of Ajax son of Telamon leaps out. Ajax arms gladly and strides forward behind his towering shield. They fight with spears and then with stones until nightfall, when the heralds part them. Hector and Ajax exchange gifts, a sword and a belt, and go back to their own sides.\n\nIn Troy Antenor proposes giving Helen back. Alexandros refuses to give up the woman but offers to return her treasure and more; Diomedes tells the Achaeans to accept nothing. Both sides agree to a truce to burn their dead. The Achaeans then build a wall with gates around their ships and dig a deep ditch before it, while Zeus thunders through the night."
     },
     {
       "id": "event-08",
@@ -1224,7 +1231,8 @@
           "role": "supreme god",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "At dawn Zeus calls the gods together and forbids any of them to help either side. Whoever disobeys, he warns, will be hurled down to Tartarus; let them all hang on a golden chain from heaven and try to pull him down, and they will fail, while he could draw them all up. No god dares to answer him. He drives to Mount Ida and sits there watching.\n\nAt noon he lifts his golden scales, and the doom of the Achaeans sinks. He thunders and hurls his lightning among them, and they flee. Nestor is trapped when one of his horses is shot, and Diomedes rescues him, but a thunderbolt in front of their chariot turns them back. Teucer, sheltering behind Ajax's shield, shoots down Trojan after Trojan, until Hector strikes him with a stone.\n\nHera and Athena harness their chariot to go to the Achaeans' aid, but Zeus sends Iris to turn them back with threats, and they obey. When he returns to Olympus he tells Hera that tomorrow she will see still worse. Night falls before the Trojans can reach the ships. Hector keeps his army out on the plain, and a thousand fires burn there until morning."
     },
     {
       "id": "event-09",
@@ -1263,7 +1271,8 @@
           "role": "sender",
           "presence": "mentioned_only"
         }
-      ]
+      ],
+      "telling": "In the Achaean camp there is despair. Agamemnon, weeping, proposes that they give up and sail home. Diomedes scorns the idea, and Nestor advises that the king make peace with Achilles. Agamemnon admits that he was blinded by folly and names the gifts he will give: tripods, gold, horses, seven women, Briseis herself untouched, and later a daughter in marriage with cities as her dowry.\n\nPhoinix, Ajax and Odysseus go as envoys and find Achilles playing the lyre and singing of the deeds of heroes. He welcomes them warmly and sets food before them. Odysseus repeats the king's offer word for word. Achilles answers that he hates a man who says one thing and hides another in his heart; no gift of Agamemnon's will move him. He will sail home tomorrow, and he tells them that the Achaeans will not take Ilion.\n\nOld Phoinix, who raised him, pleads with tears and tells the tale of Meleagros, who refused to fight until it was too late to gain the gifts. Ajax speaks bluntly of his hard heart. Achilles softens only so far as to say that he will not think of fighting until Hector reaches the ships of the Myrmidons. Phoinix stays with him; the others return with the answer, and Diomedes says that they should let him be."
     },
     {
       "id": "event-10",
@@ -1302,7 +1311,8 @@
           "role": "spy caught",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "Agamemnon cannot sleep for worry. He rises and, with Menelaos, wakes the other chiefs, and they go out to the sentries by the ditch. Nestor asks whether anyone will dare to slip into the Trojan camp and learn their plans. Diomedes offers to go and chooses Odysseus as his companion; they borrow armour and set out in the dark, cheered by a heron that Athena sends crying on their right.\n\nOn the Trojan side Hector has asked the same question, and a man named Dolon, ugly but swift of foot, offers to spy on the ships for the reward of Achilles' horses. Odysseus and Diomedes hear him coming, let him pass, then run him down. Trembling, Dolon tells them all he knows: where Hector holds council, how the allies are camped, and that the Thracians under King Rhesus have just arrived with the finest horses he has ever seen. Then Diomedes kills him.\n\nThe two go on to the Thracian camp. Diomedes kills twelve sleeping men and Rhesus himself, while Odysseus drags the bodies aside and leads the white horses out. Athena warns them to go back, and they ride to the ships, where Nestor and the others welcome them with joy."
     },
     {
       "id": "event-11",
@@ -1331,7 +1341,8 @@
           "role": "king wounded",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "At dawn Agamemnon puts on his splendid armour and leads the Achaeans out. This is his great day: he cuts down Trojan after Trojan and drives them back across the plain almost to the city. Zeus sends Iris to tell Hector to hold back until he sees Agamemnon wounded and leaving the field, and then to attack.\n\nKoön, son of Antenor, strikes Agamemnon in the arm below the elbow with his spear. Agamemnon goes on fighting while the wound is warm, but when the blood dries the pain becomes too sharp, and he has his charioteer take him back to the ships. Hector sees it and charges.\n\nOne after another the Achaean leaders are put out of the fight. Alexandros shoots Diomedes in the foot; Odysseus, left alone, is wounded and saved only when Ajax and Menelaos come to him; the healer Machaon is struck by an arrow and Nestor carries him from the field. Ajax gives ground slowly, like a lazy ass that boys drive out of a field.\n\nAchilles, watching from his ship, sends Patroclus to ask who the wounded man is. In Nestor's hut the old man tells a long tale of his own youth and begs Patroclus to move Achilles, or at least to lead the Myrmidons out himself. On his way back Patroclus finds the wounded Eurypylos and stays to dress his wound."
     },
     {
       "id": "event-12",
@@ -1360,7 +1371,8 @@
           "role": "leader of the assault",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "The Achaeans are penned behind their wall and ditch. The Trojan horses balk at the edge of the trench, and Polydamas advises Hector to leave the chariots there and attack on foot. Hector agrees, and the Trojans form five columns against the wall.\n\nAs they are about to cross, an eagle flies over them holding a blood-red snake, which bites it and is dropped among the Trojans. Polydamas reads it as a warning and urges them to turn back. Hector answers angrily that he trusts the counsel of Zeus, not birds: one omen is best, to fight for one's country.\n\nThe two Ajaxes go along the wall heartening the defenders, and stones fly thick as snow. The Lycian Sarpedon tells his comrade Glaukos that the honour they receive at home obliges them to fight in the front rank, and he tears down part of the battlement. At last Hector lifts a huge stone, hurls it at the gate and breaks the bars. He leaps through with fire in his eyes, and the Trojans pour over the wall and through the gate while the Achaeans flee to their ships."
     },
     {
       "id": "event-13",
@@ -1389,7 +1401,8 @@
           "role": "god who helps",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "Zeus, satisfied that the Trojans have reached the ships, turns his eyes away to distant lands. Poseidon, watching from the peak of Samothrace and angry with Zeus for favouring the Trojans, comes down to the sea, harnesses his horses and drives over the waves to the Achaean camp.\n\nThere, in the likeness of the seer Kalkhas, he strikes the two Ajaxes with his staff and fills them with strength, then goes among the other Argives urging them to stand. The Achaeans close their ranks and hold Hector at bay. Idomeneus, the Cretan leader, and his squire Meriones fight with great courage, and many fall on both sides around the ships; Menelaos too kills men in the press.\n\nOn the Trojan side Polydamas advises Hector to call the best men together and decide whether to press on. Hector goes along the line looking for his captains, finds many dead or wounded, and rebukes Alexandros, who answers him mildly. Ajax challenges Hector, an eagle appears on the right, and with a great shout the battle goes on."
     },
     {
       "id": "event-14",
@@ -1428,12 +1441,13 @@
           "role": "god beguiled",
           "presence": "mentioned_only"
         }
-      ]
+      ],
+      "telling": "Nestor, hearing the noise of battle, goes out and meets the wounded kings, Agamemnon, Diomedes and Odysseus, coming up from the ships. Agamemnon once more proposes to launch the ships and flee by night. Odysseus rebukes him sharply, and Diomedes suggests that, though wounded, they go and encourage the others. Poseidon, disguised as an old man, gives Agamemnon fresh heart.\n\nHera, seeing Poseidon at work and Zeus watching from Ida, makes a plan. She bathes, anoints herself, puts on her finest robe and jewels, and asks Aphrodite for the embroidered girdle that holds all the power of love, pretending she wants to reconcile Oceanus and Tethys. Then she goes to Sleep on Lemnos and wins him over by promising him one of the Graces for his wife.\n\nOn Mount Ida Zeus sees her and is seized with desire. He draws her into his arms inside a golden cloud, and afterwards falls asleep. Sleep hurries to tell Poseidon, who leads the Achaeans openly. Ajax strikes Hector on the chest with a great stone; Hector falls and is carried senseless from the field, and the Trojans are driven back in rout."
     },
     {
       "id": "event-15",
       "label": "Fire to the ships",
-      "summary": "Zeus gives glory to Hector and lets him throw fire upon the ships.",
+      "summary": "Zeus gives glory to Hector, who lays hold of a ship’s stern and calls for fire.",
       "order": 15,
       "orderBasis": "narrative",
       "sourceIds": [
@@ -1462,7 +1476,8 @@
           "role": "god who grants",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "Zeus wakes on Ida and sees the Trojans in flight and Hector lying stunned. He turns on Hera in fury, and she swears that Poseidon acted on his own. Zeus sends Iris to order Poseidon out of the battle; Poseidon protests that he is Zeus' equal, but yields. Apollo is sent to restore Hector.\n\nApollo breathes strength into Hector, who rises and leads the Trojans forward again, while the god goes before them holding the aegis. The Achaeans lose heart. Apollo kicks down the bank of the ditch and the wall as a child knocks down a sandcastle, and the Trojans drive their chariots up to the ships.\n\nNow Zeus gives the glory to Hector. Teucer's bowstring snaps in his hands as he aims at him. Ajax strides from deck to deck with a long pike, shouting to the Argives to fight for their lives with their backs to the sea. Hector lays hold of the stern of a ship and calls to the Trojans to bring fire, and Ajax, driven back step by step, stabs at every man who comes near with a torch."
     },
     {
       "id": "event-16",
@@ -1501,7 +1516,8 @@
           "role": "friend",
           "presence": "mentioned_only"
         }
-      ]
+      ],
+      "telling": "Patroclus comes to Achilles weeping and tells him how many of the best Achaeans lie wounded. If Achilles will not fight, he says, let him lend Patroclus his armour, so that the Trojans may take him for Achilles and draw back. Achilles agrees, but warns him to drive the Trojans from the ships and then return, and not to go on against the city. Just then fire blazes up on the ship where Ajax could no longer hold out, and Achilles urges him to make haste.\n\nPatroclus arms in Achilles' armour, all but the great spear, and leads out the Myrmidons. The Trojans break at the sight, the fire is put out, and he chases them across the plain, killing many. He meets and kills Sarpedon, son of Zeus; Zeus weeps drops of blood and has Apollo carry the body to Lycia by Sleep and Death.\n\nForgetting Achilles' warning, Patroclus pursues the Trojans to the walls. Three times he climbs them, and three times Apollo thrusts him back. He kills Hector's charioteer Kebriones. Then Apollo, unseen in the mist, strikes him on the back: his helmet rolls in the dust, his spear breaks and his armour falls from him. Euphorbos wounds him, and Hector, seeing him stagger back, comes straight at him through the ranks and drives his spear into his belly."
     },
     {
       "id": "event-17",
@@ -1540,7 +1556,8 @@
           "role": "body fought over",
           "presence": "mentioned_only"
         }
-      ]
+      ],
+      "telling": "Menelaos stands over the body of Patroclus like a cow over her first calf. Euphorbos claims the spoils, and Menelaos kills him. Then Hector comes up with the Trojans, and Menelaos, unable to hold out alone, goes to fetch Ajax. Hector strips Achilles' armour from the body and is about to drag it away, but gives way before Ajax.\n\nGlaukos accuses Hector of cowardice for leaving the body, and Hector puts on Achilles' armour and calls the Trojans back. Zeus, pitying him, makes the armour fit him. The fight around the body becomes fierce; Zeus spreads a mist over the place where the best men are fighting, and both sides pull at the corpse like men stretching a hide.\n\nApart from the battle Achilles' horses stand weeping for their charioteer, and Automedon drives them back into the fight. Athena and Apollo urge on the two sides. Menelaos sends Antilokhos running to tell Achilles that Patroclus is dead. Then Menelaos and Meriones lift the body on their shoulders and carry it towards the ships, while the two Ajaxes hold back the Trojans behind them."
     },
     {
       "id": "event-18",
@@ -1574,7 +1591,8 @@
           "role": "hero",
           "presence": "mentioned_only"
         }
-      ]
+      ],
+      "telling": "Antilokhos brings Achilles the news. A dark cloud of grief falls on him; he pours dust on his head and lies weeping in the ashes, and his mother Thetis hears his cry in the depths of the sea and comes with her sister nymphs. He tells her that he no longer wishes to live unless Hector pays for Patroclus. She tells him that his armour is lost and that he must not go into battle until she brings him new arms from Hephaestus.\n\nHera sends Iris to tell him to show himself. Unarmed, with Athena's fire blazing round his head, he goes to the trench and shouts three times. The Trojans are thrown into panic, and the Achaeans carry Patroclus' body out of the fight. That evening Polydamas urges the Trojans to withdraw into the city, but Hector refuses and they camp on the plain. In the Achaean camp Achilles mourns over the body and vows not to bury Patroclus until he has brought back Hector's armour and head.\n\nThetis goes to Hephaestus, who welcomes her gratefully and sets to work at his bellows. He forges a shield great and strong, and on it the earth, the sky and the sea, the sun and moon and stars, a city at peace with a wedding and a lawsuit, a city at war, ploughing, harvest, a vineyard, cattle attacked by lions, sheep, a dance, and round the rim the river of Oceanus. He makes a breastplate, a helmet and greaves as well, and Thetis carries them down from Olympus."
     },
     {
       "id": "event-19",
@@ -1608,7 +1626,8 @@
           "role": "king",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "At dawn Thetis brings the armour to her son, who finds him lying over Patroclus. The Myrmidons cannot bear to look at it, but Achilles' anger grows as he gazes. His mother promises to keep the body from decay, and tells him to call the Achaeans to assembly and renounce his anger.\n\nAchilles calls them together and says that the quarrel over a girl has done harm only to the Achaeans and pleasure to Hector; let it be in the past. The army rejoices. Agamemnon answers that he was not to blame but Zeus and Fate and Atê, the goddess of blindness, who once deceived even Zeus; he offers all the promised gifts. Achilles wants to go into battle at once, but Odysseus insists that the men must first eat.\n\nThe gifts are brought, Briseis among them, and Agamemnon swears over a boar that he never touched her. Briseis, seeing Patroclus dead, throws herself on the body and mourns him, who was always kind to her. Achilles refuses food, and Athena secretly fills him with nectar and ambrosia. He arms in the new armour, takes up his father's great spear, mounts his chariot and with a loud cry drives to the front."
     },
     {
       "id": "event-20",
@@ -1637,7 +1656,8 @@
           "role": "god who gives the word",
           "presence": "acts_in_selected_scenes"
         }
-      ]
+      ],
+      "telling": "Zeus calls all the gods to Olympus, even the rivers and the nymphs, and gives them leave to go down and help whichever side they wish; he himself will sit and watch. Hera, Athena, Poseidon, Hermes and Hephaestus go to the ships; Ares, Apollo, Artemis, Leto, Xanthos and Aphrodite to the Trojans. Zeus thunders, Poseidon shakes the earth, and the gods face one another across the field.\n\nApollo urges Aeneas to stand against Achilles. The two meet, and Achilles taunts him; Aeneas answers with the long story of his descent from Zeus through Dardanos. They throw their spears, and Aeneas lifts a huge stone, but Poseidon, pitying him, spreads a mist over Achilles' eyes and sweeps Aeneas away to the edge of the battle.\n\nApollo warns Hector not to face Achilles in the front ranks. Achilles kills many Trojans, among them Polydoros, Priam's youngest son. Hector can bear it no longer and comes at him; Athena turns Hector's spear back with a breath, and Apollo hides Hector in a thick mist. Achilles then storms on across the plain, killing all in his way, like a fire raging through a dry forest."
     },
     {
       "id": "event-21",
@@ -1671,7 +1691,8 @@
           "role": "river",
           "presence": "setting"
         }
-      ]
+      ],
+      "telling": "At the ford of the Xanthos Achilles splits the fleeing Trojans: half run across the plain towards the city, half are driven into the deep river. He leaves his spear on the bank and leaps in with his sword, and the water reddens with blood. He takes twelve young men alive to be killed for Patroclus. He meets Lykaon, a son of Priam whom he had once captured and sold, and, deaf to his pleading, kills him and throws him into the stream.\n\nThe river, choked with bodies, rises in anger and speaks to him, and when Achilles will not stop, it surges after him in a great wave. He flees across the plain with the flood at his heels, until Poseidon and Athena come to reassure him. The Simois joins the Xanthos, but Hera sends Hephaestus, whose fire burns the plain, the trees and the river itself until the Xanthos begs for mercy.\n\nThen the gods fight among themselves: Athena fells Ares with a stone and strikes down Aphrodite; Poseidon challenges Apollo, who declines to fight his uncle over mortals; Hera boxes Artemis' ears with her own bow. Priam has the gates opened for the fleeing army. The Trojan Agenor stands against Achilles, and Apollo, taking Agenor's shape, draws Achilles away in pursuit while the Trojans crowd into the city."
     },
     {
       "id": "event-22",
@@ -1710,7 +1731,8 @@
           "role": "setting",
           "presence": "setting"
         }
-      ]
+      ],
+      "telling": "The Trojans have taken refuge in the city; only Hector stays outside the Scaean gates. Priam, seeing Achilles coming across the plain, begs his son to come inside, and Hecuba bares her breast and pleads with him. Hector will not listen. He thinks of how Polydamas warned him and how he would be shamed, and wonders whether he could still bargain with Achilles; then he knows that he cannot.\n\nWhen Achilles comes near, Hector is seized with fear and runs. Three times they race around the walls of Troy, past the springs where the Trojan women used to wash their clothes in peacetime. Zeus lifts his golden scales, and Hector's doom sinks down to Hades; Apollo leaves him. Athena, in the form of his brother Deiphobos, persuades Hector to stand and fight together with her.\n\nHector asks that the winner give back the loser's body; Achilles refuses any pact. Achilles' spear misses, and Athena secretly returns it to him. Hector's spear rebounds from the divine shield, and he calls to Deiphobos for another, but there is no one there. He draws his sword and charges, and Achilles drives his spear through the gap at his throat. Dying, Hector begs him again to return his body for ransom, and Achilles refuses.\n\nAchilles strips the armour, pierces Hector's ankles, ties him to his chariot and drags him in the dust before the city. Priam and Hecuba cry out from the walls. Andromache, at her loom, hears the wailing, runs to the wall, sees her husband dragged away and faints, then mourns for him and for their son."
     },
     {
       "id": "event-23",
@@ -1744,7 +1766,8 @@
           "role": "the dead honoured",
           "presence": "mentioned_only"
         }
-      ]
+      ],
+      "telling": "Back at the ships, Achilles and the Myrmidons drive their chariots three times around Patroclus' body, mourning, and Achilles lays Hector face down in the dust beside the bier. That night the ghost of Patroclus comes to him in sleep and asks to be buried quickly so that he may pass the gates of Hades. Achilles reaches out to embrace him, but the ghost vanishes like smoke.\n\nAt dawn the men bring wood from Mount Ida and build a great pyre. Achilles cuts off a lock of his hair and puts it in his friend's hands; he kills sheep, cattle, horses, two of Patroclus' dogs and the twelve Trojan captives and lays them on the pyre. Aphrodite and Apollo keep Hector's body from harm. The fire will not burn until Achilles prays to the winds; it blazes all night, and in the morning they gather the bones into a golden urn and raise a mound.\n\nThen Achilles brings prizes from the ships and holds games. In the chariot race Diomedes wins, Antilokhos edges past Menelaos by a reckless trick and later yields him the prize, and the fallen Eumelos is given a gift as well. There follow boxing, which Epeios wins, wrestling between Ajax and Odysseus, which ends in a draw, a footrace that Odysseus wins when Ajax son of Oileus slips, a fight in armour, the throwing of an iron mass, archery, which Meriones wins, and the spear, whose prize Achilles gives to Agamemnon without a contest."
     },
     {
       "id": "event-24",
@@ -1783,7 +1806,8 @@
           "role": "son mourned",
           "presence": "mentioned_only"
         }
-      ]
+      ],
+      "telling": "The games are over, but Achilles cannot sleep for grief. Each dawn he drags Hector's body three times around Patroclus' tomb, and Apollo keeps it unmarred. On the twelfth day the gods quarrel over it, and Zeus sends for Thetis and tells her that Achilles must accept a ransom and give the body back. At the same time Iris tells Priam to go to the ships with gifts, alone but for one herald.\n\nHecuba is terrified, but Priam loads a wagon with robes, gold and a precious cup, drives off his surviving sons with angry words, and sets out by night with the herald Idaios. Hermes meets them in the form of a young Myrmidon, guides them past the sentries and opens the gate of Achilles' hut. Priam enters unseen, clasps Achilles' knees and kisses the terrible hands that killed so many of his sons.\n\nHe asks Achilles to remember his own father, Peleus. Both men weep, one for his son, the other for his father and for Patroclus. Achilles raises the old man, has the body washed and anointed, lifts it onto the wagon himself, and persuades Priam to eat with him. He grants a truce of eleven days for the funeral. Before dawn Hermes wakes Priam and leads him out of the camp.\n\nCassandra sees her father returning with the body and calls the city out. Andromache, Hecuba and Helen in turn lament over Hector. For nine days the Trojans gather wood; on the tenth they burn the body, then gather his bones into a golden urn, bury it and raise a mound, and hold the funeral feast in Priam's palace."
     }
   ],
   "media": []
