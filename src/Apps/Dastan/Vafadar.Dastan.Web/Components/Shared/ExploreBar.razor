@@ -145,6 +145,10 @@
             views.Add(View(ExplorationView.Pictures, "pictures", "View_Pictures"));
         }
 
+        // The sources of what is said of the name (D-110, a view of the UI handoff v1): a page of its own, so it is
+        // never the view that is shown here; the way back leads to the view it was opened from.
+        views.Add(new ViewBar.View("scroll", T["View_Sources"], EvidenceAddress.Of(Site.Collection, State.Subject, Address(State, State.View)), false));
+
         _views = views;
 
         // The chart of time is told its years by its own tools; every other view of a name asks here.

@@ -4,6 +4,9 @@ Changes a visitor or the owner can notice, newest first. Technical decisions are
 
 ## Unreleased
 
+- The start offers one story to begin with, with a painting of it on the public site and one warm button to read it
+  step by step.
+- Every name now has "Sources" among its views: the page of what supports what is said of it.
 - The head of every page is a dark band with the logo in white, and a search field to type in at once. Its ways are
   now Discover, Stories, Timelines and Collections; your people, what you kept and your account are behind "My
   space". On a phone the ways are behind a menu button instead of a bar at the foot of the window.

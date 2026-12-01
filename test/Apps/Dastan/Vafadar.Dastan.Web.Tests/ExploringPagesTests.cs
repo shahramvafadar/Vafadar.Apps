@@ -38,8 +38,13 @@ public sealed class ExploringPagesTests(DemoSite site) : IClassFixture<DemoSite>
         var page = await (await Reader()).Get($"/en/{Rostam}{view}");
 
         Assert.Equal(HttpStatusCode.OK, page.Status);
-        Assert.Equal([(Rostam, shown == 0), ($"{Rostam}/connections", shown == 1), ($"{Rostam}/family", shown == 2), ($"{Rostam}/gallery", shown == 3)], Views(page));
-        Assert.Contains("Overview Connections Family Pictures", Words(Regex.Match(page.Main, "<nav class=\"view-bar\".*?</nav>", RegexOptions.Singleline).Value), StringComparison.Ordinal);
+        // The views of the name, then its sources (D-110): a page of their own, never the one that is shown.
+        var views = Views(page);
+        Assert.Equal([(Rostam, shown == 0), ($"{Rostam}/connections", shown == 1), ($"{Rostam}/family", shown == 2), ($"{Rostam}/gallery", shown == 3)], views[..4]);
+        Assert.StartsWith($"{Story}/evidence/entity/character-rostam?from=", views[4].Address, StringComparison.Ordinal);
+        Assert.False(views[4].Shown);
+        Assert.Equal(5, views.Length);
+        Assert.Contains("Overview Connections Family Pictures Sources", Words(Regex.Match(page.Main, "<nav class=\"view-bar\".*?</nav>", RegexOptions.Singleline).Value), StringComparison.Ordinal);
         Assert.Empty(Chosen(page));
         Assert.DoesNotContain("explore-aside", page.Main, StringComparison.Ordinal);
     }
@@ -77,7 +82,7 @@ public sealed class ExploringPagesTests(DemoSite site) : IClassFixture<DemoSite>
 
         // The page is still the page of the first name, and every view is led to with what is chosen.
         Assert.Contains("<h1>Connections of Rostam</h1>", chosen.Main, StringComparison.Ordinal);
-        Assert.All(Views(chosen), view => Assert.EndsWith("?sel=character-zal", view.Address, StringComparison.Ordinal));
+        Assert.All(Views(chosen).Where(view => !view.Address.Contains("/evidence/", StringComparison.Ordinal)), view => Assert.EndsWith("?sel=character-zal", view.Address, StringComparison.Ordinal));
         Assert.DoesNotContain("sel=character-zal#chosen\">Look closer", chosen.Main, StringComparison.Ordinal);
 
         // The three acts: the other name in the middle of the same view, its page, and nothing chosen.

@@ -47,24 +47,36 @@
         <TopicWays Shown="@([.. shown.Select(entry => entry.Collection)])" />
     </section>
 
-    @* Three ways in (review F08), each from what the library really holds and this visitor may see: a story to read
+    @* One story to begin with (D-110, from the UI handoff v1): a picture of its own collection – or, without one,
+       the words alone on their ground, never an empty frame –, its name, what it is about, and one main action in
+       the warm colour that only this action has on the page. It opens the story at its first step. *@
+    @if (_featured is var (featuredSite, featuredProfile, featuredAddress, featuredImage))
+    {
+        <section class="@(featuredImage is null ? "featured-journey without-picture" : "featured-journey")" aria-labelledby="featured-journey">
+            @if (featuredImage is not null)
+            {
+                <figure class="featured-picture">
+                    <img src="@MediaAddress.File(featuredSite.Collection, featuredImage.Id)" srcset="@MediaAddress.SourceSet(featuredSite.Collection, featuredImage, file => featuredSite.ContentFile(file) is not null)" sizes="(min-width: 64rem) 50vw, 100vw" alt="@Visitor.Text(featuredImage.AltText ?? featuredImage.Label).Value" />
+                    <figcaption><Loc Text="featuredImage.Label" /></figcaption>
+                </figure>
+            }
+            <div class="featured-words">
+                <p class="way-kind">@T["Discover_Featured_Kind"]</p>
+                <h2 id="featured-journey"><a href="@featuredAddress"><Loc Text="featuredProfile.Entity.Label" /></a></h2>
+                <p class="lead"><Loc Text="featuredProfile.Entity.Summary" /></p>
+                <p class="actions"><a class="action warm" href="@featuredAddress"><Icon Name="story" /><span>@T["Story_ReadStepByStep"]</span><span class="visually-hidden"> – @Visitor.Text(featuredProfile.Entity.Label).Value</span></a></p>
+            </div>
+        </section>
+    }
+
+    @* Further ways in (review F08), each from what the library really holds and this visitor may see: a story to read
        from its first step, a comparison of what happened at the same time, and a picture that leads into its
        collection. A way the library cannot offer is not shown – no card stands for something the site does not have. *@
-    @if (_story is not null || _comparison is not null || _picture is not null)
+    @if (_comparison is not null || _picture is not null)
     {
         <section class="ways-in" aria-labelledby="ways-in">
-            <h2 id="ways-in">@T["Discover_WaysIn"]</h2>
+            <h2 id="ways-in">@T["Discover_Onward"]</h2>
             <ul class="cards ways" role="list">
-                @if (_story is var (storySite, storyProfile, storyAddress))
-                {
-                    <li class="card way">
-                        <ProfilePicture Profile="storyProfile" Collection="@storySite.Collection" />
-                        <p class="way-kind">@T["Discover_Way_Story"]</p>
-                        <h3><a href="@storyAddress"><Loc Text="storyProfile.Entity.Label" /></a></h3>
-                        <p><Loc Text="storyProfile.Entity.Summary" /></p>
-                        <p class="actions"><a class="action" href="@storyAddress"><Icon Name="story" /><span>@T["Story_ReadStepByStep"]</span><span class="visually-hidden"> – @Visitor.Text(storyProfile.Entity.Label).Value</span></a></p>
-                    </li>
-                }
                 @if (_comparison is { } comparison)
                 {
                     <li class="card way">
@@ -200,7 +212,7 @@
     private const int MostComparisons = 3;
 
     // The three ways in, as far as the library offers them to this visitor.
-    private (DastanSite Site, NodeProfile Profile, string Address)? _story;
+    private (DastanSite Site, NodeProfile Profile, string Address, MediaItem? Image)? _featured;
     private Comparison? _comparison;
     private (DastanSite Site, MediaItem Item)? _picture;
 
@@ -219,9 +231,15 @@
                 continue;
             }
 
-            if (_story is null && seen.Stories.FirstOrDefault() is { } story && seen.Profile(story) is { } told && seen.Story(story) is { Steps.IsEmpty: false })
+            // The story to begin with: the first that tells steps and has a picture of its own collection; without
+            // such a one, the first that tells steps at all, with its words alone.
+            if (seen.Stories.FirstOrDefault() is { } story && seen.Profile(story) is { } told && seen.Story(story) is { Steps.IsEmpty: false })
             {
-                _story = (site, told, $"{StoryAddress.Of(site, Visitor, story)}?step=1#reading");
+                var ownPicture = seen.Media.FirstOrDefault(item => item.Kind == MediaKind.Image && site.ContentFile(item.File) is not null);
+                if (_featured is null || (_featured.Value.Image is null && ownPicture is not null))
+                {
+                    _featured = (site, told, $"{StoryAddress.Of(site, Visitor, story)}?step=1#reading", ownPicture);
+                }
             }
 
             if (_picture is null && seen.Media.FirstOrDefault(item => item.Kind == MediaKind.Image && site.ContentFile(item.File) is not null) is { } image)

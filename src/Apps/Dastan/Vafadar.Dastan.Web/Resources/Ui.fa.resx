@@ -4842,4 +4842,13 @@
   <data name="Topic_Count_One" xml:space="preserve">
     <value>{0} مجموعه</value>
   </data>
+  <data name="Discover_Featured_Kind" xml:space="preserve">
+    <value>قصه‌ای برای آغاز</value>
+  </data>
+  <data name="Discover_Onward" xml:space="preserve">
+    <value>راه‌های دیگر</value>
+  </data>
+  <data name="View_Sources" xml:space="preserve">
+    <value>منابع</value>
+  </data>
 </root>
