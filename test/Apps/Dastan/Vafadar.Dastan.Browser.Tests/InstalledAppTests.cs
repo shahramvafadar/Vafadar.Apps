@@ -101,7 +101,9 @@ public sealed class InstalledAppTests(BrowserSite site) : IClassFixture<BrowserS
         await page.Locator("form[action='/preferences/offline'] button").ClickAsync();
         await page.WaitForFunctionAsync("() => navigator.serviceWorker.getRegistrations().then(all => all.length === 0)");
         await page.WaitForFunctionAsync("() => caches.keys().then(names => names.every(name => !name.startsWith('dastan-')))");
-        Assert.Null(await page.Locator("html").GetAttributeAsync("data-offline"));
+        // The page sent back by the second click may arrive after the worker is gone (WebKit in CI, 2026-12-01):
+        // waited for, not read at once.
+        await page.WaitForFunctionAsync("() => document.documentElement.getAttribute('data-offline') === null");
 
         // Read, the note is not shown again.
         await page.Locator(".storage-notice button").ClickAsync();
