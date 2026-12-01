@@ -48,9 +48,11 @@ public sealed partial class ProfileFactsReaderTests
     }
 
     [Theory]
-    [InlineData("upper", "upper", "center")]
-    [InlineData("bottom right", "bottom", "right")]
-    public void A_wide_head_is_read_with_its_band_and_side(string written, string band, string side)
+    [InlineData("upper", 25, "center")]
+    [InlineData("bottom right", 100, "right")]
+    [InlineData("35", 35, "center")]
+    [InlineData("0 left", 0, "left")]
+    public void A_wide_head_is_read_with_its_band_and_side(string written, int band, string side)
     {
         var catalogue = SampleFiles.Read(sample =>
         {
@@ -66,6 +68,9 @@ public sealed partial class ProfileFactsReaderTests
     [InlineData("character-rostam", "upper", null, "cinematic needs a picture")]
     [InlineData("character-rostam", "above", "media-met-452419", "cinematic above is not understood")]
     [InlineData("character-rostam", "upper sideways", "media-met-452419", "cinematic upper sideways is not understood")]
+    [InlineData("character-rostam", "33", "media-met-452419", "cinematic 33 is not understood")]
+    [InlineData("character-rostam", "105", "media-met-452419", "cinematic 105 is not understood")]
+    [InlineData("character-rostam", "-5", "media-met-452419", "cinematic -5 is not understood")]
     [InlineData("place-zabul", "upper", "media-met-452419", "cinematic is for the page of a person")]
     public void A_wide_head_that_cannot_be_shown_is_refused(string id, string written, string? picture, string problem)
     {

@@ -128,7 +128,7 @@ public sealed class NodeProfilePagesTests(DemoSite site, PublishedSite published
         await late.ReadTo(2);
         var after = Head(await late.Get($"/en/{Story}/entity/character-rostam"));
         Assert.Contains("class=\"identity cinematic", after, StringComparison.Ordinal);
-        Assert.Contains("class=\"cinematic-picture band-upper side-left\"", after, StringComparison.Ordinal);
+        Assert.Contains("class=\"cinematic-picture band-25 side-left\"", after, StringComparison.Ordinal);
         Assert.Contains($"<img src=\"/media/{Story}/{Diagram}/file\"", after, StringComparison.Ordinal);
         Assert.DoesNotContain("alt=\"\"", after, StringComparison.Ordinal);
         Assert.Contains($"href=\"{Story}/media/{Diagram}\"", after, StringComparison.Ordinal);

@@ -1240,11 +1240,28 @@ main:focus {
   background: linear-gradient(to right, rgb(12 18 22 / 0.9), rgb(12 18 22 / 0.6) 45%, rgb(12 18 22 / 0.1) 85%);
 }
 
-.band-top img { object-position: var(--side, 50%) 0%; }
-.band-upper img { object-position: var(--side, 50%) 25%; }
-.band-middle img { object-position: var(--side, 50%) 50%; }
-.band-lower img { object-position: var(--side, 50%) 75%; }
-.band-bottom img { object-position: var(--side, 50%) 100%; }
+/* Where the band shown lies, from the top of the picture to its bottom, in steps of five (D-115). */
+.band-0 img { object-position: var(--side, 50%) 0%; }
+.band-5 img { object-position: var(--side, 50%) 5%; }
+.band-10 img { object-position: var(--side, 50%) 10%; }
+.band-15 img { object-position: var(--side, 50%) 15%; }
+.band-20 img { object-position: var(--side, 50%) 20%; }
+.band-25 img { object-position: var(--side, 50%) 25%; }
+.band-30 img { object-position: var(--side, 50%) 30%; }
+.band-35 img { object-position: var(--side, 50%) 35%; }
+.band-40 img { object-position: var(--side, 50%) 40%; }
+.band-45 img { object-position: var(--side, 50%) 45%; }
+.band-50 img { object-position: var(--side, 50%) 50%; }
+.band-55 img { object-position: var(--side, 50%) 55%; }
+.band-60 img { object-position: var(--side, 50%) 60%; }
+.band-65 img { object-position: var(--side, 50%) 65%; }
+.band-70 img { object-position: var(--side, 50%) 70%; }
+.band-75 img { object-position: var(--side, 50%) 75%; }
+.band-80 img { object-position: var(--side, 50%) 80%; }
+.band-85 img { object-position: var(--side, 50%) 85%; }
+.band-90 img { object-position: var(--side, 50%) 90%; }
+.band-95 img { object-position: var(--side, 50%) 95%; }
+.band-100 img { object-position: var(--side, 50%) 100%; }
 .side-left { --side: 0%; }
 .side-center { --side: 50%; }
 .side-right { --side: 100%; }

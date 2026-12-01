@@ -767,7 +767,7 @@ internal sealed partial class PilotReader(PilotSampleOptions options, List<strin
             cinematic = CinematicHead.Parse(wide);
             if (cinematic is null)
             {
-                record.Problem($"cinematic {wide} is not understood; it is a band – {string.Join(", ", CinematicHead.Bands)} – and, after a blank, a side – {string.Join(", ", CinematicHead.Sides)}.");
+                record.Problem($"cinematic {wide} is not understood; it is a band – {string.Join(", ", CinematicHead.Bands.Keys)}, or a number from 0 to 100 in steps of five – and, after a blank, a side – {string.Join(", ", CinematicHead.Sides)}.");
             }
             else if (picture is null)
             {
