@@ -4851,6 +4851,9 @@
   <data name="View_Sources" xml:space="preserve">
     <value>منابع</value>
   </data>
+  <data name="Chart_SameTime" xml:space="preserve">
+    <value>ردیف‌ها فقط یک مقیاس زمانی مشترک دارند؛ هم‌زمان بودن دو چیز به این معنا نیست که با هم دیدار کرده‌اند، از هم زاده شده‌اند یا بر هم اثر گذاشته‌اند.</value>
+  </data>
   <data name="Chart_Direction_Across" xml:space="preserve">
     <value>جهت زمان: از چپ به راست؛ قدیمی‌تر در چپ، جدیدتر در راست.</value>
   </data>

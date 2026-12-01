@@ -58,4 +58,41 @@ public sealed class ReviewScreenshots(LibraryBrowserSite site) : IClassFixture<L
         await page.Locator(width <= 640 ? "details.site-menu > summary" : "details.site-space > summary").ClickAsync();
         await page.ScreenshotAsync(new PageScreenshotOptions { Path = Path.Combine(folder, $"head-open-{language}-{width}.png") });
     }
+
+    public static TheoryData<string, int> DarkViews => new() { { "en", 375 }, { "fa", 375 }, { "en", 1280 }, { "fa", 1280 } };
+
+    /// <summary>
+    /// The journeys of the execution matrix of the UI handoff v1 (its checklist, 2026-12-01) in the dark theme: the
+    /// light pictures above cover the light theme.
+    /// </summary>
+    [Theory]
+    [MemberData(nameof(DarkViews))]
+    public async Task The_journeys_of_the_handoff_are_photographed_dark(string language, int width)
+    {
+        if (Environment.GetEnvironmentVariable("DASTAN_SCREENSHOTS") is not { Length: > 0 } folder || !LibraryBrowserSite.HasCollections)
+        {
+            return;
+        }
+
+        Directory.CreateDirectory(folder);
+        var page = await site.Visitor(width, dark: true, graph: true);
+        var pages = new (string Name, string Address)[]
+        {
+            ("start", $"/{language}/"),
+            ("library", $"/{language}/library?topic=history"),
+            ("entity", $"/{language}/story-rostam-sohrab/entity/character-rostam"),
+            ("family", $"/{language}/story-rostam-sohrab/entity/character-rostam/family"),
+            ("iran-china-rome-chosen", $"/{language}/compare/iran-china-rome?from=-200&to=700&item=roman-republic#comparison-detail"),
+            ("gallery", $"/{language}/story-reign-bahram-v/gallery"),
+            ("evidence", $"/{language}/story-rostam-sohrab/evidence/entity/character-rostam"),
+            ("unknown", $"/{language}/story-rostam-sohrab/entity/character-nobody"),
+        };
+        foreach (var (name, address) in pages)
+        {
+            await page.GotoAsync(address);
+            await page.WaitForLoadStateAsync(LoadState.NetworkIdle);
+            await page.ScreenshotAsync(new PageScreenshotOptions { Path = Path.Combine(folder, $"dark-{name}-{language}-{width}.png"), FullPage = true });
+            Assert.False(await page.EvaluateAsync<bool>("() => document.documentElement.scrollWidth > window.innerWidth"), $"{address} at {width}: {await page.EvaluateAsync<string>(BrowserSite.WiderThanPage)}");
+        }
+    }
 }

@@ -27,6 +27,16 @@ public sealed class ComparisonDetailTests(DemoSite site) : IClassFixture<DemoSit
         Assert.Contains($"<span class=\"time-ends\" dir=\"ltr\" aria-hidden=\"true\"><span>{earlier}</span><span class=\"time-arrow\"></span><span>{later}</span></span>", WebUtility.HtmlDecode(page.Html), StringComparison.Ordinal);
     }
 
+    [Theory]
+    [InlineData("en", "does not mean they met, descended from or influenced")]
+    [InlineData("fa", "هم‌زمان بودن دو چیز به این معنا نیست که با هم دیدار کرده‌اند")]
+    public async Task The_chart_says_that_the_same_time_is_no_contact(string language, string said)
+    {
+        var page = await site.Visitor().Get($"/{language}/{Address}");
+
+        Assert.Contains(said, WebUtility.HtmlDecode(page.Main), StringComparison.Ordinal);
+    }
+
     [Fact]
     public async Task Without_a_choice_the_panel_says_how_to_choose_and_a_bar_leads_to_its_choice()
     {

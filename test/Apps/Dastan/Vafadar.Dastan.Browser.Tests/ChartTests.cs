@@ -430,6 +430,8 @@ public sealed class ChartTests(BrowserSite site) : IClassFixture<BrowserSite>
                 views.Add(1280, language, dark, string.Empty);
                 views.Add(412, language, dark, "?view=across&scale=4");
                 views.Add(1280, language, dark, "?view=down&from=-300&to=300");
+                views.Add(412, language, dark, "?item=gaugamela#comparison-detail");
+                views.Add(1280, language, dark, "?item=achaemenid#comparison-detail");
             }
         }
 

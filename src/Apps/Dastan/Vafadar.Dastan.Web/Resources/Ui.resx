@@ -4851,6 +4851,9 @@
   <data name="View_Sources" xml:space="preserve">
     <value>Sources</value>
   </data>
+  <data name="Chart_SameTime" xml:space="preserve">
+    <value>The lanes share only a scale of time: that two things stand at the same time does not mean they met, descended from or influenced one another.</value>
+  </data>
   <data name="Chart_Direction_Across" xml:space="preserve">
     <value>Time runs from left to right: earlier on the left, later on the right.</value>
   </data>

@@ -201,4 +201,27 @@ public sealed class FrameBrowserTests(BrowserSite site) : IClassFixture<BrowserS
         await settings.Locator("summary").ClickAsync();
         Assert.False(await settings.Locator(".settings-panel").IsVisibleAsync());
     }
+
+    [Fact]
+    public async Task Where_less_motion_is_asked_for_nothing_moves()
+    {
+        // Checklist of the UI handoff v1 (2026-12-01): the wish of the device for less motion is kept on every
+        // element – no transition, no animation and no smooth scrolling that would take a visible time.
+        var page = await site.Visitor(width: 1280);
+        await page.EmulateMediaAsync(new PageEmulateMediaOptions { ReducedMotion = ReducedMotion.Reduce });
+        await page.GotoAsync("/en/");
+
+        var moving = await page.EvaluateAsync<string[]>(
+            """
+            () => {
+              const seconds = value => Math.max(...value.split(',').map(part => part.trim().endsWith('ms') ? parseFloat(part) / 1000 : parseFloat(part)));
+              return [...document.querySelectorAll('*')].filter(element => {
+                const style = getComputedStyle(element);
+                return seconds(style.transitionDuration) > 0.001 || seconds(style.animationDuration) > 0.001 || style.scrollBehavior === 'smooth';
+              }).map(element => element.outerHTML.slice(0, 120));
+            }
+            """);
+
+        Assert.Empty(moving);
+    }
 }

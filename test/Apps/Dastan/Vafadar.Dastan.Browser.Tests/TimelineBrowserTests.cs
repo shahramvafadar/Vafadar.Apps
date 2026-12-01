@@ -240,6 +240,8 @@ public sealed class TimelineBrowserTests(TimesBrowserSite site) : IClassFixture<
 
         // The moving views say which way time runs on them, from the earlier end on the left (D-111).
         await Assertions.Expect(host.Locator("[data-timeline-live] .time-direction .time-ends")).ToBeVisibleAsync();
+        // So is that the same time is no contact (D-112).
+        await Assertions.Expect(host.Locator("[data-timeline-live] .same-time")).ToBeVisibleAsync();
 
         // A mark shows what it draws in the panel, and is drawn as chosen.
         await Mark(host, "crowning").FocusAsync();

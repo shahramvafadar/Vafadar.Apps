@@ -36,6 +36,10 @@
 
 <p class="meta">@string.Format(CultureInfo.CurrentCulture, T["Chart_Shown"], YearAt(_from), YearAt(_to - 1))</p>
 
+@* Lanes side by side are no claim of contact (checklist of the UI handoff v1, 2026-12-01): said once, beside the
+   chart, in every comparison. *@
+<p class="meta same-time">@T["Chart_SameTime"]</p>
+
 @* Time runs from left to right in every language, Persian too (D-111): said in words, and drawn as the way from
    the earlier to the later end, so that a reader of a page from right to left is not left to guess. *@
 @if (_across is not null)
