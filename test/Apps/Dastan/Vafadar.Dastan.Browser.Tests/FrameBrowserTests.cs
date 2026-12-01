@@ -65,15 +65,15 @@ public sealed class FrameBrowserTests(BrowserSite site) : IClassFixture<BrowserS
         Assert.True(tools.Y < name.Y + name.Height && tools.Y + tools.Height > name.Y, "The settings stand in the row of the name.");
         Assert.True(name.X + name.Width <= ways.X && ways.X + ways.Width <= tools.X + 1, "Name, ways and settings follow each other.");
         Assert.Equal("page", await page.Locator(".site-nav a").First.GetAttributeAsync("aria-current"));
-
-        // The name is the logo (ADR 0026): a drawing as wide as its geometry asks for its height, in the indigo
-        // and the ink of the brand on a light ground, in a link that is named once and can be pressed.
+        // The name is the logo (ADR 0026): a drawing as wide as its geometry asks for its height, in the white
+        // variant of the brand on the dark band of the head, in a link that is named once and can be pressed.
         var logo = (await page.Locator(".wordmark .logo").BoundingBoxAsync())!;
         Assert.Equal(1214d / 346, logo.Width / logo.Height, 0.02);
         Assert.InRange(logo.Height, 24, 40);
         Assert.True(name.Height >= 43.5, $"The logo is pressed in {name.Height} px.");
         Assert.Equal("Dastan", await page.Locator(".wordmark").GetAttributeAsync("aria-label"));
-        Assert.Equal(["rgb(59, 58, 143)", "rgb(28, 27, 46)"], await page.EvaluateAsync<string[]>("[getComputedStyle(document.querySelector('.logo-symbol')).fill, getComputedStyle(document.querySelector('.logo-word')).fill]"));
+        // The head is a dark band in both appearances (UI handoff v1): the logo in it is the white variant of the brand.
+        Assert.Equal(["rgb(255, 255, 255)", "rgb(255, 255, 255)"], await page.EvaluateAsync<string[]>("[getComputedStyle(document.querySelector('.logo-symbol')).fill, getComputedStyle(document.querySelector('.logo-word')).fill]"));
     }
 
     [Theory]

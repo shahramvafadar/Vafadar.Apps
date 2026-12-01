@@ -5,27 +5,60 @@
 */
 
 :root {
-  /* Colour – light. Indigo on warm paper, amber for what needs attention. */
-  --surface: #fbfaf7;
+  /* Colour – light, from the semantic tokens of the UI handoff v1 (2026-12-01): warm ivory to read on, white
+     cards, matte teal for actions, the indigo of the brand for the logo, a deep ink head and a teal foot. Each
+     variable keeps its one meaning; the values changed, not the names the parts use. */
+  --surface: #f7f4ee;
   --surface-raised: #ffffff;
-  --text: #1c1b2e;
-  --text-muted: #56556b;
-  --border: #d9d6e3;
-  --accent: #3b3a8f;
-  --logo-symbol: #3b3a8f;
-  --logo-word: #1c1b2e;
+  --text: #202e3a;
+  --text-muted: #53636b;
+  --border: #d3dcd7;
+  --control-border: #73858a;
+  --accent: #246f69;
+  --accent-hover: #1d5a55;
+  --logo-symbol: #4b448c;
+  --logo-word: #202e3a;
   --accent-text: #ffffff;
-  --focus: #b45309;
-  --mark: #92400e;
+  --focus-base: #4b448c;
+  --focus-on-dark: #f3c574;
+  --focus: var(--focus-base);
+  --mark: #78501b;
+
+  /* The surfaces of the frame and the warm emphasis (ochre) for the one main action of a page. */
+  --brand: #4b448c;
+  --header-bg: #233647;
+  --header-text: #f7f4ee;
+  --footer-bg: #205d62;
+  --footer-text: #f7f4ee;
+  --warm: #d9ab57;
+  --warm-hover: #c99a45;
+  --on-warm: #242b34;
+
+  /* The ways in by subject: a ground, its words and its line, always used together. */
+  --topic-cosmos: #eeeaf8;
+  --topic-cosmos-text: #57457e;
+  --topic-cosmos-stroke: #756296;
+  --topic-life: #edf2e8;
+  --topic-life-text: #3d6044;
+  --topic-life-stroke: #53775c;
+  --topic-history: #f8ebd1;
+  --topic-history-text: #7d541f;
+  --topic-history-stroke: #9d6b2b;
+  --topic-culture: #fae8e3;
+  --topic-culture-text: #8e473e;
+  --topic-culture-stroke: #ac6053;
+  --topic-people: #e3f0ed;
+  --topic-people-text: #236b65;
+  --topic-people-stroke: #33857d;
 
   /* Grown in step 20.5 (ADR 0024). Each has one meaning: a ground that lies lower than the page – a band, the
      place of a picture that is not there –; the ground of what is chosen; what went wrong; what is in order. */
-  --surface-sunken: #f2efe7;
-  --accent-soft: #e8e7fa;
-  --danger: #b42318;
-  --ok: #1d6f42;
-  --shadow-1: 0 1px 2px rgb(28 27 46 / 0.08), 0 1px 1px rgb(28 27 46 / 0.04);
-  --shadow-2: 0 8px 24px rgb(28 27 46 / 0.14);
+  --surface-sunken: #ede9e1;
+  --accent-soft: #e3f0ed;
+  --danger: #9d3932;
+  --ok: #355f43;
+  --shadow-1: 0 1px 2px rgb(32 46 58 / 0.08), 0 1px 1px rgb(32 46 58 / 0.04);
+  --shadow-2: 0 8px 24px rgb(32 46 58 / 0.14);
 
   /* Type. A step is 1.2 times the one below; the page title grows with the window. */
   --font-latin: "Inter", "Segoe UI Variable Text", "Segoe UI", system-ui, -apple-system, "Roboto", "Noto Sans", "Helvetica Neue", Arial, sans-serif;
@@ -72,47 +105,100 @@
   }
 }
 
-/* Colour – dark, for a visitor who chose it … */
+/* Colour – dark, for a visitor who chose it: the blue charcoal of the UI handoff v1, with raised surfaces that
+   stay apart from the page – not a flat black field … */
 :root[data-theme="dark"] {
-  --surface: #121212;
-  --surface-raised: #1e1e1e;
-  --text: #ededed;
-  --text-muted: #b4b4b4;
-  --border: #3d3d3d;
-  --accent: #d4d4d4;
+  --surface: #14242c;
+  --surface-raised: #1c3039;
+  --text: #f4f1e9;
+  --text-muted: #b4c4c8;
+  --border: #3c535d;
+  --control-border: #7b969f;
+  --accent: #83c7be;
+  --accent-hover: #a0d8cf;
   --logo-symbol: #ffffff;
   --logo-word: #ffffff;
-  --accent-text: #121212;
-  --focus: #fbbf24;
-  --mark: #fcd34d;
-  --surface-sunken: #0a0a0a;
-  --accent-soft: #2e2e2e;
-  --danger: #ffb4a8;
-  --ok: #8ee0b0;
+  --accent-text: #123837;
+  --focus-base: #f0c780;
+  --focus-on-dark: #f0c780;
+  --mark: #eacd94;
+  --surface-sunken: #102028;
+  --accent-soft: #213e3d;
+  --danger: #f2b7ad;
+  --ok: #b9d9bd;
   --shadow-1: 0 1px 2px rgb(0 0 0 / 0.5);
   --shadow-2: 0 8px 24px rgb(0 0 0 / 0.6);
+  --brand: #b8adec;
+  --header-bg: #1b3442;
+  --header-text: #f7f4ee;
+  --footer-bg: #184c52;
+  --footer-text: #f7f4ee;
+  --warm: #d9ab57;
+  --warm-hover: #e7bd73;
+  --on-warm: #242b34;
+  --topic-cosmos: #342e4b;
+  --topic-cosmos-text: #d1c5f4;
+  --topic-cosmos-stroke: #b4a0e2;
+  --topic-life: #2a3d31;
+  --topic-life-text: #bed4b3;
+  --topic-life-stroke: #9bbd8a;
+  --topic-history: #453a25;
+  --topic-history-text: #ebd099;
+  --topic-history-stroke: #d5b272;
+  --topic-culture: #472e2e;
+  --topic-culture-text: #e5b0a3;
+  --topic-culture-stroke: #d4998b;
+  --topic-people: #213e3d;
+  --topic-people-text: #addcd4;
+  --topic-people-stroke: #81c2b8;
 }
 
 /* … and for a visitor who made no choice and whose device is dark. Keep the two blocks the same. */
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
-    --surface: #121212;
-    --surface-raised: #1e1e1e;
-    --text: #ededed;
-    --text-muted: #b4b4b4;
-    --border: #3d3d3d;
-    --accent: #d4d4d4;
+    --surface: #14242c;
+    --surface-raised: #1c3039;
+    --text: #f4f1e9;
+    --text-muted: #b4c4c8;
+    --border: #3c535d;
+    --control-border: #7b969f;
+    --accent: #83c7be;
+    --accent-hover: #a0d8cf;
     --logo-symbol: #ffffff;
     --logo-word: #ffffff;
-    --accent-text: #121212;
-    --focus: #fbbf24;
-    --mark: #fcd34d;
-    --surface-sunken: #0a0a0a;
-    --accent-soft: #2e2e2e;
-    --danger: #ffb4a8;
-    --ok: #8ee0b0;
+    --accent-text: #123837;
+    --focus-base: #f0c780;
+    --focus-on-dark: #f0c780;
+    --mark: #eacd94;
+    --surface-sunken: #102028;
+    --accent-soft: #213e3d;
+    --danger: #f2b7ad;
+    --ok: #b9d9bd;
     --shadow-1: 0 1px 2px rgb(0 0 0 / 0.5);
     --shadow-2: 0 8px 24px rgb(0 0 0 / 0.6);
+    --brand: #b8adec;
+    --header-bg: #1b3442;
+    --header-text: #f7f4ee;
+    --footer-bg: #184c52;
+    --footer-text: #f7f4ee;
+    --warm: #d9ab57;
+    --warm-hover: #e7bd73;
+    --on-warm: #242b34;
+    --topic-cosmos: #342e4b;
+    --topic-cosmos-text: #d1c5f4;
+    --topic-cosmos-stroke: #b4a0e2;
+    --topic-life: #2a3d31;
+    --topic-life-text: #bed4b3;
+    --topic-life-stroke: #9bbd8a;
+    --topic-history: #453a25;
+    --topic-history-text: #ebd099;
+    --topic-history-stroke: #d5b272;
+    --topic-culture: #472e2e;
+    --topic-culture-text: #e5b0a3;
+    --topic-culture-stroke: #d4998b;
+    --topic-people: #213e3d;
+    --topic-people-text: #addcd4;
+    --topic-people-stroke: #81c2b8;
   }
 }
 
@@ -151,13 +237,13 @@ html {
 :lang(ckb),
 :lang(ur) {
   font-family: var(--font-arabic);
-  line-height: 1.9;
+  line-height: 1.85;
 }
 
 :lang(en),
 :lang(de) {
   font-family: var(--font-latin);
-  line-height: 1.6;
+  line-height: 1.65;
 }
 
 body {
@@ -186,6 +272,11 @@ p + p {
   margin-block-start: var(--space-3);
 }
 
+/* Running text is read at 18 px (UI handoff v1); controls, names of ways and secondary words keep 16 and 14. */
+main :is(p, dd, blockquote) {
+  font-size: 1.125rem;
+}
+
 /* --- Frame of every page --- */
 
 /* Every page is as wide as its head, and that width is the same on every page (D-108): a wide screen is used,
@@ -212,9 +303,25 @@ main :is(form, fieldset) {
   flex-wrap: wrap;
   align-items: center;
   gap: var(--space-2) var(--space-4);
-  max-inline-size: var(--measure-wide);
+  max-inline-size: none;
   padding-block: var(--space-2);
-  border-block-end: 1px solid var(--border);
+  padding-inline: max(var(--space-4), calc((100% - var(--measure-wide)) / 2 + var(--space-4)));
+  /* A band of its own (UI handoff v1): the way around the site stands apart from what is read. Inside it the
+     focus ring is the warm one that shows on a dark ground; the panel of settings returns to the page's. */
+  background: var(--header-bg);
+  color: var(--header-text);
+  --focus: var(--focus-on-dark);
+}
+
+.site-header .settings-panel {
+  color: var(--text);
+  --focus: var(--focus-base);
+}
+
+/* The logo on the dark band is the white variant of the brand. */
+.site-header .logo-symbol,
+.site-header .logo-word {
+  fill: #ffffff;
 }
 
 .wordmark {
@@ -271,23 +378,29 @@ main :is(form, fieldset) {
   min-block-size: var(--target);
   padding-inline: var(--space-3);
   border-radius: var(--radius);
-  color: var(--text);
+  color: var(--header-text);
   font-weight: 600;
   text-decoration: none;
   cursor: pointer;
 }
 
+.site-header .wordmark {
+  color: var(--header-text);
+}
+
 .site-nav a:hover,
 .account-link:hover,
 .site-settings > summary:hover {
-  background: var(--accent-soft);
+  background: rgb(255 255 255 / 0.1);
 }
 
-/* The way the page lies on: said by its ground and its colour, and to a screen reader by aria-current. */
+/* The way the page lies on: a lighter ground, the warm colour and a line beneath it, and to a screen reader
+   aria-current. */
 .site-nav a[aria-current],
 .account-link[aria-current] {
-  background: var(--accent-soft);
-  color: var(--accent);
+  background: rgb(255 255 255 / 0.12);
+  color: var(--warm);
+  box-shadow: inset 0 -3px 0 var(--warm);
 }
 
 /* How many wait, on the way that leads to them. */
@@ -330,7 +443,7 @@ main :is(form, fieldset) {
 }
 
 .site-settings[open] > summary {
-  background: var(--accent-soft);
+  background: rgb(255 255 255 / 0.12);
 }
 
 .settings-panel {
@@ -371,7 +484,7 @@ main :is(form, fieldset) {
 .theme {
   display: inline-flex;
   justify-self: start;
-  border: 1px solid var(--border);
+  border: 1px solid var(--control-border);
   border-radius: var(--radius);
   overflow: hidden;
 }
@@ -412,8 +525,7 @@ main :is(form, fieldset) {
     flex-wrap: nowrap;
     gap: 0;
     padding-block-end: env(safe-area-inset-bottom, 0px);
-    background: var(--surface-raised);
-    border-block-start: 1px solid var(--border);
+    background: var(--header-bg);
     box-shadow: var(--shadow-2);
   }
 
@@ -436,8 +548,8 @@ main :is(form, fieldset) {
   }
 
   .site-nav a[aria-current] {
-    background: transparent;
-    box-shadow: inset 0 3px 0 var(--accent);
+    background: rgb(255 255 255 / 0.12);
+    box-shadow: inset 0 3px 0 var(--warm);
   }
 
   .site-nav .count {
@@ -478,10 +590,24 @@ main:focus {
 }
 
 .site-footer {
-  padding-block: var(--space-4) var(--space-8);
-  border-block-start: 1px solid var(--border);
+  max-inline-size: none;
+  padding-block: var(--space-6) var(--space-8);
+  padding-inline: max(var(--space-4), calc((100% - var(--measure-wide)) / 2 + var(--space-4)));
+  /* A deliberate end of the page (UI handoff v1): its own surface, in the flow, never over the content. */
+  background: var(--footer-bg);
   font-size: var(--step--1);
-  color: var(--text-muted);
+  color: var(--footer-text);
+  --focus: var(--focus-on-dark);
+}
+
+.site-footer a,
+.site-footer button {
+  color: var(--footer-text);
+}
+
+.site-footer .meta,
+.site-footer .note {
+  color: var(--footer-text);
 }
 
 /* --- Parts --- */
@@ -1816,49 +1942,49 @@ details.explore-years {
 /* The colours of the lanes. Each has a line and a fill; a lane is never told by its colour alone – its name
    stands beside it and in the table. The fills are chosen so that the text of the page is readable on them. */
 :root {
-  --lane-1: #4f56c9;
-  --lane-1-fill: #dfe3ff;
-  --lane-2: #0f766e;
-  --lane-2-fill: #cdeee6;
-  --lane-3: #b45309;
-  --lane-3-fill: #fde9c4;
-  --lane-4: #be123c;
-  --lane-4-fill: #fbdbe3;
-  --lane-5: #4d7c0f;
-  --lane-5-fill: #dcefc9;
-  --lane-6: #7e22ce;
-  --lane-6-fill: #ead9fb;
+  --lane-1: #33857d;
+  --lane-1-fill: #e3f0ed;
+  --lane-2: #9d6b2b;
+  --lane-2-fill: #f8ebd1;
+  --lane-3: #ac6053;
+  --lane-3-fill: #fae8e3;
+  --lane-4: #756296;
+  --lane-4-fill: #eeeaf8;
+  --lane-5: #53775c;
+  --lane-5-fill: #edf2e8;
+  --lane-6: #4b448c;
+  --lane-6-fill: #e9edf8;
 }
 
 :root[data-theme="dark"] {
-  --lane-1: #a5abff;
-  --lane-1-fill: #2b2f6b;
-  --lane-2: #5eead4;
-  --lane-2-fill: #134e48;
-  --lane-3: #fbbf24;
-  --lane-3-fill: #5a3a0c;
-  --lane-4: #fda4af;
-  --lane-4-fill: #5c1f33;
-  --lane-5: #bef264;
-  --lane-5-fill: #2f4a12;
-  --lane-6: #d8b4fe;
-  --lane-6-fill: #46246b;
+  --lane-1: #81c2b8;
+  --lane-1-fill: #213e3d;
+  --lane-2: #d5b272;
+  --lane-2-fill: #453a25;
+  --lane-3: #d4998b;
+  --lane-3-fill: #472e2e;
+  --lane-4: #b4a0e2;
+  --lane-4-fill: #342e4b;
+  --lane-5: #9bbd8a;
+  --lane-5-fill: #2a3d31;
+  --lane-6: #b8adec;
+  --lane-6-fill: #29364f;
 }
 
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
-    --lane-1: #a5abff;
-    --lane-1-fill: #2b2f6b;
-    --lane-2: #5eead4;
-    --lane-2-fill: #134e48;
-    --lane-3: #fbbf24;
-    --lane-3-fill: #5a3a0c;
-    --lane-4: #fda4af;
-    --lane-4-fill: #5c1f33;
-    --lane-5: #bef264;
-    --lane-5-fill: #2f4a12;
-    --lane-6: #d8b4fe;
-    --lane-6-fill: #46246b;
+    --lane-1: #81c2b8;
+    --lane-1-fill: #213e3d;
+    --lane-2: #d5b272;
+    --lane-2-fill: #453a25;
+    --lane-3: #d4998b;
+    --lane-3-fill: #472e2e;
+    --lane-4: #b4a0e2;
+    --lane-4-fill: #342e4b;
+    --lane-5: #9bbd8a;
+    --lane-5-fill: #2a3d31;
+    --lane-6: #b8adec;
+    --lane-6-fill: #29364f;
   }
 }
 
