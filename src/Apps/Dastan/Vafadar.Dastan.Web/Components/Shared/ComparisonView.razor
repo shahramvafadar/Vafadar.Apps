@@ -423,12 +423,14 @@ RenderFragment Lanes(string stage) => Steps(
             }
             else
             {
-                foreach (var source in Comparison.Sources.Where(source => sources.Contains(source.Id)))
-                {
-                    <a href="@(SourceAddress is null ? source.Url.ToString() : SourceAddress(source))" rel="@(SourceAddress is null ? "noopener noreferrer" : null)"><bdi lang="@SourceLanguage" dir="@ForeignText.Direction(SourceLanguage)">@source.Title</bdi></a>
-                    @* A blank between two sources: Razor leaves none between two elements. *@
-                    <text> </text>
-                }
+                @* One source a line: titles in another script than the page, wrapped within one paragraph, were
+                   reordered across their lines (seen in Persian, 2026-12-01: "Senate – LiviusLivius"). *@
+                <ul class="cited">
+                    @foreach (var source in Comparison.Sources.Where(source => sources.Contains(source.Id)))
+                    {
+                        <li><a href="@(SourceAddress is null ? source.Url.ToString() : SourceAddress(source))" rel="@(SourceAddress is null ? "noopener noreferrer" : null)"><bdi lang="@SourceLanguage" dir="@ForeignText.Direction(SourceLanguage)">@source.Title</bdi></a></li>
+                    }
+                </ul>
             }
         </text>;
 
@@ -508,7 +510,7 @@ RenderFragment Lanes(string stage) => Steps(
                 }
 
                 @T[$"Review_{review}"]
-                <span class="chart-summary">@Cited(sources)</span>
+                <div class="chart-summary">@Cited(sources)</div>
             </td>
         </text>;
 }

@@ -82,7 +82,8 @@
                         <a href="@other.Collection"><Loc Text="told!.Subject.Label" /></a>
                         @if (told!.Edition is { } text)
                         {
-                            <span class="meta"> – <Foreign Text="@text.BaseText" /></span>
+                            @* The edition on a line of its own (2026-12-01: a dash between them was left alone on its line). *@
+                            <span class="meta edition"><Foreign Text="@text.BaseText" /></span>
                         }
                         @if (Site.Carried(other, overview.Boundary) is { } carried && carried.CompareTo(told.Boundary) > 0)
                         {

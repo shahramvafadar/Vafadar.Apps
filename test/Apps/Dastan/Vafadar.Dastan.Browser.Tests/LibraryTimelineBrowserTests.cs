@@ -146,3 +146,53 @@ public sealed class LibraryPlacesBrowserTests(LibraryBrowserSite site) : IClassF
         Assert.True(seen > 0, "No collection of the library has a map.");
     }
 }
+
+/// <summary>
+/// A chart of comparison with many events in a lane (D-113): what lasted on rows of its own above what happened
+/// once, the names of events on three rows at most, events beyond them as points or, where too close to tell
+/// apart, one mark with their number that makes the view larger around them – never a staircase of names.
+/// </summary>
+public sealed class LibraryComparisonDensityBrowserTests(LibraryBrowserSite site) : IClassFixture<LibraryBrowserSite>
+{
+    [Theory]
+    [InlineData("fa", 1280)]
+    [InlineData("en", 1280)]
+    [InlineData("fa", 375)]
+    public async Task The_events_of_a_lane_take_three_rows_of_names_and_the_rest_come_together(string language, int width)
+    {
+        if (!LibraryBrowserSite.HasCollections)
+        {
+            return;
+        }
+
+        var page = await site.Visitor(width, graph: true);
+        await page.GotoAsync($"/{language}/compare/iran-china-rome?from=-200&to=700");
+        var host = page.Locator("dastan-timeline");
+        await Assertions.Expect(host).ToHaveAttributeAsync("data-state", "live", new() { Timeout = 30_000 });
+        var view = host.Locator(".tlv-view").First;
+
+        var rows = await view.EvaluateAsync<int[]>(
+            """
+            view => {
+              const svg = view.querySelector('svg');
+              const top = svg.getBoundingClientRect().top;
+              const rules = [...svg.querySelectorAll('line.tlv-rule')].map(rule => rule.getBoundingClientRect().top - top).sort((a, b) => a - b);
+              const names = [...svg.querySelectorAll('a.tlv-mark:not(.tlv-lasting) .tlv-name')].filter(name => name.textContent).map(name => Math.round(name.getBoundingClientRect().top - top));
+              const lanes = rules.map((rule, index) => new Set(names.filter(y => y < rule && y >= (index > 0 ? rules[index - 1] : 0))).size);
+              return lanes;
+            }
+            """);
+        Assert.NotEmpty(rows);
+        Assert.All(rows, count => Assert.InRange(count, 0, 3));
+
+        // Where names are left out, the page says how to read them; a mark of several makes the view larger.
+        var clusters = view.Locator("a.tlv-cluster");
+        Assert.True(await clusters.CountAsync() > 0, "No events came together on this chart.");
+        await Assertions.Expect(view.Locator("[data-view-unnamed]")).ToBeVisibleAsync();
+        var before = await host.EvaluateAsync<double>("host => { const seen = host.views[0].seen; return seen.to - seen.from; }");
+        await clusters.First.ClickAsync();
+        var after = await host.EvaluateAsync<double>("host => { const seen = host.views[0].seen; return seen.to - seen.from; }");
+        Assert.True(after < before, $"The view was {before} wide and is {after}.");
+        Assert.False(await page.EvaluateAsync<bool>("document.documentElement.scrollWidth > window.innerWidth"));
+    }
+}

@@ -610,7 +610,7 @@
     <value>جست‌وجو</value>
   </data>
   <data name="Search_Label" xml:space="preserve">
-    <value>جست‌وجوی یک نام در این قصه</value>
+    <value>جست‌وجوی یک نام در این مجموعه</value>
   </data>
   <data name="Search_Hint" xml:space="preserve">
     <value>نام کسان، جاها و چیزها، تا جایی که خوانده‌اید.</value>
@@ -3716,6 +3716,12 @@
   </data>
   <data name="Timeline_ToLive" xml:space="preserve">
     <value>نمایش نمودار جابه‌جاشدنی</value>
+  </data>
+  <data name="Timeline_Unnamed" xml:space="preserve">
+    <value>جایی که نما برای همهٔ نام‌ها جا ندارد، برخی رویدادها فقط نقطه‌اند و نامشان نوشته نشده است: برای خواندن نام‌ها نما را بزرگ‌تر کنید یا روی نقطه بزنید.</value>
+  </data>
+  <data name="Timeline_Cluster" xml:space="preserve">
+    <value>{0} رویداد در اینجا – برای دیدنِ جداجدای آن‌ها نما را بزرگ‌تر کنید</value>
   </data>
   <data name="Timeline_Keys" xml:space="preserve">
     <value>در هر نما: کلیدهای جهت چپ و راست آن را جابه‌جا می‌کنند، + و − بزرگ‌تر و کوچک‌ترش می‌کنند و 0 همه‌اش را نشان می‌دهد؛ با انگشت یا موشواره جابه‌جا می‌شود و با دو انگشت بزرگ و کوچک. هر نشان پیوندی به سطر خودش در جدول پایین است.</value>

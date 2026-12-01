@@ -37,7 +37,7 @@ it asserts was read; a name alone was not taken as evidence.
 | Navigation, content, tabs and footer distinct | Pass | Screenshots; head, page and footer have their own surfaces (D-109, the colours of the handoff) |
 | Accents purposeful, meaning not by colour alone | Pass | The chosen item of a chart is framed and bold, not only coloured (D-111); review states carry words and marks (`DisputedMark`) |
 | Type hierarchy without shrinking essential text | Pass | Reading text of the handoff (`0e1ff03d`); no text below the small step; the browser fit checks find no clipped text |
-| Theme and language keep the meaningful context | Partly | The language link keeps path and query (`ComparisonDetailTests`, `SiteTests.The_other_language_is_one_link_away_…`); no test returns from a change of theme to a deep page with its query |
+| Theme and language keep the meaningful context | Pass – checked in D-113 | The language link keeps path and query (`ComparisonDetailTests`, `SiteTests.The_other_language_is_one_link_away_…`); a change of the appearance on a comparison with a chosen item stays there (`ChecklistBrowserTests.A_change_of_the_appearance_stays_on_the_page_with_its_choices`) |
 | Search, navigation, account entry, theme and language act | Pass | `SiteFrameTests`, `FrameBrowserTests` (menu, search, "My space", settings) |
 | No floating element styled for the wrong theme | Partly | The panel and the chart are checked in the dark theme; the open head menus are photographed in the light theme only |
 
@@ -47,7 +47,7 @@ it asserts was read; a name alone was not taken as evidence.
 |---|---|---|
 | A search entry, limited starting points, a real onward way | Pass | Search field on every page, five subjects and one story to begin with (D-109, D-110), `TopicWaysTests` |
 | Cards use canonical data, no false verification | Pass | The featured story is the first one of the library with a visible picture (D-110); review states come from the evidence manifest |
-| Open a story or profile and come back with the context | Partly | `JourneyTests.From_the_start_to_an_entity_…_and_back`, `SevenJourneysBrowserTests` (`with=` kept over Back); no test returns to a filtered library list |
+| Open a story or profile and come back with the context | Pass – checked in D-113 | `JourneyTests.From_the_start_to_an_entity_…_and_back`, `SevenJourneysBrowserTests` (`with=` kept over Back), `ChecklistBrowserTests.A_visitor_comes_back_to_the_library_as_it_was_narrowed` |
 | Human and non-human profiles with facts of their kind and fallbacks | Pass | `NodeProfilePagesTests.The_page_of_an_entity_shows_the_facts_of_its_kind`, `…without_a_picture_or_a_fact_says_so` |
 | Compact and cinematic headers readable with long names, no picture, focal points | Partly | The compact head fits at 360 and 1280 px (`NodeProfileBrowserTests`); no test of a very long name in it. The cinematic header is **Blocked**: not built until the owner names the persons and pictures (D-110) |
 | Cinematic headers only for suitable profiles | Blocked | As above |
@@ -80,7 +80,7 @@ it asserts was read; a name alone was not taken as evidence.
 | Search and filters respect visibility | Pass | `AffiliationsTests`, `InstitutionsTests`, `AffiliationPagesTests` |
 | Private family media and tagged persons follow approval rules | Pass | `PhotoAgreementTests`, `PhotoPermissionTests`, `PhotographsTests`, `AlbumsTests`, `PhotoPagesTests` |
 | Authorization at the server, media and caches | Pass | `private, no-cache` / `no-store` on private answers (`MediaFiles`, `Photos`, `FreshPages`); `GalleryAndMediaTests`, `VisitorAccountTests`, `KeptOfflineTests`, `OfflineEpochBrowserTests.Pages_of_an_account_…_are_never_kept` |
-| Account switch, sign-out, offline cache expose nothing of another | Partly | Sign-out starts a new cache generation (`service-worker.js`); account pages are never kept. No test signs one account out and another in on the same device and then tries Back and offline |
+| Account switch, sign-out, offline cache expose nothing of another | Pass – checked in D-113 | Sign-out starts a new cache generation (`service-worker.js`); account pages are never kept; `AccountSwitchBrowserTests` signs one account out and another in on one device, walks Back through the first one's private pages and reads every cache of the site: nothing of the first |
 | Access denied explains the next step without leaking | Partly | Not-read and nonexistent answer the same page with ways on (`StatesTests`); private trees, persons and photographs answer a bare 404 without a next step such as asking for access |
 
 ## Responsive, language and accessibility
@@ -93,7 +93,7 @@ it asserts was read; a name alone was not taken as evidence.
 | Essential actions by touch and keyboard, 44 px | Pass | `JourneyTests.Every_view_fits_…` (44 px), `ChartTests` (keyboard, focus), `FrameBrowserTests` |
 | Logical focus, visible focus, focus restored | Pass | `ChartTests.A_bar_and_a_callout_show_what_they_draw_…` (focus to the panel, Back), `JourneyTests` (skip link first) |
 | Contrast and states on rendered surfaces | Pass | axe colour contrast in both themes on the views above; on people, photograph and tree pages at 412 px only |
-| Text zoom and reflow | Partly | Narrow widths down to 320 px reflow without sideways scrolling; no test of 200 % text size |
+| Text zoom and reflow | Pass – checked in D-113 | Narrow widths down to 320 px reflow without sideways scrolling; text at 200 % on seven pages in both languages fits its page, the head and headings uncut (`ChecklistBrowserTests.Text_made_twice_as_large_still_fits_its_page`) |
 | Names, headings, landmarks, announcements | Pass (tool) | axe rules; no screen reader was used |
 | Reduced motion respected | Pass – checked in this run | The shared rule of `vafadar.css`; now `FrameBrowserTests.Where_less_motion_is_asked_for_nothing_moves`; the scripts animate nothing |
 | Loading, empty, error, partial, no image, no permission designed | Pass | `StatesTests`, `GalleryAndMediaTests.An_item_whose_file_is_missing…`, `ProfilePanelBrowserTests.A_profile_that_cannot_be_fetched_…` |
@@ -133,11 +133,11 @@ it asserts was read; a name alone was not taken as evidence.
 
 ## Open after this run
 
+A visual review of the whole site followed the same day: [visual review](2026-12-01-visual-review.md) (D-113).
+
 1. Cinematic header of important persons – waits for the owner (persons and pictures).
-2. Same-device switch of two accounts, with Back and offline, has no test.
 3. A private tree, person or photograph answers a bare "not found"; it could say how to ask for access – an
    owner decision, since saying more may tell that something exists.
 4. Labels of later depictions, reconstructions and documentary media are checked in the data, not on a page.
-5. 200 % text size and a tablet width are not tested; no phone and no screen reader were used.
-6. Returning to a filtered library list after Back, and a theme change on a deep page, have no test.
+5. No phone and no screen reader were used. (200 % text, a tablet width of 768 px, a switch of accounts, the way back to a narrowed library and a change of the appearance on a deep page were checked in D-113.)
 7. A relation of a story has no type of its own distinct from a real one; it is told apart by its collection.

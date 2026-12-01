@@ -242,7 +242,12 @@
                 }
             }
 
-            if (_picture is null && seen.Media.FirstOrDefault(item => item.Kind == MediaKind.Image && site.ContentFile(item.File) is not null) is { } image)
+            // A picture rather than a diagram made today (2026-12-01: an explanatory map of small words stood white
+            // on the dark start, unreadable at the size of a card); a diagram only where the library has no other.
+            if ((_picture is null || _picture.Value.Item.Representation == MediaRepresentation.PresentDayExplanatoryDiagram)
+                && seen.Media.Where(item => item.Kind == MediaKind.Image && site.ContentFile(item.File) is not null)
+                    .OrderBy(item => item.Representation == MediaRepresentation.PresentDayExplanatoryDiagram)
+                    .FirstOrDefault(item => _picture is null || item.Representation != MediaRepresentation.PresentDayExplanatoryDiagram) is { } image)
             {
                 _picture = (site, image);
             }

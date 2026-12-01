@@ -54,7 +54,7 @@
                                 <a href="@PositionText.Address(place.Position)"><bdi>@PositionText.Of(place.Position, Visitor, T)</bdi></a>
                                 @if (place.Position.Precision != PositionPrecision.Exact)
                                 {
-                                    <span>– @T[$"PositionPrecision_{place.Position.Precision}"]</span>
+                                    <span>@(" – ")@T[$"PositionPrecision_{place.Position.Precision}"]</span>
                                 }
                             </p>
                             @if (!place.Here.IsEmpty)

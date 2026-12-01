@@ -234,7 +234,7 @@ public sealed class EvidenceAndSearchTests(DemoSite site) : IClassFixture<DemoSi
 
         Assert.Equal(HttpStatusCode.OK, english.Status);
         Assert.Contains($"{Story}/entity/character-rostam", english.Links);
-        Assert.Contains("Found for “rost”:", english.Main, StringComparison.Ordinal);
+        Assert.Contains("Found for “\u2068rost\u2069”:", english.Main, StringComparison.Ordinal);
         Assert.Matches("<input type=\"search\" id=\"search-q\" name=\"q\" value=\"rost\"", english.Html);
 
         Assert.Contains($"{Story}/entity/character-rostam", persian.Links);
@@ -242,7 +242,7 @@ public sealed class EvidenceAndSearchTests(DemoSite site) : IClassFixture<DemoSi
 
         Assert.Contains($"{Story}/entity/character-rakhsh", onPersianPage.Links);
         Assert.Contains("با نام «Rakhsh» یافت شد", onPersianPage.Main, StringComparison.Ordinal);
-        Assert.Contains("یافته‌ها برای «Rakhsh»: ۱", onPersianPage.Main, StringComparison.Ordinal);
+        Assert.Contains("یافته‌ها برای «\u2068Rakhsh\u2069»: ۱", onPersianPage.Main, StringComparison.Ordinal);
     }
 
     [Theory]

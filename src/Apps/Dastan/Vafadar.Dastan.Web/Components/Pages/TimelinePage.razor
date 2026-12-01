@@ -59,8 +59,8 @@
                     @foreach (var kind in _kinds)
                     {
                         var words = kind.Reach is { } reach
-                            ? string.Format(CultureInfo.CurrentCulture, T["Timeline_Group_Chip"], T[$"Timeline_Group_{kind.Key}"], kind.Names, YearAt(reach.From), YearAt(reach.To - 0.0001m))
-                            : string.Format(CultureInfo.CurrentCulture, T["Timeline_Group_ChipNoYears"], T[$"Timeline_Group_{kind.Key}"], kind.Names);
+                            ? string.Format(CultureInfo.CurrentCulture, T["Timeline_Group_Chip"], T[$"Timeline_Group_{kind.Key}"], Visitor.Number(kind.Names), YearAt(reach.From), YearAt(reach.To - 0.0001m))
+                            : string.Format(CultureInfo.CurrentCulture, T["Timeline_Group_ChipNoYears"], T[$"Timeline_Group_{kind.Key}"], Visitor.Number(kind.Names));
                         if (kind.Open && _open.Count == 1)
                         {
                             <span class="choice" aria-current="true">@words</span>

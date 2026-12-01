@@ -25,7 +25,7 @@
                     @T["Position_Title"]: <a href="@PositionText.Address(position)"><bdi>@PositionText.Of(position, Visitor, T)</bdi></a>
                     @if (position.Precision != PositionPrecision.Exact)
                     {
-                        <span>– @T[$"PositionPrecision_{position.Precision}"]</span>
+                        <span>@(" – ")@T[$"PositionPrecision_{position.Precision}"]</span>
                     }
                 </p>
             }

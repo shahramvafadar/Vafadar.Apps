@@ -125,7 +125,19 @@
         {
             if (part.Href is null)
             {
-                <text>@part.Text</text>
+                // A quoted name – of a cookie, a setting – is isolated: in a Persian sentence its quotes and the full
+                // stop after it were drawn on the wrong sides (seen 2026-12-01).
+                foreach (var (piece, index) in System.Text.RegularExpressions.Regex.Split(part.Text, "(\"[^\"]+\")").Select((piece, index) => (piece, index)))
+                {
+                    if (index % 2 == 1)
+                    {
+                        <bdi>@piece</bdi>
+                    }
+                    else
+                    {
+                        <text>@piece</text>
+                    }
+                }
             }
             else
             {

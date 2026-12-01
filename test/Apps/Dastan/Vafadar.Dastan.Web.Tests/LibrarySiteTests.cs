@@ -350,7 +350,7 @@ public sealed class LibrarySiteTests
         foreach (var address in pages)
         {
             var page = (await visitor.Get(address)).Html;
-            foreach (System.Text.RegularExpressions.Match summary in System.Text.RegularExpressions.Regex.Matches(page, "<span class=\"chart-summary\">(.*?)</span>", System.Text.RegularExpressions.RegexOptions.Singleline))
+            foreach (System.Text.RegularExpressions.Match summary in System.Text.RegularExpressions.Regex.Matches(page, "<div class=\"chart-summary\">(.*?)</div>", System.Text.RegularExpressions.RegexOptions.Singleline))
             {
                 foreach (System.Text.RegularExpressions.Match title in System.Text.RegularExpressions.Regex.Matches(summary.Value, "<a [^>]*><bdi[^>]*>"))
                 {

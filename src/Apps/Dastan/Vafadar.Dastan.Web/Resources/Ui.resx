@@ -610,7 +610,7 @@
     <value>Search</value>
   </data>
   <data name="Search_Label" xml:space="preserve">
-    <value>Search for a name in this story</value>
+    <value>Search for a name in this collection</value>
   </data>
   <data name="Search_Hint" xml:space="preserve">
     <value>Names of people, places and things, as far as you have read.</value>
@@ -3716,6 +3716,12 @@
   </data>
   <data name="Timeline_ToLive" xml:space="preserve">
     <value>Show the chart that can be moved</value>
+  </data>
+  <data name="Timeline_Unnamed" xml:space="preserve">
+    <value>Where the view has no room for every name, some events are points without their names: make the view larger to read them, or choose a point.</value>
+  </data>
+  <data name="Timeline_Cluster" xml:space="preserve">
+    <value>{0} events here – make the view larger to tell them apart</value>
   </data>
   <data name="Timeline_Keys" xml:space="preserve">
     <value>In a view: the arrow keys to the left and to the right move it, + and − make it larger and smaller, 0 shows all of it; with a finger or the mouse it is moved, with two fingers made larger and smaller. Every mark is a link to its row in the table below.</value>

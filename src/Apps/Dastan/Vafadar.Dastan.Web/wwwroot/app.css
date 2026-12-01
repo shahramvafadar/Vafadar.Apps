@@ -464,6 +464,12 @@ main :is(form, fieldset) {
   opacity: 1;
 }
 
+/* An empty field that follows what is typed begins where a line of the page begins: its words of help are in the
+   language of the page (2026-12-01: in Persian they stood at the far side). */
+[dir="rtl"] input[dir="auto"]:placeholder-shown {
+  direction: rtl;
+}
+
 .site-search button {
   display: inline-grid;
   place-items: center;
@@ -1120,6 +1126,11 @@ main:focus {
   font-style: italic;
 }
 
+/* Persian has no italic of its own: a slanted Persian word is a distortion of it. */
+:lang(fa) .profile-facts .unknown {
+  font-style: normal;
+}
+
 /* The card of a node: the picture beside the name, the kind and a few facts. */
 .node-card {
   display: flex;
@@ -1192,11 +1203,19 @@ main:focus {
   margin-block-start: var(--space-2);
 }
 
+/* The actions of a head on one line, each as high as its own words (2026-12-01: a link stretched to the height of
+   the form beside it and its margins). */
 .identity-actions {
   display: flex;
   flex-wrap: wrap;
+  align-items: center;
   gap: var(--space-2);
   margin-block-start: var(--space-4);
+}
+
+.identity-actions > form,
+.identity-actions > p {
+  margin: 0;
 }
 
 @media (max-width: 40rem) {
@@ -1741,11 +1760,23 @@ details.explore-years {
   margin-block: var(--space-3);
 }
 
+/* The facts of a card: each name above its value (2026-12-01: beside it, in a card of four in a row, a value had
+   the width of a word or two and ran down the card). */
 .profile-facts.compact {
-  grid-template-columns: max-content 1fr;
-  gap: var(--space-1) var(--space-3);
+  grid-template-columns: 1fr;
+  gap: 0;
   margin-block-start: var(--space-3);
   font-size: var(--text-small, 0.9rem);
+}
+
+.profile-facts.compact dt {
+  grid-column: 1;
+  font-size: 0.8rem;
+}
+
+.profile-facts.compact dd {
+  grid-column: 1;
+  margin-block-end: var(--space-2);
 }
 
 @media (max-width: 30rem) {
@@ -2003,6 +2034,17 @@ details.explore-years {
   flex-wrap: wrap;
   gap: var(--space-2);
   margin-block-start: var(--space-3);
+}
+
+/* A note before a list of cards stands apart from the first card (2026-12-01: they touched). */
+.note + .sources,
+.note + .cards {
+  margin-block-start: var(--space-4);
+}
+
+/* What follows a line of actions does not touch it (2026-12-01: the list of steps began right under its button). */
+.actions + * {
+  margin-block-start: var(--space-6);
 }
 
 .actions .action.secondary {
@@ -2752,6 +2794,22 @@ a.tl-bar:focus-visible,
   overflow-wrap: anywhere;
 }
 
+/* Where there is room, the name and the time have their share of it (2026-12-01: the name broke after every word
+   while the column of the state took half the width). The columns are the same in every table of the page. */
+@media (min-width: 48rem) {
+  .chart-table {
+    table-layout: fixed;
+  }
+
+  .chart-table thead th:nth-child(1) {
+    inline-size: 34%;
+  }
+
+  .chart-table thead th:nth-child(2) {
+    inline-size: 26%;
+  }
+}
+
 .chart-table thead th,
 .chart-group {
   color: var(--text-muted);
@@ -2772,6 +2830,22 @@ a.tl-bar:focus-visible,
   display: block;
   font-weight: 400;
   color: var(--text-muted);
+}
+
+/* The sources of a row or of the panel, one a line (D-113). */
+.cited {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.cited li + li {
+  margin-block-start: var(--space-1);
+}
+
+/* The edition of a collection told elsewhere, under its name. */
+.edition {
+  display: block;
 }
 
 .chart-unplaced {
@@ -3800,6 +3874,7 @@ main details > summary {
 
 .legal h3 {
   font-size: var(--step-0);
+  margin-block: var(--space-6) var(--space-2);
 }
 
 /* The legal pages at the foot of every page, and the text of one (step 18.3.4). */
@@ -4200,6 +4275,31 @@ dastan-timeline,
   stroke-width: 1.5;
 }
 
+/* Events too close to be told apart, as one mark with their number (D-113). */
+.tlv-cluster-span {
+  stroke: var(--lane, var(--accent));
+  stroke-width: 3;
+  stroke-linecap: round;
+  opacity: 0.5;
+}
+
+.tlv-cluster-point {
+  fill: var(--surface-raised);
+  stroke: var(--lane, var(--accent));
+  stroke-width: 2;
+}
+
+.tlv-cluster-count {
+  fill: var(--text);
+  font-size: 0.7rem;
+  font-weight: 700;
+}
+
+.tlv-cluster:hover .tlv-cluster-point,
+.tlv-cluster:focus-visible .tlv-cluster-point {
+  fill: var(--lane-fill, var(--surface));
+}
+
 .tlv-point-open {
   fill: var(--surface-raised);
   stroke: var(--lane, var(--accent));
@@ -4486,9 +4586,16 @@ main .compare-options li {
   text-decoration: none;
 }
 
+/* The field that narrows the list looks like every other field of the site (2026-12-01: a grey field of the browser). */
 .compare-filter input {
   inline-size: 100%;
   min-block-size: 2.75rem;
+  padding: var(--space-2) var(--space-3);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--surface-raised);
+  color: var(--text);
+  font: inherit;
 }
 
 /* What the field of the list leaves out is out of sight, whatever else would lay it out. */
@@ -5015,7 +5122,7 @@ ul.statements .evidence-link {
    below it on a narrow one. The panel stays in sight while the chart and its table are scrolled. */
 .comparison-work {
   display: grid;
-  gap: var(--space-5);
+  gap: var(--space-6);
   margin-block: var(--space-4);
 }
 

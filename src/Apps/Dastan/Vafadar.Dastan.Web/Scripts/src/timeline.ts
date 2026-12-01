@@ -24,12 +24,18 @@ interface Lane { key: string; label: string; marks: Mark[]; }
 interface View { axis: Axis; title: string; from: number; to: number; lanes: Lane[]; }
 interface Words {
   commonEra: string; beforeCommonEra: string; yearsAgo: string; thousandYearsAgo: string; millionYearsAgo: string;
-  billionYearsAgo: string; step: string; persianDigits: boolean;
+  billionYearsAgo: string; step: string; cluster: string; persianDigits: boolean;
 }
 interface Data { views: View[]; words: Words; }
 
 const svgSpace = 'http://www.w3.org/2000/svg';
 const rowHeight = 30, laneGap = 26, axisHeight = 34, sidePad = 16, barHeight = 16;
+// The rows in which the names of the single events of a lane stand (D-113). Seen in a comparison of 2026-12-01:
+// with a row for every name the events at a side of the view piled up into a staircase of twenty rows. Beyond
+// these rows an event is a point without its name, on a row of points; its name is what the point is called for a
+// screen reader, its title, the panel beside the chart and the row of the table – and appears as the view is
+// made larger.
+const nameRows = 3, pointRowHeight = 22;
 
 function shape<K extends keyof SVGElementTagNameMap>(name: K, attributes: Record<string, string | number>, parent?: Element): SVGElementTagNameMap[K] {
   const made = document.createElementNS(svgSpace, name);
@@ -229,6 +235,7 @@ class TimelineView {
     shape('line', { class: 'tlv-hatch', x1: 0, y1: 0, x2: 0, y2: 6 }, hatch);
 
     let top = axisHeight;
+    let unnamed = 0;
     const rows: (() => void)[] = [];
     for (const [laneIndex, lane] of this.view.lanes.entries()) {
       // Each lane in its own colour, as in the still chart; the colour is never the only sign of the lane.
@@ -238,9 +245,14 @@ class TimelineView {
       name.textContent = lane.label;
       top += 20;
 
-      // Each mark in the first row in which it and its name have room.
+      // Each mark in the first row in which it and its name have room – what lasted first, in rows of its own,
+      // then what happened once (D-113): a period and an event on one row read as belonging together.
       const ends: number[] = [];
-      for (const mark of lane.marks) {
+      const points: number[] = [];
+      const placed: { mark: Mark; start: number; end: number; row: number; before: boolean; named: boolean }[] = [];
+      let barRows = 0;
+      const ordered = [...lane.marks.filter(mark => mark.shape === 'lasting'), ...lane.marks.filter(mark => mark.shape !== 'lasting')];
+      for (const mark of ordered) {
         const [first, last] = [along(this.view.axis, mark.from), along(this.view.axis, mark.to)];
         if (last < this.from || first > this.to) {
           continue;
@@ -258,7 +270,10 @@ class TimelineView {
         // the room on the two sides of a point came out equal, the row was kept for a name before the point and
         // the name was drawn after it, over the next mark.
         const after = this.nameAt(mark, start, end);
-        const before = !runsOut && after + long > this.width - 4 && start - 10 - long >= 4;
+        // A bar that runs out of the view with too little of it in sight for its name: the name stands before it
+        // (seen 2026-12-01: written at the side of the view, the name lay over its own bar).
+        const inside = mark.shape === 'lasting' && Math.min(end, this.width) - Math.max(start, 0) >= long + 12;
+        const before = (!runsOut || !inside) && after + long > this.width - 4 && start - 10 - long >= 4;
         // The row is asked for as far as the mark and its name will really reach (mark() below places the name
         // by the same rules). Seen on a phone, with many names in one lane: a name that had no room after its
         // mark was put at the side of the view or before the mark, over the marks that stood there already.
@@ -279,19 +294,66 @@ class TimelineView {
           }
         }
 
-        let row = ends.findIndex(taken => needs >= taken + 8);
-        if (row < 0) {
+        if (mark.shape !== 'lasting' && barRows === 0) {
+          // The first event of the lane: its rows begin below the rows of what lasted.
+          barRows = ends.length;
+        }
+
+        let row = ends.findIndex((taken, index) => (mark.shape === 'lasting' || index >= barRows) && needs >= taken + 8);
+        if (row < 0 && (mark.shape === 'lasting' || ends.length - barRows < nameRows)) {
           row = ends.length;
           ends.push(extent);
-        } else {
+        } else if (row >= 0) {
           ends[row] = extent;
         }
 
-        const y = top + row * rowHeight;
-        rows.push(() => this.mark(mark, start, end, y, before, colour));
+        if (row >= 0) {
+          placed.push({ mark, start, end, row, before, named: true });
+          continue;
+        }
+
+        // No room for its name: a point on the row of points below the names.
+        placed.push({ mark, start, end, row: -1, before: false, named: false });
+        unnamed++;
       }
 
-      top += Math.max(1, ends.length) * rowHeight + laneGap;
+      const named = Math.max(1, ends.length);
+      for (const item of placed.filter(item => item.named)) {
+        // The place is reckoned now: the top of the lane moves on to the next lane before the rows are drawn.
+        const y = top + item.row * rowHeight;
+        rows.push(() => this.mark(item.mark, item.start, item.end, y, item.before, colour));
+      }
+
+      // The points without a name, from the earlier to the later. Points closer than a finger can tell apart
+      // are one mark with their number, which makes the view larger around them – never a pile of points.
+      const loose = placed.filter(item => !item.named).sort((a, b) => (a.start + a.end) - (b.start + b.end));
+      const pointsAt = top + named * rowHeight - 4;
+      const groups: (typeof loose)[] = [];
+      for (const item of loose) {
+        const at = (item.start + item.end) / 2;
+        const last = groups[groups.length - 1];
+        const lastAt = last ? (last[last.length - 1]!.start + last[last.length - 1]!.end) / 2 : -Infinity;
+        if (last && at - lastAt < 18) {
+          last.push(item);
+        } else {
+          groups.push([item]);
+        }
+      }
+
+      for (const group of groups) {
+        if (group.length === 1) {
+          const [item] = group as [typeof loose[number]];
+          rows.push(() => this.mark(item.mark, item.start, item.end, pointsAt, false, colour, false));
+        } else {
+          rows.push(() => this.cluster(group.map(item => (item.start + item.end) / 2), pointsAt, colour));
+        }
+      }
+
+      if (loose.length > 0) {
+        points.push(pointsAt);
+      }
+
+      top += named * rowHeight + points.length * pointRowHeight + laneGap;
       shape('line', { class: 'tlv-rule', x1: 0, x2: this.width, y1: top - laneGap / 2, y2: top - laneGap / 2 }, this.svg);
     }
 
@@ -314,6 +376,36 @@ class TimelineView {
     for (const row of rows) {
       row();
     }
+
+    // Where names are left out, the page says so beside the chart, with how to see them (D-113).
+    this.frame.dataset['unnamed'] = String(unnamed);
+    const note = this.frame.parentElement?.querySelector<HTMLElement>('[data-view-unnamed]');
+    if (note) {
+      note.hidden = unnamed === 0;
+    }
+  }
+
+  // Events too close to be told apart at this size: one mark with their number at their middle. Chosen, it makes
+  // the view larger around them, so that they come apart (D-113); each of them is in the table and the panel.
+  private cluster(places: number[], y: number, colour: string): void {
+    const at = (Math.min(...places) + Math.max(...places)) / 2;
+    const count = this.words.persianDigits
+      ? String(places.length).replace(/[0-9]/g, digit => '۰۱۲۳۴۵۶۷۸۹'[Number(digit)]!)
+      : String(places.length);
+    const group = shape('a', { class: `tlv-cluster${colour}`, href: '#', role: 'button', 'aria-label': this.words.cluster.replace('{0}', count) }, this.svg);
+    shape('title', {}, group).textContent = this.words.cluster.replace('{0}', count);
+    const middle = y + barHeight / 2;
+    if (places.length > 1) {
+      shape('line', { class: 'tlv-cluster-span', x1: Math.min(...places), x2: Math.max(...places), y1: middle, y2: middle }, group);
+    }
+
+    shape('circle', { class: 'tlv-cluster-point', cx: at, cy: middle, r: 10 }, group);
+    shape('text', { class: 'tlv-cluster-count', x: at, y: middle + 4, 'text-anchor': 'middle' }, group).textContent = count;
+    group.addEventListener('click', event => {
+      event.preventDefault();
+      const share = Math.min(Math.max(at / this.width, 0), 1);
+      this.zoom(Math.min(3, this.width / Math.max(Math.max(...places) - Math.min(...places), 1) / 3) || 3, share);
+    });
   }
 
   // Where the name of a mark begins when it stands after the mark: after a point, after a bar, after the arrow
@@ -336,7 +428,7 @@ class TimelineView {
     return end + 8;
   }
 
-  private mark(mark: Mark, start: number, end: number, y: number, before: boolean, colour: string): void {
+  private mark(mark: Mark, start: number, end: number, y: number, before: boolean, colour: string, named = true): void {
     // Who is only spoken of at a step is said in the name of the mark and drawn hollow – as the still chart and
     // its table say it: taking part and being mentioned are not the same.
     const said = mark.presence ? ` – ${mark.presence}` : '';
@@ -349,6 +441,10 @@ class TimelineView {
     }
 
     shape('title', {}, link).textContent = `${mark.label} – ${mark.when}${said}`;
+    if (!named) {
+      link.classList.add('tlv-unnamed');
+    }
+
     const middle = y + barHeight / 2;
     const textAt = this.nameAt(mark, start, end);
     if (mark.shape === 'moment') {
@@ -394,6 +490,10 @@ class TimelineView {
     // The name stands after its mark. Seen in a browser: where the mark runs out of the view at the right, the
     // name was out of sight with it. Then it stands on the part of the bar that is in sight, where that has
     // room for it, and otherwise at the right side of the view.
+    if (!named) {
+      return;
+    }
+
     const long = this.long(mark.label);
     const name = shape('text', { class: 'tlv-name', x: textAt, y: middle + 4, 'unicode-bidi': 'plaintext' }, link);
     name.textContent = mark.label;

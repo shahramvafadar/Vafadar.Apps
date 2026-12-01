@@ -28,7 +28,7 @@
         }
         else
         {
-            <p class="note" role="status">@(_query.Length > 0 ? string.Format(CultureInfo.CurrentCulture, T["Search_Results"], _query, Visitor.Number(_hits.Length)) : string.Format(CultureInfo.CurrentCulture, T["Search_ResultsFiltered"], Visitor.Number(_hits.Length)))</p>
+            <p class="note" role="status">@(_query.Length > 0 ? string.Format(CultureInfo.CurrentCulture, T["Search_Results"], ForeignText.Isolated(_query), Visitor.Number(_hits.Length)) : string.Format(CultureInfo.CurrentCulture, T["Search_ResultsFiltered"], Visitor.Number(_hits.Length)))</p>
             <ul class="cards" role="list">
                 @foreach (var hit in _hits)
                 {

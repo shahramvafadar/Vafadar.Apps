@@ -4,6 +4,10 @@ Changes a visitor or the owner can notice, newest first. Technical decisions are
 
 ## Unreleased
 
+- A chart of a comparison is tidier: periods above events, at most three rows of names of events in a lane, and
+  events too close to tell apart as one mark with their number that makes the view larger there.
+- Sources stand one a line, and words that were glued together on several pages are apart again.
+- The facts of a card stand under their names; tables share their width; a Persian search reads in its order.
 - A comparison says beside its chart that things at the same time did not therefore meet or influence one another.
 - Choosing a period or an event on a chart of comparison shows it in a panel beside the chart – when, how sure, what
   supports it, and a way to the page it is about – without leaving the chart. The chart says that time runs from left

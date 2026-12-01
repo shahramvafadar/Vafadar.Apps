@@ -109,6 +109,7 @@ public sealed record TimelineData(IReadOnlyList<TimelineViewData> Views, Timelin
                 Ago("Age_MillionYears"),
                 Ago("Age_BillionYears"),
                 text["Timeline_Step"],
+                text["Timeline_Cluster"],
                 visitor.Language.Tag == "fa"));
     }
 }
@@ -173,6 +174,7 @@ public sealed record TimelineMarkData(string Key, string Label, TimeShape Shape,
 /// <param name="MillionYearsAgo">So many million years ago.</param>
 /// <param name="BillionYearsAgo">So many billion years ago.</param>
 /// <param name="Step">A step of a telling.</param>
+/// <param name="Cluster">Events too close to one another to be told apart at this size, drawn as one mark (D-113).</param>
 /// <param name="PersianDigits">Whether numbers are written in the digits of Persian.</param>
 public sealed record TimelineWords(
-    string CommonEra, string BeforeCommonEra, string YearsAgo, string ThousandYearsAgo, string MillionYearsAgo, string BillionYearsAgo, string Step, bool PersianDigits);
+    string CommonEra, string BeforeCommonEra, string YearsAgo, string ThousandYearsAgo, string MillionYearsAgo, string BillionYearsAgo, string Step, string Cluster, bool PersianDigits);

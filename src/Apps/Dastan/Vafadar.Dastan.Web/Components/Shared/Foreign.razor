@@ -14,7 +14,8 @@ else
 }
 @if (Visitor.Language.Tag != Site.Language)
 {
-    <small class="note">(@T[ForeignText.Note(Site.Language)])</small>
+    @* A blank before the note: Razor leaves none between two elements (seen 2026-12-01: "…(in English)" glued). *@
+    @(" ")<small class="note">(@T[ForeignText.Note(Site.Language)])</small>
 }
 
 @code {

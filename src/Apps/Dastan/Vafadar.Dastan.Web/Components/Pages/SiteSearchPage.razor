@@ -34,7 +34,7 @@
     }
     else
     {
-        <p class="note" role="status">@string.Format(CultureInfo.CurrentCulture, T["Search_Results"], _query, Visitor.Number(_total + _themes.Count))</p>
+        <p class="note" role="status">@string.Format(CultureInfo.CurrentCulture, T["Search_Results"], ForeignText.Isolated(_query), Visitor.Number(_total + _themes.Count))</p>
         @if (_pages > 1)
         {
             <p class="meta">@string.Format(CultureInfo.CurrentCulture, T["Search_Page"], Visitor.Number(_page + 1), Visitor.Number(_pages))</p>
