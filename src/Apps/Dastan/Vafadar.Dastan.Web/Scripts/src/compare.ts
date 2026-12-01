@@ -100,3 +100,135 @@ function keepTray(form: HTMLFormElement): void {
 
   show();
 }
+
+// The panel beside a chart of comparison (D-111). Without this script a bar or a callout of the chart is a link
+// to the same chart with it chosen, and the server answers with the whole page. With it, the page asks the server
+// for that same page and takes only its panel: the chart stays where it was scrolled to, and the address and Back
+// work as they do without the script. The links of the page that keep the choice – a step of time, of the scale,
+// a row of the table – are given the new choice; nothing else is changed and nothing is made up here.
+const panelPlace = '#comparison-detail';
+
+/** Lets a choice on a chart of comparison show its item in the panel beside the chart without leaving it. */
+export function keepDetail(): void {
+  const work = document.querySelector<HTMLElement>('[data-comparison-work]');
+  if (!work) {
+    return;
+  }
+
+  let shown = new URL(location.href).searchParams.get('item');
+  work.addEventListener('click', event => {
+    if (event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) {
+      return;
+    }
+
+    const link = (event.target as Element | null)?.closest('a');
+    const target = link ? addressOf(link) : null;
+    if (!target || target.hash !== panelPlace || target.origin !== location.origin || target.pathname !== location.pathname) {
+      return;
+    }
+
+    event.preventDefault();
+    shown = target.searchParams.get('item');
+    void choose(target, true);
+  });
+
+  // Back and Forward between two choices show the panel of the address they arrive at.
+  window.addEventListener('popstate', () => {
+    const arrived = new URL(location.href);
+    const item = arrived.searchParams.get('item');
+    if (item !== shown) {
+      shown = item;
+      void choose(arrived, false);
+    }
+  });
+}
+
+function addressOf(link: Element): URL | null {
+  const written = link instanceof SVGAElement ? link.href.baseVal : (link as HTMLAnchorElement).href;
+  try {
+    return new URL(written, document.baseURI);
+  } catch {
+    return null;
+  }
+}
+
+async function choose(target: URL, push: boolean): Promise<void> {
+  const panel = document.querySelector<HTMLElement>('[data-comparison-detail]');
+  let fresh: HTMLElement | null = null;
+  try {
+    const answer = await fetch(target.href, { headers: { Accept: 'text/html' } });
+    if (answer.ok) {
+      fresh = new DOMParser().parseFromString(await answer.text(), 'text/html').querySelector<HTMLElement>('[data-comparison-detail]');
+    }
+  } catch {
+    fresh = null;
+  }
+
+  // What cannot be shown in place is shown as the page it is.
+  if (!panel || !fresh) {
+    location.href = target.href;
+    return;
+  }
+
+  const placed = document.importNode(fresh, true);
+  panel.replaceWith(placed);
+  if (push) {
+    history.pushState(null, '', target.href);
+  }
+
+  const item = target.searchParams.get('item');
+  keepChoice(placed, item);
+  markChosen(item);
+  const heading = placed.querySelector<HTMLElement>('h2');
+  heading?.focus({ preventScroll: true });
+  const box = placed.getBoundingClientRect();
+  if (box.top < 0 || box.top > window.innerHeight - 48) {
+    placed.scrollIntoView({ block: 'nearest' });
+  }
+}
+
+// The links of the page that lead to the same chart, other than to choose on it, keep what is chosen now.
+function keepChoice(panel: HTMLElement, item: string | null): void {
+  for (const link of document.querySelectorAll<Element>('main a[href]')) {
+    if (panel.contains(link)) {
+      continue;
+    }
+
+    const address = addressOf(link);
+    if (!address || address.origin !== location.origin || address.pathname !== location.pathname || address.hash === panelPlace) {
+      continue;
+    }
+
+    if (item) {
+      address.searchParams.set('item', item);
+    } else {
+      address.searchParams.delete('item');
+    }
+
+    link.setAttribute('href', `${address.pathname}${address.search}${address.hash}`);
+  }
+}
+
+// What is chosen is drawn as chosen, in the still chart and in the moving views.
+function markChosen(item: string | null): void {
+  for (const host of document.querySelectorAll<HTMLElement>('dastan-timeline')) {
+    if (item) {
+      host.dataset['selected'] = item;
+    } else {
+      delete host.dataset['selected'];
+    }
+  }
+
+  for (const mark of document.querySelectorAll<Element>('[data-comparison-work] a[data-key]')) {
+    const chosen = item !== null && (mark as HTMLElement | SVGElement).dataset['key'] === item;
+    if (chosen) {
+      mark.setAttribute('aria-current', 'true');
+    } else {
+      mark.removeAttribute('aria-current');
+    }
+
+    if (mark.classList.contains('tlv-mark')) {
+      mark.classList.toggle('tlv-chosen', chosen);
+    }
+  }
+}

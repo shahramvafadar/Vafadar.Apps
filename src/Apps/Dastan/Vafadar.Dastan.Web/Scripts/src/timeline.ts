@@ -342,6 +342,12 @@ class TimelineView {
     const said = mark.presence ? ` – ${mark.presence}` : '';
     const link = shape('a', { class: `tlv-mark tlv-${mark.shape}${mark.disputed ? ' tlv-disputed' : ''}${mark.hypothetical ? ' tlv-hypothetical' : ''}${mark.loose ? ' tlv-loose' : ''}${mark.spokenOf ? ' tlv-spoken-of' : ''}${colour}`, href: new URL(mark.address, document.baseURI).href, 'aria-label': `${mark.label}: ${mark.when}${said}` }, this.svg);
     link.dataset['key'] = mark.key;
+    // The item chosen for the panel beside the chart of a comparison (D-111) is drawn as chosen.
+    if (mark.key === this.frame.closest<HTMLElement>('dastan-timeline')?.dataset['selected']) {
+      link.classList.add('tlv-chosen');
+      link.setAttribute('aria-current', 'true');
+    }
+
     shape('title', {}, link).textContent = `${mark.label} – ${mark.when}${said}`;
     const middle = y + barHeight / 2;
     const textAt = this.nameAt(mark, start, end);

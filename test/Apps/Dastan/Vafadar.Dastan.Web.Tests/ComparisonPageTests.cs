@@ -102,24 +102,25 @@ public sealed class ComparisonPageTests(DemoSite site) : IClassFixture<DemoSite>
     }
 
     [Fact]
-    public async Task Every_period_and_event_has_its_row_in_the_table_and_a_bar_leads_to_its_row()
+    public async Task Every_period_and_event_has_its_row_in_the_table_and_a_bar_chooses_it()
     {
         var page = await Open("?view=across");
         var rows = Regex.Matches(page.Html, "<tr id=\"item-([a-z-]+)\"").Select(match => match.Groups[1].Value).ToList();
-        var targets = page.Links.Where(link => link.Contains("#item-", StringComparison.Ordinal)).ToList();
+        // A bar or a callout chooses what it draws, for the panel beside the chart (D-111); the panel leads to its row.
+        var targets = page.Links.Where(link => link.EndsWith("#comparison-detail", StringComparison.Ordinal) && link.Contains("item=", StringComparison.Ordinal)).ToList();
 
         Assert.Equal(Keys, rows);
         Assert.NotEmpty(targets);
         Assert.All(targets, link =>
         {
-            Assert.StartsWith($"{Address}?view=across#item-", link, StringComparison.Ordinal);
-            Assert.Contains(link[(link.IndexOf('#', StringComparison.Ordinal) + 6)..], rows);
+            Assert.StartsWith($"{Address}?view=across&item=", link, StringComparison.Ordinal);
+            Assert.Contains(link[(link.IndexOf("item=", StringComparison.Ordinal) + 5)..link.IndexOf('#', StringComparison.Ordinal)], rows);
         });
 
         // Every event has a callout; the table says for each statement how far the editors are and what supports it.
         foreach (var key in new[] { "gan-ying", "daqin-envoys", "gaugamela", "carrhae", "valerian", "trajan" })
         {
-            Assert.Contains($"{Address}?view=across#item-{key}", targets);
+            Assert.Contains($"{Address}?view=across&item={key}#comparison-detail", targets);
         }
 
         Assert.Equal(Keys.Length, Regex.Matches(page.Main, "Suggested by the editors, not checked yet").Count);
@@ -147,15 +148,15 @@ public sealed class ComparisonPageTests(DemoSite site) : IClassFixture<DemoSite>
 
         // Fifteen years are too short for a name at this scale: the bar keeps its title and is no link to follow.
         Assert.Contains("<span class=\"tl-bar  lane-1\" title=\"Qin: 221 BCE &#x2013; 206 BCE\"></span>", page.Html, StringComparison.Ordinal);
-        Assert.Matches("<a class=\"tl-bar  lane-1\" href=\"compare/iran-china-rome\\?view=across&amp;scale=6&amp;from=-700&amp;to=700#item-qin\"[^>]*>\\s*<bdi class=\"tl-year\">221 BCE</bdi>\\s*<bdi class=\"tl-name\">Qin</bdi>\\s*<bdi class=\"tl-year\">206 BCE</bdi>", open.Html);
+        Assert.Matches("<a class=\"tl-bar  lane-1\" href=\"compare/iran-china-rome\\?view=across&amp;scale=6&amp;from=-700&amp;to=700&amp;item=qin#comparison-detail\"[^>]*>\\s*<bdi class=\"tl-year\">221 BCE</bdi>\\s*<bdi class=\"tl-name\">Qin</bdi>\\s*<bdi class=\"tl-year\">206 BCE</bdi>", open.Html);
 
         // An end that is stated as "about" is written so and fades; an end between two years fades and has no year.
-        Assert.Matches("<a class=\"tl-bar tl-soft-start lane-2\"[^>]*#item-medes\"[^>]*>\\s*<bdi class=\"tl-year\">c\\. 678 BCE</bdi>", open.Html);
-        Assert.Matches("<a class=\"tl-bar tl-soft-end lane-2\"[^>]*#item-seleucid\"[^>]*>\\s*<bdi class=\"tl-year\">330 BCE</bdi>\\s*<bdi class=\"tl-name\">Alexander and the Seleucids</bdi>\\s*</a>", open.Html);
+        Assert.Matches("<a class=\"tl-bar tl-soft-start lane-2\"[^>]*item=medes#comparison-detail\"[^>]*>\\s*<bdi class=\"tl-year\">c\\. 678 BCE</bdi>", open.Html);
+        Assert.Matches("<a class=\"tl-bar tl-soft-end lane-2\"[^>]*item=seleucid#comparison-detail\"[^>]*>\\s*<bdi class=\"tl-year\">330 BCE</bdi>\\s*<bdi class=\"tl-name\">Alexander and the Seleucids</bdi>\\s*</a>", open.Html);
 
         // A period that reaches out of the time shown is cut to a point at that end.
-        Assert.Matches("<a class=\"tl-bar tl-cut-start lane-1\"[^>]*#item-eastern-zhou\"", page.Html);
-        Assert.Matches("<a class=\"tl-bar tl-cut-end lane-3\"[^>]*#item-eastern-rome\"", page.Html);
+        Assert.Matches("<a class=\"tl-bar tl-cut-start lane-1\"[^>]*item=eastern-zhou#comparison-detail\"", page.Html);
+        Assert.Matches("<a class=\"tl-bar tl-cut-end lane-3\"[^>]*item=eastern-rome#comparison-detail\"", page.Html);
     }
 
     [Fact]

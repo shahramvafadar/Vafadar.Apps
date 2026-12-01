@@ -62,6 +62,9 @@ for Dastan is added here in the same commit as the work it came with.
   Life, History, Culture, People); a collection names its subject in `topic`, and a subject without a collection
   leads to the library saying that nothing is there yet. Keep the heights of a line at 1.9 (Persian) and 1.6 (Latin):
   the drawings lay out their boxes for them.
+* **A choice on a chart of comparison** (2026-12-01, D-111): a bar or a callout chooses its item (`item=` in the
+  address) for the panel beside the chart; it does not lead to the row of the table – the panel does. Every other
+  choice of the chart keeps the item. Time runs from left to right in every language, and the chart says so.
 * **A step is illustrated only by Dastan's own pictures** (2026-11-30, D-108): the reader of a story can show a step
   beside its illustration, but the pictures are made for Dastan later, as a separate task once the content is finished
   (backlog B11). Until then make no illustration yourself and do not link paintings of a museum or other found

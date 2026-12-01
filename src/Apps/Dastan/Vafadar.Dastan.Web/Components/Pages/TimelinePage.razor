@@ -83,7 +83,8 @@
     @if (_timeline is { } timeline)
     {
         <ComparisonView Comparison="timeline" SourceLanguage="@Site.Language" Address="@_page" State="_state" LongNames="true" Carry="@(_explore is null ? Kept : _explore.Carry)"
-                        SourceAddress="@(source => EvidenceAddress.Source(Site.Collection, source.Id, _here))" />
+                        SourceAddress="@(source => EvidenceAddress.Source(Site.Collection, source.Id, _here))"
+                        Selected="@Item" LaneAddress="@PageOf" />
     }
     else
     {
@@ -164,6 +165,16 @@
     /// <summary>Gets or sets the number of lanes shown in the address.</summary>
     [SupplyParameterFromQuery(Name = "lanes")]
     public string? Lanes { get; set; }
+
+    /// <summary>Gets or sets the period or event chosen on the chart, in the address (D-111).</summary>
+    [SupplyParameterFromQuery(Name = ComparisonView.ItemParameter)]
+    public string? Item { get; set; }
+
+    // A lane of one name leads to the page of that name; a lane of a kind of names, or of the images, to none.
+    private string? PageOf(ComparisonLane lane) =>
+        Visitor.Projection is { } projection && lane.Key.Length > 0 && !lane.Key.Any(char.IsWhiteSpace) && projection.Find(new EntityId(lane.Key)) is not null
+            ? $"{Site.Collection}/entity/{lane.Key}"
+            : null;
 
     /// <summary>Gets or sets how the lanes of a collection of many names are made, in the address: "names" for a lane of each name.</summary>
     [SupplyParameterFromQuery(Name = "by")]

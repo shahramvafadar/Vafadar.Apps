@@ -6,7 +6,11 @@
 @inject IStringLocalizer<Ui> T
 @inject TimeProvider Clock
 
-<TimelineLive Timeline="_timeline" Here="@_here">
+@* The chart and, beside it, the panel of what is chosen on it (D-111): choosing a period or an event shows what
+   is known of it without leaving the chart. The choice is the address, like every other one. *@
+<div class="comparison-work" data-comparison-work>
+<div class="comparison-chart">
+<TimelineLive Timeline="_timeline" Here="@_here" Link="Pick" Selected="@_selected?.Key" SayDirection="true">
 @* How the chart is looked at lives in the address: every choice is a link, and Back undoes it (ADR 0008). *@
 <nav class="chart-tools" aria-label="@T["Chart_Tools"]">
     <p class="chart-tool">
@@ -32,6 +36,21 @@
 
 <p class="meta">@string.Format(CultureInfo.CurrentCulture, T["Chart_Shown"], YearAt(_from), YearAt(_to - 1))</p>
 
+@* Time runs from left to right in every language, Persian too (D-111): said in words, and drawn as the way from
+   the earlier to the later end, so that a reader of a page from right to left is not left to guess. *@
+@if (_across is not null)
+{
+    <p class="time-direction@(_down is null ? null : " only-wide")">
+        <span class="visually-hidden">@T["Chart_Direction_Across"]</span>
+        <span class="time-ends" dir="ltr" aria-hidden="true"><span>@T["Chart_Earlier"]</span><span class="time-arrow"></span><span>@T["Chart_Later"]</span></span>
+    </p>
+}
+
+@if (_down is not null)
+{
+    <p class="time-direction time-down@(_across is null ? null : " only-narrow")"><span aria-hidden="true">↓ </span>@T["Chart_Direction_Down"]</p>
+}
+
 @* The chart is opened and closed at its sides (D-040): the time at the two sides it runs between, the single
    events where their callouts stand, the lanes where the last lane ends. *@
 @{
@@ -53,14 +72,14 @@ RenderFragment Lanes(string stage) => Steps(
 @if (_across is not null)
 {
     <ChartStage Id="chart-across" Label="@label" FrameDirection="ltr" Left="@Earlier("chart-across")" Right="@Later("chart-across")" Top="@Events("chart-across")" Bottom="@Lanes("chart-across")" Class="@(_down is null ? null : "only-wide")">
-        <TimelineChart Drawing="_across" Texts="Words" Here="@_here" LongNames="LongNames" />
+        <TimelineChart Drawing="_across" Texts="Words" Here="@_here" LongNames="LongNames" Link="Pick" Selected="@_selected?.Key" />
     </ChartStage>
 }
 
 @if (_down is not null)
 {
     <ChartStage Id="chart-down" Label="@label" FrameDirection="ltr" Top="@Earlier("chart-down")" Bottom="@Later("chart-down")" Left="@Lanes("chart-down")" Right="@Events("chart-down")" Class="@(_across is null ? null : "only-narrow")">
-        <TimelineChartDown Drawing="_down" Texts="Words" Here="@_here" LongNames="LongNames" />
+        <TimelineChartDown Drawing="_down" Texts="Words" Here="@_here" LongNames="LongNames" Link="Pick" Selected="@_selected?.Key" />
     </ChartStage>
 }
 
@@ -118,6 +137,9 @@ RenderFragment Lanes(string stage) => Steps(
 }
 
 </TimelineLive>
+</div>
+@Detail()
+</div>
 
 @if (Comparison.Lanes.Any(lane => lane.IsHypothetical))
 {
@@ -185,6 +207,7 @@ RenderFragment Lanes(string stage) => Steps(
     public string SourceLanguage { get; set; } = "en";
 
     private ChartState _state = new();
+    private Chosen? _selected;
     private ComparisonChart _chart = null!;
     private Timeline _timeline = null!;
     private TimelineDrawing? _across;
@@ -220,9 +243,24 @@ RenderFragment Lanes(string stage) => Steps(
     [Parameter]
     public bool LongNames { get; set; }
 
+    /// <summary>
+    /// Gets or sets the key of the period or event chosen for the panel beside the chart, as the address names it
+    /// (D-111). A key the comparison does not hold chooses nothing.
+    /// </summary>
+    [Parameter]
+    public string? Selected { get; set; }
+
+    /// <summary>
+    /// Gets or sets the page a lane is about – the page of a name or of a collection –, when it has one: the panel
+    /// offers to open it. Nothing for a lane that is about no page of the site.
+    /// </summary>
+    [Parameter]
+    public Func<ComparisonLane, string?>? LaneAddress { get; set; }
+
     protected override void OnParametersSet()
     {
         _state = State;
+        _selected = Find(Selected);
         _here = AddressOf(_state);
         _periods = Comparison.Lanes.SelectMany(lane => lane.Periods).ToDictionary(period => period.Key, StringComparer.Ordinal);
         _chart = ComparisonCharts.Of(Comparison, text => Visitor.Text(text).Value, Callout);
@@ -273,7 +311,122 @@ RenderFragment Lanes(string stage) => Steps(
         return TimeText.Year(era, year, Visitor, T);
     }
 
-    private string AddressOf(ChartState state) => Carry is null ? $"{Address}{state.Query()}" : Carry($"{Address}{state.Query()}");
+    // An address of the chart keeps what is chosen on it: a step of the time or of the scale does not lose it.
+    private string AddressOf(ChartState state) => AddressOf(state, _selected?.Key);
+
+    private string AddressOf(ChartState state, string? item)
+    {
+        var address = Carry is null ? $"{Address}{state.Query()}" : Carry($"{Address}{state.Query()}");
+        if (item is null)
+        {
+            return address;
+        }
+
+        var hash = address.IndexOf('#', StringComparison.Ordinal);
+        var (path, place) = hash < 0 ? (address, string.Empty) : (address[..hash], address[hash..]);
+        return $"{path}{(path.Contains('?', StringComparison.Ordinal) ? '&' : '?')}{ItemParameter}={Uri.EscapeDataString(item)}{place}";
+    }
+
+    /// <summary>The parameter of an address that names the item chosen on a chart of comparison (D-111).</summary>
+    public const string ItemParameter = "item";
+
+    // Where a bar or a callout leads: the same chart with it chosen, at the panel that shows it.
+    private string Pick(string key) => $"{AddressOf(_state, key)}#comparison-detail";
+
+    // A period or an event of the comparison and the lane it is in.
+    private sealed record Chosen(string Key, int Lane, ComparisonLane Of, LocalizedText Label, LocalizedText? Summary, TemporalExpression Time, ReviewStatus Review, System.Collections.Immutable.ImmutableArray<SourceId> Sources, HypotheticalPlacement? Placement);
+
+    private Chosen? Find(string? key)
+    {
+        if (string.IsNullOrEmpty(key))
+        {
+            return null;
+        }
+
+        foreach (var (lane, index) in Comparison.Lanes.Select((lane, index) => (lane, index)))
+        {
+            if (lane.Periods.FirstOrDefault(period => period.Key == key) is { } period)
+            {
+                return new Chosen(key, index, lane, period.Label, period.Summary, period.Time, period.Review, period.Sources, period.Placement);
+            }
+
+            if (lane.Events.FirstOrDefault(single => single.Key == key) is { } single)
+            {
+                return new Chosen(key, index, lane, single.Label, single.Summary, single.Time, single.Review, single.Sources, single.Placement);
+            }
+        }
+
+        return null;
+    }
+
+    // The panel beside the chart (D-111): what is known of the chosen item – its lane, what it is, when, how sure,
+    // what supports it – and the ways on: the page its lane is about, its row in the table, and choosing nothing.
+    private RenderFragment Detail() =>
+        @<aside class="comparison-detail" id="comparison-detail" aria-labelledby="comparison-detail-title" data-comparison-detail>
+            @if (_selected is { } chosen)
+            {
+                <p class="meta detail-lane @($"lane-{(chosen.Lane % 6) + 1}")"><span class="compare-swatch" aria-hidden="true"></span><Loc Text="chosen.Of.Label" /></p>
+                <h2 id="comparison-detail-title" tabindex="-1"><Loc Text="chosen.Label" /></h2>
+                @if (chosen.Summary is { } summary)
+                {
+                    <p><Loc Text="summary" /></p>
+                }
+
+                <dl class="detail-facts">
+                    <dt>@T["Chart_Col_When"]</dt>
+                    <dd>
+                        @TimeText.Of(chosen.Time, Visitor, T)
+                        @if (chosen.Placement is { } placement)
+                        {
+                            <span class="chart-summary placement-line">@string.Format(CultureInfo.CurrentCulture, T["Placement_Line"], TimeText.Of(chosen.Time, Visitor, T), T[$"Placement_Basis_{placement.Basis}"], T[$"Placement_Confidence_{placement.Confidence}"])</span>
+                        }
+                    </dd>
+                    <dt>@T["Chart_Col_State"]</dt>
+                    <dd>
+                        @if (chosen.Review == ReviewStatus.Disputed)
+                        {
+                            <DisputedMark Review="chosen.Review" />
+                        }
+
+                        @T[$"Review_{chosen.Review}"]
+                    </dd>
+                    <dt>@T["Detail_Sources"]</dt>
+                    <dd>@Cited(chosen.Sources)</dd>
+                </dl>
+                <p class="actions">
+                    @if (LaneAddress?.Invoke(chosen.Of) is { } lanePage)
+                    {
+                        <a class="action" href="@lanePage">@T["Detail_Open"]<span class="visually-hidden"> – @Visitor.Text(chosen.Of.Label).Value</span></a>
+                    }
+
+                    <a class="action secondary" href="@($"{_here}#item-{chosen.Key}")">@T["Detail_InTable"]</a>
+                    <a class="action secondary" href="@($"{AddressOf(_state, null)}#comparison-detail")">@T["Detail_Close"]</a>
+                </p>
+            }
+            else
+            {
+                <h2 id="comparison-detail-title" tabindex="-1">@T["Detail_Title"]</h2>
+                <p class="note">@T["Detail_Empty"]</p>
+            }
+        </aside>;
+
+    // The sources a row or the panel cites, each a link, or the words that it cites none.
+    private RenderFragment Cited(System.Collections.Immutable.ImmutableArray<SourceId> sources) =>
+        @<text>
+            @if (sources.IsDefaultOrEmpty)
+            {
+                @T["Chart_NoSource"]
+            }
+            else
+            {
+                foreach (var source in Comparison.Sources.Where(source => sources.Contains(source.Id)))
+                {
+                    <a href="@(SourceAddress is null ? source.Url.ToString() : SourceAddress(source))" rel="@(SourceAddress is null ? "noopener noreferrer" : null)"><bdi lang="@SourceLanguage" dir="@ForeignText.Direction(SourceLanguage)">@source.Title</bdi></a>
+                    @* A blank between two sources: Razor leaves none between two elements. *@
+                    <text> </text>
+                }
+            }
+        </text>;
 
     /// <summary>
     /// Gets or sets what adds to an address of the chart what the page carries beside the state of the chart
@@ -351,21 +504,7 @@ RenderFragment Lanes(string stage) => Steps(
                 }
 
                 @T[$"Review_{review}"]
-                <span class="chart-summary">
-                    @if (sources.IsDefaultOrEmpty)
-                    {
-                        @T["Chart_NoSource"]
-                    }
-                    else
-                    {
-                        foreach (var source in Comparison.Sources.Where(source => sources.Contains(source.Id)))
-                        {
-                            <a href="@(SourceAddress is null ? source.Url.ToString() : SourceAddress(source))" rel="@(SourceAddress is null ? "noopener noreferrer" : null)"><bdi lang="@SourceLanguage" dir="@ForeignText.Direction(SourceLanguage)">@source.Title</bdi></a>
-                            @* A blank between two sources: Razor leaves none between two elements. *@
-                            <text> </text>
-                        }
-                    }
-                </span>
+                <span class="chart-summary">@Cited(sources)</span>
             </td>
         </text>;
 }

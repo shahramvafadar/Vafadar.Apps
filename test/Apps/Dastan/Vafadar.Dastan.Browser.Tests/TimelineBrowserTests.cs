@@ -195,11 +195,12 @@ public sealed class TimelineBrowserTests(TimesBrowserSite site) : IClassFixture<
         await Assertions.Expect(host.Locator("[data-timeline-still]")).ToBeHiddenAsync();
         await Assertions.Expect(host.Locator("[data-timeline-live] a.chart-unplaced[href$='#item-nobody-knows']")).ToBeVisibleAsync();
 
-        // Every mark is a link to the row of the table that says the same, named by what it is and when.
+        // Every mark chooses what it draws for the panel beside the chart (D-111), named by what it is and when as
+        // the row of the table says it.
         foreach (var key in new[] { "long", "unsure", "open", "lost", "from-nowhere", "battle", "crowning", "epoch", "rock", "tools", "tale-begins", "tale-turns", "tale-ends" })
         {
             var mark = Mark(host, key);
-            Assert.EndsWith($"/{language}/{Page}#item-{key}", await mark.GetAttributeAsync("href"), StringComparison.Ordinal);
+            Assert.EndsWith($"/{language}/{Page}?item={key}#comparison-detail", await mark.GetAttributeAsync("href"), StringComparison.Ordinal);
             var row = Regex.Replace(await page.Locator($"#item-{key}").InnerTextAsync(), "\\s+", " ");
             var name = (await mark.GetAttributeAsync("aria-label"))!;
             var (what, when) = (name[..name.IndexOf(": ", StringComparison.Ordinal)], name[(name.IndexOf(": ", StringComparison.Ordinal) + 2)..]);
@@ -237,10 +238,16 @@ public sealed class TimelineBrowserTests(TimesBrowserSite site) : IClassFixture<
             string.Join(Environment.NewLine, result.Violations.Select(violation =>
                 $"{violation.Id} ({violation.Impact}): {violation.Help} – {string.Join(" | ", violation.Nodes.Select(node => node.Html))}")));
 
-        // A mark opens its row.
+        // The moving views say which way time runs on them, from the earlier end on the left (D-111).
+        await Assertions.Expect(host.Locator("[data-timeline-live] .time-direction .time-ends")).ToBeVisibleAsync();
+
+        // A mark shows what it draws in the panel, and is drawn as chosen.
         await Mark(host, "crowning").FocusAsync();
         await page.Keyboard.PressAsync("Enter");
-        await Assertions.Expect(page).ToHaveURLAsync(new Regex("#item-crowning$"));
+        await Assertions.Expect(page).ToHaveURLAsync(new Regex("item=crowning#comparison-detail$"));
+        var crowning = (await Mark(host, "crowning").GetAttributeAsync("aria-label"))!;
+        await Assertions.Expect(page.Locator("#comparison-detail h2")).ToHaveTextAsync(crowning[..crowning.IndexOf(": ", StringComparison.Ordinal)]);
+        await Assertions.Expect(Mark(host, "crowning")).ToHaveAttributeAsync("aria-current", "true");
     }
 
     [Fact]

@@ -4,6 +4,9 @@ Changes a visitor or the owner can notice, newest first. Technical decisions are
 
 ## Unreleased
 
+- Choosing a period or an event on a chart of comparison shows it in a panel beside the chart – when, how sure, what
+  supports it, and a way to the page it is about – without leaving the chart. The chart says that time runs from left
+  to right in every language.
 - The start offers one story to begin with, with a painting of it on the public site and one warm button to read it
   step by step.
 - Every name now has "Sources" among its views: the page of what supports what is said of it.

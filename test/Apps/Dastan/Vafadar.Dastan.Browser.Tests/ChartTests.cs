@@ -35,7 +35,7 @@ public sealed class ChartTests(BrowserSite site) : IClassFixture<BrowserSite>
         var frame = page.Locator(".stage-frame:visible");
         Assert.True(await frame.EvaluateAsync<bool>("frame => frame.scrollWidth > frame.clientWidth + 100"));
         var names = await page.EvaluateAsync<double>("document.querySelector('.tl-names').getBoundingClientRect().left");
-        var bar = page.Locator(".tl-across a.tl-bar[href$='#item-achaemenid']");
+        var bar = page.Locator(".tl-across a.tl-bar[data-key='achaemenid']");
         var before = (await bar.BoundingBoxAsync())!.X;
 
         await frame.EvaluateAsync("frame => frame.scrollLeft = 100");
@@ -112,12 +112,33 @@ public sealed class ChartTests(BrowserSite site) : IClassFixture<BrowserSite>
     }
 
     [Fact]
-    public async Task A_bar_and_a_callout_lead_to_their_rows_in_the_table_and_Back_returns_to_the_chart()
+    public async Task A_bar_and_a_callout_show_what_they_draw_beside_the_chart_and_Back_undoes_the_choice()
     {
         var page = await site.Visitor(width: 1280);
         await page.GotoAsync($"/en/{Address}");
+        await page.EvaluateAsync("window.stayed = true");
+        var panel = page.Locator("#comparison-detail");
+        await Assertions.Expect(panel).ToContainTextAsync("Choose a period or an event on the chart");
 
-        await page.Locator(".tl-across a.tl-bar[href$='#item-achaemenid']").ClickAsync();
+        // The panel stands beside the chart, at its right, and takes about a third of the width.
+        var chart = (await page.Locator(".comparison-chart").BoundingBoxAsync())!;
+        var beside = (await panel.BoundingBoxAsync())!;
+        Assert.True(beside.X >= chart.X + chart.Width, $"The panel is not beside the chart: {beside.X} < {chart.X + chart.Width}.");
+        Assert.InRange(beside.Width / (chart.Width + beside.Width), 0.2, 0.4);
+
+        // A bar shows its period in the panel; the page is not loaded again, and the chart is where it was.
+        await page.Locator(".tl-across a.tl-bar[data-key='achaemenid']").ClickAsync();
+        await Arrived(page, new Regex("item=achaemenid#comparison-detail$"));
+        await Assertions.Expect(panel).ToContainTextAsync("550 BCE – 330 BCE");
+        await Assertions.Expect(page.Locator("#comparison-detail-title")).ToBeFocusedAsync();
+        Assert.True(await page.EvaluateAsync<bool>("window.stayed === true"), "The page was loaded again.");
+        await Assertions.Expect(page.Locator(".tl-across a.tl-bar[data-key='achaemenid']")).ToHaveAttributeAsync("aria-current", "true");
+
+        // The other choices of the chart keep it.
+        Assert.Contains("item=achaemenid", await page.Locator("a.choice", new() { HasText = "Across the page" }).GetAttributeAsync("href"), StringComparison.Ordinal);
+
+        // The panel leads to the row of the table that says the same.
+        await panel.GetByRole(AriaRole.Link, new() { Name = "Show in the table" }).ClickAsync();
         await Arrived(page, new Regex("#item-achaemenid$"));
         await Assertions.Expect(page.Locator("#item-achaemenid")).ToBeInViewportAsync();
         await Assertions.Expect(page.Locator("#item-achaemenid")).ToContainTextAsync("550 BCE – 330 BCE");
@@ -125,12 +146,35 @@ public sealed class ChartTests(BrowserSite site) : IClassFixture<BrowserSite>
         // The row that was led to is marked, by more than a colour: it has an outline.
         Assert.NotEqual("none", await page.EvaluateAsync<string>("getComputedStyle(document.querySelector('#item-achaemenid')).outlineStyle"));
 
+        // Back returns to the choice, and once more to the chart without one.
+        await page.GoBackAsync();
+        await Arrived(page, new Regex("item=achaemenid#comparison-detail$"));
         await page.GoBackAsync();
         await Arrived(page, new Regex($"{Address}$"));
+        await Assertions.Expect(panel).ToContainTextAsync("Choose a period or an event on the chart");
+        await Assertions.Expect(page.Locator(".tl-across a.tl-bar[data-key='achaemenid']")).Not.ToHaveAttributeAsync("aria-current", "true");
 
-        await page.Locator(".tl-across a.tl-callout[href$='#item-gaugamela']").ClickAsync();
-        await Arrived(page, new Regex("#item-gaugamela$"));
-        await Assertions.Expect(page.Locator("#item-gaugamela")).ToBeInViewportAsync();
+        // A callout shows its event.
+        await page.Locator(".tl-across a.tl-callout[data-key='gaugamela']").ClickAsync();
+        await Arrived(page, new Regex("item=gaugamela#comparison-detail$"));
+        await Assertions.Expect(panel).ToContainTextAsync("Gaugamela");
+        Assert.True(await page.EvaluateAsync<bool>("window.stayed === true"), "The page was loaded again.");
+    }
+
+    [Fact]
+    public async Task On_a_phone_the_panel_follows_the_chart_and_a_choice_brings_it_into_sight()
+    {
+        var page = await site.Visitor(width: 390);
+        await page.GotoAsync($"/fa/{Address}");
+        var chart = (await page.Locator(".comparison-chart").BoundingBoxAsync())!;
+        var panel = page.Locator("#comparison-detail");
+        Assert.True((await panel.BoundingBoxAsync())!.Y >= chart.Y + chart.Height - 1, "The panel does not follow the chart.");
+
+        await page.Locator(".tl-down a.tl-bar[data-key='achaemenid']").ClickAsync();
+        await Arrived(page, new Regex("item=achaemenid#comparison-detail$"));
+        await Assertions.Expect(panel).ToBeInViewportAsync();
+        await Assertions.Expect(panel).ToContainTextAsync("منابع");
+        Assert.False(await ScrollsSideways(page), "The page scrolls sideways.");
     }
 
     [Fact]
@@ -158,15 +202,15 @@ public sealed class ChartTests(BrowserSite site) : IClassFixture<BrowserSite>
     {
         var page = await site.Visitor(width: 1280);
         await page.GotoAsync($"/en/{Address}?view=across");
-        Assert.Equal(0, await page.Locator(".tl-across a.tl-bar[href$='#item-roman-kingdom'] .tl-year").CountAsync());
+        Assert.Equal(0, await page.Locator(".tl-across a.tl-bar[data-key='roman-kingdom'] .tl-year").CountAsync());
 
         await page.GetByRole(AriaRole.Link, new() { Name = "Everything in it" }).ClickAsync();
         await Arrived(page, new Regex("from=-770&to=1453$"));
 
         // The whole of the first and of the last period is there now, with the years they begin and end in.
         await Assertions.Expect(page.GetByText("Shown: 770 BCE to 1453 CE")).ToBeVisibleAsync();
-        await Assertions.Expect(page.Locator(".tl-across a.tl-bar[href$='#item-eastern-rome']")).Not.ToHaveClassAsync(new Regex("tl-cut"));
-        await Assertions.Expect(page.Locator(".tl-across a.tl-bar[href$='#item-eastern-rome'] .tl-year").Last).ToHaveTextAsync("1453 CE");
+        await Assertions.Expect(page.Locator(".tl-across a.tl-bar[data-key='eastern-rome']")).Not.ToHaveClassAsync(new Regex("tl-cut"));
+        await Assertions.Expect(page.Locator(".tl-across a.tl-bar[data-key='eastern-rome'] .tl-year").Last).ToHaveTextAsync("1453 CE");
     }
 
     [Theory]
@@ -181,14 +225,19 @@ public sealed class ChartTests(BrowserSite site) : IClassFixture<BrowserSite>
         var sizes = await page.EvaluateAsync<double[]>(
             """
             () => {
-                const stage = [...document.querySelectorAll('.stage')].find(candidate => candidate.getClientRects().length > 0).getBoundingClientRect();
+                const shown = [...document.querySelectorAll('.stage')].find(candidate => candidate.getClientRects().length > 0).getBoundingClientRect();
+                // On a wide screen the panel of what is chosen stands beside the chart (D-111): the two take the width together.
+                const panel = document.querySelector('#comparison-detail').getBoundingClientRect();
+                const beside = panel.top < shown.bottom;
+                const stage = { left: beside ? Math.min(shown.left, panel.left) : shown.left, right: beside ? Math.max(shown.right, panel.right) : shown.right, height: shown.height };
                 const text = document.querySelector('main h1').getBoundingClientRect();
                 const main = document.querySelector('main'); const style = getComputedStyle(main);
                 return [stage.left, innerWidth - stage.right, stage.height, innerHeight, text.width, main.clientWidth - parseFloat(style.paddingLeft) - parseFloat(style.paddingRight)];
             }
             """);
 
-        // Not a column in the middle of the page: at most the margin of the page is left at each side, and the
+        // Not a column in the middle of the page: at most the margin of the page is left at each side (by the chart and
+        // the panel beside it together), and the
         // stage is as high as the window is, less that margin. What is read takes the width of the page as well (D-108).
         Assert.InRange(sizes[0], 0, 17);
         Assert.InRange(sizes[1], 0, 17);

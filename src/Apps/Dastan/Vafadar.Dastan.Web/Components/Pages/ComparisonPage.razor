@@ -2,6 +2,7 @@
 @using System.Collections.Immutable
 @inject Visitor Visitor
 @inject DastanSite Site
+@inject DastanLibrary Library
 @inject NavigationManager Navigation
 @inject IStringLocalizer<Ui> T
 
@@ -27,7 +28,8 @@
     @* How the chart is looked at lives in the address: every choice is a link, and Back undoes it (ADR 0008). *@
     @if (_shown is { } shown)
     {
-        <ComparisonView Comparison="shown" Address="@($"compare/{comparison.Id}")" State="_state" Carry="@(address => KindChoice.With(address, _kindsKept))" />
+        <ComparisonView Comparison="shown" Address="@($"compare/{comparison.Id}")" State="_state" Carry="@(address => KindChoice.With(address, _kindsKept))"
+                        Selected="@Item" LaneAddress="@CollectionOf" />
     }
     else
     {
@@ -72,6 +74,16 @@
     /// <summary>Gets or sets the number of lanes shown in the address.</summary>
     [SupplyParameterFromQuery(Name = "lanes")]
     public string? Lanes { get; set; }
+
+    /// <summary>Gets or sets the period or event chosen on the chart, in the address (D-111).</summary>
+    [SupplyParameterFromQuery(Name = ComparisonView.ItemParameter)]
+    public string? Item { get; set; }
+
+    // A lane the editors made about a collection of the library leads to it, where this visitor may see it.
+    private string? CollectionOf(ComparisonLane lane) =>
+        lane.Collection is { } collection && Library.Collections.FirstOrDefault(site => site.Collection == collection) is { } site && Visitor.Of(site) is not null
+            ? collection
+            : null;
 
     /// <summary>Gets or sets the kinds the periods and events are narrowed to, in the address: keys with commas between them.</summary>
     [SupplyParameterFromQuery(Name = KindFilter.Parameter)]

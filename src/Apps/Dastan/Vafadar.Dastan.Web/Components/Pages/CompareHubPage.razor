@@ -46,7 +46,7 @@
                 </li>
             }
         </ul>
-        <ComparisonView Comparison="comparison" Address="compare" State="_state" LongNames="true" Carry="@Carry"
+        <ComparisonView Comparison="comparison" Address="compare" State="_state" LongNames="true" Carry="@Carry" Selected="@Item" LaneAddress="@PageOf"
                         SourceAddress="@(source => _sources.TryGetValue(source.Id, out var from) ? EvidenceAddress.Source(from.Collection, from.Id, Here) : source.Url.ToString())" />
     </section>
 }
@@ -176,6 +176,16 @@
     /// <summary>Gets or sets the number of lanes shown in the address.</summary>
     [SupplyParameterFromQuery(Name = "lanes")]
     public string? Lanes { get; set; }
+
+    /// <summary>Gets or sets the period or event chosen on the chart, in the address (D-111).</summary>
+    [SupplyParameterFromQuery(Name = ComparisonView.ItemParameter)]
+    public string? Item { get; set; }
+
+    // Each lane is a name the visitor chose; it leads to the page of that name.
+    private string? PageOf(ComparisonLane lane) =>
+        _chosen.FirstOrDefault(name => lane.Key == $"{name.Collection}~{name.Entity.Id.Value}") is { Entity: not null } name
+            ? $"{name.Collection}/entity/{name.Entity.Id}"
+            : null;
 
     // The address of this page with what is chosen, without how the chart is looked at.
     private string Here => _chosen.Count == 0 ? "compare" : $"compare?{Picks(_chosen)}";

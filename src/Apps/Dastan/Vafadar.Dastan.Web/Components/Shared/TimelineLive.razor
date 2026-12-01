@@ -7,7 +7,7 @@
 @inject Visitor Visitor
 @inject IStringLocalizer<Ui> T
 
-<dastan-timeline data-script="@Assets["timeline.js"]" data-timeline="@_data">
+<dastan-timeline data-script="@Assets["timeline.js"]" data-timeline="@_data" data-selected="@Selected">
     <div class="tlv-live" data-timeline-live hidden>
         <p class="tlv-tools">
             <button type="button" data-timeline-to-still>@T["Timeline_ToStill"]</button>
@@ -25,6 +25,14 @@
                 <div class="tlv-frame" data-view-frame tabindex="0" role="group" dir="ltr"></div>
             </section>
         </template>
+        @if (SayDirection)
+        {
+            @* The views run from left to right in every language (D-111); a chart of comparison says so. *@
+            <p class="time-direction">
+                <span class="visually-hidden">@T["Chart_Direction_Across"]</span>
+                <span class="time-ends" dir="ltr" aria-hidden="true"><span>@T["Chart_Earlier"]</span><span class="time-arrow"></span><span>@T["Chart_Later"]</span></span>
+            </p>
+        }
         <div data-timeline-views></div>
         <p class="meta tlv-keys">@T["Timeline_Keys"] @T["Timeline_Legend"]</p>
         @if (!Timeline.Unplaced.IsEmpty)
@@ -57,8 +65,20 @@
     [Parameter, EditorRequired]
     public string Here { get; set; } = string.Empty;
 
+    /// <summary>Gets or sets where a mark leads, by its key (D-111); without it, to its row in the table of the page.</summary>
+    [Parameter]
+    public Func<string, string>? Link { get; set; }
+
+    /// <summary>Gets or sets the key of the item that is chosen, which the views draw as chosen.</summary>
+    [Parameter]
+    public string? Selected { get; set; }
+
+    /// <summary>Gets or sets a value indicating whether the moving views say which way time runs on them (D-111).</summary>
+    [Parameter]
+    public bool SayDirection { get; set; }
+
     protected override void OnParametersSet()
     {
-        _data = TimelineData.Of(Timeline, Visitor, T, Here).ToJson();
+        _data = TimelineData.Of(Timeline, Visitor, T, Here, Link).ToJson();
     }
 }

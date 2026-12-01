@@ -4851,4 +4851,34 @@
   <data name="View_Sources" xml:space="preserve">
     <value>Sources</value>
   </data>
+  <data name="Chart_Direction_Across" xml:space="preserve">
+    <value>Time runs from left to right: earlier on the left, later on the right.</value>
+  </data>
+  <data name="Chart_Direction_Down" xml:space="preserve">
+    <value>Time runs from top to bottom: earlier above, later below.</value>
+  </data>
+  <data name="Chart_Earlier" xml:space="preserve">
+    <value>Earlier</value>
+  </data>
+  <data name="Chart_Later" xml:space="preserve">
+    <value>Later</value>
+  </data>
+  <data name="Detail_Title" xml:space="preserve">
+    <value>What is chosen</value>
+  </data>
+  <data name="Detail_Empty" xml:space="preserve">
+    <value>Choose a period or an event on the chart: what is known of it is shown here, beside the chart.</value>
+  </data>
+  <data name="Detail_Sources" xml:space="preserve">
+    <value>Sources</value>
+  </data>
+  <data name="Detail_Open" xml:space="preserve">
+    <value>Open its page</value>
+  </data>
+  <data name="Detail_InTable" xml:space="preserve">
+    <value>Show in the table</value>
+  </data>
+  <data name="Detail_Close" xml:space="preserve">
+    <value>Choose nothing</value>
+  </data>
 </root>

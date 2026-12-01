@@ -33,6 +33,7 @@ public sealed class ReviewScreenshots(LibraryBrowserSite site) : IClassFixture<L
             ("iran", $"/{language}/subject-ancient-iran"),
             ("compare-pick", $"/{language}/compare#choose"),
             ("iran-china-rome", $"/{language}/compare/iran-china-rome?from=-200&to=700"),
+            ("iran-china-rome-chosen", $"/{language}/compare/iran-china-rome?from=-200&to=700&item=roman-republic#comparison-detail"),
             ("story-step", $"/{language}/story-rostam-sohrab/story?step=2#reading"),
             ("story-list", $"/{language}/story-rostam-sohrab/story"),
             ("collection", $"/{language}/story-rostam-sohrab"),

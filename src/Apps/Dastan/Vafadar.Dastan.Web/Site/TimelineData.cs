@@ -57,7 +57,8 @@ public sealed record TimelineData(IReadOnlyList<TimelineViewData> Views, Timelin
     /// <param name="visitor">The visitor.</param>
     /// <param name="text">The texts of the site.</param>
     /// <param name="here">The address of the page, to which the rows of its table belong.</param>
-    public static TimelineData Of(Timeline timeline, Visitor visitor, IStringLocalizer<Ui> text, string here)
+    /// <param name="link">Where a mark leads, by its key (D-111); without it, to its row in the table of the page.</param>
+    public static TimelineData Of(Timeline timeline, Visitor visitor, IStringLocalizer<Ui> text, string here, Func<string, string>? link = null)
     {
         ArgumentNullException.ThrowIfNull(timeline);
         ArgumentNullException.ThrowIfNull(visitor);
@@ -85,7 +86,7 @@ public sealed record TimelineData(IReadOnlyList<TimelineViewData> Views, Timelin
                         mark.From,
                         mark.To,
                         TimeText.Of(mark.Time, visitor, text),
-                        $"{here}#item-{mark.Key}")
+                        link is null ? $"{here}#item-{mark.Key}" : link(mark.Key))
                     {
                         Start = mark.Shape == TimeShape.Lasting ? mark.Start : null,
                         End = mark.Shape == TimeShape.Lasting ? mark.End : null,

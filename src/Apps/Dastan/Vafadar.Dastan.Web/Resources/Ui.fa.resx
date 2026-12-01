@@ -4851,4 +4851,34 @@
   <data name="View_Sources" xml:space="preserve">
     <value>منابع</value>
   </data>
+  <data name="Chart_Direction_Across" xml:space="preserve">
+    <value>جهت زمان: از چپ به راست؛ قدیمی‌تر در چپ، جدیدتر در راست.</value>
+  </data>
+  <data name="Chart_Direction_Down" xml:space="preserve">
+    <value>جهت زمان: از بالا به پایین؛ قدیمی‌تر بالا، جدیدتر پایین.</value>
+  </data>
+  <data name="Chart_Earlier" xml:space="preserve">
+    <value>قدیمی‌تر</value>
+  </data>
+  <data name="Chart_Later" xml:space="preserve">
+    <value>جدیدتر</value>
+  </data>
+  <data name="Detail_Title" xml:space="preserve">
+    <value>مورد انتخاب‌شده</value>
+  </data>
+  <data name="Detail_Empty" xml:space="preserve">
+    <value>یک دوره یا رویداد را روی نمودار انتخاب کنید تا آنچه دربارهٔ آن می‌دانیم همین‌جا، کنار نمودار، نشان داده شود.</value>
+  </data>
+  <data name="Detail_Sources" xml:space="preserve">
+    <value>منابع</value>
+  </data>
+  <data name="Detail_Open" xml:space="preserve">
+    <value>باز کردن صفحه‌اش</value>
+  </data>
+  <data name="Detail_InTable" xml:space="preserve">
+    <value>نمایش در جدول</value>
+  </data>
+  <data name="Detail_Close" xml:space="preserve">
+    <value>لغو انتخاب</value>
+  </data>
 </root>

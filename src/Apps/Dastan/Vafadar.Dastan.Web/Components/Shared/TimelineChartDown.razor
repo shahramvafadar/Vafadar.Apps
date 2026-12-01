@@ -48,7 +48,7 @@
                         }
                         else
                         {
-                            <a class="tl-bar@(Flags(bar.Band.IsDisputed, bar.Band.IsHypothetical)) @Shape(bar) @Colour(lane)" href="@($"{Here}#item-{bar.Band.Key}")" title="@(words.Title + Said(bar.Band.IsDisputed, bar.Band.IsHypothetical))">
+                            <a class="tl-bar@(Flags(bar.Band.IsDisputed, bar.Band.IsHypothetical)) @Shape(bar) @Colour(lane)" href="@To(bar.Band.Key)" data-key="@bar.Band.Key" aria-current="@Chosen(bar.Band.Key)" title="@(words.Title + Said(bar.Band.IsDisputed, bar.Band.IsHypothetical))">
                                 @if (bar.Text == BandText.NameAndYears && words.Start is not null)
                                 {
                                     <bdi class="tl-year">@words.Start</bdi>
@@ -90,7 +90,7 @@
             {
                 <line class="tl-leader @Colour(mark.Lane)" x1="0" y1="@Em(Pad + mark.At)" x2="6%" y2="@Em(Pad + mark.Start + 0.9)" />
                 <foreignObject x="0" y="@Em(Pad + mark.Start)" width="100%" height="@Em(mark.Length)">
-                    <a class="tl-callout@(Flags(mark.Mark.IsDisputed, mark.Mark.IsHypothetical)) @Colour(mark.Lane)" href="@($"{Here}#item-{mark.Mark.Key}")" title="@($"{Drawing.Lanes[mark.Lane].Lane.Label}: {mark.Mark.Label}" + Said(mark.Mark.IsDisputed, mark.Mark.IsHypothetical))" dir="@Visitor.Language.Direction">@mark.Mark.Label</a>
+                    <a class="tl-callout@(Flags(mark.Mark.IsDisputed, mark.Mark.IsHypothetical)) @Colour(mark.Lane)" href="@To(mark.Mark.Key)" data-key="@mark.Mark.Key" aria-current="@Chosen(mark.Mark.Key)" title="@($"{Drawing.Lanes[mark.Lane].Lane.Label}: {mark.Mark.Label}" + Said(mark.Mark.IsDisputed, mark.Mark.IsHypothetical))" dir="@Visitor.Language.Direction">@mark.Mark.Label</a>
                 </foreignObject>
             }
         </svg>
@@ -126,6 +126,21 @@
     /// <summary>Gets or sets the address of the page with its state, for the links to the rows of its table.</summary>
     [Parameter, EditorRequired]
     public string Here { get; set; } = string.Empty;
+
+    /// <summary>
+    /// Gets or sets where a bar or a callout leads, by the key of what it draws (D-111): on a comparison it chooses
+    /// the item for the panel beside the chart. Without it a bar leads to its row in the table of the page.
+    /// </summary>
+    [Parameter]
+    public Func<string, string>? Link { get; set; }
+
+    /// <summary>Gets or sets the key of the item that is chosen, which is drawn as chosen.</summary>
+    [Parameter]
+    public string? Selected { get; set; }
+
+    private string To(string key) => Link is null ? $"{Here}#item-{key}" : Link(key);
+
+    private string? Chosen(string key) => key == Selected ? "true" : null;
 
     // A callout that was moved along the time may end below the last year.
     private double Height => Math.Max(Drawing.Length, Drawing.Marks.Select(mark => mark.Start + mark.Length).DefaultIfEmpty(0).Max()) + (2 * Pad);
