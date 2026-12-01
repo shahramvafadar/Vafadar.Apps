@@ -759,6 +759,27 @@ internal sealed partial class PilotReader(PilotSampleOptions options, List<strin
 
         // The profile (ADR 0017): the picture, and the facts of the kind.
         var picture = record.Identifier("picture", required: false);
+
+        // The wide head of an important person (D-114): only of a being, and only with a picture to show.
+        CinematicHead? cinematic = null;
+        if (record.Text("cinematic", required: false) is { } wide)
+        {
+            cinematic = CinematicHead.Parse(wide);
+            if (cinematic is null)
+            {
+                record.Problem($"cinematic {wide} is not understood; it is a band – {string.Join(", ", CinematicHead.Bands)} – and, after a blank, a side – {string.Join(", ", CinematicHead.Sides)}.");
+            }
+            else if (picture is null)
+            {
+                record.Problem("cinematic needs a picture: the wide head shows the picture of the profile.");
+                cinematic = null;
+            }
+            else if (typeKnown && type!.Nature != EntityNature.Being)
+            {
+                record.Problem("cinematic is for the page of a person or a character: a wide head is not given to a place, a thing or a group.");
+                cinematic = null;
+            }
+        }
         var facts = ImmutableArray.CreateBuilder<ProfileFact>();
         foreach (var part in record.Children("facts", required: false))
         {
@@ -817,6 +838,7 @@ internal sealed partial class PilotReader(PilotSampleOptions options, List<strin
             Position = position,
             Facts = facts.ToImmutable(),
             Picture = picture is null ? null : new MediaId(picture),
+            Cinematic = cinematic,
             Kinds = kinds,
         };
     }

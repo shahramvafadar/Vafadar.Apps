@@ -5,6 +5,7 @@
 import { keepDetail, narrowNames } from './compare';
 import { closeSettingsWhenLeft } from './frame';
 import { keepOrForget, sayWhatIsKept } from './offline';
+import { gatherPlaces } from './places';
 import { offerProfiles } from './profile-panel';
 import { bringNamesIntoSight } from './stage';
 
@@ -12,6 +13,7 @@ import { bringNamesIntoSight } from './stage';
 window.addEventListener('load', () => {
   void keepOrForget();
   void sayWhatIsKept();
+  gatherPlaces();
   bringNamesIntoSight();
   drawGraphs();
 });

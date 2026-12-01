@@ -345,7 +345,12 @@ public sealed class TreePersonPagesTests : IDisposable
         var zal = await Person(mina, tree, "Zal", ("born", "1870"), ("died", "1950"));
         var sara = await Signed("Sara");
 
-        Assert.Equal(HttpStatusCode.NotFound, (await sara.Get(zal)).Status);
+        var refused = await sara.Get(zal);
+        Assert.Equal(HttpStatusCode.NotFound, refused.Status);
+        // The page says that it may be one this visitor may not see, and the way on – naming nobody (D-114).
+        Assert.Contains("Or you may not see it", refused.Main, StringComparison.Ordinal);
+        Assert.DoesNotContain("Zal", refused.Main, StringComparison.Ordinal);
+        Assert.DoesNotContain("Mina", refused.Main, StringComparison.Ordinal);
         Assert.Equal(HttpStatusCode.NotFound, (await _site.Visitor().Get(zal)).Status);
         Assert.Equal(HttpStatusCode.NotFound, (await mina.Get($"{tree}/person/{new string('a', 32)}")).Status);
         Assert.Equal(HttpStatusCode.NotFound, (await _site.Visitor().Get($"/en/trees/{Id(tree)}/person/{Id(zal)}")).Status);

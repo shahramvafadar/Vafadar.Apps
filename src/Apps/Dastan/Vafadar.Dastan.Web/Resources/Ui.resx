@@ -174,6 +174,12 @@
   <data name="NotFound_Text" xml:space="preserve">
     <value>This page does not exist, or it is not part of the story at your reading position.</value>
   </data>
+  <data name="NotFound_Private" xml:space="preserve">
+    <value>Or you may not see it: what people keep for themselves is shown only to whom they allow. Sign in, or ask whoever it belongs to.</value>
+  </data>
+  <data name="NotFound_SignIn" xml:space="preserve">
+    <value>Sign in</value>
+  </data>
   <data name="NotFound_Home" xml:space="preserve">
     <value>Go to the start</value>
   </data>
@@ -1202,6 +1208,12 @@
   </data>
   <data name="Places_Empty" xml:space="preserve">
     <value>No real place can be shown here.</value>
+  </data>
+  <data name="Places_Group" xml:space="preserve">
+    <value>{0} places close together – make the map larger here</value>
+  </data>
+  <data name="Places_Whole" xml:space="preserve">
+    <value>The whole map</value>
   </data>
   <data name="Places_Mark" xml:space="preserve">
     <value>{0}: {1}</value>

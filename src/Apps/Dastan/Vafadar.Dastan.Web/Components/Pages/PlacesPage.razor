@@ -37,6 +37,8 @@
         @if (_map is { } map)
         {
             <ChartHelp>@T["Places_NoTiles"] @T["Stage_Lead"]</ChartHelp>
+            @* Shown by the script once a mark of several places has made the map larger (D-114). *@
+            <p class="tlv-tools" data-places-tools hidden><button type="button">@T["Places_Whole"]</button></p>
             <ChartStage Id="chart" Label="@string.Format(CultureInfo.CurrentCulture, T["Places_Graph"], name)" FrameDirection="ltr">
                 <PlacesChart Map="map" Here="@_here" />
             </ChartStage>

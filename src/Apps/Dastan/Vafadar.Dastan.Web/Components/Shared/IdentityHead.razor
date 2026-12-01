@@ -3,8 +3,22 @@
    of the page, where it is, one line about it, and the two or three facts a card shows. What can be done with
    it – exploring its connections, keeping it – is given by the page and stands below the facts. The same
    profile (ADR 0017) feeds the card, the inspector and this head. *@
-<header class="identity is-@(Flavour ?? "plain")">
-    <ProfilePicture Profile="Profile" />
+@inject DastanSite Site
+@inject Visitor Visitor
+@* The wide head of an important person (D-114): the picture of the profile across the page and the name over it,
+   where the editors gave it and this visitor may see the picture; everybody else gets the ordinary head. *@
+<header class="@(_wide is null ? $"identity is-{Flavour ?? "plain"}" : $"identity cinematic is-{Flavour ?? "plain"}")">
+    @if (_wide is { } wide && Profile.Picture is { } shown)
+    {
+        <figure class="@($"cinematic-picture band-{wide.Head.Vertical} side-{wide.Head.Horizontal}")">
+            <img src="@wide.File" srcset="@MediaAddress.SourceSet(Site.Collection, shown, file => Site.ContentFile(file) is not null)" sizes="100vw" alt="@Visitor.Text(shown.AltText ?? shown.Label).Value" />
+            <figcaption><a href="@($"{Site.Collection}/media/{shown.Id}")"><Loc Text="shown.Label" /></a></figcaption>
+        </figure>
+    }
+    else
+    {
+        <ProfilePicture Profile="Profile" />
+    }
     <div class="identity-words">
         @if (Flavour is not null)
         {
@@ -29,6 +43,13 @@
 </header>
 
 @code {
+    private (CinematicHead Head, string File)? _wide;
+
+    protected override void OnParametersSet() =>
+        _wide = Profile.Entity.Cinematic is { } head && Profile.Picture is { Kind: MediaKind.Image } item && Site.ContentFile(item.File) is not null
+            ? (head, MediaAddress.File(Site.Collection, item.Id))
+            : null;
+
     /// <summary>Gets or sets the profile, as the visitor of this request may see it.</summary>
     [Parameter, EditorRequired]
     public NodeProfile Profile { get; set; } = null!;

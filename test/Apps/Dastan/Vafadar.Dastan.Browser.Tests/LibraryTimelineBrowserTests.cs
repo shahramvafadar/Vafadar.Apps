@@ -196,3 +196,58 @@ public sealed class LibraryComparisonDensityBrowserTests(LibraryBrowserSite site
         Assert.False(await page.EvaluateAsync<bool>("document.documentElement.scrollWidth > window.innerWidth"));
     }
 }
+
+/// <summary>
+/// The map of places with many close together (D-114): marks too close to tell apart are one mark with their
+/// number, nothing lies over anything, the mark makes the map larger there, and the map has no empty ground.
+/// </summary>
+public sealed class LibraryPlacesGroupBrowserTests(LibraryBrowserSite site) : IClassFixture<LibraryBrowserSite>
+{
+    private const string Seen =
+        """
+        map => {
+          const shown = [...map.querySelectorAll('a.map-mark:not([display]) circle:not(.chart-hit), a.map-group circle:not(.chart-hit):not(.map-group-behind)')]
+            .map(circle => { const box = circle.getBoundingClientRect(); return { x: box.left + box.width / 2, y: box.top + box.height / 2, r: box.width / 2 }; });
+          let over = 0;
+          for (let i = 0; i < shown.length; i++)
+            for (let j = i + 1; j < shown.length; j++)
+              if (Math.hypot(shown[i].x - shown[j].x, shown[i].y - shown[j].y) < shown[i].r + shown[j].r - 1) over++;
+          return { over, groups: map.querySelectorAll('a.map-group').length, width: map.viewBox.baseVal.width };
+        }
+        """;
+
+    [Theory]
+    [InlineData("fa", 1280)]
+    [InlineData("en", 768)]
+    public async Task Places_close_together_are_one_mark_that_makes_the_map_larger(string language, int width)
+    {
+        if (!LibraryBrowserSite.HasCollections)
+        {
+            return;
+        }
+
+        var page = await site.Visitor(width);
+        await page.GotoAsync($"/{language}/subject-ancient-iran/places");
+        var map = page.Locator("svg.places-map");
+        await Assertions.Expect(map.Locator("a.map-group").First).ToBeAttachedAsync();
+        var before = await map.EvaluateAsync<System.Text.Json.JsonElement>(Seen);
+        Assert.Equal(0, before.GetProperty("over").GetInt32());
+
+        // No empty ground above and below the map on a screen wide enough for it.
+        if (width >= 1280)
+        {
+            var spare = await page.EvaluateAsync<double>("() => { const frame = document.querySelector('.stage-frame'); return frame.clientHeight - document.querySelector('svg.places-map').getBoundingClientRect().height; }");
+            Assert.InRange(spare, -2, 4);
+        }
+
+        await map.Locator("a.map-group").First.ClickAsync();
+        var after = await map.EvaluateAsync<System.Text.Json.JsonElement>(Seen);
+        Assert.True(after.GetProperty("width").GetDouble() < before.GetProperty("width").GetDouble());
+        Assert.Equal(0, after.GetProperty("over").GetInt32());
+        var whole = page.Locator("[data-places-tools] button");
+        await Assertions.Expect(whole).ToBeVisibleAsync();
+        await whole.ClickAsync();
+        Assert.Equal(before.GetProperty("width").GetDouble(), (await map.EvaluateAsync<System.Text.Json.JsonElement>(Seen)).GetProperty("width").GetDouble(), 0.5);
+        await Assertions.Expect(whole).ToBeHiddenAsync();
+    }
+}

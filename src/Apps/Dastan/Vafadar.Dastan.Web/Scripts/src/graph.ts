@@ -55,6 +55,9 @@ function stepsOf(nodes: GraphNode[]): Steps {
 }
 // Above this number of cards only what is in sight is drawn.
 const manyNodes = 150;
+// The least size a drawing is first shown at (D-114): seen on a tablet and a phone on 2026-12-01, a drawing of a few
+// wide cards fitted whole was so small that its words could not be read.
+const readableZoom = 0.8;
 
 const rightToLeftLetter = /[֐-ࣿיִ-ﻼ]/;
 
@@ -366,6 +369,7 @@ class DastanGraph {
     this.diagram.appendTo(this.canvas);
     this.apart();
     this.diagram.fitToPage({ mode: 'Page', region: 'Content', canZoomIn: false, margin: { left: 24, right: 24, top: 24, bottom: 24 } });
+    this.readable();
 
     // A visitor who comes back to this place of the history finds the drawing as large and as far moved as it
     // was left; somebody who comes for the first time finds the whole of it.
@@ -608,6 +612,7 @@ class DastanGraph {
         // What the visitor moved stays where the visitor put it; only a drawing nobody touched is shown whole
         // again – showing it whole would also forget where it stood.
         this.fit();
+        this.readable();
       }
     }).observe(this.canvas);
   }
@@ -846,6 +851,21 @@ class DastanGraph {
     if (state?.drawings && this.slot in state.drawings) {
       const { [this.slot]: _, ...others } = state.drawings;
       history.replaceState({ ...state, drawings: others }, '');
+    }
+  }
+
+  // A drawing too small to read is made as large as it can be read at, around the card in the middle (D-114). The
+  // rest is reached by moving it; "the whole drawing" shows all of it, as small as that takes.
+  private readable(): void {
+    const zoom = this.diagram.scroller.currentZoom;
+    if (zoom >= readableZoom) {
+      return;
+    }
+
+    this.diagram.zoomTo({ type: 'ZoomIn', zoomFactor: readableZoom / zoom - 1 });
+    const middle = this.graph.focus ? this.diagram.getObject(this.keyOf.get(this.graph.focus)!) as { wrapper?: { bounds: unknown } } | null : null;
+    if (middle?.wrapper) {
+      this.diagram.bringToCenter(middle.wrapper.bounds as never);
     }
   }
 

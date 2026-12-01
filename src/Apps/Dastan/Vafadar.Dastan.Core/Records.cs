@@ -98,6 +98,12 @@ public sealed class Entity
     public MediaId? Picture { get; init; }
 
     /// <summary>
+    /// Gets how the picture of the profile is shown as the wide head of the page of an important person (D-114),
+    /// or nothing: then the head is the ordinary one. The editors give it only where the picture suits it.
+    /// </summary>
+    public CinematicHead? Cinematic { get; init; }
+
+    /// <summary>
     /// Gets where on the earth a real place is, when the editors state it. A place of a story has none: it is
     /// not a place on a map.
     /// </summary>

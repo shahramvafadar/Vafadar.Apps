@@ -116,6 +116,38 @@ public sealed class NodeProfilePagesTests(DemoSite site, PublishedSite published
     }
 
     [Fact]
+    public async Task An_important_person_has_a_wide_head_where_the_picture_may_be_seen()
+    {
+        // Before the picture is reached the head is the ordinary one; after it, the picture across the page with
+        // the band and side the editors gave, described by its own words and leading to its page (D-114).
+        var early = published.Visitor();
+        var before = Head(await early.Get($"/en/{Story}/entity/character-rostam"));
+        Assert.DoesNotContain("cinematic", before, StringComparison.Ordinal);
+
+        var late = published.Visitor();
+        await late.ReadTo(2);
+        var after = Head(await late.Get($"/en/{Story}/entity/character-rostam"));
+        Assert.Contains("class=\"identity cinematic", after, StringComparison.Ordinal);
+        Assert.Contains("class=\"cinematic-picture band-upper side-left\"", after, StringComparison.Ordinal);
+        Assert.Contains($"<img src=\"/media/{Story}/{Diagram}/file\"", after, StringComparison.Ordinal);
+        Assert.DoesNotContain("alt=\"\"", after, StringComparison.Ordinal);
+        Assert.Contains($"href=\"{Story}/media/{Diagram}\"", after, StringComparison.Ordinal);
+        Assert.Contains("<h1>", after, StringComparison.Ordinal);
+    }
+
+    [Fact]
+    public async Task A_wide_head_over_a_picture_the_public_may_not_see_is_the_ordinary_head()
+    {
+        var visitor = published.Visitor();
+        await visitor.ReadTo(4);
+
+        var head = Head(await visitor.Get($"/en/{Story}/entity/character-rakhsh"));
+
+        Assert.DoesNotContain("cinematic", head, StringComparison.Ordinal);
+        Assert.Contains("kind-drawing", head, StringComparison.Ordinal);
+    }
+
+    [Fact]
     public async Task A_picture_that_is_not_cleared_for_the_public_is_not_shown_to_the_public()
     {
         var visitor = published.Visitor();

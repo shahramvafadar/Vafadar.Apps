@@ -84,6 +84,10 @@ public sealed class PublishedSite : DemoSite
         // third stage on, and an image of a museum that is not cleared for the public at all.
         sample["entities"]!.AsArray().Single(entity => (string?)entity!["id"] == "character-rostam")!["picture"] = PublicDiagram;
         sample["entities"]!.AsArray().Single(entity => (string?)entity!["id"] == "character-rakhsh")!["picture"] = "media-met-452419";
+
+        // Two wide heads (D-114): over a picture the public may see, and over one it may not.
+        sample["entities"]!.AsArray().Single(entity => (string?)entity!["id"] == "character-rostam")!["cinematic"] = "upper left";
+        sample["entities"]!.AsArray().Single(entity => (string?)entity!["id"] == "character-rakhsh")!["cinematic"] = "middle";
         File.WriteAllText(path, sample.ToJsonString());
     }
 

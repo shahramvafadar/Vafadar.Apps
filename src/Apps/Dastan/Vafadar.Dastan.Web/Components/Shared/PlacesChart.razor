@@ -10,7 +10,8 @@
    letter of the drawing is 16 of them): so it can grow to fill its stage, letters and marks with it. It is never
    smaller than it was drawn: an empty drawing of the same size holds the place open (the policy of the site
    allows no style written into an element, so the least size cannot stand on the map itself). *@
-<div class="places-fit">
+@* The words of a mark of several places (D-114), for the script that gathers marks close together. *@
+<div class="places-fit" data-places data-group="@T["Places_Group"]">
 <svg class="places-room" width="@Em(Map.Width + (2 * Pad))" height="@Em(Map.Height + (2 * Pad))" aria-hidden="true"></svg>
 <svg class="places-map" width="@Em(Map.Width + (2 * Pad))" height="@Em(Map.Height + (2 * Pad))"
      viewBox="0 0 @Number((Map.Width + (2 * Pad)) * Unit) @Number((Map.Height + (2 * Pad)) * Unit)" dir="ltr">

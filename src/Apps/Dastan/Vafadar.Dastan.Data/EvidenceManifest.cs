@@ -80,7 +80,7 @@ public static class EvidenceManifest
 
     // What a claim's hash leaves out: who reviewed it, what it cites, from which stage it is shown, where its
     // picture is. Changing any of these does not change what the claim asserts.
-    private static readonly string[] NotAsserted = ["reviewStatus", "review", "sourceIds", "sources", "spoilerLevel", "picture"];
+    private static readonly string[] NotAsserted = ["reviewStatus", "review", "sourceIds", "sources", "spoilerLevel", "picture", "cinematic"];
 
     // The kinds of evidence an entry may say it is; a quotation unless it says otherwise.
     private static readonly string[] Supports = ["quotation", "table", "inscription", "museum-record", "structured-data"];

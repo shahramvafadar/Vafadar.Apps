@@ -3,6 +3,8 @@
 @inject IHttpContextAccessor Accessor
 @inject Visitor Visitor
 @inject DastanSite Site
+@inject AccountDesk Accounts
+@inject NavigationManager Navigation
 
 <PageTitle>@T["NotFound_Title"] – @T["Site_Name"]</PageTitle>
 <PageAddress None="true" />
@@ -13,6 +15,13 @@
 <section class="page-header">
     <h1>@T["NotFound_Title"]</h1>
     <p class="lead">@T["NotFound_Text"]</p>
+    @* At an address of the private part – a tree, a person, the space of an account – the page may stand for what
+       this visitor may not see (D-114). It says so for every such address alike, whether something is there or
+       not, and names nobody: the way on is to sign in, or to ask whoever it belongs to. *@
+    @if (Private && Accounts.IsOpen)
+    {
+        <p>@T["NotFound_Private"] <a href="account">@T["NotFound_SignIn"]</a></p>
+    }
     <p class="actions">
         <a class="action" href="./">@T["NotFound_Home"]</a>
         @if (Visitor.Projection is not null)
@@ -24,6 +33,11 @@
 </section>
 
 @code {
+    // The addresses of the private part of the site, after the language.
+    private static readonly string[] PrivateParts = ["trees/", "people/", "account/"];
+
+    private bool Private => PrivateParts.Any(part => Navigation.ToBaseRelativePath(Navigation.Uri).StartsWith(part, StringComparison.Ordinal));
+
     protected override void OnInitialized()
     {
         // Opened by its own address the page is still an answer for something that is not there. When it stands in

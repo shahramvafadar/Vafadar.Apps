@@ -4,6 +4,10 @@ Changes a visitor or the owner can notice, newest first. Technical decisions are
 
 ## Unreleased
 
+- The page of an important person can open with a wide picture and the name over it.
+- A graph on a tablet or a phone is first shown large enough to read, around the name in the middle.
+- On a map, places close together are one mark with their number, which makes the map larger there.
+- A private page that cannot be shown says that it may be one you may not see, and how to go on.
 - A chart of a comparison is tidier: periods above events, at most three rows of names of events in a lane, and
   events too close to tell apart as one mark with their number that makes the view larger there.
 - Sources stand one a line, and words that were glued together on several pages are apart again.

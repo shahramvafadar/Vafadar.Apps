@@ -166,6 +166,7 @@ before the first named stage nothing is carried.
 | `spoilerLevel` | The stage |
 | `dated` | Optional: what is stated about the entity with a time of the world: a date of a calendar or a depth of time (so many years, thousand, million or billion years ago: `{ "frame": "age", "value": 55, "unit": "millionYears", "reference": 1950 }`, where `reference` is the year it is counted from and is left out for "years ago", and `"basis": "radiocarbonYears"` says that it is counted in such years) – see below |
 | `picture` | Optional: the media item that is the picture of the profile – an image of the collection that says in `depictedEntityIds` that it depicts this entity. It is shown to who may see that item; everybody else sees a drawing of the kind |
+| `cinematic` | Optional, for an important person or character (D-114): the picture of the profile is shown as the wide head of its page – across the page, the name over it. It names which band of the picture the head shows – `top`, `upper`, `middle`, `lower` or `bottom` – and, after a blank, which side stays in sight on a narrow screen – `left`, `center` (the default) or `right`: `"upper"`, `"upper left"`. It needs `picture` and is refused for anything but a being. Who may not see the picture gets the ordinary head |
 | `facts` | Optional: the facts of the profile – see "The facts of a profile" |
 | `kinds` | Optional: the kinds of the entity under its type, keys of the list of kinds of the content root – see "The kinds of a record". Several when it is several things: `["poet", "statesman"]` |
 

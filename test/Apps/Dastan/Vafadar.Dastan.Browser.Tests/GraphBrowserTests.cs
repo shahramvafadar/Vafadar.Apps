@@ -437,15 +437,19 @@ public sealed class GraphBrowserTests(BrowserSite site) : IClassFixture<BrowserS
         var page = await site.Visitor(360, readTo: 4, graph: true);
         var (host, _) = await Drawn(page, $"/fa/{Story}/entity/character-rostam/family?family=whole");
 
-        var whole = (await Seen(host)).GetProperty("zoom").GetDouble();
+        // On a phone the whole family would be too small to read: it is first shown as large as it can be read at
+        // (D-114), and "the whole drawing" makes it as small as showing all of it takes.
+        var first = (await Seen(host)).GetProperty("zoom").GetDouble();
+        Assert.True(first >= 0.79, $"First shown at {first}.");
         await host.Locator("[data-graph-in]").ClickAsync();
         var larger = (await Seen(host)).GetProperty("zoom").GetDouble();
-        Assert.True(larger > whole);
+        Assert.True(larger > first);
         await host.Locator("[data-graph-out]").ClickAsync();
         await host.Locator("[data-graph-out]").ClickAsync();
         Assert.True((await Seen(host)).GetProperty("zoom").GetDouble() < larger);
         await host.Locator("[data-graph-fit]").ClickAsync();
-        Assert.Equal(whole, (await Seen(host)).GetProperty("zoom").GetDouble(), 0.01);
+        var whole = (await Seen(host)).GetProperty("zoom").GetDouble();
+        Assert.True(whole < first, $"The whole drawing at {whole}, first shown at {first}.");
 
         // Every tool is large enough for a finger.
         foreach (var tool in await host.Locator("[data-graph-tools] button:visible").AllAsync())

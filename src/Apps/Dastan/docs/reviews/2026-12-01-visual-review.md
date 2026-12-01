@@ -47,6 +47,8 @@ the page or its code before it was corrected or kept here. The pictures are not 
 
 ## Left for the owner (with pictures in the message of 2026-12-01)
 
+The owner chose the same day; what was chosen and done is D-114.
+
 * The width of lines of reading on a wide screen: every page takes the whole width by the owner's decision of
   2026-11-30 (D-108), so a paragraph on a screen of 1920 px runs to some 150 characters.
 * A graph of a few wide cards on a tablet or a phone is drawn whole and so small that its words cannot be read.

@@ -39,6 +39,10 @@ public sealed class IllustratedBrowserSite : BrowserSite
         diagram["depictedEventIds"] = new JsonArray("event-02");
         var step = sample["events"]!.AsArray().Select(node => node!.AsObject()).First(item => (string?)item["id"] == "event-02");
         step["telling"] = string.Join("\n\n", Enumerable.Range(1, 3).Select(paragraph => $"Test data: paragraph {paragraph} of the second step, long enough to be read as running text over several lines of the page, so that the half of the page beside the illustration holds a real telling and not a single line."));
+        // The same diagram as the picture of Rostam, shown as a wide head (D-114) – test data.
+        var hero = sample["entities"]!.AsArray().Select(node => node!.AsObject()).First(item => (string?)item["id"] == "character-rostam");
+        hero["picture"] = "media-dastan-family-illustration";
+        hero["cinematic"] = "upper";
         File.WriteAllText(path, sample.ToJsonString());
     }
 }

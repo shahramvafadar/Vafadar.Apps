@@ -47,6 +47,41 @@ public sealed partial class ProfileFactsReaderTests
         Assert.Equal("media-met-452419", hero.Picture!.Value.Value);
     }
 
+    [Theory]
+    [InlineData("upper", "upper", "center")]
+    [InlineData("bottom right", "bottom", "right")]
+    public void A_wide_head_is_read_with_its_band_and_side(string written, string band, string side)
+    {
+        var catalogue = SampleFiles.Read(sample =>
+        {
+            var hero = sample.Record("entities", Hero);
+            hero["picture"] = "media-met-452419";
+            hero["cinematic"] = written;
+        });
+
+        Assert.Equal(new CinematicHead(band, side), catalogue.Find(new EntityId(Hero))!.Cinematic);
+    }
+
+    [Theory]
+    [InlineData("character-rostam", "upper", null, "cinematic needs a picture")]
+    [InlineData("character-rostam", "above", "media-met-452419", "cinematic above is not understood")]
+    [InlineData("character-rostam", "upper sideways", "media-met-452419", "cinematic upper sideways is not understood")]
+    [InlineData("place-zabul", "upper", "media-met-452419", "cinematic is for the page of a person")]
+    public void A_wide_head_that_cannot_be_shown_is_refused(string id, string written, string? picture, string problem)
+    {
+        var problems = SampleFiles.Problems(sample =>
+        {
+            var entity = sample.Record("entities", id);
+            entity["cinematic"] = written;
+            if (picture is not null)
+            {
+                entity["picture"] = picture;
+            }
+        });
+
+        Assert.Contains(problems, said => said.Contains(problem, StringComparison.Ordinal));
+    }
+
     [Fact]
     public void An_entity_without_a_profile_reads_as_before()
     {
