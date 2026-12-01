@@ -3,6 +3,7 @@
   "datasetId": "shahnameh",
   "worldId": "world-shahnameh",
   "subjectId": "work-shahnameh",
+  "topic": "culture",
   "spoilerPolicy": {
     "kind": "minimum_reader_progress_level",
     "levels": [

@@ -111,6 +111,12 @@ public sealed class CatalogueInfo
     public required EntityId Subject { get; init; }
 
     /// <summary>
+    /// Gets the subject the collection is entered from on the start (D-109), or nothing when its editors chose
+    /// none: then it is found in the library and by its search, not under a subject.
+    /// </summary>
+    public CollectionTopic? Topic { get; init; }
+
+    /// <summary>
     /// Gets the stories the collection tells, the one a visitor enters first at the beginning. Empty for a
     /// collection that tells none; then it has no steps of a telling and no reading position to guard.
     /// </summary>

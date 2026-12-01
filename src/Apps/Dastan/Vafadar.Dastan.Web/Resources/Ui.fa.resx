@@ -4770,4 +4770,76 @@
   <data name="Reader_WentOn_Link" xml:space="preserve">
     <value>آنچه این بخش به مجموعه می‌افزاید</value>
   </data>
+  <data name="Nav_Stories" xml:space="preserve">
+    <value>روایت‌ها</value>
+  </data>
+  <data name="Nav_Timelines" xml:space="preserve">
+    <value>خط زمان</value>
+  </data>
+  <data name="Nav_Collections" xml:space="preserve">
+    <value>مجموعه‌ها</value>
+  </data>
+  <data name="Nav_Space" xml:space="preserve">
+    <value>فضای من</value>
+  </data>
+  <data name="Nav_Menu" xml:space="preserve">
+    <value>منو</value>
+  </data>
+  <data name="Nav_SearchPlaceholder" xml:space="preserve">
+    <value>جست‌وجوی یک نام…</value>
+  </data>
+  <data name="Topic_Heading" xml:space="preserve">
+    <value>از راه موضوع</value>
+  </data>
+  <data name="Topic_Cosmos" xml:space="preserve">
+    <value>کیهان</value>
+  </data>
+  <data name="Topic_Cosmos_Text" xml:space="preserve">
+    <value>ستاره‌ها، سیاره‌ها و آسمان</value>
+  </data>
+  <data name="Topic_Life" xml:space="preserve">
+    <value>زندگی</value>
+  </data>
+  <data name="Topic_Life_Text" xml:space="preserve">
+    <value>جانداران و زمین</value>
+  </data>
+  <data name="Topic_History" xml:space="preserve">
+    <value>تاریخ</value>
+  </data>
+  <data name="Topic_History_Text" xml:space="preserve">
+    <value>سرزمین‌ها، مردمان و دورانشان</value>
+  </data>
+  <data name="Topic_Culture" xml:space="preserve">
+    <value>فرهنگ</value>
+  </data>
+  <data name="Topic_Culture_Text" xml:space="preserve">
+    <value>قصه‌ها، شعرها و آثار</value>
+  </data>
+  <data name="Topic_People" xml:space="preserve">
+    <value>مردم</value>
+  </data>
+  <data name="Topic_People_Text" xml:space="preserve">
+    <value>کسان، گروه‌ها و شرکت‌ها</value>
+  </data>
+  <data name="Topic_Count" xml:space="preserve">
+    <value>{0} مجموعه</value>
+  </data>
+  <data name="Library_Topic_Title" xml:space="preserve">
+    <value>{0} – کتابخانه</value>
+  </data>
+  <data name="Library_Topic_Lead" xml:space="preserve">
+    <value>مجموعه‌های کتابخانه در این موضوع.</value>
+  </data>
+  <data name="Library_Topic_All" xml:space="preserve">
+    <value>همهٔ کتابخانه</value>
+  </data>
+  <data name="Library_Topic_None" xml:space="preserve">
+    <value>هنوز چیزی از کتابخانه در این موضوع نیست.</value>
+  </data>
+  <data name="Nav_SearchLabel" xml:space="preserve">
+    <value>جست‌وجوی سایت</value>
+  </data>
+  <data name="Topic_Count_One" xml:space="preserve">
+    <value>{0} مجموعه</value>
+  </data>
 </root>

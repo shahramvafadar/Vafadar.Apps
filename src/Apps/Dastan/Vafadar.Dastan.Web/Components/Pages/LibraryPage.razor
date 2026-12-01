@@ -4,24 +4,34 @@
 @inject IStringLocalizer<Ui> T
 
 @* The whole library (review F08): every collection this visitor may see, by what it is about. The start shows a
-   few of them and leads here; nothing on this page asks for an account. *@
-<PageTitle>@T["Library_Title"] – @T["Site_Name"]</PageTitle>
-<PageDescription Title="@T["Library_Title"]" Text="@T["Library_Lead"]" />
-
+   few of them and leads here; nothing on this page asks for an account. Under a subject (D-109, ?topic=) it shows
+   the collections of that subject alone, says which subject it shows and leads back to all of them; a subject
+   without a collection yet says so. A word that names no subject shows the whole library. *@
 @{
+    var topic = TopicWays.Named(Topic);
     var shown = Library.Collections.Select(collection => (Collection: collection, Projection: Visitor.Of(collection)))
-        .Where(entry => entry.Projection is not null).Select(entry => (entry.Collection, entry.Projection!)).ToList();
+        .Where(entry => entry.Projection is not null && (topic is null || entry.Collection.Topic == topic))
+        .Select(entry => (entry.Collection, entry.Projection!)).ToList();
+    var title = topic is { } chosen ? string.Format(CultureInfo.CurrentCulture, T["Library_Topic_Title"], T[$"Topic_{chosen}"]) : T["Library_Title"].Value;
 }
+<PageTitle>@title – @T["Site_Name"]</PageTitle>
+<PageDescription Title="@title" Text="@T[topic is null ? "Library_Lead" : "Library_Topic_Lead"]" />
 
-<header class="page-header">
-    <h1>@T["Library_Title"]</h1>
-    <p class="lead">@T["Library_Lead"]</p>
-    <p class="actions"><a class="action secondary" href="compare"><Icon Name="compare" /><span>@T["Discover_AllComparing"]</span></a></p>
+<header class="@(topic is { } shownTopic ? $"page-header topic-{TopicWays.Word(shownTopic)}" : "page-header")">
+    <h1>@title</h1>
+    <p class="lead">@T[topic is null ? "Library_Lead" : "Library_Topic_Lead"]</p>
+    <p class="actions">
+        @if (topic is not null)
+        {
+            <a class="action secondary" href="library"><Icon Name="story" /><span>@T["Library_Topic_All"]</span></a>
+        }
+        <a class="action secondary" href="compare"><Icon Name="compare" /><span>@T["Discover_AllComparing"]</span></a>
+    </p>
 </header>
 
 @if (shown.Count == 0)
 {
-    <p class="note">@T["Discover_Nothing"]<ContentGrowing /></p>
+    <p class="note">@T[topic is null ? "Discover_Nothing" : "Library_Topic_None"]<ContentGrowing /></p>
 }
 else
 {
@@ -29,4 +39,10 @@ else
         <h2 id="all-collections" class="visually-hidden">@T["Discover_Collections"]</h2>
         <CollectionShelf Shown="shown" />
     </section>
+}
+
+@code {
+    /// <summary>Gets or sets the word of the subject the library is shown under, if any (D-109).</summary>
+    [SupplyParameterFromQuery(Name = "topic")]
+    public string? Topic { get; set; }
 }

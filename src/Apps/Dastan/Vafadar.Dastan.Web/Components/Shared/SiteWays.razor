@@ -1,0 +1,15 @@
+@* The four public ways of the site (D-109, from the UI handoff v1): the start, the stories (the library), the
+   timelines laid side by side (D-092) and the collections the editors put together (the themes). The same list
+   stands in the head of a wide window and in the menu of a phone. *@
+@inject IStringLocalizer<Ui> T
+
+<a href="./" aria-current="@Current("")"><Icon Name="discover" /><span>@T["Nav_Discover"]</span></a>
+<a href="library" aria-current="@Current("library")"><Icon Name="story" /><span>@T["Nav_Stories"]</span></a>
+<a href="compare" aria-current="@Current("compare")"><Icon Name="compare" /><span>@T["Nav_Timelines"]</span></a>
+<a href="themes" aria-current="@Current("themes")"><Icon Name="collections" /><span>@T["Nav_Collections"]</span></a>
+
+@code {
+    /// <summary>Gets or sets what says whether the page lies on a way: "page" if it does, else nothing.</summary>
+    [Parameter, EditorRequired]
+    public Func<string, string?> Current { get; set; } = _ => null;
+}

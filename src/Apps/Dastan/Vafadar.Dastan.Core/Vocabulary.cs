@@ -3,6 +3,29 @@ using System.Collections.Immutable;
 namespace Vafadar.Dastan.Core;
 
 /// <summary>
+/// The subject a collection is entered from on the start (D-109, from the UI handoff v1): a way in for the
+/// visitor, chosen by the editors. It groups collections for finding them; it says nothing about what an entity
+/// of a collection is, and an entity may well belong to several subjects.
+/// </summary>
+public enum CollectionTopic
+{
+    /// <summary>The stars, the planets and the sky.</summary>
+    Cosmos = 0,
+
+    /// <summary>Living things and the Earth.</summary>
+    Life = 1,
+
+    /// <summary>Lands, peoples and their times.</summary>
+    History = 2,
+
+    /// <summary>Stories, poems and works.</summary>
+    Culture = 3,
+
+    /// <summary>People, groups and companies.</summary>
+    People = 4,
+}
+
+/// <summary>
 /// What kind of thing an entity is, as far as views need to know: a lane of a story is for beings, a setting is a
 /// place. Nothing in the model assumes that an entity is a person.
 /// </summary>

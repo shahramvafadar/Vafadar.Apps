@@ -3,6 +3,7 @@
   "datasetId": "salm-tur-iraj",
   "worldId": "world-shahnameh",
   "subjectId": "story-salm-tur-iraj",
+  "topic": "culture",
   "documentVersion": "0.1",
   "preparedAt": "2026-11-27",
   "status": "source_backed_editorial_sample_complete_arc",

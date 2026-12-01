@@ -4,9 +4,10 @@ using System.Text.RegularExpressions;
 namespace Vafadar.Dastan.Web.Tests;
 
 /// <summary>
-/// The frame of every page (step 20.5, ADR 0024): the main ways – Discover, the private space, what was kept,
-/// the search –, the account, and the language and the appearance behind one control. And the page of the
-/// parts, which exists on a machine of development only.
+/// The frame of every page (step 20.5, ADR 0024; D-109): the four public ways – Discover, the stories, the
+/// timelines and the collections –, a search to type in, the private space behind one control, the menu of a
+/// phone, and the language and the appearance behind one control. And the page of the parts, which exists on a
+/// machine of development only.
 /// </summary>
 public sealed class SiteFrameTests : IDisposable
 {
@@ -18,30 +19,51 @@ public sealed class SiteFrameTests : IDisposable
 
     private static string Nav(Page page) => Regex.Match(page.Html, "<nav class=\"site-nav\".*?</nav>", RegexOptions.Singleline).Value;
 
-    private static string[] Ways(Page page) => [.. Regex.Matches(Nav(page), "<a href=\"([^\"]*)\"").Select(match => match.Groups[1].Value)];
+    private static string Space(Page page) => Regex.Match(page.Html, "<details class=\"site-space\">.*?</details>", RegexOptions.Singleline).Value;
+
+    private static string Menu(Page page) => Regex.Match(page.Html, "<details class=\"site-menu\">.*?</details>", RegexOptions.Singleline).Value;
+
+    private static string[] Links(string html) => [.. Regex.Matches(html, "<a (?:class=\"[^\"]*\" )?href=\"([^\"]*)\"").Select(match => match.Groups[1].Value)];
+
+    private static string[] Ways(Page page) => Links(Nav(page));
 
     private static string? Current(Page page) => Regex.Match(Nav(page), "<a href=\"([^\"]*)\" aria-current=\"page\"").Groups[1] is { Success: true } way ? way.Value : null;
 
     private static string Words(string html) => Regex.Replace(WebUtility.HtmlDecode(Regex.Replace(html, "<[^>]+>", " ")), "\\s+", " ").Trim();
 
     [Theory]
-    [InlineData("en", "Discover Side by side My World Saved Search")]
-    [InlineData("fa", "کاوش کنار هم دنیای من ذخیره‌ها جست‌وجو")]
-    public async Task The_main_ways_are_one_list_and_what_was_kept_has_its_place_while_it_is_empty(string language, string names)
+    [InlineData("en", "Discover Stories Timelines Collections")]
+    [InlineData("fa", "کاوش روایت‌ها خط زمان مجموعه‌ها")]
+    public async Task The_four_public_ways_are_one_list_and_the_menu_of_a_phone_holds_the_same(string language, string names)
     {
         var page = await _site.Visitor().Get($"/{language}/");
 
-        Assert.Equal(["./", "compare", "account", "saved", "search"], Ways(page));
+        Assert.Equal(["./", "library", "compare", "themes"], Ways(page));
         Assert.Equal(names, Words(Nav(page)));
         Assert.Equal("./", Current(page));
 
         // Each way carries its drawing as decoration: the words name it.
-        Assert.Equal(5, Regex.Matches(Nav(page), "<svg class=\"icon\"[^>]*aria-hidden=\"true\"").Count);
+        Assert.Equal(4, Regex.Matches(Nav(page), "<svg class=\"icon\"[^>]*aria-hidden=\"true\"").Count);
 
-        // The place of what was kept says that it is empty, and how it is filled.
+        // The menu of a phone holds the same four ways, then the private space; its button is named.
+        Assert.Equal(["./", "library", "compare", "themes", "account", "saved", "account"], Links(Menu(page)));
+        Assert.Contains("<span class=\"visually-hidden\">", Regex.Match(Menu(page), "<summary>.*?</summary>", RegexOptions.Singleline).Value, StringComparison.Ordinal);
+
+        // The search can be typed in on every page, and sends its words to the search of the site.
+        foreach (var address in new[] { "", "library", $"{Story}/entity/character-rostam" })
+        {
+            var form = Regex.Match((await _site.Visitor().Get($"/{language}/{address}")).Html, "<form class=\"site-search\".*?</form>", RegexOptions.Singleline).Value;
+            // This site has one collection: the search of the head is the search of that collection.
+            Assert.Contains($"action=\"{Story}/search\"", form, StringComparison.Ordinal);
+            Assert.Contains("name=\"q\"", form, StringComparison.Ordinal);
+            Assert.Matches("<label class=\"visually-hidden\" for=\"site-q\">", form);
+        }
+
+        // What was kept has its place in the private space, and says that it is empty and how it is filled.
         var saved = await _site.Visitor().Get($"/{language}/saved");
         Assert.Equal(HttpStatusCode.OK, saved.Status);
-        Assert.Equal("saved", Current(saved));
+        Assert.Matches("<a href=\"saved\" aria-current=\"page\">", Space(saved));
+        Assert.Matches("<summary aria-current=\"page\">", Space(saved));
     }
 
     [Fact]
@@ -49,14 +71,18 @@ public sealed class SiteFrameTests : IDisposable
     {
         var visitor = _site.Visitor();
 
-        Assert.Equal("search", Current(await visitor.Get("/en/search?q=rostam")));
+        Assert.Equal("library", Current(await visitor.Get("/en/library")));
+        Assert.Equal("library", Current(await visitor.Get("/en/library?topic=history")));
+        Assert.Equal("compare", Current(await visitor.Get("/en/compare/iran-china-rome")));
+        Assert.Equal("themes", Current(await visitor.Get("/en/themes")));
+        Assert.Null(Current(await visitor.Get("/en/search?q=rostam")));
         Assert.Null(Current(await visitor.Get($"/en/{Story}/entity/character-rostam")));
         Assert.Null(Current(await visitor.Get("/en/privacy")));
 
         // The page of the account is the account's, not the private space.
         var account = await visitor.Get("/en/account");
         Assert.Null(Current(account));
-        Assert.Matches("<a class=\"account-link\" href=\"account\" aria-current=\"page\">", account.Html);
+        Assert.Matches("<a class=\"account-link\" href=\"account\" aria-current=\"page\">", Space(account));
     }
 
     [Fact]
@@ -71,25 +97,26 @@ public sealed class SiteFrameTests : IDisposable
 
         var (mina, sara) = (await Signed("Mina"), await Signed("Sara"));
         var start = await mina.Get("/en/");
-        Assert.Equal(["./", "compare", "account/world", "saved", "search"], Ways(start));
-        Assert.Contains("<bdi class=\"name\">Mina</bdi>", start.Html, StringComparison.Ordinal);
-        Assert.Equal("account/world", Current(await mina.Get("/en/account/trees")));
+        Assert.Equal(["account/world", "saved", "account"], Links(Space(start)));
+        Assert.Contains("<bdi>Mina</bdi>", Regex.Match(Space(start), "<summary.*?</summary>", RegexOptions.Singleline).Value, StringComparison.Ordinal);
+        Assert.Matches("<summary aria-current=\"page\">", Space(await mina.Get("/en/account/trees")));
 
-        // Somebody asks: the way to the private space leads to who waits and says how many.
+        // Somebody asks: the way to the private space leads to who waits and says how many – on its control too.
         await mina.Post("/preferences/people/ask", "/en/account/people", ("name", "Sara"), ("kind", "friend"), ("returnUrl", "/en/account/people"));
         var asked = await sara.Get("/en/");
-        Assert.Equal(["./", "compare", "account/world#waiting", "saved", "search"], Ways(asked));
-        Assert.Equal("Discover Side by side My World 1 – 1 waiting Saved Search", Words(Nav(asked)));
-        Assert.Contains("<span class=\"count\" aria-hidden=\"true\">1</span>", Nav(asked), StringComparison.Ordinal);
+        Assert.Equal(["account/world#waiting", "saved", "account"], Links(Space(asked)));
+        Assert.Equal("Sara 1 – 1 waiting My World 1 – 1 waiting Saved Sara", Words(Space(asked)));
+        Assert.Contains("<span class=\"count\" aria-hidden=\"true\">1</span>", Menu(asked), StringComparison.Ordinal);
     }
 
     [Fact]
-    public async Task A_site_without_accounts_has_no_private_space_and_no_account()
+    public async Task A_site_without_accounts_has_no_private_people_and_no_account()
     {
         using var site = new DemoSite();
         var page = await site.Visitor().Get("/en/");
 
-        Assert.Equal(["./", "compare", "saved", "search"], Ways(page));
+        Assert.Equal(["./", "library", "compare", "themes"], Ways(page));
+        Assert.Equal(["saved"], Links(Space(page)));
         Assert.DoesNotContain("account-link", page.Html, StringComparison.Ordinal);
     }
 

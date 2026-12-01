@@ -71,13 +71,16 @@ public sealed class WidePageBrowserTests(LibraryBrowserSite site) : IClassFixtur
         var answer = await page.GotoAsync(address);
         Assert.True(answer is { Ok: true }, $"{address} answered {answer?.Status}.");
 
-        // The page is as wide as the head of the site, and that is the one width of every page: wider than the
-        // old page of 72 rem (1152 px), and not as wide as the window, so that it stands in the middle.
-        var head = (await page.Locator(".site-header").BoundingBoxAsync())!;
+        // The page has the one width of every page: wider than the old page of 72 rem (1152 px), and not as wide as
+        // the window, so that it stands in the middle. The head is a band across the window (UI handoff v1); what
+        // stands in it begins where the page begins.
         var main = (await page.Locator("main").BoundingBoxAsync())!;
-        Assert.InRange(main.Width, head.Width - 1, head.Width + 1);
-        Assert.InRange(main.X, head.X - 1, head.X + 1);
+        var name = (await page.Locator(".wordmark").BoundingBoxAsync())!;
         Assert.InRange(main.Width, 1500, 1560);
+        Assert.InRange(main.X + (main.Width / 2), 959, 961);
+        var start = await page.EvaluateAsync<double>("parseFloat(getComputedStyle(document.querySelector('main')).paddingInlineStart)");
+        var edge = address.StartsWith("/fa/", StringComparison.Ordinal) ? main.X + main.Width - start - name.Width : main.X + start;
+        Assert.InRange(name.X, edge - 1, edge + 1);
 
         // Nothing on the page is held narrower than the page by a rule of its own.
         var held = await page.EvaluateAsync<string[]>(HeldNarrow);

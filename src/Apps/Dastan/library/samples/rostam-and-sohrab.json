@@ -2,6 +2,7 @@
   "schemaVersion": "dastan-pilot-0.2",
   "datasetId": "rostam-and-sohrab",
   "worldId": "world-shahnameh",
+  "topic": "culture",
   "documentVersion": "0.7",
   "preparedAt": "2026-11-23",
   "status": "source_backed_editorial_sample_complete_arc",

@@ -1,6 +1,7 @@
 @inherits LayoutComponentBase
 @inject Visitor Visitor
 @inject DastanSite Site
+@inject DastanLibrary Library
 @inject AccountDesk Accounts
 @inject NavigationManager Navigation
 @inject IOptions<SiteLanguageOptions> Languages
@@ -11,40 +12,40 @@
 
 <a class="skip-link" href="@($"{Here}#content")">@T["Skip_ToContent"]</a>
 
-@* The frame of the site (step 20.5, ADR 0024): the name; the main ways – Discover, the private space, what
-   was kept, the search –; the account; and, away from the ways, the language and the appearance together.
-   The ways are one list: beside the name in a wide window, a bar at the foot of a phone. *@
+@* The frame of the site (step 20.5, ADR 0024; ways and menu since D-109): the name; the four public ways –
+   Discover, the stories, the timelines laid side by side and the collections –; a search to type in at once;
+   the private space of the visitor behind one control; and, away from the ways, the language and the
+   appearance together. On a phone the ways stand behind a menu button and the search keeps its own row. *@
 <header class="site-header">
     @* The logo leads to the start. It is named once, by the link; the drawing itself is silent. *@
     <a class="wordmark" href="./" aria-label="@T["Site_Name"]"><Logo /></a>
     <nav class="site-nav" aria-label="@T["Nav_Main"]">
-        <a href="./" aria-current="@Current(string.Empty)"><Icon Name="discover" /><span>@T["Nav_Discover"]</span></a>
-        @* Seeing things side by side is what the site is for (D-092): it is a main way, next to the start. *@
-        <a href="compare" aria-current="@Current("compare")"><Icon Name="compare" /><span>@T["Nav_Compare"]</span></a>
-        @if (Accounts.IsOpen)
-        {
-            @* The private space of who signed in; everybody else is shown what it is and where to sign in.
-               Nobody is sent anything: who is asked for a relationship finds the number here. *@
-            var waiting = AccountState.Of(Context).Waiting;
-            <a href="@(_session is null ? "account" : waiting > 0 ? "account/world#waiting" : "account/world")" aria-current="@Current("account/")">
-                <Icon Name="world" /><span>@T["Nav_World"]</span>
+        <SiteWays Current="Current" />
+    </nav>
+    <form class="site-search" method="get" action="@SearchAction" role="search" aria-label="@T["Nav_SearchLabel"]">
+        <label class="visually-hidden" for="site-q">@T["SiteSearch_Label"]</label>
+        <input type="search" id="site-q" name="q" maxlength="80" autocomplete="off" enterkeyhint="search" dir="auto" placeholder="@T["Nav_SearchPlaceholder"]" />
+        <button type="submit"><Icon Name="search" /><span class="visually-hidden">@T["Search_Title"]</span></button>
+    </form>
+    <div class="site-tools">
+        @{
+            var waiting = Accounts.IsOpen ? AccountState.Of(Context).Waiting : 0;
+        }
+        @* The private space – the people of the visitor, what was kept, the account – behind one control: it is
+           not a public way, and nobody is sent anything. Who is asked for a relationship sees the number here. *@
+        <details class="site-space">
+            <summary aria-current="@SpaceCurrent">
+                <Icon Name="account" /><span class="name"><bdi>@(_session?.Name ?? T["Nav_Space"].Value)</bdi></span>
                 @if (waiting > 0)
                 {
                     <span class="count" aria-hidden="true">@Visitor.Number(waiting)</span>
                     <span class="visually-hidden"> – @string.Format(CultureInfo.CurrentCulture, T["People_Waiting_Count"], Visitor.Number(waiting))</span>
                 }
-            </a>
-        }
-        @* What was kept has its place whether or not something is in it: an empty place says how to fill it. *@
-        <a href="saved" aria-current="@Current("saved")"><Icon Name="saved" /><span>@T["Nav_Saved"]</span></a>
-        <a href="search" aria-current="@Current("search")"><Icon Name="search" /><span>@T["Search_Title"]</span></a>
-    </nav>
-    <div class="site-tools">
-        @if (Accounts.IsOpen)
-        {
-            @* Who signed in is shown their name; everybody else where to sign in. *@
-            <a class="account-link" href="account" aria-current="@Current("account")"><Icon Name="account" /><bdi class="name">@(_session?.Name ?? T["Account_Link"].Value)</bdi></a>
-        }
+            </summary>
+            <div class="space-panel">
+                <SiteSpace Current="Current" Waiting="waiting" Session="_session" Open="Accounts.IsOpen" />
+            </div>
+        </details>
         <details class="site-settings">
             <summary><Icon Name="settings" /><span>@T["Nav_Settings"]</span></summary>
             <div class="settings-panel">
@@ -84,6 +85,25 @@
                         <button type="submit" name="calendar" value="@CalendarPreference.Word(calendar)" aria-pressed="@(Visitor.Calendar == calendar ? "true" : "false")">@T[$"Calendar_{calendar}"]</button>
                     }
                 </form>
+            </div>
+        </details>
+        @* On a phone (D-109): the four ways and the private space behind one button, as a drawer from the side
+           where a line begins. It needs no script; with the script it closes as a menu does. A wide window
+           hides it: there the same ways stand in the head. *@
+        <details class="site-menu">
+            <summary>
+                <Icon Name="menu" /><span class="visually-hidden">@T["Nav_Menu"]</span>
+                @if (waiting > 0)
+                {
+                    <span class="count" aria-hidden="true">@Visitor.Number(waiting)</span>
+                }
+            </summary>
+            <div class="menu-panel">
+                <nav class="menu-ways" aria-label="@T["Nav_Main"]">
+                    <SiteWays Current="Current" />
+                </nav>
+                <p class="meta">@T["Nav_Space"]</p>
+                <SiteSpace Current="Current" Waiting="waiting" Session="_session" Open="Accounts.IsOpen" />
             </div>
         </details>
     </div>
@@ -196,6 +216,12 @@
         };
         return on ? "page" : null;
     }
+
+    // The search of the head looks in every collection; a site of one collection keeps the search of that one.
+    private string SearchAction => Library.Collections.Where(collection => Visitor.Of(collection) is not null).Take(2).ToList() is [var only] ? $"{only.Collection}/search" : "search";
+
+    // The control of the private space is marked while the page lies anywhere in it.
+    private string? SpaceCurrent => Current("account/") ?? Current("account") ?? Current("saved");
 
     [CascadingParameter]
     private HttpContext Context { get; set; } = null!;

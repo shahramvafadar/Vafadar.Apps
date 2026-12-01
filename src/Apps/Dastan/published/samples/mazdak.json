@@ -3,6 +3,7 @@
   "datasetId": "mazdak",
   "worldId": "world-shahnameh",
   "subjectId": "story-mazdak",
+  "topic": "culture",
   "documentVersion": "0.1",
   "preparedAt": "2026-11-28",
   "status": "source_backed_editorial_sample_complete_arc",
@@ -43,8 +44,8 @@
     "localDemoAllowed": true,
     "publicReleaseApproved": true,
     "revision": {
-      "number": 3,
-      "publishedAt": "2026-11-30"
+      "number": 4,
+      "publishedAt": "2026-12-01"
     },
     "history": [
       {
@@ -115,6 +116,12 @@
             "spoilerLevel": 2
           }
         ]
+      },
+      {
+        "number": 4,
+        "publishedAt": "2026-12-01",
+        "note": "The collection names the subject it is entered from on the start of the site (D-109).",
+        "changes": []
       }
     ]
   },

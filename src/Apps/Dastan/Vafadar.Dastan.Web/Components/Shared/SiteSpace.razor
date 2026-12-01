@@ -1,0 +1,44 @@
+@* The private space of the visitor (D-109): their people, what they kept and their account. It is no public
+   way: it stands behind one control of the head and in the menu of a phone. Who did not sign in is shown what the
+   space is and where to sign in; what was kept has its place whether or not something is in it. *@
+@inject Visitor Visitor
+@inject IStringLocalizer<Ui> T
+
+<ul class="space-ways" role="list">
+    @if (Open)
+    {
+        <li>
+            <a href="@(Session is null ? "account" : Waiting > 0 ? "account/world#waiting" : "account/world")" aria-current="@Current("account/")">
+                <Icon Name="world" /><span>@T["Nav_World"]</span>
+                @if (Waiting > 0)
+                {
+                    <span class="count" aria-hidden="true">@Visitor.Number(Waiting)</span>
+                    <span class="visually-hidden"> – @string.Format(CultureInfo.CurrentCulture, T["People_Waiting_Count"], Visitor.Number(Waiting))</span>
+                }
+            </a>
+        </li>
+    }
+    <li><a href="saved" aria-current="@Current("saved")"><Icon Name="saved" /><span>@T["Nav_Saved"]</span></a></li>
+    @if (Open)
+    {
+        <li><a class="account-link" href="account" aria-current="@Current("account")"><Icon Name="account" /><bdi class="name">@(Session?.Name ?? T["Account_Link"].Value)</bdi></a></li>
+    }
+</ul>
+
+@code {
+    /// <summary>Gets or sets what says whether the page lies on a way: "page" if it does, else nothing.</summary>
+    [Parameter, EditorRequired]
+    public Func<string, string?> Current { get; set; } = _ => null;
+
+    /// <summary>Gets or sets how many people wait for an answer of the visitor.</summary>
+    [Parameter]
+    public int Waiting { get; set; }
+
+    /// <summary>Gets or sets who signed in, or nothing.</summary>
+    [Parameter]
+    public Vafadar.Dastan.People.VisitorSession? Session { get; set; }
+
+    /// <summary>Gets or sets whether the site has accounts at all.</summary>
+    [Parameter]
+    public bool Open { get; set; }
+}

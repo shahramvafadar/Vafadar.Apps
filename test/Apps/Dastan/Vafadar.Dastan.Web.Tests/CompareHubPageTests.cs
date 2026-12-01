@@ -3,14 +3,14 @@ using System.Net;
 namespace Vafadar.Dastan.Web.Tests;
 
 /// <summary>
-/// The way into everything seen side by side (D-092): a main way of the head of every page, the comparisons the
+/// The way into everything seen side by side (D-092): a main way of the head of every page (named Timelines since D-109), the comparisons the
 /// editors made, and names of one collection that a visitor lays side by side in the chart of time.
 /// </summary>
 public sealed class CompareHubPageTests(DemoSite site) : IClassFixture<DemoSite>
 {
     [Theory]
-    [InlineData("en", "Side by side")]
-    [InlineData("fa", "کنار هم")]
+    [InlineData("en", "Timelines")]
+    [InlineData("fa", "خط زمان")]
     public async Task Side_by_side_is_a_main_way_of_every_page(string language, string name)
     {
         foreach (var address in new[] { "", "search", "compare/iran-china-rome" })

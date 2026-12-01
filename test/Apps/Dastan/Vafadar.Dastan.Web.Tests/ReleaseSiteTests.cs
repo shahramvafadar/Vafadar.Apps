@@ -83,10 +83,10 @@ public sealed class ReleaseSiteTests
         Assert.Matches("(?i)revision [1-9]", page.Html);
         Assert.DoesNotContain("local demonstration", page.Html, StringComparison.OrdinalIgnoreCase);
 
-        // A collection corrected after the first release names its own, later revision (2026-11-30).
+        // A collection corrected after the first release names its own, later revision (2026-11-30; 3 since D-109).
         var corrected = await site.Visitor().Get("/en/subject-ford-motor-company");
         Assert.Equal(HttpStatusCode.OK, corrected.Status);
-        Assert.Contains("revision 2", corrected.Html, StringComparison.OrdinalIgnoreCase);
+        Assert.Matches("(?i)revision ([2-9]|[1-9][0-9])", corrected.Html);
     }
 
     [Fact]

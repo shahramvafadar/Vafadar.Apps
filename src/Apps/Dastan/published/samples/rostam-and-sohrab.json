@@ -2,6 +2,7 @@
   "schemaVersion": "dastan-pilot-0.2",
   "datasetId": "rostam-and-sohrab",
   "worldId": "world-shahnameh",
+  "topic": "culture",
   "documentVersion": "0.7",
   "preparedAt": "2026-11-23",
   "status": "source_backed_editorial_sample_complete_arc",
@@ -3963,8 +3964,8 @@
     "publicReleaseApproved": true,
     "note": "Local demonstration eligibility does not establish specialist editorial review or approval for a publicly released knowledge collection.",
     "revision": {
-      "number": 3,
-      "publishedAt": "2026-11-30"
+      "number": 4,
+      "publishedAt": "2026-12-01"
     },
     "history": [
       {
@@ -4210,6 +4211,12 @@
             "spoilerLevel": 4
           }
         ]
+      },
+      {
+        "number": 4,
+        "publishedAt": "2026-12-01",
+        "note": "The collection names the subject it is entered from on the start of the site (D-109).",
+        "changes": []
       }
     ]
   },

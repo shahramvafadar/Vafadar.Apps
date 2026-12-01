@@ -56,6 +56,12 @@ for Dastan is added here in the same commit as the work it came with.
   Only the fields of a form stay narrower. Do not hold a block of text to a column in the middle of a page, and do
   not give a grid of cards empty columns. Look at a changed page at 1,920 px as well, not only up to 1,280 px:
   `WidePageBrowserTests` asks it of every page, a person still has to look.
+* **The head and the ways in** (2026-12-01, D-109): four public ways – Discover, Stories, Timelines, Collections –
+  and a search field on every page; the private space behind one control. On a phone the ways are behind a menu
+  button (a drawer), never a bar over the foot of the page. The start shows always the same five subjects (Cosmos,
+  Life, History, Culture, People); a collection names its subject in `topic`, and a subject without a collection
+  leads to the library saying that nothing is there yet. Keep the heights of a line at 1.9 (Persian) and 1.6 (Latin):
+  the drawings lay out their boxes for them.
 * **A step is illustrated only by Dastan's own pictures** (2026-11-30, D-108): the reader of a story can show a step
   beside its illustration, but the pictures are made for Dastan later, as a separate task once the content is finished
   (backlog B11). Until then make no illustration yourself and do not link paintings of a museum or other found

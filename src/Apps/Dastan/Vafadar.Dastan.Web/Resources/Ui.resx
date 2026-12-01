@@ -4770,4 +4770,76 @@
   <data name="Reader_WentOn_Link" xml:space="preserve">
     <value>What this part adds to the collection</value>
   </data>
+  <data name="Nav_Stories" xml:space="preserve">
+    <value>Stories</value>
+  </data>
+  <data name="Nav_Timelines" xml:space="preserve">
+    <value>Timelines</value>
+  </data>
+  <data name="Nav_Collections" xml:space="preserve">
+    <value>Collections</value>
+  </data>
+  <data name="Nav_Space" xml:space="preserve">
+    <value>My space</value>
+  </data>
+  <data name="Nav_Menu" xml:space="preserve">
+    <value>Menu</value>
+  </data>
+  <data name="Nav_SearchPlaceholder" xml:space="preserve">
+    <value>Search for a name…</value>
+  </data>
+  <data name="Topic_Heading" xml:space="preserve">
+    <value>Ways in by subject</value>
+  </data>
+  <data name="Topic_Cosmos" xml:space="preserve">
+    <value>Cosmos</value>
+  </data>
+  <data name="Topic_Cosmos_Text" xml:space="preserve">
+    <value>Stars, planets and the sky</value>
+  </data>
+  <data name="Topic_Life" xml:space="preserve">
+    <value>Life</value>
+  </data>
+  <data name="Topic_Life_Text" xml:space="preserve">
+    <value>Living things and the Earth</value>
+  </data>
+  <data name="Topic_History" xml:space="preserve">
+    <value>History</value>
+  </data>
+  <data name="Topic_History_Text" xml:space="preserve">
+    <value>Lands, peoples and their times</value>
+  </data>
+  <data name="Topic_Culture" xml:space="preserve">
+    <value>Culture</value>
+  </data>
+  <data name="Topic_Culture_Text" xml:space="preserve">
+    <value>Stories, poems and works</value>
+  </data>
+  <data name="Topic_People" xml:space="preserve">
+    <value>People</value>
+  </data>
+  <data name="Topic_People_Text" xml:space="preserve">
+    <value>People, groups and companies</value>
+  </data>
+  <data name="Topic_Count" xml:space="preserve">
+    <value>{0} collections</value>
+  </data>
+  <data name="Library_Topic_Title" xml:space="preserve">
+    <value>{0} – the library</value>
+  </data>
+  <data name="Library_Topic_Lead" xml:space="preserve">
+    <value>The collections of the library under this subject.</value>
+  </data>
+  <data name="Library_Topic_All" xml:space="preserve">
+    <value>All of the library</value>
+  </data>
+  <data name="Library_Topic_None" xml:space="preserve">
+    <value>Nothing of the library is under this subject yet.</value>
+  </data>
+  <data name="Nav_SearchLabel" xml:space="preserve">
+    <value>Search of the site</value>
+  </data>
+  <data name="Topic_Count_One" xml:space="preserve">
+    <value>{0} collection</value>
+  </data>
 </root>

@@ -3,6 +3,7 @@
   "datasetId": "armenia",
   "worldId": "world-armenia",
   "subjectId": "subject-armenia",
+  "topic": "history",
   "language": "en",
   "spoilerPolicy": {
     "kind": "minimum_reader_progress_level",

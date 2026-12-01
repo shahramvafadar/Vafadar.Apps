@@ -3,6 +3,7 @@
   "datasetId": "levant",
   "worldId": "world-levant",
   "subjectId": "subject-levant",
+  "topic": "history",
   "language": "en",
   "spoilerPolicy": {
     "kind": "minimum_reader_progress_level",

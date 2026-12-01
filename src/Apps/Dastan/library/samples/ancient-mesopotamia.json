@@ -3,6 +3,7 @@
   "datasetId": "ancient-mesopotamia",
   "worldId": "world-ancient-mesopotamia",
   "subjectId": "subject-ancient-mesopotamia",
+  "topic": "history",
   "language": "en",
   "spoilerPolicy": {
     "kind": "minimum_reader_progress_level",

@@ -81,13 +81,14 @@ public sealed class ExplorerBrowserTests(BrowserSite site) : IClassFixture<Brows
         var chosen = (await Seen(host)).GetProperty("chosen").GetString();
         await Assertions.Expect(sheet).ToBeHiddenAsync();
 
-        // Enter opens it: at the foot of the window, above the bar of the ways, with the focus.
+        // Enter opens it: at the foot of the window – nothing lies there since the ways went into the menu (D-109) –, with the focus.
         await page.Keyboard.PressAsync("Enter");
         await Assertions.Expect(sheet).ToBeVisibleAsync();
         Assert.True(await sheet.EvaluateAsync<bool>("sheet => document.activeElement === sheet"), "The sheet has the focus.");
-        var (box, bar) = ((await sheet.BoundingBoxAsync())!, (await page.Locator(".site-nav").BoundingBoxAsync())!);
+        var box = (await sheet.BoundingBoxAsync())!;
+        var foot = await page.EvaluateAsync<double>("innerHeight");
         Assert.Equal("fixed", await sheet.EvaluateAsync<string>("sheet => getComputedStyle(sheet).position"));
-        Assert.InRange(box.Y + box.Height, bar.Y - 1, bar.Y + 1);
+        Assert.InRange(box.Y + box.Height, foot - 1, foot + 1);
         Assert.True(box.Height <= 800 * 0.55 + 1 && box.Width >= 358, $"The sheet is {box.Width} by {box.Height} px.");
 
         // Escape closes it and lets go of the card; the focus is in the drawing again.

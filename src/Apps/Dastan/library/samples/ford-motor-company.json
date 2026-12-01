@@ -7,6 +7,7 @@
   "status": "draft",
   "reviewNotes": "Bounded draft: the Ford Motor Company from its founding in 1903 to the end of the Model T in 1927. Times are stated to the year; days given by the sources are kept in the texts only. Nothing is reviewed.",
   "subjectId": "subject-ford-motor-company",
+  "topic": "people",
   "language": "en",
   "spoilerPolicy": {
     "kind": "minimum_reader_progress_level",

@@ -3,6 +3,7 @@
   "datasetId": "ancient-anatolia",
   "worldId": "world-ancient-anatolia",
   "subjectId": "subject-ancient-anatolia",
+  "topic": "history",
   "language": "en",
   "spoilerPolicy": {
     "kind": "minimum_reader_progress_level",

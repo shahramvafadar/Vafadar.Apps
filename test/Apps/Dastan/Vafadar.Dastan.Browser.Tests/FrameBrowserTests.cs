@@ -5,9 +5,9 @@ using Microsoft.Playwright;
 namespace Vafadar.Dastan.Browser.Tests;
 
 /// <summary>
-/// The frame of every page in a real browser (step 20.5, ADR 0024): where the main ways stand in a wide
-/// window and on a phone, whether a finger reaches them, and the control of language and appearance with a
-/// pointer and with the keyboard.
+/// The frame of every page in a real browser (step 20.5, ADR 0024; D-109): where the main ways and the search stand
+/// in a wide window and on a phone, the menu of a phone, whether a finger reaches them, and the controls of the head
+/// with a pointer and with the keyboard.
 /// </summary>
 public sealed class FrameBrowserTests(BrowserSite site) : IClassFixture<BrowserSite>
 {
@@ -19,51 +19,90 @@ public sealed class FrameBrowserTests(BrowserSite site) : IClassFixture<BrowserS
     [Theory]
     [InlineData(360, "fa")]
     [InlineData(412, "en")]
-    public async Task On_a_phone_the_main_ways_are_a_bar_at_the_foot_that_a_finger_reaches_and_the_page_ends_above_it(int width, string language)
+    public async Task On_a_phone_the_ways_are_behind_a_menu_button_and_the_search_has_its_own_row(int width, string language)
     {
         var page = await site.Visitor(width: width);
         await page.GotoAsync($"/{language}/{Story}/entity/character-rostam");
-
-        // The bar lies at the foot of the window, as wide as it, and stays there while the page is scrolled.
         var window = await page.EvaluateAsync<double[]>("[innerWidth, innerHeight]");
-        var bar = (await page.Locator(".site-nav").BoundingBoxAsync())!;
-        Assert.InRange(bar.Width, window[0] - 1, window[0] + 1);
-        Assert.InRange(bar.Y + bar.Height, window[1] - 1, window[1] + 1);
-        await page.EvaluateAsync("window.scrollTo(0, document.documentElement.scrollHeight)");
-        var after = (await page.Locator(".site-nav").BoundingBoxAsync())!;
-        Assert.InRange(after.Y, bar.Y - 1, bar.Y + 1);
 
-        // Every way is as high and as wide as a finger needs, and its words are whole.
-        var ways = page.Locator(".site-nav a");
-        Assert.InRange(await ways.CountAsync(), 3, 4);
-        for (var index = 0; index < await ways.CountAsync(); index++)
+        // The head keeps the name, the settings and the menu button; the ways of a wide window are not shown.
+        Assert.False(await page.Locator(".site-nav").IsVisibleAsync());
+        var button = page.Locator("details.site-menu > summary");
+        var pressed = (await button.BoundingBoxAsync())!;
+        Assert.True(pressed.Height >= 44 && pressed.Width >= 44, $"The menu button is {pressed.Width} by {pressed.Height} px.");
+
+        // The search can be typed in at once, in a row of its own as wide as the head allows.
+        var search = (await page.Locator(".site-search").BoundingBoxAsync())!;
+        Assert.True(search.Width >= window[0] - 2 * 24, $"The search is {search.Width} px wide.");
+        Assert.True(search.Y >= pressed.Y + pressed.Height - 1, "The search stands below the row of the name.");
+
+        // Pressed, the menu is a drawer inside the window with the four ways and the private space; every way is
+        // as high as a finger needs, its words are whole, and the way of the page is not marked here.
+        await button.ClickAsync();
+        var panel = page.Locator(".menu-panel");
+        var drawer = (await panel.BoundingBoxAsync())!;
+        Assert.True(drawer.X >= -1 && drawer.X + drawer.Width <= window[0] + 1, $"The drawer reaches from {drawer.X} to {drawer.X + drawer.Width}.");
+        var ways = panel.Locator(".menu-ways a");
+        Assert.Equal(4, await ways.CountAsync());
+        for (var index = 0; index < 4; index++)
         {
             var way = (await ways.Nth(index).BoundingBoxAsync())!;
-            Assert.True(way.Height >= 44 && way.Width >= 44, $"A way is {way.Width} by {way.Height} px.");
+            Assert.True(way.Height >= 44, $"A way is {way.Height} px high.");
             Assert.False(await ways.Nth(index).Locator("span").First.EvaluateAsync<bool>("words => words.scrollWidth > words.clientWidth + 1"), "The words of a way are cut.");
         }
 
-        // The last thing of the page stands above the bar, not under it.
-        var foot = (await page.Locator(".site-footer").BoundingBoxAsync())!;
-        Assert.True(foot.Y + foot.Height <= after.Y + 1, "The foot of the page lies under the bar.");
+        Assert.True(await panel.Locator(".space-ways a[href=saved]").IsVisibleAsync());
         Assert.False(await ScrollsSideways(page));
+
+        // The Escape key closes it and gives the focus back to the button; so does pressing on the dimmed page.
+        await page.Keyboard.PressAsync("Escape");
+        Assert.False(await panel.IsVisibleAsync());
+        Assert.Equal("SUMMARY", await page.EvaluateAsync<string>("document.activeElement.tagName"));
+        await button.ClickAsync();
+        // The drawer comes from the side where a line begins: the dimmed page is on the other side.
+        await page.Mouse.ClickAsync((float)(language == "fa" ? 8 : window[0] - 8), (float)(window[1] / 2));
+        Assert.False(await panel.IsVisibleAsync());
+
+        // Nothing lies over the foot of the page: its last line can be read at the end.
+        await page.EvaluateAsync("window.scrollTo(0, document.documentElement.scrollHeight)");
+        var foot = (await page.Locator(".site-footer").BoundingBoxAsync())!;
+        Assert.InRange(foot.Y + foot.Height, window[1] - 2, window[1] + 2);
 
         var found = await page.RunAxe(new AxeRunOptions { RunOnly = new RunOnlyOptions { Type = "tag", Values = ["wcag2a", "wcag2aa", "wcag21a", "wcag21aa", "best-practice"] } });
         Assert.True(found.Violations.Length == 0, string.Join("; ", found.Violations.Select(rule => $"{rule.Id}: {rule.Nodes.Length}")));
     }
 
     [Fact]
-    public async Task In_a_wide_window_the_ways_stand_beside_the_name_in_one_row()
+    public async Task On_a_phone_a_way_of_the_menu_leads_to_its_page_and_is_marked_there()
+    {
+        var page = await site.Visitor(width: 360);
+        await page.GotoAsync("/en/");
+
+        await page.Locator("details.site-menu > summary").ClickAsync();
+        await page.Locator(".menu-ways a[href=library]").ClickAsync();
+        await page.WaitForURLAsync(new System.Text.RegularExpressions.Regex("/en/library$"));
+
+        await page.Locator("details.site-menu > summary").ClickAsync();
+        Assert.Equal("page", await page.Locator(".menu-ways a[href=library]").GetAttributeAsync("aria-current"));
+    }
+
+    [Fact]
+    public async Task In_a_wide_window_the_ways_and_the_search_stand_beside_the_name_in_one_row()
     {
         var page = await site.Visitor(width: 1280);
         await page.GotoAsync("/en/");
 
         var name = (await page.Locator(".wordmark").BoundingBoxAsync())!;
         var ways = (await page.Locator(".site-nav").BoundingBoxAsync())!;
+        var search = (await page.Locator(".site-search").BoundingBoxAsync())!;
         var tools = (await page.Locator(".site-tools").BoundingBoxAsync())!;
-        Assert.True(ways.Y < name.Y + name.Height && ways.Y + ways.Height > name.Y, "The ways stand in the row of the name.");
-        Assert.True(tools.Y < name.Y + name.Height && tools.Y + tools.Height > name.Y, "The settings stand in the row of the name.");
-        Assert.True(name.X + name.Width <= ways.X && ways.X + ways.Width <= tools.X + 1, "Name, ways and settings follow each other.");
+        foreach (var (part, box) in new[] { ("ways", ways), ("search", search), ("settings", tools) })
+        {
+            Assert.True(box.Y < name.Y + name.Height && box.Y + box.Height > name.Y, $"The {part} stand in the row of the name.");
+        }
+
+        Assert.True(name.X + name.Width <= ways.X && ways.X + ways.Width <= search.X + 1 && search.X + search.Width <= tools.X + 1, "Name, ways, search and settings follow each other.");
+        Assert.False(await page.Locator("details.site-menu").IsVisibleAsync());
         Assert.Equal("page", await page.Locator(".site-nav a").First.GetAttributeAsync("aria-current"));
         // The name is the logo (ADR 0026): a drawing as wide as its geometry asks for its height, in the white
         // variant of the brand on the dark band of the head, in a link that is named once and can be pressed.
@@ -74,6 +113,15 @@ public sealed class FrameBrowserTests(BrowserSite site) : IClassFixture<BrowserS
         Assert.Equal("Dastan", await page.Locator(".wordmark").GetAttributeAsync("aria-label"));
         // The head is a dark band in both appearances (UI handoff v1): the logo in it is the white variant of the brand.
         Assert.Equal(["rgb(255, 255, 255)", "rgb(255, 255, 255)"], await page.EvaluateAsync<string[]>("[getComputedStyle(document.querySelector('.logo-symbol')).fill, getComputedStyle(document.querySelector('.logo-word')).fill]"));
+
+        // A name typed into the search of the head is looked for (here a site of one collection: in that one).
+        await page.Locator("#site-q").FillAsync("Rostam");
+        await page.Keyboard.PressAsync("Enter");
+        await page.WaitForURLAsync(new System.Text.RegularExpressions.Regex("/search\\?q=Rostam$"));
+
+        // The private space opens as a menu, with what was kept in it.
+        await page.Locator("details.site-space > summary").ClickAsync();
+        Assert.True(await page.Locator(".space-panel a[href=saved]").IsVisibleAsync());
     }
 
     [Theory]

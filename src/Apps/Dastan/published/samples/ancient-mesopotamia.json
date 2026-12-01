@@ -3,6 +3,7 @@
   "datasetId": "ancient-mesopotamia",
   "worldId": "world-ancient-mesopotamia",
   "subjectId": "subject-ancient-mesopotamia",
+  "topic": "history",
   "language": "en",
   "spoilerPolicy": {
     "kind": "minimum_reader_progress_level",
@@ -19,14 +20,20 @@
     "localDemoAllowed": true,
     "publicReleaseApproved": true,
     "revision": {
-      "number": 1,
-      "publishedAt": "2026-11-29"
+      "number": 2,
+      "publishedAt": "2026-12-01"
     },
     "history": [
       {
         "number": 1,
         "publishedAt": "2026-11-29",
         "note": "The first publication, on the owner's decision D-104.",
+        "changes": []
+      },
+      {
+        "number": 2,
+        "publishedAt": "2026-12-01",
+        "note": "The collection names the subject it is entered from on the start of the site (D-109).",
         "changes": []
       }
     ]

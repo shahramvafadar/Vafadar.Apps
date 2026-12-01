@@ -3,6 +3,7 @@
   "datasetId": "siavash",
   "worldId": "world-shahnameh",
   "subjectId": "story-siavash",
+  "topic": "culture",
   "documentVersion": "0.1",
   "preparedAt": "2026-11-24",
   "status": "source_backed_editorial_sample_complete_arc",

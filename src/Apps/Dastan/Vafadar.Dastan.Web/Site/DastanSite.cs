@@ -358,6 +358,9 @@ public sealed class DastanSite
     /// <summary>Gets the name of the collection in addresses and cookies: the identifier of what it is about.</summary>
     public string Collection => _catalogue.Info.Subject.Value;
 
+    /// <summary>Gets the subject the collection is entered from on the start (D-109), or nothing.</summary>
+    public CollectionTopic? Topic => _catalogue.Info.Topic;
+
     /// <summary>Gets the stage a visitor starts at.</summary>
     public ReadingLevel DefaultLevel => _catalogue.Info.DefaultLevel;
 

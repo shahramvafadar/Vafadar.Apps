@@ -396,6 +396,6 @@ public sealed class TwoPeopleJourneyBrowserTests(AccountsBrowserSite site) : ICl
         Assert.Equal(404, (await sara.APIRequest.GetAsync(photo)).Status);
         Assert.Equal(200, (await mina.APIRequest.GetAsync(photo)).Status);
         Assert.True(await Fits(mina));
-        Assert.Contains(minaName, await mina.Locator(".account-link").InnerTextAsync(), StringComparison.Ordinal);
+        Assert.Contains(minaName, await mina.Locator(".space-panel .account-link").InnerTextAsync(), StringComparison.Ordinal);
     }
 }

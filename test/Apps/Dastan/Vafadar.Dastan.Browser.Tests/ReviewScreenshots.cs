@@ -27,6 +27,8 @@ public sealed class ReviewScreenshots(LibraryBrowserSite site) : IClassFixture<L
         {
             ("start", $"/{language}/"),
             ("library", $"/{language}/library"),
+            ("library-history", $"/{language}/library?topic=history"),
+            ("library-cosmos", $"/{language}/library?topic=cosmos"),
             ("story-boundary", $"/{language}/story-rostam-sohrab/story?step=99#reading"),
             ("iran", $"/{language}/subject-ancient-iran"),
             ("compare-pick", $"/{language}/compare#choose"),
@@ -49,5 +51,10 @@ public sealed class ReviewScreenshots(LibraryBrowserSite site) : IClassFixture<L
             await page.ScreenshotAsync(new PageScreenshotOptions { Path = Path.Combine(folder, $"{name}-{language}-{width}.png"), FullPage = true });
             Assert.False(await page.EvaluateAsync<bool>("() => document.documentElement.scrollWidth > window.innerWidth"), $"{address} at {width}: {await page.EvaluateAsync<string>(BrowserSite.WiderThanPage)}");
         }
+
+        // The controls of the head, open (D-109): the menu of a phone, the private space of a wide window.
+        await page.GotoAsync($"/{language}/");
+        await page.Locator(width <= 640 ? "details.site-menu > summary" : "details.site-space > summary").ClickAsync();
+        await page.ScreenshotAsync(new PageScreenshotOptions { Path = Path.Combine(folder, $"head-open-{language}-{width}.png") });
     }
 }

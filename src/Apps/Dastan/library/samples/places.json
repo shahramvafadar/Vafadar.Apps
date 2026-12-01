@@ -3,6 +3,7 @@
   "datasetId": "places",
   "worldId": "world-places",
   "subjectId": "subject-places",
+  "topic": "people",
   "language": "en",
   "spoilerPolicy": {
     "kind": "minimum_reader_progress_level",

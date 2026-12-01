@@ -4,6 +4,13 @@ Changes a visitor or the owner can notice, newest first. Technical decisions are
 
 ## Unreleased
 
+- The head of every page is a dark band with the logo in white, and a search field to type in at once. Its ways are
+  now Discover, Stories, Timelines and Collections; your people, what you kept and your account are behind "My
+  space". On a phone the ways are behind a menu button instead of a bar at the foot of the window.
+- The start shows five ways in by subject – Cosmos, Life, History, Culture and People –, each leading to the
+  collections of that subject in the library; every collection now names its subject (a new revision of all 51).
+- New colours throughout: a warm ivory to read on, matte teal for actions, a teal foot, and running text a little
+  larger.
 - Every page is now as wide as every other – wider than before, so that a large screen is used – and its text,
   cards, comparisons and charts take the whole width instead of a narrow column in the middle.
 - A step of a story read on its own is now told in full, in several paragraphs, in English and Persian.

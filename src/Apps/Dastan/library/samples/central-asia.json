@@ -3,6 +3,7 @@
   "datasetId": "central-asia",
   "worldId": "world-central-asia",
   "subjectId": "subject-central-asia",
+  "topic": "history",
   "language": "en",
   "spoilerPolicy": {
     "kind": "minimum_reader_progress_level",

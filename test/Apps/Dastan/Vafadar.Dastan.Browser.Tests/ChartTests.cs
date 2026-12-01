@@ -192,7 +192,7 @@ public sealed class ChartTests(BrowserSite site) : IClassFixture<BrowserSite>
         // stage is as high as the window is, less that margin. What is read takes the width of the page as well (D-108).
         Assert.InRange(sizes[0], 0, 17);
         Assert.InRange(sizes[1], 0, 17);
-        Assert.InRange(sizes[2], sizes[3] - 33 - (width <= 640 ? 60 : 0), sizes[3] - (width <= 640 ? 60 : 0));
+        Assert.InRange(sizes[2], sizes[3] - 33, sizes[3]);
         Assert.True(sizes[4] >= sizes[5] - 2, $"The heading is {sizes[4]} px wide on a page of {sizes[5]} px.");
         Assert.False(await ScrollsSideways(page), "The page scrolls sideways.");
     }

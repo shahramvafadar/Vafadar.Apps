@@ -1,0 +1,47 @@
+@* The ways in by subject (D-109, from the UI handoff v1): always the same five, in the same order, each with
+   its drawing, its name, its colour and how many collections this visitor finds under it. A subject without a
+   collection yet still leads somewhere: to the library under that subject, which says that nothing is there yet.
+   The subjects group collections for finding them; they are not something an entity is. *@
+@inject Visitor Visitor
+@inject IStringLocalizer<Ui> T
+
+<ul class="topic-list" role="list">
+    @foreach (var topic in Enum.GetValues<CollectionTopic>())
+    {
+        var word = Word(topic);
+        var count = Shown.Count(site => site.Topic == topic);
+        <li class="@($"topic topic-{word}")">
+            <a href="@($"library?topic={word}")">
+                <span class="topic-sign"><Icon Name="@Sign(topic)" /></span>
+                <span class="topic-words">
+                    <span class="topic-name">@T[$"Topic_{topic}"]</span>
+                    <span class="topic-text">@T[$"Topic_{topic}_Text"]</span>
+                    <span class="topic-count">@string.Format(CultureInfo.CurrentCulture, T[count == 1 ? "Topic_Count_One" : "Topic_Count"], Visitor.Number(count))</span>
+                </span>
+            </a>
+        </li>
+    }
+</ul>
+
+@code {
+    /// <summary>Gets or sets the collections this visitor may see.</summary>
+    [Parameter, EditorRequired]
+    public IReadOnlyList<DastanSite> Shown { get; set; } = [];
+
+    /// <summary>Returns the word of a subject in an address and in the name of its colour.</summary>
+    public static string Word(CollectionTopic topic) => topic.ToString().ToLowerInvariant();
+
+    /// <summary>Returns the subject an address names, or nothing for a word that names none.</summary>
+    public static CollectionTopic? Named(string? word) =>
+        Enum.GetValues<CollectionTopic>().Cast<CollectionTopic?>().FirstOrDefault(topic => Word(topic!.Value) == word);
+
+    /// <summary>Returns the drawing of a subject.</summary>
+    public static string Sign(CollectionTopic topic) => topic switch
+    {
+        CollectionTopic.Cosmos => "cosmos",
+        CollectionTopic.Life => "life",
+        CollectionTopic.History => "monument",
+        CollectionTopic.Culture => "pen",
+        _ => "world",
+    };
+}

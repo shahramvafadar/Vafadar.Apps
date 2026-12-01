@@ -28,6 +28,7 @@ the Gregorian calendar (D-043). An address is an `https` address without a user 
 | `datasetId` | The identifier of the collection |
 | `worldId` | The identifier of the world of the story; a media item that names a world names this one. A collection about the real world names it too, with a word of its own |
 | `subjectId` | Optional for a collection with exactly one `NarrativeArc` (that story is its subject); otherwise the entity the collection is about – see "What a collection is about" |
+| `topic` | Optional: the subject the collection is entered from on the start of the site (D-109) – `cosmos`, `life`, `history`, `culture` or `people`. It groups collections for finding them and says nothing about what an entity is. A collection without it is found in the library and by its search, not under a subject |
 | `language` | Only without `editionContext`: the language the texts of the file are written in, as a language tag; `en` when left out |
 | `documentVersion`, `preparedAt`, `status`, `reviewNotes` | Optional notes of the editors about the state of the file; kept in the file, not shown |
 | `editionContext` | The text the collection follows – see below. Needed when the collection tells a story; a collection that tells none may leave it out |

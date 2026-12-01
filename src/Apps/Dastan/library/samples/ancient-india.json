@@ -3,6 +3,7 @@
   "datasetId": "ancient-india",
   "worldId": "world-ancient-india",
   "subjectId": "subject-ancient-india",
+  "topic": "history",
   "language": "en",
   "spoilerPolicy": {
     "kind": "minimum_reader_progress_level",

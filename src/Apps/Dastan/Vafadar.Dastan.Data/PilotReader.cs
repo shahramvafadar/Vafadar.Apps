@@ -67,6 +67,14 @@ internal sealed partial class PilotReader(PilotSampleOptions options, List<strin
 
     private static readonly string[] PublicationStates = ["editorial_sample", "published_revision"];
 
+    // The subject a collection is entered from on the start (D-109).
+    private static readonly FrozenDictionary<string, CollectionTopic> TopicNames = Names(
+        ("cosmos", CollectionTopic.Cosmos),
+        ("life", CollectionTopic.Life),
+        ("history", CollectionTopic.History),
+        ("culture", CollectionTopic.Culture),
+        ("people", CollectionTopic.People));
+
     // A dated statement is written like a statement of a comparison, with the same states of review.
     private static readonly FrozenDictionary<string, ReviewStatus> DatedReviewNames =
         ComparisonSample.ReviewNames.ToFrozenDictionary(name => name, name => Enum.Parse<ReviewStatus>(name, ignoreCase: true), StringComparer.Ordinal);
@@ -211,6 +219,7 @@ internal sealed partial class PilotReader(PilotSampleOptions options, List<strin
         }
 
         var subject = sample.Identifier("subjectId", required: false);
+        CollectionTopic? topic = sample.Choice("topic", TopicNames, out var chosen, required: false) ? chosen : null;
         ReadTranslations(datasetId);
         var stages = ReadReadingPolicy(sample.Child("spoilerPolicy"), out var defaultLevel);
         var publication = ReadPublication(sample.Child("publication"));
@@ -291,6 +300,7 @@ internal sealed partial class PilotReader(PilotSampleOptions options, List<strin
                 Id = datasetId,
                 WorldId = _worldId,
                 Subject = _subject.Value,
+                Topic = topic,
                 Stories = _stories,
                 Language = _language,
                 Edition = edition,
@@ -343,6 +353,7 @@ internal sealed partial class PilotReader(PilotSampleOptions options, List<strin
         [
             new("spoilerPolicy.kind", "How the reading stages are meant.", Of(["minimum_reader_progress_level"])),
             new("publication.state", "What kind of file this is: the working file of the editors, or a revision that is published.", Of(PublicationStates)),
+            new("topic", "The subject the collection is entered from on the start of the site (D-109).", Of(TopicNames.Keys)),
             new("publication.history[].changes[].kind", "What a published revision did to a record.", Of(ChangeKindNames.Keys)),
             new("publication.history[].changes[].recordKind", "What kind of record a change is about.", Of(RecordKinds)),
             new("editionContext.summaryLanguage", "The language the texts of the file are written in.", Of(LanguageNames.Keys)),

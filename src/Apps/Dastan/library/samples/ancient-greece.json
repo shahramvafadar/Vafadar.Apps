@@ -3,6 +3,7 @@
   "datasetId": "ancient-greece",
   "worldId": "world-ancient-greece",
   "subjectId": "subject-ancient-greece",
+  "topic": "history",
   "language": "en",
   "spoilerPolicy": {
     "kind": "minimum_reader_progress_level",

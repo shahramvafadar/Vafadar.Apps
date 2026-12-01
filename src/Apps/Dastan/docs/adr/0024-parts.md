@@ -35,6 +35,13 @@ Whatever is as high as the window – the stage of a chart – is as high as wha
 (`--bar-space`). How many requests wait is shown on the way that leads to them, as a number for the eye and
 as words for a screen reader.
 
+**Changed by D-109 (2026-12-01).** The ways are now four public ones – Discover, Stories, Timelines,
+Collections –, a search field stands in the head of every page, and the private space (My World, Saved, the
+account) is behind one control "My space" beside the language and appearance. On a phone the ways and the
+private space are behind a menu button, a drawer from the side where a line begins, and the search keeps its own
+row; there is no bar at the foot any more, so `--bar-space` is zero. New drawings: `menu`, `collections`,
+`cosmos` and `life`.
+
 **Tokens.** The tokens of ADR 0004 stay and keep their values. Added, each with one meaning:
 
 | Token | Meaning |

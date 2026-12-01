@@ -167,8 +167,10 @@ public sealed partial class AccountJourneyBrowserTests(AccountsBrowserSite site)
 
         // The address of this page holds the token. A visitor who goes on from it – to the page of the account
         // – takes the address along in no header.
+        // On a phone the account is in the menu of the head (D-109).
+        await page.Locator("details.site-menu > summary").ClickAsync();
         var asked = await page.RunAndWaitForRequestAsync(
-            () => page.Locator("header a[href='account'], nav a[href='account']").First.ClickAsync(),
+            () => page.Locator(".menu-panel a.account-link").ClickAsync(),
             request => request.IsNavigationRequest && request.Url.EndsWith("/en/account", StringComparison.Ordinal));
 
         Assert.DoesNotContain("token", await asked.HeaderValueAsync("referer") ?? string.Empty, StringComparison.Ordinal);
