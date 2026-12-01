@@ -116,6 +116,18 @@ and a label of a relation says what the relation is and nothing else (D-102).
 | E19 | The pages of the story, the chart of time, the places, a year and the gallery say what they are in their head (`PageDescription`); every collection of the start page has the drawing of its kind | A second look on 2026-11-24: 260 pages read for names of links and fields, double identifiers, the order of headings – nothing found there; these pages had no description, and one card of the start page alone had a sign | Done (2026-11-24) |
 | E20 | The title of a source in the language it is written in (`lang`), so that a screen reader reads an English title in a Persian page as English | Seen on 2026-11-24 | Done (2026-11-26): the charts were the one place that named a source without its language |
 
+## G. Set aside on 2026-12-01 – to resume
+
+The owner asked on 2026-12-01 to record this and turn to other work first. Nothing of G is begun.
+
+| # | Item | Where it stands | Status |
+|---|---|---|---|
+| G1 | **The UI design handoff v1.** Implement the visitor journeys of the handoff in this application: discovery, profiles of every kind of entity, comparison and visual exploration, relationship and family views; light and dark, phone to wide screen, Persian RTL and the LTR languages, accessible text alternatives to every drawing. Bind its tokens (`tokens/dastan.tokens.json`, `.css`) into the existing styles instead of a second theme system; keep the approved book-shaped D logo and the Dastan name; follow the written corrections over accidental details of the three concept images; never take their illustrative history as data | The package lies outside the repository at `E:\_eBooks\Dastan_UI_Handoff_v1` (README, `docs/01`–`09`, the implementation prompt in `prompts/`, `references/`, `tokens/`, `assets/`, `validation/`) with the owner's instruction `Dastan_UI_Implementation_Prompt.md`. Its editorial rules are those of the content plan at `E:\_eBooks\Dastan_Content_Plan_v2`, whose candidate lists are not approved data. Begin by reading the README, the reference review and the implementation prompt, then map the handoff to the real routes and components (it describes no repository); follow `docs/07_IMPLEMENTATION_SEQUENCE.md` and execute `docs/08_ACCEPTANCE_CHECKLIST.md` on the running site. Keep D-108 (one page width, used whole) unless the handoff's written layout rules decide otherwise, and say so | Planned – waits for the owner's word to resume |
+| G2 | Read the full tellings of the 617 steps (D-108) | Written from the saved source texts and checked by script only (paragraphs, both languages, Persian letters); a few samples were read. Nobody has read them all | Planned – a person reads them |
+| G3 | The saved source texts of the Shahnameh in `.local/sources` | Most Ganjoor files hold each verse two to four times in a row (found by the writers of the tellings); quotes still match, but the copies should be fetched or cleaned once | Planned |
+| G4 | Illustrations of the stories made for Dastan | See B11: after the content is finished; nobody makes or adds one before | Planned – after the content |
+| G5 | Checks left open on 2026-11-30 | The whole browser suite was not run again after the last change of the chart test (the classes concerned pass in all three engines); CI of `43a24bc7` had every finished job green, with "Android build" and CodeQL still running when it was last read | Planned – read the next CI run once |
+
 ## Not planned
 
 Named so that nobody takes them for forgotten: the order inside the world of a story (no collection states
