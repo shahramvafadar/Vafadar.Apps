@@ -4,6 +4,8 @@ Changes a visitor or the owner can notice, newest first. Technical decisions are
 
 ## Unreleased
 
+- Three more titles are plain names: the Western Roman Empire, Rivniz son of Kay Kavus and King of Iran; the Turanian
+  champion Houman is spelled one way in every story.
 - The tool of the editors has an assistant. On a record it proposes a text – checked against the sources, in Persian,
   shortened to the rules of titles, or the telling of a step – beside the text as it is; nothing changes until an
   editor accepts it, and a changed statement waits for a review again. On a person or a step it makes a picture,

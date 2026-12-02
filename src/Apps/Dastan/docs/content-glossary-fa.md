@@ -113,10 +113,10 @@ and is added.
 | Cambyses II | کمبوجیهٔ دوم |
 | Cyaxares | هووخشتره |
 | Cyrus I | کوروش یکم |
-| Cyrus II the Great | کوروش دوم (کوروش بزرگ) |
+| Cyrus II the Great | کوروش بزرگ |
 | Cyrus the Younger | کوروش کوچک |
 | Daqiqi | دقیقی |
-| Darius I the Great | داریوش یکم (داریوش بزرگ) |
+| Darius I the Great | داریوش بزرگ |
 | Darius II | داریوش دوم |
 | Darius III | داریوش سوم |
 | Deioces | دیاکو |
@@ -181,7 +181,7 @@ and is added.
 | Parysatis | پروشات |
 | Peroz I | پیروز یکم |
 | Peroz II | پیروز دوم |
-| Peroz, son of Yazdgard III | پیروز، پسر یزدگرد سوم |
+| Peroz III | پیروز سوم |
 | Phraataces | فرهادک |
 | Phraates I | فرهاد یکم |
 | Phraates II | فرهاد دوم |
@@ -208,7 +208,7 @@ and is added.
 | Sogdianus | سغدیانوس |
 | Surena | سورنا |
 | Šutur-Nahhunte | شوتور نهونته |
-| Tahir b. Husayn | طاهر بن حسین (ذوالیمینین) |
+| Tahir b. Husayn | طاهر بن حسین |
 | Tahir b. ʿAbdallah | طاهر بن عبدالله |
 | Talha b. Tahir | طلحه بن طاهر |
 | Teispes | چیش‌پیش |
@@ -245,9 +245,9 @@ and is added.
 |---|---|
 | Amida | آمد |
 | Anšan | انشان |
-| Ardašir Khureh (Firuzabad) | اردشیرخوره (فیروزآباد) |
+| Ardašir Khureh | اردشیرخوره |
 | Babylon | بابل |
-| Babylonia | بابل (سرزمین) |
+| Babylonia | سرزمین بابل |
 | Baghdad | بغداد |
 | Behistun | بیستون |
 | Bishapur | بیشاپور |
@@ -255,7 +255,7 @@ and is added.
 | Carrhae | حران |
 | Choara | خوار |
 | Ctesiphon | تیسفون |
-| Dur-Untaš (Choga Zanbil) | دور اونتش (چغازنبیل) |
+| Choga Zanbil | چغازنبیل |
 | Ecbatana | هگمتانه |
 | Elam | ایلام |
 | Gaugamela | گوگمل |
@@ -547,13 +547,13 @@ and is added.
 | The Later Han | هان پسین |
 | The Later Jin | جین پسین |
 | The Later Liang | لیانگ پسین |
-| The Later Tang | تانگ پسین (دودمان) |
+| The Later Tang | تانگ پسین |
 | The Later Zhou | ژو پسین |
 | The Liao | لیائو |
 | The Liu-Song | لیو-سونگ |
 | The Northern Wei | وی شمالی |
 | The Northern Zhou | ژوی شمالی |
-| The Qin | چین (Qin) |
+| The Qin | دودمان چین |
 | The Shang | شانگ |
 | The Shu-Han | شو-هان |
 | The Song | سونگ |
@@ -613,7 +613,7 @@ and is added.
 | Fu Hao | فو هائو |
 | Gan Ying | گان یینگ |
 | Gaozong of Tang | گائوزونگ تانگ |
-| Gaozu of Tang (Li Yuan) | گائوزو تانگ (لی یوان) |
+| Gaozu of Tang | گائوزو تانگ |
 | Gaozu of the Later Han | گائوزوی هان پسین |
 | Gaozu of the Later Jin | گائوزوی جین پسین |
 | Gongdi of Sui | گونگ‌دی سویی |
@@ -627,10 +627,10 @@ and is added.
 | Laozi | لائوتسه |
 | Li Bai | لی بای |
 | Li Si | لی سی |
-| Liu Bang (Emperor Gaozu) | لیو بانگ (امپراتور گائوزو) |
+| Liu Bang | لیو بانگ |
 | Liu Bei | لیو بی |
 | Liu He | لیو هه |
-| Liu Ying (the infant heir) | لیو یینگ (وارث خردسال) |
+| Ruzi Ying | روزی یینگ |
 | Liu Yu | لیو یو |
 | Mencius | منسیوس |
 | Pangeng | پانگ‌گنگ |
@@ -645,8 +645,8 @@ and is added.
 | Sunzi | سون‌زی |
 | Suzong of Tang | سوزونگ تانگ |
 | Taizong of Song | تای‌زونگ سونگ |
-| Taizong of Tang (Li Shimin) | تای‌زونگ تانگ (لی شی‌مین) |
-| Taizu of Song | تای‌زو سونگ (جائو کوانگ‌یین) |
+| Taizong of Tang | تای‌زونگ تانگ |
+| Taizu of Song | تای‌زو سونگ |
 | Tang of Shang | تانگ شانگ |
 | The Duke of Zhou | دوک ژو |
 | The Little Emperor Liu Bian | امپراتور کوچک، لیو بیان |
@@ -654,18 +654,18 @@ and is added.
 | Wang Mang | وانگ مانگ |
 | Wang Xianzhi | وانگ شیان‌جی |
 | Wang Xizhi | وانگ شی‌جی |
-| Wendi of Sui (Yang Jian) | ون‌دی سویی (یانگ جیان) |
+| Wendi of Sui | ون‌دی سویی |
 | Wenzong of Tang | ون‌زونگ تانگ |
 | Wu Ding | وو دینگ |
-| Wudi of Jin (Sima Yan) | ووـدی جین (سیما یان) |
+| Wudi of Jin | وودی جین |
 | Wudi of Liang | ووـدی لیانگ |
-| Wuhou (Wu Zhao) | ووهو (وو جائو) |
+| Wu Zetian | وو زتیان |
 | Wuzong of Tang | ووزونگ تانگ |
 | Xianzong of Tang | شیان‌زونگ تانگ |
 | Xiaowendi of Northern Wei | شیائو‌ون‌دی وی شمالی |
 | Xizong of Tang | شی‌زونگ تانگ |
 | Xuanzang | شوان‌زانگ |
-| Xuanzong of Tang | شوان‌زونگ تانگ (لی لونگ‌جی) |
+| Xuanzong of Tang | شوان‌زونگ تانگ |
 | Xunzi | شون‌زی |
 | Yang Guifei | یانگ گوی‌فی |
 | Yangdi of Sui | یانگ‌دی سویی |
@@ -686,19 +686,19 @@ and is added.
 | Anyang | آنیانگ |
 | Chang’an | چانگ‌آن |
 | China | چین |
-| Chu | چو (Chu) |
+| Chu | چو |
 | Hao | هائو |
-| Jiankang (Nanjing) | جیان‌کانگ (نانجینگ) |
+| Jiankang | جیان‌کانگ |
 | Kaifeng | کای‌فنگ |
 | Kashgar | کاشغر |
-| Lu | لو (Lu) |
+| Lu | لو |
 | Luoyang | لوئویانگ |
-| Qi | چی (Qi) |
-| Qin | چین (Qin) |
+| Qi | چی |
+| Qin | دولت چین |
 | The tomb of the First Emperor | آرامگاه نخستین امپراتور |
 | The tomb of the first Qin emperor | آرامگاه نخستین امپراتور چین |
 | Xianyang | شیان‌یانگ |
-| Yan | یان (Yan) |
+| Yan | یان |
 | Zhengzhou | ژنگ‌ژو |
 
 ### Works
@@ -735,7 +735,7 @@ and is added.
 | The 24th dynasty | دودمان بیست‌وچهارم |
 | The 25th dynasty | دودمان بیست‌وپنجم |
 | The 26th dynasty | دودمان بیست‌وششم |
-| The 27th dynasty (the Persian kings) | دودمان بیست‌وهفتم (شاهان پارسی) |
+| The 27th dynasty | دودمان بیست‌وهفتم |
 | The 28th dynasty | دودمان بیست‌وهشتم |
 | The 29th dynasty | دودمان بیست‌ونهم |
 | The 2nd dynasty | دودمان دوم |
@@ -771,7 +771,7 @@ and is added.
 | Amenhotep I | آمنحوتپ یکم |
 | Amenhotep II | آمنحوتپ دوم |
 | Amenhotep III | آمنحوتپ سوم |
-| Amenhotep IV | آمنحوتپ چهارم (آخناتون) |
+| Amenhotep IV | آمنحوتپ چهارم |
 | Amenmesses | آمنمسس |
 | Amyrtaeus | آمیرتائوس |
 | Apopis | آپوپیس |
@@ -788,7 +788,7 @@ and is added.
 | Caracalla | کاراکالا |
 | Cleopatra III | کلئوپاترای سوم |
 | Cleopatra VII | کلئوپاترای هفتم |
-| Darius I the Great | داریوش یکم (داریوش بزرگ) |
+| Darius I the Great | داریوش بزرگ |
 | Darius II | داریوش دوم |
 | Darius III | داریوش سوم |
 | Den | دن |
@@ -992,7 +992,7 @@ and is added.
 | Aššurbanipal | آشوربانیپال |
 | Aššurnasirpal II | آشورنصیرپال دوم |
 | Cyaxares | هووخشتره |
-| Cyrus II the Great | کوروش دوم (کوروش بزرگ) |
+| Cyrus II the Great | کوروش بزرگ |
 | Esarhaddon | اسرحدون |
 | Hammurabi | حمورابی |
 | Išme-Dagan | ایشمه-دگان |
@@ -1024,7 +1024,7 @@ and is added.
 
 | English | Persian |
 |---|---|
-| Aššur | آشور (شهر) |
+| Aššur | شهر آشور |
 | Babylon | بابل |
 | Harran | حران |
 | Kalhu | کلخو |
@@ -1050,7 +1050,7 @@ and is added.
 | Arnuwanda II | آرنوواندای دوم |
 | Croesus | کرزوس |
 | Cyaxares | هووخشتره |
-| Cyrus II the Great | کوروش دوم (کوروش بزرگ) |
+| Cyrus II the Great | کوروش بزرگ |
 | Gyges | گوگس |
 | Hantili I | هانتیلی یکم |
 | Hattusili I | هتوسیلی یکم |
@@ -1160,7 +1160,7 @@ and is added.
 | Chandragupta I | چندرگوپت یکم |
 | Chandragupta II | چندرگوپت دوم |
 | Chandragupta Maurya | چندرگوپت موریا |
-| Darius I the Great | داریوش یکم (داریوش بزرگ) |
+| Darius I the Great | داریوش بزرگ |
 | Demetrius I of Bactria | دمتریوس یکم باختری |
 | Harsha | هرشا |
 | Kumaragupta | کوماراگوپت |
@@ -1207,7 +1207,7 @@ and is added.
 | Bactria | بلخ |
 | Central Asia | آسیای میانه |
 | Chorasmia | خوارزم |
-| Maracanda | مرکنده (سمرقند) |
+| Maracanda | مرکنده |
 | Margiana | مرو |
 | Sogdia | سغد |
 | The Oxus | آمودریا |
@@ -1383,9 +1383,7 @@ and is added.
 |---|---|
 | E. A. Wallis Budge | ای. ای. والیس باج |
 | Enkidu | انکیدو |
-| Enkidu | انکیدو |
 | Enlil | انلیل |
-| Gilgamesh | گیلگمش |
 | Gilgamesh | گیلگمش |
 | Huwawa | هووا |
 | Ishtar | ایشتر |
@@ -1424,7 +1422,7 @@ and is added.
 | Agamemnon | آگاممنون |
 | Ajax son of Telamon | آیاس پسر تلامون |
 | Alcinous | آلکینوئوس |
-| Alexandros (Paris) | الکساندروس (پاریس) |
+| Paris | پاریس |
 | Andromache | آندروماخه |
 | Aphrodite | آفرودیته |
 | Argos | آرگوس |
@@ -1442,10 +1440,8 @@ and is added.
 | Homer | هومر |
 | Laertes | لائرتس |
 | Menelaos | منلائوس |
-| Menelaos | منلائوس |
 | Nausicaa | نائوسیکا |
 | Nestor | نستور |
-| Odysseus | اودوسئوس |
 | Odysseus | اودوسئوس |
 | Pandaros | پانداروس |
 | Patroclus | پاتروکلوس |
@@ -1463,7 +1459,7 @@ and is added.
 |---|---|
 | Ithaca | ایتاکا |
 | The river Xanthos | رود کسانتوس |
-| Troy (Hisarlik) | تروا (حصارلیک) |
+| Troy | تروا |
 | Troy of the Iliad | تروای ایلیاد |
 
 ### Works
@@ -1575,7 +1571,7 @@ and is added.
 | Bahram son of Ormazd | بهرام اورمزد |
 | Bahram son of Shapur | بهرام شاپور |
 | Bahram V | بهرام پنجم |
-| Bahram, who reigned nineteen years | بهرام (نوزده سال) |
+| Bahram son of Bahram | بهرام پسر بهرام |
 | Balash | بلاش |
 | Barahom the Jew | براهام جهود |
 | Barman | بارمان |
@@ -1614,7 +1610,6 @@ and is added.
 | Gahar of Gahan | گهار گهانی |
 | Garmayel | گرمایل |
 | Garshasp | گرشاسپ |
-| Garshasp | گرشاسپ |
 | Garsivaz | گرسیوز |
 | Garuy-ye Zereh | گروی زره |
 | Gav | گو |
@@ -1639,7 +1634,6 @@ and is added.
 | Hormoz | هرمز |
 | Hormozd | هرمزد |
 | Houman | هومان |
-| Human | هومان |
 | Hushang | هوشنگ |
 | Iblis | ابلیس |
 | Iraj | ایرج |
@@ -1659,10 +1653,8 @@ and is added.
 | Katayun | کتایون |
 | Kaveh | کاوه |
 | Kay Kavus | کی‌کاووس |
-| Kay Kavus | کی‌کاووس |
 | Kay Khosrow | کیخسرو |
 | Kay Qobad | کیقباد |
-| Kayd of India | کید هندی |
 | Kayd of India | کید هندی |
 | Kayumars | کیومرث |
 | Kebrui | کبروی |
@@ -1701,7 +1693,6 @@ and is added.
 | Ormazd son of Narsi | اورمزد نرسی |
 | Palashan | پلاشان |
 | Pashang | پشنگ |
-| Pashang | پشنگ |
 | Pashutan | پشوتن |
 | Peroz I | پیروز یکم |
 | Peshotan | پشوتن |
@@ -1714,10 +1705,9 @@ and is added.
 | Qaren | قارن |
 | Qaydafeh | قیدافه |
 | Qobad | قباد |
-| Qobad | قباد |
 | Rakhsh | رخش |
 | Rivniz | ریونیز |
-| Rivniz, prince of the house of Kavus | ریونیز، شاهزادهٔ خاندان کاووس |
+| Rivniz son of Kay Kavus | ریونیز پسر کاووس |
 | Rohham | رهام |
 | Roshanak | روشنک |
 | Rostam | رستم |
@@ -1736,7 +1726,6 @@ and is added.
 | Shahrnaz | شهرناز |
 | Shangal | شنگل |
 | Shangal of India | شنگل هندی |
-| Shapur | شاپور |
 | Shapur | شاپور |
 | Shapur I | شاپور یکم |
 | Shapur II | شاپور دوم |
@@ -1769,7 +1758,6 @@ and is added.
 | The demon in a servant’s shape | دیو در جامهٔ غلام |
 | The demon minstrel | دیو رامشگر |
 | The dragon | اژدها |
-| The dragon | اژدها |
 | The eagles of the throne | عقاب‌های تخت |
 | The envoy seeking pardon | فرستادهٔ پوزش‌خواه |
 | The Faghfur of Chin | فغفور چین |
@@ -1779,7 +1767,6 @@ and is added.
 | The keeper of the fortress | دژبان |
 | The keeper of the meadow | نگهبان مرغزار |
 | The Khaqan of Chin | خاقان چین |
-| The Khaqan of Chin in Bahram Gur’s time | خاقان چین در روزگار بهرام گور |
 | The king of Barbarestan | شاه بربرستان |
 | The king of Hamavaran | شاه هاماوران |
 | The king of Kabul | شاه کابل |
@@ -1804,7 +1791,6 @@ and is added.
 | The speaking tree | درخت گویا |
 | The White Demon | دیو سپید |
 | The witch | زن جادو |
-| The witch | زن جادو |
 | The young shoemaker | کفشگر جوان |
 | Tokhar | تخوار |
 | Tur | تور |
@@ -1812,7 +1798,7 @@ and is added.
 | Viseh | ویسه |
 | Yazdegerd | یزدگرد |
 | Yazdegerd the Sinner | یزدگرد بزه‌گر |
-| Yazdegerd, the last king | یزدگرد، واپسین شاه |
+| Yazdegerd the Third | یزدگرد سوم |
 | Yazdgard I | یزدگرد یکم |
 | Zahhak | ضحاک |
 | Zal | زال |
@@ -1900,7 +1886,6 @@ and is added.
 | Turan | توران |
 | Yemen | یمن |
 | Zabulistan | زابلستان |
-| Zabulistan | زابلستان |
 
 ### Works
 
@@ -1911,3 +1896,97 @@ and is added.
 | The prose Shahnameh of Abu Mansur | شاهنامهٔ ابومنصوری |
 | The Shahnameh | شاهنامه |
 
+## Further names of the histories and stories
+
+| English | Persian |
+|---|---|
+| Aga Khan Museum | موزهٔ آقاخان |
+| Biblioteca Nazionale Centrale di Firenze | کتابخانهٔ ملی مرکزی فلورانس |
+| Chin | چین |
+| Golestan Palace | کاخ گلستان |
+| Kesra | کسری |
+| Rostam’s ring | انگشتری رستم |
+| Shapur son of Ardashir | شاپور پسر اردشیر |
+| The arrow of tamarisk | تیر گز |
+| The Baysonghori Shahnameh | شاهنامهٔ بایسنغری |
+| The Behistun relief | نگاره‌سنگ بیستون |
+| The British Museum | موزهٔ بریتانیا |
+| The Cyrus Cylinder | استوانهٔ کوروش |
+| The feather of the Simorgh | پر سیمرغ |
+| The Florence manuscript | دست‌نویس فلورانس |
+| The Hephthalites | هپتالیان |
+| The house of Gudarz | خاندان گودرز |
+| The house of Pashang | خاندان پشنگ |
+| The house of Sam | خاندان سام |
+| The house of Viseh | خاندان ویسه |
+| The Kaviani banner | درفش کاویانی |
+| The kingdom of Italy | پادشاهی ایتالیا |
+| The Metropolitan Museum of Art | موزهٔ هنر متروپولیتن |
+| The ox-headed mace | گرز گاوسر |
+| The Persepolis Fortification Tablets | گل‌نبشته‌های باروی تخت جمشید |
+| The pit of Bizhan | چاه بیژن |
+| The ring of Tur | انگشتر تور |
+| The Roman Empire | امپراتوری روم |
+| The Roman monarchy | پادشاهی روم |
+| The Roman Republic | جمهوری روم |
+| The Senate | سنا |
+| The Shah Tahmasp Shahnameh | شاهنامهٔ شاه‌تهماسبی |
+| The terracotta army | سپاه سفالین |
+| The testimony of Zahhak | محضر ضحاک |
+| The world-revealing cup | جام گیتی‌نما |
+| Yazdegerd son of Bahram Gur | یزدگرد پسر بهرام گور |
+
+## The end of the Cretaceous
+
+| English | Persian |
+|---|---|
+| The Chicxulub crater | دهانهٔ چیک‌شولوب |
+| The Deccan Traps | تله‌های دکن |
+| The Yucatán Peninsula | شبه‌جزیرهٔ یوکاتان |
+
+## The Ford Motor Company
+
+| English | Persian |
+|---|---|
+| Charles E. Sorensen | چارلز ای. سورنسن |
+| Clarence Avery | کلارنس اِیوری |
+| Dearborn | دیربورن |
+| Detroit | دیترویت |
+| Edsel Ford | اِدسِل فورد |
+| Ford Motor Company | شرکت فورد موتور |
+| Henry Ford | هنری فورد |
+| Highland Park | هایلند پارک |
+| Highland Park Plant | کارخانهٔ هایلند پارک |
+| Horace E. Dodge | هوریس ای. داج |
+| James Couzens | جیمز کوزنز |
+| John F. Dodge | جان اف. داج |
+| John S. Gray | جان اس. گری |
+| Lincoln Motor Company | شرکت لینکلن موتور |
+| Michigan | میشیگان |
+| Model A (1927) | مدل آ (۱۹۲۷) |
+| Model T | مدل تی |
+| Piquette Avenue Plant | کارخانهٔ خیابان پیکت |
+| River Rouge complex | مجتمع ریور روژ |
+
+## Gilgamesh
+
+| English | Persian |
+|---|---|
+| The Electronic Text Corpus of Sumerian Literature | پیکرهٔ الکترونیک ادبیات سومری |
+
+## Places people were at
+
+| English | Persian |
+|---|---|
+| European Organization for Nuclear Research | سرن |
+| Harvard University | دانشگاه هاروارد |
+| Heidelberg University | دانشگاه هایدلبرگ |
+| Max Planck Society | انجمن ماکس پلانک |
+| Sharif University of Technology | دانشگاه صنعتی شریف |
+| Sorbonne Université | دانشگاه سوربن |
+| Technical University of Munich | دانشگاه فنی مونیخ |
+| The University of Tokyo | دانشگاه توکیو |
+| University of Bologna | دانشگاه بولونیا |
+| University of Oxford | دانشگاه آکسفورد |
+| University of Tehran | دانشگاه تهران |
+| University of Toronto | دانشگاه تورنتو |
