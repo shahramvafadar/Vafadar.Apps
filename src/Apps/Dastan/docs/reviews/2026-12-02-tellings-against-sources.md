@@ -23,3 +23,48 @@ later), Salm and Tur in 10 and 12, Fereydun in 12, 14 and 16, Manuchehr in 16, P
 events 01–05 of Zal and Rudabeh (the poem names him at the Simorgh's nest), Rudabeh in 08, 15, 17 and 27, Zal in 27
 and Manuchehr in 09. For an editor: event-12 of Zal and Rudabeh shortens one maid's praise of Sam, Zal and Rudabeh
 to her praise of Rudabeh.
+
+## 1.6 – the Khaqan of Chin, Akvan, Bizhan and Manizheh, the twelve combats, the great war (75 steps, 37 corrections)
+
+| Collection | Step | What was wrong | What it says now |
+|---|---|---|---|
+| the-khaqan-of-chin | event-01, 03 | "Human" (English) | Houman |
+| the-khaqan-of-chin | event-05, 08 | "Khotan" where the verse has ختلان (English) | Khuttalan; ختن of events 11 and 12 stays Khotan |
+| akvan-the-demon | event-07 | Rostam dismounts before cutting off the head (Persian); فرود آمد is the dagger | the dismounting removed |
+| bizhan-and-manizheh | event-06 | Gorgin's report in the wrong order | Bizhan unharmed, Giv falls and tears his clothes, then the lie of the wild ass |
+| bizhan-and-manizheh | event-10 | Manizheh's wood told as done (Persian) | Rostam's instruction |
+| bizhan-and-manizheh | event-11 | "go with him and Manizheh" | with Ashkash and Manizheh |
+| the-twelve-combats | event-01 | named Zangeh, a record of stage 3, in a step of stage 0 | the name left out of the list of the army |
+| the-twelve-combats | event-03 | "frightened deer" (English) | mountain sheep (غرم) |
+| the-twelve-combats | event-09 | Andariman "dragged away wounded" | Hajir's arrows kill his horse, the Turks pull him from the field on foot |
+| the-twelve-combats | event-16 | the king gives gifts and lets them go | he shares the piled arms of Turan among his army and lets them go |
+| great-war-of-kay-khosrow | event-03 | "Shideh, whom Afrasiab calls Pashang" | Shideh, whose name is Pashang |
+| great-war-of-kay-khosrow | event-05 | the river not named | he crosses the Jayhun at Amu |
+| great-war-of-kay-khosrow | event-08 | the Iranians expect their own death | they expect the women to be put to death |
+| great-war-of-kay-khosrow | event-09 | "many fall into the trench" | some of his riders |
+| great-war-of-kay-khosrow | event-11 | gold scattered on the priests | jewels (گوهر) |
+| great-war-of-kay-khosrow | event-15 | the king comes down from the throne | he sits below the throne among the army |
+| great-war-of-kay-khosrow | event-16, 20 | the king unnamed | Kay Khosrow named |
+
+For an editor: the record of event-20 of the great war links Gostaham, who is not among those who stay with the king;
+Tus and Bizhan (event-20) and Tus, Giv, Bizhan and Fariborz (event-21) are not named by the sections of those steps,
+which say "the champions"; Gang-dezh of events 07–08 is only «گنگ» or «دژ» in the verse. Faithful compressions left
+alone: Gudarz "sends" Zangeh and Gorgin where Giv picks them (twelve combats event-09), part of event-05 drawn from the
+section of event-04, the order of Afrasiab's letter and the fortifying (great war event-06) and of the answer of the
+king of Makran (event-10).
+
+## 1.7 – the seven labours of Esfandiar, Rostam and Esfandiar, Rostam and Shaghad, Eskandar, Ardashir, Bahram Gur (79 steps, 10 corrections)
+
+| Collection | Step | What was wrong | What it says now |
+|---|---|---|---|
+| seven-labours-of-esfandiar | event-09 | Esfandiar "had not come for trade but for this" | he did not come for war; he took the hardship on for name and honour |
+| ardashir-and-his-sons | event-07 | Shapur found the bucket hard work | the hard task was easy for him |
+| ardashir-and-his-sons | event-06 | Kayd seemed to hide nothing himself (Persian) | he tells the messenger to hide nothing of what he said |
+| bahram-gur | event-03 | Bahram not named | named where the verse names him |
+| bahram-gur | event-04 | the manger seemed hollow (English) | the golden buffalo were hollow |
+| bahram-gur | event-06 | "Mehr-Barzin, Kharrad" as two men | one man, Mehr-Barzin of Kharrad (مهربرزین خراد) – the writer's reading of the verse, worth a second look |
+
+Rostam and Esfandiar, Rostam and Shaghad and the reign of Eskandar needed no correction. Left alone: event-06 of
+Eskandar joins two feast days into one; «نرم» of Rostam's whip stroke (Rostam and Shaghad event-05) is ambiguous;
+tellings name people the source names who have no record of their own (Behafarid and Homay in Rostam and Esfandiar
+event-22; Lohrasp, Kohram, Farshidvard in the seven labours event-07).
