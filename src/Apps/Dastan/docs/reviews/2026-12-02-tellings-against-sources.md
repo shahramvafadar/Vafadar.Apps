@@ -142,3 +142,22 @@ Persian names for some people (Tahmineh, Kay Kavus), which a check on the Persia
 
 Left open: "Gudarz kills about nine hundred of Piran's kin" (Forud event-28) can also be read without saying who
 killed them.
+
+## 1.9 – Gilgamesh, Homer, the Thousand and One Nights, the Ramayana (101 steps, 8 corrections)
+
+| Collection | Step | What was wrong | What it says now |
+|---|---|---|---|
+| epic-of-gilgamesh | event-12 | Uta-Napishtim tells how he was made immortal, which Budge does not tell here | he tells the story of the Deluge, given earlier in the book |
+| iliad | event-03 | Paris not named | Alexandros, who is also called Paris |
+| iliad | event-19 | "her son, who finds him" (English) | Thetis finds him lying over the body of Patroclus |
+| odyssey | event-12 | "the clashing rocks" | the rocks the gods call the Wanderers |
+| thousand-and-one-nights | event-09 | the heifer's slaughter skipped; Shahryar unnamed | the heifer slaughtered at his cousin's urging, then the calf; King Shahryar goes into his palace |
+| ramayana | event-04 | the old king follows on foot | he cries to the charioteer, falls, and gazes after the chariot until its dust is gone |
+| ramayana | event-15 | Hanuman brings back healing plants | Sushen sends him to Mahodaya; he carries back the whole mountain and Sushen finds the herb |
+
+Gilgamesh and Huwawa needed no correction. The Iliad and the Odyssey were read book by book against Butler, the
+Ramayana by searching the cantos of what was in doubt; Griffith gives only a bracketed summary of part of book 6,
+on which event-15 rests.
+
+All 617 tellings of the library are now read against their sources by a writer; 160 steps were corrected. A person
+still reads them before they count as reviewed (backlog G2).
