@@ -98,6 +98,37 @@ public sealed class LibrarySiteTests
     }
 
     [Fact]
+    public async Task A_name_as_long_as_a_sentence_is_set_smaller_in_its_head()
+    {
+        if (LibrarySite.Collections.Count == 0)
+        {
+            return;
+        }
+
+        // Some records of the library are named by a sentence (D-118): such a name gets a smaller size in the head,
+        // a short one does not.
+        using var site = new LibrarySite();
+        var visitor = site.Visitor();
+        var library = site.Services.GetRequiredService<DastanLibrary>();
+        string? page = null;
+        foreach (var collection in library.Collections.Select(each => each.Collection))
+        {
+            var answer = await visitor.Get($"/en/{collection}/entity/event-penfield-conference-1981");
+            if (answer.Status == HttpStatusCode.OK)
+            {
+                page = answer.Html;
+                break;
+            }
+        }
+
+        Assert.NotNull(page);
+        Assert.Matches("<h1 class=\"long-name\"><bdi[^>]*>Penfield and Camargo-Zanoguera present the buried crater</bdi></h1>", page);
+        var first = library.Collections.First().Collection;
+        var brief = await visitor.Get($"/en/{first}/entity/{first}");
+        Assert.DoesNotContain("long-name", brief.Html, StringComparison.Ordinal);
+    }
+
+    [Fact]
     public async Task ACollectionOfTheLibraryPlacesItsNamesInTimeByWhatTheirRecordsState()
     {
         // The collections of the library say when somebody lived and when a battle was fought as facts of the

@@ -25,7 +25,7 @@
             <IdentityMark Flavour="@Flavour" />
         }
         <p class="meta"><TypeName Type="Profile.Entity.Type" /> <KindNames Kinds="Profile.Entity.Kinds" /></p>
-        <h1><Loc Text="Profile.Entity.Label" /></h1>
+        <h1 class="@(Visitor.Text(Profile.Entity.Label).Value.Length > LongName ? "long-name" : null)"><Loc Text="Profile.Entity.Label" /></h1>
         @if (Where is not null)
         {
             @Where
@@ -43,6 +43,9 @@
 </header>
 
 @code {
+    // A name longer than this is set smaller, so that it takes two or three lines and not five (D-118).
+    private const int LongName = 32;
+
     private (CinematicHead Head, string File)? _wide;
 
     protected override void OnParametersSet() =>

@@ -39,7 +39,7 @@ it asserts was read; a name alone was not taken as evidence.
 | Type hierarchy without shrinking essential text | Pass | Reading text of the handoff (`0e1ff03d`); no text below the small step; the browser fit checks find no clipped text |
 | Theme and language keep the meaningful context | Pass – checked in D-113 | The language link keeps path and query (`ComparisonDetailTests`, `SiteTests.The_other_language_is_one_link_away_…`); a change of the appearance on a comparison with a chosen item stays there (`ChecklistBrowserTests.A_change_of_the_appearance_stays_on_the_page_with_its_choices`) |
 | Search, navigation, account entry, theme and language act | Pass | `SiteFrameTests`, `FrameBrowserTests` (menu, search, "My space", settings) |
-| No floating element styled for the wrong theme | Partly | The panel and the chart are checked in the dark theme; the open head menus are photographed in the light theme only |
+| No floating element styled for the wrong theme | Pass – closed 2026-12-02 (D-118) | The panel and the chart are checked in the dark theme; the open menu of a phone, the private space and the settings are checked open in the dark theme for contrast and photographed (`FrameBrowserTests.An_open_control_of_the_head_is_readable_in_the_dark`) |
 
 ## Discovery and profiles
 
@@ -49,10 +49,10 @@ it asserts was read; a name alone was not taken as evidence.
 | Cards use canonical data, no false verification | Pass | The featured story is the first one of the library with a visible picture (D-110); review states come from the evidence manifest |
 | Open a story or profile and come back with the context | Pass – checked in D-113 | `JourneyTests.From_the_start_to_an_entity_…_and_back`, `SevenJourneysBrowserTests` (`with=` kept over Back), `ChecklistBrowserTests.A_visitor_comes_back_to_the_library_as_it_was_narrowed` |
 | Human and non-human profiles with facts of their kind and fallbacks | Pass | `NodeProfilePagesTests.The_page_of_an_entity_shows_the_facts_of_its_kind`, `…without_a_picture_or_a_fact_says_so` |
-| Compact and cinematic headers readable with long names, no picture, focal points | Partly | The compact head fits at 360 and 1280 px (`NodeProfileBrowserTests`); no test of a very long name in it. The cinematic header is **Blocked**: not built until the owner names the persons and pictures (D-110) |
-| Cinematic headers only for suitable profiles | Blocked | As above |
+| Compact and cinematic headers readable with long names, no picture, focal points | Pass – closed 2026-12-02 (D-114–D-118) | A name of a sentence and one long word stay inside the compact and the wide head at 360 and 1280 px in both languages (`CinematicHeadBrowserTests.A_very_long_name_stays_inside_its_head`); a name longer than 32 letters is set a step smaller (`LibrarySiteTests`); without a picture the ordinary head; the band of the picture is chosen per person (D-115) |
+| Cinematic headers only for suitable profiles | Pass – 2026-12-02 | Only beings, only by the editors (D-114); ten persons chosen by the owner (D-116, `LibraryCinematicHeadBrowserTests`); their own pictures are being made (D-117) |
 | Local profile navigation has real destinations | Pass | The bar of the views of a name, ending with "Sources" (D-110), links only to views that exist |
-| Interpretations, later depictions, reconstructions, documentary media labelled | Partly | Kinds and labels in the data (`MediaOfHistoryTests`); on a rendered page only the diagram is checked (`GalleryAndMediaTests`) |
+| Interpretations, later depictions, reconstructions, documentary media labelled | Pass – closed 2026-12-02 (D-118) | Kinds and labels in the data (`MediaOfHistoryTests`); on the released site a museum painting says on its page and in its gallery that it was made long after the story, in both languages, and a map of the project says it was made today (`ReleaseSiteTests.A_shown_picture_says_…`). The 22 maps of the project are kept as diagrams of today, not yet as `present_day_map` |
 | Sources and uncertainty available without crowding the summary | Pass | `ProfilePageTests.Details_other_names_and_sources_are_folded_…`, `DisputedStatementTests` |
 
 ## Timeline, relationships and gallery
@@ -116,7 +116,7 @@ it asserts was read; a name alone was not taken as evidence.
 | Journey | Result | Evidence |
 |---|---|---|
 | Discovery to a story or profile and back | Pass | `JourneyTests`, `SevenJourneysBrowserTests`; screenshots `start`, `library`, `entity` light and dark, 375 and 1280 px |
-| Important-person profile | Blocked | The cinematic header waits for the owner; the compact profile is photographed in both themes |
+| Important-person profile | Pass – 2026-12-02 | The wide head of ten persons (D-116) is photographed on a wide screen and a phone; the compact profile in both themes |
 | Non-human profile | Pass | `NodeProfilePagesTests` (facts of its kind, no picture) |
 | Timeline comparison | Pass | `ChartTests`, `ComparisonDetailTests`, `TimelineBrowserTests` in three engines; panel on a phone below the chart; axe with the panel open; uncertain dates as stated |
 | Relationship or family view | Pass | `FamilyTreeBrowserTests`, `RelationshipsBrowserTests`, `RelationshipsAndCirclesTests` (pending and accepted) |
@@ -135,7 +135,7 @@ it asserts was read; a name alone was not taken as evidence.
 
 A visual review of the whole site followed the same day: [visual review](2026-12-01-visual-review.md) (D-113).
 
-1. Cinematic header of important persons – waits for the owner (persons and pictures).
+1. Cinematic header of important persons – built and given to ten persons (D-114–D-116); their own pictures are made by the owner from the prompts of R10 (D-117).
 3. A private tree, person or photograph answers a bare "not found"; it could say how to ask for access – an
    owner decision, since saying more may tell that something exists.
 4. Labels of later depictions, reconstructions and documentary media are checked in the data, not on a page.

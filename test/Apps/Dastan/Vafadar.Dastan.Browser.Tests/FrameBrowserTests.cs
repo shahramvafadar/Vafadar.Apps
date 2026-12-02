@@ -202,6 +202,38 @@ public sealed class FrameBrowserTests(BrowserSite site) : IClassFixture<BrowserS
         Assert.False(await settings.Locator(".settings-panel").IsVisibleAsync());
     }
 
+    [Theory]
+    [InlineData("en", 375, "details.site-menu")]
+    [InlineData("fa", 375, "details.site-menu")]
+    [InlineData("en", 1280, "details.site-space")]
+    [InlineData("fa", 1280, "details.site-space")]
+    [InlineData("en", 1280, "details.site-settings")]
+    [InlineData("fa", 375, "details.site-settings")]
+    public async Task An_open_control_of_the_head_is_readable_in_the_dark(string language, int width, string control)
+    {
+        // Checklist of the UI handoff v1: no floating element styled for the wrong theme. The menus that open
+        // from the head float over the page; in the dark theme each is checked for contrast while it is open.
+        var page = await site.Visitor(width: width, dark: true);
+        await page.GotoAsync($"/{language}/");
+        var open = page.Locator(control);
+        await open.Locator("> summary").ClickAsync();
+        Assert.True(await open.EvaluateAsync<bool>("details => details.open"));
+        await page.EvaluateAsync("document.fonts.ready");
+
+        var result = await page.RunAxe(
+            new AxeRunContext { Include = [new AxeSelector(control)] },
+            new AxeRunOptions { RunOnly = new RunOnlyOptions { Type = "rule", Values = ["color-contrast"] } });
+        Assert.True(
+            result.Violations.Length == 0,
+            string.Join(Environment.NewLine, result.Violations.SelectMany(violation => violation.Nodes.Select(node => node.Html))));
+
+        if (Environment.GetEnvironmentVariable("DASTAN_SCREENSHOTS") is { Length: > 0 } folder)
+        {
+            Directory.CreateDirectory(folder);
+            await page.ScreenshotAsync(new() { Path = Path.Combine(folder, $"dark-open-{control.Replace("details.", string.Empty, StringComparison.Ordinal)}-{language}-{width}.png") });
+        }
+    }
+
     [Fact]
     public async Task Where_less_motion_is_asked_for_nothing_moves()
     {

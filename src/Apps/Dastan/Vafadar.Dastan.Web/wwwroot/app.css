@@ -1282,6 +1282,16 @@ main:focus {
   font-size: clamp(2.5rem, 6vw, 4.5rem);
 }
 
+/* A long name – some records are named by a sentence – is set a step smaller in any head (D-118). */
+.identity h1.long-name {
+  font-size: clamp(1.6rem, 1.35rem + 1.2vw, 2.25rem);
+}
+
+/* A long name is set smaller in the wide head, so that it does not fill the picture with lines (D-118). */
+.identity.cinematic h1.long-name {
+  font-size: clamp(1.75rem, 3.5vw, 2.75rem);
+}
+
 .identity.cinematic,
 .identity.cinematic a:not(.action),
 .identity.cinematic .meta,

@@ -112,6 +112,36 @@ public sealed class ReleaseSiteTests
     }
 
     [Theory]
+    [InlineData("en", "Artwork made long after the story", "Explanatory diagram made today")]
+    [InlineData("fa", "اثری هنری که مدت‌ها پس از قصه ساخته شده", null)]
+    public async Task A_shown_picture_says_on_its_page_and_in_its_gallery_what_kind_of_picture_it_is(string language, string artwork, string? diagram)
+    {
+        // Checklist of the UI handoff v1: later depictions and diagrams of today are labelled on the page a visitor
+        // sees, not only in the data – the painting a museum holds, in the gallery and on its own page, and a map
+        // of the project's own.
+        if (!Directory.Exists(Path.Combine(ReleaseSite.Folder, "samples")))
+        {
+            return;
+        }
+
+        using var site = new ReleaseSite();
+        var visitor = site.Visitor();
+        foreach (var address in new[] { $"/{language}/story-reign-bahram-v/media/media-met-451411", $"/{language}/story-reign-bahram-v/gallery" })
+        {
+            var page = await visitor.Get(address);
+            Assert.Equal(HttpStatusCode.OK, page.Status);
+            Assert.Contains(artwork, System.Net.WebUtility.HtmlDecode(page.Html), StringComparison.Ordinal);
+        }
+
+        if (diagram is not null)
+        {
+            var map = await visitor.Get($"/{language}/subject-ancient-anatolia/media/media-dastan-map-ancient-anatolia");
+            Assert.Equal(HttpStatusCode.OK, map.Status);
+            Assert.Contains(diagram, map.Html, StringComparison.Ordinal);
+        }
+    }
+
+    [Theory]
     [InlineData("en", "Rostam saw that he was in the grip of a contrary demon")]
     [InlineData("fa", "رستم دید که در چنگ دیوی واژگونه‌کار گرفتار است")]
     public async Task A_step_read_on_its_own_is_told_in_full_and_a_painting_of_a_museum_stays_in_its_gallery(string language, string begins)

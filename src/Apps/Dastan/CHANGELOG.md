@@ -4,6 +4,7 @@ Changes a visitor or the owner can notice, newest first. Technical decisions are
 
 ## Unreleased
 
+- A very long name is set smaller at the top of its page, so that it no longer fills the screen.
 - Ten figures of the Shahnameh – Rostam, Bahram Gur, Zal, the Simorgh, Siavash, Kay Kavus, Bizhan, Kay Khosrow,
   Esfandiar and Bozorgmehr – open with a painting of them across the page.
 - The page of an important person can open with a wide picture and the name over it.
