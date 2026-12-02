@@ -1,14 +1,15 @@
-# Dastan – status (2026-11-30)
+# Dastan – status (2026-12-02)
 
 One table, six states kept apart (prompt 04 of the review of 2026-11-28). No row is "done" as a whole: a row is
 as far as its weakest state. *Implemented* means in the code on `main`; *verified* means automated tests passed at
 the commit named below; *looked at* means a person or the review screenshots looked; *content reviewed* and
 *released* are the editors' acts; *operationally ready* means it can be run as the operations guide says.
 
-Verified on `main` on 2026-11-30, after the corrections of that day (D-105, D-106). Local runs on 2026-11-30: Core 492,
-Data 627, Web 1,171; on 2026-11-29: People 343, Store 150, Studio 198 (unchanged since) – all passed; browser 427 per engine: Chromium 427 passed, Firefox 424 passed and 3 skipped, WebKit
-426 passed and 1 skipped (the documented cases where an engine cannot be put offline for a service worker);
-timing budgets recorded, not enforced. CI on `main` is checked once after the merge.
+Verified on `main` on 2026-12-02, after the titles of D-119. Local runs that day: Core 492, Data 642, Web 1,206,
+People 343, Store 150, Studio 198 – all passed; browser in Chromium 510, of which 509 passed and the time budget of the
+largest tree failed under the load of the whole suite and passed alone (timing budgets are recorded, not enforced).
+Firefox and WebKit last ran the whole suite on 2026-12-01 (488 each, only timing budgets failed); the browser tests
+added since were run in Chromium. CI on `main` is checked once after the merge.
 
 | Area | Implemented | Verified | Looked at | Content reviewed | Operationally ready | Released |
 |---|---|---|---|---|---|---|
@@ -41,6 +42,11 @@ timing budgets recorded, not enforced. CI on `main` is checked once after the me
 | Owner's choices on the visual review (D-114) | wide head of a person, readable graph on a narrow screen, marks of places together, private "not here" | `CinematicHeadBrowserTests`, `GraphBrowserTests`, `LibraryPlacesGroupBrowserTests`, `NodeProfilePagesTests`, `ProfileFactsReaderTests` | pictures | ten Shahnameh persons have one (D-116); the paper of the folio shows at the sides | yes | no |
 | Visual review of the whole site (D-113) | chart of time with levels of detail, joins of text, cards, tables, fields; checks of the checklist | `LibraryComparisonDensityBrowserTests`, `TextJoinsTests`, `AccountSwitchBrowserTests`, `ChecklistBrowserTests` (three engines) | 282 pictures, four reviewers | – | yes | no |
 | Full tellings of the steps (617, D-108) | `telling` in all 35 stories, English and Persian; an illustration beside a step is possible, none is there yet (B11) | content checker, `StepTellingTests` | – | written from the saved source texts; not yet reviewed by a person | yes | yes – next revision |
+| Ten wide heads (D-115, D-116) | museum paintings as wide heads of ten persons of the Shahnameh, band per picture | `LibraryCinematicHeadBrowserTests` | photographed | released by the owner's answer to R09 | yes | yes – next revision of eight collections |
+| Pictures of Dastan's own for the wide heads (D-117) | prompts of the ten (R10); no picture made yet | – | – | – | – | no |
+| Long names and the open checks of the checklist (D-118) | long names set smaller; open menus checked dark; kind of picture on a page | `CinematicHeadBrowserTests`, `FrameBrowserTests`, `ReleaseSiteTests` | photographed | – | yes | no |
+| Titles are short names (D-119) | 44 titles corrected in both languages, other names kept in `names` | `EntityTitleTests` | – | released by decision, next revision of nine collections | yes | yes |
+| Saved source texts (G3) | 137 Ganjoor files that held their text two to seven times hold it once | evidence: 2,663 quotes matched | – | – | local only | – |
 | Readiness apart from liveness | yes | yes – database away and back | – | – | yes | no |
 | Backup and restore of database, photos and keys (F06) | runbook | drill passed in the test container | – | – | not tried on a server | – |
 | Release and withdrawal by restart | as before | single collection; several not tried | – | – | yes | – |
