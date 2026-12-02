@@ -111,6 +111,13 @@ The same form for any other fact the owner finds wrong or incomplete: `.local/in
 with `collection, record, field, now, corrected, source` – a source (an address or a book with its page) for every
 correction, since a statement of the site rests on its source.
 
+## R10 – Pictures of Dastan's own for the wide heads
+
+The owner does not want museum paintings as wide heads (2026-12-02): each of the ten persons gets a picture made for
+Dastan, inspired by the tradition but no copy of a found picture. [R10-wide-head-pictures.md](R10-wide-head-pictures.md)
+describes each person and what the picture shows. Making a picture of that kind needs a tool for images or an
+illustrator; the owner answers which, and whether the museum paintings stay as heads until then.
+
 ## Answered
 
 * **R09** (2026-12-02): the owner chose all ten persons of [R09-wide-heads.csv](R09-wide-heads.csv). Each has its
