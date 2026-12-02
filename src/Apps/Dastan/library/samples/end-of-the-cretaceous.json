@@ -29,9 +29,9 @@
   },
   "sources": [
     {
-      "id": "src-ics-chart-2024-12",
-      "title": "International Chronostratigraphic Chart, v 2024/12 – International Commission on Stratigraphy",
-      "url": "https://stratigraphy.org/ICSchart/ChronostratChart2024-12.pdf",
+      "id": "src-ics-chart-2026-06",
+      "title": "International Chronostratigraphic Chart, v 2026/06 – International Commission on Stratigraphy",
+      "url": "https://stratigraphy.org/ICSchart/ChronostratChart2026-06.pdf",
       "kind": "scholarly_reference",
       "accessedAt": "2026-11-29",
       "spoilerLevel": 0,
@@ -206,7 +206,7 @@
       "summary": "The level in the rocks, marked worldwide by a layer rich in iridium, where the Cretaceous ends and the Paleogene begins. Argon dating of an ash just above that layer in Montana gives its age with a stated uncertainty; the chart of the International Commission on Stratigraphy gives the rounded 66.00 million years.",
       "sourceIds": [
         "src-sprain-2019-deccan-tempo",
-        "src-ics-chart-2024-12"
+        "src-ics-chart-2026-06"
       ],
       "spoilerLevel": 0,
       "names": [
@@ -256,7 +256,7 @@
             "sourceText": "66.00"
           },
           "sourceIds": [
-            "src-ics-chart-2024-12"
+            "src-ics-chart-2026-06"
           ],
           "spoilerLevel": 0,
           "reviewStatus": "reviewed",
@@ -277,7 +277,7 @@
       "label": "The Cretaceous Period",
       "summary": "The last of the three periods of the Mesozoic and the longest period of the Phanerozoic. The current chart of the stratigraphic commission puts its base at 143.1 ± 0.6 million years; older works, Britannica among them, still give 145.0 million years. It ends at the boundary with the Paleogene.",
       "sourceIds": [
-        "src-ics-chart-2024-12",
+        "src-ics-chart-2026-06",
         "src-britannica-cretaceous-period"
       ],
       "spoilerLevel": 0,
@@ -299,7 +299,7 @@
             "sourceText": "143.1 ±0.6"
           },
           "sourceIds": [
-            "src-ics-chart-2024-12"
+            "src-ics-chart-2026-06"
           ]
         },
         {
@@ -314,7 +314,7 @@
             "sourceText": "66.00"
           },
           "sourceIds": [
-            "src-ics-chart-2024-12"
+            "src-ics-chart-2026-06"
           ]
         }
       ]
@@ -328,7 +328,7 @@
       "label": "The Paleogene Period",
       "summary": "The oldest of the divisions of the Cenozoic, with the Paleocene, the Eocene and the Oligocene; it follows the Cretaceous and is followed by the Neogene.",
       "sourceIds": [
-        "src-ics-chart-2024-12",
+        "src-ics-chart-2026-06",
         "src-britannica-paleogene-period"
       ],
       "spoilerLevel": 0,
@@ -345,7 +345,7 @@
             "sourceText": "66.00"
           },
           "sourceIds": [
-            "src-ics-chart-2024-12"
+            "src-ics-chart-2026-06"
           ]
         },
         {
@@ -360,7 +360,7 @@
             "sourceText": "23.04"
           },
           "sourceIds": [
-            "src-ics-chart-2024-12"
+            "src-ics-chart-2026-06"
           ]
         }
       ]
