@@ -498,7 +498,7 @@
         "king"
       ],
       "label": "Kay Kavus",
-      "summary": "King of Iran, father of Siavash.",
+      "summary": "King of Iran.",
       "sourceIds": [
         "src-ganjoor-siavosh-s02"
       ],
@@ -508,7 +508,7 @@
       "facts": [
         {
           "fact": "role",
-          "text": "King of Iran, father of Siavash"
+          "text": "King of Iran"
         }
       ]
     },

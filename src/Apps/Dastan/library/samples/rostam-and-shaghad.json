@@ -404,11 +404,11 @@
         "hero"
       ],
       "label": "Rostam",
-      "summary": "The champion, Shaghad’s half-brother, to whom Kabul pays a cowhide of tribute each year.",
+      "summary": "The champion, son of Zal.",
       "sourceIds": [
         "src-ganjoor-shqad-s02"
       ],
-      "spoilerLevel": 1,
+      "spoilerLevel": 0,
       "facts": [
         {
           "fact": "role",

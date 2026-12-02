@@ -715,11 +715,11 @@
         "state"
       ],
       "label": "Turan",
-      "summary": "Arjasp’s kingdom, burnt by Esfandiar.",
+      "summary": "Arjasp’s kingdom.",
       "sourceIds": [
         "src-ganjoor-7esfandyar-s13"
       ],
-      "spoilerLevel": 5
+      "spoilerLevel": 0
     },
     {
       "id": "place-iran",
