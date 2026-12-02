@@ -115,8 +115,10 @@ correction, since a statement of the site rests on its source.
 
 The owner does not want museum paintings as wide heads (2026-12-02): each of the ten persons gets a picture made for
 Dastan, inspired by the tradition but no copy of a found picture. [R10-wide-head-pictures.md](R10-wide-head-pictures.md)
-describes each person and what the picture shows. Making a picture of that kind needs a tool for images or an
-illustrator; the owner answers which, and whether the museum paintings stay as heads until then.
+describes each person and what the picture shows; [R10-prompts.md](R10-prompts.md) has the complete prompt of each,
+with size, composition and the settings of the tools. The owner makes these ten with a tool for images, as a sample
+(2026-12-02), and puts them into `.local/inbox/R10/`; the museum paintings stay their heads until then. Every other
+person has no picture of its own and the ordinary head until one is made for it (D-117).
 
 ## Answered
 

@@ -76,6 +76,11 @@ for Dastan is added here in the same commit as the work it came with.
   beside its illustration, but the pictures are made for Dastan later, as a separate task once the content is finished
   (backlog B11). Until then make no illustration yourself and do not link paintings of a museum or other found
   pictures to steps to fill the space.
+* **A wide head shows Dastan's own picture of the person** (2026-12-02, D-117): the picture of a wide head is made for
+  Dastan – the person itself, with what marks them – from a description and a prompt (owner input R10), never a found
+  or museum picture. The owner makes the pictures; until a person has one, it has no picture and the ordinary head –
+  do not fill the place with a museum painting. The museum paintings of D-116 stay on the ten persons only until
+  their own pictures arrive.
 * **An empty place says why** (2026-11-30, D-105): where content is not there yet, the page says that this is no
   fault of the site and that the library is still growing (`ContentGrowing`); a reader who went on and finds no new
   step is told that they moved on and that this part is still being filled. A visitor must never have to wonder
