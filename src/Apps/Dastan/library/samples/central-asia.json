@@ -144,6 +144,13 @@
       ],
       "label": "Maracanda",
       "summary": "The chief city of Sogdia, modern Samarkand, perhaps the capital of the satrapy under Darius; one of the most important stations of the Silk Road under the Tang.",
+      "names": [
+        {
+          "name": "Samarkand",
+          "language": "en",
+          "kind": "alternative"
+        }
+      ],
       "sourceIds": [
         "src-livius-place-maracanda",
         "src-pleiades-59915"
@@ -208,6 +215,13 @@
       ],
       "label": "The Bactria–Margiana Archaeological Complex",
       "summary": "The Bronze Age farming culture of the oases of Bactria and Margiana, about 2200 to 1700 BCE, sometimes associated with the arrival of the Indo-Iranians.",
+      "names": [
+        {
+          "name": "BMAC",
+          "language": "en",
+          "kind": "abbreviation"
+        }
+      ],
       "sourceIds": [
         "src-livius-place-bactria",
         "src-livius-place-margiana"

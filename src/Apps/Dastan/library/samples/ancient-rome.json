@@ -2642,8 +2642,15 @@
       "kinds": [
         "kingship"
       ],
-      "label": "Emperor (princeps)",
+      "label": "Roman emperor",
       "summary": "The position of the Roman emperor: Augustus called himself princeps, “first senator”; he held the governorships of all provinces with armies, and his combination of offices made him essentially a king.",
+      "names": [
+        {
+          "name": "Princeps",
+          "language": "en",
+          "kind": "title"
+        }
+      ],
       "sourceIds": [
         "src-livius-concept-senate",
         "src-livius-dynasty-julio-claudians"

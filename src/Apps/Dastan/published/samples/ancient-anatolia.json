@@ -20,8 +20,8 @@
     "localDemoAllowed": true,
     "publicReleaseApproved": true,
     "revision": {
-      "number": 2,
-      "publishedAt": "2026-12-01"
+      "number": 3,
+      "publishedAt": "2026-12-02"
     },
     "history": [
       {
@@ -35,6 +35,20 @@
         "publishedAt": "2026-12-01",
         "note": "The collection names the subject it is entered from on the start of the site (D-109).",
         "changes": []
+      },
+      {
+        "number": 3,
+        "publishedAt": "2026-12-02",
+        "note": "Titles are short names; what they explained stands in the summary (D-119).",
+        "changes": [
+          {
+            "kind": "changed",
+            "record": "event-battle-on-the-orontes",
+            "recordKind": "entity",
+            "label": "The battle of Kadesh",
+            "spoilerLevel": 0
+          }
+        ]
       }
     ]
   },
@@ -1047,8 +1061,15 @@
       "kinds": [
         "battle"
       ],
-      "label": "The battle on the Orontes (Kadesh)",
+      "label": "The battle of Kadesh",
       "summary": "In 1274 BCE Muwatalli II caught Ramesses II by surprise on the plain of the Orontes, where two chariot armies fought a great battle; both sides claimed victory.",
+      "names": [
+        {
+          "name": "The battle on the Orontes",
+          "language": "en",
+          "kind": "alternative"
+        }
+      ],
       "sourceIds": [
         "src-livius-people-hittites"
       ],

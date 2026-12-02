@@ -81,6 +81,11 @@ for Dastan is added here in the same commit as the work it came with.
   or museum picture. The owner makes the pictures; until a person has one, it has no picture and the ordinary head –
   do not fill the place with a museum painting. The museum paintings of D-116 stay on the ten persons only until
   their own pictures arrive.
+* **A title is a short name** (2026-12-02, D-119): the label of a record is the name it is known by – "Rostam",
+  "Bahram son of Bahram", "Peroz III". Lineage added after a comma, an epithet, how long somebody reigned and any
+  explanation belong to the summary, the line under the title. In English and the other languages a title prefers
+  names a reader abroad knows – Iran rather than Sistan or Zabulistan, a regnal number where historians use one; a
+  place keeps its own name on its own page. `EntityTitleTests` refuses a title with such an addition.
 * **An empty place says why** (2026-11-30, D-105): where content is not there yet, the page says that this is no
   fault of the site and that the library is still growing (`ContentGrowing`); a reader who went on and finds no new
   step is told that they moved on and that this part is still being filled. A visitor must never have to wonder

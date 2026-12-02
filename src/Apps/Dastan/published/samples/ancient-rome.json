@@ -20,8 +20,8 @@
     "localDemoAllowed": true,
     "publicReleaseApproved": true,
     "revision": {
-      "number": 2,
-      "publishedAt": "2026-12-01"
+      "number": 3,
+      "publishedAt": "2026-12-02"
     },
     "history": [
       {
@@ -35,6 +35,20 @@
         "publishedAt": "2026-12-01",
         "note": "The collection names the subject it is entered from on the start of the site (D-109).",
         "changes": []
+      },
+      {
+        "number": 3,
+        "publishedAt": "2026-12-02",
+        "note": "Titles are short names; what they explained stands in the summary (D-119).",
+        "changes": [
+          {
+            "kind": "changed",
+            "record": "office-princeps",
+            "recordKind": "entity",
+            "label": "Roman emperor",
+            "spoilerLevel": 0
+          }
+        ]
       }
     ]
   },
@@ -2660,8 +2674,15 @@
       "kinds": [
         "kingship"
       ],
-      "label": "Emperor (princeps)",
+      "label": "Roman emperor",
       "summary": "The position of the Roman emperor: Augustus called himself princeps, “first senator”; he held the governorships of all provinces with armies, and his combination of offices made him essentially a king.",
+      "names": [
+        {
+          "name": "Princeps",
+          "language": "en",
+          "kind": "title"
+        }
+      ],
       "sourceIds": [
         "src-livius-concept-senate",
         "src-livius-dynasty-julio-claudians"

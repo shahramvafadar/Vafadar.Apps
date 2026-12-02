@@ -20,8 +20,8 @@
     "localDemoAllowed": true,
     "publicReleaseApproved": true,
     "revision": {
-      "number": 2,
-      "publishedAt": "2026-12-01"
+      "number": 3,
+      "publishedAt": "2026-12-02"
     },
     "history": [
       {
@@ -35,6 +35,76 @@
         "publishedAt": "2026-12-01",
         "note": "The collection names the subject it is entered from on the start of the site (D-109).",
         "changes": []
+      },
+      {
+        "number": 3,
+        "publishedAt": "2026-12-02",
+        "note": "Titles are short names; what they explained stands in the summary (D-119).",
+        "changes": [
+          {
+            "kind": "changed",
+            "record": "person-liu-bang",
+            "recordKind": "entity",
+            "label": "Liu Bang",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "person-ruzi-ying",
+            "recordKind": "entity",
+            "label": "Ruzi Ying",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "person-jin-wudi",
+            "recordKind": "entity",
+            "label": "Wudi of Jin",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "person-sui-wendi",
+            "recordKind": "entity",
+            "label": "Wendi of Sui",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "person-tang-gaozu",
+            "recordKind": "entity",
+            "label": "Gaozu of Tang",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "person-tang-taizong",
+            "recordKind": "entity",
+            "label": "Taizong of Tang",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "person-wuhou",
+            "recordKind": "entity",
+            "label": "Wu Zetian",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "place-jiankang",
+            "recordKind": "entity",
+            "label": "Jiankang",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "event-peroz-iii-at-the-tang-court",
+            "recordKind": "entity",
+            "label": "Peroz III at the Tang court",
+            "spoilerLevel": 0
+          }
+        ]
       }
     ]
   },
@@ -2736,7 +2806,7 @@
       "kinds": [
         "ruler"
       ],
-      "label": "Liu Bang (Emperor Gaozu)",
+      "label": "Liu Bang",
       "summary": "The founder of the Han, from Feng in the district of Pei, who was crowned emperor in 202 BCE; Major and Cook count his reign from 202, Eno from 206. He died in 195 BCE.",
       "sourceIds": [
         "src-eno-rise-of-han",
@@ -3245,7 +3315,7 @@
       "kinds": [
         "royal"
       ],
-      "label": "Liu Ying (the infant heir)",
+      "label": "Ruzi Ying",
       "summary": "An infant named heir in 6 CE under the power of Wang Mang; he was never enthroned.",
       "sourceIds": [
         "src-major-cook-11"
@@ -4491,7 +4561,7 @@
         "ruler",
         "general"
       ],
-      "label": "Wudi of Jin (Sima Yan)",
+      "label": "Wudi of Jin",
       "summary": "The most powerful general of Wei, who usurped its throne in 265 as the first emperor of the Western Jin and in 280 conquered Wu, reuniting China; after his death his dynasty fell apart in the war of the Eight Kings.",
       "sourceIds": [
         "src-britannica-wudi-emperor-of-jin-dynasty"
@@ -5471,7 +5541,7 @@
         "ruler",
         "statesman"
       ],
-      "label": "Wendi of Sui (Yang Jian)",
+      "label": "Wendi of Sui",
       "summary": "A high official of the Northern Zhou who seized the throne in 581, founded the Sui and by 589 ruled a reunified China; he gave the country uniform institutions, a new law code and a census.",
       "sourceIds": [
         "src-britannica-wendi-emperor-of-sui-dynasty",
@@ -5564,7 +5634,7 @@
         "ruler",
         "statesman"
       ],
-      "label": "Gaozu of Tang (Li Yuan)",
+      "label": "Gaozu of Tang",
       "summary": "An official of the Sui who rose in rebellion in 617, took Chang’an and proclaimed the Tang in 618; he abdicated to his son Li Shimin in 626.",
       "sourceIds": [
         "src-britannica-gaozu-emperor-of-tang-dynasty",
@@ -5613,7 +5683,7 @@
       "kinds": [
         "ruler"
       ],
-      "label": "Taizong of Tang (Li Shimin)",
+      "label": "Taizong of Tang",
       "summary": "Second son of Gaozu, who killed two brothers at the Xuanwu gate in 626 and took the throne; emperor until 649, he expanded the examinations and China’s reach to the west.",
       "sourceIds": [
         "src-britannica-taizong-emperor-of-tang-dynasty",
@@ -5710,7 +5780,7 @@
       "kinds": [
         "ruler"
       ],
-      "label": "Wuhou (Wu Zhao)",
+      "label": "Wu Zetian",
       "summary": "A concubine who became empress of Gaozong in 655, ruled through puppets after his death and in her own name from 690 until her ministers forced her to abdicate in 705.",
       "sourceIds": [
         "src-britannica-wuhou",
@@ -5720,6 +5790,16 @@
       "names": [
         {
           "name": "Wu Zetian",
+          "language": "en",
+          "kind": "alternative"
+        },
+        {
+          "name": "Wuhou",
+          "language": "en",
+          "kind": "title"
+        },
+        {
+          "name": "Wu Zhao",
           "language": "en",
           "kind": "alternative"
         }
@@ -5832,7 +5912,7 @@
       "kinds": [
         "capital"
       ],
-      "label": "Jiankang (Nanjing)",
+      "label": "Jiankang",
       "summary": "The capital of Wu as Jianye, renamed Jiankang under the Jin; from 317 the capital of the Eastern Jin and of the southern dynasties for more than 250 years, modern Nanjing.",
       "sourceIds": [
         "src-britannica-history-of-china-six-dynasties",
@@ -8872,7 +8952,7 @@
       "kinds": [
         "journey"
       ],
-      "label": "Peroz, son of Yazdgard III, at the Tang court",
+      "label": "Peroz III at the Tang court",
       "summary": "Peroz, son of the last Sasanian king, asked the Tang for help against the Arabs, was recognised as governor of Persia at Zarang after 659 and, unable to hold out, took refuge at the Tang court between 670 and 673.",
       "sourceIds": [
         "src-iranica-chinese-iranian-i"

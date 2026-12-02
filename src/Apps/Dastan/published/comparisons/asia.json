@@ -239,7 +239,7 @@
           "kinds": [
             "reign"
           ],
-          "label": "The Epartids (sukkalmahs)",
+          "label": "The Epartids",
           "summary": "The third Old Elamite dynasty, about 1970 to 1600 BCE, named after its founder Eparti and called “of the sukkalmahs” after the title of its rulers; contemporary with the Old Babylonian period.",
           "time": {
             "kind": "period",
@@ -2006,7 +2006,7 @@
           "kinds": [
             "journey"
           ],
-          "label": "Peroz, son of Yazdgard III, at the Tang court",
+          "label": "Peroz III at the Tang court",
           "summary": "Peroz, son of the last Sasanian king, asked the Tang for help against the Arabs, was recognised as governor of Persia at Zarang after 659 and, unable to hold out, took refuge at the Tang court between 670 and 673.",
           "time": {
             "kind": "occurrenceWindow",
@@ -2138,7 +2138,7 @@
           "kinds": [
             "accession"
           ],
-          "label": "Yaʿqub hailed as amir in Sistan",
+          "label": "Yaʿqub the Saffarid becomes amir",
           "summary": "Out of the power struggles of the ʿayyar leaders of Sistan, Yaʿqub emerged the victor and was hailed as amir by the army of Sistan in 861.",
           "time": {
             "kind": "occurrence",
@@ -4216,7 +4216,7 @@
           "kinds": [
             "journey"
           ],
-          "label": "Peroz, son of Yazdgard III, at the Tang court",
+          "label": "Peroz III at the Tang court",
           "summary": "Peroz, son of the last Sasanian king, asked the Tang for help against the Arabs, was recognised as governor of Persia at Zarang after 659 and, unable to hold out, took refuge at the Tang court between 670 and 673.",
           "time": {
             "kind": "occurrenceWindow",

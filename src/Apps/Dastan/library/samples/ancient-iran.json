@@ -2331,7 +2331,7 @@
         "sanctuary",
         "city"
       ],
-      "label": "Dur-Untaš (Choga Zanbil)",
+      "label": "Choga Zanbil",
       "summary": "The sanctuary town built by king Untaš-Napiriša, with a ziggurat that is among the best preserved; one of the main sanctuaries of Elam.",
       "sourceIds": [
         "src-livius-place-dur-untas-choga-zanbil",
@@ -2344,6 +2344,11 @@
           "name": "Choga Zanbil",
           "language": "en",
           "kind": "alternative"
+        },
+        {
+          "name": "Dur-Untaš",
+          "language": "en",
+          "kind": "former"
         }
       ],
       "facts": [
@@ -7499,8 +7504,15 @@
       "kinds": [
         "capital"
       ],
-      "label": "Ardašir Khureh (Firuzabad)",
+      "label": "Ardašir Khureh",
       "summary": "A round city in Persis founded by Ardašir in the first quarter of the third century CE, with a tall tower at its centre; near it reliefs show his victory over Artabanus IV and his investiture.",
+      "names": [
+        {
+          "name": "Firuzabad",
+          "language": "en",
+          "kind": "alternative"
+        }
+      ],
       "sourceIds": [
         "src-livius-place-ardasir-khureh-firuzabad",
         "src-pleiades-922617"
@@ -11592,7 +11604,7 @@
       "kinds": [
         "accession"
       ],
-      "label": "Yaʿqub hailed as amir in Sistan",
+      "label": "Yaʿqub the Saffarid becomes amir",
       "summary": "Out of the power struggles of the ʿayyar leaders of Sistan, Yaʿqub emerged the victor and was hailed as amir by the army of Sistan in 861.",
       "sourceIds": [
         "src-iranica-saffarids"
@@ -12925,7 +12937,7 @@
       "kinds": [
         "royal"
       ],
-      "label": "Peroz, son of Yazdgard III",
+      "label": "Peroz III",
       "summary": "Son of the last Sasanian king, who after his father’s death in 651 sought Chinese help from Tokharistan, was recognised by the Tang as governor of Persia at Zarang and took refuge at the Tang court between 670 and 673.",
       "sourceIds": [
         "src-iranica-chinese-iranian-i"
@@ -13028,7 +13040,7 @@
       "kinds": [
         "journey"
       ],
-      "label": "Peroz, son of Yazdgard III, at the Tang court",
+      "label": "Peroz III at the Tang court",
       "summary": "Peroz, son of the last Sasanian king, asked the Tang for help against the Arabs, was recognised as governor of Persia at Zarang after 659 and, unable to hold out, took refuge at the Tang court between 670 and 673.",
       "sourceIds": [
         "src-iranica-chinese-iranian-i"
@@ -13347,8 +13359,15 @@
       "kinds": [
         "reign"
       ],
-      "label": "The Epartids (sukkalmahs)",
+      "label": "The Epartids",
       "summary": "The third Old Elamite dynasty, about 1970 to 1600 BCE, named after its founder Eparti and called “of the sukkalmahs” after the title of its rulers; contemporary with the Old Babylonian period.",
+      "names": [
+        {
+          "name": "Sukkalmahs",
+          "language": "en",
+          "kind": "alternative"
+        }
+      ],
       "sourceIds": [
         "src-iranica-elam-i"
       ],

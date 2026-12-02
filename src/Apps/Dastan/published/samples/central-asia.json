@@ -20,8 +20,8 @@
     "localDemoAllowed": true,
     "publicReleaseApproved": true,
     "revision": {
-      "number": 2,
-      "publishedAt": "2026-12-01"
+      "number": 3,
+      "publishedAt": "2026-12-02"
     },
     "history": [
       {
@@ -35,6 +35,27 @@
         "publishedAt": "2026-12-01",
         "note": "The collection names the subject it is entered from on the start of the site (D-109).",
         "changes": []
+      },
+      {
+        "number": 3,
+        "publishedAt": "2026-12-02",
+        "note": "Titles are short names; what they explained stands in the summary (D-119).",
+        "changes": [
+          {
+            "kind": "changed",
+            "record": "place-maracanda",
+            "recordKind": "entity",
+            "label": "Maracanda",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "period-bmac",
+            "recordKind": "entity",
+            "label": "The Bactria–Margiana Archaeological Complex",
+            "spoilerLevel": 0
+          }
+        ]
       }
     ]
   },
@@ -162,6 +183,13 @@
       ],
       "label": "Maracanda",
       "summary": "The chief city of Sogdia, modern Samarkand, perhaps the capital of the satrapy under Darius; one of the most important stations of the Silk Road under the Tang.",
+      "names": [
+        {
+          "name": "Samarkand",
+          "language": "en",
+          "kind": "alternative"
+        }
+      ],
       "sourceIds": [
         "src-livius-place-maracanda",
         "src-pleiades-59915"
@@ -226,6 +254,13 @@
       ],
       "label": "The Bactria–Margiana Archaeological Complex",
       "summary": "The Bronze Age farming culture of the oases of Bactria and Margiana, about 2200 to 1700 BCE, sometimes associated with the arrival of the Indo-Iranians.",
+      "names": [
+        {
+          "name": "BMAC",
+          "language": "en",
+          "kind": "abbreviation"
+        }
+      ],
       "sourceIds": [
         "src-livius-place-bactria",
         "src-livius-place-margiana"

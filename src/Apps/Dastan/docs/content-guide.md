@@ -196,6 +196,14 @@ relation, event and media item has a `spoilerLevel`: the earliest stage at which
     in its label.
   * A test of the repository reads every label of the library, in every language, and refuses one that
     repeats a name or carries such words. Nothing in the site shortens a label: it is shown as it is written.
+* **A title is a short name** (the owner's rule of 2026-12-02, D-119). The `label` of a record is the name it is
+  known by: `Rostam`, not `Rostam son of Zal, the champion of Sistan`. Lineage after a comma, an epithet, how long
+  somebody reigned and every explanation go into the `summary`, which the page shows under the title. Where two
+  records would have the same name, prefer the name historians or the poem give them – a regnal number
+  (`Peroz III`), a name of the poem (`Bahram son of Bahram`) – to a clause. In English and the other languages,
+  prefer names a reader abroad knows: `Iran` rather than `Sistan` or `Zabulistan` in a title that is not about
+  that place itself. A test reads every title of the library and refuses one with an addition after a comma or in
+  brackets.
 * Identifiers are stable names in lower case with hyphens (`character-rostam`). Once a file is handed over, an
   identifier does not change: addresses, translations and other records point to it.
 

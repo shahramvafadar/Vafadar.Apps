@@ -1,7 +1,7 @@
 {
   "formatVersion": "dastan-evidence-0.1",
   "dataset": "khamsa-of-nezami",
-  "candidateHash": "9146668da8294f9d67bd6db2362ab0680f54252cd3463ae49eba922829eb6538",
+  "candidateHash": "85ded6ff1cd7485f2a27d715f6a10687a897a282366fd23ddaa6f6c70e11eeeb",
   "sources": {"src-ganjoor-nezami-khamsa":{"url":"https://ganjoor.net/nezami/5ganj","accessedAt":"2026-11-28","kind":"primary_literary_text_transcription"},"src-iranica-kamsa-of-nezami":{"url":"https://www.iranicaonline.org/articles/kamsa-of-nezami/","accessedAt":"2026-11-28","kind":"scholarly_reference"},"src-iranica-kosrow-o-sirin":{"url":"https://www.iranicaonline.org/articles/kosrow-o-sirin/","accessedAt":"2026-11-28","kind":"scholarly_reference"}},
   "claims": [
     {"id":"khamsa-of-nezami/entity/person-nezami/summary","pointer":"/entities/0/summary","hash":"5ff2a38f7e07923717cddc3b16e5087d509bc6227ec7dbec80fb96791cf4cc7e","sources":["src-iranica-kamsa-of-nezami"],"ownSources":false,"support":"entity-level","evidence":"none","review":"unstated"},

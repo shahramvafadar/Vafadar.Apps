@@ -52,7 +52,7 @@
     "localDemoAllowed": true,
     "publicReleaseApproved": true,
     "revision": {
-      "number": 6,
+      "number": 7,
       "publishedAt": "2026-12-02"
     },
     "history": [
@@ -324,6 +324,20 @@
             "recordKind": "entity",
             "label": "Bahram Gur",
             "spoilerLevel": 0
+          }
+        ]
+      },
+      {
+        "number": 7,
+        "publishedAt": "2026-12-02",
+        "note": "Titles are short names; what they explained stands in the summary (D-119).",
+        "changes": [
+          {
+            "kind": "changed",
+            "record": "character-khaqan-of-bahram-gur",
+            "recordKind": "entity",
+            "label": "The Khaqan of Chin",
+            "spoilerLevel": 2
           }
         ]
       }
@@ -1151,7 +1165,7 @@
       "kinds": [
         "king"
       ],
-      "label": "The Khaqan of Chin in Bahram Gur’s time",
+      "label": "The Khaqan of Chin",
       "summary": "The ruler who invades Marv while the king seems careless, and is taken in a night raid.",
       "sourceIds": [
         "src-ganjoor-bahgoor-s20"

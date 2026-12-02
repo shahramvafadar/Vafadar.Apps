@@ -4,6 +4,8 @@ Changes a visitor or the owner can notice, newest first. Technical decisions are
 
 ## Unreleased
 
+- Titles are names: Bahram son of Bahram, Yazdegerd the Third, Peroz III and others no longer carry an explanation in
+  their title; it stands under it.
 - A very long name is set smaller at the top of its page, so that it no longer fills the screen.
 - Ten figures of the Shahnameh – Rostam, Bahram Gur, Zal, the Simorgh, Siavash, Kay Kavus, Bizhan, Kay Khosrow,
   Esfandiar and Bozorgmehr – open with a painting of them across the page.

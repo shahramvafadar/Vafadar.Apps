@@ -1,7 +1,7 @@
 {
   "formatVersion": "dastan-evidence-0.1",
   "dataset": "epic-of-gilgamesh",
-  "candidateHash": "e11014ba6dee4c5ab0a56198675fba95ab0dfeb52cf37c591254379a66f355d2",
+  "candidateHash": "3097532663ddf44ac0df11b539833696d00a0e4f038308262408c65cbefb7681",
   "sources": {"src-archive-gilgamish-index":{"url":"https://archive.org/details/babylonianstoryo00brituoft","accessedAt":"2026-11-28","kind":"primary_literary_text_transcription"},"src-archive-gilgamish-s01":{"url":"https://archive.org/details/babylonianstoryo00brituoft","accessedAt":"2026-11-28","kind":"primary_literary_text_transcription"},"src-livius-place-uruk":{"url":"https://www.livius.org/articles/place/uruk/","accessedAt":"2026-11-28","kind":"scholarly_reference"}},
   "claims": [
     {"id":"epic-of-gilgamesh/entity/work-epic-of-gilgamesh/summary","pointer":"/entities/0/summary","hash":"5640c57d6541d73cebdf144be37a3c30c45f4699053b0df67bfa2f9cd714dd2f","sources":["src-archive-gilgamish-index","src-archive-gilgamish-s01"],"ownSources":false,"support":"entity-level","evidence":"none","review":"unstated"},

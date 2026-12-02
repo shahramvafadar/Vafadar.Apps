@@ -48,8 +48,8 @@
     "localDemoAllowed": true,
     "publicReleaseApproved": true,
     "revision": {
-      "number": 3,
-      "publishedAt": "2026-12-01"
+      "number": 4,
+      "publishedAt": "2026-12-02"
     },
     "history": [
       {
@@ -238,6 +238,27 @@
         "publishedAt": "2026-12-01",
         "note": "The collection names the subject it is entered from on the start of the site (D-109).",
         "changes": []
+      },
+      {
+        "number": 4,
+        "publishedAt": "2026-12-02",
+        "note": "Titles are short names; what they explained stands in the summary (D-119).",
+        "changes": [
+          {
+            "kind": "changed",
+            "record": "character-paris",
+            "recordKind": "entity",
+            "label": "Paris",
+            "spoilerLevel": 1
+          },
+          {
+            "kind": "changed",
+            "record": "place-troy",
+            "recordKind": "entity",
+            "label": "Troy",
+            "spoilerLevel": 0
+          }
+        ]
       }
     ]
   },
@@ -658,8 +679,15 @@
       "kinds": [
         "royal"
       ],
-      "label": "Alexandros (Paris)",
+      "label": "Paris",
       "summary": "Son of Priam, who fights Menelaos in single combat and is snatched away by Aphrodite.",
+      "names": [
+        {
+          "name": "Alexandros",
+          "language": "en",
+          "kind": "alternative"
+        }
+      ],
       "sourceIds": [
         "src-perseus-iliad-s03"
       ],
@@ -931,7 +959,7 @@
       "kinds": [
         "city"
       ],
-      "label": "Troy (Hisarlik)",
+      "label": "Troy",
       "summary": "Ilion or Troy, a town of northwestern Asia Minor near the Hellespont, a mound of nine levels of settlement; excavated by Schliemann and Dörpfeld. Troy VI was destroyed by an earthquake, Troy VIIa was sacked.",
       "sourceIds": [
         "src-livius-place-troy"

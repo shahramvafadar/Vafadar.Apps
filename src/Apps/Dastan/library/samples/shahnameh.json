@@ -2842,8 +2842,8 @@
       "kinds": [
         "reignStory"
       ],
-      "label": "The reign of Bahram, who reigned nineteen years",
-      "summary": "The section of the poem on the reign of Bahram, who reigned nineteen years, the 26th in the poem’s order of reigns.",
+      "label": "The reign of Bahram son of Bahram",
+      "summary": "The section of the poem on the reign of Bahram son of Bahram son of Bahram, the 26th in the poem’s order of reigns.",
       "sourceIds": [
         "src-ganjoor-bahram19",
         "src-ganjoor-index"
@@ -2862,8 +2862,8 @@
       "kinds": [
         "king"
       ],
-      "label": "Bahram, who reigned nineteen years",
-      "summary": "A king of Iran in the Shahnameh, the 26th in its order of reigns.",
+      "label": "Bahram son of Bahram",
+      "summary": "A king of Iran in the Shahnameh, who reigned nineteen years, the 26th in its order of reigns.",
       "sourceIds": [
         "src-ganjoor-bahram19"
       ],
@@ -3232,8 +3232,8 @@
       "kinds": [
         "reignStory"
       ],
-      "label": "The reign of Yazdegerd, who reigned eighteen years",
-      "summary": "The section of the poem on the reign of Yazdegerd, who reigned eighteen years, the 36th in the poem’s order of reigns.",
+      "label": "The reign of Yazdegerd son of Bahram Gur",
+      "summary": "The section of the poem on the reign of Yazdegerd son of Bahram Gur, who reigned eighteen years, the 36th in the poem’s order of reigns.",
       "sourceIds": [
         "src-ganjoor-yazdgerd-sh1",
         "src-ganjoor-index"
@@ -3252,8 +3252,8 @@
       "kinds": [
         "king"
       ],
-      "label": "Yazdegerd, who reigned eighteen years",
-      "summary": "A king of Iran in the Shahnameh, the 36th in its order of reigns.",
+      "label": "Yazdegerd son of Bahram Gur",
+      "summary": "A king of Iran in the Shahnameh, son of Bahram Gur, who reigned eighteen years, the 36th in its order of reigns.",
       "sourceIds": [
         "src-ganjoor-yazdgerd-sh1"
       ],
@@ -3778,8 +3778,8 @@
       "kinds": [
         "reignStory"
       ],
-      "label": "The reign of Yazdegerd, the last king",
-      "summary": "The section of the poem on the reign of Yazdegerd, the last king, the 50th in the poem’s order of reigns.",
+      "label": "The reign of Yazdegerd the Third",
+      "summary": "The section of the poem on the reign of Yazdegerd the Third, the last Sasanian king, the 50th in the poem’s order of reigns.",
       "sourceIds": [
         "src-ganjoor-yazdgerd3",
         "src-ganjoor-index"
@@ -3798,8 +3798,8 @@
       "kinds": [
         "king"
       ],
-      "label": "Yazdegerd, the last king",
-      "summary": "A king of Iran in the Shahnameh, the 50th in its order of reigns.",
+      "label": "Yazdegerd the Third",
+      "summary": "A king of Iran in the Shahnameh, the last of the Sasanians, the 50th in its order of reigns.",
       "sourceIds": [
         "src-ganjoor-yazdgerd3"
       ],
@@ -13666,7 +13666,7 @@
         "relation-yazdegerd-iii-holder-of-king-of-iran"
       ],
       "caption": "A present-day diagram of the reigns of the Shahnameh in the poem’s order, by house, with the lengths the poem gives.",
-      "altText": "Reigns of the Shahnameh: 1. Kayumars, 30 years; 2. Hushang, 40 years; 3. Tahmuras; 4. Jamshid; 5. Zahhak, 1000 years; 6. Fereydun, 500 years; 7. Manuchehr, 120 years; 8. Nowzar; 9. Zav, 5 years; 10. Garshasp; 11. Kay Qobad, 100 years; 12. Kay Kavus; 13. Kay Khosrow; 14. Lohrasp; 15. Goshtasp; 16. Bahman; 17. Homay, 32 years; 18. Darab, 12 years; 19. Dara; 20. Eskandar; 21. The reign of the Ashkanians; 22. Ardashir, 40 years; 23. Shapur son of Ardashir, 30 years; 24. Ormazd; 25. Bahram son of Ormazd, 3 years; 26. Bahram, who reigned nineteen years, 19 years; 27. Bahram Bahramian, 4 years; 28. Narsi, 9 years; 29. Ormazd son of Narsi, 9 years; 30. Shapur Zu’l-Aktaf; 31. Ardashir the Good, 10 years; 32. Shapur the Third, 5 years; 33. Bahram son of Shapur, 14 years; 34. Yazdegerd the Sinner; 35. Bahram Gur, 63 years; 36. Yazdegerd, who reigned eighteen years, 18 years; 37. Hormoz; 38. Piruz; 39. Balash; 40. Qobad; 41. Kesra Anushirvan; 42. Hormozd; 43. Khosrow Parviz, 38 years; 44. Shiruy; 45. Ardashir son of Shiruy; 46. Farayin; 47. Puran-dokht, 6 years; 48. Azarm-dokht, 4 years; 49. Farrokhzad, 1 years; 50. Yazdegerd, the last king, 16 years.",
+      "altText": "Reigns of the Shahnameh: 1. Kayumars, 30 years; 2. Hushang, 40 years; 3. Tahmuras; 4. Jamshid; 5. Zahhak, 1000 years; 6. Fereydun, 500 years; 7. Manuchehr, 120 years; 8. Nowzar; 9. Zav, 5 years; 10. Garshasp; 11. Kay Qobad, 100 years; 12. Kay Kavus; 13. Kay Khosrow; 14. Lohrasp; 15. Goshtasp; 16. Bahman; 17. Homay, 32 years; 18. Darab, 12 years; 19. Dara; 20. Eskandar; 21. The reign of the Ashkanians; 22. Ardashir, 40 years; 23. Shapur son of Ardashir, 30 years; 24. Ormazd; 25. Bahram son of Ormazd, 3 years; 26. Bahram son of Bahram, 19 years; 27. Bahram Bahramian, 4 years; 28. Narsi, 9 years; 29. Ormazd son of Narsi, 9 years; 30. Shapur Zu’l-Aktaf; 31. Ardashir the Good, 10 years; 32. Shapur the Third, 5 years; 33. Bahram son of Shapur, 14 years; 34. Yazdegerd the Sinner; 35. Bahram Gur, 63 years; 36. Yazdegerd son of Bahram Gur, 18 years; 37. Hormoz; 38. Piruz; 39. Balash; 40. Qobad; 41. Kesra Anushirvan; 42. Hormozd; 43. Khosrow Parviz, 38 years; 44. Shiruy; 45. Ardashir son of Shiruy; 46. Farayin; 47. Puran-dokht, 6 years; 48. Azarm-dokht, 4 years; 49. Farrokhzad, 1 years; 50. Yazdegerd the Third, 16 years.",
       "altTextStatus": "project_authored_for_exact_diagram",
       "deliveryStatus": "bundled_local_image_not_product_delivery_or_access_control",
       "digitalCaptureDate": null,

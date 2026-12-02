@@ -1,7 +1,7 @@
 {
   "formatVersion": "dastan-evidence-0.1",
   "dataset": "ramayana",
-  "candidateHash": "14b8e30f88c1bf8a850d99aa0c75b525dce80195edd21fe235e47263624ba8e3",
+  "candidateHash": "9604a4948c8b43da044b8eff3fd5513770fca1f8d9fa36dced72803de8ebdba1",
   "sources": {"src-archive-ramayana-index":{"url":"https://archive.org/details/thermyanofvlmkit24869gut","accessedAt":"2026-11-28","kind":"primary_literary_text_transcription"},"src-archive-ramayana-s01":{"url":"https://archive.org/details/thermyanofvlmkit24869gut","accessedAt":"2026-11-28","kind":"primary_literary_text_transcription"},"src-archive-ramayana-s02":{"url":"https://archive.org/details/thermyanofvlmkit24869gut","accessedAt":"2026-11-28","kind":"primary_literary_text_transcription"},"src-archive-ramayana-s03":{"url":"https://archive.org/details/thermyanofvlmkit24869gut","accessedAt":"2026-11-28","kind":"primary_literary_text_transcription"},"src-archive-ramayana-s04":{"url":"https://archive.org/details/thermyanofvlmkit24869gut","accessedAt":"2026-11-28","kind":"primary_literary_text_transcription"},"src-archive-ramayana-s05":{"url":"https://archive.org/details/thermyanofvlmkit24869gut","accessedAt":"2026-11-28","kind":"primary_literary_text_transcription"},"src-archive-ramayana-s06":{"url":"https://archive.org/details/thermyanofvlmkit24869gut","accessedAt":"2026-11-28","kind":"primary_literary_text_transcription"}},
   "claims": [
     {"id":"ramayana/entity/work-ramayana/summary","pointer":"/entities/0/summary","hash":"d79114af27721bbf7c857aafce9b0703ca61990912051b585ea7bfc7f31e9274","sources":["src-archive-ramayana-index","src-archive-ramayana-s01"],"ownSources":false,"support":"entity-level","evidence":"none","review":"unstated"},

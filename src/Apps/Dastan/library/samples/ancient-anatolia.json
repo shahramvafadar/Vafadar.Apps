@@ -1029,8 +1029,15 @@
       "kinds": [
         "battle"
       ],
-      "label": "The battle on the Orontes (Kadesh)",
+      "label": "The battle of Kadesh",
       "summary": "In 1274 BCE Muwatalli II caught Ramesses II by surprise on the plain of the Orontes, where two chariot armies fought a great battle; both sides claimed victory.",
+      "names": [
+        {
+          "name": "The battle on the Orontes",
+          "language": "en",
+          "kind": "alternative"
+        }
+      ],
       "sourceIds": [
         "src-livius-people-hittites"
       ],

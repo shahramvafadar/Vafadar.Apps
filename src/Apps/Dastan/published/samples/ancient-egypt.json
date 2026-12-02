@@ -20,8 +20,8 @@
     "localDemoAllowed": true,
     "publicReleaseApproved": true,
     "revision": {
-      "number": 2,
-      "publishedAt": "2026-12-01"
+      "number": 3,
+      "publishedAt": "2026-12-02"
     },
     "history": [
       {
@@ -35,6 +35,20 @@
         "publishedAt": "2026-12-01",
         "note": "The collection names the subject it is entered from on the start of the site (D-109).",
         "changes": []
+      },
+      {
+        "number": 3,
+        "publishedAt": "2026-12-02",
+        "note": "Titles are short names; what they explained stands in the summary (D-119).",
+        "changes": [
+          {
+            "kind": "changed",
+            "record": "dynasty-egypt-27",
+            "recordKind": "entity",
+            "label": "The 27th dynasty",
+            "spoilerLevel": 0
+          }
+        ]
       }
     ]
   },
@@ -5468,7 +5482,7 @@
       "kinds": [
         "rulingHouse"
       ],
-      "label": "The 27th dynasty (the Persian kings)",
+      "label": "The 27th dynasty",
       "summary": "The 27th dynasty of Egypt in Manetho’s count, from 525 to 404 BCE. The Persian kings, who held Egypt only intermittently.",
       "sourceIds": [
         "src-britannica-list-of-pharaohs",

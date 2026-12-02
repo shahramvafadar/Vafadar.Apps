@@ -1,7 +1,7 @@
 {
   "formatVersion": "dastan-evidence-0.1",
   "dataset": "thousand-and-one-nights",
-  "candidateHash": "0a502a5876cfad95ac3e9cf08254f9049e6ec270ab395264fe9c3eb65b7dbd43",
+  "candidateHash": "5052d2576771213d91e5d662317784440bb1af71b0be04e6a60acc162751bdd6",
   "sources": {"src-archive-nights-index":{"url":"https://archive.org/details/aplainandliteral51252gut","accessedAt":"2026-11-28","kind":"primary_literary_text_transcription"},"src-archive-nights-s01":{"url":"https://archive.org/details/aplainandliteral51252gut","accessedAt":"2026-11-28","kind":"primary_literary_text_transcription"},"src-iranica-alf-layla-wa-layla":{"url":"https://www.iranicaonline.org/articles/alf-layla-wa-layla/","accessedAt":"2026-11-28","kind":"scholarly_reference"}},
   "claims": [
     {"id":"thousand-and-one-nights/entity/work-thousand-and-one-nights/summary","pointer":"/entities/0/summary","hash":"0e7b07a0d4f8445eda66d4150cfe372873990aadb228e934cdbb187c9ac381fd","sources":["src-archive-nights-index","src-iranica-alf-layla-wa-layla"],"ownSources":false,"support":"entity-level","evidence":"none","review":"unstated"},

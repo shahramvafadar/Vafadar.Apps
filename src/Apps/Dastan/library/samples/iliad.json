@@ -465,8 +465,15 @@
       "kinds": [
         "royal"
       ],
-      "label": "Alexandros (Paris)",
+      "label": "Paris",
       "summary": "Son of Priam, who fights Menelaos in single combat and is snatched away by Aphrodite.",
+      "names": [
+        {
+          "name": "Alexandros",
+          "language": "en",
+          "kind": "alternative"
+        }
+      ],
       "sourceIds": [
         "src-perseus-iliad-s03"
       ],
@@ -738,7 +745,7 @@
       "kinds": [
         "city"
       ],
-      "label": "Troy (Hisarlik)",
+      "label": "Troy",
       "summary": "Ilion or Troy, a town of northwestern Asia Minor near the Hellespont, a mound of nine levels of settlement; excavated by Schliemann and Dörpfeld. Troy VI was destroyed by an earthquake, Troy VIIa was sacked.",
       "sourceIds": [
         "src-livius-place-troy"
