@@ -80,3 +80,21 @@ the site labels it.
 * **A one-sided bound of age** is added to 2.2.
 * **4.13 Barbad** has its context in the library already; only Barbad himself is new.
 * **Phase 3** stays as planned: the ancient histories are the part of the plan the library holds most of.
+
+## The library against the rules of today (batch 0.2)
+
+A script read all 51 collections and their Persian on 2026-12-02 (2,509 records, 617 steps, 158 media items) for
+every rule of the table "What changed since the content was written" in the plan.
+
+| Rule | Found | Batch |
+|---|---|---|
+| A collection names its subject (D-109) | all 51 | – |
+| A record has kinds (D-103) | all 2,509 | – |
+| A step has a telling in English and Persian with the same paragraphs (D-108, D-120) | all 617 | – |
+| A picture is shown no earlier than what it depicts and names (D-121 for pictures) | no picture before its record; no caption or text alternative names a later record | – |
+| A summary names no record of a later stage (D-121 for summaries) | 21: most are the work or a story naming its own hero by the title (kept by K4 of the earlier goal); to read: Sudabeh in the summary of Hamavaran, Rostam in Zal's, Siavash in Kay Kavus's, Talkhand in India's, Turan in Arjasp's, Siamak of Turan in Gorazeh's, Tahmuras and Kaveh in the story of Jamshid | 1.2 |
+| A title is a short name (D-119) | the test passes; seven titles with a comma to read again: "Rivniz, prince of the house of Kavus" (two Rivniz kept apart by it), "King of Iran, in the poem", "The divided empire, west", and four that are lists or a year (Salm, Tur and Iraj; Jamshid, Zahhak and Kaveh, Fereydun; the alliance of Caesar, Crassus and Pompey; Model A (1927)) | 1.1 |
+| The glossary follows the titles | 18 of its 1,537 names are titles D-119 replaced (Peroz, son of Yazdgard III; Troy (Hisarlik); Wuhou (Wu Zhao) …); 20 give another Persian than the library now has (کوروش دوم (کوروش بزرگ) against کوروش بزرگ, چین (Qin) against دولت چین …); the names of Ford, the Cretaceous, places and many events were never in it | 1.1 |
+| The chart of geological time in its current version | the end of the Cretaceous cites version 2024/12 | 1.10 |
+
+Phase 1 starts from these counts.
