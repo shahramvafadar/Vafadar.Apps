@@ -22,5 +22,5 @@
 <circle cx="1120.8" cy="297.2" r="4" fill="#37756B"/><text x="1128.8" y="301.2" font-family="DejaVu Sans, sans-serif" font-size="12" fill="#173344">Xianyang</text>
 <circle cx="1128.2" cy="299.8" r="4" fill="#37756B"/><line x1="1128.2" y1="299.8" x2="1135.2" y2="314.8" stroke="#9DB5B0"/><text x="1136.2" y="318.8" font-family="DejaVu Sans, sans-serif" font-size="12" fill="#173344">Hao</text>
 <circle cx="1128.2" cy="299.8" r="4" fill="#37756B"/><line x1="1128.2" y1="299.8" x2="1135.2" y2="329.8" stroke="#9DB5B0"/><text x="1136.2" y="333.8" font-family="DejaVu Sans, sans-serif" font-size="12" fill="#173344">Chang’an</text>
-<circle cx="1450.9" cy="371.7" r="4" fill="#37756B"/><text x="1458.9" y="375.7" font-family="DejaVu Sans, sans-serif" font-size="12" fill="#173344">Jiankang (Nanjing)</text>
+<circle cx="1450.9" cy="371.7" r="4" fill="#37756B"/><text x="1458.9" y="375.7" font-family="DejaVu Sans, sans-serif" font-size="12" fill="#173344">Jiankang</text>
 </svg>
