@@ -301,3 +301,5 @@ first visitors (C4, C5); the choice of a club (7.6).
 | 1.6 | 2026-12-02 | The Khaqan of Chin, Akvan, Bizhan and Manizheh, the twelve combats and the great war: 75 tellings read, 37 corrections in 22 steps ([list](reviews/2026-12-02-tellings-against-sources.md)). |
 | 1.7 | 2026-12-02 | The seven labours of Esfandiar, Rostam and Esfandiar, Rostam and Shaghad, Eskandar, Ardashir and Bahram Gur: 79 tellings read, 10 corrections in 7 steps. |
 | 1.8 | 2026-12-02 | The Sasanian court of the poem, Nezami, Kalila and Dimna and Attar: 95 tellings read, 23 corrections in 20 steps; five sentences from sections a step does not cite are listed for the editors. |
+| 1.4 | 2026-12-02 | The seven labours of Rostam, Kay Kavus in Hamavaran and Rostam and Sohrab: 84 tellings read; Kay Kavus named in full in 38 steps, 25 further corrections. |
+| 1.5 | 2026-12-02 | Siavash, Forud and Kamus of Kashan: 83 tellings read, 34 steps corrected. |

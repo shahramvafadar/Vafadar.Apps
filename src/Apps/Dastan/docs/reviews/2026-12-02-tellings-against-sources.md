@@ -90,3 +90,55 @@ sentences are true to the poem but come from a section the step does not cite �
 three times, sections 20–21) and event-10 ("after Mahin Banu's death"), Layla event-02 and event-16 (first
 paragraphs), the game of chess event-05 (first sentence); either the section joins the step's sources or the wording
 is softened. Majnun is not named in Layla event-01 and event-15 because the poem calls him Qays and "my wanderer" there.
+
+## 1.4 – the seven labours of Rostam, Kay Kavus in Hamavaran, Rostam and Sohrab (84 steps)
+
+Kay Kavus, written "Kavus" in many tellings, is named in full at his first mention where the section names him (38
+steps). Besides:
+
+| Collection | Step | What was wrong | What it says now |
+|---|---|---|---|
+| haft-khan-rostam | event-07 | named Rakhsh, a record of stage 2, in a step of stage 1 | "his horse" |
+| haft-khan-rostam | event-13 | "a shroud-sewer rather than a mourner" | a shroud-sewer or a mourner |
+| kavus-in-hamavaran | event-01 | named Turan, a record of stage 2 | "from Iran as far as China" |
+| kavus-in-hamavaran | event-02 | the Persian paragraphs split elsewhere than the English | the same break |
+| kavus-in-hamavaran | event-05 | the king "not free of need" (Persian) | he lacks nothing of greatness and goodness |
+| kavus-in-hamavaran | event-09 | the champions' hearts would split (English) | the captors' hearts burst at the sound of the champions' drums |
+| kavus-in-hamavaran | event-10 | "son of Dastan" | Rostam, son of Dastan |
+| kavus-in-hamavaran | events 15/16, 24/25 | a rider to the Caesar of Rum, and Giv's offer to hold the bridge, told a step early | moved to the step whose section tells them |
+| kavus-in-hamavaran | event-17 | "a hundred and twenty cubits" (English) | twice sixty, as the verse counts |
+| kavus-in-hamavaran | event-18 | "to him alone" | the word not in the verse removed |
+| rostam-and-sohrab | events 06, 07, 09, 15 | Tahmineh, the king of Samangan and Zal unnamed | named where the verse names them |
+| rostam-and-sohrab | event-11 | «با نیایش», "with a prayer" (Persian) | «با نیای خود», with his grandfather |
+| rostam-and-sohrab | event-14 | the castle fell easily (Persian) | Sohrab had thought it would, and was stung |
+| rostam-and-sohrab | event-19 | the banners and Hojir's answers out of order | in the order of the poem; Sohrab asks of Tus, Kay Kavus, Gudarz, Bahram and Rostam |
+| rostam-and-sohrab | event-23 | Sohrab strikes Gorgin; "home to Dastan" | he strikes Tus; home to his father Zal |
+| rostam-and-sohrab | event-28 | "a barren tree that always bore the same fruit" | a tree always laden with the same bitter fruit |
+
+For an editor: in Hamavaran event-24 the record still lists Giv, whose part is now told in event-25; the Bahram of
+Rostam and Sohrab event-30 may be another than Bahram son of Gudarz. The Persian file of Rostam and Sohrab has no
+Persian names for some people (Tahmineh, Kay Kavus), which a check on the Persian alone cannot see.
+
+## 1.5 – Siavash, Forud, Kamus of Kashan (83 steps, 34 corrections)
+
+| Collection | Step | What was wrong | What it says now |
+|---|---|---|---|
+| siavash | event-07 | Sudabeh's oath reversed | he will be the king's keepsake for her and keep harm from her |
+| siavash | event-21 | "the other side is all the king's men" | Afrasiab takes Piran, Garsivaz and other nobles to his side; Siavash, alone, asks for seven Iranians |
+| siavash | event-23 | "golden thrones and slippers" (English) | a golden throne and golden slippers |
+| siavash | event-26 | "Farud" | Forud |
+| siavash | event-30 | "let no one else ride it" | stay watchful and give itself to no one |
+| siavash | event-35 | Rostam's vow left out | his vow about the golden basin in which Garuy-ye Zereh spilled Siavash's blood |
+| siavash | 16 steps | Kay Kavus unnamed; Zal (14), Zangeh-ye Shavaran (19) | named where the verse names them |
+| forud | event-01 | the earth "turns green" | golden («زرد») |
+| forud | event-20 | Forud fills his cup with wine and milk | the cup was Tus's; the young man answered with arrows |
+| forud | event-22 | the poet's comment on Kabudeh given to Bahram | narration |
+| forud | event-28 | "Human" | Houman |
+| kamus-of-kashan | events 06, 07, 15 | sentences from sections the step does not cite | told from the step's own sections |
+| kamus-of-kashan | event-07 | "Gudarz tore his clothes" | the nobles tore their clothes and Gudarz poured dust on his head |
+| kamus-of-kashan | event-08 | "a sea of blood" | he will turn their fortress into a sea |
+| kamus-of-kashan | event-11 | Gudarz sees the dust | the watchman cries to him from the lookout |
+| kamus-of-kashan | events 13, 14 | named Rakhsh, a record of stage 6; Kamus's oath | "his horse"; not to unsaddle until the world is as narrow as a needle's eye for the Iranians |
+
+Left open: "Gudarz kills about nine hundred of Piran's kin" (Forud event-28) can also be read without saying who
+killed them.
