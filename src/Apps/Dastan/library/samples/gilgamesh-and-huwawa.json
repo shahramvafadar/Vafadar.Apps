@@ -187,11 +187,11 @@
         "creature"
       ],
       "label": "Huwawa",
-      "summary": "The guardian of the cedars in the mountains, whose look is death, who hands over his seven terrors and is killed.",
+      "summary": "The guardian of the cedars in the mountains, whose look is death.",
       "sourceIds": [
         "src-etcsl-gh-s01"
       ],
-      "spoilerLevel": 1,
+      "spoilerLevel": 0,
       "facts": [
         {
           "fact": "role",

@@ -56,8 +56,8 @@
     "localDemoAllowed": true,
     "publicReleaseApproved": true,
     "revision": {
-      "number": 5,
-      "publishedAt": "2026-12-01"
+      "number": 6,
+      "publishedAt": "2026-12-02"
     },
     "history": [
       {
@@ -323,6 +323,27 @@
         "publishedAt": "2026-12-01",
         "note": "The collection names the subject it is entered from on the start of the site (D-109).",
         "changes": []
+      },
+      {
+        "number": 6,
+        "publishedAt": "2026-12-02",
+        "note": "Names a telling mentions are shown from the stage that first names them, their texts telling only what is known there (D-121).",
+        "changes": [
+          {
+            "kind": "changed",
+            "record": "character-farhad",
+            "recordKind": "entity",
+            "label": "Farhad",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "place-alborz",
+            "recordKind": "entity",
+            "label": "Mount Alborz",
+            "spoilerLevel": 3
+          }
+        ]
       }
     ]
   },
@@ -856,11 +877,11 @@
         "hero"
       ],
       "label": "Farhad",
-      "summary": "Iranian champion, who binds the captured king of Sham.",
+      "summary": "An Iranian champion.",
       "sourceIds": [
         "src-ganjoor-hamavaran-s05"
       ],
-      "spoilerLevel": 3,
+      "spoilerLevel": 0,
       "facts": [
         {
           "fact": "role",
@@ -1117,11 +1138,11 @@
         "mountain"
       ],
       "label": "Mount Alborz",
-      "summary": "Where Kavus builds his houses of stone, crystal, silver and gold.",
+      "summary": "A mountain of Iran.",
       "sourceIds": [
         "src-ganjoor-hamavaran-s07"
       ],
-      "spoilerLevel": 4
+      "spoilerLevel": 3
     },
     {
       "id": "place-amol",

@@ -44,8 +44,8 @@
     "localDemoAllowed": true,
     "publicReleaseApproved": true,
     "revision": {
-      "number": 3,
-      "publishedAt": "2026-12-01"
+      "number": 4,
+      "publishedAt": "2026-12-02"
     },
     "history": [
       {
@@ -150,6 +150,20 @@
         "publishedAt": "2026-12-01",
         "note": "The collection names the subject it is entered from on the start of the site (D-109).",
         "changes": []
+      },
+      {
+        "number": 4,
+        "publishedAt": "2026-12-02",
+        "note": "Names a telling mentions are shown from the stage that first names them, their texts telling only what is known there (D-121).",
+        "changes": [
+          {
+            "kind": "changed",
+            "record": "character-huwawa",
+            "recordKind": "entity",
+            "label": "Huwawa",
+            "spoilerLevel": 0
+          }
+        ]
       }
     ]
   },
@@ -296,11 +310,11 @@
         "creature"
       ],
       "label": "Huwawa",
-      "summary": "The guardian of the cedars in the mountains, whose look is death, who hands over his seven terrors and is killed.",
+      "summary": "The guardian of the cedars in the mountains, whose look is death.",
       "sourceIds": [
         "src-etcsl-gh-s01"
       ],
-      "spoilerLevel": 1,
+      "spoilerLevel": 0,
       "facts": [
         {
           "fact": "role",

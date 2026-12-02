@@ -390,11 +390,11 @@
         "royal"
       ],
       "label": "Penelope",
-      "summary": "Odysseus’ wife, beset by suitors, who sets them the contest of the bow.",
+      "summary": "Odysseus’ wife, beset by suitors in his house.",
       "sourceIds": [
         "src-perseus-odyssey-s21"
       ],
-      "spoilerLevel": 3,
+      "spoilerLevel": 0,
       "facts": [
         {
           "fact": "role",
@@ -523,11 +523,11 @@
         "creature"
       ],
       "label": "The Cyclops",
-      "summary": "The one-eyed giant who eats Odysseus’ men and is blinded by him.",
+      "summary": "The one-eyed son of Poseidon, whom Odysseus blinded.",
       "sourceIds": [
         "src-perseus-odyssey-s09"
       ],
-      "spoilerLevel": 1,
+      "spoilerLevel": 0,
       "facts": [
         {
           "fact": "role",
@@ -599,11 +599,11 @@
         "commoner"
       ],
       "label": "Eurycleia",
-      "summary": "Odysseus’ old nurse, who knows him by his scar.",
+      "summary": "Odysseus’ old nurse.",
       "sourceIds": [
         "src-perseus-odyssey-s19"
       ],
-      "spoilerLevel": 3,
+      "spoilerLevel": 0,
       "facts": [
         {
           "fact": "role",
@@ -622,7 +622,7 @@
       "sourceIds": [
         "src-perseus-odyssey-s24"
       ],
-      "spoilerLevel": 3,
+      "spoilerLevel": 0,
       "facts": [
         {
           "fact": "role",

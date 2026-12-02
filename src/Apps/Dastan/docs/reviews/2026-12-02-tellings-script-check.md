@@ -20,6 +20,10 @@ it reads names and shapes, not meaning, and it cannot tell whether a telling fol
 
 ## Names before their stage
 
+**Done the same day (D-121), on the owner's answer:** 56 of these records were moved to the stage that first names
+them, their summaries and roles cut to what is told by then; seven mentions are common words and stay. The list below
+is the state before.
+
 A telling names somebody whose own record is shown only from a later stage. Read in the samples looked at (Patroclus in
 the first step of the Iliad, Rostam in Piran's plea in Bizhan and Manizheh, Sohrab in the poet's prelude), these are
 mentions, not a story given away: the reader meets a name the site does not yet let them open. Two ways to make it

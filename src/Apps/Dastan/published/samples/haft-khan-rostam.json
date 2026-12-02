@@ -56,8 +56,8 @@
     "localDemoAllowed": true,
     "publicReleaseApproved": true,
     "revision": {
-      "number": 5,
-      "publishedAt": "2026-12-01"
+      "number": 6,
+      "publishedAt": "2026-12-02"
     },
     "history": [
       {
@@ -435,6 +435,20 @@
         "publishedAt": "2026-12-01",
         "note": "The collection names the subject it is entered from on the start of the site (D-109).",
         "changes": []
+      },
+      {
+        "number": 6,
+        "publishedAt": "2026-12-02",
+        "note": "Names a telling mentions are shown from the stage that first names them, their texts telling only what is known there (D-121).",
+        "changes": [
+          {
+            "kind": "changed",
+            "record": "character-farhad",
+            "recordKind": "entity",
+            "label": "Farhad",
+            "spoilerLevel": 4
+          }
+        ]
       }
     ]
   },
@@ -1334,15 +1348,15 @@
         "noble"
       ],
       "label": "Farhad",
-      "summary": "A noble of Iran who carries a letter for Kavus.",
+      "summary": "A noble of Iran.",
       "sourceIds": [
-        "src-ganjoor-kkavoos-s12"
+        "src-ganjoor-kkavoos-s11"
       ],
-      "spoilerLevel": 5,
+      "spoilerLevel": 4,
       "facts": [
         {
           "fact": "role",
-          "text": "Envoy of Kavus"
+          "text": "Noble of Iran"
         }
       ]
     },

@@ -566,13 +566,13 @@
         "hero"
       ],
       "label": "Rostam",
-      "summary": "The champion of Zabulistan, to whom Kay Khosrow writes to free Bizhan, and who plans to go to Turan in secret.",
+      "summary": "The champion of Zabulistan.",
       "sourceIds": [
         "src-ganjoor-bizhan-s06",
         "src-ganjoor-bizhan-s09",
         "src-ganjoor-bizhan-s11"
       ],
-      "spoilerLevel": 2,
+      "spoilerLevel": 1,
       "facts": [
         {
           "fact": "role",

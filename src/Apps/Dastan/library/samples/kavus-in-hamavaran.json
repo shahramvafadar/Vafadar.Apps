@@ -586,11 +586,11 @@
         "hero"
       ],
       "label": "Farhad",
-      "summary": "Iranian champion, who binds the captured king of Sham.",
+      "summary": "An Iranian champion.",
       "sourceIds": [
         "src-ganjoor-hamavaran-s05"
       ],
-      "spoilerLevel": 3,
+      "spoilerLevel": 0,
       "facts": [
         {
           "fact": "role",
@@ -847,11 +847,11 @@
         "mountain"
       ],
       "label": "Mount Alborz",
-      "summary": "Where Kavus builds his houses of stone, crystal, silver and gold.",
+      "summary": "A mountain of Iran.",
       "sourceIds": [
         "src-ganjoor-hamavaran-s07"
       ],
-      "spoilerLevel": 4
+      "spoilerLevel": 3
     },
     {
       "id": "place-amol",

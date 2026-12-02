@@ -48,7 +48,7 @@
     "localDemoAllowed": true,
     "publicReleaseApproved": true,
     "revision": {
-      "number": 4,
+      "number": 5,
       "publishedAt": "2026-12-02"
     },
     "history": [
@@ -256,6 +256,41 @@
             "record": "place-troy",
             "recordKind": "entity",
             "label": "Troy",
+            "spoilerLevel": 0
+          }
+        ]
+      },
+      {
+        "number": 5,
+        "publishedAt": "2026-12-02",
+        "note": "Names a telling mentions are shown from the stage that first names them, their texts telling only what is known there (D-121).",
+        "changes": [
+          {
+            "kind": "changed",
+            "record": "character-priam",
+            "recordKind": "entity",
+            "label": "Priam",
+            "spoilerLevel": 1
+          },
+          {
+            "kind": "changed",
+            "record": "character-patroclus",
+            "recordKind": "entity",
+            "label": "Patroclus",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "character-zeus",
+            "recordKind": "entity",
+            "label": "Zeus",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "character-odysseus",
+            "recordKind": "entity",
+            "label": "Odysseus",
             "spoilerLevel": 0
           }
         ]
@@ -642,11 +677,11 @@
         "king"
       ],
       "label": "Priam",
-      "summary": "The old king of Troy, who comes to Achilles to ransom the body of his son Hector.",
+      "summary": "The old king of Troy.",
       "sourceIds": [
         "src-perseus-iliad-s24"
       ],
-      "spoilerLevel": 3,
+      "spoilerLevel": 1,
       "facts": [
         {
           "fact": "role",
@@ -661,11 +696,11 @@
         "hero"
       ],
       "label": "Patroclus",
-      "summary": "Achilles’ dearest comrade, who fights in his armour and is killed by Hector.",
+      "summary": "Achilles’ dearest comrade.",
       "sourceIds": [
         "src-perseus-iliad-s16"
       ],
-      "spoilerLevel": 2,
+      "spoilerLevel": 0,
       "facts": [
         {
           "fact": "role",
@@ -801,11 +836,11 @@
         "divineBeing"
       ],
       "label": "Zeus",
-      "summary": "The supreme god, who sends the lying dream to Agamemnon and forbids the gods to take part in the war.",
+      "summary": "The supreme god, to whom Thetis turns for her son.",
       "sourceIds": [
         "src-perseus-iliad-s02"
       ],
-      "spoilerLevel": 1,
+      "spoilerLevel": 0,
       "facts": [
         {
           "fact": "role",
@@ -896,11 +931,11 @@
         "hero"
       ],
       "label": "Odysseus",
-      "summary": "The shrewd Achaean leader who goes with Diomedes on the night raid.",
+      "summary": "The shrewd Achaean leader.",
       "sourceIds": [
         "src-perseus-iliad-s09"
       ],
-      "spoilerLevel": 1,
+      "spoilerLevel": 0,
       "facts": [
         {
           "fact": "role",

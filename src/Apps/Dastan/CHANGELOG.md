@@ -4,6 +4,8 @@ Changes a visitor or the owner can notice, newest first. Technical decisions are
 
 ## Unreleased
 
+- Every name a step of a story mentions can be opened from that step on; what its page says goes no further than the
+  story has come.
 - Titles are names: Bahram son of Bahram, Yazdegerd the Third, Peroz III and others no longer carry an explanation in
   their title; it stands under it.
 - A very long name is set smaller at the top of its page, so that it no longer fills the screen.

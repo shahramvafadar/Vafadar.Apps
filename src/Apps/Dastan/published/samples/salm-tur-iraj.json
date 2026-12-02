@@ -56,8 +56,8 @@
     "localDemoAllowed": true,
     "publicReleaseApproved": true,
     "revision": {
-      "number": 5,
-      "publishedAt": "2026-12-01"
+      "number": 6,
+      "publishedAt": "2026-12-02"
     },
     "history": [
       {
@@ -351,6 +351,20 @@
         "publishedAt": "2026-12-01",
         "note": "The collection names the subject it is entered from on the start of the site (D-109).",
         "changes": []
+      },
+      {
+        "number": 6,
+        "publishedAt": "2026-12-02",
+        "note": "Names a telling mentions are shown from the stage that first names them, their texts telling only what is known there (D-121).",
+        "changes": [
+          {
+            "kind": "changed",
+            "record": "character-garshasp-hero",
+            "recordKind": "entity",
+            "label": "Garshasp",
+            "spoilerLevel": 3
+          }
+        ]
       }
     ]
   },
@@ -1224,15 +1238,15 @@
         "hero"
       ],
       "label": "Garshasp",
-      "summary": "A warrior who commands the left wing of the army; not the later king of that name.",
+      "summary": "A warrior at Fereydun’s court; not the later king of that name.",
       "sourceIds": [
-        "src-ganjoor-fereydoon-s14"
+        "src-ganjoor-fereydoon-s13"
       ],
-      "spoilerLevel": 4,
+      "spoilerLevel": 3,
       "facts": [
         {
           "fact": "role",
-          "text": "Commander of the left wing"
+          "text": "Warrior"
         }
       ]
     },

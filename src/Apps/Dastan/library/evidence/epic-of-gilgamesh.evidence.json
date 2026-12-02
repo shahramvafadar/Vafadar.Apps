@@ -1,7 +1,7 @@
 {
   "formatVersion": "dastan-evidence-0.1",
   "dataset": "epic-of-gilgamesh",
-  "candidateHash": "3097532663ddf44ac0df11b539833696d00a0e4f038308262408c65cbefb7681",
+  "candidateHash": "5b0febe153f9db64affcfa855749e39f828ebb2912a98bd6262b2b6eaf9344a8",
   "sources": {"src-archive-gilgamish-index":{"url":"https://archive.org/details/babylonianstoryo00brituoft","accessedAt":"2026-11-28","kind":"primary_literary_text_transcription"},"src-archive-gilgamish-s01":{"url":"https://archive.org/details/babylonianstoryo00brituoft","accessedAt":"2026-11-28","kind":"primary_literary_text_transcription"},"src-livius-place-uruk":{"url":"https://www.livius.org/articles/place/uruk/","accessedAt":"2026-11-28","kind":"scholarly_reference"}},
   "claims": [
     {"id":"epic-of-gilgamesh/entity/work-epic-of-gilgamesh/summary","pointer":"/entities/0/summary","hash":"5640c57d6541d73cebdf144be37a3c30c45f4699053b0df67bfa2f9cd714dd2f","sources":["src-archive-gilgamish-index","src-archive-gilgamish-s01"],"ownSources":false,"support":"entity-level","evidence":"none","review":"unstated"},
@@ -16,7 +16,7 @@
     {"id":"epic-of-gilgamesh/entity/character-hunter-of-the-epic/fact/role","pointer":"/entities/5/facts/0","hash":"26cb6cb32f74935f711c6c68115887f86164a2acc58bd08c421ed969abb0010b","sources":["src-archive-gilgamish-s01"],"ownSources":false,"support":"entity-level","evidence":"none","review":"unstated"},
     {"id":"epic-of-gilgamesh/entity/character-khumbaba/summary","pointer":"/entities/6/summary","hash":"65e05c54f23b50a03021f54d79a5fa2b4ffdc336fca0c6a95fcabfd538dc1acc","sources":["src-archive-gilgamish-s01"],"ownSources":false,"support":"entity-level","evidence":"none","review":"unstated"},
     {"id":"epic-of-gilgamesh/entity/character-khumbaba/fact/role","pointer":"/entities/6/facts/0","hash":"5fe9ffcf2a3c5a7cab4b79ed4c9e529727afce55097c26594a9f3103ce376543","sources":["src-archive-gilgamish-s01"],"ownSources":false,"support":"entity-level","evidence":"none","review":"unstated"},
-    {"id":"epic-of-gilgamesh/entity/character-ishtar-of-the-epic/summary","pointer":"/entities/7/summary","hash":"e50e2fb1188498b3064cebad1856499114ef444ad0247490bc53efd8414be5cb","sources":["src-archive-gilgamish-s01"],"ownSources":false,"support":"entity-level","evidence":"none","review":"unstated"},
+    {"id":"epic-of-gilgamesh/entity/character-ishtar-of-the-epic/summary","pointer":"/entities/7/summary","hash":"9b492ed14bffb600b2b3ebab8a6bbaf9f26a943ca07d03e9f65798b9adce3dec","sources":["src-archive-gilgamish-s01"],"ownSources":false,"support":"entity-level","evidence":"none","review":"unstated"},
     {"id":"epic-of-gilgamesh/entity/character-ishtar-of-the-epic/fact/role","pointer":"/entities/7/facts/0","hash":"82b2e56da95d48a8e6a61a85ef72b686ea6482e656eed36ced78ce12d944ab23","sources":["src-archive-gilgamish-s01"],"ownSources":false,"support":"entity-level","evidence":"none","review":"unstated"},
     {"id":"epic-of-gilgamesh/entity/character-bull-of-heaven/summary","pointer":"/entities/8/summary","hash":"6b2388755e60b0336f7be6c681ad3f1f371e832072ab2f6b18ec31dd10cf431e","sources":["src-archive-gilgamish-s01"],"ownSources":false,"support":"entity-level","evidence":"none","review":"unstated"},
     {"id":"epic-of-gilgamesh/entity/character-bull-of-heaven/fact/role","pointer":"/entities/8/facts/0","hash":"2ba9e92a34c2a097fad0f6037fed5c123c14820cac90d0e4fcdd5aa1340c2397","sources":["src-archive-gilgamish-s01"],"ownSources":false,"support":"entity-level","evidence":"none","review":"unstated"},

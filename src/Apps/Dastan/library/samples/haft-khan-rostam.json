@@ -952,15 +952,15 @@
         "noble"
       ],
       "label": "Farhad",
-      "summary": "A noble of Iran who carries a letter for Kavus.",
+      "summary": "A noble of Iran.",
       "sourceIds": [
-        "src-ganjoor-kkavoos-s12"
+        "src-ganjoor-kkavoos-s11"
       ],
-      "spoilerLevel": 5,
+      "spoilerLevel": 4,
       "facts": [
         {
           "fact": "role",
-          "text": "Envoy of Kavus"
+          "text": "Noble of Iran"
         }
       ]
     },

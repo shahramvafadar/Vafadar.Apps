@@ -494,11 +494,11 @@
         "hero"
       ],
       "label": "Gudarz",
-      "summary": "The old commander of the house of Gudarz, who leads the right wing in the war.",
+      "summary": "The old commander of the house of Gudarz.",
       "sourceIds": [
         "src-ganjoor-kamoos-s06"
       ],
-      "spoilerLevel": 2,
+      "spoilerLevel": 0,
       "facts": [
         {
           "fact": "role",

@@ -530,11 +530,11 @@
         "sorcerer"
       ],
       "label": "The witch",
-      "summary": "A witch who appears as a beautiful woman and is caught with a chain of steel.",
+      "summary": "A witch on the road to the Brazen Fortress, whose deceit is worse than any beast.",
       "sourceIds": [
         "src-ganjoor-7esfandyar-s05"
       ],
-      "spoilerLevel": 1,
+      "spoilerLevel": 0,
       "facts": [
         {
           "fact": "role",
@@ -572,7 +572,7 @@
       "sourceIds": [
         "src-ganjoor-7esfandyar-s09"
       ],
-      "spoilerLevel": 4,
+      "spoilerLevel": 0,
       "facts": [
         {
           "fact": "role",
@@ -663,11 +663,11 @@
         "hero"
       ],
       "label": "Andariman",
-      "summary": "Arjasp’s brother, hanged with another brother at the gate of the fortress.",
+      "summary": "Arjasp’s brother.",
       "sourceIds": [
         "src-ganjoor-7esfandyar-s13"
       ],
-      "spoilerLevel": 5,
+      "spoilerLevel": 3,
       "facts": [
         {
           "fact": "role",
@@ -686,7 +686,7 @@
       "sourceIds": [
         "src-ganjoor-7esfandyar-s10"
       ],
-      "spoilerLevel": 4,
+      "spoilerLevel": 0,
       "facts": [
         {
           "fact": "role",
@@ -705,7 +705,7 @@
       "sourceIds": [
         "src-ganjoor-7esfandyar-s08"
       ],
-      "spoilerLevel": 3
+      "spoilerLevel": 0
     },
     {
       "id": "place-turan",

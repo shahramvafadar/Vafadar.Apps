@@ -25,6 +25,8 @@ kinds.json      the list of kinds, and kinds.fa.json its Persian
   the owner's answer to R09 (D-116).
 * The next revision (2026-12-02) of nine collections, with their translations and four comparisons: titles are
   short names; what they explained stands in the summary (D-119).
+* The next revision (2026-12-02) of nineteen collections, with their translations: a name a telling mentions is shown
+  from the stage that first names it (D-121).
 * Look at it as the public gets it:
 
   ```powershell

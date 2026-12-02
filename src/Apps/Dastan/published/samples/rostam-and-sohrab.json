@@ -471,11 +471,11 @@
         "hero"
       ],
       "label": "Sohrab",
-      "summary": "A young warrior who seeks his father and sets out with ambitious plans.",
+      "summary": "The young hero of the story the poet tells.",
       "sourceIds": [
-        "src-ganjoor-s05"
+        "src-ganjoor-s01"
       ],
-      "spoilerLevel": 2,
+      "spoilerLevel": 0,
       "labelFa": "سهراب"
     },
     {
@@ -3966,7 +3966,7 @@
     "publicReleaseApproved": true,
     "note": "Local demonstration eligibility does not establish specialist editorial review or approval for a publicly released knowledge collection.",
     "revision": {
-      "number": 5,
+      "number": 6,
       "publishedAt": "2026-12-02"
     },
     "history": [
@@ -4230,6 +4230,20 @@
             "record": "character-rostam",
             "recordKind": "entity",
             "label": "Rostam",
+            "spoilerLevel": 0
+          }
+        ]
+      },
+      {
+        "number": 6,
+        "publishedAt": "2026-12-02",
+        "note": "Names a telling mentions are shown from the stage that first names them, their texts telling only what is known there (D-121).",
+        "changes": [
+          {
+            "kind": "changed",
+            "record": "character-sohrab",
+            "recordKind": "entity",
+            "label": "Sohrab",
             "spoilerLevel": 0
           }
         ]

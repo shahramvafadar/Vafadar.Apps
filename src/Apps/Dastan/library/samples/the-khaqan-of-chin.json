@@ -511,11 +511,11 @@
         "hero"
       ],
       "label": "Piran",
-      "summary": "Afrasiab’s commander, who comes to Rostam, names himself, grieves for Siavash and offers peace.",
+      "summary": "Afrasiab’s commander.",
       "sourceIds": [
         "src-ganjoor-khaghan-s04"
       ],
-      "spoilerLevel": 1,
+      "spoilerLevel": 0,
       "facts": [
         {
           "fact": "role",
@@ -587,11 +587,11 @@
         "king"
       ],
       "label": "Kay Khosrow",
-      "summary": "The king of Iran, who receives Rostam’s letter, prays for him, sends him robes and orders him to take Afrasiab.",
+      "summary": "The king of Iran.",
       "sourceIds": [
         "src-ganjoor-khaghan-s11"
       ],
-      "spoilerLevel": 4,
+      "spoilerLevel": 1,
       "facts": [
         {
           "fact": "role",
@@ -606,11 +606,11 @@
         "royal"
       ],
       "label": "Fariborz",
-      "summary": "Son of Kay Kavus, to whom the captives and spoils are given.",
+      "summary": "Son of Kay Kavus, who leads the left wing.",
       "sourceIds": [
         "src-ganjoor-khaghan-s10"
       ],
-      "spoilerLevel": 3,
+      "spoilerLevel": 1,
       "facts": [
         {
           "fact": "role",
@@ -625,11 +625,11 @@
         "king"
       ],
       "label": "Afrasiab",
-      "summary": "The king of Turan, who hears of the defeat of Kamus and the Khaqan and gathers his priests and counsellors.",
+      "summary": "The king of Turan.",
       "sourceIds": [
         "src-ganjoor-khaghan-s13"
       ],
-      "spoilerLevel": 4,
+      "spoilerLevel": 0,
       "facts": [
         {
           "fact": "role",

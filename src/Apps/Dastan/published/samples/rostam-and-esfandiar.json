@@ -60,7 +60,7 @@
     "localDemoAllowed": true,
     "publicReleaseApproved": true,
     "revision": {
-      "number": 6,
+      "number": 7,
       "publishedAt": "2026-12-02"
     },
     "history": [
@@ -346,6 +346,20 @@
             "recordKind": "entity",
             "label": "Esfandiar",
             "spoilerLevel": 0
+          }
+        ]
+      },
+      {
+        "number": 7,
+        "publishedAt": "2026-12-02",
+        "note": "Names a telling mentions are shown from the stage that first names them, their texts telling only what is known there (D-121).",
+        "changes": [
+          {
+            "kind": "changed",
+            "record": "character-rudabeh",
+            "recordKind": "entity",
+            "label": "Rudabeh",
+            "spoilerLevel": 1
           }
         ]
       }
@@ -1069,11 +1083,11 @@
         "royal"
       ],
       "label": "Rudabeh",
-      "summary": "The mother of Rostam, who mourns when he comes home wounded.",
+      "summary": "The mother of Rostam.",
       "sourceIds": [
         "src-ganjoor-esfandyar-s25"
       ],
-      "spoilerLevel": 5,
+      "spoilerLevel": 1,
       "facts": [
         {
           "fact": "role",

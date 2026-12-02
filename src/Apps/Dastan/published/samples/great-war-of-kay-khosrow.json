@@ -60,7 +60,7 @@
     "localDemoAllowed": true,
     "publicReleaseApproved": true,
     "revision": {
-      "number": 6,
+      "number": 7,
       "publishedAt": "2026-12-02"
     },
     "history": [
@@ -324,6 +324,48 @@
             "record": "character-kay-khosrow",
             "recordKind": "entity",
             "label": "Kay Khosrow",
+            "spoilerLevel": 0
+          }
+        ]
+      },
+      {
+        "number": 7,
+        "publishedAt": "2026-12-02",
+        "note": "Names a telling mentions are shown from the stage that first names them, their texts telling only what is known there (D-121).",
+        "changes": [
+          {
+            "kind": "changed",
+            "record": "character-garsivaz",
+            "recordKind": "entity",
+            "label": "Garsivaz",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "character-gudarz",
+            "recordKind": "entity",
+            "label": "Gudarz",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "character-lohrasp",
+            "recordKind": "entity",
+            "label": "Lohrasp",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "character-fariborz",
+            "recordKind": "entity",
+            "label": "Fariborz",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "character-gostaham",
+            "recordKind": "entity",
+            "label": "Gostaham",
             "spoilerLevel": 0
           }
         ]
@@ -1068,7 +1110,7 @@
         "src-ganjoor-mahmood-s25",
         "src-ganjoor-mahmood-s26"
       ],
-      "spoilerLevel": 3,
+      "spoilerLevel": 0,
       "facts": [
         {
           "fact": "role",
@@ -1205,12 +1247,12 @@
         "hero"
       ],
       "label": "Gudarz",
-      "summary": "The old champion, to whom the king gives his treasures; he mourns the champions lost in the snow.",
+      "summary": "The old champion of Iran, who holds the left wing of Kay Khosrow’s army.",
       "sourceIds": [
         "src-ganjoor-mahmood-s38",
         "src-ganjoor-mahmood-s46"
       ],
-      "spoilerLevel": 6,
+      "spoilerLevel": 0,
       "facts": [
         {
           "fact": "role",
@@ -1225,16 +1267,16 @@
         "king"
       ],
       "label": "Lohrasp",
-      "summary": "The man Kay Khosrow chooses as his successor, to the surprise of the Iranians.",
+      "summary": "A champion of Iran whom Kay Khosrow calls back from the frontier.",
       "sourceIds": [
         "src-ganjoor-mahmood-s43",
         "src-ganjoor-mahmood-s47"
       ],
-      "spoilerLevel": 6,
+      "spoilerLevel": 0,
       "facts": [
         {
           "fact": "role",
-          "text": "Successor of the king"
+          "text": "Champion"
         }
       ]
     },
@@ -1324,12 +1366,12 @@
         "royal"
       ],
       "label": "Fariborz",
-      "summary": "A son of Kay Kavus, who follows the king to the mountain and dies in the snow.",
+      "summary": "A son of Kay Kavus, who leads a division of Kay Khosrow’s army.",
       "sourceIds": [
         "src-ganjoor-mahmood-s44",
         "src-ganjoor-mahmood-s46"
       ],
-      "spoilerLevel": 6,
+      "spoilerLevel": 0,
       "facts": [
         {
           "fact": "role",
@@ -1344,12 +1386,12 @@
         "hero"
       ],
       "label": "Gostaham",
-      "summary": "A champion who follows the king to the mountain.",
+      "summary": "A champion of Iran, set in the vanguard with Qaren.",
       "sourceIds": [
         "src-ganjoor-mahmood-s44",
         "src-ganjoor-mahmood-s46"
       ],
-      "spoilerLevel": 6,
+      "spoilerLevel": 0,
       "facts": [
         {
           "fact": "role",

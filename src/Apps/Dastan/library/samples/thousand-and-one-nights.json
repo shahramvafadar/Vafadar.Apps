@@ -219,11 +219,11 @@
         "noble"
       ],
       "label": "The vizier",
-      "summary": "Shahryar’s vizier, who must bring the king a bride each night and is charged with the executions.",
+      "summary": "Shahryar’s vizier.",
       "sourceIds": [
         "src-archive-nights-s01"
       ],
-      "spoilerLevel": 1,
+      "spoilerLevel": 0,
       "facts": [
         {
           "fact": "role",

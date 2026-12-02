@@ -56,8 +56,8 @@
     "localDemoAllowed": true,
     "publicReleaseApproved": true,
     "revision": {
-      "number": 5,
-      "publishedAt": "2026-12-01"
+      "number": 6,
+      "publishedAt": "2026-12-02"
     },
     "history": [
       {
@@ -295,6 +295,48 @@
         "publishedAt": "2026-12-01",
         "note": "The collection names the subject it is entered from on the start of the site (D-109).",
         "changes": []
+      },
+      {
+        "number": 6,
+        "publishedAt": "2026-12-02",
+        "note": "Names a telling mentions are shown from the stage that first names them, their texts telling only what is known there (D-121).",
+        "changes": [
+          {
+            "kind": "changed",
+            "record": "character-witch-of-the-fourth-stage",
+            "recordKind": "entity",
+            "label": "The witch",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "character-arjasp",
+            "recordKind": "entity",
+            "label": "Arjasp",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "character-andariman",
+            "recordKind": "entity",
+            "label": "Andariman",
+            "spoilerLevel": 3
+          },
+          {
+            "kind": "changed",
+            "record": "character-goshtasp",
+            "recordKind": "entity",
+            "label": "Goshtasp",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "place-ruyin-dezh",
+            "recordKind": "entity",
+            "label": "The Brazen Fortress",
+            "spoilerLevel": 0
+          }
+        ]
       }
     ]
   },
@@ -772,11 +814,11 @@
         "sorcerer"
       ],
       "label": "The witch",
-      "summary": "A witch who appears as a beautiful woman and is caught with a chain of steel.",
+      "summary": "A witch on the road to the Brazen Fortress, whose deceit is worse than any beast.",
       "sourceIds": [
         "src-ganjoor-7esfandyar-s05"
       ],
-      "spoilerLevel": 1,
+      "spoilerLevel": 0,
       "facts": [
         {
           "fact": "role",
@@ -814,7 +856,7 @@
       "sourceIds": [
         "src-ganjoor-7esfandyar-s09"
       ],
-      "spoilerLevel": 4,
+      "spoilerLevel": 0,
       "facts": [
         {
           "fact": "role",
@@ -905,11 +947,11 @@
         "hero"
       ],
       "label": "Andariman",
-      "summary": "Arjasp’s brother, hanged with another brother at the gate of the fortress.",
+      "summary": "Arjasp’s brother.",
       "sourceIds": [
         "src-ganjoor-7esfandyar-s13"
       ],
-      "spoilerLevel": 5,
+      "spoilerLevel": 3,
       "facts": [
         {
           "fact": "role",
@@ -928,7 +970,7 @@
       "sourceIds": [
         "src-ganjoor-7esfandyar-s10"
       ],
-      "spoilerLevel": 4,
+      "spoilerLevel": 0,
       "facts": [
         {
           "fact": "role",
@@ -947,7 +989,7 @@
       "sourceIds": [
         "src-ganjoor-7esfandyar-s08"
       ],
-      "spoilerLevel": 3
+      "spoilerLevel": 0
     },
     {
       "id": "place-turan",

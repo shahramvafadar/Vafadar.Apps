@@ -56,8 +56,8 @@
     "localDemoAllowed": true,
     "publicReleaseApproved": true,
     "revision": {
-      "number": 5,
-      "publishedAt": "2026-12-01"
+      "number": 6,
+      "publishedAt": "2026-12-02"
     },
     "history": [
       {
@@ -379,6 +379,20 @@
         "publishedAt": "2026-12-01",
         "note": "The collection names the subject it is entered from on the start of the site (D-109).",
         "changes": []
+      },
+      {
+        "number": 6,
+        "publishedAt": "2026-12-02",
+        "note": "Names a telling mentions are shown from the stage that first names them, their texts telling only what is known there (D-121).",
+        "changes": [
+          {
+            "kind": "changed",
+            "record": "character-rohham",
+            "recordKind": "entity",
+            "label": "Rohham",
+            "spoilerLevel": 1
+          }
+        ]
       }
     ]
   },
@@ -1272,9 +1286,9 @@
       "label": "Rohham",
       "summary": "A warrior of Iran, son of Gudarz.",
       "sourceIds": [
-        "src-ganjoor-forood-s15"
+        "src-ganjoor-forood-s06"
       ],
-      "spoilerLevel": 3,
+      "spoilerLevel": 1,
       "facts": [
         {
           "fact": "role",

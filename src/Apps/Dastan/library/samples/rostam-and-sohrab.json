@@ -471,11 +471,11 @@
         "hero"
       ],
       "label": "Sohrab",
-      "summary": "A young warrior who seeks his father and sets out with ambitious plans.",
+      "summary": "The young hero of the story the poet tells.",
       "sourceIds": [
-        "src-ganjoor-s05"
+        "src-ganjoor-s01"
       ],
-      "spoilerLevel": 2,
+      "spoilerLevel": 0,
       "labelFa": "سهراب"
     },
     {

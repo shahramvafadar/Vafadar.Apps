@@ -926,15 +926,15 @@
         "hero"
       ],
       "label": "Garshasp",
-      "summary": "A warrior who commands the left wing of the army; not the later king of that name.",
+      "summary": "A warrior at Fereydun’s court; not the later king of that name.",
       "sourceIds": [
-        "src-ganjoor-fereydoon-s14"
+        "src-ganjoor-fereydoon-s13"
       ],
-      "spoilerLevel": 4,
+      "spoilerLevel": 3,
       "facts": [
         {
           "fact": "role",
-          "text": "Commander of the left wing"
+          "text": "Warrior"
         }
       ]
     },

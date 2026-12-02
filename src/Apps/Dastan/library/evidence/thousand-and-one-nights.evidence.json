@@ -1,7 +1,7 @@
 {
   "formatVersion": "dastan-evidence-0.1",
   "dataset": "thousand-and-one-nights",
-  "candidateHash": "5052d2576771213d91e5d662317784440bb1af71b0be04e6a60acc162751bdd6",
+  "candidateHash": "0f6a49b6fcadb7f48cb88b536573061881370529fdf8ea8e13fae762405e0786",
   "sources": {"src-archive-nights-index":{"url":"https://archive.org/details/aplainandliteral51252gut","accessedAt":"2026-11-28","kind":"primary_literary_text_transcription"},"src-archive-nights-s01":{"url":"https://archive.org/details/aplainandliteral51252gut","accessedAt":"2026-11-28","kind":"primary_literary_text_transcription"},"src-iranica-alf-layla-wa-layla":{"url":"https://www.iranicaonline.org/articles/alf-layla-wa-layla/","accessedAt":"2026-11-28","kind":"scholarly_reference"}},
   "claims": [
     {"id":"thousand-and-one-nights/entity/work-thousand-and-one-nights/summary","pointer":"/entities/0/summary","hash":"0e7b07a0d4f8445eda66d4150cfe372873990aadb228e934cdbb187c9ac381fd","sources":["src-archive-nights-index","src-iranica-alf-layla-wa-layla"],"ownSources":false,"support":"entity-level","evidence":"none","review":"unstated"},
@@ -16,7 +16,7 @@
     {"id":"thousand-and-one-nights/entity/character-shahrazad/fact/role","pointer":"/entities/5/facts/0","hash":"dc049dfb0195df5f6bb5c701f2b70011f0fe678131fe386e59d79068003e297f","sources":["src-archive-nights-s01"],"ownSources":false,"support":"entity-level","evidence":"none","review":"unstated"},
     {"id":"thousand-and-one-nights/entity/character-dunyazad/summary","pointer":"/entities/6/summary","hash":"be6e5c0d712d02993150b00a5009fb78be250ce01f4bd5cbc876a52798c541be","sources":["src-archive-nights-s01"],"ownSources":false,"support":"entity-level","evidence":"none","review":"unstated"},
     {"id":"thousand-and-one-nights/entity/character-dunyazad/fact/role","pointer":"/entities/6/facts/0","hash":"fd048a4cfc66eb5fb29829c1d7b57613a2c3ca309ed3a6575ccb6f68e92f0e77","sources":["src-archive-nights-s01"],"ownSources":false,"support":"entity-level","evidence":"none","review":"unstated"},
-    {"id":"thousand-and-one-nights/entity/character-wazir-of-shahryar/summary","pointer":"/entities/7/summary","hash":"b525b97c068bad3e386cfd1d1184d84ee0b038d23abb5694d4e5094c926a6caf","sources":["src-archive-nights-s01"],"ownSources":false,"support":"entity-level","evidence":"none","review":"unstated"},
+    {"id":"thousand-and-one-nights/entity/character-wazir-of-shahryar/summary","pointer":"/entities/7/summary","hash":"d4e0569e4507ff22f47e528a382de9ecefed1c5a8dd92c9c194df781c3e975ad","sources":["src-archive-nights-s01"],"ownSources":false,"support":"entity-level","evidence":"none","review":"unstated"},
     {"id":"thousand-and-one-nights/entity/character-wazir-of-shahryar/fact/role","pointer":"/entities/7/facts/0","hash":"4f0f0c7150e33314da6b1cb4f290e8e03ccee4a12c9f1e87964fa28a2b260e77","sources":["src-archive-nights-s01"],"ownSources":false,"support":"entity-level","evidence":"none","review":"unstated"},
     {"id":"thousand-and-one-nights/entity/character-ifrit-of-the-nights/summary","pointer":"/entities/8/summary","hash":"c91ac0ab9b1028e3d6db37429139577bc40c82bd81dededacc0cf8dbf386d5d4","sources":["src-archive-nights-s01"],"ownSources":false,"support":"entity-level","evidence":"none","review":"unstated"},
     {"id":"thousand-and-one-nights/entity/character-ifrit-of-the-nights/fact/role","pointer":"/entities/8/facts/0","hash":"e02b80916903f6170389fe0c4817f267a3ecb0fbdeb7b710279d6fe045965ccc","sources":["src-archive-nights-s01"],"ownSources":false,"support":"entity-level","evidence":"none","review":"unstated"},

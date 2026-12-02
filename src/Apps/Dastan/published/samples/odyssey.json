@@ -48,8 +48,8 @@
     "localDemoAllowed": true,
     "publicReleaseApproved": true,
     "revision": {
-      "number": 3,
-      "publishedAt": "2026-12-01"
+      "number": 4,
+      "publishedAt": "2026-12-02"
     },
     "history": [
       {
@@ -238,6 +238,41 @@
         "publishedAt": "2026-12-01",
         "note": "The collection names the subject it is entered from on the start of the site (D-109).",
         "changes": []
+      },
+      {
+        "number": 4,
+        "publishedAt": "2026-12-02",
+        "note": "Names a telling mentions are shown from the stage that first names them, their texts telling only what is known there (D-121).",
+        "changes": [
+          {
+            "kind": "changed",
+            "record": "character-penelope",
+            "recordKind": "entity",
+            "label": "Penelope",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "character-polyphemus",
+            "recordKind": "entity",
+            "label": "The Cyclops",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "character-eurycleia",
+            "recordKind": "entity",
+            "label": "Eurycleia",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "character-laertes",
+            "recordKind": "entity",
+            "label": "Laertes",
+            "spoilerLevel": 0
+          }
+        ]
       }
     ]
   },
@@ -583,11 +618,11 @@
         "royal"
       ],
       "label": "Penelope",
-      "summary": "Odysseus’ wife, beset by suitors, who sets them the contest of the bow.",
+      "summary": "Odysseus’ wife, beset by suitors in his house.",
       "sourceIds": [
         "src-perseus-odyssey-s21"
       ],
-      "spoilerLevel": 3,
+      "spoilerLevel": 0,
       "facts": [
         {
           "fact": "role",
@@ -716,11 +751,11 @@
         "creature"
       ],
       "label": "The Cyclops",
-      "summary": "The one-eyed giant who eats Odysseus’ men and is blinded by him.",
+      "summary": "The one-eyed son of Poseidon, whom Odysseus blinded.",
       "sourceIds": [
         "src-perseus-odyssey-s09"
       ],
-      "spoilerLevel": 1,
+      "spoilerLevel": 0,
       "facts": [
         {
           "fact": "role",
@@ -792,11 +827,11 @@
         "commoner"
       ],
       "label": "Eurycleia",
-      "summary": "Odysseus’ old nurse, who knows him by his scar.",
+      "summary": "Odysseus’ old nurse.",
       "sourceIds": [
         "src-perseus-odyssey-s19"
       ],
-      "spoilerLevel": 3,
+      "spoilerLevel": 0,
       "facts": [
         {
           "fact": "role",
@@ -815,7 +850,7 @@
       "sourceIds": [
         "src-perseus-odyssey-s24"
       ],
-      "spoilerLevel": 3,
+      "spoilerLevel": 0,
       "facts": [
         {
           "fact": "role",

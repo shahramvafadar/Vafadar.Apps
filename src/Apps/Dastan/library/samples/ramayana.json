@@ -225,11 +225,11 @@
         "hero"
       ],
       "label": "Lakshman",
-      "summary": "Rama’s brother, who follows him into exile.",
+      "summary": "Rama’s brother, a twin born to Sumitra.",
       "sourceIds": [
         "src-archive-ramayana-s02"
       ],
-      "spoilerLevel": 1,
+      "spoilerLevel": 0,
       "facts": [
         {
           "fact": "role",
@@ -263,11 +263,11 @@
         "royal"
       ],
       "label": "Kaikeyi",
-      "summary": "The queen who demands Rama’s exile and her son Bharat’s succession.",
+      "summary": "A queen, mother of Bharat.",
       "sourceIds": [
         "src-archive-ramayana-s02"
       ],
-      "spoilerLevel": 1,
+      "spoilerLevel": 0,
       "facts": [
         {
           "fact": "role",
@@ -282,11 +282,11 @@
         "royal"
       ],
       "label": "Bharat",
-      "summary": "Rama’s brother, who refuses the throne and rules in his name with his sandals.",
+      "summary": "Rama’s brother, son of Kaikeyi.",
       "sourceIds": [
         "src-archive-ramayana-s02"
       ],
-      "spoilerLevel": 1,
+      "spoilerLevel": 0,
       "facts": [
         {
           "fact": "role",
@@ -451,7 +451,7 @@
       "sourceIds": [
         "src-archive-ramayana-s05"
       ],
-      "spoilerLevel": 3
+      "spoilerLevel": 2
     }
   ],
   "relations": [

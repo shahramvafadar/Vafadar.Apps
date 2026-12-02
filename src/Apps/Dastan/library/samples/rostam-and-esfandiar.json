@@ -778,11 +778,11 @@
         "royal"
       ],
       "label": "Rudabeh",
-      "summary": "The mother of Rostam, who mourns when he comes home wounded.",
+      "summary": "The mother of Rostam.",
       "sourceIds": [
         "src-ganjoor-esfandyar-s25"
       ],
-      "spoilerLevel": 5,
+      "spoilerLevel": 1,
       "facts": [
         {
           "fact": "role",

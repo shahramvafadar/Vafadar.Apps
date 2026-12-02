@@ -48,8 +48,8 @@
     "localDemoAllowed": true,
     "publicReleaseApproved": true,
     "revision": {
-      "number": 3,
-      "publishedAt": "2026-12-01"
+      "number": 4,
+      "publishedAt": "2026-12-02"
     },
     "history": [
       {
@@ -182,6 +182,20 @@
         "publishedAt": "2026-12-01",
         "note": "The collection names the subject it is entered from on the start of the site (D-109).",
         "changes": []
+      },
+      {
+        "number": 4,
+        "publishedAt": "2026-12-02",
+        "note": "Names a telling mentions are shown from the stage that first names them, their texts telling only what is known there (D-121).",
+        "changes": [
+          {
+            "kind": "changed",
+            "record": "character-ishtar-of-the-epic",
+            "recordKind": "entity",
+            "label": "Ishtar",
+            "spoilerLevel": 0
+          }
+        ]
       }
     ]
   },
@@ -349,11 +363,11 @@
         "divineBeing"
       ],
       "label": "Ishtar",
-      "summary": "The goddess who asks Gilgamesh to be her lover and, refused, has the bull of heaven made against him.",
+      "summary": "The goddess who dwells in Erech with Anu.",
       "sourceIds": [
         "src-archive-gilgamish-s01"
       ],
-      "spoilerLevel": 1,
+      "spoilerLevel": 0,
       "facts": [
         {
           "fact": "role",

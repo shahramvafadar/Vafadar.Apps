@@ -52,7 +52,7 @@
     "localDemoAllowed": true,
     "publicReleaseApproved": true,
     "revision": {
-      "number": 7,
+      "number": 8,
       "publishedAt": "2026-12-02"
     },
     "history": [
@@ -338,6 +338,20 @@
             "recordKind": "entity",
             "label": "The Khaqan of Chin",
             "spoilerLevel": 2
+          }
+        ]
+      },
+      {
+        "number": 8,
+        "publishedAt": "2026-12-02",
+        "note": "Names a telling mentions are shown from the stage that first names them, their texts telling only what is known there (D-121).",
+        "changes": [
+          {
+            "kind": "changed",
+            "record": "character-yazdegerd-ii",
+            "recordKind": "entity",
+            "label": "Yazdegerd",
+            "spoilerLevel": 3
           }
         ]
       }
@@ -1223,11 +1237,11 @@
         "king"
       ],
       "label": "Yazdegerd",
-      "summary": "Bahram’s son, to whom he gives the crown before he dies.",
+      "summary": "Bahram’s son, who comes out to meet his father on his return to Iran.",
       "sourceIds": [
         "src-ganjoor-bahgoor-s46"
       ],
-      "spoilerLevel": 4,
+      "spoilerLevel": 3,
       "facts": [
         {
           "fact": "role",

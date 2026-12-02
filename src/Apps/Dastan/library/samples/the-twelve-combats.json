@@ -834,11 +834,11 @@
         "royal"
       ],
       "label": "Fariborz",
-      "summary": "Son of Kay Kavus, who cuts Kalbad in two.",
+      "summary": "Son of Kay Kavus.",
       "sourceIds": [
         "src-ganjoor-12rokh-s21"
       ],
-      "spoilerLevel": 4,
+      "spoilerLevel": 0,
       "facts": [
         {
           "fact": "role",
@@ -853,11 +853,11 @@
         "hero"
       ],
       "label": "Kalbad",
-      "summary": "A champion of the house of Viseh, killed by Fariborz.",
+      "summary": "A champion of the house of Viseh, set against Fariborz.",
       "sourceIds": [
         "src-ganjoor-12rokh-s21"
       ],
-      "spoilerLevel": 4,
+      "spoilerLevel": 3,
       "facts": [
         {
           "fact": "role",
@@ -891,11 +891,11 @@
         "hero"
       ],
       "label": "Gorazeh",
-      "summary": "Iranian champion, who kills Siamak of Turan.",
+      "summary": "Iranian champion, set against Siamak of Turan.",
       "sourceIds": [
         "src-ganjoor-12rokh-s21"
       ],
-      "spoilerLevel": 4,
+      "spoilerLevel": 3,
       "facts": [
         {
           "fact": "role",
@@ -929,11 +929,11 @@
         "hero"
       ],
       "label": "Foruhel",
-      "summary": "Iranian champion, who kills Zangaleh with an arrow.",
+      "summary": "Iranian champion, set against Zangaleh.",
       "sourceIds": [
         "src-ganjoor-12rokh-s24"
       ],
-      "spoilerLevel": 4,
+      "spoilerLevel": 3,
       "facts": [
         {
           "fact": "role",
@@ -948,11 +948,11 @@
         "hero"
       ],
       "label": "Zangaleh",
-      "summary": "A Turanian champion, killed by Foruhel.",
+      "summary": "A Turanian champion, set against Foruhel.",
       "sourceIds": [
         "src-ganjoor-12rokh-s24"
       ],
-      "spoilerLevel": 4,
+      "spoilerLevel": 3,
       "facts": [
         {
           "fact": "role",
@@ -967,11 +967,11 @@
         "hero"
       ],
       "label": "Rohham",
-      "summary": "Son of Gudarz, who kills Barman with his spear.",
+      "summary": "Son of Gudarz, a champion of Iran.",
       "sourceIds": [
         "src-ganjoor-12rokh-s24"
       ],
-      "spoilerLevel": 4,
+      "spoilerLevel": 0,
       "facts": [
         {
           "fact": "role",
@@ -986,11 +986,11 @@
         "hero"
       ],
       "label": "Barman",
-      "summary": "A Turanian captain, killed by Rohham.",
+      "summary": "A Turanian captain, set against Rohham.",
       "sourceIds": [
         "src-ganjoor-12rokh-s24"
       ],
-      "spoilerLevel": 4,
+      "spoilerLevel": 3,
       "facts": [
         {
           "fact": "role",
@@ -1005,11 +1005,11 @@
         "hero"
       ],
       "label": "Ruyin",
-      "summary": "A son of Piran, killed by Bizhan’s mace.",
+      "summary": "A son of Piran, who carries his father’s letter.",
       "sourceIds": [
         "src-ganjoor-12rokh-s24"
       ],
-      "spoilerLevel": 4,
+      "spoilerLevel": 2,
       "facts": [
         {
           "fact": "role",
@@ -1024,11 +1024,11 @@
         "hero"
       ],
       "label": "Sepahram",
-      "summary": "A Turanian commander, killed by Hajir.",
+      "summary": "A Turanian commander, set against Hajir.",
       "sourceIds": [
         "src-ganjoor-12rokh-s27"
       ],
-      "spoilerLevel": 4,
+      "spoilerLevel": 3,
       "facts": [
         {
           "fact": "role",
@@ -1043,11 +1043,11 @@
         "hero"
       ],
       "label": "Zangeh-ye Shavaran",
-      "summary": "Iranian champion, who takes Akhast captive.",
+      "summary": "Iranian champion, set against Akhast.",
       "sourceIds": [
         "src-ganjoor-12rokh-s27"
       ],
-      "spoilerLevel": 4,
+      "spoilerLevel": 3,
       "facts": [
         {
           "fact": "role",
@@ -1062,11 +1062,11 @@
         "hero"
       ],
       "label": "Akhast",
-      "summary": "A Turanian champion, overcome by Zangeh.",
+      "summary": "A Turanian champion, set against Zangeh.",
       "sourceIds": [
         "src-ganjoor-12rokh-s27"
       ],
-      "spoilerLevel": 4,
+      "spoilerLevel": 3,
       "facts": [
         {
           "fact": "role",
@@ -1081,11 +1081,11 @@
         "hero"
       ],
       "label": "Gorgin",
-      "summary": "Iranian champion, who kills Andariman of Turan.",
+      "summary": "Iranian champion.",
       "sourceIds": [
         "src-ganjoor-12rokh-s27"
       ],
-      "spoilerLevel": 4,
+      "spoilerLevel": 0,
       "facts": [
         {
           "fact": "role",
@@ -1119,11 +1119,11 @@
         "hero"
       ],
       "label": "Borteh",
-      "summary": "Iranian champion, who cleaves Kohram to the chest.",
+      "summary": "Iranian champion, set against Kohram.",
       "sourceIds": [
         "src-ganjoor-12rokh-s27"
       ],
-      "spoilerLevel": 4,
+      "spoilerLevel": 3,
       "facts": [
         {
           "fact": "role",
@@ -1138,11 +1138,11 @@
         "hero"
       ],
       "label": "Kohram",
-      "summary": "A Turanian champion, killed by Borteh.",
+      "summary": "A Turanian champion, set against Borteh.",
       "sourceIds": [
         "src-ganjoor-12rokh-s27"
       ],
-      "spoilerLevel": 4,
+      "spoilerLevel": 3,
       "facts": [
         {
           "fact": "role",
@@ -1157,11 +1157,11 @@
         "hero"
       ],
       "label": "Gostaham",
-      "summary": "Iranian champion, who rides alone after Lahhak and Farshidvard, kills both in a forest and is found wounded by Bizhan.",
+      "summary": "Iranian champion.",
       "sourceIds": [
         "src-ganjoor-12rokh-s32"
       ],
-      "spoilerLevel": 5,
+      "spoilerLevel": 0,
       "facts": [
         {
           "fact": "role",
@@ -1176,11 +1176,11 @@
         "hero"
       ],
       "label": "Lahhak",
-      "summary": "A brother of Piran, who flees after his death and is killed by Gostaham.",
+      "summary": "A brother of Piran, sent to the flank of the army.",
       "sourceIds": [
         "src-ganjoor-12rokh-s32"
       ],
-      "spoilerLevel": 5,
+      "spoilerLevel": 3,
       "facts": [
         {
           "fact": "role",
@@ -1195,11 +1195,11 @@
         "hero"
       ],
       "label": "Farshidvard",
-      "summary": "A brother of Piran, who flees with Lahhak and is killed by Gostaham.",
+      "summary": "A brother of Piran, sent with Lahhak to the flank of the army.",
       "sourceIds": [
         "src-ganjoor-12rokh-s32"
       ],
-      "spoilerLevel": 5,
+      "spoilerLevel": 3,
       "facts": [
         {
           "fact": "role",
