@@ -2152,6 +2152,102 @@
       "kind": "scholarly_reference",
       "accessedAt": "2026-11-28",
       "spoilerLevel": 0
+    },
+    {
+      "id": "src-livius-person-zarathustra",
+      "title": "Zarathustra – Livius",
+      "url": "https://www.livius.org/articles/person/zarathustra/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-02",
+      "spoilerLevel": 0,
+      "authors": [
+        "Jona Lendering"
+      ]
+    },
+    {
+      "id": "src-ias-crone-zoroastrian-communism",
+      "title": "Zoroastrian Communism – Patricia Crone",
+      "url": "https://www.ias.edu/sites/default/files/hs/Crone_Articles/Crone_Zoroastrian_Communism.pdf",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-02",
+      "spoilerLevel": 0,
+      "authors": [
+        "Patricia Crone"
+      ],
+      "passageLocator": "pp. 448–450"
+    },
+    {
+      "id": "src-archive-noldeke-tabari",
+      "title": "Geschichte der Perser und Araber zur Zeit der Sasaniden – Theodor Nöldeke",
+      "url": "https://archive.org/details/32882018002272-geschichtederpe",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-02",
+      "spoilerLevel": 0,
+      "authors": [
+        "Theodor Nöldeke"
+      ],
+      "passageLocator": "pp. 9, 106, 110–111, 155, 464–465"
+    },
+    {
+      "id": "src-archive-barthold-turkestan",
+      "title": "Turkestan Down to the Mongol Invasion – W. Barthold",
+      "url": "https://archive.org/details/dli.pahar.2374",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-02",
+      "spoilerLevel": 0,
+      "authors": [
+        "W. Barthold"
+      ],
+      "passageLocator": "pp. 250–252 and the index"
+    },
+    {
+      "id": "src-ku-ganj-dareh-goat-herders",
+      "title": "10,000-year-old bones reveal earliest goat herders’ practices – University of Copenhagen",
+      "url": "https://humanities.ku.dk/news/2021/10000-year-old-bones-reveal-earliest-goat-herders-practices/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-02",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-pmc-ganj-dareh-aceramic-neolithic",
+      "title": "New insights into the spatial organization, stratigraphy and human occupations of the Aceramic Neolithic at Ganj Dareh, Iran – PLoS One",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8372917/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-02",
+      "spoilerLevel": 0,
+      "authors": [
+        "Julien Riel-Salvatore",
+        "Andrew Lythe",
+        "Alejandra Uribe Albornoz"
+      ]
+    },
+    {
+      "id": "src-upenn-halil-rud-project",
+      "title": "Halil Rud Archaeological Project (Iran) – University of Pennsylvania",
+      "url": "https://aamw.sas.upenn.edu/node/4067",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-02",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-ora-wencel-chronology",
+      "title": "Towards an Absolute Chronology of Early Mesopotamia – Maciej Mateusz Wencel, University of Oxford",
+      "url": "https://ora.ox.ac.uk/objects/uuid:d5145ffb-3a6c-46c7-ab2b-79ed6df33d41",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-02",
+      "spoilerLevel": 0,
+      "authors": [
+        "Maciej Mateusz Wencel"
+      ],
+      "passageLocator": "section 6.7.5, Konar Sandal Complex"
+    },
+    {
+      "id": "src-geonames-6925362",
+      "title": "GeoNames: Jīroft",
+      "url": "https://www.geonames.org/6925362/jiroft.html",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-02",
+      "spoilerLevel": 0
     }
   ],
   "entities": [
@@ -14381,6 +14477,441 @@
           }
         }
       ]
+    },
+    {
+      "id": "person-zarathustra",
+      "type": "Person",
+      "kinds": [
+        "religious"
+      ],
+      "label": "Zarathustra",
+      "summary": "The prophet of Zoroastrianism, of whose life hardly anything is known: the sources differ on when and where he lived. Many scholars hold him to be the author of the Gathas of the Avesta, whose language points to a tribe of eastern Iran.",
+      "sourceIds": [
+        "src-livius-person-zarathustra"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "Zoroaster",
+          "language": "en",
+          "kind": "alternative"
+        }
+      ],
+      "dated": [
+        {
+          "key": "placement-zarathustra-gathas",
+          "label": "Hypothetical lifetime",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 1400
+            },
+            "latest": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 1201
+            }
+          },
+          "placement": {
+            "basis": "editorialHypothesis",
+            "confidence": "low",
+            "explanation": "The fourteenth or thirteenth century BCE: the time to which scholars who hold him to be the author of the Gathas date those hymns on linguistic grounds. Placed here by the editors from that scholarly reading; it is no date of history."
+          },
+          "sourceIds": [
+            "src-livius-person-zarathustra"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "proposed"
+        },
+        {
+          "key": "placement-zarathustra-sixth-century",
+          "label": "Hypothetical lifetime",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 600
+            },
+            "latest": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 551
+            }
+          },
+          "placement": {
+            "basis": "editorialHypothesis",
+            "confidence": "low",
+            "explanation": "The beginning of the sixth century BCE, for which several scholars have argued; written as the first half of that century. Placed here by the editors from that scholarly reading; it is no date of history."
+          },
+          "sourceIds": [
+            "src-livius-person-zarathustra"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "proposed"
+        }
+      ],
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "knownFor",
+          "text": "Founded Zoroastrianism; held by many scholars to be the author of the Gathas."
+        }
+      ]
+    },
+    {
+      "id": "person-mazdak",
+      "type": "Person",
+      "kinds": [
+        "religious",
+        "rebel"
+      ],
+      "label": "Mazdak",
+      "summary": "A Zoroastrian priest, called the son of Bamdad in the Islamic and Zoroastrian tradition, who about the time of Kavad I’s death took up a heresy that held women and property should be shared, and raised a peasant revolt, probably centred in Iraq, that Khusrau I crushed. No Greek or Syriac source names him, and the sources differ on when the revolt ended: Nöldeke put the massacre of his followers at the end of 528 or early 529 and thought Mazdak probably fell then, Crone has Khusrau I finish the task by 540 at the latest.",
+      "sourceIds": [
+        "src-ias-crone-zoroastrian-communism",
+        "src-archive-noldeke-tabari"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "knownFor",
+          "text": "Led the revolt of the Mazdakites, who held that women and wealth should be shared by all."
+        }
+      ]
+    },
+    {
+      "id": "person-mansur-i",
+      "type": "Person",
+      "kinds": [
+        "ruler"
+      ],
+      "label": "Mansur I",
+      "summary": "Samanid amir who, with the help of Faʾiq, seized the throne after ʿAbd al-Malik I died in 961 and the late amir’s young son Nasr had reigned for a single day; he died in June 976 and was followed by his son Nuh II.",
+      "sourceIds": [
+        "src-archive-barthold-turkestan"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "Abu Salih Mansur ibn Nuh",
+          "language": "en",
+          "kind": "alternative"
+        }
+      ],
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 976
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "office-wuzurg-framadar",
+      "type": "Office",
+      "kinds": [
+        "magistracy"
+      ],
+      "label": "Wuzurg framadar",
+      "summary": "The highest minister of the Sasanian kings – the “grand vizier” or “highest holder of power”, as Nöldeke rendered the title in his translation of Tabari.",
+      "sourceIds": [
+        "src-archive-noldeke-tabari"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "Buzurgframadhar",
+          "language": "de",
+          "kind": "alternative"
+        }
+      ],
+      "facts": [
+        {
+          "fact": "partOf",
+          "entityId": "dynasty-sasanian"
+        }
+      ]
+    },
+    {
+      "id": "office-mobadan-mobad",
+      "type": "Office",
+      "kinds": [
+        "religiousOffice"
+      ],
+      "label": "Mobadan mobad",
+      "summary": "The chief of the Zoroastrian priests under the Sasanian kings; Tabari, as Nöldeke translated him, has Ardashir I appoint the first holder, whose name the text gives uncertainly.",
+      "sourceIds": [
+        "src-archive-noldeke-tabari"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "Ober-Möbedh",
+          "language": "de",
+          "kind": "alternative"
+        }
+      ],
+      "facts": [
+        {
+          "fact": "partOf",
+          "entityId": "dynasty-sasanian"
+        }
+      ]
+    },
+    {
+      "id": "office-spahbed",
+      "type": "Office",
+      "kinds": [
+        "magistracy"
+      ],
+      "label": "Spahbed",
+      "summary": "The commander of the troops of the Sasanian kings. Before Khusrau I one man held the command over the whole realm; Khusrau I divided it among four spahbeds – of the East, that is Khorasan, of the West, of Nimruz and of Azerbaijan.",
+      "sourceIds": [
+        "src-archive-noldeke-tabari"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "Spahbedh",
+          "language": "de",
+          "kind": "alternative"
+        }
+      ],
+      "facts": [
+        {
+          "fact": "partOf",
+          "entityId": "dynasty-sasanian"
+        }
+      ]
+    },
+    {
+      "id": "person-abarsam",
+      "type": "Person",
+      "kinds": [
+        "statesman"
+      ],
+      "label": "Abarsam",
+      "summary": "The man whom Ardashir I made his wuzurg framadar and gave great power, according to Tabari as Nöldeke translated him.",
+      "sourceIds": [
+        "src-archive-noldeke-tabari"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "knownFor",
+          "text": "Wuzurg framadar of Ardashir I."
+        }
+      ]
+    },
+    {
+      "id": "person-mihr-narseh",
+      "type": "Person",
+      "kinds": [
+        "statesman"
+      ],
+      "label": "Mihr-Narseh",
+      "summary": "Son of Buraza, whom Bahram V made his vizier, his confidant and wuzurg framadar, according to Tabari as Nöldeke translated him; he was said to come from the village of Abruwan in the district of Ardashir-Khurra, where he built a fire temple, and his sons held high offices too.",
+      "sourceIds": [
+        "src-archive-noldeke-tabari"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "Mihr-Narse",
+          "language": "de",
+          "kind": "alternative"
+        }
+      ],
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "knownFor",
+          "text": "Wuzurg framadar of Bahram V."
+        }
+      ]
+    },
+    {
+      "id": "place-jiroft",
+      "type": "Place",
+      "kinds": [
+        "city"
+      ],
+      "label": "Jiroft",
+      "summary": "The Bronze Age mounds of Konar Sandal South and North, near the town of Jiroft in the valley of the Halil river, first revealed by looting in 2000 and 2001 and excavated from 2003. They held a hitherto unknown civilization that dealt with Mesopotamia, the Indus valley and Central Asia; a brick tile there is inscribed in Linear Elamite.",
+      "sourceIds": [
+        "src-upenn-halil-rud-project",
+        "src-ora-wencel-chronology",
+        "src-geonames-6925362"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "Konar Sandal",
+          "language": "en",
+          "kind": "alternative"
+        }
+      ],
+      "dated": [
+        {
+          "key": "place-jiroft-occupied",
+          "label": "Occupied",
+          "time": {
+            "kind": "period",
+            "start": {
+              "state": "between",
+              "earliest": {
+                "frame": "calendar",
+                "era": "beforeCommonEra",
+                "year": 4000
+              },
+              "latest": {
+                "frame": "calendar",
+                "era": "beforeCommonEra",
+                "year": 3001
+              }
+            },
+            "end": {
+              "state": "between",
+              "earliest": {
+                "frame": "calendar",
+                "era": "beforeCommonEra",
+                "year": 3000
+              },
+              "latest": {
+                "frame": "calendar",
+                "era": "beforeCommonEra",
+                "year": 2001
+              }
+            },
+            "continuity": "notAsserted"
+          },
+          "sourceIds": [
+            "src-ora-wencel-chronology"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "proposed"
+        }
+      ],
+      "facts": [],
+      "position": {
+        "latitude": 28.67806,
+        "longitude": 57.74056,
+        "precision": "approximate"
+      }
+    },
+    {
+      "id": "place-ganj-dareh",
+      "type": "Place",
+      "kinds": [
+        "city"
+      ],
+      "label": "Ganj Dareh",
+      "summary": "An aceramic Neolithic settlement in the Zagros mountains of Kermanshah province, which has yielded the earliest evidence of goat herding in the world; excavated in the 1960s and 1970s and again in 2017 and 2018.",
+      "sourceIds": [
+        "src-ku-ganj-dareh-goat-herders",
+        "src-pmc-ganj-dareh-aceramic-neolithic"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "Ganj Dareh Tappeh",
+          "language": "en",
+          "kind": "alternative"
+        }
+      ],
+      "dated": [
+        {
+          "key": "place-ganj-dareh-occupied",
+          "label": "Occupied",
+          "time": {
+            "kind": "period",
+            "start": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "beforeCommonEra",
+                "year": 8200
+              }
+            },
+            "end": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "beforeCommonEra",
+                "year": 7600
+              }
+            },
+            "continuity": "notAsserted"
+          },
+          "sourceIds": [
+            "src-ku-ganj-dareh-goat-herders"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "proposed"
+        }
+      ],
+      "facts": []
     }
   ],
   "relations": [
@@ -33624,6 +34155,166 @@
         "on": "2026-11-29",
         "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
       },
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-mazdak-participant-in-suppression-of-mazdakism",
+      "from": "person-mazdak",
+      "to": "event-suppression-of-mazdakism",
+      "type": "participantIn",
+      "directionality": "directed",
+      "label": "Took part in",
+      "note": "Crone calls him the rebel whom Khusrau I crushed; that he fell in the massacre is Nöldeke’s supposition.",
+      "sourceIds": [
+        "src-ias-crone-zoroastrian-communism"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-mansur-i-holder-of-samanid-amir",
+      "from": "person-mansur-i",
+      "to": "office-samanid-amir",
+      "type": "holderOf",
+      "directionality": "directed",
+      "label": "Amir",
+      "sourceIds": [
+        "src-archive-barthold-turkestan"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "time": {
+        "kind": "period",
+        "start": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 961
+          }
+        },
+        "end": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 976
+          }
+        },
+        "continuity": "notAsserted"
+      },
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-mansur-i-member-of-samanid",
+      "from": "person-mansur-i",
+      "to": "dynasty-samanid",
+      "type": "memberOf",
+      "directionality": "directed",
+      "label": "Member of the house",
+      "sourceIds": [
+        "src-archive-barthold-turkestan"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-mansur-i-successor-of-abd-al-malik-i",
+      "from": "person-mansur-i",
+      "to": "person-abd-al-malik-i",
+      "type": "successorOf",
+      "directionality": "directed",
+      "label": "Successor of",
+      "note": "Between them ʿAbd al-Malik’s young son Nasr was raised to the throne for a single day.",
+      "sourceIds": [
+        "src-archive-barthold-turkestan"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-mansur-i-parent-of-nuh-ii",
+      "from": "person-mansur-i",
+      "to": "person-nuh-ii",
+      "type": "parentOf",
+      "directionality": "directed",
+      "label": "Father of",
+      "sourceIds": [
+        "src-archive-barthold-turkestan"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-nuh-ii-successor-of-mansur-i",
+      "from": "person-nuh-ii",
+      "to": "person-mansur-i",
+      "type": "successorOf",
+      "directionality": "directed",
+      "label": "Successor of",
+      "sourceIds": [
+        "src-archive-barthold-turkestan"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-abarsam-holder-of-wuzurg-framadar",
+      "from": "person-abarsam",
+      "to": "office-wuzurg-framadar",
+      "type": "holderOf",
+      "directionality": "directed",
+      "label": "Held the office of",
+      "note": "Under Ardashir I, according to Tabari; the text gives no years.",
+      "sourceIds": [
+        "src-archive-noldeke-tabari"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-mihr-narseh-holder-of-wuzurg-framadar",
+      "from": "person-mihr-narseh",
+      "to": "office-wuzurg-framadar",
+      "type": "holderOf",
+      "directionality": "directed",
+      "label": "Held the office of",
+      "note": "Under Bahram V, according to Tabari; the text gives no years.",
+      "sourceIds": [
+        "src-archive-noldeke-tabari"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
       "scope": {
         "kind": "outside_the_story",
         "eventIds": []
