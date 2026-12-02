@@ -56,7 +56,7 @@ or land.
 | Ga, Ma and ka as scales; BP from 1950, b2k from 2000 | ages in years, thousands, millions and billions of years from a reference | agrees; b2k as a reference year 2000 |
 | A minimum or maximum age as a one-sided bound | no such kind; an occurrence window needs both ends | **gap** – for rock art, oldest fossils; to be built with 2.2 or written as a window only where a source gives both ends |
 | Formal boundaries with the edition of the chart | the chart cited as a source with its version | agrees; 1.10 pins version 2026/06 |
-| A comparison across deep time | a comparison knows only years of the common era (`commonEraYears`); the chart of one collection draws millions of years | **gap** – 2.2 |
+| A comparison across deep time | a depth of time has an axis of its own (`TimeAxis.Depth`): the moving views of a comparison and of a collection draw it apart from the calendar, the still chart lists it in a table of its axis; the stretch of a comparison is stated in calendar years | agrees with L4 (each scale apart) – corrected by 2.2; a comparison of deep time alone has an empty calendar chart, to be looked at with 5.15 |
 | A taxon, a specimen, a locality and a reconstruction kept apart; a lineage that is no genealogy | `NaturalSubject` for every subject of nature, `foundIn` to a place; parent relations only between beings | **gap** – 2.1 (decision L3, asks first) |
 | A historical person and a literary portrayal kept apart | `Person` and `Character` joined by `portrayalOf` | agrees |
 | A work, manuscript, edition, translation | `Work`, `Object`, `editionOf`, `translationOf` | agrees; performance and recording have no type – needed only in 7.7 |
@@ -76,7 +76,7 @@ the site labels it.
   dinosaurs, mammals, the human relatives and the first farmers (5.7–5.12, 5.14) are written only after it. The
   spine, the cosmos, the solar system, the early and the frozen Earth and the ice and journeys (5.1–5.6, 5.13) stand
   on `NaturalSubject`, `Place`, `Object`, `Event` and `Period`, as the end of the Cretaceous does, and are not held.
-* **2.2** is a real gap: no comparison can be drawn in millions of years. It is built before 5.15.
+* **2.2** was found built (corrected by batch 2.2): depths of time stand on an axis of their own.
 * **A one-sided bound of age** is added to 2.2.
 * **4.13 Barbad** has its context in the library already; only Barbad himself is new.
 * **Phase 3** stays as planned: the ancient histories are the part of the plan the library holds most of.

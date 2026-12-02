@@ -1067,6 +1067,182 @@
         "event"
       ],
       "icon": "scroll"
+    },
+    {
+      "key": "star",
+      "label": "Star",
+      "meaning": "A sun of its own: a ball of gas that shines by what burns in it.",
+      "types": [
+        "naturalSubject"
+      ],
+      "icon": "globe"
+    },
+    {
+      "key": "galaxy",
+      "label": "Galaxy",
+      "meaning": "A great gathering of stars, gas and dust held together: the Milky Way.",
+      "types": [
+        "naturalSubject"
+      ],
+      "icon": "globe"
+    },
+    {
+      "key": "planet",
+      "label": "Planet",
+      "meaning": "A world that goes round a star: the Earth, Mars, Jupiter.",
+      "types": [
+        "naturalSubject"
+      ],
+      "icon": "globe"
+    },
+    {
+      "key": "moon",
+      "label": "Moon",
+      "meaning": "A body that goes round a planet: the Moon of the Earth, the moons of Jupiter.",
+      "types": [
+        "naturalSubject"
+      ],
+      "icon": "globe"
+    },
+    {
+      "key": "smallBody",
+      "label": "Small body",
+      "meaning": "An asteroid, a comet or a meteorite: what is left of the making of a planetary system.",
+      "types": [
+        "naturalSubject",
+        "object"
+      ],
+      "icon": "globe"
+    },
+    {
+      "key": "rock",
+      "label": "Rock or mineral",
+      "meaning": "A rock, a mineral or a layer that keeps a time of the Earth: the oldest crystals, a band of iron.",
+      "types": [
+        "naturalSubject",
+        "object"
+      ],
+      "icon": "mountain"
+    },
+    {
+      "key": "glaciation",
+      "label": "Glaciation",
+      "meaning": "A time when ice covered much of the Earth; not one moment for the whole world.",
+      "types": [
+        "period",
+        "event"
+      ],
+      "icon": "nature",
+      "parent": "naturalEvent"
+    },
+    {
+      "key": "extinction",
+      "label": "Extinction",
+      "meaning": "The dying out of many kinds of life within a short span of the history of the Earth.",
+      "types": [
+        "event",
+        "period"
+      ],
+      "icon": "nature",
+      "parent": "naturalEvent"
+    },
+    {
+      "key": "impact",
+      "label": "Impact",
+      "meaning": "A body from space striking a planet or a moon.",
+      "types": [
+        "event"
+      ],
+      "icon": "nature",
+      "parent": "naturalEvent"
+    },
+    {
+      "key": "eruption",
+      "label": "Eruption",
+      "meaning": "A volcano breaking out, or lava pouring from the Earth over a long time.",
+      "types": [
+        "event",
+        "period"
+      ],
+      "icon": "nature",
+      "parent": "naturalEvent"
+    },
+    {
+      "key": "cosmicEra",
+      "label": "Era of the universe",
+      "meaning": "A span of the history of the universe that astronomers name by what filled it: the first light, the first stars.",
+      "types": [
+        "period"
+      ],
+      "icon": "timeline"
+    },
+    {
+      "key": "observation",
+      "label": "Observation",
+      "meaning": "Something seen or measured that tells of a time or a thing far away: the oldest light, a radio echo.",
+      "types": [
+        "event",
+        "concept"
+      ],
+      "icon": "learning"
+    },
+    {
+      "key": "instrument",
+      "label": "Instrument",
+      "meaning": "A made thing to observe, to measure or to play music: a telescope, a lute.",
+      "types": [
+        "object",
+        "product"
+      ],
+      "icon": "learning"
+    },
+    {
+      "key": "spacecraft",
+      "label": "Spacecraft",
+      "meaning": "A craft made to fly in space or to another world.",
+      "types": [
+        "object",
+        "product"
+      ],
+      "icon": "globe"
+    },
+    {
+      "key": "musician",
+      "label": "Musician",
+      "meaning": "Somebody known for playing, singing or making music.",
+      "types": [
+        "person",
+        "character"
+      ],
+      "icon": "art"
+    },
+    {
+      "key": "musicalWork",
+      "label": "Piece of music",
+      "meaning": "A melody, a song or a piece written or handed down.",
+      "types": [
+        "work"
+      ],
+      "icon": "art"
+    },
+    {
+      "key": "company",
+      "label": "Company",
+      "meaning": "A body that does business under one name.",
+      "types": [
+        "company"
+      ],
+      "icon": "building"
+    },
+    {
+      "key": "club",
+      "label": "Club",
+      "meaning": "A club of sport, with its teams and its ground.",
+      "types": [
+        "sportsClub",
+        "sportsTeam"
+      ],
+      "icon": "building"
     }
   ]
 }
