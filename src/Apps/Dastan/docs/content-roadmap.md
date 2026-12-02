@@ -6,6 +6,9 @@ Siavash, and a small collection of places people were at. This page plans what c
 done one after another, each finished – checked, committed, merged – before the next begins. It was written on
 2026-11-24 on the owner's word; the owner decides the order and may strike or add a pass at any time.
 
+The passes below are done. What comes next is planned in [the plan of the whole content](plan-content-complete.md)
+of 2026-12-02.
+
 Every pass follows [the work order](content-work-order.md) and [the guide](content-guide.md): a source read for
 every statement, never more exact than the source, own words, a story with an order and no dates, nothing reviewed
 or released by the writer. The sizes are there to say how deep a pass goes, not a target.

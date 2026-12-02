@@ -57,7 +57,9 @@ neighbours, other works, pictures and comparisons – are planned in [the conten
 2026-11-28 the library holds 45 collections and 7 comparisons; what each holds is in [the summary of the
 content](content-summary.md), and what comes next in [the plan of the next goal](plan-next-goal.md). "Not yet looked
 at in a browser" in the rows above is of their day: the new content was looked at on 2026-11-28 on the owner's word
-([the review of the new histories](reviews/2026-11-28-new-histories-review.md)).
+([the review of the new histories](reviews/2026-11-28-new-histories-review.md)). What comes after – the library
+brought up to the rules of today, the rest of the Shahnameh, and the way from the universe to today of the owner's
+content plan version 2 – is planned in [the plan of the whole content](plan-content-complete.md) of 2026-12-02.
 
 ## C. Trying it – with the owner
 
