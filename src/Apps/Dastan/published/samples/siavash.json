@@ -56,8 +56,8 @@
     "localDemoAllowed": true,
     "publicReleaseApproved": true,
     "revision": {
-      "number": 5,
-      "publishedAt": "2026-12-01"
+      "number": 6,
+      "publishedAt": "2026-12-02"
     },
     "history": [
       {
@@ -470,6 +470,27 @@
         "publishedAt": "2026-12-01",
         "note": "The collection names the subject it is entered from on the start of the site (D-109).",
         "changes": []
+      },
+      {
+        "number": 6,
+        "publishedAt": "2026-12-02",
+        "note": "The page of an important person shows its painting as a wide head, on the owner's answer to R09 (D-116).",
+        "changes": [
+          {
+            "kind": "changed",
+            "record": "character-siavash",
+            "recordKind": "entity",
+            "label": "Siavash",
+            "spoilerLevel": 1
+          },
+          {
+            "kind": "changed",
+            "record": "character-kay-kavus",
+            "recordKind": "entity",
+            "label": "Kay Kavus",
+            "spoilerLevel": 0
+          }
+        ]
       }
     ]
   },
@@ -880,6 +901,8 @@
         "src-ganjoor-siavosh-s03"
       ],
       "spoilerLevel": 1,
+      "picture": "media-met-450576",
+      "cinematic": "50",
       "facts": [
         {
           "fact": "role",
@@ -918,6 +941,8 @@
         "src-ganjoor-siavosh-s02"
       ],
       "spoilerLevel": 0,
+      "picture": "media-met-452129",
+      "cinematic": "45",
       "facts": [
         {
           "fact": "role",

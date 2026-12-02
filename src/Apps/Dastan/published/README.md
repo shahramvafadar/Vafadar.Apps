@@ -21,6 +21,8 @@ kinds.json      the list of kinds, and kinds.fa.json its Persian
 * Revision 2 (2026-11-30) of 22 collections: Ford Motor Company with the history of its headquarters (D-106), and
   twenty-one collections whose captions of pictures had the first letter of a name in lower case. The others are
   revision 1.
+* The next revision (2026-12-02) of eight Shahnameh collections gives ten persons their painting as a wide head, on
+  the owner's answer to R09 (D-116).
 * Look at it as the public gets it:
 
   ```powershell

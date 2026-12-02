@@ -423,6 +423,8 @@
       ],
       "spoilerLevel": 0,
       "labelFa": "رستم",
+      "picture": "media-met-452419",
+      "cinematic": "65",
       "facts": [
         {
           "fact": "role",
@@ -3964,8 +3966,8 @@
     "publicReleaseApproved": true,
     "note": "Local demonstration eligibility does not establish specialist editorial review or approval for a publicly released knowledge collection.",
     "revision": {
-      "number": 4,
-      "publishedAt": "2026-12-01"
+      "number": 5,
+      "publishedAt": "2026-12-02"
     },
     "history": [
       {
@@ -4217,6 +4219,20 @@
         "publishedAt": "2026-12-01",
         "note": "The collection names the subject it is entered from on the start of the site (D-109).",
         "changes": []
+      },
+      {
+        "number": 5,
+        "publishedAt": "2026-12-02",
+        "note": "The page of an important person shows its painting as a wide head, on the owner's answer to R09 (D-116).",
+        "changes": [
+          {
+            "kind": "changed",
+            "record": "character-rostam",
+            "recordKind": "entity",
+            "label": "Rostam",
+            "spoilerLevel": 0
+          }
+        ]
       }
     ]
   },

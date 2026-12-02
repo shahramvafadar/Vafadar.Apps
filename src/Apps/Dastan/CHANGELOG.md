@@ -4,6 +4,8 @@ Changes a visitor or the owner can notice, newest first. Technical decisions are
 
 ## Unreleased
 
+- Ten figures of the Shahnameh – Rostam, Bahram Gur, Zal, the Simorgh, Siavash, Kay Kavus, Bizhan, Kay Khosrow,
+  Esfandiar and Bozorgmehr – open with a painting of them across the page.
 - The page of an important person can open with a wide picture and the name over it.
 - A graph on a tablet or a phone is first shown large enough to read, around the name in the middle.
 - On a map, places close together are one mark with their number, which makes the map larger there.

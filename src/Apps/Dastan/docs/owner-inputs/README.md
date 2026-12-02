@@ -111,21 +111,12 @@ The same form for any other fact the owner finds wrong or incomplete: `.local/in
 with `collection, record, field, now, corrected, source` – a source (an address or a book with its page) for every
 correction, since a statement of the site rests on its source.
 
-## R09 – Which important persons get a wide head (D-114, D-115)
-
-A proposal of ten, in [R09-wide-heads.csv](R09-wide-heads.csv): figures of the Shahnameh, each with a painting of
-the Metropolitan Museum (CC0) that the library already holds and that shows the figure, and the band of the page the
-wide head shows (0 the top, 100 the bottom; measured where the page has the most colour – the painting, not its
-text – and corrected by eye where the paper itself is coloured). The persons of history have no picture of their own
-yet – only diagrams of their families – and so are not proposed. A picture that belongs to a later stage of the
-reading is shown from that stage on; before it the page has the ordinary head.
-
-The owner answers in the chat ("R09: all", "R09: without 4 and 7", "R09-1: another picture"). The pages of the
-manuscripts are whole folios: the painting is a part of each, and the paper shows at the sides of a wide head. A
-picture cut to its painting (allowed by CC0) would fill the head; that is a further step, asked separately.
-
 ## Answered
 
+* **R09** (2026-12-02): the owner chose all ten persons of [R09-wide-heads.csv](R09-wide-heads.csv). Each has its
+  painting as the picture of its profile and as its wide head, with the band of the list; the eight collections are
+  published as their next revision. The paper of the folio still shows at the sides of most heads; a picture cut to
+  its painting is a further step, not yet asked for. Decision D-116.
 * **R01** (2026-11-30): the owner allowed the download. All 121 files were fetched from the addresses of the
   list and taken in; 120 paintings are described and shown. One record is a folio of text without a painting
   (`media-met-699516`) and stays a reference. The originals lie in `.local/inbox/R01/`. Decision D-107.

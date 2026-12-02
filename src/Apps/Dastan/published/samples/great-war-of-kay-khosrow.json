@@ -60,8 +60,8 @@
     "localDemoAllowed": true,
     "publicReleaseApproved": true,
     "revision": {
-      "number": 5,
-      "publishedAt": "2026-12-01"
+      "number": 6,
+      "publishedAt": "2026-12-02"
     },
     "history": [
       {
@@ -313,6 +313,20 @@
         "publishedAt": "2026-12-01",
         "note": "The collection names the subject it is entered from on the start of the site (D-109).",
         "changes": []
+      },
+      {
+        "number": 6,
+        "publishedAt": "2026-12-02",
+        "note": "The page of an important person shows its painting as a wide head, on the owner's answer to R09 (D-116).",
+        "changes": [
+          {
+            "kind": "changed",
+            "record": "character-kay-khosrow",
+            "recordKind": "entity",
+            "label": "Kay Khosrow",
+            "spoilerLevel": 0
+          }
+        ]
       }
     ]
   },
@@ -970,6 +984,8 @@
         "src-ganjoor-mahmood-s45"
       ],
       "spoilerLevel": 0,
+      "picture": "media-met-449004",
+      "cinematic": "25",
       "facts": [
         {
           "fact": "role",
