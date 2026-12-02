@@ -792,6 +792,158 @@
       "kind": "primary_literary_text_transcription",
       "accessedAt": "2026-11-28",
       "spoilerLevel": 0
+    },
+    {
+      "id": "src-wikisource-xin-tangshu-8",
+      "title": "新唐書 卷八 本紀第八 穆宗 敬宗 文宗 武宗 宣宗 – Wikisource",
+      "url": "https://zh.wikisource.org/wiki/新唐書/卷008",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-02",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-wikisource-xin-tangshu-9",
+      "title": "新唐書 卷九 本紀第九 懿宗 僖宗 – Wikisource",
+      "url": "https://zh.wikisource.org/wiki/新唐書/卷009",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-02",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-wikisource-jinshu-4",
+      "title": "晉書 卷四 帝紀第四 惠帝 – Wikisource",
+      "url": "https://zh.wikisource.org/wiki/晉書/卷004",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-02",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-wikisource-jinshu-5",
+      "title": "晉書 卷五 帝紀第五 懷帝 愍帝 – Wikisource",
+      "url": "https://zh.wikisource.org/wiki/晉書/卷005",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-02",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-wikisource-jinshu-6",
+      "title": "晉書 卷六 帝紀第六 元帝 明帝 – Wikisource",
+      "url": "https://zh.wikisource.org/wiki/晉書/卷006",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-02",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-wikisource-jinshu-7",
+      "title": "晉書 卷七 帝紀第七 成帝 康帝 – Wikisource",
+      "url": "https://zh.wikisource.org/wiki/晉書/卷007",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-02",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-wikisource-jinshu-8",
+      "title": "晉書 卷八 帝紀第八 穆帝 哀帝 海西公 – Wikisource",
+      "url": "https://zh.wikisource.org/wiki/晉書/卷008",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-02",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-wikisource-jinshu-9",
+      "title": "晉書 卷九 帝紀第九 簡文帝 孝武帝 – Wikisource",
+      "url": "https://zh.wikisource.org/wiki/晉書/卷009",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-02",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-wikisource-jinshu-10",
+      "title": "晉書 卷十 帝紀第十 安帝 恭帝 – Wikisource",
+      "url": "https://zh.wikisource.org/wiki/晉書/卷010",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-02",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-wikisource-weishu-2",
+      "title": "魏書 卷二 太祖紀第二 – Wikisource",
+      "url": "https://zh.wikisource.org/wiki/魏書/卷2",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-02",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-wikisource-weishu-3",
+      "title": "魏書 卷三 太宗紀第三 – Wikisource",
+      "url": "https://zh.wikisource.org/wiki/魏書/卷3",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-02",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-wikisource-weishu-4a",
+      "title": "魏書 卷四上 世祖紀第四上 – Wikisource",
+      "url": "https://zh.wikisource.org/wiki/魏書/卷4上",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-02",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-wikisource-weishu-4b",
+      "title": "魏書 卷四下 世祖紀第四下 – Wikisource",
+      "url": "https://zh.wikisource.org/wiki/魏書/卷4下",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-02",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-wikisource-weishu-5",
+      "title": "魏書 卷五 高宗紀第五 – Wikisource",
+      "url": "https://zh.wikisource.org/wiki/魏書/卷5",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-02",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-wikisource-weishu-6",
+      "title": "魏書 卷六 顯祖紀第六 – Wikisource",
+      "url": "https://zh.wikisource.org/wiki/魏書/卷6",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-02",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-wikisource-weishu-7a",
+      "title": "魏書 卷七上 高祖紀第七上 – Wikisource",
+      "url": "https://zh.wikisource.org/wiki/魏書/卷7上",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-02",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-wikisource-weishu-8",
+      "title": "魏書 卷八 世宗紀第八 – Wikisource",
+      "url": "https://zh.wikisource.org/wiki/魏書/卷8",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-02",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-wikisource-weishu-9",
+      "title": "魏書 卷九 肅宗紀第九 – Wikisource",
+      "url": "https://zh.wikisource.org/wiki/魏書/卷9",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-02",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-wikisource-shiji-3",
+      "title": "史記 卷三 殷本紀 – Wikisource",
+      "url": "https://zh.wikisource.org/wiki/史記_(維基文庫點校本)/卷003",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-02",
+      "spoilerLevel": 0
     }
   ],
   "entities": [
@@ -7836,7 +7988,8 @@
       "label": "Wenzong of Tang",
       "summary": "Emperor from 827 to 840, whose attempts to break the eunuchs failed in the Sweet Dew coup of 835.",
       "sourceIds": [
-        "src-britannica-history-of-china-tang"
+        "src-britannica-history-of-china-tang",
+        "src-wikisource-xin-tangshu-8"
       ],
       "spoilerLevel": 0,
       "facts": [
@@ -7849,8 +8002,16 @@
         {
           "fact": "died",
           "time": {
-            "kind": "unknown"
-          }
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 840
+            }
+          },
+          "sourceIds": [
+            "src-wikisource-xin-tangshu-8"
+          ]
         }
       ]
     },
@@ -7863,7 +8024,8 @@
       "label": "Wuzong of Tang",
       "summary": "Emperor from 840, a fanatical Daoist who suppressed Buddhism in 843–845.",
       "sourceIds": [
-        "src-britannica-history-of-china-tang"
+        "src-britannica-history-of-china-tang",
+        "src-wikisource-xin-tangshu-8"
       ],
       "spoilerLevel": 0,
       "facts": [
@@ -7876,8 +8038,16 @@
         {
           "fact": "died",
           "time": {
-            "kind": "unknown"
-          }
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 846
+            }
+          },
+          "sourceIds": [
+            "src-wikisource-xin-tangshu-8"
+          ]
         }
       ]
     },
@@ -9834,6 +10004,1731 @@
       ],
       "spoilerLevel": 0,
       "facts": []
+    },
+    {
+      "id": "person-tang-muzong",
+      "type": "Person",
+      "kinds": [
+        "ruler"
+      ],
+      "label": "Muzong of Tang",
+      "summary": "Third son of Xianzong, emperor of the Tang from 820 until his death in 824.",
+      "sourceIds": [
+        "src-wikisource-xin-tangshu-8"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "穆宗",
+          "language": "zh",
+          "kind": "original_script"
+        }
+      ],
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 824
+            }
+          }
+        },
+        {
+          "fact": "knownFor",
+          "text": "Succeeded his father Xianzong in 820."
+        }
+      ]
+    },
+    {
+      "id": "person-tang-jingzong",
+      "type": "Person",
+      "kinds": [
+        "ruler"
+      ],
+      "label": "Jingzong of Tang",
+      "summary": "Eldest son of Muzong, emperor of the Tang from 824; he died in the last month of the second Baoli year, late 826 or early 827, in the month the eunuch Liu Keming rose in revolt.",
+      "sourceIds": [
+        "src-wikisource-xin-tangshu-8"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "敬宗",
+          "language": "zh",
+          "kind": "original_script"
+        }
+      ],
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 826
+            },
+            "latest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 827
+            }
+          }
+        },
+        {
+          "fact": "knownFor",
+          "text": "Died after about two years on the throne."
+        }
+      ]
+    },
+    {
+      "id": "person-tang-xuanzong-ii",
+      "type": "Person",
+      "kinds": [
+        "ruler"
+      ],
+      "label": "Xuanzong II of Tang",
+      "summary": "Thirteenth son of Xianzong, made heir as the emperor’s uncle when Wuzong lay dying, and emperor of the Tang from 846 until his death in 859; not the eighth-century Xuanzong.",
+      "sourceIds": [
+        "src-wikisource-xin-tangshu-8"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "宣宗",
+          "language": "zh",
+          "kind": "original_script"
+        },
+        {
+          "name": "Xuānzong",
+          "language": "en",
+          "kind": "alternative"
+        }
+      ],
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 859
+            }
+          }
+        },
+        {
+          "fact": "knownFor",
+          "text": "Uncle and successor of Wuzong."
+        }
+      ]
+    },
+    {
+      "id": "person-jin-huidi",
+      "type": "Person",
+      "kinds": [
+        "ruler"
+      ],
+      "label": "Huidi of Jin",
+      "summary": "Second son of Wudi and emperor of the Western Jin from 290 until his death at the end of 306 or early in 307.",
+      "sourceIds": [
+        "src-wikisource-jinshu-4"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "惠帝",
+          "language": "zh",
+          "kind": "original_script"
+        }
+      ],
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 306
+            },
+            "latest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 307
+            }
+          }
+        },
+        {
+          "fact": "knownFor",
+          "text": "Second emperor of the Western Jin."
+        }
+      ]
+    },
+    {
+      "id": "person-jin-huaidi",
+      "type": "Person",
+      "kinds": [
+        "ruler"
+      ],
+      "label": "Huaidi of Jin",
+      "summary": "Twenty-fifth son of Wudi, emperor of the Western Jin from the end of 306 or early 307; he was put to death at Pingyang in 313.",
+      "sourceIds": [
+        "src-wikisource-jinshu-5"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "懷帝",
+          "language": "zh",
+          "kind": "original_script"
+        }
+      ],
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 313
+            }
+          }
+        },
+        {
+          "fact": "knownFor",
+          "text": "Killed at Pingyang in 313."
+        }
+      ]
+    },
+    {
+      "id": "person-jin-mindi",
+      "type": "Person",
+      "kinds": [
+        "ruler"
+      ],
+      "label": "Mindi of Jin",
+      "summary": "Grandson of Wudi and the last emperor of the Western Jin, enthroned in 313; he surrendered to the Xiongnu in 316 and was put to death at Pingyang in 317 or 318.",
+      "sourceIds": [
+        "src-wikisource-jinshu-5",
+        "src-britannica-jin-dynasty"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "愍帝",
+          "language": "zh",
+          "kind": "original_script"
+        }
+      ],
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 317
+            },
+            "latest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 318
+            }
+          }
+        },
+        {
+          "fact": "knownFor",
+          "text": "Last emperor of the Western Jin."
+        }
+      ]
+    },
+    {
+      "id": "person-jin-yuandi",
+      "type": "Person",
+      "kinds": [
+        "ruler"
+      ],
+      "label": "Yuandi of Jin",
+      "summary": "Great-grandson of the Jin ancestor Xuandi, who took the imperial title in 318 after news of Mindi’s death reached him, the first emperor of the Eastern Jin; he died at the end of 322 or early in 323.",
+      "sourceIds": [
+        "src-wikisource-jinshu-6"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "元帝",
+          "language": "zh",
+          "kind": "original_script"
+        }
+      ],
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 322
+            },
+            "latest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 323
+            }
+          }
+        },
+        {
+          "fact": "knownFor",
+          "text": "First emperor of the Eastern Jin."
+        }
+      ]
+    },
+    {
+      "id": "person-jin-mingdi",
+      "type": "Person",
+      "kinds": [
+        "ruler"
+      ],
+      "label": "Mingdi of Jin",
+      "summary": "Eldest son of Yuandi, emperor of the Eastern Jin from the end of 322 or early 323 until his death in 325.",
+      "sourceIds": [
+        "src-wikisource-jinshu-6"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "明帝",
+          "language": "zh",
+          "kind": "original_script"
+        }
+      ],
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 325
+            }
+          }
+        },
+        {
+          "fact": "knownFor",
+          "text": "Second emperor of the Eastern Jin."
+        }
+      ]
+    },
+    {
+      "id": "person-jin-chengdi",
+      "type": "Person",
+      "kinds": [
+        "ruler"
+      ],
+      "label": "Chengdi of Jin",
+      "summary": "Eldest son of Mingdi, emperor of the Eastern Jin from 325, as a child at first, until his death in 342.",
+      "sourceIds": [
+        "src-wikisource-jinshu-7"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "成帝",
+          "language": "zh",
+          "kind": "original_script"
+        }
+      ],
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 342
+            }
+          }
+        },
+        {
+          "fact": "knownFor",
+          "text": "Emperor of the Eastern Jin for seventeen years."
+        }
+      ]
+    },
+    {
+      "id": "person-jin-kangdi",
+      "type": "Person",
+      "kinds": [
+        "ruler"
+      ],
+      "label": "Kangdi of Jin",
+      "summary": "Younger brother of Chengdi by the same mother, named his heir in 342; emperor of the Eastern Jin until his death in 344.",
+      "sourceIds": [
+        "src-wikisource-jinshu-7"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "康帝",
+          "language": "zh",
+          "kind": "original_script"
+        }
+      ],
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 344
+            }
+          }
+        },
+        {
+          "fact": "knownFor",
+          "text": "Brother and successor of Chengdi."
+        }
+      ]
+    },
+    {
+      "id": "person-jin-mudi",
+      "type": "Person",
+      "kinds": [
+        "ruler"
+      ],
+      "label": "Mudi of Jin",
+      "summary": "Son of Kangdi, enthroned in 344 at the age of two under the regency of the empress dowager; emperor of the Eastern Jin until his death in 361.",
+      "sourceIds": [
+        "src-wikisource-jinshu-8"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "穆帝",
+          "language": "zh",
+          "kind": "original_script"
+        }
+      ],
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 361
+            }
+          }
+        },
+        {
+          "fact": "knownFor",
+          "text": "Enthroned at the age of two."
+        }
+      ]
+    },
+    {
+      "id": "person-jin-aidi",
+      "type": "Person",
+      "kinds": [
+        "ruler"
+      ],
+      "label": "Aidi of Jin",
+      "summary": "Eldest son of Chengdi, chosen when Mudi died without an heir; emperor of the Eastern Jin from 361 until his death in 365.",
+      "sourceIds": [
+        "src-wikisource-jinshu-8"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "哀帝",
+          "language": "zh",
+          "kind": "original_script"
+        }
+      ],
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 365
+            }
+          }
+        },
+        {
+          "fact": "knownFor",
+          "text": "Emperor of the Eastern Jin from 361 to 365."
+        }
+      ]
+    },
+    {
+      "id": "person-jin-feidi",
+      "type": "Person",
+      "kinds": [
+        "ruler"
+      ],
+      "label": "Feidi of Jin",
+      "summary": "Younger brother of Aidi by the same mother, emperor of the Eastern Jin from 365 until the general Huan Wen had him deposed at the end of 371 or early in 372; demoted to prince of Donghai and later known as the Duke of Haixi, he died at Wu in 386.",
+      "sourceIds": [
+        "src-wikisource-jinshu-8"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "廢帝",
+          "language": "zh",
+          "kind": "original_script"
+        },
+        {
+          "name": "Duke of Haixi",
+          "language": "en",
+          "kind": "title"
+        }
+      ],
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 386
+            }
+          }
+        },
+        {
+          "fact": "knownFor",
+          "text": "Deposed by Huan Wen."
+        }
+      ]
+    },
+    {
+      "id": "person-jin-jianwendi",
+      "type": "Person",
+      "kinds": [
+        "ruler"
+      ],
+      "label": "Jianwendi of Jin",
+      "summary": "Youngest son of Yuandi, set on the throne by Huan Wen at the end of 371 or early in 372; emperor of the Eastern Jin until his death in 372.",
+      "sourceIds": [
+        "src-wikisource-jinshu-9"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "簡文帝",
+          "language": "zh",
+          "kind": "original_script"
+        }
+      ],
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 372
+            }
+          }
+        },
+        {
+          "fact": "knownFor",
+          "text": "Set on the throne by Huan Wen."
+        }
+      ]
+    },
+    {
+      "id": "person-jin-xiaowudi",
+      "type": "Person",
+      "kinds": [
+        "ruler"
+      ],
+      "label": "Xiaowudi of Jin",
+      "summary": "Third son of Jianwendi, emperor of the Eastern Jin from 372 until his sudden death in 396.",
+      "sourceIds": [
+        "src-wikisource-jinshu-9"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "孝武帝",
+          "language": "zh",
+          "kind": "original_script"
+        }
+      ],
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 396
+            }
+          }
+        },
+        {
+          "fact": "knownFor",
+          "text": "Emperor of the Eastern Jin for twenty-four years."
+        }
+      ]
+    },
+    {
+      "id": "person-jin-andi",
+      "type": "Person",
+      "kinds": [
+        "ruler"
+      ],
+      "label": "Andi of Jin",
+      "summary": "Eldest son of Xiaowudi, emperor of the Eastern Jin from 396 until his death at the end of 418 or early in 419, while power passed to the regent Daozi and later to Liu Yu.",
+      "sourceIds": [
+        "src-wikisource-jinshu-10"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "安帝",
+          "language": "zh",
+          "kind": "original_script"
+        }
+      ],
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 418
+            },
+            "latest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 419
+            }
+          }
+        },
+        {
+          "fact": "knownFor",
+          "text": "Emperor while power passed to Liu Yu."
+        }
+      ]
+    },
+    {
+      "id": "person-jin-gongdi",
+      "type": "Person",
+      "kinds": [
+        "ruler"
+      ],
+      "label": "Gongdi of Jin",
+      "summary": "Younger brother of Andi by the same mother and the last emperor of the Jin, enthroned at the end of 418 or early in 419; he gave up the throne to Liu Yu in 420 and was killed in 421.",
+      "sourceIds": [
+        "src-wikisource-jinshu-10"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "恭帝",
+          "language": "zh",
+          "kind": "original_script"
+        }
+      ],
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 421
+            }
+          }
+        },
+        {
+          "fact": "knownFor",
+          "text": "Last emperor of the Jin."
+        }
+      ]
+    },
+    {
+      "id": "person-wei-daowudi",
+      "type": "Person",
+      "kinds": [
+        "ruler"
+      ],
+      "label": "Daowudi of Northern Wei",
+      "summary": "Tuoba Gui, who took the kingship of Dai in 386 and in the same year began to call his state Wei, the founder of the Northern Wei; he died in 409.",
+      "sourceIds": [
+        "src-wikisource-weishu-2"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "道武帝",
+          "language": "zh",
+          "kind": "original_script"
+        },
+        {
+          "name": "Tuoba Gui",
+          "language": "en",
+          "kind": "alternative"
+        }
+      ],
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 409
+            }
+          }
+        },
+        {
+          "fact": "knownFor",
+          "text": "Founder of the Northern Wei."
+        }
+      ]
+    },
+    {
+      "id": "person-wei-mingyuandi",
+      "type": "Person",
+      "kinds": [
+        "ruler"
+      ],
+      "label": "Mingyuandi of Northern Wei",
+      "summary": "Eldest son of Daowudi, who took the throne in 409 after putting down the revolt in which his father died; emperor of the Northern Wei until his death at the end of 423 or early in 424.",
+      "sourceIds": [
+        "src-wikisource-weishu-3"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "明元帝",
+          "language": "zh",
+          "kind": "original_script"
+        }
+      ],
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 423
+            },
+            "latest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 424
+            }
+          }
+        },
+        {
+          "fact": "knownFor",
+          "text": "Second emperor of the Northern Wei."
+        }
+      ]
+    },
+    {
+      "id": "person-wei-taiwudi",
+      "type": "Person",
+      "kinds": [
+        "ruler"
+      ],
+      "label": "Taiwudi of Northern Wei",
+      "summary": "Eldest son of Mingyuandi, emperor of the Northern Wei from the end of 423 or early 424 until his death in 452.",
+      "sourceIds": [
+        "src-wikisource-weishu-4a",
+        "src-wikisource-weishu-4b"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "太武帝",
+          "language": "zh",
+          "kind": "original_script"
+        }
+      ],
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 452
+            }
+          }
+        },
+        {
+          "fact": "knownFor",
+          "text": "Emperor of the Northern Wei for nearly thirty years."
+        }
+      ]
+    },
+    {
+      "id": "person-wei-wenchengdi",
+      "type": "Person",
+      "kinds": [
+        "ruler"
+      ],
+      "label": "Wenchengdi of Northern Wei",
+      "summary": "Grandson of Taiwudi through the crown prince Jingmu, emperor of the Northern Wei from 452 until his death in 465.",
+      "sourceIds": [
+        "src-wikisource-weishu-5"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "文成帝",
+          "language": "zh",
+          "kind": "original_script"
+        }
+      ],
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 465
+            }
+          }
+        },
+        {
+          "fact": "knownFor",
+          "text": "Emperor of the Northern Wei from 452 to 465."
+        }
+      ]
+    },
+    {
+      "id": "person-wei-xianwendi",
+      "type": "Person",
+      "kinds": [
+        "ruler"
+      ],
+      "label": "Xianwendi of Northern Wei",
+      "summary": "Eldest son of Wenchengdi, emperor of the Northern Wei from 465; in 471 he handed the throne to his young son and took the title of Retired Emperor, and he died in 476.",
+      "sourceIds": [
+        "src-wikisource-weishu-6"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "獻文帝",
+          "language": "zh",
+          "kind": "original_script"
+        }
+      ],
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 476
+            }
+          }
+        },
+        {
+          "fact": "knownFor",
+          "text": "Gave up the throne to his son in 471."
+        }
+      ]
+    },
+    {
+      "id": "person-wei-xuanwudi",
+      "type": "Person",
+      "kinds": [
+        "ruler"
+      ],
+      "label": "Xuanwudi of Northern Wei",
+      "summary": "Second son of Xiaowendi, emperor of the Northern Wei from 499 until his death in 515.",
+      "sourceIds": [
+        "src-wikisource-weishu-8"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "宣武帝",
+          "language": "zh",
+          "kind": "original_script"
+        }
+      ],
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 515
+            }
+          }
+        },
+        {
+          "fact": "knownFor",
+          "text": "Emperor of the Northern Wei from 499 to 515."
+        }
+      ]
+    },
+    {
+      "id": "person-wei-xiaomingdi",
+      "type": "Person",
+      "kinds": [
+        "ruler"
+      ],
+      "label": "Xiaomingdi of Northern Wei",
+      "summary": "Second son of Xuanwudi, enthroned as a child in 515; emperor of the Northern Wei until his death in 528.",
+      "sourceIds": [
+        "src-wikisource-weishu-9"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "孝明帝",
+          "language": "zh",
+          "kind": "original_script"
+        }
+      ],
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 528
+            }
+          }
+        },
+        {
+          "fact": "knownFor",
+          "text": "Enthroned as a child in 515."
+        }
+      ]
+    },
+    {
+      "id": "person-shang-waibing",
+      "type": "Person",
+      "kinds": [
+        "ruler"
+      ],
+      "label": "Waibing",
+      "summary": "A Shang king of the traditional list. Younger brother of the crown prince Taiding, made king when Tang died, his elder brother having died before he could reign; three years on the throne.",
+      "sourceIds": [
+        "src-wikisource-shiji-3"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "外丙",
+          "language": "zh",
+          "kind": "original_script"
+        }
+      ],
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "knownFor",
+          "text": "King of the Shang in the traditional list."
+        }
+      ]
+    },
+    {
+      "id": "person-shang-zhongren",
+      "type": "Person",
+      "kinds": [
+        "ruler"
+      ],
+      "label": "Zhongren",
+      "summary": "A Shang king of the traditional list. Younger brother of Waibing and his successor, who reigned four years.",
+      "sourceIds": [
+        "src-wikisource-shiji-3"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "中壬",
+          "language": "zh",
+          "kind": "original_script"
+        }
+      ],
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "knownFor",
+          "text": "King of the Shang in the traditional list."
+        }
+      ]
+    },
+    {
+      "id": "person-shang-taijia",
+      "type": "Person",
+      "kinds": [
+        "ruler"
+      ],
+      "label": "Taijia",
+      "summary": "A Shang king of the traditional list. Son of Taiding and grandson of Tang, set on the throne by the minister Yi Yin, who banished him for misrule and restored him after he reformed; honoured as Taizong.",
+      "sourceIds": [
+        "src-wikisource-shiji-3"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "太甲",
+          "language": "zh",
+          "kind": "original_script"
+        }
+      ],
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "knownFor",
+          "text": "King of the Shang in the traditional list."
+        }
+      ]
+    },
+    {
+      "id": "person-shang-woding",
+      "type": "Person",
+      "kinds": [
+        "ruler"
+      ],
+      "label": "Woding",
+      "summary": "A Shang king of the traditional list. Son of Taijia and his successor, in whose reign Yi Yin died.",
+      "sourceIds": [
+        "src-wikisource-shiji-3"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "沃丁",
+          "language": "zh",
+          "kind": "original_script"
+        }
+      ],
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "knownFor",
+          "text": "King of the Shang in the traditional list."
+        }
+      ]
+    },
+    {
+      "id": "person-shang-taigeng",
+      "type": "Person",
+      "kinds": [
+        "ruler"
+      ],
+      "label": "Taigeng",
+      "summary": "A Shang king of the traditional list. Younger brother of Woding and his successor.",
+      "sourceIds": [
+        "src-wikisource-shiji-3"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "太庚",
+          "language": "zh",
+          "kind": "original_script"
+        }
+      ],
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "knownFor",
+          "text": "King of the Shang in the traditional list."
+        }
+      ]
+    },
+    {
+      "id": "person-shang-xiaojia",
+      "type": "Person",
+      "kinds": [
+        "ruler"
+      ],
+      "label": "Xiaojia",
+      "summary": "A Shang king of the traditional list. Son of Taigeng and his successor.",
+      "sourceIds": [
+        "src-wikisource-shiji-3"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "小甲",
+          "language": "zh",
+          "kind": "original_script"
+        }
+      ],
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "knownFor",
+          "text": "King of the Shang in the traditional list."
+        }
+      ]
+    },
+    {
+      "id": "person-shang-yongji",
+      "type": "Person",
+      "kinds": [
+        "ruler"
+      ],
+      "label": "Yongji",
+      "summary": "A Shang king of the traditional list. Younger brother of Xiaojia and his successor.",
+      "sourceIds": [
+        "src-wikisource-shiji-3"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "雍己",
+          "language": "zh",
+          "kind": "original_script"
+        }
+      ],
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "knownFor",
+          "text": "King of the Shang in the traditional list."
+        }
+      ]
+    },
+    {
+      "id": "person-shang-taiwu",
+      "type": "Person",
+      "kinds": [
+        "ruler"
+      ],
+      "label": "Taiwu",
+      "summary": "A Shang king of the traditional list. Younger brother of Yongji and his successor, under whom the Shang revived; honoured as Zhongzong.",
+      "sourceIds": [
+        "src-wikisource-shiji-3"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "太戊",
+          "language": "zh",
+          "kind": "original_script"
+        }
+      ],
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "knownFor",
+          "text": "King of the Shang in the traditional list."
+        }
+      ]
+    },
+    {
+      "id": "person-shang-zhongding",
+      "type": "Person",
+      "kinds": [
+        "ruler"
+      ],
+      "label": "Zhongding",
+      "summary": "A Shang king of the traditional list. Son of Taiwu and his successor, who moved the capital to Ao.",
+      "sourceIds": [
+        "src-wikisource-shiji-3"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "中丁",
+          "language": "zh",
+          "kind": "original_script"
+        }
+      ],
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "knownFor",
+          "text": "King of the Shang in the traditional list."
+        }
+      ]
+    },
+    {
+      "id": "person-shang-wairen",
+      "type": "Person",
+      "kinds": [
+        "ruler"
+      ],
+      "label": "Wairen",
+      "summary": "A Shang king of the traditional list. Younger brother of Zhongding and his successor.",
+      "sourceIds": [
+        "src-wikisource-shiji-3"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "外壬",
+          "language": "zh",
+          "kind": "original_script"
+        }
+      ],
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "knownFor",
+          "text": "King of the Shang in the traditional list."
+        }
+      ]
+    },
+    {
+      "id": "person-shang-hedanjia",
+      "type": "Person",
+      "kinds": [
+        "ruler"
+      ],
+      "label": "Hedanjia",
+      "summary": "A Shang king of the traditional list. Younger brother of Wairen and his successor, who lived at Xiang.",
+      "sourceIds": [
+        "src-wikisource-shiji-3"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "河亶甲",
+          "language": "zh",
+          "kind": "original_script"
+        }
+      ],
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "knownFor",
+          "text": "King of the Shang in the traditional list."
+        }
+      ]
+    },
+    {
+      "id": "person-shang-zuyi",
+      "type": "Person",
+      "kinds": [
+        "ruler"
+      ],
+      "label": "Zuyi",
+      "summary": "A Shang king of the traditional list. Son of Hedanjia and his successor, who moved to Xing and under whom the Shang revived.",
+      "sourceIds": [
+        "src-wikisource-shiji-3"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "祖乙",
+          "language": "zh",
+          "kind": "original_script"
+        }
+      ],
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "knownFor",
+          "text": "King of the Shang in the traditional list."
+        }
+      ]
+    },
+    {
+      "id": "person-shang-zuxin",
+      "type": "Person",
+      "kinds": [
+        "ruler"
+      ],
+      "label": "Zuxin",
+      "summary": "A Shang king of the traditional list. Son of Zuyi and his successor.",
+      "sourceIds": [
+        "src-wikisource-shiji-3"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "祖辛",
+          "language": "zh",
+          "kind": "original_script"
+        }
+      ],
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "knownFor",
+          "text": "King of the Shang in the traditional list."
+        }
+      ]
+    },
+    {
+      "id": "person-shang-wojia",
+      "type": "Person",
+      "kinds": [
+        "ruler"
+      ],
+      "label": "Wojia",
+      "summary": "A Shang king of the traditional list. Younger brother of Zuxin and his successor.",
+      "sourceIds": [
+        "src-wikisource-shiji-3"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "沃甲",
+          "language": "zh",
+          "kind": "original_script"
+        }
+      ],
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "knownFor",
+          "text": "King of the Shang in the traditional list."
+        }
+      ]
+    },
+    {
+      "id": "person-shang-zuding",
+      "type": "Person",
+      "kinds": [
+        "ruler"
+      ],
+      "label": "Zuding",
+      "summary": "A Shang king of the traditional list. Son of Zuxin, who followed his uncle Wojia on the throne.",
+      "sourceIds": [
+        "src-wikisource-shiji-3"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "祖丁",
+          "language": "zh",
+          "kind": "original_script"
+        }
+      ],
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "knownFor",
+          "text": "King of the Shang in the traditional list."
+        }
+      ]
+    },
+    {
+      "id": "person-shang-nangeng",
+      "type": "Person",
+      "kinds": [
+        "ruler"
+      ],
+      "label": "Nangeng",
+      "summary": "A Shang king of the traditional list. Son of Wojia, who followed his cousin Zuding on the throne.",
+      "sourceIds": [
+        "src-wikisource-shiji-3"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "南庚",
+          "language": "zh",
+          "kind": "original_script"
+        }
+      ],
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "knownFor",
+          "text": "King of the Shang in the traditional list."
+        }
+      ]
+    },
+    {
+      "id": "person-shang-yangjia",
+      "type": "Person",
+      "kinds": [
+        "ruler"
+      ],
+      "label": "Yangjia",
+      "summary": "A Shang king of the traditional list. Son of Zuding, who followed Nangeng on the throne and was succeeded by his younger brother Pangeng.",
+      "sourceIds": [
+        "src-wikisource-shiji-3"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "陽甲",
+          "language": "zh",
+          "kind": "original_script"
+        }
+      ],
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "knownFor",
+          "text": "King of the Shang in the traditional list."
+        }
+      ]
     }
   ],
   "relations": [
@@ -17520,7 +19415,8 @@
       "directionality": "directed",
       "label": "Emperor",
       "sourceIds": [
-        "src-britannica-history-of-china-tang"
+        "src-britannica-history-of-china-tang",
+        "src-wikisource-xin-tangshu-8"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -17540,7 +19436,12 @@
           }
         },
         "end": {
-          "state": "unknown"
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 846
+          }
         },
         "continuity": "notAsserted"
       },
@@ -19634,6 +21535,3428 @@
         "on": "2026-11-29",
         "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
       },
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-tang-muzong-holder-of-tang-emperor",
+      "from": "person-tang-muzong",
+      "to": "office-tang-emperor",
+      "type": "holderOf",
+      "directionality": "directed",
+      "label": "Emperor",
+      "note": "Years converted from the reign eras of the New Book of Tang.",
+      "sourceIds": [
+        "src-wikisource-xin-tangshu-8"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "time": {
+        "kind": "period",
+        "start": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 820
+          }
+        },
+        "end": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 824
+          }
+        },
+        "continuity": "notAsserted"
+      },
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-tang-jingzong-holder-of-tang-emperor",
+      "from": "person-tang-jingzong",
+      "to": "office-tang-emperor",
+      "type": "holderOf",
+      "directionality": "directed",
+      "label": "Emperor",
+      "note": "Years converted from the reign eras of the New Book of Tang.",
+      "sourceIds": [
+        "src-wikisource-xin-tangshu-8"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "time": {
+        "kind": "period",
+        "start": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 824
+          }
+        },
+        "end": {
+          "state": "between",
+          "earliest": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 826
+          },
+          "latest": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 827
+          }
+        },
+        "continuity": "notAsserted"
+      },
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-tang-xuanzong-ii-holder-of-tang-emperor",
+      "from": "person-tang-xuanzong-ii",
+      "to": "office-tang-emperor",
+      "type": "holderOf",
+      "directionality": "directed",
+      "label": "Emperor",
+      "note": "Years converted from the reign eras of the New Book of Tang.",
+      "sourceIds": [
+        "src-wikisource-xin-tangshu-8"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "time": {
+        "kind": "period",
+        "start": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 846
+          }
+        },
+        "end": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 859
+          }
+        },
+        "continuity": "notAsserted"
+      },
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-tang-muzong-member-of-tang",
+      "from": "person-tang-muzong",
+      "to": "dynasty-tang",
+      "type": "memberOf",
+      "directionality": "directed",
+      "label": "Member of the house",
+      "sourceIds": [
+        "src-wikisource-xin-tangshu-8"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-tang-jingzong-member-of-tang",
+      "from": "person-tang-jingzong",
+      "to": "dynasty-tang",
+      "type": "memberOf",
+      "directionality": "directed",
+      "label": "Member of the house",
+      "sourceIds": [
+        "src-wikisource-xin-tangshu-8"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-tang-xuanzong-ii-member-of-tang",
+      "from": "person-tang-xuanzong-ii",
+      "to": "dynasty-tang",
+      "type": "memberOf",
+      "directionality": "directed",
+      "label": "Member of the house",
+      "sourceIds": [
+        "src-wikisource-xin-tangshu-8"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-tang-muzong-successor-of-tang-xianzong",
+      "from": "person-tang-muzong",
+      "to": "person-tang-xianzong",
+      "type": "successorOf",
+      "directionality": "directed",
+      "label": "Successor of",
+      "sourceIds": [
+        "src-wikisource-xin-tangshu-8"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-tang-jingzong-successor-of-tang-muzong",
+      "from": "person-tang-jingzong",
+      "to": "person-tang-muzong",
+      "type": "successorOf",
+      "directionality": "directed",
+      "label": "Successor of",
+      "sourceIds": [
+        "src-wikisource-xin-tangshu-8"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-tang-wenzong-successor-of-tang-jingzong",
+      "from": "person-tang-wenzong",
+      "to": "person-tang-jingzong",
+      "type": "successorOf",
+      "directionality": "directed",
+      "label": "Successor of",
+      "sourceIds": [
+        "src-wikisource-xin-tangshu-8"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-tang-xuanzong-ii-successor-of-tang-wuzong",
+      "from": "person-tang-xuanzong-ii",
+      "to": "person-tang-wuzong",
+      "type": "successorOf",
+      "directionality": "directed",
+      "label": "Successor of",
+      "sourceIds": [
+        "src-wikisource-xin-tangshu-8"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-tang-yizong-successor-of-tang-xuanzong-ii",
+      "from": "person-tang-yizong",
+      "to": "person-tang-xuanzong-ii",
+      "type": "successorOf",
+      "directionality": "directed",
+      "label": "Successor of",
+      "sourceIds": [
+        "src-wikisource-xin-tangshu-9"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-tang-xianzong-parent-of-tang-muzong",
+      "from": "person-tang-xianzong",
+      "to": "person-tang-muzong",
+      "type": "parentOf",
+      "directionality": "directed",
+      "label": "Father of",
+      "sourceIds": [
+        "src-wikisource-xin-tangshu-8"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-tang-muzong-parent-of-tang-jingzong",
+      "from": "person-tang-muzong",
+      "to": "person-tang-jingzong",
+      "type": "parentOf",
+      "directionality": "directed",
+      "label": "Father of",
+      "sourceIds": [
+        "src-wikisource-xin-tangshu-8"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-tang-muzong-parent-of-tang-wenzong",
+      "from": "person-tang-muzong",
+      "to": "person-tang-wenzong",
+      "type": "parentOf",
+      "directionality": "directed",
+      "label": "Father of",
+      "sourceIds": [
+        "src-wikisource-xin-tangshu-8"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-tang-muzong-parent-of-tang-wuzong",
+      "from": "person-tang-muzong",
+      "to": "person-tang-wuzong",
+      "type": "parentOf",
+      "directionality": "directed",
+      "label": "Father of",
+      "sourceIds": [
+        "src-wikisource-xin-tangshu-8"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-tang-xianzong-parent-of-tang-xuanzong-ii",
+      "from": "person-tang-xianzong",
+      "to": "person-tang-xuanzong-ii",
+      "type": "parentOf",
+      "directionality": "directed",
+      "label": "Father of",
+      "sourceIds": [
+        "src-wikisource-xin-tangshu-8"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-tang-xuanzong-ii-parent-of-tang-yizong",
+      "from": "person-tang-xuanzong-ii",
+      "to": "person-tang-yizong",
+      "type": "parentOf",
+      "directionality": "directed",
+      "label": "Father of",
+      "sourceIds": [
+        "src-wikisource-xin-tangshu-9"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-jin-huidi-holder-of-jin-emperor",
+      "from": "person-jin-huidi",
+      "to": "office-jin-emperor",
+      "type": "holderOf",
+      "directionality": "directed",
+      "label": "Emperor",
+      "note": "Years converted from the reign eras of the Book of Jin.",
+      "sourceIds": [
+        "src-wikisource-jinshu-4"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "time": {
+        "kind": "period",
+        "start": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 290
+          }
+        },
+        "end": {
+          "state": "between",
+          "earliest": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 306
+          },
+          "latest": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 307
+          }
+        },
+        "continuity": "notAsserted"
+      },
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-jin-huaidi-holder-of-jin-emperor",
+      "from": "person-jin-huaidi",
+      "to": "office-jin-emperor",
+      "type": "holderOf",
+      "directionality": "directed",
+      "label": "Emperor",
+      "note": "Years converted from the reign eras of the Book of Jin.",
+      "sourceIds": [
+        "src-wikisource-jinshu-5"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "time": {
+        "kind": "period",
+        "start": {
+          "state": "between",
+          "earliest": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 306
+          },
+          "latest": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 307
+          }
+        },
+        "end": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 313
+          }
+        },
+        "continuity": "notAsserted"
+      },
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-jin-mindi-holder-of-jin-emperor",
+      "from": "person-jin-mindi",
+      "to": "office-jin-emperor",
+      "type": "holderOf",
+      "directionality": "directed",
+      "label": "Emperor",
+      "note": "Years converted from the reign eras of the Book of Jin.",
+      "sourceIds": [
+        "src-wikisource-jinshu-5",
+        "src-britannica-jin-dynasty"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "time": {
+        "kind": "period",
+        "start": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 313
+          }
+        },
+        "end": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 316
+          }
+        },
+        "continuity": "notAsserted"
+      },
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-jin-yuandi-holder-of-jin-emperor",
+      "from": "person-jin-yuandi",
+      "to": "office-jin-emperor",
+      "type": "holderOf",
+      "directionality": "directed",
+      "label": "Emperor",
+      "note": "Years converted from the reign eras of the Book of Jin.",
+      "sourceIds": [
+        "src-wikisource-jinshu-6"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "time": {
+        "kind": "period",
+        "start": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 318
+          }
+        },
+        "end": {
+          "state": "between",
+          "earliest": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 322
+          },
+          "latest": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 323
+          }
+        },
+        "continuity": "notAsserted"
+      },
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-jin-mingdi-holder-of-jin-emperor",
+      "from": "person-jin-mingdi",
+      "to": "office-jin-emperor",
+      "type": "holderOf",
+      "directionality": "directed",
+      "label": "Emperor",
+      "note": "Years converted from the reign eras of the Book of Jin.",
+      "sourceIds": [
+        "src-wikisource-jinshu-6"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "time": {
+        "kind": "period",
+        "start": {
+          "state": "between",
+          "earliest": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 322
+          },
+          "latest": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 323
+          }
+        },
+        "end": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 325
+          }
+        },
+        "continuity": "notAsserted"
+      },
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-jin-chengdi-holder-of-jin-emperor",
+      "from": "person-jin-chengdi",
+      "to": "office-jin-emperor",
+      "type": "holderOf",
+      "directionality": "directed",
+      "label": "Emperor",
+      "note": "Years converted from the reign eras of the Book of Jin.",
+      "sourceIds": [
+        "src-wikisource-jinshu-7"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "time": {
+        "kind": "period",
+        "start": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 325
+          }
+        },
+        "end": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 342
+          }
+        },
+        "continuity": "notAsserted"
+      },
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-jin-kangdi-holder-of-jin-emperor",
+      "from": "person-jin-kangdi",
+      "to": "office-jin-emperor",
+      "type": "holderOf",
+      "directionality": "directed",
+      "label": "Emperor",
+      "note": "Years converted from the reign eras of the Book of Jin.",
+      "sourceIds": [
+        "src-wikisource-jinshu-7"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "time": {
+        "kind": "period",
+        "start": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 342
+          }
+        },
+        "end": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 344
+          }
+        },
+        "continuity": "notAsserted"
+      },
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-jin-mudi-holder-of-jin-emperor",
+      "from": "person-jin-mudi",
+      "to": "office-jin-emperor",
+      "type": "holderOf",
+      "directionality": "directed",
+      "label": "Emperor",
+      "note": "Years converted from the reign eras of the Book of Jin.",
+      "sourceIds": [
+        "src-wikisource-jinshu-8"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "time": {
+        "kind": "period",
+        "start": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 344
+          }
+        },
+        "end": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 361
+          }
+        },
+        "continuity": "notAsserted"
+      },
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-jin-aidi-holder-of-jin-emperor",
+      "from": "person-jin-aidi",
+      "to": "office-jin-emperor",
+      "type": "holderOf",
+      "directionality": "directed",
+      "label": "Emperor",
+      "note": "Years converted from the reign eras of the Book of Jin.",
+      "sourceIds": [
+        "src-wikisource-jinshu-8"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "time": {
+        "kind": "period",
+        "start": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 361
+          }
+        },
+        "end": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 365
+          }
+        },
+        "continuity": "notAsserted"
+      },
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-jin-feidi-holder-of-jin-emperor",
+      "from": "person-jin-feidi",
+      "to": "office-jin-emperor",
+      "type": "holderOf",
+      "directionality": "directed",
+      "label": "Emperor",
+      "note": "Years converted from the reign eras of the Book of Jin.",
+      "sourceIds": [
+        "src-wikisource-jinshu-8"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "time": {
+        "kind": "period",
+        "start": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 365
+          }
+        },
+        "end": {
+          "state": "between",
+          "earliest": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 371
+          },
+          "latest": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 372
+          }
+        },
+        "continuity": "notAsserted"
+      },
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-jin-jianwendi-holder-of-jin-emperor",
+      "from": "person-jin-jianwendi",
+      "to": "office-jin-emperor",
+      "type": "holderOf",
+      "directionality": "directed",
+      "label": "Emperor",
+      "note": "Years converted from the reign eras of the Book of Jin.",
+      "sourceIds": [
+        "src-wikisource-jinshu-9"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "time": {
+        "kind": "period",
+        "start": {
+          "state": "between",
+          "earliest": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 371
+          },
+          "latest": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 372
+          }
+        },
+        "end": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 372
+          }
+        },
+        "continuity": "notAsserted"
+      },
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-jin-xiaowudi-holder-of-jin-emperor",
+      "from": "person-jin-xiaowudi",
+      "to": "office-jin-emperor",
+      "type": "holderOf",
+      "directionality": "directed",
+      "label": "Emperor",
+      "note": "Years converted from the reign eras of the Book of Jin.",
+      "sourceIds": [
+        "src-wikisource-jinshu-9"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "time": {
+        "kind": "period",
+        "start": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 372
+          }
+        },
+        "end": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 396
+          }
+        },
+        "continuity": "notAsserted"
+      },
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-jin-andi-holder-of-jin-emperor",
+      "from": "person-jin-andi",
+      "to": "office-jin-emperor",
+      "type": "holderOf",
+      "directionality": "directed",
+      "label": "Emperor",
+      "note": "Years converted from the reign eras of the Book of Jin.",
+      "sourceIds": [
+        "src-wikisource-jinshu-10"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "time": {
+        "kind": "period",
+        "start": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 396
+          }
+        },
+        "end": {
+          "state": "between",
+          "earliest": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 418
+          },
+          "latest": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 419
+          }
+        },
+        "continuity": "notAsserted"
+      },
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-jin-gongdi-holder-of-jin-emperor",
+      "from": "person-jin-gongdi",
+      "to": "office-jin-emperor",
+      "type": "holderOf",
+      "directionality": "directed",
+      "label": "Emperor",
+      "note": "Years converted from the reign eras of the Book of Jin.",
+      "sourceIds": [
+        "src-wikisource-jinshu-10"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "time": {
+        "kind": "period",
+        "start": {
+          "state": "between",
+          "earliest": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 418
+          },
+          "latest": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 419
+          }
+        },
+        "end": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 420
+          }
+        },
+        "continuity": "notAsserted"
+      },
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-jin-huidi-member-of-jin",
+      "from": "person-jin-huidi",
+      "to": "dynasty-jin",
+      "type": "memberOf",
+      "directionality": "directed",
+      "label": "Member of the house",
+      "sourceIds": [
+        "src-wikisource-jinshu-4"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-jin-huaidi-member-of-jin",
+      "from": "person-jin-huaidi",
+      "to": "dynasty-jin",
+      "type": "memberOf",
+      "directionality": "directed",
+      "label": "Member of the house",
+      "sourceIds": [
+        "src-wikisource-jinshu-5"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-jin-mindi-member-of-jin",
+      "from": "person-jin-mindi",
+      "to": "dynasty-jin",
+      "type": "memberOf",
+      "directionality": "directed",
+      "label": "Member of the house",
+      "sourceIds": [
+        "src-wikisource-jinshu-5"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-jin-yuandi-member-of-jin",
+      "from": "person-jin-yuandi",
+      "to": "dynasty-jin",
+      "type": "memberOf",
+      "directionality": "directed",
+      "label": "Member of the house",
+      "sourceIds": [
+        "src-wikisource-jinshu-6"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-jin-mingdi-member-of-jin",
+      "from": "person-jin-mingdi",
+      "to": "dynasty-jin",
+      "type": "memberOf",
+      "directionality": "directed",
+      "label": "Member of the house",
+      "sourceIds": [
+        "src-wikisource-jinshu-6"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-jin-chengdi-member-of-jin",
+      "from": "person-jin-chengdi",
+      "to": "dynasty-jin",
+      "type": "memberOf",
+      "directionality": "directed",
+      "label": "Member of the house",
+      "sourceIds": [
+        "src-wikisource-jinshu-7"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-jin-kangdi-member-of-jin",
+      "from": "person-jin-kangdi",
+      "to": "dynasty-jin",
+      "type": "memberOf",
+      "directionality": "directed",
+      "label": "Member of the house",
+      "sourceIds": [
+        "src-wikisource-jinshu-7"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-jin-mudi-member-of-jin",
+      "from": "person-jin-mudi",
+      "to": "dynasty-jin",
+      "type": "memberOf",
+      "directionality": "directed",
+      "label": "Member of the house",
+      "sourceIds": [
+        "src-wikisource-jinshu-8"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-jin-aidi-member-of-jin",
+      "from": "person-jin-aidi",
+      "to": "dynasty-jin",
+      "type": "memberOf",
+      "directionality": "directed",
+      "label": "Member of the house",
+      "sourceIds": [
+        "src-wikisource-jinshu-8"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-jin-feidi-member-of-jin",
+      "from": "person-jin-feidi",
+      "to": "dynasty-jin",
+      "type": "memberOf",
+      "directionality": "directed",
+      "label": "Member of the house",
+      "sourceIds": [
+        "src-wikisource-jinshu-8"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-jin-jianwendi-member-of-jin",
+      "from": "person-jin-jianwendi",
+      "to": "dynasty-jin",
+      "type": "memberOf",
+      "directionality": "directed",
+      "label": "Member of the house",
+      "sourceIds": [
+        "src-wikisource-jinshu-9"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-jin-xiaowudi-member-of-jin",
+      "from": "person-jin-xiaowudi",
+      "to": "dynasty-jin",
+      "type": "memberOf",
+      "directionality": "directed",
+      "label": "Member of the house",
+      "sourceIds": [
+        "src-wikisource-jinshu-9"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-jin-andi-member-of-jin",
+      "from": "person-jin-andi",
+      "to": "dynasty-jin",
+      "type": "memberOf",
+      "directionality": "directed",
+      "label": "Member of the house",
+      "sourceIds": [
+        "src-wikisource-jinshu-10"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-jin-gongdi-member-of-jin",
+      "from": "person-jin-gongdi",
+      "to": "dynasty-jin",
+      "type": "memberOf",
+      "directionality": "directed",
+      "label": "Member of the house",
+      "sourceIds": [
+        "src-wikisource-jinshu-10"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-jin-huidi-successor-of-jin-wudi",
+      "from": "person-jin-huidi",
+      "to": "person-jin-wudi",
+      "type": "successorOf",
+      "directionality": "directed",
+      "label": "Successor of",
+      "sourceIds": [
+        "src-wikisource-jinshu-4"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-jin-huaidi-successor-of-jin-huidi",
+      "from": "person-jin-huaidi",
+      "to": "person-jin-huidi",
+      "type": "successorOf",
+      "directionality": "directed",
+      "label": "Successor of",
+      "sourceIds": [
+        "src-wikisource-jinshu-5"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-jin-mindi-successor-of-jin-huaidi",
+      "from": "person-jin-mindi",
+      "to": "person-jin-huaidi",
+      "type": "successorOf",
+      "directionality": "directed",
+      "label": "Successor of",
+      "sourceIds": [
+        "src-wikisource-jinshu-5"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-jin-yuandi-successor-of-jin-mindi",
+      "from": "person-jin-yuandi",
+      "to": "person-jin-mindi",
+      "type": "successorOf",
+      "directionality": "directed",
+      "label": "Successor of",
+      "sourceIds": [
+        "src-wikisource-jinshu-6"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-jin-mingdi-successor-of-jin-yuandi",
+      "from": "person-jin-mingdi",
+      "to": "person-jin-yuandi",
+      "type": "successorOf",
+      "directionality": "directed",
+      "label": "Successor of",
+      "sourceIds": [
+        "src-wikisource-jinshu-6"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-jin-chengdi-successor-of-jin-mingdi",
+      "from": "person-jin-chengdi",
+      "to": "person-jin-mingdi",
+      "type": "successorOf",
+      "directionality": "directed",
+      "label": "Successor of",
+      "sourceIds": [
+        "src-wikisource-jinshu-7"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-jin-kangdi-successor-of-jin-chengdi",
+      "from": "person-jin-kangdi",
+      "to": "person-jin-chengdi",
+      "type": "successorOf",
+      "directionality": "directed",
+      "label": "Successor of",
+      "sourceIds": [
+        "src-wikisource-jinshu-7"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-jin-mudi-successor-of-jin-kangdi",
+      "from": "person-jin-mudi",
+      "to": "person-jin-kangdi",
+      "type": "successorOf",
+      "directionality": "directed",
+      "label": "Successor of",
+      "sourceIds": [
+        "src-wikisource-jinshu-8"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-jin-aidi-successor-of-jin-mudi",
+      "from": "person-jin-aidi",
+      "to": "person-jin-mudi",
+      "type": "successorOf",
+      "directionality": "directed",
+      "label": "Successor of",
+      "sourceIds": [
+        "src-wikisource-jinshu-8"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-jin-feidi-successor-of-jin-aidi",
+      "from": "person-jin-feidi",
+      "to": "person-jin-aidi",
+      "type": "successorOf",
+      "directionality": "directed",
+      "label": "Successor of",
+      "sourceIds": [
+        "src-wikisource-jinshu-8"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-jin-jianwendi-successor-of-jin-feidi",
+      "from": "person-jin-jianwendi",
+      "to": "person-jin-feidi",
+      "type": "successorOf",
+      "directionality": "directed",
+      "label": "Successor of",
+      "sourceIds": [
+        "src-wikisource-jinshu-9"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-jin-xiaowudi-successor-of-jin-jianwendi",
+      "from": "person-jin-xiaowudi",
+      "to": "person-jin-jianwendi",
+      "type": "successorOf",
+      "directionality": "directed",
+      "label": "Successor of",
+      "sourceIds": [
+        "src-wikisource-jinshu-9"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-jin-andi-successor-of-jin-xiaowudi",
+      "from": "person-jin-andi",
+      "to": "person-jin-xiaowudi",
+      "type": "successorOf",
+      "directionality": "directed",
+      "label": "Successor of",
+      "sourceIds": [
+        "src-wikisource-jinshu-10"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-jin-gongdi-successor-of-jin-andi",
+      "from": "person-jin-gongdi",
+      "to": "person-jin-andi",
+      "type": "successorOf",
+      "directionality": "directed",
+      "label": "Successor of",
+      "sourceIds": [
+        "src-wikisource-jinshu-10"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-jin-wudi-parent-of-jin-huidi",
+      "from": "person-jin-wudi",
+      "to": "person-jin-huidi",
+      "type": "parentOf",
+      "directionality": "directed",
+      "label": "Father of",
+      "sourceIds": [
+        "src-wikisource-jinshu-4"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-jin-wudi-parent-of-jin-huaidi",
+      "from": "person-jin-wudi",
+      "to": "person-jin-huaidi",
+      "type": "parentOf",
+      "directionality": "directed",
+      "label": "Father of",
+      "sourceIds": [
+        "src-wikisource-jinshu-5"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-jin-yuandi-parent-of-jin-mingdi",
+      "from": "person-jin-yuandi",
+      "to": "person-jin-mingdi",
+      "type": "parentOf",
+      "directionality": "directed",
+      "label": "Father of",
+      "sourceIds": [
+        "src-wikisource-jinshu-6"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-jin-mingdi-parent-of-jin-chengdi",
+      "from": "person-jin-mingdi",
+      "to": "person-jin-chengdi",
+      "type": "parentOf",
+      "directionality": "directed",
+      "label": "Father of",
+      "sourceIds": [
+        "src-wikisource-jinshu-7"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-jin-kangdi-parent-of-jin-mudi",
+      "from": "person-jin-kangdi",
+      "to": "person-jin-mudi",
+      "type": "parentOf",
+      "directionality": "directed",
+      "label": "Father of",
+      "sourceIds": [
+        "src-wikisource-jinshu-8"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-jin-chengdi-parent-of-jin-aidi",
+      "from": "person-jin-chengdi",
+      "to": "person-jin-aidi",
+      "type": "parentOf",
+      "directionality": "directed",
+      "label": "Father of",
+      "sourceIds": [
+        "src-wikisource-jinshu-8"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-jin-yuandi-parent-of-jin-jianwendi",
+      "from": "person-jin-yuandi",
+      "to": "person-jin-jianwendi",
+      "type": "parentOf",
+      "directionality": "directed",
+      "label": "Father of",
+      "sourceIds": [
+        "src-wikisource-jinshu-9"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-jin-jianwendi-parent-of-jin-xiaowudi",
+      "from": "person-jin-jianwendi",
+      "to": "person-jin-xiaowudi",
+      "type": "parentOf",
+      "directionality": "directed",
+      "label": "Father of",
+      "sourceIds": [
+        "src-wikisource-jinshu-9"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-jin-xiaowudi-parent-of-jin-andi",
+      "from": "person-jin-xiaowudi",
+      "to": "person-jin-andi",
+      "type": "parentOf",
+      "directionality": "directed",
+      "label": "Father of",
+      "sourceIds": [
+        "src-wikisource-jinshu-10"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-jin-kangdi-sibling-of-jin-chengdi",
+      "from": "person-jin-kangdi",
+      "to": "person-jin-chengdi",
+      "type": "siblingOf",
+      "directionality": "symmetric",
+      "label": "Brother of",
+      "sourceIds": [
+        "src-wikisource-jinshu-7"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-jin-feidi-sibling-of-jin-aidi",
+      "from": "person-jin-feidi",
+      "to": "person-jin-aidi",
+      "type": "siblingOf",
+      "directionality": "symmetric",
+      "label": "Brother of",
+      "sourceIds": [
+        "src-wikisource-jinshu-8"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-jin-gongdi-sibling-of-jin-andi",
+      "from": "person-jin-gongdi",
+      "to": "person-jin-andi",
+      "type": "siblingOf",
+      "directionality": "symmetric",
+      "label": "Brother of",
+      "sourceIds": [
+        "src-wikisource-jinshu-10"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-wei-mingyuandi-holder-of-northern-wei-emperor",
+      "from": "person-wei-mingyuandi",
+      "to": "office-northern-wei-emperor",
+      "type": "holderOf",
+      "directionality": "directed",
+      "label": "Emperor",
+      "note": "Years converted from the reign eras of the Book of Wei.",
+      "sourceIds": [
+        "src-wikisource-weishu-3"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "time": {
+        "kind": "period",
+        "start": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 409
+          }
+        },
+        "end": {
+          "state": "between",
+          "earliest": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 423
+          },
+          "latest": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 424
+          }
+        },
+        "continuity": "notAsserted"
+      },
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-wei-taiwudi-holder-of-northern-wei-emperor",
+      "from": "person-wei-taiwudi",
+      "to": "office-northern-wei-emperor",
+      "type": "holderOf",
+      "directionality": "directed",
+      "label": "Emperor",
+      "note": "Years converted from the reign eras of the Book of Wei.",
+      "sourceIds": [
+        "src-wikisource-weishu-4a",
+        "src-wikisource-weishu-4b"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "time": {
+        "kind": "period",
+        "start": {
+          "state": "between",
+          "earliest": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 423
+          },
+          "latest": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 424
+          }
+        },
+        "end": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 452
+          }
+        },
+        "continuity": "notAsserted"
+      },
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-wei-wenchengdi-holder-of-northern-wei-emperor",
+      "from": "person-wei-wenchengdi",
+      "to": "office-northern-wei-emperor",
+      "type": "holderOf",
+      "directionality": "directed",
+      "label": "Emperor",
+      "note": "Years converted from the reign eras of the Book of Wei.",
+      "sourceIds": [
+        "src-wikisource-weishu-5"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "time": {
+        "kind": "period",
+        "start": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 452
+          }
+        },
+        "end": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 465
+          }
+        },
+        "continuity": "notAsserted"
+      },
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-wei-xianwendi-holder-of-northern-wei-emperor",
+      "from": "person-wei-xianwendi",
+      "to": "office-northern-wei-emperor",
+      "type": "holderOf",
+      "directionality": "directed",
+      "label": "Emperor",
+      "note": "Years converted from the reign eras of the Book of Wei.",
+      "sourceIds": [
+        "src-wikisource-weishu-6"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "time": {
+        "kind": "period",
+        "start": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 465
+          }
+        },
+        "end": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 471
+          }
+        },
+        "continuity": "notAsserted"
+      },
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-wei-xuanwudi-holder-of-northern-wei-emperor",
+      "from": "person-wei-xuanwudi",
+      "to": "office-northern-wei-emperor",
+      "type": "holderOf",
+      "directionality": "directed",
+      "label": "Emperor",
+      "note": "Years converted from the reign eras of the Book of Wei.",
+      "sourceIds": [
+        "src-wikisource-weishu-8"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "time": {
+        "kind": "period",
+        "start": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 499
+          }
+        },
+        "end": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 515
+          }
+        },
+        "continuity": "notAsserted"
+      },
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-wei-xiaomingdi-holder-of-northern-wei-emperor",
+      "from": "person-wei-xiaomingdi",
+      "to": "office-northern-wei-emperor",
+      "type": "holderOf",
+      "directionality": "directed",
+      "label": "Emperor",
+      "note": "Years converted from the reign eras of the Book of Wei.",
+      "sourceIds": [
+        "src-wikisource-weishu-9"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "time": {
+        "kind": "period",
+        "start": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 515
+          }
+        },
+        "end": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 528
+          }
+        },
+        "continuity": "notAsserted"
+      },
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-wei-daowudi-member-of-northern-wei",
+      "from": "person-wei-daowudi",
+      "to": "dynasty-northern-wei",
+      "type": "memberOf",
+      "directionality": "directed",
+      "label": "Member of the house",
+      "sourceIds": [
+        "src-wikisource-weishu-2"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-wei-mingyuandi-member-of-northern-wei",
+      "from": "person-wei-mingyuandi",
+      "to": "dynasty-northern-wei",
+      "type": "memberOf",
+      "directionality": "directed",
+      "label": "Member of the house",
+      "sourceIds": [
+        "src-wikisource-weishu-3"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-wei-taiwudi-member-of-northern-wei",
+      "from": "person-wei-taiwudi",
+      "to": "dynasty-northern-wei",
+      "type": "memberOf",
+      "directionality": "directed",
+      "label": "Member of the house",
+      "sourceIds": [
+        "src-wikisource-weishu-4a"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-wei-wenchengdi-member-of-northern-wei",
+      "from": "person-wei-wenchengdi",
+      "to": "dynasty-northern-wei",
+      "type": "memberOf",
+      "directionality": "directed",
+      "label": "Member of the house",
+      "sourceIds": [
+        "src-wikisource-weishu-5"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-wei-xianwendi-member-of-northern-wei",
+      "from": "person-wei-xianwendi",
+      "to": "dynasty-northern-wei",
+      "type": "memberOf",
+      "directionality": "directed",
+      "label": "Member of the house",
+      "sourceIds": [
+        "src-wikisource-weishu-6"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-wei-xuanwudi-member-of-northern-wei",
+      "from": "person-wei-xuanwudi",
+      "to": "dynasty-northern-wei",
+      "type": "memberOf",
+      "directionality": "directed",
+      "label": "Member of the house",
+      "sourceIds": [
+        "src-wikisource-weishu-8"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-wei-xiaomingdi-member-of-northern-wei",
+      "from": "person-wei-xiaomingdi",
+      "to": "dynasty-northern-wei",
+      "type": "memberOf",
+      "directionality": "directed",
+      "label": "Member of the house",
+      "sourceIds": [
+        "src-wikisource-weishu-9"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-wei-daowudi-founder-of-northern-wei",
+      "from": "person-wei-daowudi",
+      "to": "dynasty-northern-wei",
+      "type": "founderOf",
+      "directionality": "directed",
+      "label": "Founder of",
+      "sourceIds": [
+        "src-wikisource-weishu-2",
+        "src-wikisource-jinshu-9"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-wei-mingyuandi-successor-of-wei-daowudi",
+      "from": "person-wei-mingyuandi",
+      "to": "person-wei-daowudi",
+      "type": "successorOf",
+      "directionality": "directed",
+      "label": "Successor of",
+      "sourceIds": [
+        "src-wikisource-weishu-3"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-wei-taiwudi-successor-of-wei-mingyuandi",
+      "from": "person-wei-taiwudi",
+      "to": "person-wei-mingyuandi",
+      "type": "successorOf",
+      "directionality": "directed",
+      "label": "Successor of",
+      "sourceIds": [
+        "src-wikisource-weishu-4a"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-wei-xianwendi-successor-of-wei-wenchengdi",
+      "from": "person-wei-xianwendi",
+      "to": "person-wei-wenchengdi",
+      "type": "successorOf",
+      "directionality": "directed",
+      "label": "Successor of",
+      "sourceIds": [
+        "src-wikisource-weishu-6"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-wei-xiaowendi-successor-of-wei-xianwendi",
+      "from": "person-wei-xiaowendi",
+      "to": "person-wei-xianwendi",
+      "type": "successorOf",
+      "directionality": "directed",
+      "label": "Successor of",
+      "sourceIds": [
+        "src-wikisource-weishu-6"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-wei-xuanwudi-successor-of-wei-xiaowendi",
+      "from": "person-wei-xuanwudi",
+      "to": "person-wei-xiaowendi",
+      "type": "successorOf",
+      "directionality": "directed",
+      "label": "Successor of",
+      "sourceIds": [
+        "src-wikisource-weishu-8"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-wei-xiaomingdi-successor-of-wei-xuanwudi",
+      "from": "person-wei-xiaomingdi",
+      "to": "person-wei-xuanwudi",
+      "type": "successorOf",
+      "directionality": "directed",
+      "label": "Successor of",
+      "sourceIds": [
+        "src-wikisource-weishu-9"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-wei-daowudi-parent-of-wei-mingyuandi",
+      "from": "person-wei-daowudi",
+      "to": "person-wei-mingyuandi",
+      "type": "parentOf",
+      "directionality": "directed",
+      "label": "Father of",
+      "sourceIds": [
+        "src-wikisource-weishu-3"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-wei-mingyuandi-parent-of-wei-taiwudi",
+      "from": "person-wei-mingyuandi",
+      "to": "person-wei-taiwudi",
+      "type": "parentOf",
+      "directionality": "directed",
+      "label": "Father of",
+      "sourceIds": [
+        "src-wikisource-weishu-4a"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-wei-wenchengdi-parent-of-wei-xianwendi",
+      "from": "person-wei-wenchengdi",
+      "to": "person-wei-xianwendi",
+      "type": "parentOf",
+      "directionality": "directed",
+      "label": "Father of",
+      "sourceIds": [
+        "src-wikisource-weishu-6"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-wei-xianwendi-parent-of-wei-xiaowendi",
+      "from": "person-wei-xianwendi",
+      "to": "person-wei-xiaowendi",
+      "type": "parentOf",
+      "directionality": "directed",
+      "label": "Father of",
+      "sourceIds": [
+        "src-wikisource-weishu-7a"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-wei-xiaowendi-parent-of-wei-xuanwudi",
+      "from": "person-wei-xiaowendi",
+      "to": "person-wei-xuanwudi",
+      "type": "parentOf",
+      "directionality": "directed",
+      "label": "Father of",
+      "sourceIds": [
+        "src-wikisource-weishu-8"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-wei-xuanwudi-parent-of-wei-xiaomingdi",
+      "from": "person-wei-xuanwudi",
+      "to": "person-wei-xiaomingdi",
+      "type": "parentOf",
+      "directionality": "directed",
+      "label": "Father of",
+      "sourceIds": [
+        "src-wikisource-weishu-9"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-shang-waibing-holder-of-shang-king",
+      "from": "person-shang-waibing",
+      "to": "office-shang-king",
+      "type": "holderOf",
+      "directionality": "directed",
+      "label": "King",
+      "length": {
+        "value": 3,
+        "unit": "years"
+      },
+      "note": "As the Records of the Grand Historian tell it.",
+      "sourceIds": [
+        "src-wikisource-shiji-3"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-shang-waibing-member-of-shang",
+      "from": "person-shang-waibing",
+      "to": "dynasty-shang",
+      "type": "memberOf",
+      "directionality": "directed",
+      "label": "Member of the house",
+      "note": "As the Records of the Grand Historian tell it.",
+      "sourceIds": [
+        "src-wikisource-shiji-3"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-shang-zhongren-holder-of-shang-king",
+      "from": "person-shang-zhongren",
+      "to": "office-shang-king",
+      "type": "holderOf",
+      "directionality": "directed",
+      "label": "King",
+      "length": {
+        "value": 4,
+        "unit": "years"
+      },
+      "note": "As the Records of the Grand Historian tell it.",
+      "sourceIds": [
+        "src-wikisource-shiji-3"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-shang-zhongren-member-of-shang",
+      "from": "person-shang-zhongren",
+      "to": "dynasty-shang",
+      "type": "memberOf",
+      "directionality": "directed",
+      "label": "Member of the house",
+      "note": "As the Records of the Grand Historian tell it.",
+      "sourceIds": [
+        "src-wikisource-shiji-3"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-shang-taijia-holder-of-shang-king",
+      "from": "person-shang-taijia",
+      "to": "office-shang-king",
+      "type": "holderOf",
+      "directionality": "directed",
+      "label": "King",
+      "note": "As the Records of the Grand Historian tell it.",
+      "sourceIds": [
+        "src-wikisource-shiji-3"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-shang-taijia-member-of-shang",
+      "from": "person-shang-taijia",
+      "to": "dynasty-shang",
+      "type": "memberOf",
+      "directionality": "directed",
+      "label": "Member of the house",
+      "note": "As the Records of the Grand Historian tell it.",
+      "sourceIds": [
+        "src-wikisource-shiji-3"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-shang-woding-holder-of-shang-king",
+      "from": "person-shang-woding",
+      "to": "office-shang-king",
+      "type": "holderOf",
+      "directionality": "directed",
+      "label": "King",
+      "note": "As the Records of the Grand Historian tell it.",
+      "sourceIds": [
+        "src-wikisource-shiji-3"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-shang-woding-member-of-shang",
+      "from": "person-shang-woding",
+      "to": "dynasty-shang",
+      "type": "memberOf",
+      "directionality": "directed",
+      "label": "Member of the house",
+      "note": "As the Records of the Grand Historian tell it.",
+      "sourceIds": [
+        "src-wikisource-shiji-3"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-shang-taigeng-holder-of-shang-king",
+      "from": "person-shang-taigeng",
+      "to": "office-shang-king",
+      "type": "holderOf",
+      "directionality": "directed",
+      "label": "King",
+      "note": "As the Records of the Grand Historian tell it.",
+      "sourceIds": [
+        "src-wikisource-shiji-3"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-shang-taigeng-member-of-shang",
+      "from": "person-shang-taigeng",
+      "to": "dynasty-shang",
+      "type": "memberOf",
+      "directionality": "directed",
+      "label": "Member of the house",
+      "note": "As the Records of the Grand Historian tell it.",
+      "sourceIds": [
+        "src-wikisource-shiji-3"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-shang-xiaojia-holder-of-shang-king",
+      "from": "person-shang-xiaojia",
+      "to": "office-shang-king",
+      "type": "holderOf",
+      "directionality": "directed",
+      "label": "King",
+      "note": "As the Records of the Grand Historian tell it.",
+      "sourceIds": [
+        "src-wikisource-shiji-3"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-shang-xiaojia-member-of-shang",
+      "from": "person-shang-xiaojia",
+      "to": "dynasty-shang",
+      "type": "memberOf",
+      "directionality": "directed",
+      "label": "Member of the house",
+      "note": "As the Records of the Grand Historian tell it.",
+      "sourceIds": [
+        "src-wikisource-shiji-3"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-shang-yongji-holder-of-shang-king",
+      "from": "person-shang-yongji",
+      "to": "office-shang-king",
+      "type": "holderOf",
+      "directionality": "directed",
+      "label": "King",
+      "note": "As the Records of the Grand Historian tell it.",
+      "sourceIds": [
+        "src-wikisource-shiji-3"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-shang-yongji-member-of-shang",
+      "from": "person-shang-yongji",
+      "to": "dynasty-shang",
+      "type": "memberOf",
+      "directionality": "directed",
+      "label": "Member of the house",
+      "note": "As the Records of the Grand Historian tell it.",
+      "sourceIds": [
+        "src-wikisource-shiji-3"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-shang-taiwu-holder-of-shang-king",
+      "from": "person-shang-taiwu",
+      "to": "office-shang-king",
+      "type": "holderOf",
+      "directionality": "directed",
+      "label": "King",
+      "note": "As the Records of the Grand Historian tell it.",
+      "sourceIds": [
+        "src-wikisource-shiji-3"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-shang-taiwu-member-of-shang",
+      "from": "person-shang-taiwu",
+      "to": "dynasty-shang",
+      "type": "memberOf",
+      "directionality": "directed",
+      "label": "Member of the house",
+      "note": "As the Records of the Grand Historian tell it.",
+      "sourceIds": [
+        "src-wikisource-shiji-3"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-shang-zhongding-holder-of-shang-king",
+      "from": "person-shang-zhongding",
+      "to": "office-shang-king",
+      "type": "holderOf",
+      "directionality": "directed",
+      "label": "King",
+      "note": "As the Records of the Grand Historian tell it.",
+      "sourceIds": [
+        "src-wikisource-shiji-3"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-shang-zhongding-member-of-shang",
+      "from": "person-shang-zhongding",
+      "to": "dynasty-shang",
+      "type": "memberOf",
+      "directionality": "directed",
+      "label": "Member of the house",
+      "note": "As the Records of the Grand Historian tell it.",
+      "sourceIds": [
+        "src-wikisource-shiji-3"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-shang-wairen-holder-of-shang-king",
+      "from": "person-shang-wairen",
+      "to": "office-shang-king",
+      "type": "holderOf",
+      "directionality": "directed",
+      "label": "King",
+      "note": "As the Records of the Grand Historian tell it.",
+      "sourceIds": [
+        "src-wikisource-shiji-3"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-shang-wairen-member-of-shang",
+      "from": "person-shang-wairen",
+      "to": "dynasty-shang",
+      "type": "memberOf",
+      "directionality": "directed",
+      "label": "Member of the house",
+      "note": "As the Records of the Grand Historian tell it.",
+      "sourceIds": [
+        "src-wikisource-shiji-3"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-shang-hedanjia-holder-of-shang-king",
+      "from": "person-shang-hedanjia",
+      "to": "office-shang-king",
+      "type": "holderOf",
+      "directionality": "directed",
+      "label": "King",
+      "note": "As the Records of the Grand Historian tell it.",
+      "sourceIds": [
+        "src-wikisource-shiji-3"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-shang-hedanjia-member-of-shang",
+      "from": "person-shang-hedanjia",
+      "to": "dynasty-shang",
+      "type": "memberOf",
+      "directionality": "directed",
+      "label": "Member of the house",
+      "note": "As the Records of the Grand Historian tell it.",
+      "sourceIds": [
+        "src-wikisource-shiji-3"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-shang-zuyi-holder-of-shang-king",
+      "from": "person-shang-zuyi",
+      "to": "office-shang-king",
+      "type": "holderOf",
+      "directionality": "directed",
+      "label": "King",
+      "note": "As the Records of the Grand Historian tell it.",
+      "sourceIds": [
+        "src-wikisource-shiji-3"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-shang-zuyi-member-of-shang",
+      "from": "person-shang-zuyi",
+      "to": "dynasty-shang",
+      "type": "memberOf",
+      "directionality": "directed",
+      "label": "Member of the house",
+      "note": "As the Records of the Grand Historian tell it.",
+      "sourceIds": [
+        "src-wikisource-shiji-3"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-shang-zuxin-holder-of-shang-king",
+      "from": "person-shang-zuxin",
+      "to": "office-shang-king",
+      "type": "holderOf",
+      "directionality": "directed",
+      "label": "King",
+      "note": "As the Records of the Grand Historian tell it.",
+      "sourceIds": [
+        "src-wikisource-shiji-3"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-shang-zuxin-member-of-shang",
+      "from": "person-shang-zuxin",
+      "to": "dynasty-shang",
+      "type": "memberOf",
+      "directionality": "directed",
+      "label": "Member of the house",
+      "note": "As the Records of the Grand Historian tell it.",
+      "sourceIds": [
+        "src-wikisource-shiji-3"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-shang-wojia-holder-of-shang-king",
+      "from": "person-shang-wojia",
+      "to": "office-shang-king",
+      "type": "holderOf",
+      "directionality": "directed",
+      "label": "King",
+      "note": "As the Records of the Grand Historian tell it.",
+      "sourceIds": [
+        "src-wikisource-shiji-3"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-shang-wojia-member-of-shang",
+      "from": "person-shang-wojia",
+      "to": "dynasty-shang",
+      "type": "memberOf",
+      "directionality": "directed",
+      "label": "Member of the house",
+      "note": "As the Records of the Grand Historian tell it.",
+      "sourceIds": [
+        "src-wikisource-shiji-3"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-shang-zuding-holder-of-shang-king",
+      "from": "person-shang-zuding",
+      "to": "office-shang-king",
+      "type": "holderOf",
+      "directionality": "directed",
+      "label": "King",
+      "note": "As the Records of the Grand Historian tell it.",
+      "sourceIds": [
+        "src-wikisource-shiji-3"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-shang-zuding-member-of-shang",
+      "from": "person-shang-zuding",
+      "to": "dynasty-shang",
+      "type": "memberOf",
+      "directionality": "directed",
+      "label": "Member of the house",
+      "note": "As the Records of the Grand Historian tell it.",
+      "sourceIds": [
+        "src-wikisource-shiji-3"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-shang-nangeng-holder-of-shang-king",
+      "from": "person-shang-nangeng",
+      "to": "office-shang-king",
+      "type": "holderOf",
+      "directionality": "directed",
+      "label": "King",
+      "note": "As the Records of the Grand Historian tell it.",
+      "sourceIds": [
+        "src-wikisource-shiji-3"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-shang-nangeng-member-of-shang",
+      "from": "person-shang-nangeng",
+      "to": "dynasty-shang",
+      "type": "memberOf",
+      "directionality": "directed",
+      "label": "Member of the house",
+      "note": "As the Records of the Grand Historian tell it.",
+      "sourceIds": [
+        "src-wikisource-shiji-3"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-shang-yangjia-holder-of-shang-king",
+      "from": "person-shang-yangjia",
+      "to": "office-shang-king",
+      "type": "holderOf",
+      "directionality": "directed",
+      "label": "King",
+      "note": "As the Records of the Grand Historian tell it.",
+      "sourceIds": [
+        "src-wikisource-shiji-3"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-shang-yangjia-member-of-shang",
+      "from": "person-shang-yangjia",
+      "to": "dynasty-shang",
+      "type": "memberOf",
+      "directionality": "directed",
+      "label": "Member of the house",
+      "note": "As the Records of the Grand Historian tell it.",
+      "sourceIds": [
+        "src-wikisource-shiji-3"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-shang-waibing-successor-of-shang-tang",
+      "from": "person-shang-waibing",
+      "to": "person-shang-tang",
+      "type": "successorOf",
+      "directionality": "directed",
+      "label": "Successor of",
+      "note": "As the Records of the Grand Historian tell it.",
+      "sourceIds": [
+        "src-wikisource-shiji-3"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-shang-zhongren-successor-of-shang-waibing",
+      "from": "person-shang-zhongren",
+      "to": "person-shang-waibing",
+      "type": "successorOf",
+      "directionality": "directed",
+      "label": "Successor of",
+      "note": "As the Records of the Grand Historian tell it.",
+      "sourceIds": [
+        "src-wikisource-shiji-3"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-shang-taijia-successor-of-shang-zhongren",
+      "from": "person-shang-taijia",
+      "to": "person-shang-zhongren",
+      "type": "successorOf",
+      "directionality": "directed",
+      "label": "Successor of",
+      "note": "As the Records of the Grand Historian tell it.",
+      "sourceIds": [
+        "src-wikisource-shiji-3"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-shang-woding-successor-of-shang-taijia",
+      "from": "person-shang-woding",
+      "to": "person-shang-taijia",
+      "type": "successorOf",
+      "directionality": "directed",
+      "label": "Successor of",
+      "note": "As the Records of the Grand Historian tell it.",
+      "sourceIds": [
+        "src-wikisource-shiji-3"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-shang-taigeng-successor-of-shang-woding",
+      "from": "person-shang-taigeng",
+      "to": "person-shang-woding",
+      "type": "successorOf",
+      "directionality": "directed",
+      "label": "Successor of",
+      "note": "As the Records of the Grand Historian tell it.",
+      "sourceIds": [
+        "src-wikisource-shiji-3"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-shang-xiaojia-successor-of-shang-taigeng",
+      "from": "person-shang-xiaojia",
+      "to": "person-shang-taigeng",
+      "type": "successorOf",
+      "directionality": "directed",
+      "label": "Successor of",
+      "note": "As the Records of the Grand Historian tell it.",
+      "sourceIds": [
+        "src-wikisource-shiji-3"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-shang-yongji-successor-of-shang-xiaojia",
+      "from": "person-shang-yongji",
+      "to": "person-shang-xiaojia",
+      "type": "successorOf",
+      "directionality": "directed",
+      "label": "Successor of",
+      "note": "As the Records of the Grand Historian tell it.",
+      "sourceIds": [
+        "src-wikisource-shiji-3"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-shang-taiwu-successor-of-shang-yongji",
+      "from": "person-shang-taiwu",
+      "to": "person-shang-yongji",
+      "type": "successorOf",
+      "directionality": "directed",
+      "label": "Successor of",
+      "note": "As the Records of the Grand Historian tell it.",
+      "sourceIds": [
+        "src-wikisource-shiji-3"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-shang-zhongding-successor-of-shang-taiwu",
+      "from": "person-shang-zhongding",
+      "to": "person-shang-taiwu",
+      "type": "successorOf",
+      "directionality": "directed",
+      "label": "Successor of",
+      "note": "As the Records of the Grand Historian tell it.",
+      "sourceIds": [
+        "src-wikisource-shiji-3"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-shang-wairen-successor-of-shang-zhongding",
+      "from": "person-shang-wairen",
+      "to": "person-shang-zhongding",
+      "type": "successorOf",
+      "directionality": "directed",
+      "label": "Successor of",
+      "note": "As the Records of the Grand Historian tell it.",
+      "sourceIds": [
+        "src-wikisource-shiji-3"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-shang-hedanjia-successor-of-shang-wairen",
+      "from": "person-shang-hedanjia",
+      "to": "person-shang-wairen",
+      "type": "successorOf",
+      "directionality": "directed",
+      "label": "Successor of",
+      "note": "As the Records of the Grand Historian tell it.",
+      "sourceIds": [
+        "src-wikisource-shiji-3"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-shang-zuyi-successor-of-shang-hedanjia",
+      "from": "person-shang-zuyi",
+      "to": "person-shang-hedanjia",
+      "type": "successorOf",
+      "directionality": "directed",
+      "label": "Successor of",
+      "note": "As the Records of the Grand Historian tell it.",
+      "sourceIds": [
+        "src-wikisource-shiji-3"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-shang-zuxin-successor-of-shang-zuyi",
+      "from": "person-shang-zuxin",
+      "to": "person-shang-zuyi",
+      "type": "successorOf",
+      "directionality": "directed",
+      "label": "Successor of",
+      "note": "As the Records of the Grand Historian tell it.",
+      "sourceIds": [
+        "src-wikisource-shiji-3"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-shang-wojia-successor-of-shang-zuxin",
+      "from": "person-shang-wojia",
+      "to": "person-shang-zuxin",
+      "type": "successorOf",
+      "directionality": "directed",
+      "label": "Successor of",
+      "note": "As the Records of the Grand Historian tell it.",
+      "sourceIds": [
+        "src-wikisource-shiji-3"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-shang-zuding-successor-of-shang-wojia",
+      "from": "person-shang-zuding",
+      "to": "person-shang-wojia",
+      "type": "successorOf",
+      "directionality": "directed",
+      "label": "Successor of",
+      "note": "As the Records of the Grand Historian tell it.",
+      "sourceIds": [
+        "src-wikisource-shiji-3"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-shang-nangeng-successor-of-shang-zuding",
+      "from": "person-shang-nangeng",
+      "to": "person-shang-zuding",
+      "type": "successorOf",
+      "directionality": "directed",
+      "label": "Successor of",
+      "note": "As the Records of the Grand Historian tell it.",
+      "sourceIds": [
+        "src-wikisource-shiji-3"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-shang-yangjia-successor-of-shang-nangeng",
+      "from": "person-shang-yangjia",
+      "to": "person-shang-nangeng",
+      "type": "successorOf",
+      "directionality": "directed",
+      "label": "Successor of",
+      "note": "As the Records of the Grand Historian tell it.",
+      "sourceIds": [
+        "src-wikisource-shiji-3"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-pangeng-successor-of-shang-yangjia",
+      "from": "person-pangeng",
+      "to": "person-shang-yangjia",
+      "type": "successorOf",
+      "directionality": "directed",
+      "label": "Successor of",
+      "note": "As the Records of the Grand Historian tell it.",
+      "sourceIds": [
+        "src-wikisource-shiji-3"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-shang-taijia-parent-of-shang-woding",
+      "from": "person-shang-taijia",
+      "to": "person-shang-woding",
+      "type": "parentOf",
+      "directionality": "directed",
+      "label": "Father of",
+      "note": "As the Records of the Grand Historian tell it.",
+      "sourceIds": [
+        "src-wikisource-shiji-3"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-shang-taigeng-parent-of-shang-xiaojia",
+      "from": "person-shang-taigeng",
+      "to": "person-shang-xiaojia",
+      "type": "parentOf",
+      "directionality": "directed",
+      "label": "Father of",
+      "note": "As the Records of the Grand Historian tell it.",
+      "sourceIds": [
+        "src-wikisource-shiji-3"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-shang-taiwu-parent-of-shang-zhongding",
+      "from": "person-shang-taiwu",
+      "to": "person-shang-zhongding",
+      "type": "parentOf",
+      "directionality": "directed",
+      "label": "Father of",
+      "note": "As the Records of the Grand Historian tell it.",
+      "sourceIds": [
+        "src-wikisource-shiji-3"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-shang-hedanjia-parent-of-shang-zuyi",
+      "from": "person-shang-hedanjia",
+      "to": "person-shang-zuyi",
+      "type": "parentOf",
+      "directionality": "directed",
+      "label": "Father of",
+      "note": "As the Records of the Grand Historian tell it.",
+      "sourceIds": [
+        "src-wikisource-shiji-3"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-shang-zuyi-parent-of-shang-zuxin",
+      "from": "person-shang-zuyi",
+      "to": "person-shang-zuxin",
+      "type": "parentOf",
+      "directionality": "directed",
+      "label": "Father of",
+      "note": "As the Records of the Grand Historian tell it.",
+      "sourceIds": [
+        "src-wikisource-shiji-3"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-shang-zuxin-parent-of-shang-zuding",
+      "from": "person-shang-zuxin",
+      "to": "person-shang-zuding",
+      "type": "parentOf",
+      "directionality": "directed",
+      "label": "Father of",
+      "note": "As the Records of the Grand Historian tell it.",
+      "sourceIds": [
+        "src-wikisource-shiji-3"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-shang-wojia-parent-of-shang-nangeng",
+      "from": "person-shang-wojia",
+      "to": "person-shang-nangeng",
+      "type": "parentOf",
+      "directionality": "directed",
+      "label": "Father of",
+      "note": "As the Records of the Grand Historian tell it.",
+      "sourceIds": [
+        "src-wikisource-shiji-3"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-shang-zuding-parent-of-shang-yangjia",
+      "from": "person-shang-zuding",
+      "to": "person-shang-yangjia",
+      "type": "parentOf",
+      "directionality": "directed",
+      "label": "Father of",
+      "note": "As the Records of the Grand Historian tell it.",
+      "sourceIds": [
+        "src-wikisource-shiji-3"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-shang-zhongren-sibling-of-shang-waibing",
+      "from": "person-shang-zhongren",
+      "to": "person-shang-waibing",
+      "type": "siblingOf",
+      "directionality": "symmetric",
+      "label": "Brother of",
+      "note": "As the Records of the Grand Historian tell it.",
+      "sourceIds": [
+        "src-wikisource-shiji-3"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-shang-taigeng-sibling-of-shang-woding",
+      "from": "person-shang-taigeng",
+      "to": "person-shang-woding",
+      "type": "siblingOf",
+      "directionality": "symmetric",
+      "label": "Brother of",
+      "note": "As the Records of the Grand Historian tell it.",
+      "sourceIds": [
+        "src-wikisource-shiji-3"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-shang-yongji-sibling-of-shang-xiaojia",
+      "from": "person-shang-yongji",
+      "to": "person-shang-xiaojia",
+      "type": "siblingOf",
+      "directionality": "symmetric",
+      "label": "Brother of",
+      "note": "As the Records of the Grand Historian tell it.",
+      "sourceIds": [
+        "src-wikisource-shiji-3"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-shang-taiwu-sibling-of-shang-yongji",
+      "from": "person-shang-taiwu",
+      "to": "person-shang-yongji",
+      "type": "siblingOf",
+      "directionality": "symmetric",
+      "label": "Brother of",
+      "note": "As the Records of the Grand Historian tell it.",
+      "sourceIds": [
+        "src-wikisource-shiji-3"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-shang-wairen-sibling-of-shang-zhongding",
+      "from": "person-shang-wairen",
+      "to": "person-shang-zhongding",
+      "type": "siblingOf",
+      "directionality": "symmetric",
+      "label": "Brother of",
+      "note": "As the Records of the Grand Historian tell it.",
+      "sourceIds": [
+        "src-wikisource-shiji-3"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-shang-hedanjia-sibling-of-shang-wairen",
+      "from": "person-shang-hedanjia",
+      "to": "person-shang-wairen",
+      "type": "siblingOf",
+      "directionality": "symmetric",
+      "label": "Brother of",
+      "note": "As the Records of the Grand Historian tell it.",
+      "sourceIds": [
+        "src-wikisource-shiji-3"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-shang-wojia-sibling-of-shang-zuxin",
+      "from": "person-shang-wojia",
+      "to": "person-shang-zuxin",
+      "type": "siblingOf",
+      "directionality": "symmetric",
+      "label": "Brother of",
+      "note": "As the Records of the Grand Historian tell it.",
+      "sourceIds": [
+        "src-wikisource-shiji-3"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-pangeng-sibling-of-shang-yangjia",
+      "from": "person-pangeng",
+      "to": "person-shang-yangjia",
+      "type": "siblingOf",
+      "directionality": "symmetric",
+      "label": "Brother of",
+      "note": "As the Records of the Grand Historian tell it.",
+      "sourceIds": [
+        "src-wikisource-shiji-3"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
       "scope": {
         "kind": "outside_the_story",
         "eventIds": []
