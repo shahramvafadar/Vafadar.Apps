@@ -463,8 +463,8 @@
         "src-ganjoor-siavosh-s03"
       ],
       "spoilerLevel": 1,
-      "picture": "media-met-450576",
-      "cinematic": "50",
+      "picture": "media-dastan-head-siavash",
+      "cinematic": "35",
       "facts": [
         {
           "fact": "role",
@@ -503,8 +503,8 @@
         "src-ganjoor-siavosh-s02"
       ],
       "spoilerLevel": 0,
-      "picture": "media-met-452129",
-      "cinematic": "45",
+      "picture": "media-dastan-head-kay-kavus",
+      "cinematic": "30",
       "facts": [
         {
           "fact": "role",
@@ -3912,6 +3912,74 @@
       }
     },
     {
+      "id": "media-dastan-head-siavash",
+      "type": "image",
+      "label": "Siavash rides out of the fire",
+      "url": "../media/media-dastan-head-siavash-file.jpg",
+      "sourceUrl": null,
+      "creator": "Made for Dastan by its owner with a tool for images, from the prompt of owner input R10",
+      "rights": {
+        "status": "original_project_content",
+        "license": null,
+        "statement": "The project's own picture, made for Dastan from its own description and prompt (owner input R10); no found or museum picture is in it.",
+        "checkedAt": "2026-12-02"
+      },
+      "depictedEntityIds": [
+        "character-siavash"
+      ],
+      "depictedEventIds": [],
+      "depictedContext": {
+        "kind": "later_artwork_of_literary_narrative",
+        "worldId": "world-shahnameh",
+        "scope": "A picture of Siavash made for the wide head of the page, after the Shahnameh; it is no illustration of one step.",
+        "calendarDate": null
+      },
+      "creationDate": {
+        "label": "2026-12-02",
+        "date": "2026-12-02",
+        "calendar": "Gregorian",
+        "precision": "day",
+        "approximate": false,
+        "refersTo": "artwork_creation",
+        "era": "CE"
+      },
+      "spoilerLevel": 1,
+      "status": "local_content_sample_created",
+      "sourceIds": [
+        "src-ganjoor-siavosh-s03"
+      ],
+      "caption": "A picture made for Dastan of Siavash rides out of the fire.",
+      "altText": "Siavash, a young prince in white and gold with a golden helmet and a white plume, rides his black horse straight out between two towering walls of fire, calm and unharmed. Sparks and smoke fill the air. Behind him, small in the smoke, stand a royal pavilion, banners and a watching crowd.",
+      "altTextStatus": "project_authored_after_visual_review",
+      "deliveryStatus": "bundled_local_image_not_product_delivery_or_access_control",
+      "dimensions": {
+        "width": 1916,
+        "height": 821
+      },
+      "sizes": [
+        {
+          "width": 480,
+          "url": "../media/media-dastan-head-siavash-file-480.jpg"
+        },
+        {
+          "width": 1200,
+          "url": "../media/media-dastan-head-siavash-file-1200.jpg"
+        }
+      ],
+      "digitalCaptureDate": null,
+      "uploadDate": null,
+      "publicationDate": null,
+      "sharedAt": null,
+      "demoRenderEligibility": {
+        "allowed": true,
+        "reason": "The project's own picture; still requires the reader boundary."
+      },
+      "publicRenderEligibility": {
+        "allowed": true,
+        "reason": "The project's own picture, made on the owner's word of 2026-12-02 (R10) and described after looking at it."
+      }
+    },
+    {
       "id": "media-met-451414",
       "type": "image",
       "label": "Siavash plays polo before Afrasiab",
@@ -4121,6 +4189,74 @@
       "publicRenderEligibility": {
         "allowed": true,
         "reason": "Verified open access (CC0) of The Met; the file was taken in from the museum and described after looking at it, on the owner's instruction of 2026-11-30 (owner input R01)."
+      }
+    },
+    {
+      "id": "media-dastan-head-kay-kavus",
+      "type": "image",
+      "label": "Kay Kavus on his flying throne",
+      "url": "../media/media-dastan-head-kay-kavus-file.jpg",
+      "sourceUrl": null,
+      "creator": "Made for Dastan by its owner with a tool for images, from the prompt of owner input R10",
+      "rights": {
+        "status": "original_project_content",
+        "license": null,
+        "statement": "The project's own picture, made for Dastan from its own description and prompt (owner input R10); no found or museum picture is in it.",
+        "checkedAt": "2026-12-02"
+      },
+      "depictedEntityIds": [
+        "character-kay-kavus"
+      ],
+      "depictedEventIds": [],
+      "depictedContext": {
+        "kind": "later_artwork_of_literary_narrative",
+        "worldId": "world-shahnameh",
+        "scope": "A picture of Kay Kavus made for the wide head of the page, after the Shahnameh; it is no illustration of one step.",
+        "calendarDate": null
+      },
+      "creationDate": {
+        "label": "2026-12-02",
+        "date": "2026-12-02",
+        "calendar": "Gregorian",
+        "precision": "day",
+        "approximate": false,
+        "refersTo": "artwork_creation",
+        "era": "CE"
+      },
+      "spoilerLevel": 0,
+      "status": "local_content_sample_created",
+      "sourceIds": [
+        "src-ganjoor-siavosh-s02"
+      ],
+      "caption": "A picture made for Dastan of Kay Kavus on his flying throne.",
+      "altText": "Kay Kavus, crowned and grey-bearded in a robe of crimson and gold, sits on a carved throne high in the sky and raises one arm upward. The throne is carried by four great eagles tied to it, each reaching for a piece of meat fixed on a spear above it. Far below lie mountains, a river and a city.",
+      "altTextStatus": "project_authored_after_visual_review",
+      "deliveryStatus": "bundled_local_image_not_product_delivery_or_access_control",
+      "dimensions": {
+        "width": 2400,
+        "height": 1029
+      },
+      "sizes": [
+        {
+          "width": 480,
+          "url": "../media/media-dastan-head-kay-kavus-file-480.jpg"
+        },
+        {
+          "width": 1200,
+          "url": "../media/media-dastan-head-kay-kavus-file-1200.jpg"
+        }
+      ],
+      "digitalCaptureDate": null,
+      "uploadDate": null,
+      "publicationDate": null,
+      "sharedAt": null,
+      "demoRenderEligibility": {
+        "allowed": true,
+        "reason": "The project's own picture; still requires the reader boundary."
+      },
+      "publicRenderEligibility": {
+        "allowed": true,
+        "reason": "The project's own picture, made on the owner's word of 2026-12-02 (R10) and described after looking at it."
       }
     },
     {

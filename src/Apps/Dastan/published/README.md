@@ -27,6 +27,8 @@ kinds.json      the list of kinds, and kinds.fa.json its Persian
   short names; what they explained stands in the summary (D-119).
 * The next revision (2026-12-02) of nineteen collections, with their translations: a name a telling mentions is shown
   from the stage that first names it (D-121).
+* The next revision (2026-12-02) of eight Shahnameh collections: the ten wide heads show Dastan's own pictures, whose
+  files lie in `media/` (D-123).
 * Look at it as the public gets it:
 
   ```powershell

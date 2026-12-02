@@ -60,7 +60,7 @@
     "localDemoAllowed": true,
     "publicReleaseApproved": true,
     "revision": {
-      "number": 7,
+      "number": 8,
       "publishedAt": "2026-12-02"
     },
     "history": [
@@ -366,6 +366,27 @@
             "record": "character-gostaham",
             "recordKind": "entity",
             "label": "Gostaham",
+            "spoilerLevel": 0
+          }
+        ]
+      },
+      {
+        "number": 8,
+        "publishedAt": "2026-12-02",
+        "note": "The wide head of an important person shows Dastan's own picture of the person (R10, D-123).",
+        "changes": [
+          {
+            "kind": "changed",
+            "record": "character-kay-khosrow",
+            "recordKind": "entity",
+            "label": "Kay Khosrow",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "media-dastan-head-kay-khosrow",
+            "recordKind": "media",
+            "label": "Kay Khosrow with the cup of the world",
             "spoilerLevel": 0
           }
         ]
@@ -1026,8 +1047,8 @@
         "src-ganjoor-mahmood-s45"
       ],
       "spoilerLevel": 0,
-      "picture": "media-met-449004",
-      "cinematic": "25",
+      "picture": "media-dastan-head-kay-khosrow",
+      "cinematic": "30",
       "facts": [
         {
           "fact": "role",
@@ -2827,6 +2848,76 @@
       "publicRenderEligibility": {
         "allowed": true,
         "reason": "Verified open access (CC0) of The Met; the file was taken in from the museum and described after looking at it, on the owner's instruction of 2026-11-30 (owner input R01)."
+      }
+    },
+    {
+      "id": "media-dastan-head-kay-khosrow",
+      "type": "image",
+      "label": "Kay Khosrow with the cup of the world",
+      "url": "../media/media-dastan-head-kay-khosrow-file.jpg",
+      "sourceUrl": null,
+      "creator": "Made for Dastan by its owner with a tool for images, from the prompt of owner input R10",
+      "rights": {
+        "status": "original_project_content",
+        "license": null,
+        "statement": "The project's own picture, made for Dastan from its own description and prompt (owner input R10); no found or museum picture is in it.",
+        "checkedAt": "2026-12-02"
+      },
+      "depictedEntityIds": [
+        "character-kay-khosrow"
+      ],
+      "depictedEventIds": [],
+      "depictedContext": {
+        "kind": "later_artwork_of_literary_narrative",
+        "worldId": "world-shahnameh",
+        "scope": "A picture of Kay Khosrow made for the wide head of the page, after the Shahnameh; it is no illustration of one step.",
+        "calendarDate": null
+      },
+      "creationDate": {
+        "label": "2026-12-02",
+        "date": "2026-12-02",
+        "calendar": "Gregorian",
+        "precision": "day",
+        "approximate": false,
+        "refersTo": "artwork_creation",
+        "era": "CE"
+      },
+      "spoilerLevel": 0,
+      "status": "local_content_sample_created",
+      "sourceIds": [
+        "src-ganjoor-mahmood-s02",
+        "src-ganjoor-mahmood-s28",
+        "src-ganjoor-mahmood-s45"
+      ],
+      "caption": "A picture made for Dastan of Kay Khosrow with the cup of the world.",
+      "altText": "Kay Khosrow, a crowned king with dark curling hair, stands on a palace terrace at dusk in a dark blue cloak embroidered with griffins and holds with both hands a golden cup whose surface shows mountains and lands, its light on his face. Beside him are carved columns with a winged guardian and a banner with a golden star; behind him rise snowy mountains under the first stars.",
+      "altTextStatus": "project_authored_after_visual_review",
+      "deliveryStatus": "bundled_local_image_not_product_delivery_or_access_control",
+      "dimensions": {
+        "width": 2400,
+        "height": 1029
+      },
+      "sizes": [
+        {
+          "width": 480,
+          "url": "../media/media-dastan-head-kay-khosrow-file-480.jpg"
+        },
+        {
+          "width": 1200,
+          "url": "../media/media-dastan-head-kay-khosrow-file-1200.jpg"
+        }
+      ],
+      "digitalCaptureDate": null,
+      "uploadDate": null,
+      "publicationDate": null,
+      "sharedAt": null,
+      "demoRenderEligibility": {
+        "allowed": true,
+        "reason": "The project's own picture; still requires the reader boundary."
+      },
+      "publicRenderEligibility": {
+        "allowed": true,
+        "reason": "The project's own picture, made on the owner's word of 2026-12-02 (R10) and described after looking at it."
       }
     },
     {

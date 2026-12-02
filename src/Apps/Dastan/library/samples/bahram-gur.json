@@ -764,7 +764,7 @@
         "src-ganjoor-bahgoor-s01"
       ],
       "spoilerLevel": 0,
-      "picture": "media-met-451411",
+      "picture": "media-dastan-head-bahram-gur",
       "cinematic": "30",
       "facts": [
         {
@@ -1641,6 +1641,74 @@
       "publicRenderEligibility": {
         "allowed": true,
         "reason": "Verified open access (CC0) of The Met; the file was taken in from the museum and described after looking at it, on the owner's instruction of 2026-11-30 (owner input R01)."
+      }
+    },
+    {
+      "id": "media-dastan-head-bahram-gur",
+      "type": "image",
+      "label": "Bahram Gur and Azadeh at the hunt",
+      "url": "../media/media-dastan-head-bahram-gur-file.jpg",
+      "sourceUrl": null,
+      "creator": "Made for Dastan by its owner with a tool for images, from the prompt of owner input R10",
+      "rights": {
+        "status": "original_project_content",
+        "license": null,
+        "statement": "The project's own picture, made for Dastan from its own description and prompt (owner input R10); no found or museum picture is in it.",
+        "checkedAt": "2026-12-02"
+      },
+      "depictedEntityIds": [
+        "character-bahram-v"
+      ],
+      "depictedEventIds": [],
+      "depictedContext": {
+        "kind": "later_artwork_of_literary_narrative",
+        "worldId": "world-shahnameh",
+        "scope": "A picture of Bahram Gur made for the wide head of the page, after the Shahnameh; it is no illustration of one step.",
+        "calendarDate": null
+      },
+      "creationDate": {
+        "label": "2026-12-02",
+        "date": "2026-12-02",
+        "calendar": "Gregorian",
+        "precision": "day",
+        "approximate": false,
+        "refersTo": "artwork_creation",
+        "era": "CE"
+      },
+      "spoilerLevel": 0,
+      "status": "local_content_sample_created",
+      "sourceIds": [
+        "src-ganjoor-bahgoor-s01"
+      ],
+      "caption": "A picture made for Dastan of Bahram Gur and Azadeh at the hunt.",
+      "altText": "Bahram Gur, young and crowned, rides a galloping camel across a desert plain in the morning light and draws a long bow; red ribbons fly from his crown. Behind him on the camel sits the harpist Azadeh in blue and gold with a small harp. Ahead, an onager and two gazelles run over the plain towards low hills and the rising sun.",
+      "altTextStatus": "project_authored_after_visual_review",
+      "deliveryStatus": "bundled_local_image_not_product_delivery_or_access_control",
+      "dimensions": {
+        "width": 2400,
+        "height": 1029
+      },
+      "sizes": [
+        {
+          "width": 480,
+          "url": "../media/media-dastan-head-bahram-gur-file-480.jpg"
+        },
+        {
+          "width": 1200,
+          "url": "../media/media-dastan-head-bahram-gur-file-1200.jpg"
+        }
+      ],
+      "digitalCaptureDate": null,
+      "uploadDate": null,
+      "publicationDate": null,
+      "sharedAt": null,
+      "demoRenderEligibility": {
+        "allowed": true,
+        "reason": "The project's own picture; still requires the reader boundary."
+      },
+      "publicRenderEligibility": {
+        "allowed": true,
+        "reason": "The project's own picture, made on the owner's word of 2026-12-02 (R10) and described after looking at it."
       }
     },
     {

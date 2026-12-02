@@ -4,6 +4,8 @@ Changes a visitor or the owner can notice, newest first. Technical decisions are
 
 ## Unreleased
 
+- Ten figures of the Shahnameh open with a picture made for Dastan: Rostam with Rakhsh, Zal under the wings of the
+  Simorgh, Siavash riding out of the fire and seven more.
 - A chart of time no longer reaches to the present for a diagram or map drawn today; it shows the history alone.
 - Every name a step of a story mentions can be opened from that step on; what its page says goes no further than the
   story has come.

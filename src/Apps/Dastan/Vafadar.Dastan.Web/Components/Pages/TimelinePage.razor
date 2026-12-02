@@ -331,10 +331,10 @@
             }
         }
 
-        // A picture made today – a diagram, a map, a reconstruction of the project – is no part of the history the chart
+        // A picture made today – a diagram, a map, a reconstruction, an illustration of the project – is no part of the history the chart
         // shows: its year would stretch the chart to the present (D-122). It stays in the gallery, and the time a
         // reconstruction shows still stands in the lane of what pictures show.
-        var madeThen = view.Made.Where(item => item.Representation is not (MediaRepresentation.PresentDayExplanatoryDiagram or MediaRepresentation.PresentDayMap or MediaRepresentation.PresentDayReconstruction)).ToImmutableArray();
+        var madeThen = view.Made.Where(item => item.Rights.Status != RightsStatus.OriginalProjectContent && item.Representation is not (MediaRepresentation.PresentDayExplanatoryDiagram or MediaRepresentation.PresentDayMap or MediaRepresentation.PresentDayReconstruction)).ToImmutableArray();
         if (!madeThen.IsEmpty)
         {
             lanes.Add(new ComparisonLane

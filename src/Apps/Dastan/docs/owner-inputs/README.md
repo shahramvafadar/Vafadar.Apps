@@ -111,17 +111,12 @@ The same form for any other fact the owner finds wrong or incomplete: `.local/in
 with `collection, record, field, now, corrected, source` – a source (an address or a book with its page) for every
 correction, since a statement of the site rests on its source.
 
-## R10 – Pictures of Dastan's own for the wide heads
-
-The owner does not want museum paintings as wide heads (2026-12-02): each of the ten persons gets a picture made for
-Dastan, inspired by the tradition but no copy of a found picture. [R10-wide-head-pictures.md](R10-wide-head-pictures.md)
-describes each person and what the picture shows; [R10-prompts.md](R10-prompts.md) has the complete prompt of each,
-with size, composition and the settings of the tools. The owner makes these ten with a tool for images, as a sample
-(2026-12-02), and puts them into `.local/inbox/R10/`; the museum paintings stay their heads until then. Every other
-person has no picture of its own and the ordinary head until one is made for it (D-117).
-
 ## Answered
 
+* **R10** (2026-12-02): the owner made the ten pictures from [the prompts](R10-prompts.md) and put them into
+  `.local/inbox/R10/`. They are taken in, described and given to the ten persons as their wide heads; the museum
+  paintings stay in the galleries. Decision D-123. Every other person keeps the ordinary head until a picture is
+  made for it (D-117).
 * **R09** (2026-12-02): the owner chose all ten persons of [R09-wide-heads.csv](R09-wide-heads.csv). Each has its
   painting as the picture of its profile and as its wide head, with the band of the list; the eight collections are
   published as their next revision. The paper of the folio still shows at the sides of most heads; a picture cut to

@@ -29,10 +29,11 @@ public sealed class FeaturedJourneyTests : IClassFixture<LibrarySite>
         Assert.Equal(HttpStatusCode.OK, page.Status);
         var journey = Assert.Single(Regex.Matches(page.Main, Section, RegexOptions.Singleline)).Value;
 
-        // A local demonstration shows none of the museum pictures: the story stands with its words alone, never
-        // with an empty frame.
-        Assert.DoesNotContain("<figure", journey, StringComparison.Ordinal);
-        Assert.Contains("featured-journey without-picture", journey, StringComparison.Ordinal);
+        // A local demonstration shows none of the museum pictures, but the project's own pictures of the persons
+        // (D-123): the story to begin with shows one of those, never a museum painting.
+        Assert.Contains("<figure", journey, StringComparison.Ordinal);
+        Assert.Matches("<img[^>]+src=\"[^\"]*media-dastan-head-", journey);
+        Assert.DoesNotContain("media-met-", journey, StringComparison.Ordinal);
 
         // One action of the page is warm, and it is this one: it opens the story at its first step.
         Assert.Single(Regex.Matches(page.Main, "class=\"action warm\""));

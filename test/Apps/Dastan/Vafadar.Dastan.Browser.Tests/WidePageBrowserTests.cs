@@ -19,7 +19,8 @@ public sealed class WidePageBrowserTests(LibraryBrowserSite site) : IClassFixtur
         () => {
           const main = document.querySelector('main');
           const width = main.clientWidth - parseFloat(getComputedStyle(main).paddingLeft) - parseFloat(getComputedStyle(main).paddingRight);
-          const skip = 'form, fieldset, input, select, textarea, button, img, svg, video, picture, figure, dialog, canvas, [hidden], .sf-license-validation-banner';
+          // The words of a wide head stand over its picture on half of it (D-114): text and picture take half the page each.
+          const skip = 'form, fieldset, input, select, textarea, button, img, svg, video, picture, figure, dialog, canvas, [hidden], .sf-license-validation-banner, .identity.cinematic .identity-words';
           const found = [];
           for (const element of main.querySelectorAll('*')) {
             if (element.closest(skip)) continue;

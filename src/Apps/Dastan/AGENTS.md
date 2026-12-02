@@ -79,8 +79,9 @@ for Dastan is added here in the same commit as the work it came with.
 * **A wide head shows Dastan's own picture of the person** (2026-12-02, D-117): the picture of a wide head is made for
   Dastan – the person itself, with what marks them – from a description and a prompt (owner input R10), never a found
   or museum picture. The owner makes the pictures; until a person has one, it has no picture and the ordinary head –
-  do not fill the place with a museum painting. The museum paintings of D-116 stay on the ten persons only until
-  their own pictures arrive.
+  do not fill the place with a museum painting. The ten persons of R09 have their own pictures (D-123); a new
+  picture is taken in through `MediaIntake` as a JPEG of at most 2,400 px with sizes 480 and 1,200 and described
+  after looking at it.
 * **A title is a short name** (2026-12-02, D-119): the label of a record is the name it is known by – "Rostam",
   "Bahram son of Bahram", "Peroz III". Lineage added after a comma, an epithet, how long somebody reigned and any
   explanation belong to the summary, the line under the title. In English and the other languages a title prefers

@@ -23,8 +23,8 @@ public sealed class ReleaseBrowserSite : BrowserSite
 }
 
 /// <summary>
-/// The ten persons of the library who open with their painting across the page (R09, D-116): each page has the wide
-/// head with its own painting and band, loaded and readable, from the reading stage of its painting on; before that
+/// The ten persons of the library who open with their own picture across the page (R09, D-116; R10, D-123): each page
+/// has the wide head with the picture made for it and its band, loaded and readable, from the reading stage of its painting on; before that
 /// stage the page has the ordinary head, so that the painting gives nothing away.
 /// </summary>
 public sealed class LibraryCinematicHeadBrowserTests(ReleaseBrowserSite site) : IClassFixture<ReleaseBrowserSite>
@@ -40,17 +40,17 @@ public sealed class LibraryCinematicHeadBrowserTests(ReleaseBrowserSite site) : 
     }
 
     [Theory]
-    [InlineData("story-rostam-sohrab", "character-rostam", "media-met-452419", 65, 0)]
-    [InlineData("story-reign-bahram-v", "character-bahram-v", "media-met-451411", 30, 0)]
-    [InlineData("story-zal-rudabeh", "character-zal", "media-met-449008", 70, 0)]
-    [InlineData("story-zal-rudabeh", "character-simorgh", "media-met-452041", 70, 0)]
-    [InlineData("story-siavash", "character-siavash", "media-met-450576", 50, 1)]
-    [InlineData("story-siavash", "character-kay-kavus", "media-met-452129", 45, 1)]
-    [InlineData("story-bizhan-manizheh", "character-bizhan", "media-met-448280", 5, 0)]
-    [InlineData("story-great-war", "character-kay-khosrow", "media-met-449004", 25, 0)]
-    [InlineData("story-rostam-esfandiar", "character-esfandiar", "media-met-448279", 50, 2)]
-    [InlineData("story-chess", "character-bozorgmehr", "media-met-452180", 50, 2)]
-    public async Task A_chosen_person_opens_with_its_painting(string story, string person, string picture, int band, int stage)
+    [InlineData("story-rostam-sohrab", "character-rostam", "media-dastan-head-rostam", 25, 0)]
+    [InlineData("story-reign-bahram-v", "character-bahram-v", "media-dastan-head-bahram-gur", 30, 0)]
+    [InlineData("story-zal-rudabeh", "character-zal", "media-dastan-head-zal", 30, 0)]
+    [InlineData("story-zal-rudabeh", "character-simorgh", "media-dastan-head-simorgh", 40, 0)]
+    [InlineData("story-siavash", "character-siavash", "media-dastan-head-siavash", 35, 1)]
+    [InlineData("story-siavash", "character-kay-kavus", "media-dastan-head-kay-kavus", 30, 0)]
+    [InlineData("story-bizhan-manizheh", "character-bizhan", "media-dastan-head-bizhan", 30, 0)]
+    [InlineData("story-great-war", "character-kay-khosrow", "media-dastan-head-kay-khosrow", 30, 0)]
+    [InlineData("story-rostam-esfandiar", "character-esfandiar", "media-dastan-head-esfandiar", 25, 0)]
+    [InlineData("story-chess", "character-bozorgmehr", "media-dastan-head-bozorgmehr", 30, 0)]
+    public async Task A_chosen_person_opens_with_its_own_picture(string story, string person, string picture, int band, int stage)
     {
         Assert.SkipUnless(Directory.Exists(Path.Combine(ReleaseBrowserSite.Folder, "samples")), "The published library is not here.");
         var page = await Person(site, story, person, stage, 1280);
