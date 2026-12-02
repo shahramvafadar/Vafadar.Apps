@@ -68,3 +68,25 @@ Rostam and Esfandiar, Rostam and Shaghad and the reign of Eskandar needed no cor
 Eskandar joins two feast days into one; «نرم» of Rostam's whip stroke (Rostam and Shaghad event-05) is ambiguous;
 tellings name people the source names who have no record of their own (Behafarid and Homay in Rostam and Esfandiar
 event-22; Lohrasp, Kohram, Farshidvard in the seven labours event-07).
+
+## 1.8 – the Sasanian court of the poem, Nezami, Kalila and Dimna, Attar (95 steps, 23 corrections)
+
+| Collection | Step | What was wrong | What it says now |
+|---|---|---|---|
+| bozorgmehr | event-01 | the reflection on dreams came from a section the step does not cite; «دولت جوان» read as "young king" | opens with the dream; the king is "young in fortune" |
+| bozorgmehr | event-03 | "walk more slowly"; the close came from the next step's section | "walk past once more"; ends with his name in the king's register |
+| bozorgmehr | event-04 | the qualities of a scribe given as his answer about any servant of a king | the qualities of a scribe, from his speech on the scribe's art |
+| the-game-of-chess | event-04 | May falls ill when the boys are two and seven | some time later she falls ill and dies after two weeks |
+| kalila-and-dimna-of-monshi | event-02 | the ox brought "after the caravan" (Persian) | after the merchant |
+| conference-of-the-birds | events 06, 10, 12, 14, 17 | the sultan's gate; "you are neither" on the wrong pair; angels; a question left out; the deed of their own sale (English) | his doorkeeper; neither fallen into the work nor a lover; green-robed ones; "or manifest"; the deed by which the brothers sold Joseph |
+| layla-and-majnun | events 02, 07 | "the desert", the title of a record of stage 2 | the wilderness; "swiftly like the wind" |
+| layla-and-majnun | event-04 | the chief draws his sword | the tribe's watchman draws it after two kinsmen complain |
+| layla-and-majnun | event-05 | "wounded stranger" (English) | a stranger with blistered feet |
+| khosrow-and-shirin-of-nezami | events 03, 04, 06, 10, 11, 12, 16, 19 | Mahin Banu weeps as for a lost child; the father named Hormoz (Persian); a brother's blood; gifts; the hair said of the basin; Farhad's answer garbled; Khosrow asks Shekar her fault; a line of Khosrow given to Shirin | her grief for her brother renewed; "his father"; the blood of a hundred brothers; treasure and jewels scattered; the stone channel; the rival will taste iron, even if made of stone; he names her fault; the line is Khosrow's |
+| khosrow-and-shirin-of-nezami | event-08 | شکر, the name of a record of stage 3, for "sugar" (Persian) | «شیرینی» |
+
+Mazdak, Kalila and Dimna of the poem and Khosrow and Shirin of the poem needed no correction. For an editor: some
+sentences are true to the poem but come from a section the step does not cite – Nezami event-02 (the portrait shown
+three times, sections 20–21) and event-10 ("after Mahin Banu's death"), Layla event-02 and event-16 (first
+paragraphs), the game of chess event-05 (first sentence); either the section joins the step's sources or the wording
+is softened. Majnun is not named in Layla event-01 and event-15 because the poem calls him Qays and "my wanderer" there.

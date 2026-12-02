@@ -300,3 +300,4 @@ first visitors (C4, C5); the choice of a club (7.6).
 | 1.3 | 2026-12-02 | Jamshid, Zahhak and Fereydun, Salm, Tur and Iraj and Zal and Rudabeh: 100 tellings read against their sections, 7 corrected in five steps ([list](reviews/2026-12-02-tellings-against-sources.md)). |
 | 1.6 | 2026-12-02 | The Khaqan of Chin, Akvan, Bizhan and Manizheh, the twelve combats and the great war: 75 tellings read, 37 corrections in 22 steps ([list](reviews/2026-12-02-tellings-against-sources.md)). |
 | 1.7 | 2026-12-02 | The seven labours of Esfandiar, Rostam and Esfandiar, Rostam and Shaghad, Eskandar, Ardashir and Bahram Gur: 79 tellings read, 10 corrections in 7 steps. |
+| 1.8 | 2026-12-02 | The Sasanian court of the poem, Nezami, Kalila and Dimna and Attar: 95 tellings read, 23 corrections in 20 steps; five sentences from sections a step does not cite are listed for the editors. |
