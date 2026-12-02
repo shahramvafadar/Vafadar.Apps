@@ -162,6 +162,7 @@ public sealed class GalleryOfATimeTests(ShownTimeSite site) : IClassFixture<Show
 
         Assert.Contains("What the pictures show", page.Main, StringComparison.Ordinal);
         Assert.Contains($"id=\"item-shown-{site.Media[4]}\"", page.Html, StringComparison.Ordinal);
-        Assert.Contains($"id=\"item-{site.Media[4]}\"", page.Html, StringComparison.Ordinal);
+        // The picture is made today: the time it shows stands on the chart, the year it was made does not (D-122).
+        Assert.DoesNotContain($"id=\"item-{site.Media[4]}\"", page.Html, StringComparison.Ordinal);
     }
 }

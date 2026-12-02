@@ -155,7 +155,7 @@ Each is a row for the development backlog when the owner wants it.
 | A check that reads every source of a collection and compares a stored quote with it, kept with the collection – built on 2026-11-26: the command `quotes` ([content guide](content-guide.md)); the quotes and the copies of the sources are kept by the writer, outside the repository | done by hand for this pass; worth a command of the content tool |
 | Quantities of a work as dated statements in the generator of the writer (verses, volumes) – the format has it; written by hand on 2026-11-26 | the length of the Shahnameh (50,000 or 60,000 couplets) |
 | A relation of a person to the land they come from, in a story ("Sudabeh of Hamavaran") – built on 2026-11-26: the type `nativeOf` | Siavash |
-| A chart of a history that leaves out the pictures made today: a family diagram of 2026 stretches the lane of images, and the axis, to the present | the chart of Iran with the diagrams of the Achaemenid and Sasanian kings ([the goal review](reviews/2026-11-28-goal-review.md)) |
+| A chart of a history that leaves out the pictures made today: a family diagram of 2026 stretches the lane of images, and the axis, to the present – built on 2026-12-02 (D-122) | the chart of Iran with the diagrams of the Achaemenid and Sasanian kings ([the goal review](reviews/2026-11-28-goal-review.md)) |
 
 ## How long
 

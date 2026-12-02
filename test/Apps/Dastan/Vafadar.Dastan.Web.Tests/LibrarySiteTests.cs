@@ -98,6 +98,30 @@ public sealed class LibrarySiteTests
     }
 
     [Fact]
+    public async Task The_chart_of_a_history_leaves_out_the_pictures_made_today()
+    {
+        if (LibrarySite.Collections.Count == 0)
+        {
+            return;
+        }
+
+        // D-122: the family diagrams and the map the project drew in 2026 are no part of the history of Iran; on its
+        // chart they stretched the time to the present. They stay in the gallery.
+        using var site = new LibrarySite();
+        var visitor = site.Visitor();
+        var chart = await visitor.Get("/en/subject-ancient-iran/timeline?by=names");
+        Assert.Equal(HttpStatusCode.OK, chart.Status);
+        foreach (var made in new[] { "media-dastan-family-achaemenids", "media-dastan-family-sasanians", "media-dastan-map-ancient-iran" })
+        {
+            Assert.DoesNotContain(made, chart.Html, StringComparison.Ordinal);
+        }
+
+        Assert.DoesNotContain("2000 CE", chart.Html, StringComparison.Ordinal);
+        var gallery = await visitor.Get("/en/subject-ancient-iran/gallery");
+        Assert.Contains("media-dastan-family-achaemenids", gallery.Html, StringComparison.Ordinal);
+    }
+
+    [Fact]
     public async Task A_name_as_long_as_a_sentence_is_set_smaller_in_its_head()
     {
         if (LibrarySite.Collections.Count == 0)

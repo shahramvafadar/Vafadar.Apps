@@ -199,19 +199,18 @@ public sealed class TimelinePageTests(DemoSite site, DatedSite dated) : IClassFi
     }
 
     [Fact]
-    public async Task The_images_and_videos_a_reader_may_see_stand_on_the_chart_at_the_time_they_were_made()
+    public async Task The_pictures_made_today_are_not_on_the_chart_of_time()
     {
+        // D-122: the images and the video of the collection are explanations the project made today, not part of the
+        // story or its history; the chart shows no year they were made, and so has nothing with a date at stage 4.
         var page = await At(site, 4);
-        var shown = site.Catalogue.Media.Where(item => item.DemoRenderAllowed).Select(item => item.Id.Value).ToList();
+        var today = site.Catalogue.Media.Where(item => item.DemoRenderAllowed).Select(item => item.Id.Value).ToList();
 
         Assert.Equal(HttpStatusCode.OK, page.Status);
-        Assert.NotEmpty(shown);
-        Assert.Equal(shown, Rows(page));
-        Assert.Contains("class=\"stage", page.Html, StringComparison.Ordinal);
-        Assert.Contains("<caption><bdi>Images and videos</bdi></caption>", page.Html, StringComparison.Ordinal);
-        Assert.Contains("class=\"tl-callout", page.Html, StringComparison.Ordinal);
-        Assert.DoesNotContain("<script", page.Own, StringComparison.OrdinalIgnoreCase);
-        Assert.DoesNotMatch("\\sstyle=\"", page.Html);
+        Assert.NotEmpty(today);
+        Assert.All(today, id => Assert.DoesNotContain(id, Rows(page)));
+        Assert.DoesNotContain("<caption><bdi>Images and videos</bdi></caption>", page.Html, StringComparison.Ordinal);
+        Assert.Contains("Nothing with a date can be shown here.", page.Main, StringComparison.Ordinal);
     }
 
     [Fact]

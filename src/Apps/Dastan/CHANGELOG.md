@@ -4,6 +4,7 @@ Changes a visitor or the owner can notice, newest first. Technical decisions are
 
 ## Unreleased
 
+- A chart of time no longer reaches to the present for a diagram or map drawn today; it shows the history alone.
 - Every name a step of a story mentions can be opened from that step on; what its page says goes no further than the
   story has come.
 - Titles are names: Bahram son of Bahram, Yazdegerd the Third, Peroz III and others no longer carry an explanation in
