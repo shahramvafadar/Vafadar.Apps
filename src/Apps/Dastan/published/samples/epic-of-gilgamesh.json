@@ -48,7 +48,7 @@
     "localDemoAllowed": true,
     "publicReleaseApproved": true,
     "revision": {
-      "number": 4,
+      "number": 5,
       "publishedAt": "2026-12-02"
     },
     "history": [
@@ -194,6 +194,20 @@
             "recordKind": "entity",
             "label": "Ishtar",
             "spoilerLevel": 0
+          }
+        ]
+      },
+      {
+        "number": 5,
+        "publishedAt": "2026-12-02",
+        "note": "The full tellings read against their sources and corrected where they said what the source does not, named a record of a later stage or misread a name; a summary that named a record of a later stage rewritten; the last titles with an addition made names (plan of the whole content, phase 1, decision L5: published without being read statement by statement).",
+        "changes": [
+          {
+            "kind": "changed",
+            "record": "event-12",
+            "recordKind": "event",
+            "label": "The story of the Deluge",
+            "spoilerLevel": 3
           }
         ]
       }
@@ -1013,7 +1027,7 @@
           "presence": "acts_in_selected_scenes"
         }
       ],
-      "telling": "Uta-Napishtim had seen the boat coming and, finding something strange in it, went down to the shore to see who the newcomers were. He asked Gilgamesh the same questions Siduri and Ur-Shanabi had asked, and Gilgamesh answered as before: he had set out to visit Uta-Napishtim the remote, crossed hard mountains and the sea, been driven from Siduri's door in his ragged clothes, and lived on lions, panthers, jackals and wild goats, wearing their skins.\n\nThe opening of Uta-Napishtim's reply is broken, but he spoke of Gilgamesh's father and mother and warned him that nothing on earth lasts. Mammitum, who arranges destinies, has settled with the Anunnaki the death and the life of men, and no one may learn the day of his death or escape it.\n\nThen Uta-Napishtim told Gilgamesh the story of the Deluge, and how he himself had come to be made a god and immortal by the gods. The text used here does not repeat that story in this place; it notes only that Uta-Napishtim told it."
+      "telling": "Uta-Napishtim had seen the boat coming and, finding something strange in it, went down to the shore to see who the newcomers were. He asked Gilgamesh the same questions Siduri and Ur-Shanabi had asked, and Gilgamesh answered as before: he had set out to visit Uta-Napishtim the remote, crossed hard mountains and the sea, been driven from Siduri's door in his ragged clothes, and lived on lions, panthers, jackals and wild goats, wearing their skins.\n\nThe opening of Uta-Napishtim's reply is broken, but he spoke of Gilgamesh's father and mother and warned him that nothing on earth lasts. Mammitum, who arranges destinies, has settled with the Anunnaki the death and the life of men, and no one may learn the day of his death or escape it.\n\nThen Uta-Napishtim told Gilgamesh the story of the Deluge. The text used here does not repeat that story in this place; it notes only that Uta-Napishtim told it, having given it earlier in the book."
     },
     {
       "id": "event-13",

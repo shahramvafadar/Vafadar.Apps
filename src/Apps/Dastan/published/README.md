@@ -31,6 +31,10 @@ kinds.json      the list of kinds, and kinds.fa.json its Persian
   files lie in `media/` (D-123).
 * The next revision (2026-12-02) of three collections takes out other names that repeated the title; the captions of
   the ten pictures in Persian name the site as Dastan (D-124).
+* The next revision (2026-12-02) of 29 collections and the Persian of two more: the full tellings read against their
+  sources and corrected, a few summaries and titles, the geological chart of 2026/06 for the end of the Cretaceous,
+  and 18 new kinds (plan of the whole content, phase 1; decision L5 – published without being read statement by
+  statement).
 * Look at it as the public gets it:
 
   ```powershell

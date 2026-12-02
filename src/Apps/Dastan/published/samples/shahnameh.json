@@ -19,7 +19,7 @@
     "localDemoAllowed": true,
     "publicReleaseApproved": true,
     "revision": {
-      "number": 4,
+      "number": 5,
       "publishedAt": "2026-12-02"
     },
     "history": [
@@ -101,6 +101,20 @@
             "record": "media-dastan-shahnameh-reigns",
             "recordKind": "media",
             "label": "The reigns of the Shahnameh",
+            "spoilerLevel": 0
+          }
+        ]
+      },
+      {
+        "number": 5,
+        "publishedAt": "2026-12-02",
+        "note": "The full tellings read against their sources and corrected where they said what the source does not, named a record of a later stage or misread a name; a summary that named a record of a later stage rewritten; the last titles with an addition made names (plan of the whole content, phase 1, decision L5: published without being read statement by statement).",
+        "changes": [
+          {
+            "kind": "changed",
+            "record": "office-king-of-iran",
+            "recordKind": "entity",
+            "label": "King of Iran",
             "spoilerLevel": 0
           }
         ]
@@ -1861,7 +1875,7 @@
       "kinds": [
         "kingship"
       ],
-      "label": "King of Iran, in the poem",
+      "label": "King of Iran",
       "summary": "The kingship the Shahnameh follows from Kayumars to Yazdegerd, reign by reign.",
       "sourceIds": [
         "src-ganjoor-index"

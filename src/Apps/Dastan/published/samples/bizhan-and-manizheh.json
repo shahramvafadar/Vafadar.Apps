@@ -52,7 +52,7 @@
     "localDemoAllowed": true,
     "publicReleaseApproved": true,
     "revision": {
-      "number": 8,
+      "number": 9,
       "publishedAt": "2026-12-02"
     },
     "history": [
@@ -303,6 +303,34 @@
             "recordKind": "media",
             "label": "Bizhan against the boars of Irman",
             "spoilerLevel": 0
+          }
+        ]
+      },
+      {
+        "number": 9,
+        "publishedAt": "2026-12-02",
+        "note": "The full tellings read against their sources and corrected where they said what the source does not, named a record of a later stage or misread a name; a summary that named a record of a later stage rewritten; the last titles with an addition made names (plan of the whole content, phase 1, decision L5: published without being read statement by statement).",
+        "changes": [
+          {
+            "kind": "changed",
+            "record": "event-06",
+            "recordKind": "event",
+            "label": "Gorgin returns alone",
+            "spoilerLevel": 2
+          },
+          {
+            "kind": "changed",
+            "record": "event-11",
+            "recordKind": "event",
+            "label": "The stone lifted",
+            "spoilerLevel": 4
+          },
+          {
+            "kind": "changed",
+            "record": "event-13",
+            "recordKind": "event",
+            "label": "The battle with Afrasiab",
+            "spoilerLevel": 4
           }
         ]
       }
@@ -1380,7 +1408,7 @@
           "presence": "mentioned_only"
         }
       ],
-      "telling": "Gorgin waited a week on the road, but Bizhan did not return. He searched everywhere, washing his face with tears, regretting what he had done to his companion. At last he saw Bizhan’s horse coming out of the meadow with a broken bridle and its saddle hanging upside down, and he understood that Afrasiab had harmed him. He caught the horse and rode back to Iran without rest.\n\nGiv, hearing that his son had not come back with Gorgin, rode out to meet him, swearing to cut off his head if he came alone. Gorgin threw himself in the dust and told a false tale: after the boar fight, a wonderful wild ass had appeared, and when Bizhan lassoed it, it dragged him away in a cloud of dust; he had searched and found only the horse, and feared it had been the White Demon. Giv fell from his horse, tore his clothes and hair and poured dust on his head. He saw through the lie, but decided that killing Gorgin would only please Ahriman and would not help Bizhan, and went to the king for justice.\n\nKay Khosrow comforted Giv, saying the priests had told him he would lead the army against Turan to avenge Siavash and that Bizhan would be at his side. When Gorgin came before the king with the boars’ tusks, he could give no straight answer; the king drove him from the throne and had him put in heavy chains. He sent riders out everywhere, and told Giv that if no news came he would wait until Farvardin, then pray before God and look into his world-revealing cup, in which the seven lands could be seen.\n\nNo trace was found. At Nowruz the king put on a Roman robe, prayed before the Creator, then took up the cup in which the sky and the seven lands appeared. Searching every land, he came to the land of the Gorgsars and saw Bizhan there in a pit, bound in heavy chains and wishing for death, and a girl of royal birth serving him. He told Giv with a smile that his son was alive, and that only Rostam could free him; Giv should ride to Nimruz day and night and carry his letter to Rostam."
+      "telling": "Gorgin waited a week on the road, but Bizhan did not return. He searched everywhere, washing his face with tears, regretting what he had done to his companion. At last he saw Bizhan’s horse coming out of the meadow with a broken bridle and its saddle hanging upside down, and he understood that Afrasiab had harmed him. He caught the horse and rode back to Iran without rest.\n\nGiv, hearing that his son had not come back with Gorgin, rode out to meet him, swearing to cut off his head if he came alone. Gorgin threw himself in the dust and said that Bizhan had come to no harm. Seeing his son’s horse and hearing these words, Giv fell from his horse, tore his clothes and hair and poured dust on his head. Then he asked what had happened, and Gorgin told a false tale: after the boar fight, a wonderful wild ass had appeared, and when Bizhan lassoed it, it dragged him away in a cloud of dust; he had searched and found only the horse, and feared it had been the White Demon. Giv saw through the lie, but decided that killing Gorgin would only please Ahriman and would not help Bizhan, and went to the king for justice.\n\nKay Khosrow comforted Giv, saying the priests had told him he would lead the army against Turan to avenge Siavash and that Bizhan would be at his side. When Gorgin came before the king with the boars’ tusks, he could give no straight answer; the king drove him from the throne and had him put in heavy chains. He sent riders out everywhere, and told Giv that if no news came he would wait until Farvardin, then pray before God and look into his world-revealing cup, in which the seven lands could be seen.\n\nNo trace was found. At Nowruz the king put on a Roman robe, prayed before the Creator, then took up the cup in which the sky and the seven lands appeared. Searching every land, he came to the land of the Gorgsars and saw Bizhan there in a pit, bound in heavy chains and wishing for death, and a girl of royal birth serving him. He told Giv with a smile that his son was alive, and that only Rostam could free him; Giv should ride to Nimruz day and night and carry his letter to Rostam."
     },
     {
       "id": "event-07",
@@ -1596,7 +1624,7 @@
           "presence": "object_in_selected_scenes"
         }
       ],
-      "telling": "Rostam put on his armour, prayed to God for strength for this deed, and had the seven champions arm and saddle their horses. Guided by the fire, he rode ahead until he reached the stone of Akvan over the pit. He told the seven to clear the stone from the pit’s mouth. They dismounted and strained at it until they ran with sweat, but the stone did not move.\n\nThen Rostam got down from Rakhsh, tucked the skirt of his mail into his belt, asked God for strength, seized the stone, lifted it and hurled it into the forest of China, so that the earth shook. He called down to Bizhan, asking how he had come to drink from the cup of poison when all his life had been sweet. Bizhan answered from the dark pit that when he heard Rostam’s voice, all the world’s poison turned to sweetness: his house was iron below and stone above.\n\nRostam said he had one wish: that Bizhan forgive Gorgin son of Milad and put away his anger. Bizhan answered that Rostam did not know what Gorgin had done to him; if he ever set eyes on him, he would take his revenge. Rostam replied that if Bizhan would not listen, he would leave him chained in the pit and ride home. At that Bizhan cried out that he would bear this too: he forgave Gorgin and his heart was at rest.\n\nRostam let down his lasso and drew him up, chains and all, naked, with long hair and nails, wasted, bloodied and pale. Rostam cried out at the sight, broke the chains with his hands and took him to the house with Manizheh, where he had him washed and dressed. Gorgin came, rubbed his face in the dust and begged pardon, and Bizhan did not repay his wrong. Rostam sent the baggage ahead with Ashkash and told Bizhan to go with him and Manizheh, for that night they would take vengeance on Afrasiab at his gate. Bizhan answered that he would ride in front, since the vengeance was for him."
+      "telling": "Rostam put on his armour, prayed to God for strength for this deed, and had the seven champions arm and saddle their horses. Guided by the fire, he rode ahead until he reached the stone of Akvan over the pit. He told the seven to clear the stone from the pit’s mouth. They dismounted and strained at it until they ran with sweat, but the stone did not move.\n\nThen Rostam got down from Rakhsh, tucked the skirt of his mail into his belt, asked God for strength, seized the stone, lifted it and hurled it into the forest of China, so that the earth shook. He called down to Bizhan, asking how he had come to drink from the cup of poison when all his life had been sweet. Bizhan answered from the dark pit that when he heard Rostam’s voice, all the world’s poison turned to sweetness: his house was iron below and stone above.\n\nRostam said he had one wish: that Bizhan forgive Gorgin son of Milad and put away his anger. Bizhan answered that Rostam did not know what Gorgin had done to him; if he ever set eyes on him, he would take his revenge. Rostam replied that if Bizhan would not listen, he would leave him chained in the pit and ride home. At that Bizhan cried out that he would bear this too: he forgave Gorgin and his heart was at rest.\n\nRostam let down his lasso and drew him up, chains and all, naked, with long hair and nails, wasted, bloodied and pale. Rostam cried out at the sight, broke the chains with his hands and took him to the house with Manizheh, where he had him washed and dressed. Gorgin came, rubbed his face in the dust and begged pardon, and Bizhan did not repay his wrong. Rostam sent the baggage ahead with Ashkash and told Bizhan to go with Ashkash and Manizheh, for that night they would take vengeance on Afrasiab at his gate. Bizhan answered that he would ride in front, since the vengeance was for him."
     },
     {
       "id": "event-12",
@@ -1671,7 +1699,7 @@
           "presence": "acts_in_selected_scenes"
         }
       ],
-      "telling": "When the sun rose over the mountain, the riders of Turan made ready and the city roared. The great men of Turan came to Afrasiab’s gate, bowed to the ground and said this shame had gone too far: because of Bizhan, the Iranians would no longer count them as men but call them women in armour. Afrasiab raged like a leopard, ordered Piran to sound the drums, and an army marched out so great that the earth seemed like a sea.\n\nThe lookout told Rostam the world had gone black with riders. Rostam was not afraid. He sent the baggage away with Manizheh, armed himself, and from a height roared like a lion that a fox could not match a lion’s claws. He drew up his line: Ashkash and Gostaham on the right, Rohham and Zangeh on the left, himself and Bizhan in the centre. Afrasiab, seeing Rostam at the head of the army, was grieved; he put Piran on his left, Human on his right and Garsivaz and Shideh in the centre. Rostam rode around the field mocking him as a disgrace to his army, who always showed his back in battle and would not escape him alive on this plain.\n\nAfrasiab trembled, then urged his men on with promises of crowns and treasure. The drums sounded, the dust darkened the sun, and maces fell like hail. Wherever Rostam turned Rakhsh, heads flew; he fell on the centre like a wolf and scattered the great army. Gorgin, Rohham and Farhad broke the Turanian left; Ashkash came in from the right and sought vengeance on Garsivaz; Bizhan fought in the centre as if it were a feast. The field ran with blood and the banner of Turan fell.\n\nWhen Afrasiab saw his fortune turned and his champions dead, he threw down his Indian sword, mounted a fresher horse and fled toward Turan with his closest men. Rostam pursued him for two leagues, raining maces and arrows on his army, and a thousand Turanian warriors were taken alive. He returned to camp, shared the spoils among the army, loaded the rest on elephants and turned victorious toward the king."
+      "telling": "When the sun rose over the mountain, the riders of Turan made ready and the city roared. The great men of Turan came to Afrasiab’s gate, bowed to the ground and said this shame had gone too far: because of Bizhan, the Iranians would no longer count them as men but call them women in armour. Afrasiab raged like a leopard, ordered Piran to sound the drums, and an army marched out so great that the earth seemed like a sea.\n\nThe lookout told Rostam the world had gone black with riders. Rostam was not afraid. He sent the baggage away with Manizheh, armed himself, and from a height roared like a lion that a fox could not match a lion’s claws. He drew up his line: Ashkash and Gostaham on the right, Rohham and Zangeh on the left, himself and Bizhan in the centre. Afrasiab, seeing Rostam at the head of the army, was grieved; he put Piran on his left, Houman on his right and Garsivaz and Shideh in the centre. Rostam rode around the field mocking him as a disgrace to his army, who always showed his back in battle and would not escape him alive on this plain.\n\nAfrasiab trembled, then urged his men on with promises of crowns and treasure. The drums sounded, the dust darkened the sun, and maces fell like hail. Wherever Rostam turned Rakhsh, heads flew; he fell on the centre like a wolf and scattered the great army. Gorgin, Rohham and Farhad broke the Turanian left; Ashkash came in from the right and sought vengeance on Garsivaz; Bizhan fought in the centre as if it were a feast. The field ran with blood and the banner of Turan fell.\n\nWhen Afrasiab saw his fortune turned and his champions dead, he threw down his Indian sword, mounted a fresher horse and fled toward Turan with his closest men. Rostam pursued him for two leagues, raining maces and arrows on his army, and a thousand Turanian warriors were taken alive. He returned to camp, shared the spoils among the army, loaded the rest on elephants and turned victorious toward the king."
     },
     {
       "id": "event-14",

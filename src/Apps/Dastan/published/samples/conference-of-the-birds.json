@@ -44,8 +44,8 @@
     "localDemoAllowed": true,
     "publicReleaseApproved": true,
     "revision": {
-      "number": 3,
-      "publishedAt": "2026-12-01"
+      "number": 4,
+      "publishedAt": "2026-12-02"
     },
     "history": [
       {
@@ -185,6 +185,48 @@
         "publishedAt": "2026-12-01",
         "note": "The collection names the subject it is entered from on the start of the site (D-109).",
         "changes": []
+      },
+      {
+        "number": 4,
+        "publishedAt": "2026-12-02",
+        "note": "The full tellings read against their sources and corrected where they said what the source does not, named a record of a later stage or misread a name; a summary that named a record of a later stage rewritten; the last titles with an addition made names (plan of the whole content, phase 1, decision L5: published without being read statement by statement).",
+        "changes": [
+          {
+            "kind": "changed",
+            "record": "event-06",
+            "recordKind": "event",
+            "label": "The peacock’s excuse",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "event-10",
+            "recordKind": "event",
+            "label": "The valley of love",
+            "spoilerLevel": 1
+          },
+          {
+            "kind": "changed",
+            "record": "event-12",
+            "recordKind": "event",
+            "label": "The valley of detachment",
+            "spoilerLevel": 1
+          },
+          {
+            "kind": "changed",
+            "record": "event-14",
+            "recordKind": "event",
+            "label": "The valley of bewilderment",
+            "spoilerLevel": 1
+          },
+          {
+            "kind": "changed",
+            "record": "event-17",
+            "recordKind": "event",
+            "label": "The thirty birds see the Simorgh",
+            "spoilerLevel": 2
+          }
+        ]
       }
     ]
   },
@@ -2299,7 +2341,7 @@
           "presence": "acts_in_selected_scenes"
         }
       ],
-      "telling": "After that the peacock came, painted in gold, the patterns of his feathers not a hundred but a hundred thousand. Like a bride he began to display himself, every feather a new show. Since the painter of the unseen drew my image, he said, the painters of China have bitten their fingers. Though I am the Gabriel of the birds, an ill thing befell me by fate: the ugly snake became my companion, and I fell in disgrace from paradise.\n\nWhen they took my private place from me, he said, my own feet became shackles. Now I want a guide to lead me out of this dark place back to the garden of paradise. I am not one who can reach the sultan; it is enough for me to reach his gate. What does the Simorgh care for me? The high heaven is place enough for me. I have no other work in the world than to be let into paradise once more.\n\nThe hoopoe answered: you who have lost your way, whoever wishes a house from the king, tell me, is it better to be near the king or to have a house? Paradise full of desire is the house of the self; the house of the heart is the seat of truth. The presence of God is a great sea, and the gardens of paradise are a small drop. Why hurry to a single dewdrop when you can reach the sea? Whoever has become the whole has no business with the part: seek the whole, be the whole."
+      "telling": "After that the peacock came, painted in gold, the patterns of his feathers not a hundred but a hundred thousand. Like a bride he began to display himself, every feather a new show. Since the painter of the unseen drew my image, he said, the painters of China have bitten their fingers. Though I am the Gabriel of the birds, an ill thing befell me by fate: the ugly snake became my companion, and I fell in disgrace from paradise.\n\nWhen they took my private place from me, he said, my own feet became shackles. Now I want a guide to lead me out of this dark place back to the garden of paradise. I am not one who can reach the sultan; it is enough for me to reach his doorkeeper. What does the Simorgh care for me? The high heaven is place enough for me. I have no other work in the world than to be let into paradise once more.\n\nThe hoopoe answered: you who have lost your way, whoever wishes a house from the king, tell me, is it better to be near the king or to have a house? Paradise full of desire is the house of the self; the house of the heart is the seat of truth. The presence of God is a great sea, and the gardens of paradise are a small drop. Why hurry to a single dewdrop when you can reach the sea? Whoever has become the whole has no business with the part: seek the whole, be the whole."
     },
     {
       "id": "event-07",
@@ -2420,7 +2462,7 @@
           "presence": "acts_in_selected_scenes"
         }
       ],
-      "telling": "After this, the hoopoe says, comes the valley of love: whoever reaches it drowns in fire. In this valley there should be nothing but fire, and whoever is not fire, may his life be joyless. The lover is the one who is like fire, burning, swift and unruly. Not for a moment does he think of consequences; gladly he throws a hundred worlds into the fire. For a moment he knows neither unbelief nor faith, neither doubt nor certainty; good and bad are alike on his road.\n\nWhatever he has, he stakes it all at once and takes joy in union with the beloved now. Others are promised tomorrow; for him it is here and now. Until he burns himself completely, how can he escape grief? He writhes in burning until he suddenly reaches his place, like a fish thrown onto the plain that flops about hoping to fall back into the sea.\n\nHere love is fire and reason is smoke; when love comes, reason quickly flees. Reason is no master in the madness of love. If an unseen eye is given to you, you will see where love comes from, and the very atoms of the world will share their secrets with you; but with the eye of reason you will never see love's beginning or end. Love needs one who has fallen into the work and a free soul. You, the hoopoe says, are neither, and are not fit for love; a living heart is needed on this road, ready to scatter a hundred souls with every breath."
+      "telling": "After this, the hoopoe says, comes the valley of love: whoever reaches it drowns in fire. In this valley there should be nothing but fire, and whoever is not fire, may his life be joyless. The lover is the one who is like fire, burning, swift and unruly. Not for a moment does he think of consequences; gladly he throws a hundred worlds into the fire. For a moment he knows neither unbelief nor faith, neither doubt nor certainty; good and bad are alike on his road.\n\nWhatever he has, he stakes it all at once and takes joy in union with the beloved now. Others are promised tomorrow; for him it is here and now. Until he burns himself completely, how can he escape grief? He writhes in burning until he suddenly reaches his place, like a fish thrown onto the plain that flops about hoping to fall back into the sea.\n\nHere love is fire and reason is smoke; when love comes, reason quickly flees. Reason is no master in the madness of love. If an unseen eye is given to you, you will see where love comes from, and the very atoms of the world will share their secrets with you; but with the eye of reason you will never see love's beginning or end. Love needs one who has fallen into the work and a free soul. You, the hoopoe says, have neither fallen into the work nor are you a lover, and are not fit for love; a living heart is needed on this road, ready to scatter a hundred souls with every breath."
     },
     {
       "id": "event-11",
@@ -2480,7 +2522,7 @@
           "presence": "acts_in_selected_scenes"
         }
       ],
-      "telling": "After this, the hoopoe says, comes the valley of detachment, where there is neither claim nor meaning. A wind of self-sufficiency blows from it and overturns a whole country in a breath. Here the seven seas are a single pool and the seven fires a single spark; the eight paradises are a dead thing and the seven hells as cold as ice. Here an ant receives the food of a hundred elephants at every breath for no reason, and while a crow fills its crop, no one is left alive in a hundred caravans.\n\nHundreds of thousands of angels burned in grief so that a lamp might be lit for Adam; hundreds of thousands of bodies were emptied of life so that Noah might become the reaper in this presence; hundreds of thousands of gnats fell on an army so that Abraham might come through; hundreds of thousands of children were beheaded so that Moses might gain sight; hundreds of thousands put on the girdle of unbelief so that Jesus might become the keeper of secrets; hundreds of thousands of souls were plundered so that Mohammad might make his night journey to heaven.\n\nHere nothing new or old has any worth; act, or do not act. If you have seen a world of burning hearts, count it a dream. If thousands of souls have sunk into this sea, a dewdrop has fallen into the endless ocean. If the heavens and stars are scattered piece by piece, count it a leaf fallen from a tree. If the two worlds are wholly gone, it is as if a grain of sand had vanished from the earth; if all the bodies are poured into the dust, what matter if one animal hair is gone?"
+      "telling": "After this, the hoopoe says, comes the valley of detachment, where there is neither claim nor meaning. A wind of self-sufficiency blows from it and overturns a whole country in a breath. Here the seven seas are a single pool and the seven fires a single spark; the eight paradises are a dead thing and the seven hells as cold as ice. Here an ant receives the food of a hundred elephants at every breath for no reason, and while a crow fills its crop, no one is left alive in a hundred caravans.\n\nHundreds of thousands of green-robed ones burned in grief so that a lamp might be lit for Adam; hundreds of thousands of bodies were emptied of life so that Noah might become the reaper in this presence; hundreds of thousands of gnats fell on an army so that Abraham might come through; hundreds of thousands of children were beheaded so that Moses might gain sight; hundreds of thousands put on the girdle of unbelief so that Jesus might become the keeper of secrets; hundreds of thousands of souls were plundered so that Mohammad might make his night journey to heaven.\n\nHere nothing new or old has any worth; act, or do not act. If you have seen a world of burning hearts, count it a dream. If thousands of souls have sunk into this sea, a dewdrop has fallen into the endless ocean. If the heavens and stars are scattered piece by piece, count it a leaf fallen from a tree. If the two worlds are wholly gone, it is as if a grain of sand had vanished from the earth; if all the bodies are poured into the dust, what matter if one animal hair is gone?"
     },
     {
       "id": "event-13",
@@ -2540,7 +2582,7 @@
           "presence": "acts_in_selected_scenes"
         }
       ],
-      "telling": "After this, the hoopoe says, comes the valley of bewilderment, where the work is always pain and regret. Here every breath is like a sword and every moment a sorrow; there are sighs, pain and burning, and it is day and night and neither night nor day. From the root of every hair, without any sword, blood drips and writes 'alas'. The man of this place is a frozen fire, or ice burnt by pain.\n\nWhen the bewildered one reaches here, he stands astonished and loses his way. Whatever unity had written on his soul is lost from him, and he himself is lost too. If they ask him whether he is drunk or not, whether he is or is not, inside or outside, on the edge or hidden, perishing or remaining, or both, or neither, he says: I know nothing at all, and I do not even know that I do not know. I am a lover, he says, but I do not know of whom. I am neither a Muslim nor an unbeliever; what then am I? I have no knowledge even of my love; my heart is both full of love and empty."
+      "telling": "After this, the hoopoe says, comes the valley of bewilderment, where the work is always pain and regret. Here every breath is like a sword and every moment a sorrow; there are sighs, pain and burning, and it is day and night and neither night nor day. From the root of every hair, without any sword, blood drips and writes 'alas'. The man of this place is a frozen fire, or ice burnt by pain.\n\nWhen the bewildered one reaches here, he stands astonished and loses his way. Whatever unity had written on his soul is lost from him, and he himself is lost too. If they ask him whether he is drunk or not, whether he is or is not, inside or outside, on the edge, hidden or manifest, perishing or remaining, or both, or neither, he says: I know nothing at all, and I do not even know that I do not know. I am a lover, he says, but I do not know of whom. I am neither a Muslim nor an unbeliever; what then am I? I have no knowledge even of my love; my heart is both full of love and empty."
     },
     {
       "id": "event-15",
@@ -2640,7 +2682,7 @@
           "presence": "acts_in_selected_scenes"
         }
       ],
-      "telling": "Then they were given a written record. Like Joseph's brothers, who were shown the deed of their own sale and could not read it, the thirty birds looked at the page and found written there everything they had ever done: they too had thrown their Joseph into the well and sold him. Their souls turned to pure shame and dust. When they were wholly cleansed, they found life from the light of the presence; everything they had done and left undone was wiped from their hearts.\n\nThe sun of nearness shone on them, and in its radiance, from the reflection of the Simorgh's face, they saw the Simorgh. When the thirty birds looked, without doubt these thirty birds were that Simorgh. Bewildered, they saw themselves as the whole Simorgh: the Simorgh was the thirty birds, ever. When they looked at the Simorgh, it was the Simorgh there; when they looked at themselves, they were the Simorgh; and when they looked at both together, there was only one Simorgh.\n\nWithout a tongue they asked for the secret, and without a tongue came the answer: this presence is a mirror like the sun, and whoever comes sees himself in it; you came as thirty birds, and thirty appeared in this mirror. No eye reaches us, it said; all those valleys you crossed were in our acts. Be lost in us, so that in us you may find yourselves. They were lost in him forever, the shadow lost in the sun. Here the poet's words end: neither traveller nor guide remained, and they became the way."
+      "telling": "Then they were given a written record. Like Joseph's brothers, who were shown the deed by which they had sold Joseph and could not read it, the thirty birds looked at the page and found written there everything they had ever done: they too had thrown their Joseph into the well and sold him. Their souls turned to pure shame and dust. When they were wholly cleansed, they found life from the light of the presence; everything they had done and left undone was wiped from their hearts.\n\nThe sun of nearness shone on them, and in its radiance, from the reflection of the Simorgh's face, they saw the Simorgh. When the thirty birds looked, without doubt these thirty birds were that Simorgh. Bewildered, they saw themselves as the whole Simorgh: the Simorgh was the thirty birds, ever. When they looked at the Simorgh, it was the Simorgh there; when they looked at themselves, they were the Simorgh; and when they looked at both together, there was only one Simorgh.\n\nWithout a tongue they asked for the secret, and without a tongue came the answer: this presence is a mirror like the sun, and whoever comes sees himself in it; you came as thirty birds, and thirty appeared in this mirror. No eye reaches us, it said; all those valleys you crossed were in our acts. Be lost in us, so that in us you may find yourselves. They were lost in him forever, the shadow lost in the sun. Here the poet's words end: neither traveller nor guide remained, and they became the way."
     }
   ],
   "media": []

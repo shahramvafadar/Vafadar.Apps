@@ -48,7 +48,7 @@
     "localDemoAllowed": true,
     "publicReleaseApproved": true,
     "revision": {
-      "number": 5,
+      "number": 6,
       "publishedAt": "2026-12-02"
     },
     "history": [
@@ -292,6 +292,27 @@
             "recordKind": "entity",
             "label": "Odysseus",
             "spoilerLevel": 0
+          }
+        ]
+      },
+      {
+        "number": 6,
+        "publishedAt": "2026-12-02",
+        "note": "The full tellings read against their sources and corrected where they said what the source does not, named a record of a later stage or misread a name; a summary that named a record of a later stage rewritten; the last titles with an addition made names (plan of the whole content, phase 1, decision L5: published without being read statement by statement).",
+        "changes": [
+          {
+            "kind": "changed",
+            "record": "event-03",
+            "recordKind": "event",
+            "label": "Paris and Menelaos",
+            "spoilerLevel": 1
+          },
+          {
+            "kind": "changed",
+            "record": "event-19",
+            "recordKind": "event",
+            "label": "Reconciliation",
+            "spoilerLevel": 3
           }
         ]
       }
@@ -1314,7 +1335,7 @@
           "presence": "acts_in_selected_scenes"
         }
       ],
-      "telling": "As the two armies come together, Alexandros steps out in front of the Trojans and challenges the best of the Achaeans. When he sees Menelaos leap from his chariot to meet him, he shrinks back into the ranks. Hector shames him, and Alexandros proposes that he and Menelaos fight alone, the winner to take Helen and all her wealth, and the war to end. Menelaos agrees.\n\nWhile heralds fetch Priam for the oaths, Helen is called to the wall. The old men of Troy marvel at her beauty, and Priam gently asks her to name the Achaean chiefs: she points out Agamemnon, Odysseus and huge Ajax. Priam swears the oaths with Agamemnon over the sacrifice and drives back to the city, unwilling to watch.\n\nAlexandros' spear fails to pierce Menelaos' shield; Menelaos' sword shatters on his helmet. He seizes the helmet by its crest and drags him towards the Achaeans, but Aphrodite breaks the strap, snatches Alexandros away in a thick mist and sets him down in his own room. She summons Helen, who reproaches the goddess and then her husband, yet stays with him. On the field Agamemnon declares that the victory is Menelaos'."
+      "telling": "As the two armies come together, Alexandros, who is also called Paris, steps out in front of the Trojans and challenges the best of the Achaeans. When he sees Menelaos leap from his chariot to meet him, he shrinks back into the ranks. Hector shames him, and Alexandros proposes that he and Menelaos fight alone, the winner to take Helen and all her wealth, and the war to end. Menelaos agrees.\n\nWhile heralds fetch Priam for the oaths, Helen is called to the wall. The old men of Troy marvel at her beauty, and Priam gently asks her to name the Achaean chiefs: she points out Agamemnon, Odysseus and huge Ajax. Priam swears the oaths with Agamemnon over the sacrifice and drives back to the city, unwilling to watch.\n\nAlexandros' spear fails to pierce Menelaos' shield; Menelaos' sword shatters on his helmet. He seizes the helmet by its crest and drags him towards the Achaeans, but Aphrodite breaks the strap, snatches Alexandros away in a thick mist and sets him down in his own room. She summons Helen, who reproaches the goddess and then her husband, yet stays with him. On the field Agamemnon declares that the victory is Menelaos'."
     },
     {
       "id": "event-04",
@@ -1884,7 +1905,7 @@
           "presence": "acts_in_selected_scenes"
         }
       ],
-      "telling": "At dawn Thetis brings the armour to her son, who finds him lying over Patroclus. The Myrmidons cannot bear to look at it, but Achilles' anger grows as he gazes. His mother promises to keep the body from decay, and tells him to call the Achaeans to assembly and renounce his anger.\n\nAchilles calls them together and says that the quarrel over a girl has done harm only to the Achaeans and pleasure to Hector; let it be in the past. The army rejoices. Agamemnon answers that he was not to blame but Zeus and Fate and Atê, the goddess of blindness, who once deceived even Zeus; he offers all the promised gifts. Achilles wants to go into battle at once, but Odysseus insists that the men must first eat.\n\nThe gifts are brought, Briseis among them, and Agamemnon swears over a boar that he never touched her. Briseis, seeing Patroclus dead, throws herself on the body and mourns him, who was always kind to her. Achilles refuses food, and Athena secretly fills him with nectar and ambrosia. He arms in the new armour, takes up his father's great spear, mounts his chariot and with a loud cry drives to the front."
+      "telling": "At dawn Thetis brings the armour to her son and finds him lying over the body of Patroclus, weeping. The Myrmidons cannot bear to look at it, but Achilles' anger grows as he gazes. His mother promises to keep the body from decay, and tells him to call the Achaeans to assembly and renounce his anger.\n\nAchilles calls them together and says that the quarrel over a girl has done harm only to the Achaeans and pleasure to Hector; let it be in the past. The army rejoices. Agamemnon answers that he was not to blame but Zeus and Fate and Atê, the goddess of blindness, who once deceived even Zeus; he offers all the promised gifts. Achilles wants to go into battle at once, but Odysseus insists that the men must first eat.\n\nThe gifts are brought, Briseis among them, and Agamemnon swears over a boar that he never touched her. Briseis, seeing Patroclus dead, throws herself on the body and mourns him, who was always kind to her. Achilles refuses food, and Athena secretly fills him with nectar and ambrosia. He arms in the new armour, takes up his father's great spear, mounts his chariot and with a loud cry drives to the front."
     },
     {
       "id": "event-20",

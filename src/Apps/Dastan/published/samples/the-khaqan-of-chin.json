@@ -60,7 +60,7 @@
     "localDemoAllowed": true,
     "publicReleaseApproved": true,
     "revision": {
-      "number": 6,
+      "number": 7,
       "publishedAt": "2026-12-02"
     },
     "history": [
@@ -262,6 +262,41 @@
             "recordKind": "entity",
             "label": "Afrasiab",
             "spoilerLevel": 0
+          }
+        ]
+      },
+      {
+        "number": 7,
+        "publishedAt": "2026-12-02",
+        "note": "The full tellings read against their sources and corrected where they said what the source does not, named a record of a later stage or misread a name; a summary that named a record of a later stage rewritten; the last titles with an addition made names (plan of the whole content, phase 1, decision L5: published without being read statement by statement).",
+        "changes": [
+          {
+            "kind": "changed",
+            "record": "event-01",
+            "recordKind": "event",
+            "label": "The Khaqan hears of Kamus",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "event-03",
+            "recordKind": "event",
+            "label": "Houman comes unnamed",
+            "spoilerLevel": 1
+          },
+          {
+            "kind": "changed",
+            "record": "event-05",
+            "recordKind": "event",
+            "label": "Peace refused",
+            "spoilerLevel": 2
+          },
+          {
+            "kind": "changed",
+            "record": "event-08",
+            "recordKind": "event",
+            "label": "The Khaqan offers peace",
+            "spoilerLevel": 3
           }
         ]
       }
@@ -1310,7 +1345,7 @@
           "presence": "acts_in_selected_scenes"
         }
       ],
-      "telling": "The poet begins by bidding the wise reader keep only the name of God on his tongue, for He guides through good and ill, and our days pass on toward another dwelling. Then news reached the Khaqan of Chin that Kamus had been killed on the field of vengeance. For the men of Kushan, Shughnan and Balkh the day turned dark and bitter, and they asked one another who this warrior was, and who in the world could be his match.\n\nHuman told Piran that his soul was weary of war that day: there had been no warrior in the world like Kamus, and if such a man could be caught in a lasso, this rider could seize an elephant by the head and dash it to the ground. The whole army came weeping to the Khaqan and begged him to find out, through his spies, who this lion-hearted man was; then they would all give their lives in battle. The Khaqan told Piran that this was his own grief, not knowing who could catch an elephant in a noose. Yet death has no remedy, he said; all are born to die.\n\nThe Khaqan vowed to bring Kamus's killer down in a lasso and turn Iran into a river, to please Afrasiab. He gathered many renowned swordsmen and said they must find where this archer and lasso-thrower stood and learn his city and name. Then a proud rider named Changesh stepped forward: if the man was a lion, he would kill him alone, take vengeance for Kamus first and then make his name known. The Khaqan blessed him and promised him jewels enough that he would never need to toil again."
+      "telling": "The poet begins by bidding the wise reader keep only the name of God on his tongue, for He guides through good and ill, and our days pass on toward another dwelling. Then news reached the Khaqan of Chin that Kamus had been killed on the field of vengeance. For the men of Kushan, Shughnan and Balkh the day turned dark and bitter, and they asked one another who this warrior was, and who in the world could be his match.\n\nHouman told Piran that his soul was weary of war that day: there had been no warrior in the world like Kamus, and if such a man could be caught in a lasso, this rider could seize an elephant by the head and dash it to the ground. The whole army came weeping to the Khaqan and begged him to find out, through his spies, who this lion-hearted man was; then they would all give their lives in battle. The Khaqan told Piran that this was his own grief, not knowing who could catch an elephant in a noose. Yet death has no remedy, he said; all are born to die.\n\nThe Khaqan vowed to bring Kamus's killer down in a lasso and turn Iran into a river, to please Afrasiab. He gathered many renowned swordsmen and said they must find where this archer and lasso-thrower stood and learn his city and name. Then a proud rider named Changesh stepped forward: if the man was a lion, he would kill him alone, take vengeance for Kamus first and then make his name known. The Khaqan blessed him and promised him jewels enough that he would never need to toil again."
     },
     {
       "id": "event-02",
@@ -1385,7 +1420,7 @@
           "presence": "acts_in_selected_scenes"
         }
       ],
-      "telling": "The Khaqan, troubled, asked Houman to go and find out the champion's name. Houman said he was no anvil and no elephant, yet he would go. He changed his helmet, banner, horse, armour and shield, rode up to Rostam and spoke to him gently: he had never seen such a warrior, and he loved a brave man; would Rostam tell him his name, his land and his lineage? Rostam asked why Houman did not first give his own name and why he came with such smooth words.\n\nIf he wanted peace, Rostam said, let him look to who had shed the blood of Siavash. Let them send back those guilty of that innocent blood, with the men, horses and wealth taken from Iran, and he would end the war and ask Kay Khosrow to wash the vengeance from his heart. First of them was Garsivaz, then Garui son of Zereh and the rest, and the two-faced lords of the house of Viseh: Houman, Lahhak, Farshidvard, Kalbad and Nastihan. Otherwise he would renew the old war.\n\nHuman trembled like a leaf to hear his own family named. He said his name was Kuhgush son of Buspas, from Vahr, and asked again for Rostam's name. Rostam told him not to seek it, but to send Piran to him, for his heart burned for Piran, who alone among the Turks was generous and grieved for Siavash. Houman hurried to Piran: this lion-hearted man was Rostam of Zabul, and they must weep for this army. Piran went to the Khaqan and said that since Kamus's death he had suspected the man was Rostam; he would go and see what he wanted. The Khaqan told him to speak gently, accept gifts if Rostam wanted peace, and otherwise they would fight him together."
+      "telling": "The Khaqan, troubled, asked Houman to go and find out the champion's name. Houman said he was no anvil and no elephant, yet he would go. He changed his helmet, banner, horse, armour and shield, rode up to Rostam and spoke to him gently: he had never seen such a warrior, and he loved a brave man; would Rostam tell him his name, his land and his lineage? Rostam asked why Houman did not first give his own name and why he came with such smooth words.\n\nIf he wanted peace, Rostam said, let him look to who had shed the blood of Siavash. Let them send back those guilty of that innocent blood, with the men, horses and wealth taken from Iran, and he would end the war and ask Kay Khosrow to wash the vengeance from his heart. First of them was Garsivaz, then Garui son of Zereh and the rest, and the two-faced lords of the house of Viseh: Houman, Lahhak, Farshidvard, Kalbad and Nastihan. Otherwise he would renew the old war.\n\nHouman trembled like a leaf to hear his own family named. He said his name was Kuhgush son of Buspas, from Vahr, and asked again for Rostam's name. Rostam told him not to seek it, but to send Piran to him, for his heart burned for Piran, who alone among the Turks was generous and grieved for Siavash. Houman hurried to Piran: this lion-hearted man was Rostam of Zabul, and they must weep for this army. Piran went to the Khaqan and said that since Kamus's death he had suspected the man was Rostam; he would go and see what he wanted. The Khaqan told him to speak gently, accept gifts if Rostam wanted peace, and otherwise they would fight him together."
     },
     {
       "id": "event-04",
@@ -1460,7 +1495,7 @@
           "presence": "acts_in_selected_scenes"
         }
       ],
-      "telling": "Piran rode back to the place where Rostam stood, dismounted and blessed him. He had carried Rostam's message to old and young, he said, and spoken of peace and of war, praising all his valour. In the end the lords had answered that they could give treasure, gold and wealth, whatever he wished, but they could not hand over the guilty; the guilty were Afrasiab's own kin, and every one of them was a great lord with throne and crown. An army had come from Chin, Saqlab, Khotan and Turan, so how should Afrasiab want peace? Piran had been reproached, and the king of Hind wanted to fight Rostam with bow and sword.\n\nRostam was furious. With such bonds and deceits, he said, how would Piran stand on the day of terror? The king had often spoken of his lies, and Gudarz had told of his tricks; now Rostam had seen for himself that Piran was false from head to foot, rolling in his own blood. He had hoped Piran would leave that unjust land and come to a young and kindly king who would treat him like a father. Piran replied with flattery that his heart and soul were under Rostam's command, and that he would take counsel that night. Then he went back to the centre of the Turanian host, his tongue full of lies and his soul full of hatred.\n\nRostam told the Iranians to fill their hearts with vengeance, for a great battle was at hand. An astrologer had foretold a battle between two mountains in which the world would be emptied of men; but whoever came against them, he would bind his hands with his lasso, if heaven helped him. If his time came in battle, he would not die at a feast; a name must endure. The army answered that his command was higher than the moon. The two armies closed like a black cloud raining swords and arrows, the plain ran with blood, and old Gudarz said he had never seen or heard of such a battle."
+      "telling": "Piran rode back to the place where Rostam stood, dismounted and blessed him. He had carried Rostam's message to old and young, he said, and spoken of peace and of war, praising all his valour. In the end the lords had answered that they could give treasure, gold and wealth, whatever he wished, but they could not hand over the guilty; the guilty were Afrasiab's own kin, and every one of them was a great lord with throne and crown. An army had come from Chin, Saqlab, Khuttalan and Turan, so how should Afrasiab want peace? Piran had been reproached, and the king of Hind wanted to fight Rostam with bow and sword.\n\nRostam was furious. With such bonds and deceits, he said, how would Piran stand on the day of terror? The king had often spoken of his lies, and Gudarz had told of his tricks; now Rostam had seen for himself that Piran was false from head to foot, rolling in his own blood. He had hoped Piran would leave that unjust land and come to a young and kindly king who would treat him like a father. Piran replied with flattery that his heart and soul were under Rostam's command, and that he would take counsel that night. Then he went back to the centre of the Turanian host, his tongue full of lies and his soul full of hatred.\n\nRostam told the Iranians to fill their hearts with vengeance, for a great battle was at hand. An astrologer had foretold a battle between two mountains in which the world would be emptied of men; but whoever came against them, he would bind his hands with his lasso, if heaven helped him. If his time came in battle, he would not die at a feast; a name must endure. The army answered that his command was higher than the moon. The two armies closed like a black cloud raining swords and arrows, the plain ran with blood, and old Gudarz said he had never seen or heard of such a battle."
     },
     {
       "id": "event-06",
@@ -1571,7 +1606,7 @@
           "presence": "acts_in_selected_scenes"
         }
       ],
-      "telling": "From the back of his elephant the Khaqan looked out and saw the plain like the waters of the Nile, and on it a mountain-like elephant whose name was Rostam, the binder of demons. He chose a man from his army who knew the speech of Iran and sent him to that lion-hearted man with a message: do not be so fierce in battle. The men of Chaghan, Shughnan, Chin and Vahr, the king of Khotan and the king of Chin had no share in this feud; Rostam had no quarrel with strangers. It was Afrasiab who had gathered the world and brought this evil upon himself. No one was free of greed and pride, and peace was better than war.\n\nThe envoy came to Rostam and said that since his battle was over, he should seek a feast now; he surely had no grudge against the Khaqan for what had passed. If the Khaqan turned back, let Rostam turn back too, for the fighting was finished now that Kamus had died by his hand.\n\nRostam answered that he wanted the elephants, the crown and the ivory throne. The Khaqan had set out to plunder Iran; what use was pleading now? When he saw the army had come to fight, his haste had turned to delay. The envoy warned him not to give away a deer he had not yet caught, for no one knows how fortune will turn. At this Rostam spurred Rakhsh and cried that he was the lion-slayer, the giver of crowns, with a lasso on his arm: this was no day for tricks, and what was the Khaqan of Chin to his lasso, or a raging lion to his bonds?"
+      "telling": "From the back of his elephant the Khaqan looked out and saw the plain like the waters of the Nile, and on it a mountain-like elephant whose name was Rostam, the binder of demons. He chose a man from his army who knew the speech of Iran and sent him to that lion-hearted man with a message: do not be so fierce in battle. The men of Chaghan, Shughnan, Chin and Vahr, the king of Khuttalan and the king of Chin had no share in this feud; Rostam had no quarrel with strangers. It was Afrasiab who had gathered the world and brought this evil upon himself. No one was free of greed and pride, and peace was better than war.\n\nThe envoy came to Rostam and said that since his battle was over, he should seek a feast now; he surely had no grudge against the Khaqan for what had passed. If the Khaqan turned back, let Rostam turn back too, for the fighting was finished now that Kamus had died by his hand.\n\nRostam answered that he wanted the elephants, the crown and the ivory throne. The Khaqan had set out to plunder Iran; what use was pleading now? When he saw the army had come to fight, his haste had turned to delay. The envoy warned him not to give away a deer he had not yet caught, for no one knows how fortune will turn. At this Rostam spurred Rakhsh and cried that he was the lion-slayer, the giver of crowns, with a lasso on his arm: this was no day for tricks, and what was the Khaqan of Chin to his lasso, or a raging lion to his bonds?"
     },
     {
       "id": "event-09",

@@ -60,7 +60,7 @@
     "localDemoAllowed": true,
     "publicReleaseApproved": true,
     "revision": {
-      "number": 6,
+      "number": 7,
       "publishedAt": "2026-12-02"
     },
     "history": [
@@ -402,6 +402,76 @@
             "recordKind": "entity",
             "label": "Farshidvard",
             "spoilerLevel": 3
+          }
+        ]
+      },
+      {
+        "number": 7,
+        "publishedAt": "2026-12-02",
+        "note": "The full tellings read against their sources and corrected where they said what the source does not, named a record of a later stage or misread a name; a summary that named a record of a later stage rewritten; the last titles with an addition made names (plan of the whole content, phase 1, decision L5: published without being read statement by statement).",
+        "changes": [
+          {
+            "kind": "changed",
+            "record": "character-gorazeh",
+            "recordKind": "entity",
+            "label": "Gorazeh",
+            "spoilerLevel": 3
+          },
+          {
+            "kind": "changed",
+            "record": "event-01",
+            "recordKind": "event",
+            "label": "Two kings gather armies",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "event-03",
+            "recordKind": "event",
+            "label": "Houman’s challenge",
+            "spoilerLevel": 1
+          },
+          {
+            "kind": "changed",
+            "record": "event-04",
+            "recordKind": "event",
+            "label": "Bizhan kills Houman",
+            "spoilerLevel": 1
+          },
+          {
+            "kind": "changed",
+            "record": "event-05",
+            "recordKind": "event",
+            "label": "Nastihan’s night attack",
+            "spoilerLevel": 1
+          },
+          {
+            "kind": "changed",
+            "record": "event-06",
+            "recordKind": "event",
+            "label": "Letters to the king",
+            "spoilerLevel": 2
+          },
+          {
+            "kind": "changed",
+            "record": "event-08",
+            "recordKind": "event",
+            "label": "Afrasiab’s command",
+            "spoilerLevel": 2
+          },
+          {
+            "kind": "changed",
+            "record": "event-09",
+            "recordKind": "event",
+            "label": "The pact of eleven combats",
+            "spoilerLevel": 3
+          },
+          {
+            "kind": "changed",
+            "record": "event-16",
+            "recordKind": "event",
+            "label": "The king on the field",
+            "spoilerLevel": 6
           }
         ]
       }
@@ -1238,7 +1308,7 @@
         "hero"
       ],
       "label": "Gorazeh",
-      "summary": "Iranian champion, set against Siamak of Turan.",
+      "summary": "Iranian champion.",
       "sourceIds": [
         "src-ganjoor-12rokh-s21"
       ],
@@ -2221,7 +2291,7 @@
           "presence": "setting"
         }
       ],
-      "telling": "After the battle in which Rostam darkened his world, Afrasiab rode back in haste to Kholkh, ashamed. In his palace he gathered his counsellors, Piran, Garsivaz, Qarakhan, Shideh and Garsiun, and complained that since the war of Manuchehr no Iranian hand had reached into Turan, yet now raiders had struck at his very door, the deer had come to the lion's pillow. His wise men advised crossing the Jeyhun and camping on the Amu to make war.\n\nAfrasiab was glad. He had letters written to the Faghfur, to the king of Khotan and to every land, and within two weeks armies gathered from China and Khotan like a boiling sea. He opened old treasures and paid them gold day and night. He gave fifty thousand chosen riders to his son Shideh to guard the road of Khwarazm, and fifty thousand to Piran with the order to march on Iran, seek no peace and speak only of war.\n\nSpies brought the news to Kay Khosrow. He called Zal, Gudarz, Giv, Tus, Rostam and the other champions to council, sounded the drums and sent riders through the land; in two weeks his armies came, and he paid them from his old treasures. He gave Rostam thirty thousand men for the road through Sistan to India, Lohrasp the Alans and Ghazdezh, and Ashkash thirty thousand against Shideh at Khwarazm.\n\nThe fourth army, with Giv, Gorgin, Zangeh, Gostaham, Fariborz, Rohham and many others, he gave to Gudarz against Piran. He warned him not to act unjustly, not to ruin settled lands, not to rush in like Tus, and to send a wise envoy to Piran first and speak to him kindly. Gudarz promised obedience and set out from the king's court, seated on a golden throne on an elephant."
+      "telling": "After the battle in which Rostam darkened his world, Afrasiab rode back in haste to Kholkh, ashamed. In his palace he gathered his counsellors, Piran, Garsivaz, Qarakhan, Shideh and Garsiun, and complained that since the war of Manuchehr no Iranian hand had reached into Turan, yet now raiders had struck at his very door, the deer had come to the lion's pillow. His wise men advised crossing the Jeyhun and camping on the Amu to make war.\n\nAfrasiab was glad. He had letters written to the Faghfur, to the king of Khotan and to every land, and within two weeks armies gathered from China and Khotan like a boiling sea. He opened old treasures and paid them gold day and night. He gave fifty thousand chosen riders to his son Shideh to guard the road of Khwarazm, and fifty thousand to Piran with the order to march on Iran, seek no peace and speak only of war.\n\nSpies brought the news to Kay Khosrow. He called Zal, Gudarz, Giv, Tus, Rostam and the other champions to council, sounded the drums and sent riders through the land; in two weeks his armies came, and he paid them from his old treasures. He gave Rostam thirty thousand men for the road through Sistan to India, Lohrasp the Alans and Ghazdezh, and Ashkash thirty thousand against Shideh at Khwarazm.\n\nThe fourth army, with Giv, Gorgin, Gostaham, Fariborz, Rohham and many others, he gave to Gudarz against Piran. He warned him not to act unjustly, not to ruin settled lands, not to rush in like Tus, and to send a wise envoy to Piran first and speak to him kindly. Gudarz promised obedience and set out from the king's court, seated on a golden throne on an elephant."
     },
     {
       "id": "event-02",
@@ -2271,7 +2341,7 @@
     },
     {
       "id": "event-03",
-      "label": "Human’s challenge",
+      "label": "Houman’s challenge",
       "summary": "Bizhan complains of Gudarz’s delay, and Giv counsels him to obey his grandfather. Houman, eager for battle against Piran’s advice, rides before the Iranian line, taunts Rohham, Fariborz and Gudarz and kills four sentinels; Gudarz will not give battle.",
       "order": 3,
       "orderBasis": "narrative",
@@ -2314,7 +2384,7 @@
           "presence": "acts_in_selected_scenes"
         }
       ],
-      "telling": "On the fourth day Bizhan came to his father Giv in the centre with his clothes torn and dust on his head. Why, he asked, did they wait so long? Gudarz, who had lost so many sons at Laven, seemed broken and watched the stars instead of fighting. If his grandfather feared an ambush, let him be given a thousand riders. Giv laughed, praised his brave son, but told him not to speak against his grandfather, who was wiser, and who waited for the Turks to leave the mountain and for a fortunate day.\n\nIn the Turanian camp Human came to his brother Piran impatient: seven days had passed, and if Piran did not want blood, let him give Human an army. Piran told him not to hurry. Gudarz was the greatest of the king's champions, grieving for his sons and camped between two mountains where he could not be reached. Better to wait until the Iranians came out. Human thought this foolish and said he would seek battle himself at dawn.\n\nAt dawn he rode with an interpreter before the Iranian lines. The watchmen pointed him onward, saying Gudarz had given no leave to fight. He challenged Rohham, then Fariborz, taunting him for having lost the royal banner and for not avenging his brother Siavash; both answered that they could not fight without their commander's order.\n\nThen he came to Gudarz himself and mocked him for hiding behind the mountain like a frightened deer. Gudarz reasoned that if one of his champions killed Human, Piran would retreat to the mountain, and if one fell, his army would lose heart, so he refused. Laughing, Human shot down four of the guards, rode up a height shouting his name, and returned in triumph while the Turanians cheered and Gudarz burned with shame."
+      "telling": "On the fourth day Bizhan came to his father Giv in the centre with his clothes torn and dust on his head. Why, he asked, did they wait so long? Gudarz, who had lost so many sons at Laven, seemed broken and watched the stars instead of fighting. If his grandfather feared an ambush, let him be given a thousand riders. Giv laughed, praised his brave son, but told him not to speak against his grandfather, who was wiser, and who waited for the Turks to leave the mountain and for a fortunate day.\n\nIn the Turanian camp Houman came to his brother Piran impatient: seven days had passed, and if Piran did not want blood, let him give Houman an army. Piran told him not to hurry. Gudarz was the greatest of the king's champions, grieving for his sons and camped between two mountains where he could not be reached. Better to wait until the Iranians came out. Houman thought this foolish and said he would seek battle himself at dawn.\n\nAt dawn he rode with an interpreter before the Iranian lines. The watchmen pointed him onward, saying Gudarz had given no leave to fight. He challenged Rohham, then Fariborz, taunting him for having lost the royal banner and for not avenging his brother Siavash; both answered that they could not fight without their commander's order.\n\nThen he came to Gudarz himself and mocked him for hiding behind the mountain like a frightened mountain sheep. Gudarz reasoned that if one of his champions killed Houman, Piran would retreat to the mountain, and if one fell, his army would lose heart, so he refused. Laughing, Houman shot down four of the guards, rode up a height shouting his name, and returned in triumph while the Turanians cheered and Gudarz burned with shame."
     },
     {
       "id": "event-04",
@@ -2355,7 +2425,7 @@
           "presence": "acts_in_selected_scenes"
         }
       ],
-      "telling": "When Bizhan heard that Human had ridden up to his grandfather, he armed himself and asked his father to put the armour of Siavash on him. Giv refused and told him not to be rash. Bizhan went to Gudarz instead: an unlucky Turk had walked into their trap, he said, and should not be let go. Gudarz warned him that Human was a fierce fighter, but Bizhan threatened to complain to the king if he were held back. Gudarz laughed, gave him the fight, and asked Giv to give him the armour.\n\nGiv still resisted, and Bizhan rode off without it. Then Giv, regretting his harshness and weeping, followed him, gave him the armour of Siavash and his own horse. With an interpreter Bizhan found Human and challenged him. Human answered that night was near and that they would fight at dawn, each promising to take the other's head.\n\nAt dawn they rode far from both armies to a place where no one could help them, agreeing that the interpreters would carry the truth home. They fought with bows, spears, swords and maces, then tried to drag each other from the saddle until the stirrup straps broke, and finally wrestled on foot from morning to noon, parched under the sun.\n\nAfter drinking, Bizhan prayed for strength. Human was the stronger, but Bizhan seized him by neck and thigh, threw him down and cut off his head in vengeance for Siavash. He spared the frightened interpreter, put on Human's armour and rode back under the Turanian banner, which he then turned upside down. Giv embraced his son, and Bizhan laid Human's head, arms and horse before Gudarz, who rewarded him with a crown, robes, ten horses and ten servants. Piran, hearing the news, burned with grief and anger."
+      "telling": "When Bizhan heard that Houman had ridden up to his grandfather, he armed himself and asked his father to put the armour of Siavash on him. Giv refused and told him not to be rash. Bizhan went to Gudarz instead: an unlucky Turk had walked into their trap, he said, and should not be let go. Gudarz warned him that Houman was a fierce fighter, but Bizhan threatened to complain to the king if he were held back. Gudarz laughed, gave him the fight, and asked Giv to give him the armour.\n\nGiv still resisted, and Bizhan rode off without it. Then Giv, regretting his harshness and weeping, followed him, gave him the armour of Siavash and his own horse. With an interpreter Bizhan found Houman and challenged him. Houman answered that night was near and that they would fight at dawn, each promising to take the other's head.\n\nAt dawn they rode far from both armies to a place where no one could help them, agreeing that the interpreters would carry the truth home. They fought with bows, spears, swords and maces, then tried to drag each other from the saddle until the stirrup straps broke, and finally wrestled on foot from morning to noon, parched under the sun.\n\nAfter drinking, Bizhan prayed for strength. Houman was the stronger, but Bizhan seized him by neck and thigh, threw him down and cut off his head in vengeance for Siavash. He spared the frightened interpreter, put on Houman's armour and rode back under the Turanian banner, which he then turned upside down. Giv embraced his son, and Bizhan laid Houman's head, arms and horse before Gudarz, who rewarded him with a crown, robes, ten horses and ten servants. Piran, hearing the news, burned with grief and anger."
     },
     {
       "id": "event-05",
@@ -2395,7 +2465,7 @@
           "presence": "acts_in_selected_scenes"
         }
       ],
-      "telling": "Piran sent for Nastihan and told him not to delay in avenging his brother: he should take ten thousand tried riders and fall on the Iranians by night. Nastihan promised to turn the earth into a river of blood. When two thirds of the night had passed the Turks set out, and they reached the Iranian lines at dawn, but the watchmen saw them coming and Gudarz ordered his army to stay alert.\n\nGudarz called Bizhan and told him to take whomever he wished and meet the attack. Bizhan chose a thousand brave riders. The armies clashed, a dark cloud of dust came down from the mountain and hid the Turanians, and two thirds of them fell. An arrow struck Nastihan's horse; as it went down, Bizhan reached him and struck his helmeted head with his mace, and he died. Bizhan told his men to use only maces and swords, and they drove the Turks back towards their camp.\n\nWhen Piran did not see his brother return, he sent a rider, who came back saying Nastihan lay headless on the field. Piran tore his hair and his robe and lamented Human and Nastihan, asking God what he had done to lose the strength of his arms. Then the drums sounded, both armies came out and fought from dawn until dark, and each went back to its tents."
+      "telling": "Piran sent for Nastihan and told him not to delay in avenging his brother: he should take ten thousand tried riders and fall on the Iranians by night. Nastihan promised to turn the earth into a river of blood. When two thirds of the night had passed the Turks set out, and they reached the Iranian lines at dawn, but the watchmen saw them coming and Gudarz ordered his army to stay alert.\n\nGudarz called Bizhan and told him to take whomever he wished and meet the attack. Bizhan chose a thousand brave riders. The armies clashed, a dark cloud of dust came down from the mountain and hid the Turanians, and two thirds of them fell. An arrow struck Nastihan's horse; as it went down, Bizhan reached him and struck his helmeted head with his mace, and he died. Bizhan told his men to use only maces and swords, and they drove the Turks back towards their camp.\n\nWhen Piran did not see his brother return, he sent a rider, who came back saying Nastihan lay headless on the field. Piran tore his hair and his robe and lamented Houman and Nastihan, asking God what he had done to lose the strength of his arms. Then the drums sounded, both armies came out and fought from dawn until dark, and each went back to its tents."
     },
     {
       "id": "event-06",
@@ -2436,7 +2506,7 @@
           "presence": "acts_in_selected_scenes"
         }
       ],
-      "telling": "Back at Zibad, Gudarz reflected that Piran would now ask Afrasiab for help, and wrote to Kay Khosrow. His letter told of Giv's mission and Piran's answer, of the army Piran had brought to Kanabad, of Human and Nastihan, and of what Bizhan had done to the Turanian maces. He warned that if Afrasiab crossed the Jeyhun they could not hold him unless the king came behind them, and asked for news of Rostam, Lohrasp and Ashkash. His son Hajir took the letter and rode day and night, changing camels at every stage, and reached the king in a week.\n\nKay Khosrow received Hajir warmly, set a turquoise crown on his head, filled his mouth with rubies and gave him gold, robes and ten horses. After a night of council he prayed, then dictated his answer. He praised Gudarz and Bizhan and said Piran had shown where his heart lay. Afrasiab waited on the Jeyhun not to attack, but because enemies pressed him from every side. Rostam had raised the dust of Kashmir and Kabul; Ashkash had driven Shideh out of Khwarazm towards Gorgan; Lohrasp had taken the Alans and Ghaz.\n\nThe king told Gudarz not to turn from Piran, to accept any challenge to single combat, and not to fear Afrasiab. He sent Tus with an army towards Dehestan and Khwarazm, and set out himself with ten thousand chosen men behind him. Hajir returned in joy. Gudarz kissed the letter, read it to his champions, opened his treasury and paid the army, and declared that with God's help they would not turn back until China. When Piran heard of this, his heart filled with dread and he turned to cunning."
+      "telling": "Back at Zibad, Gudarz reflected that Piran would now ask Afrasiab for help, and wrote to Kay Khosrow. His letter told of Giv's mission and Piran's answer, of the army Piran had brought to Kanabad, of Houman and Nastihan, and of what Bizhan had done to the Turanian maces. He warned that if Afrasiab crossed the Jeyhun they could not hold him unless the king came behind them, and asked for news of Rostam, Lohrasp and Ashkash. His son Hajir took the letter and rode day and night, changing camels at every stage, and reached the king in a week.\n\nKay Khosrow received Hajir warmly, set a turquoise crown on his head, filled his mouth with rubies and gave him gold, robes and ten horses. After a night of council he prayed, then dictated his answer. He praised Gudarz and Bizhan and said Piran had shown where his heart lay. Afrasiab waited on the Jeyhun not to attack, but because enemies pressed him from every side. Rostam had raised the dust of Kashmir and Kabul; Ashkash had driven Shideh out of Khwarazm towards Gorgan; Lohrasp had taken the Alans and Ghaz.\n\nThe king told Gudarz not to turn from Piran, to accept any challenge to single combat, and not to fear Afrasiab. He sent Tus with an army towards Dehestan and Khwarazm, and set out himself with ten thousand chosen men behind him. Hajir returned in joy. Gudarz kissed the letter, read it to his champions, opened his treasury and paid the army, and declared that with God's help they would not turn back until China. When Piran heard of this, his heart filled with dread and he turned to cunning."
     },
     {
       "id": "event-07",
@@ -2513,7 +2583,7 @@
           "presence": "mentioned_only"
         }
       ],
-      "telling": "Piran brought every good horse into the camp, mounted his foot soldiers, opened his old treasures and paid the army. Then he sent a wise envoy to Afrasiab by night. He was the king's guilty servant, he said, for Kay Khosrow had come from Turan to Iran. He told how he had held the mountain at Kanabad for three days, how Human had gone out alone and been killed by Bizhan, how Nastihan had fallen at dawn, and how nine hundred nobles had died in the battle that followed. Now he had heard that Kay Khosrow himself was coming behind Gudarz, and he could not face him; let the king come and turn this evil from Turan.\n\nAfrasiab heard it with a bleeding heart, for his enemies were closing in from every side. At dawn he answered. Piran, he said, had always been his shield and the best of his champions, and was guilty of nothing. What had happened with Kay Khosrow was God's will; he would no longer call him his grandson, nor himself his grandfather. Fortune always turns, he said, and Piran must avenge his brother.\n\nHe himself meant to cross the Jeyhun and leave neither Gudarz nor Kay Khosrow nor Tus alive, and to cut off Kay Khosrow's head with a dagger. He was sending ten thousand brave riders: Piran should not wait, but break Gudarz's mountain stronghold and spare no one.\n\nPiran gathered his men and told them to be free of grief. But in secret his heart bled. He saw his army shrinking and feared Kay Khosrow would come. Alone, he asked God why there must be such hatred between a grandfather and grandson, two kings and two lands, and he wept and prayed that he would not live to see his king's way overthrown."
+      "telling": "Piran brought every good horse into the camp, mounted his foot soldiers, opened his old treasures and paid the army. Then he sent a wise envoy to Afrasiab by night. He was the king's guilty servant, he said, for Kay Khosrow had come from Turan to Iran. He told how he had held the mountain at Kanabad for three days, how Houman had gone out alone and been killed by Bizhan, how Nastihan had fallen at dawn, and how nine hundred nobles had died in the battle that followed. Now he had heard that Kay Khosrow himself was coming behind Gudarz, and he could not face him; let the king come and turn this evil from Turan.\n\nAfrasiab heard it with a bleeding heart, for his enemies were closing in from every side. At dawn he answered. Piran, he said, had always been his shield and the best of his champions, and was guilty of nothing. What had happened with Kay Khosrow was God's will; he would no longer call him his grandson, nor himself his grandfather. Fortune always turns, he said, and Piran must avenge his brother.\n\nHe himself meant to cross the Jeyhun and leave neither Gudarz nor Kay Khosrow nor Tus alive, and to cut off Kay Khosrow's head with a dagger. He was sending ten thousand brave riders: Piran should not wait, but break Gudarz's mountain stronghold and spare no one.\n\nPiran gathered his men and told them to be free of grief. But in secret his heart bled. He saw his army shrinking and feared Kay Khosrow would come. Alone, he asked God why there must be such hatred between a grandfather and grandson, two kings and two lands, and he wept and prayed that he would not live to see his king's way overthrown."
     },
     {
       "id": "event-09",
@@ -2560,7 +2630,7 @@
           "presence": "acts_in_selected_scenes"
         }
       ],
-      "telling": "The trumpets sounded and the armies met. Arrows fell like rain, heads lay on the ground and there was no room left to ride. Piran sent Lahhak and Farshidvard to the flanks, by the mountain and the river, and they struck the Iranian rear; Gudarz answered by sending Zangeh-ye Shavaran, Gorgin and others against them, and Bizhan, Gostaham, Hajir and Gorazeh into the Turanian centre. Ruyin fought and fled. Giv rode at Piran, unhorsed four of his men, but his own horse would not move, and his arrows could not pierce Piran's shield; when Bizhan spoke to him, Giv turned back.\n\nLahhak and Farshidvard attacked Giv together, but he stood like a mountain in his saddle; Gorazeh and Bizhan joined in, Andariman broke his mace on Gostaham's sword and was dragged away wounded. They fought until dark, then both armies withdrew, agreeing that next day chosen champions should fight one against one so that innocent soldiers would be spared.\n\nGudarz told his men that he himself, though old, would meet Piran, and they swore to follow him. He set his army in order and left Gostaham to guard it, telling him to wait three days, when the king would arrive with his elephants. Piran too called his chiefs, reminded them of Afrasiab's favour, and asked Lahhak and Farshidvard, the last of his house, to watch from the mountain and flee to Turan if things went badly. They wept and embraced.\n\nOn the field Piran begged Gudarz to end the vengeance, offering to fight him alone. Gudarz answered that Siavash had died trusting Piran's oath and that he had long prayed for this meeting. Each chose ten riders. Giv was set against Gorui son of Zereh, who had cut off Siavash's head; Fariborz against Kalbad, Rohham against Barman, Gorazeh against Siamak, Gorgin against Andariman, Bizhan against Ruyin, Zangeh against Akhast, Borteh against Kohram, Foruhel against Zangaleh and Hajir against Sepahram. On two hills each side would raise a banner for every victory."
+      "telling": "The trumpets sounded and the armies met. Arrows fell like rain, heads lay on the ground and there was no room left to ride. Piran sent Lahhak and Farshidvard to the flanks, by the mountain and the river, and they struck the Iranian rear; Gudarz answered by sending Zangeh-ye Shavaran, Gorgin and others against them, and Bizhan, Gostaham, Hajir and Gorazeh into the Turanian centre. Ruyin fought and fled. Giv rode at Piran, unhorsed four of his men, but his own horse would not move, and his arrows could not pierce Piran's shield; when Bizhan spoke to him, Giv turned back.\n\nLahhak and Farshidvard attacked Giv together, but he stood like a mountain in his saddle; Gorazeh and Bizhan joined in, Andariman broke his mace on Gostaham's sword; Hajir's arrows killed his horse, and the Turks dragged him from the field on foot. They fought until dark, then both armies withdrew, agreeing that next day chosen champions should fight one against one so that innocent soldiers would be spared.\n\nGudarz told his men that he himself, though old, would meet Piran, and they swore to follow him. He set his army in order and left Gostaham to guard it, telling him to wait three days, when the king would arrive with his elephants. Piran too called his chiefs, reminded them of Afrasiab's favour, and asked Lahhak and Farshidvard, the last of his house, to watch from the mountain and flee to Turan if things went badly. They wept and embraced.\n\nOn the field Piran begged Gudarz to end the vengeance, offering to fight him alone. Gudarz answered that Siavash had died trusting Piran's oath and that he had long prayed for this meeting. Each chose ten riders. Giv was set against Gorui son of Zereh, who had cut off Siavash's head; Fariborz against Kalbad, Rohham against Barman, Gorazeh against Siamak, Gorgin against Andariman, Bizhan against Ruyin, Zangeh against Akhast, Borteh against Kohram, Foruhel against Zangaleh and Hajir against Sepahram. On two hills each side would raise a banner for every victory."
     },
     {
       "id": "event-10",
@@ -2931,7 +3001,7 @@
           "presence": "acts_in_selected_scenes"
         }
       ],
-      "telling": "When nine hours of the day had passed, Kay Khosrow reached the battlefield. The champions came to meet him and he stayed on his horse so the army could see him. Gudarz followed with the ten slain champions laid across their horses; he dismounted, threw himself before the king and showed him each dead man and who had fought him, while Giv brought Gorui son of Zereh. The king dismounted, thanked God and praised Gudarz and his house, promising them his treasure.\n\nThen he looked at the dead and saw Piran's face, and wept, remembering his kindness. Piran had cared for him for years, he said, and had grieved for Siavash, but Ahriman had turned his heart and he would not leave Afrasiab. The king had his body anointed with musk, camphor and rosewater, dressed in Roman brocade and laid on a throne in a lofty tomb, with belt and crown.\n\nSeeing Gorui, ugly as a demon, the king sighed and vowed to take Siavash's blood from Afrasiab. He had Gorui's joints cut apart and his head cut off like a sheep's, and his body thrown into the water. He gave Gudarz Isfahan and rewarded the others. The surviving Turanians sent an envoy asking for mercy, saying they had no part in Siavash's death; the king pardoned them. They piled their arms before him, swore to serve him all their lives, and he gave them gifts and let them go.\n\nThen Bizhan arrived with the two dead brothers and Gostaham in the arms of the captive Turk. Gostaham's one wish was to see the king; Kay Khosrow wept at his wounds and bound on his arm the healing bead inherited from Hushang, Tahmuras and Jamshid. Physicians tended him, and after two weeks he was well. The king praised Bizhan's loyalty, joined their hands, and stayed a week at Zibad, giving gifts and sending messengers in every direction."
+      "telling": "When nine hours of the day had passed, Kay Khosrow reached the battlefield. The champions came to meet him and he stayed on his horse so the army could see him. Gudarz followed with the ten slain champions laid across their horses; he dismounted, threw himself before the king and showed him each dead man and who had fought him, while Giv brought Gorui son of Zereh. The king dismounted, thanked God and praised Gudarz and his house, promising them his treasure.\n\nThen he looked at the dead and saw Piran's face, and wept, remembering his kindness. Piran had cared for him for years, he said, and had grieved for Siavash, but Ahriman had turned his heart and he would not leave Afrasiab. The king had his body anointed with musk, camphor and rosewater, dressed in Roman brocade and laid on a throne in a lofty tomb, with belt and crown.\n\nSeeing Gorui, ugly as a demon, the king sighed and vowed to take Siavash's blood from Afrasiab. He had Gorui's joints cut apart and his head cut off like a sheep's, and his body thrown into the water. He gave Gudarz Isfahan and rewarded the others. The surviving Turanians sent an envoy asking for mercy, saying they had no part in Siavash's death; the king pardoned them. They piled their arms before him, swore to serve him all their lives, and he shared their arms out among his own army and let them go.\n\nThen Bizhan arrived with the two dead brothers and Gostaham in the arms of the captive Turk. Gostaham's one wish was to see the king; Kay Khosrow wept at his wounds and bound on his arm the healing bead inherited from Hushang, Tahmuras and Jamshid. Physicians tended him, and after two weeks he was well. The king praised Bizhan's loyalty, joined their hands, and stayed a week at Zibad, giving gifts and sending messengers in every direction."
     }
   ],
   "media": [

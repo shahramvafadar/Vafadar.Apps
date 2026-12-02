@@ -48,7 +48,7 @@
     "localDemoAllowed": true,
     "publicReleaseApproved": true,
     "revision": {
-      "number": 4,
+      "number": 5,
       "publishedAt": "2026-12-02"
     },
     "history": [
@@ -271,6 +271,20 @@
             "recordKind": "entity",
             "label": "Laertes",
             "spoilerLevel": 0
+          }
+        ]
+      },
+      {
+        "number": 5,
+        "publishedAt": "2026-12-02",
+        "note": "The full tellings read against their sources and corrected where they said what the source does not, named a record of a later stage or misread a name; a summary that named a record of a later stage rewritten; the last titles with an addition made names (plan of the whole content, phase 1, decision L5: published without being read statement by statement).",
+        "changes": [
+          {
+            "kind": "changed",
+            "record": "event-12",
+            "recordKind": "event",
+            "label": "The Sirens and the cattle of the sun",
+            "spoilerLevel": 1
           }
         ]
       }
@@ -1415,7 +1429,7 @@
           "presence": "acts_in_selected_scenes"
         }
       ],
-      "telling": "Back on Aeaea they bury Elpenor, and Circe warns Odysseus of the dangers ahead: the Sirens, whose song lures sailors to their death, the clashing rocks, the monster Scylla with six heads in her cave on a cliff, the whirlpool Charybdis below a fig tree opposite, and the island of Thrinacia, where the cattle of the sun must not be touched.\n\nApproaching the Sirens, Odysseus stops his men's ears with wax and has them bind him to the mast. He hears their song promising knowledge of all things and begs to be untied, but the men row harder. Steering away from Charybdis, they pass close under Scylla, who snatches six of his men from the deck as they cry out to him.\n\nOdysseus wants to sail past Thrinacia, but Eurylochus persuades the weary crew to land. Contrary winds keep them there a month; their food runs out, and while Odysseus sleeps the men kill the best of the sun's cattle. The sun god complains to Zeus. When they put to sea, Zeus strikes the ship with a thunderbolt and all the men are drowned. Odysseus lashes the mast and keel together, is carried back to Charybdis, saves himself by clinging to the fig tree, and after nine days adrift reaches Calypso's island. Here he ends his tale."
+      "telling": "Back on Aeaea they bury Elpenor, and Circe warns Odysseus of the dangers ahead: the Sirens, whose song lures sailors to their death, the rocks the gods call the Wanderers, the monster Scylla with six heads in her cave on a cliff, the whirlpool Charybdis below a fig tree opposite, and the island of Thrinacia, where the cattle of the sun must not be touched.\n\nApproaching the Sirens, Odysseus stops his men's ears with wax and has them bind him to the mast. He hears their song promising knowledge of all things and begs to be untied, but the men row harder. Steering away from Charybdis, they pass close under Scylla, who snatches six of his men from the deck as they cry out to him.\n\nOdysseus wants to sail past Thrinacia, but Eurylochus persuades the weary crew to land. Contrary winds keep them there a month; their food runs out, and while Odysseus sleeps the men kill the best of the sun's cattle. The sun god complains to Zeus. When they put to sea, Zeus strikes the ship with a thunderbolt and all the men are drowned. Odysseus lashes the mast and keel together, is carried back to Charybdis, saves himself by clinging to the fig tree, and after nine days adrift reaches Calypso's island. Here he ends his tale."
     },
     {
       "id": "event-13",
