@@ -1158,6 +1158,9 @@
   <data name="Assist_Problem_Declined" xml:space="preserve">
     <value>سرویس از پاسخ به این درخواست خودداری کرد.</value>
   </data>
+  <data name="Assist_Problem_Cut" xml:space="preserve">
+    <value>پاسخ به بیشترین طولی که یک درخواست می‌تواند داشته باشد رسید و بریده شد؛ چیزی از آن نشان داده نمی‌شود. چیز کمتری بخواهید، مثلاً یک فیلد با منبع‌های کمتر.</value>
+  </data>
   <data name="Assist_Problem_Failed" xml:space="preserve">
     <value>سرویس پاسخ نداد: {0}</value>
   </data>

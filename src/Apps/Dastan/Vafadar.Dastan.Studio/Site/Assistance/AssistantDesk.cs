@@ -30,6 +30,9 @@ public enum AssistantProblem
     /// <summary>The service declined the request.</summary>
     Declined,
 
+    /// <summary>The answer reached the greatest length of a request and was cut off.</summary>
+    Cut,
+
     /// <summary>The service could not be reached or answered with an error.</summary>
     Failed,
 }
@@ -112,6 +115,13 @@ public sealed partial class AssistantDesk(EditorialStore store, IDataProtectionP
         try
         {
             var answer = await client.Write(provider, model, Settings.Key(provider)!, system, text, image, cancel).ConfigureAwait(false);
+            if (answer.Cut)
+            {
+                // A text cut off in the middle is no proposal: it is not shown, but what it cost is counted.
+                Keep(task, by, collection, record, provider, model, answer.InputTokens, answer.OutputTokens, "failed", "The answer was cut off at the greatest length of a request.");
+                return new(null, AssistantProblem.Cut);
+            }
+
             Keep(task, by, collection, record, provider, model, answer.InputTokens, answer.OutputTokens, answer.Declined ? "refused" : "answered", null);
             return answer.Declined || answer.Text.Length == 0 ? new(null, AssistantProblem.Declined) : new(answer);
         }

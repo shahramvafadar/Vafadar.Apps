@@ -1158,6 +1158,9 @@
   <data name="Assist_Problem_Declined" xml:space="preserve">
     <value>The service declined to answer this request.</value>
   </data>
+  <data name="Assist_Problem_Cut" xml:space="preserve">
+    <value>The answer reached the greatest length a request may have and was cut off; nothing of it is shown. Ask for less, such as one field with fewer sources.</value>
+  </data>
   <data name="Assist_Problem_Failed" xml:space="preserve">
     <value>The service did not answer: {0}</value>
   </data>

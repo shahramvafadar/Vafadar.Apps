@@ -41,10 +41,12 @@ internal sealed class FakeAssistant : IAssistantClient
 
     public AssistantException? Failure { get; set; }
 
+    public bool Cut { get; set; }
+
     public Task<AssistantAnswer> Write(string provider, string model, string key, string system, string text, AssistantImage? image, CancellationToken cancel)
     {
         Written.Add((provider, model, key, system, text, image));
-        return Failure is { } failure ? Task.FromException<AssistantAnswer>(failure) : Task.FromResult(new AssistantAnswer(Answer, 1000, 200));
+        return Failure is { } failure ? Task.FromException<AssistantAnswer>(failure) : Task.FromResult(new AssistantAnswer(Answer, 1000, 200, Cut: Cut));
     }
 
     public Task<AssistantPicture> Draw(string provider, string model, string key, string prompt, string size, string quality, CancellationToken cancel)
@@ -273,6 +275,23 @@ public sealed partial class StudioAssistanceTests : IDisposable
         using var store = _studio.Store();
         var use = Assert.Single(store.AssistantRequests(DateTime.MinValue));
         Assert.Equal(("failed", 0m), (use.Outcome, use.Cost));
+    }
+
+    [Fact]
+    public async Task An_answer_cut_off_at_its_greatest_length_is_no_proposal_but_its_cost_counts()
+    {
+        await GiveKeys();
+        _assistant.Cut = true;
+        _assistant.Answer = "<proposal>A text that stops in the mid";
+
+        var page = await Ask("shorten", "summary");
+
+        Assert.Contains("was cut off", page.Text, StringComparison.Ordinal);
+        Assert.DoesNotContain("stops in the mid", page.Text, StringComparison.Ordinal);
+        using var store = _studio.Store();
+        var use = Assert.Single(store.AssistantRequests(DateTime.MinValue));
+        Assert.Equal("failed", use.Outcome);
+        Assert.True(use.Cost > 0m);
     }
 
     [Fact]

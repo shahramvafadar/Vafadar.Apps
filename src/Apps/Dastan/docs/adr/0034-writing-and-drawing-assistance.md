@@ -52,7 +52,10 @@ settings shows the requests of the month. A month stops at its limit (20 US doll
 when the requests of the month cost as much, no request is sent. A model without a price is not asked, so that the
 limit counts every request; the prices of the known models are written in (Claude Opus 5.5 4/20, Sonnet 5.5 2/10,
 Haiku 5.5 0.10/0.50, GPT Image 2.6 8/30 US dollars per million tokens in/out) and the owner corrects them. One
-request may pass the limit by its own cost; the next is refused.
+request may pass the limit by its own cost; the next is refused. An answer that reached the greatest length of a
+request (16,000 tokens) is cut off: it is not shown as a proposal, the page says why, and what it cost is counted.
+A request may take ten minutes; every failure of a service – a refusal, a broken connection – is said on the page
+and kept, never a failure of the page.
 
 **Who.** Settings: an editor with every role (the owner). Text tasks, pictures and accepting: a writer. Tests use a
 service that sends nothing (`FakeAssistant`) and a stand-in for the HTTP service; no test costs anything. The first

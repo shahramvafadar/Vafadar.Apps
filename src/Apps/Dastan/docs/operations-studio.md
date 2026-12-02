@@ -218,3 +218,9 @@ keep that folder with the volume, or the kept keys can no longer be read after a
 The tool then needs to reach `api.anthropic.com` and `api.openai.com` over https. The page shows what the
 requests of the month cost; at the monthly limit nothing more is sent. A key is changed by giving a new one and
 withdrawn by "Remove the key" – and, at the service, by revoking it there.
+
+On one editor's machine (README: `dotnet run` with the database of `compose.yaml`) the page is
+`http://localhost:5211/assistance` (`/fa/assistance` in Persian), and every editor there has every role. That
+database keeps nothing when its container is started anew – the kept keys, settings and requests go with it, and
+the keys are given again. Without `Studio__Keys` the keys of the data protection lie in the profile of the user who
+runs the tool.

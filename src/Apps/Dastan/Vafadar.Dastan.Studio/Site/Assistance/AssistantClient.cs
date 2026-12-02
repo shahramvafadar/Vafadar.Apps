@@ -18,7 +18,8 @@ public sealed record AssistantImage(byte[] Bytes, string MediaType);
 /// <param name="InputTokens">The tokens that went in, as the service counted them.</param>
 /// <param name="OutputTokens">The tokens that came out.</param>
 /// <param name="Declined">Whether the service declined to answer.</param>
-public sealed record AssistantAnswer(string Text, long InputTokens, long OutputTokens, bool Declined = false);
+/// <param name="Cut">Whether the answer reached the greatest length of a request and was cut off.</param>
+public sealed record AssistantAnswer(string Text, long InputTokens, long OutputTokens, bool Declined = false, bool Cut = false);
 
 /// <summary>What a service answered to a request for a picture.</summary>
 /// <param name="Bytes">The picture, as JPEG.</param>
@@ -48,6 +49,12 @@ public sealed class AssistantClient(IHttpClientFactory factory) : IAssistantClie
     /// <summary>The name of the HTTP client of the requests to OpenAI.</summary>
     public const string OpenAiClient = "openai";
 
+    /// <summary>The name of the HTTP client of the requests to Anthropic.</summary>
+    public const string AnthropicClientName = "anthropic";
+
+    /// <summary>How long a request may take: a review that thinks first, or a picture of high quality, takes minutes.</summary>
+    public static readonly TimeSpan Patience = TimeSpan.FromMinutes(10);
+
     // A text of the tasks is a few paragraphs; a review may name many statements, and Claude thinks first.
     private const int MostTokens = 16000;
 
@@ -62,9 +69,10 @@ public sealed class AssistantClient(IHttpClientFactory factory) : IAssistantClie
         };
     }
 
-    private static async Task<AssistantAnswer> Claude(string model, string key, string system, string text, AssistantImage? image, CancellationToken cancel)
+    private async Task<AssistantAnswer> Claude(string model, string key, string system, string text, AssistantImage? image, CancellationToken cancel)
     {
-        var client = new AnthropicClient { ApiKey = key };
+        // The connection comes from the factory, so that a request does not leave a socket of its own behind.
+        var client = new AnthropicClient { ApiKey = key, HttpClient = factory.CreateClient(AnthropicClientName), Timeout = Patience };
         List<ContentBlockParam> content = [];
         if (image is not null)
         {
@@ -86,11 +94,13 @@ public sealed class AssistantClient(IHttpClientFactory factory) : IAssistantClie
                 },
                 cancel).ConfigureAwait(false);
             var said = string.Concat(response.Content.Select(block => block.Value).OfType<TextBlock>().Select(block => block.Text));
-            return new AssistantAnswer(said, response.Usage.InputTokens, response.Usage.OutputTokens, response.StopReason == "refusal");
+            return new AssistantAnswer(said, response.Usage.InputTokens, response.Usage.OutputTokens, response.StopReason == "refusal", response.StopReason == "max_tokens");
         }
-        catch (AnthropicApiException refused)
+        catch (AnthropicException failed)
         {
-            throw new AssistantException($"Anthropic: {refused.Message}", refused);
+            // Every failure of the client – a refusal of the service, a connection that broke, an answer it could not
+            // read – is said on the page, instead of failing the page.
+            throw new AssistantException($"Anthropic: {failed.Message}", failed);
         }
     }
 
@@ -114,7 +124,9 @@ public sealed class AssistantClient(IHttpClientFactory factory) : IAssistantClie
             .SelectMany(item => item?["content"] as JsonArray ?? [])
             .Where(part => (string?)part?["type"] == "output_text")
             .Select(part => (string?)part!["text"]));
-        return new AssistantAnswer(said, (long?)answer["usage"]?["input_tokens"] ?? 0, (long?)answer["usage"]?["output_tokens"] ?? 0, said.Length == 0);
+        // An answer that reached max_output_tokens is "incomplete": what it holds is cut off.
+        var cut = (string?)answer["status"] == "incomplete";
+        return new AssistantAnswer(said, (long?)answer["usage"]?["input_tokens"] ?? 0, (long?)answer["usage"]?["output_tokens"] ?? 0, said.Length == 0 && !cut, cut);
     }
 
     /// <inheritdoc />
@@ -136,7 +148,8 @@ public sealed class AssistantClient(IHttpClientFactory factory) : IAssistantClie
             ["n"] = 1,
         };
         var answer = await OpenAi("v1/images/generations", key, body, cancel).ConfigureAwait(false);
-        var picture = (string?)answer["data"]?[0]?["b64_json"] ?? throw new AssistantException("OpenAI answered without a picture.");
+        var picture = (answer["data"] as JsonArray is { Count: > 0 } data ? (string?)data[0]?["b64_json"] : null)
+            ?? throw new AssistantException("OpenAI answered without a picture.");
         return new AssistantPicture(Convert.FromBase64String(picture), (long?)answer["usage"]?["input_tokens"] ?? 0, (long?)answer["usage"]?["output_tokens"] ?? 0);
     }
 

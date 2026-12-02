@@ -67,6 +67,50 @@ public sealed class AssistantClientTests
     }
 
     [Fact]
+    public async Task A_text_of_openai_that_reached_its_greatest_length_is_said_to_be_cut_off()
+    {
+        using var service = new Answering(HttpStatusCode.OK, """{"status":"incomplete","incomplete_details":{"reason":"max_output_tokens"},"output":[{"type":"message","content":[{"type":"output_text","text":"<proposal>Half"}]}],"usage":{"input_tokens":10,"output_tokens":16000}}""");
+
+        var answer = await new AssistantClient(new Factory(service)).Write("openai", "a-model", "sk-test-key", "Be brief.", "Shorten.", null, CancellationToken.None);
+
+        Assert.True(answer.Cut);
+        Assert.False(answer.Declined);
+    }
+
+    [Fact]
+    public async Task An_answer_of_openai_without_a_picture_is_a_failure_of_the_service()
+    {
+        using var service = new Answering(HttpStatusCode.OK, """{"data":[],"usage":{"input_tokens":1,"output_tokens":0}}""");
+
+        var failed = await Assert.ThrowsAsync<AssistantException>(() => new AssistantClient(new Factory(service)).Draw("openai", "gpt-image-2.6-sunburst", "sk-test-key", "x", "1024x1024", "low", CancellationToken.None));
+
+        Assert.Equal("OpenAI answered without a picture.", failed.Message);
+    }
+
+    [Fact]
+    public async Task A_connection_to_anthropic_that_fails_is_a_failure_of_the_service_and_not_of_the_page()
+    {
+        using var service = new Failing();
+
+        var failed = await Assert.ThrowsAsync<AssistantException>(() => new AssistantClient(new Factory(service)).Write("anthropic", "claude-opus-5-5", "sk-ant-test-key", "Be brief.", "Shorten.", null, CancellationToken.None));
+
+        Assert.StartsWith("Anthropic: ", failed.Message, StringComparison.Ordinal);
+        Assert.True(service.Asked);
+    }
+
+    // A network that refuses every connection.
+    private sealed class Failing : HttpMessageHandler
+    {
+        public bool Asked { get; private set; }
+
+        protected override Task<HttpResponseMessage> SendAsync(HttpRequestMessage request, CancellationToken cancellationToken)
+        {
+            Asked = true;
+            throw new HttpRequestException("The connection was refused.");
+        }
+    }
+
+    [Fact]
     public async Task Anthropic_makes_no_pictures()
     {
         using var service = new Answering(HttpStatusCode.OK, "{}");

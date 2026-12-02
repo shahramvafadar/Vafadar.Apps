@@ -49,7 +49,8 @@ builder.Services.AddScoped<Editor>();
 
 // The assistance (D-125, ADR 0034): Claude and the pictures of OpenAI, with the keys the owner gives in the
 // settings. A request is sent only when an editor asks for one; nothing it brings back is kept without them.
-builder.Services.AddHttpClient(AssistantClient.OpenAiClient, client => client.Timeout = TimeSpan.FromMinutes(5));
+builder.Services.AddHttpClient(AssistantClient.OpenAiClient, client => client.Timeout = AssistantClient.Patience);
+builder.Services.AddHttpClient(AssistantClient.AnthropicClientName, client => client.Timeout = AssistantClient.Patience);
 builder.Services.AddSingleton<IAssistantClient, AssistantClient>();
 builder.Services.AddSingleton<PictureDrafts>();
 builder.Services.AddScoped<AssistantDesk>();
