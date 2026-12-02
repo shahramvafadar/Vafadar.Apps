@@ -23,6 +23,8 @@ kinds.json      the list of kinds, and kinds.fa.json its Persian
   revision 1.
 * The next revision (2026-12-02) of eight Shahnameh collections gives ten persons their painting as a wide head, on
   the owner's answer to R09 (D-116).
+* The next revision (2026-12-02) of nine collections, with their translations and four comparisons: titles are
+  short names; what they explained stands in the summary (D-119).
 * Look at it as the public gets it:
 
   ```powershell
