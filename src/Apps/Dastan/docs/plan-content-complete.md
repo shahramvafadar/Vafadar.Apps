@@ -291,3 +291,4 @@ first visitors (C4, C5); the choice of a club (7.6).
 
 | Batch | Done | Note |
 |---|---|---|
+| 0.1 | 2026-12-02 | [Reconciliation with content plan v2](reviews/2026-12-02-content-plan-v2-reconciliation.md): of 299 packs the library touches 57 (49 of history and culture to 1500, 4 of the cosmos and Earth, 1 of life, 3 of modern history); 64 of 442 candidate people, no organism. Gaps of the format: comparisons only in years of the common era, no one-sided bound of age, no taxon or specimen apart from `NaturalSubject`. Organisms and fossils (5.7–5.12, 5.14) wait for L3. |
