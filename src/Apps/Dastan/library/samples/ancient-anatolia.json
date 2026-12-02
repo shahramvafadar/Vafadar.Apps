@@ -1257,6 +1257,750 @@
           "entityId": "person-croesus"
         }
       ]
+    },
+    {
+      "id": "place-kanesh",
+      "type": "Place",
+      "kinds": [
+        "city"
+      ],
+      "label": "Kanesh",
+      "summary": "A town of central Anatolia near modern Kayseri, the hub of a Bronze Age trade network, where merchants from Aššur had a trading quarter of their own; it was the first capital of the Hittites, who called it Neša.",
+      "sourceIds": [
+        "src-livius-place-kanes-kultepe",
+        "src-pleiades-58129442"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "Kaneš",
+          "language": "en",
+          "kind": "alternative"
+        },
+        {
+          "name": "Neša",
+          "language": "en",
+          "kind": "alternative"
+        },
+        {
+          "name": "Kültepe",
+          "language": "en",
+          "kind": "alternative"
+        }
+      ],
+      "facts": [
+        {
+          "fact": "partOf",
+          "entityId": "subject-ancient-anatolia"
+        }
+      ],
+      "position": {
+        "latitude": 38.85006,
+        "longitude": 35.63763,
+        "precision": "approximate"
+      }
+    },
+    {
+      "id": "period-karum-kanesh",
+      "type": "Period",
+      "kinds": [
+        "era"
+      ],
+      "label": "The karum of Kanesh",
+      "summary": "The age of the quarter of Assyrian merchants in the plain below Kanesh, from which most of more than 23,000 tablets date, about 1950–1840 BCE; mule caravans brought tin and textiles and bought copper, silver and gold. Nothing shows activity in the quarter after about 1730 BCE.",
+      "sourceIds": [
+        "src-livius-place-kanes-kultepe"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "The Assyrian trading quarter of Kanesh",
+          "language": "en",
+          "kind": "alternative"
+        }
+      ],
+      "facts": [
+        {
+          "fact": "began",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 1950,
+              "approximate": true
+            }
+          }
+        },
+        {
+          "fact": "ended",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 1840,
+              "approximate": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "office-king-of-kanesh",
+      "type": "Office",
+      "kinds": [
+        "kingship"
+      ],
+      "label": "King of Kanesh",
+      "summary": "The kingship of Kanesh, whose rulers lived in the palaces on the hill while the Assyrian merchants traded in the plain below.",
+      "sourceIds": [
+        "src-livius-place-kanes-kultepe"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "partOf",
+          "entityId": "subject-ancient-anatolia"
+        }
+      ]
+    },
+    {
+      "id": "person-warshama",
+      "type": "Person",
+      "kinds": [
+        "ruler"
+      ],
+      "label": "Waršama",
+      "summary": "King of Kanesh, son of Inar, who rebuilt the palace after the town on the hill had been destroyed in the mid-nineteenth century BCE.",
+      "sourceIds": [
+        "src-livius-place-kanes-kultepe"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "Warshama",
+          "language": "en",
+          "kind": "alternative"
+        }
+      ],
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "unknown"
+          }
+        }
+      ]
+    },
+    {
+      "id": "person-pithana",
+      "type": "Person",
+      "kinds": [
+        "ruler"
+      ],
+      "label": "Pithana",
+      "summary": "King of Kussara who seized power in Kanesh a generation after Waršama.",
+      "sourceIds": [
+        "src-livius-place-kanes-kultepe"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "unknown"
+          }
+        }
+      ]
+    },
+    {
+      "id": "person-anitta",
+      "type": "Person",
+      "kinds": [
+        "ruler"
+      ],
+      "label": "Anitta",
+      "summary": "Son of Pithana, who made Kanesh his capital, conquered Hattusa and called himself great king; the Assyrian trade there probably ended under him.",
+      "sourceIds": [
+        "src-livius-place-kanes-kultepe"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "unknown"
+          }
+        }
+      ]
+    },
+    {
+      "id": "event-warshama-rebuilds-palace",
+      "type": "Event",
+      "kinds": [
+        "construction"
+      ],
+      "label": "Waršama rebuilds the palace of Kanesh",
+      "summary": "After the town on the hill had been destroyed, King Waršama rebuilt the palace with wood that tree rings date to about 1840 BCE.",
+      "sourceIds": [
+        "src-livius-place-kanes-kultepe"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "happened",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 1840,
+              "approximate": true
+            }
+          }
+        },
+        {
+          "fact": "where",
+          "entityId": "place-kanesh"
+        },
+        {
+          "fact": "participant",
+          "entityId": "person-warshama"
+        }
+      ]
+    },
+    {
+      "id": "event-anitta-conquers-hattusa",
+      "type": "Event",
+      "kinds": [
+        "conquest"
+      ],
+      "label": "Anitta conquers Hattusa",
+      "summary": "Anitta of Kanesh took Hattusa and cursed it as a city never to be inhabited again; one of his descendants nevertheless made it his capital. No year of it is known.",
+      "sourceIds": [
+        "src-livius-place-kanes-kultepe"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "happened",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "where",
+          "entityId": "place-hattusa"
+        },
+        {
+          "fact": "participant",
+          "entityId": "person-anitta"
+        }
+      ]
+    },
+    {
+      "id": "period-neo-hittite",
+      "type": "Period",
+      "kinds": [
+        "era"
+      ],
+      "label": "The neo-Hittite states",
+      "summary": "The small kingdoms of Luwian tradition in southeastern Anatolia and northern Syria – Carchemish, Milid, Gurgum, Patina, Tabal, Kummuhu, Que and others – from the fall of the Hittite empire about 1180 BCE until Assyria annexed the last of them under Sargon II between 720 and 708 BCE.",
+      "sourceIds": [
+        "src-britannica-neo-hittite-states"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "began",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 1180,
+              "approximate": true
+            }
+          }
+        },
+        {
+          "fact": "ended",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 700,
+              "approximate": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "region-milid",
+      "type": "Region",
+      "kinds": [
+        "state"
+      ],
+      "label": "Milid",
+      "summary": "A Luwian kingdom near modern Malatya which, with Carchemish, was the chief stronghold of the age after the fall of the Hittite empire; it lost its independence to Assyria in 708 BCE.",
+      "sourceIds": [
+        "src-britannica-neo-hittite-states"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "Melid",
+          "language": "en",
+          "kind": "alternative"
+        },
+        {
+          "name": "Arslantepe",
+          "language": "en",
+          "kind": "alternative"
+        }
+      ],
+      "facts": [
+        {
+          "fact": "partOf",
+          "entityId": "subject-ancient-anatolia"
+        }
+      ]
+    },
+    {
+      "id": "region-tabal",
+      "type": "Region",
+      "kinds": [
+        "state"
+      ],
+      "label": "Tabal",
+      "summary": "A kingdom of inner Anatolia, roughly the Lower Land of the Hittite empire, whose king Tuwatis ruled over at least twenty vassal kings; it ceased to be a separate state in 713 BCE.",
+      "sourceIds": [
+        "src-britannica-neo-hittite-states"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "partOf",
+          "entityId": "subject-ancient-anatolia"
+        }
+      ]
+    },
+    {
+      "id": "region-gurgum",
+      "type": "Region",
+      "kinds": [
+        "state"
+      ],
+      "label": "Gurgum",
+      "summary": "A neo-Hittite kingdom with its capital at modern Kahramanmaraş, which has left texts from before 900 BCE; two of its kings bore the name Muwatalli.",
+      "sourceIds": [
+        "src-britannica-neo-hittite-states"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "partOf",
+          "entityId": "subject-ancient-anatolia"
+        }
+      ]
+    },
+    {
+      "id": "region-patina",
+      "type": "Region",
+      "kinds": [
+        "state"
+      ],
+      "label": "Patina",
+      "summary": "A Luwian state at the mouth of the Orontes near later Antioch, which kept its Luwian character for a long time; its land became an Assyrian province after 740 BCE.",
+      "sourceIds": [
+        "src-britannica-neo-hittite-states"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "Pattina",
+          "language": "en",
+          "kind": "alternative"
+        },
+        {
+          "name": "Hattina",
+          "language": "en",
+          "kind": "alternative"
+        }
+      ],
+      "facts": []
+    },
+    {
+      "id": "region-kummuhu",
+      "type": "Region",
+      "kinds": [
+        "state"
+      ],
+      "label": "Kummuhu",
+      "summary": "A neo-Hittite kingdom, the later Commagene, which paid tribute to Urartu about 745 BCE and lost its independence to Assyria, together with Milid, in 708 BCE.",
+      "sourceIds": [
+        "src-britannica-neo-hittite-states"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "Commagene",
+          "language": "en",
+          "kind": "alternative"
+        }
+      ],
+      "facts": [
+        {
+          "fact": "partOf",
+          "entityId": "subject-ancient-anatolia"
+        }
+      ]
+    },
+    {
+      "id": "region-que",
+      "type": "Region",
+      "kinds": [
+        "state"
+      ],
+      "label": "Que",
+      "summary": "A Luwian state of Anatolia whose forces stood with the coalition against Shalmaneser III at Qarqar in 853 BCE; Shalmaneser led five expeditions against it.",
+      "sourceIds": [
+        "src-britannica-neo-hittite-states"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "partOf",
+          "entityId": "subject-ancient-anatolia"
+        }
+      ]
+    },
+    {
+      "id": "office-king-of-carchemish",
+      "type": "Office",
+      "kinds": [
+        "kingship"
+      ],
+      "label": "King of Carchemish",
+      "summary": "The kingship of Carchemish, held after the fall of the Hittite empire by a side branch of the Hittite royal house, whose kings kept titles such as Great King and Hero.",
+      "sourceIds": [
+        "src-britannica-neo-hittite-states"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "partOf",
+          "entityId": "subject-ancient-anatolia"
+        }
+      ]
+    },
+    {
+      "id": "office-king-of-tabal",
+      "type": "Office",
+      "kinds": [
+        "kingship"
+      ],
+      "label": "King of Tabal",
+      "summary": "The kingship of Tabal in inner Anatolia.",
+      "sourceIds": [
+        "src-britannica-neo-hittite-states"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "partOf",
+          "entityId": "region-tabal"
+        }
+      ]
+    },
+    {
+      "id": "person-kuzi-teshub",
+      "type": "Person",
+      "kinds": [
+        "ruler"
+      ],
+      "label": "Kuzi-Teshub",
+      "summary": "Named by later kings of the region as their ancestor, Great King and Hero of Carchemish; his name stands on a royal seal impression and in two of the last texts of the Hittite capital.",
+      "sourceIds": [
+        "src-britannica-neo-hittite-states"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "Kuzi-Tessub",
+          "language": "en",
+          "kind": "alternative"
+        }
+      ],
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "unknown"
+          }
+        }
+      ]
+    },
+    {
+      "id": "person-asti-ruwas",
+      "type": "Person",
+      "kinds": [
+        "ruler"
+      ],
+      "label": "Asti-Ruwas",
+      "summary": "King of Carchemish in a time of Assyrian weakness, known only from a few Hieroglyphic Luwian texts.",
+      "sourceIds": [
+        "src-britannica-neo-hittite-states"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "unknown"
+          }
+        }
+      ]
+    },
+    {
+      "id": "person-pisiris",
+      "type": "Person",
+      "kinds": [
+        "ruler"
+      ],
+      "label": "Pisiris",
+      "summary": "King of Carchemish who, with other princes of the region, submitted to Tiglath-pileser III of Assyria in 740 BCE.",
+      "sourceIds": [
+        "src-britannica-neo-hittite-states"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "unknown"
+          }
+        }
+      ]
+    },
+    {
+      "id": "person-tuwatis",
+      "type": "Person",
+      "kinds": [
+        "ruler"
+      ],
+      "label": "Tuwatis",
+      "summary": "King of Tabal in the time of Shalmaneser III of Assyria, who ruled over at least twenty vassal kings.",
+      "sourceIds": [
+        "src-britannica-neo-hittite-states"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "unknown"
+          }
+        }
+      ]
+    },
+    {
+      "id": "person-wasu-sarmas",
+      "type": "Person",
+      "kinds": [
+        "ruler"
+      ],
+      "label": "Wasu-Sarmas",
+      "summary": "King of Tabal whom the Assyrians deposed in 732 BCE.",
+      "sourceIds": [
+        "src-britannica-neo-hittite-states"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "unknown"
+          }
+        }
+      ]
+    },
+    {
+      "id": "person-shalmaneser-iii",
+      "type": "Person",
+      "kinds": [
+        "ruler"
+      ],
+      "label": "Šalmaneser III",
+      "summary": "King of Assyria (858–824 BCE), who met a coalition that included Luwian states of Anatolia at Qarqar in 853 BCE and led expeditions against Que, Tabal and Milid.",
+      "sourceIds": [
+        "src-britannica-neo-hittite-states"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "unknown"
+          }
+        }
+      ]
+    },
+    {
+      "id": "event-battle-of-qarqar",
+      "type": "Event",
+      "kinds": [
+        "battle"
+      ],
+      "label": "The battle of Qarqar",
+      "summary": "In 853 BCE Šalmaneser III of Assyria met at Qarqar a coalition of Luwian and Aramaean states, among them forces of Que and Hilakku from Anatolia.",
+      "sourceIds": [
+        "src-britannica-neo-hittite-states"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "happened",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 853
+            }
+          }
+        },
+        {
+          "fact": "participant",
+          "entityId": "person-shalmaneser-iii"
+        }
+      ]
+    },
+    {
+      "id": "event-sargon-annexes-carchemish",
+      "type": "Event",
+      "kinds": [
+        "conquest"
+      ],
+      "label": "Sargon II annexes Carchemish",
+      "summary": "In 717 BCE Carchemish ceased to be a separate state under Sargon II of Assyria; Ḥamāh had gone in 720, Tabal followed in 713 and Kummuhu with Milid in 708, which ended the independent neo-Hittite states.",
+      "sourceIds": [
+        "src-britannica-neo-hittite-states"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "happened",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 717
+            }
+          }
+        },
+        {
+          "fact": "where",
+          "entityId": "place-carchemish"
+        },
+        {
+          "fact": "participant",
+          "entityId": "person-sargon-ii"
+        }
+      ]
+    },
+    {
+      "id": "event-cimmerians-sack-gordium",
+      "type": "Event",
+      "kinds": [
+        "conquest"
+      ],
+      "label": "The Cimmerians sack Gordium",
+      "summary": "The Cimmerians sacked Gordium, the capital of Phrygia, in 696–695 BCE and then withdrew to a mostly nomadic life in western Anatolia.",
+      "sourceIds": [
+        "src-britannica-neo-hittite-states"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "happened",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 696
+            },
+            "latest": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 695
+            }
+          }
+        },
+        {
+          "fact": "where",
+          "entityId": "place-gordium"
+        }
+      ]
     }
   ],
   "relations": [
@@ -2967,6 +3711,433 @@
         "kind": "outside_the_story",
         "eventIds": []
       }
+    },
+    {
+      "id": "relation-warshama-holder-of-king-of-kanesh",
+      "from": "person-warshama",
+      "to": "office-king-of-kanesh",
+      "type": "holderOf",
+      "directionality": "directed",
+      "label": "King",
+      "sourceIds": [
+        "src-livius-place-kanes-kultepe"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "time": {
+        "kind": "period",
+        "start": {
+          "state": "unknown"
+        },
+        "end": {
+          "state": "unknown"
+        },
+        "continuity": "notAsserted"
+      },
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-warshama-participant-in-warshama-rebuilds-palace",
+      "from": "person-warshama",
+      "to": "event-warshama-rebuilds-palace",
+      "type": "participantIn",
+      "directionality": "directed",
+      "label": "Took part in",
+      "sourceIds": [
+        "src-livius-place-kanes-kultepe"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-warshama-rebuilds-palace-during-karum-kanesh",
+      "from": "event-warshama-rebuilds-palace",
+      "to": "period-karum-kanesh",
+      "type": "during",
+      "directionality": "directed",
+      "label": "During",
+      "sourceIds": [
+        "src-livius-place-kanes-kultepe"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-pithana-holder-of-king-of-kanesh",
+      "from": "person-pithana",
+      "to": "office-king-of-kanesh",
+      "type": "holderOf",
+      "directionality": "directed",
+      "label": "King",
+      "sourceIds": [
+        "src-livius-place-kanes-kultepe"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "time": {
+        "kind": "period",
+        "start": {
+          "state": "unknown"
+        },
+        "end": {
+          "state": "unknown"
+        },
+        "continuity": "notAsserted"
+      },
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-anitta-holder-of-king-of-kanesh",
+      "from": "person-anitta",
+      "to": "office-king-of-kanesh",
+      "type": "holderOf",
+      "directionality": "directed",
+      "label": "King",
+      "sourceIds": [
+        "src-livius-place-kanes-kultepe"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "time": {
+        "kind": "period",
+        "start": {
+          "state": "unknown"
+        },
+        "end": {
+          "state": "unknown"
+        },
+        "continuity": "notAsserted"
+      },
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-pithana-parent-of-anitta",
+      "from": "person-pithana",
+      "to": "person-anitta",
+      "type": "parentOf",
+      "directionality": "directed",
+      "label": "Father of",
+      "sourceIds": [
+        "src-livius-place-kanes-kultepe"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-anitta-successor-of-pithana",
+      "from": "person-anitta",
+      "to": "person-pithana",
+      "type": "successorOf",
+      "directionality": "directed",
+      "label": "Successor of",
+      "sourceIds": [
+        "src-livius-place-kanes-kultepe"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-anitta-participant-in-anitta-conquers-hattusa",
+      "from": "person-anitta",
+      "to": "event-anitta-conquers-hattusa",
+      "type": "participantIn",
+      "directionality": "directed",
+      "label": "Took part in",
+      "sourceIds": [
+        "src-livius-place-kanes-kultepe"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-anitta-conquers-hattusa-took-place-in-hattusa",
+      "from": "event-anitta-conquers-hattusa",
+      "to": "place-hattusa",
+      "type": "tookPlaceIn",
+      "directionality": "directed",
+      "label": "Took place in",
+      "sourceIds": [
+        "src-livius-place-kanes-kultepe"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-kuzi-teshub-holder-of-king-of-carchemish",
+      "from": "person-kuzi-teshub",
+      "to": "office-king-of-carchemish",
+      "type": "holderOf",
+      "directionality": "directed",
+      "label": "King",
+      "sourceIds": [
+        "src-britannica-neo-hittite-states"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "note": "Known as the ancestor named by later kings of the region, with the titles Great King and Hero of Carchemish.",
+      "time": {
+        "kind": "period",
+        "start": {
+          "state": "unknown"
+        },
+        "end": {
+          "state": "unknown"
+        },
+        "continuity": "notAsserted"
+      },
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-asti-ruwas-holder-of-king-of-carchemish",
+      "from": "person-asti-ruwas",
+      "to": "office-king-of-carchemish",
+      "type": "holderOf",
+      "directionality": "directed",
+      "label": "King",
+      "sourceIds": [
+        "src-britannica-neo-hittite-states"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "time": {
+        "kind": "period",
+        "start": {
+          "state": "unknown"
+        },
+        "end": {
+          "state": "unknown"
+        },
+        "continuity": "notAsserted"
+      },
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-pisiris-holder-of-king-of-carchemish",
+      "from": "person-pisiris",
+      "to": "office-king-of-carchemish",
+      "type": "holderOf",
+      "directionality": "directed",
+      "label": "King",
+      "sourceIds": [
+        "src-britannica-neo-hittite-states"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "note": "Britannica names him as reigning in 740 BCE.",
+      "time": {
+        "kind": "period",
+        "start": {
+          "state": "unknown"
+        },
+        "end": {
+          "state": "unknown"
+        },
+        "continuity": "notAsserted"
+      },
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-tuwatis-holder-of-king-of-tabal",
+      "from": "person-tuwatis",
+      "to": "office-king-of-tabal",
+      "type": "holderOf",
+      "directionality": "directed",
+      "label": "King",
+      "sourceIds": [
+        "src-britannica-neo-hittite-states"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "time": {
+        "kind": "period",
+        "start": {
+          "state": "unknown"
+        },
+        "end": {
+          "state": "unknown"
+        },
+        "continuity": "notAsserted"
+      },
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-wasu-sarmas-holder-of-king-of-tabal",
+      "from": "person-wasu-sarmas",
+      "to": "office-king-of-tabal",
+      "type": "holderOf",
+      "directionality": "directed",
+      "label": "King",
+      "sourceIds": [
+        "src-britannica-neo-hittite-states"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "time": {
+        "kind": "period",
+        "start": {
+          "state": "unknown"
+        },
+        "end": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "beforeCommonEra",
+            "year": 732
+          }
+        },
+        "continuity": "notAsserted"
+      },
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-shalmaneser-iii-participant-in-battle-of-qarqar",
+      "from": "person-shalmaneser-iii",
+      "to": "event-battle-of-qarqar",
+      "type": "participantIn",
+      "directionality": "directed",
+      "label": "Took part in",
+      "sourceIds": [
+        "src-britannica-neo-hittite-states"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-battle-of-qarqar-during-neo-hittite",
+      "from": "event-battle-of-qarqar",
+      "to": "period-neo-hittite",
+      "type": "during",
+      "directionality": "directed",
+      "label": "During",
+      "sourceIds": [
+        "src-britannica-neo-hittite-states"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-sargon-ii-participant-in-sargon-annexes-carchemish",
+      "from": "person-sargon-ii",
+      "to": "event-sargon-annexes-carchemish",
+      "type": "participantIn",
+      "directionality": "directed",
+      "label": "Took part in",
+      "sourceIds": [
+        "src-britannica-neo-hittite-states"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-sargon-annexes-carchemish-took-place-in-carchemish",
+      "from": "event-sargon-annexes-carchemish",
+      "to": "place-carchemish",
+      "type": "tookPlaceIn",
+      "directionality": "directed",
+      "label": "Took place in",
+      "sourceIds": [
+        "src-britannica-neo-hittite-states"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-sargon-annexes-carchemish-during-neo-hittite",
+      "from": "event-sargon-annexes-carchemish",
+      "to": "period-neo-hittite",
+      "type": "during",
+      "directionality": "directed",
+      "label": "During",
+      "sourceIds": [
+        "src-britannica-neo-hittite-states"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-cimmerians-sack-gordium-took-place-in-gordium",
+      "from": "event-cimmerians-sack-gordium",
+      "to": "place-gordium",
+      "type": "tookPlaceIn",
+      "directionality": "directed",
+      "label": "Took place in",
+      "sourceIds": [
+        "src-britannica-neo-hittite-states"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
     }
   ],
   "sources": [
@@ -3096,6 +4267,36 @@
       "url": "https://www.worldhistory.org/Ramesses_II/",
       "kind": "scholarly_reference",
       "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-livius-place-kanes-kultepe",
+      "title": "Kaneš (Kültepe) – Livius",
+      "url": "https://www.livius.org/articles/place/kanes-kultepe/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-02",
+      "spoilerLevel": 0,
+      "authors": [
+        "Jona Lendering"
+      ]
+    },
+    {
+      "id": "src-britannica-neo-hittite-states",
+      "title": "Anatolia: The neo-Hittite states from c. 1180 to 700 BCE – Britannica",
+      "url": "https://www.britannica.com/place/Anatolia/The-neo-Hittite-states-from-c-1180-to-700-bce",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-02",
+      "spoilerLevel": 0,
+      "authors": [
+        "John E. Woods"
+      ]
+    },
+    {
+      "id": "src-pleiades-58129442",
+      "title": "Pleiades: Kaneš",
+      "url": "https://pleiades.stoa.org/places/58129442",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-02",
       "spoilerLevel": 0
     }
   ],

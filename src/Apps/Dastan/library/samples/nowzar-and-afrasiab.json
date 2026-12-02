@@ -1,0 +1,2511 @@
+{
+  "schemaVersion": "dastan-pilot-0.2",
+  "datasetId": "nowzar-and-afrasiab",
+  "worldId": "world-shahnameh",
+  "subjectId": "story-reign-nowzar",
+  "topic": "culture",
+  "documentVersion": "0.1",
+  "preparedAt": "2026-12-02",
+  "status": "source_backed_editorial_sample_complete_arc",
+  "editionContext": {
+    "id": "edition-ganjoor-nozar-2026-12-02",
+    "workId": "work-shahnameh",
+    "baseText": "Ganjoor online transcription of Ferdowsi’s Shahnameh: the last section of the reign of Manuchehr, the thirteen sections of the reign of Nowzar and the one section of the reign of Zav.",
+    "baseUrl": "https://ganjoor.net/ferdousi/shahname/nozar",
+    "criticalPrintEdition": "Not independently established for this online transcription.",
+    "scope": "The reign of Nowzar as the poem tells it, with what frames and follows it: from the death of Manuchehr (Manuchehr, section 28) through the reign of Nowzar (sections 1 to 13) to the reign of Zav (its one section), ending with the death of Zav. The reign of Garshasp, from his accession on, is told in the collection of Kay Qobad and is not part of it.",
+    "evidencePolicy": "Use actual verse for narrative assertions. Site-generated summaries are not the selected base text.",
+    "calendarMapping": null,
+    "summaryLanguage": "English",
+    "translationPolicy": "Original English paraphrases prepared for this collection; not a quoted modern translation.",
+    "editorialReview": "A specialist edition and verse-locator check remains pending before release."
+  },
+  "spoilerPolicy": {
+    "kind": "minimum_reader_progress_level",
+    "levels": [
+      {
+        "level": 0,
+        "label": "The death of Manuchehr"
+      },
+      {
+        "level": 1,
+        "label": "Pashang's vengeance"
+      },
+      {
+        "level": 2,
+        "label": "The field of Dehestan"
+      },
+      {
+        "level": 3,
+        "label": "The captive king"
+      },
+      {
+        "level": 4,
+        "label": "The death of Nowzar"
+      },
+      {
+        "level": 5,
+        "label": "The reign of Zav"
+      }
+    ],
+    "defaultLevel": 0,
+    "rule": "Show a record only when spoilerLevel is at or below the selected boundary and all other publication/access checks pass. Recompute graph layout, labels, counts, media and recommendations after filtering."
+  },
+  "publication": {
+    "state": "editorial_sample",
+    "localDemoAllowed": true,
+    "publicReleaseApproved": false
+  },
+  "inputContract": {
+    "rawDatasetPubliclyServable": false,
+    "reviewerFilesPubliclyServable": false
+  },
+  "sources": [
+    {
+      "id": "src-ganjoor-nozar-index",
+      "title": "Ganjoor: the reign of Nowzar, its sections",
+      "url": "https://ganjoor.net/ferdousi/shahname/nozar",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-02",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-ganjoor-index",
+      "title": "Ganjoor, Ferdowsi’s Shahnameh: the table of contents",
+      "url": "https://ganjoor.net/ferdousi/shahname",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-02",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-ganjoor-manoochehr-s28",
+      "title": "Ganjoor: بخش ۲۸ - درگذشت منوچهر و پندهای او به نوذر دربارهٔ پادشاهی و آینده",
+      "url": "https://ganjoor.net/ferdousi/shahname/manoochehr/sh28",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-02",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۲۸ - درگذشت منوچهر و پندهای او به نوذر دربارهٔ پادشاهی و آینده"
+    },
+    {
+      "id": "src-ganjoor-nozar-s01",
+      "title": "Ganjoor: بخش ۱ - به تخت نشستن نوذر، بیدادگری او و میانجی‌گری سام برای بازگرداندن داد",
+      "url": "https://ganjoor.net/ferdousi/shahname/nozar/sh1",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-02",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۱ - به تخت نشستن نوذر، بیدادگری او و میانجی‌گری سام برای بازگرداندن داد"
+    },
+    {
+      "id": "src-ganjoor-nozar-s02",
+      "title": "Ganjoor: بخش ۲ - آگاهی توران از مرگ منوچهر و تصمیم پشنگ و افراسیاب برای کین‌خواهی و حمله به ایران",
+      "url": "https://ganjoor.net/ferdousi/shahname/nozar/sh2",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-02",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۲ - آگاهی توران از مرگ منوچهر و تصمیم پشنگ و افراسیاب برای کین‌خواهی و حمله به ایران"
+    },
+    {
+      "id": "src-ganjoor-nozar-s03",
+      "title": "Ganjoor: بخش ۳ - حملهٔ افراسیاب به ایران پس از مرگ سام و رویارویی سپاهیان در دهستان",
+      "url": "https://ganjoor.net/ferdousi/shahname/nozar/sh3",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-02",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۳ - حملهٔ افراسیاب به ایران پس از مرگ سام و رویارویی سپاهیان در دهستان"
+    },
+    {
+      "id": "src-ganjoor-nozar-s04",
+      "title": "Ganjoor: بخش ۴ - نبرد دهستان، کشته شدن قباد به دست بارمان و جنگ شدید قارن با افراسیاب",
+      "url": "https://ganjoor.net/ferdousi/shahname/nozar/sh4",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-02",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۴ - نبرد دهستان، کشته شدن قباد به دست بارمان و جنگ شدید قارن با افراسیاب"
+    },
+    {
+      "id": "src-ganjoor-nozar-s05",
+      "title": "Ganjoor: بخش ۵ - روز دوم نبرد دهستان، شکست ایرانیان و پند نوذر به پسران برای نجات خاندان",
+      "url": "https://ganjoor.net/ferdousi/shahname/nozar/sh5",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-02",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۵ - روز دوم نبرد دهستان، شکست ایرانیان و پند نوذر به پسران برای نجات خاندان"
+    },
+    {
+      "id": "src-ganjoor-nozar-s06",
+      "title": "Ganjoor: بخش ۶ - روز سوم نبرد، محاصرهٔ دهستان، کشته شدن شاپور و بارمان و عقب‌نشینی قارن به پارس",
+      "url": "https://ganjoor.net/ferdousi/shahname/nozar/sh6",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-02",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۶ - روز سوم نبرد، محاصرهٔ دهستان، کشته شدن شاپور و بارمان و عقب‌نشینی قارن به پارس"
+    },
+    {
+      "id": "src-ganjoor-nozar-s07",
+      "title": "Ganjoor: بخش ۷ - گرفتار شدن نوذر به دست افراسیاب و فرار قارن",
+      "url": "https://ganjoor.net/ferdousi/shahname/nozar/sh7",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-02",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۷ - گرفتار شدن نوذر به دست افراسیاب و فرار قارن"
+    },
+    {
+      "id": "src-ganjoor-nozar-s08",
+      "title": "Ganjoor: بخش ۸ - نبرد قارن با ویسه در انتقام بارمان و شکست ویسه",
+      "url": "https://ganjoor.net/ferdousi/shahname/nozar/sh8",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-02",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۸ - نبرد قارن با ویسه در انتقام بارمان و شکست ویسه"
+    },
+    {
+      "id": "src-ganjoor-nozar-s09",
+      "title": "Ganjoor: بخش ۹ - حملهٔ شماساس و خزروان به زابلستان و چاره‌جویی مهراب برای فریب ترکان و هشدار به زال",
+      "url": "https://ganjoor.net/ferdousi/shahname/nozar/sh9",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-02",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۹ - حملهٔ شماساس و خزروان به زابلستان و چاره‌جویی مهراب برای فریب ترکان و هشدار به زال"
+    },
+    {
+      "id": "src-ganjoor-nozar-s10",
+      "title": "Ganjoor: بخش ۱۰ - بازگشت زال، کشتن خزروان و کلباد و شکست شماساس و برخورد او با قارن",
+      "url": "https://ganjoor.net/ferdousi/shahname/nozar/sh10",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-02",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۱۰ - بازگشت زال، کشتن خزروان و کلباد و شکست شماساس و برخورد او با قارن"
+    },
+    {
+      "id": "src-ganjoor-nozar-s11",
+      "title": "Ganjoor: بخش ۱۱ - کشته شدن نوذر به دست افراسیاب و نجات اسیران به شفاعت اغریرث",
+      "url": "https://ganjoor.net/ferdousi/shahname/nozar/sh11",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-02",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۱۱ - کشته شدن نوذر به دست افراسیاب و نجات اسیران به شفاعت اغریرث"
+    },
+    {
+      "id": "src-ganjoor-nozar-s12",
+      "title": "Ganjoor: بخش ۱۲ - سوگواری برای نوذر، نجات اسیران به یاری اغریرث و کشواد و بازگشت آنان به زابل",
+      "url": "https://ganjoor.net/ferdousi/shahname/nozar/sh12",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-02",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۱۲ - سوگواری برای نوذر، نجات اسیران به یاری اغریرث و کشواد و بازگشت آنان به زابل"
+    },
+    {
+      "id": "src-ganjoor-nozar-s13",
+      "title": "Ganjoor: بخش ۱۳ - کشته شدن اغریرث به دست افراسیاب و حرکت زال برای کین‌خواهی",
+      "url": "https://ganjoor.net/ferdousi/shahname/nozar/sh13",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-02",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۱۳ - کشته شدن اغریرث به دست افراسیاب و حرکت زال برای کین‌خواهی"
+    },
+    {
+      "id": "src-ganjoor-zutahmasb-s01",
+      "title": "Ganjoor: تاج‌گذاری زو پسر طهماسب، خشکسالی و پیمان صلح میان ایران و توران",
+      "url": "https://ganjoor.net/ferdousi/shahname/zutahmasb/sh1",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-02",
+      "spoilerLevel": 0,
+      "passageLocator": "تاج‌گذاری زو پسر طهماسب، خشکسالی و پیمان صلح میان ایران و توران"
+    }
+  ],
+  "entities": [
+    {
+      "id": "work-shahnameh",
+      "type": "Work",
+      "kinds": [
+        "poem"
+      ],
+      "label": "The Shahnameh",
+      "summary": "The literary work in which the reign of Nowzar is told.",
+      "sourceIds": [
+        "src-ganjoor-index"
+      ],
+      "spoilerLevel": 0
+    },
+    {
+      "id": "story-reign-nowzar",
+      "type": "NarrativeArc",
+      "kinds": [
+        "reignStory",
+        "warStory"
+      ],
+      "label": "The reign of Nowzar",
+      "summary": "The reign of Nowzar in the poem: Manuchehr dies and his son takes the throne, turns unjust and is called back to justice by Sam, while beyond the frontier the Turks remember an old grievance.",
+      "sourceIds": [
+        "src-ganjoor-nozar-index",
+        "src-ganjoor-manoochehr-s28",
+        "src-ganjoor-nozar-s01"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "partOf",
+          "entityId": "work-shahnameh"
+        }
+      ]
+    },
+    {
+      "id": "character-manuchehr",
+      "type": "Character",
+      "kinds": [
+        "king"
+      ],
+      "label": "Manuchehr",
+      "summary": "The king of Iran, who on his deathbed leaves his counsel and his throne to his son Nowzar.",
+      "sourceIds": [
+        "src-ganjoor-manoochehr-s28"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "King of Iran"
+        }
+      ]
+    },
+    {
+      "id": "character-nowzar",
+      "type": "Character",
+      "kinds": [
+        "king"
+      ],
+      "label": "Nowzar",
+      "summary": "Son of Manuchehr, who takes his father’s throne and soon turns to injustice.",
+      "sourceIds": [
+        "src-ganjoor-manoochehr-s28",
+        "src-ganjoor-nozar-s01"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "King of Iran"
+        }
+      ]
+    },
+    {
+      "id": "character-sam",
+      "type": "Character",
+      "kinds": [
+        "hero"
+      ],
+      "label": "Sam",
+      "summary": "The great champion of Iran, called back from his war in Mazandaran to restore justice under the new king.",
+      "sourceIds": [
+        "src-ganjoor-manoochehr-s28",
+        "src-ganjoor-nozar-s01"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Champion of Iran"
+        }
+      ]
+    },
+    {
+      "id": "character-zal",
+      "type": "Character",
+      "kinds": [
+        "hero"
+      ],
+      "label": "Zal",
+      "summary": "The son of Sam, to whom, with his father, Manuchehr tells Nowzar to turn for help.",
+      "sourceIds": [
+        "src-ganjoor-manoochehr-s28"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Champion of Iran"
+        }
+      ]
+    },
+    {
+      "id": "character-pashang",
+      "type": "Character",
+      "kinds": [
+        "king"
+      ],
+      "label": "Pashang",
+      "summary": "The lord of the Turks, whose son, Manuchehr foretells, will bring harm upon Nowzar.",
+      "sourceIds": [
+        "src-ganjoor-manoochehr-s28"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "King of Turan"
+        }
+      ]
+    },
+    {
+      "id": "place-iran",
+      "type": "NarrativeRegion",
+      "kinds": [
+        "land",
+        "state"
+      ],
+      "label": "Iran",
+      "summary": "The kingdom of Manuchehr, and of Nowzar after him.",
+      "sourceIds": [
+        "src-ganjoor-manoochehr-s28",
+        "src-ganjoor-nozar-s01"
+      ],
+      "spoilerLevel": 0
+    },
+    {
+      "id": "place-mazandaran",
+      "type": "NarrativeRegion",
+      "kinds": [
+        "land"
+      ],
+      "label": "Mazandaran",
+      "summary": "The land where Sam is at war when Nowzar sends for him.",
+      "sourceIds": [
+        "src-ganjoor-nozar-s01"
+      ],
+      "spoilerLevel": 0
+    },
+    {
+      "id": "character-afrasiab",
+      "type": "Character",
+      "kinds": [
+        "king"
+      ],
+      "label": "Afrasiab",
+      "summary": "Son of Pashang, a young champion of Turan, strong as a lion, eager to avenge the old wrongs of his forefathers.",
+      "sourceIds": [
+        "src-ganjoor-nozar-s02"
+      ],
+      "spoilerLevel": 1,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Champion of Turan"
+        }
+      ]
+    },
+    {
+      "id": "character-aghriras",
+      "type": "Character",
+      "kinds": [
+        "royal"
+      ],
+      "label": "Aghriras",
+      "summary": "Son of Pashang, a prince of thoughtful mind, who counsels his father against the war.",
+      "sourceIds": [
+        "src-ganjoor-nozar-s02"
+      ],
+      "spoilerLevel": 1,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Prince of Turan"
+        }
+      ]
+    },
+    {
+      "id": "character-zadsham",
+      "type": "Character",
+      "kinds": [
+        "king"
+      ],
+      "label": "Zadsham",
+      "summary": "A forebear of the house of Pashang and king of the Turanian host, remembered as one who let the old feud rest.",
+      "sourceIds": [
+        "src-ganjoor-nozar-s02"
+      ],
+      "spoilerLevel": 1,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "King of Turan in former days"
+        }
+      ]
+    },
+    {
+      "id": "character-viseh",
+      "type": "Character",
+      "kinds": [
+        "noble"
+      ],
+      "label": "Viseh",
+      "summary": "The commander of Pashang’s army, called to the king’s council.",
+      "sourceIds": [
+        "src-ganjoor-nozar-s02"
+      ],
+      "spoilerLevel": 1,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Commander of Turan"
+        }
+      ]
+    },
+    {
+      "id": "character-garsivaz",
+      "type": "Character",
+      "kinds": [
+        "royal"
+      ],
+      "label": "Garsivaz",
+      "summary": "A Turanian lord whom Pashang calls to his council of war.",
+      "sourceIds": [
+        "src-ganjoor-nozar-s02"
+      ],
+      "spoilerLevel": 1,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Lord of Turan"
+        }
+      ]
+    },
+    {
+      "id": "character-barman-of-pashang",
+      "type": "Character",
+      "kinds": [
+        "hero"
+      ],
+      "label": "Barman",
+      "summary": "A Turanian warrior of Pashang’s court, called to the council of war.",
+      "sourceIds": [
+        "src-ganjoor-nozar-s02"
+      ],
+      "spoilerLevel": 1,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Warrior of Turan"
+        }
+      ]
+    },
+    {
+      "id": "character-kalbad-of-pashang",
+      "type": "Character",
+      "kinds": [
+        "hero"
+      ],
+      "label": "Kalbad",
+      "summary": "A Turanian warrior of Pashang’s court, fierce as a raging lion.",
+      "sourceIds": [
+        "src-ganjoor-nozar-s02"
+      ],
+      "spoilerLevel": 1,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Warrior of Turan"
+        }
+      ]
+    },
+    {
+      "id": "character-qaren",
+      "type": "Character",
+      "kinds": [
+        "hero"
+      ],
+      "label": "Qaren",
+      "summary": "A champion of Iran whom the Turanians fear, the commander of Nowzar’s army.",
+      "sourceIds": [
+        "src-ganjoor-nozar-s02",
+        "src-ganjoor-nozar-s03"
+      ],
+      "spoilerLevel": 1,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Commander of Iran"
+        }
+      ]
+    },
+    {
+      "id": "character-garshasp-hero",
+      "type": "Character",
+      "kinds": [
+        "hero"
+      ],
+      "label": "Garshasp",
+      "summary": "A warrior of Iran whom the Turanians name among its champions.",
+      "sourceIds": [
+        "src-ganjoor-nozar-s02"
+      ],
+      "spoilerLevel": 1,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Warrior of Iran"
+        }
+      ]
+    },
+    {
+      "id": "character-shamasas",
+      "type": "Character",
+      "kinds": [
+        "hero"
+      ],
+      "label": "Shamasas",
+      "summary": "A Turanian commander whom Afrasiab sends against Zabulistan.",
+      "sourceIds": [
+        "src-ganjoor-nozar-s03"
+      ],
+      "spoilerLevel": 1,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Commander of Turan"
+        }
+      ]
+    },
+    {
+      "id": "character-khazarvan",
+      "type": "Character",
+      "kinds": [
+        "hero"
+      ],
+      "label": "Khazarvan",
+      "summary": "A Turanian commander sent with Shamasas against Zabulistan.",
+      "sourceIds": [
+        "src-ganjoor-nozar-s03"
+      ],
+      "spoilerLevel": 1,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Commander of Turan"
+        }
+      ]
+    },
+    {
+      "id": "place-turan",
+      "type": "NarrativeRegion",
+      "kinds": [
+        "land",
+        "state"
+      ],
+      "label": "Turan",
+      "summary": "The land of Pashang, lord of the Turks.",
+      "sourceIds": [
+        "src-ganjoor-nozar-s02"
+      ],
+      "spoilerLevel": 1
+    },
+    {
+      "id": "place-amol",
+      "type": "NarrativePlace",
+      "kinds": [
+        "city"
+      ],
+      "label": "Amol",
+      "summary": "A town of Iran toward which Pashang bids his army march.",
+      "sourceIds": [
+        "src-ganjoor-nozar-s02"
+      ],
+      "spoilerLevel": 1
+    },
+    {
+      "id": "place-dehestan",
+      "type": "NarrativePlace",
+      "kinds": [
+        "city",
+        "battlefield"
+      ],
+      "label": "Dehestan",
+      "summary": "A walled town on the road of the invaders, where the army of Iran pitches its camp before the fortress.",
+      "sourceIds": [
+        "src-ganjoor-nozar-s02",
+        "src-ganjoor-nozar-s03"
+      ],
+      "spoilerLevel": 1
+    },
+    {
+      "id": "place-jeyhun",
+      "type": "NarrativePlace",
+      "kinds": [
+        "river"
+      ],
+      "label": "Jeyhun",
+      "summary": "The river the Turanian army reaches on its way into Iran.",
+      "sourceIds": [
+        "src-ganjoor-nozar-s03"
+      ],
+      "spoilerLevel": 1
+    },
+    {
+      "id": "place-zabulistan",
+      "type": "NarrativeRegion",
+      "kinds": [
+        "land"
+      ],
+      "label": "Zabulistan",
+      "summary": "The land of Zal, against which the Turanians send an army of their own.",
+      "sourceIds": [
+        "src-ganjoor-nozar-s03"
+      ],
+      "spoilerLevel": 1
+    },
+    {
+      "id": "character-qobad-hero",
+      "type": "Character",
+      "kinds": [
+        "hero"
+      ],
+      "label": "Qobad",
+      "summary": "An old warrior of Iran, brother of Qaren and a pillar of the army.",
+      "sourceIds": [
+        "src-ganjoor-nozar-s04"
+      ],
+      "spoilerLevel": 2,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Warrior of Iran"
+        }
+      ]
+    },
+    {
+      "id": "character-tus",
+      "type": "Character",
+      "kinds": [
+        "hero"
+      ],
+      "label": "Tus",
+      "summary": "A son of Nowzar, whom his father sends away from the battle.",
+      "sourceIds": [
+        "src-ganjoor-nozar-s05"
+      ],
+      "spoilerLevel": 2,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Son of Nowzar"
+        }
+      ]
+    },
+    {
+      "id": "character-gostaham-son-of-nowzar",
+      "type": "Character",
+      "kinds": [
+        "royal",
+        "hero"
+      ],
+      "label": "Gostaham",
+      "summary": "A son of Nowzar, sent away from the battle with his brother.",
+      "sourceIds": [
+        "src-ganjoor-nozar-s05"
+      ],
+      "spoilerLevel": 2,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Son of Nowzar"
+        }
+      ]
+    },
+    {
+      "id": "character-shapur-hero",
+      "type": "Character",
+      "kinds": [
+        "hero"
+      ],
+      "label": "Shapur",
+      "summary": "A steadfast warrior of Iran who holds the right wing of the army at Dehestan.",
+      "sourceIds": [
+        "src-ganjoor-nozar-s06"
+      ],
+      "spoilerLevel": 2,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Warrior of Iran"
+        }
+      ]
+    },
+    {
+      "id": "character-karukhan",
+      "type": "Character",
+      "kinds": [
+        "hero"
+      ],
+      "label": "Karukhan",
+      "summary": "A Turanian commander of the line of Viseh, sent through the desert toward Pars.",
+      "sourceIds": [
+        "src-ganjoor-nozar-s06"
+      ],
+      "spoilerLevel": 2,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Commander of Turan"
+        }
+      ]
+    },
+    {
+      "id": "character-keshvad",
+      "type": "Character",
+      "kinds": [
+        "hero"
+      ],
+      "label": "Keshvad",
+      "summary": "A warrior of Iran who takes counsel with Qaren in the besieged camp.",
+      "sourceIds": [
+        "src-ganjoor-nozar-s06"
+      ],
+      "spoilerLevel": 2,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Warrior of Iran"
+        }
+      ]
+    },
+    {
+      "id": "character-gazhdaham",
+      "type": "Character",
+      "kinds": [
+        "hero"
+      ],
+      "label": "Gazhdaham",
+      "summary": "A warrior of Iran left to hold the fortress of Dehestan.",
+      "sourceIds": [
+        "src-ganjoor-nozar-s06"
+      ],
+      "spoilerLevel": 2,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Keeper of the fortress"
+        }
+      ]
+    },
+    {
+      "id": "place-pars",
+      "type": "NarrativeRegion",
+      "kinds": [
+        "land"
+      ],
+      "label": "Pars",
+      "summary": "The land where the families of the Iranian army are kept.",
+      "sourceIds": [
+        "src-ganjoor-nozar-s05",
+        "src-ganjoor-nozar-s06"
+      ],
+      "spoilerLevel": 2
+    },
+    {
+      "id": "character-mehrab",
+      "type": "Character",
+      "kinds": [
+        "king"
+      ],
+      "label": "Mehrab",
+      "summary": "The king of Kabul, of the line of Zahhak, who is in Zal’s city when the Turanians come.",
+      "sourceIds": [
+        "src-ganjoor-nozar-s09"
+      ],
+      "spoilerLevel": 3,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "King of Kabul"
+        }
+      ]
+    },
+    {
+      "id": "place-kabul",
+      "type": "NarrativeRegion",
+      "kinds": [
+        "land",
+        "state"
+      ],
+      "label": "Kabul",
+      "summary": "The kingdom of Mehrab.",
+      "sourceIds": [
+        "src-ganjoor-nozar-s10"
+      ],
+      "spoilerLevel": 3
+    },
+    {
+      "id": "place-hirmand",
+      "type": "NarrativePlace",
+      "kinds": [
+        "river"
+      ],
+      "label": "The Hirmand",
+      "summary": "The river of Zabulistan, to which the Turanian commanders bring their army.",
+      "sourceIds": [
+        "src-ganjoor-nozar-s09"
+      ],
+      "spoilerLevel": 3
+    },
+    {
+      "id": "place-sari",
+      "type": "NarrativePlace",
+      "kinds": [
+        "city",
+        "prison"
+      ],
+      "label": "Sari",
+      "summary": "A town where the Iranian captives are kept in chains.",
+      "sourceIds": [
+        "src-ganjoor-nozar-s11"
+      ],
+      "spoilerLevel": 4
+    },
+    {
+      "id": "place-khar-of-ray",
+      "type": "NarrativePlace",
+      "kinds": [
+        "landscape",
+        "battlefield"
+      ],
+      "label": "Khar of Ray",
+      "summary": "A place in Iran where Afrasiab brings his army to face Zal’s.",
+      "sourceIds": [
+        "src-ganjoor-nozar-s13"
+      ],
+      "spoilerLevel": 4
+    },
+    {
+      "id": "character-zav",
+      "type": "Character",
+      "kinds": [
+        "king"
+      ],
+      "label": "Zav",
+      "summary": "Son of Tahmasp, of the seed of Fereydun, chosen king of Iran when he is already old.",
+      "sourceIds": [
+        "src-ganjoor-zutahmasb-s01"
+      ],
+      "spoilerLevel": 5,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "King of Iran"
+        }
+      ]
+    },
+    {
+      "id": "character-tahmasp",
+      "type": "Character",
+      "kinds": [
+        "royal"
+      ],
+      "label": "Tahmasp",
+      "summary": "Father of Zav.",
+      "sourceIds": [
+        "src-ganjoor-zutahmasb-s01"
+      ],
+      "spoilerLevel": 5,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Father of Zav"
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "id": "relation-30",
+      "from": "story-reign-nowzar",
+      "to": "work-shahnameh",
+      "type": "partOf",
+      "label": "Part of",
+      "sourceIds": [
+        "src-ganjoor-nozar-index"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "work_structure",
+        "storyId": "story-reign-nowzar",
+        "eventIds": [],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "directed"
+    },
+    {
+      "id": "relation-01",
+      "from": "character-manuchehr",
+      "to": "character-nowzar",
+      "type": "parentOf",
+      "label": "Father of",
+      "sourceIds": [
+        "src-ganjoor-manoochehr-s28"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-nowzar",
+        "eventIds": [
+          "event-01"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "directed"
+    },
+    {
+      "id": "relation-02",
+      "from": "character-nowzar",
+      "to": "place-iran",
+      "type": "leaderOf",
+      "label": "King of",
+      "sourceIds": [
+        "src-ganjoor-nozar-s01"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-nowzar",
+        "eventIds": [
+          "event-02"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "directed"
+    },
+    {
+      "id": "relation-03",
+      "from": "character-nowzar",
+      "to": "character-manuchehr",
+      "type": "successorOf",
+      "label": "Successor of",
+      "sourceIds": [
+        "src-ganjoor-nozar-s01"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-nowzar",
+        "eventIds": [
+          "event-02"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "directed"
+    },
+    {
+      "id": "relation-04",
+      "from": "character-pashang",
+      "to": "character-afrasiab",
+      "type": "parentOf",
+      "label": "Father of",
+      "sourceIds": [
+        "src-ganjoor-nozar-s02"
+      ],
+      "spoilerLevel": 1,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-nowzar",
+        "eventIds": [
+          "event-03"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "directed"
+    },
+    {
+      "id": "relation-05",
+      "from": "character-pashang",
+      "to": "character-aghriras",
+      "type": "parentOf",
+      "label": "Father of",
+      "sourceIds": [
+        "src-ganjoor-nozar-s02"
+      ],
+      "spoilerLevel": 1,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-nowzar",
+        "eventIds": [
+          "event-03"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "directed"
+    },
+    {
+      "id": "relation-06",
+      "from": "character-pashang",
+      "to": "place-turan",
+      "type": "leaderOf",
+      "label": "King of",
+      "sourceIds": [
+        "src-ganjoor-nozar-s02"
+      ],
+      "spoilerLevel": 1,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-nowzar",
+        "eventIds": [
+          "event-03"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "directed"
+    },
+    {
+      "id": "relation-07",
+      "from": "character-qaren",
+      "to": "character-qobad-hero",
+      "type": "siblingOf",
+      "label": "Brothers",
+      "sourceIds": [
+        "src-ganjoor-nozar-s04"
+      ],
+      "spoilerLevel": 2,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-nowzar",
+        "eventIds": [
+          "event-05"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "symmetric"
+    },
+    {
+      "id": "relation-08",
+      "from": "character-barman-of-pashang",
+      "to": "character-qobad-hero",
+      "type": "opponentOf",
+      "label": "Opponents",
+      "sourceIds": [
+        "src-ganjoor-nozar-s04"
+      ],
+      "spoilerLevel": 2,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-nowzar",
+        "eventIds": [
+          "event-05"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "symmetric"
+    },
+    {
+      "id": "relation-09",
+      "from": "character-qaren",
+      "to": "character-afrasiab",
+      "type": "opponentOf",
+      "label": "Opponents",
+      "sourceIds": [
+        "src-ganjoor-nozar-s04"
+      ],
+      "spoilerLevel": 2,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-nowzar",
+        "eventIds": [
+          "event-06"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "symmetric"
+    },
+    {
+      "id": "relation-10",
+      "from": "character-nowzar",
+      "to": "character-afrasiab",
+      "type": "opponentOf",
+      "label": "Opponents",
+      "sourceIds": [
+        "src-ganjoor-nozar-s05"
+      ],
+      "spoilerLevel": 2,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-nowzar",
+        "eventIds": [
+          "event-07"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "symmetric"
+    },
+    {
+      "id": "relation-11",
+      "from": "character-nowzar",
+      "to": "character-tus",
+      "type": "parentOf",
+      "label": "Father of",
+      "sourceIds": [
+        "src-ganjoor-nozar-s05"
+      ],
+      "spoilerLevel": 2,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-nowzar",
+        "eventIds": [
+          "event-07"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "directed"
+    },
+    {
+      "id": "relation-12",
+      "from": "character-nowzar",
+      "to": "character-gostaham-son-of-nowzar",
+      "type": "parentOf",
+      "label": "Father of",
+      "sourceIds": [
+        "src-ganjoor-nozar-s05"
+      ],
+      "spoilerLevel": 2,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-nowzar",
+        "eventIds": [
+          "event-07"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "directed"
+    },
+    {
+      "id": "relation-13",
+      "from": "character-tus",
+      "to": "character-gostaham-son-of-nowzar",
+      "type": "siblingOf",
+      "label": "Brothers",
+      "sourceIds": [
+        "src-ganjoor-nozar-s05"
+      ],
+      "spoilerLevel": 2,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-nowzar",
+        "eventIds": [
+          "event-07"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "symmetric"
+    },
+    {
+      "id": "relation-14",
+      "from": "character-qaren",
+      "to": "character-barman-of-pashang",
+      "type": "opponentOf",
+      "label": "Opponents",
+      "sourceIds": [
+        "src-ganjoor-nozar-s06"
+      ],
+      "spoilerLevel": 2,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-nowzar",
+        "eventIds": [
+          "event-08"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "symmetric"
+    },
+    {
+      "id": "relation-15",
+      "from": "character-viseh",
+      "to": "character-karukhan",
+      "type": "parentOf",
+      "label": "Father of",
+      "sourceIds": [
+        "src-ganjoor-nozar-s08"
+      ],
+      "spoilerLevel": 3,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-nowzar",
+        "eventIds": [
+          "event-10"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "directed"
+    },
+    {
+      "id": "relation-16",
+      "from": "character-qaren",
+      "to": "character-viseh",
+      "type": "opponentOf",
+      "label": "Opponents",
+      "sourceIds": [
+        "src-ganjoor-nozar-s08"
+      ],
+      "spoilerLevel": 3,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-nowzar",
+        "eventIds": [
+          "event-10"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "symmetric"
+    },
+    {
+      "id": "relation-17",
+      "from": "character-sam",
+      "to": "character-zal",
+      "type": "parentOf",
+      "label": "Father of",
+      "sourceIds": [
+        "src-ganjoor-nozar-s09"
+      ],
+      "spoilerLevel": 3,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-nowzar",
+        "eventIds": [
+          "event-11"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "directed"
+    },
+    {
+      "id": "relation-18",
+      "from": "character-mehrab",
+      "to": "place-kabul",
+      "type": "leaderOf",
+      "label": "King of",
+      "sourceIds": [
+        "src-ganjoor-nozar-s10"
+      ],
+      "spoilerLevel": 3,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-nowzar",
+        "eventIds": [
+          "event-12"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "directed"
+    },
+    {
+      "id": "relation-19",
+      "from": "character-zal",
+      "to": "character-khazarvan",
+      "type": "opponentOf",
+      "label": "Opponents",
+      "sourceIds": [
+        "src-ganjoor-nozar-s10"
+      ],
+      "spoilerLevel": 3,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-nowzar",
+        "eventIds": [
+          "event-12"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "symmetric"
+    },
+    {
+      "id": "relation-20",
+      "from": "character-zal",
+      "to": "character-kalbad-of-pashang",
+      "type": "opponentOf",
+      "label": "Opponents",
+      "sourceIds": [
+        "src-ganjoor-nozar-s10"
+      ],
+      "spoilerLevel": 3,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-nowzar",
+        "eventIds": [
+          "event-12"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "symmetric"
+    },
+    {
+      "id": "relation-21",
+      "from": "character-qaren",
+      "to": "character-shamasas",
+      "type": "opponentOf",
+      "label": "Opponents",
+      "sourceIds": [
+        "src-ganjoor-nozar-s10"
+      ],
+      "spoilerLevel": 3,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-nowzar",
+        "eventIds": [
+          "event-12"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "symmetric"
+    },
+    {
+      "id": "relation-22",
+      "from": "character-afrasiab",
+      "to": "character-aghriras",
+      "type": "siblingOf",
+      "label": "Brothers",
+      "sourceIds": [
+        "src-ganjoor-nozar-s13"
+      ],
+      "spoilerLevel": 4,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-nowzar",
+        "eventIds": [
+          "event-15"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "symmetric"
+    },
+    {
+      "id": "relation-23",
+      "from": "character-tahmasp",
+      "to": "character-zav",
+      "type": "parentOf",
+      "label": "Father of",
+      "sourceIds": [
+        "src-ganjoor-zutahmasb-s01"
+      ],
+      "spoilerLevel": 5,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-nowzar",
+        "eventIds": [
+          "event-16"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "directed"
+    },
+    {
+      "id": "relation-24",
+      "from": "character-zav",
+      "to": "place-iran",
+      "type": "leaderOf",
+      "label": "King of",
+      "sourceIds": [
+        "src-ganjoor-zutahmasb-s01"
+      ],
+      "spoilerLevel": 5,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-nowzar",
+        "eventIds": [
+          "event-16"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "directed"
+    },
+    {
+      "id": "relation-25",
+      "from": "character-zav",
+      "to": "character-nowzar",
+      "type": "successorOf",
+      "label": "Successor of",
+      "sourceIds": [
+        "src-ganjoor-zutahmasb-s01"
+      ],
+      "spoilerLevel": 5,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-nowzar",
+        "eventIds": [
+          "event-16"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "directionality": "directed"
+    }
+  ],
+  "events": [
+    {
+      "id": "event-01",
+      "label": "The death of Manuchehr",
+      "summary": "When Manuchehr has reached a hundred and twenty years, the star-readers tell him his end is near. He calls Nowzar, hands him the throne and warns him: an army will come from the Turks, harm will come from the son of Pashang, and he must seek help from Sam and Zal. Then he dies.",
+      "order": 1,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-manoochehr-s28"
+      ],
+      "spoilerLevel": 0,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-manuchehr",
+          "role": "dying king",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-nowzar",
+          "role": "son who receives the throne",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-pashang",
+          "role": "father of the foretold enemy",
+          "presence": "mentioned_only"
+        },
+        {
+          "entityId": "character-sam",
+          "role": "helper to be sought",
+          "presence": "mentioned_only"
+        },
+        {
+          "entityId": "character-zal",
+          "role": "helper to be sought",
+          "presence": "mentioned_only"
+        },
+        {
+          "entityId": "place-iran",
+          "role": "kingdom handed on",
+          "presence": "setting"
+        }
+      ],
+      "telling": "Manuchehr had lived twice sixty years, and the time came for him to pack his load for the journey out of the world. The star-readers came before him and read the sky, and they saw that his days would not be long; they told him that the hour of going to the other house had come, and that he should consider what must be arranged before death came running.\n\nThe king set his court in order in a new way, called the priests and the wise men and opened his heart to them, and then sent for Nowzar. He told his son that the royal throne was a spell and a wind, and no one should give his heart to it for ever. He had girded himself a hundred and twenty years in toil, had known much joy, had stood against his enemies, had taken vengeance on Salm and Tur for his forefather Iraj and cleared the world of monsters, and now it seemed to him as though he had never seen the world at all. As Fereydun had given him the crown, so he gave it now to Nowzar.\n\nHe told him to leave behind nothing but a good name and never to turn from the faith of God. A new judge would appear in the world, Moses coming as a prophet from the eastern lands, and Nowzar should not turn against him but follow him. After that an army would come from the Turks and set a crown on the throne of Iran; hard days lay ahead, when he would need to be now a wolf and now a lamb. Harm would come to him from the son of Pashang, and the land of the Turks would press him hard; then he should seek help from Sam and Zal, and from the new shoot that had sprung from Zal, who would take vengeance for him.\n\nHaving said this, Manuchehr’s face grew wet with tears, and Nowzar wept bitterly over him. Without any illness or pain, the king closed his royal eyes, withered and breathed a cold sigh, and the famous, gifted king passed away, leaving his words behind as a memorial."
+    },
+    {
+      "id": "event-02",
+      "label": "Nowzar’s injustice and Sam’s counsel",
+      "summary": "Nowzar mourns his father and takes the throne, but soon turns unjust and greedy, and the land rises in turmoil. Afraid, he calls Sam back from Mazandaran. The nobles beg Sam to take the throne himself; Sam refuses, rebukes them and brings the king back to justice.",
+      "order": 2,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-nozar-s01"
+      ],
+      "spoilerLevel": 0,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-nowzar",
+          "role": "unjust king",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-sam",
+          "role": "champion who restores justice",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-manuchehr",
+          "role": "father remembered",
+          "presence": "deceased_subject"
+        },
+        {
+          "entityId": "place-mazandaran",
+          "role": "land of Sam’s war",
+          "presence": "setting"
+        },
+        {
+          "entityId": "place-iran",
+          "role": "kingdom in turmoil",
+          "presence": "setting"
+        }
+      ],
+      "telling": "When Nowzar had kept the mourning for his father, he raised the royal crown, held court on the throne of Manuchehr and gave out gold. Not long after, the king turned to injustice. He cast aside his father’s ways, grew harsh with the priests and the wise, held humanity cheap and gave his heart to treasure and coin. Peasants turned soldier, bold men thought themselves fit for kingship, and the whole land boiled with uproar.\n\nThe unjust king took fright and sent a letter to Sam the rider, who was at war in Mazandaran. With praise of God and of the soul of Manuchehr, he reminded Sam how often the dying king had spoken of him, said that he too leaned on him, and told him that the kingdom was in turmoil: unless Sam took up his mace of vengeance, the throne would be left empty. When the letter reached Sam he heaved a cold sigh, and at cockcrow the trumpets sounded and he led his army out.\n\nAs he neared Iran, the great men came out on foot to meet him and complained of Nowzar’s injustice: he had lost his father’s road, the world was laid waste and the divine glory had left him. Why should Sam not sit on the throne himself, so that the land might flourish under his justice? They would be his servants. Sam answered that God would never approve it. How could he set the crown on his own head while Nowzar, of the royal seed, was girded on the throne? Even if a daughter of Manuchehr sat there, he would lay his head in the dust before her. Nowzar’s heart had turned only a little while ago; iron that had not yet rusted could still be made to shine. He would bring back the divine glory; let them repent, renew their pledge and win back God’s pardon and the king’s favour.\n\nThe nobles repented and renewed their oaths. Nowzar came out to meet Sam, the lords went before the king to ask pardon, and Sam stood before the throne as his servant and guide. He spoke of Fereydun, of Hushang and of Manuchehr, kings who held the world with justice and gifts, and turned the king’s heart from crookedness to justice, so that Nowzar did as he advised and the hearts of the great grew soft toward him. Then Sam left with royal robes of honour, horses with golden trappings and cups full of jewels. Yet the turning sky gave Nowzar neither rest nor love for long."
+    },
+    {
+      "id": "event-03",
+      "label": "Pashang’s council",
+      "summary": "News of Manuchehr’s death and of Nowzar’s weakness reaches Pashang, lord of the Turks, who recalls the wrongs done to Tur and calls his lords to war. His son Afrasiab claims the command; another son, Aghriras, warns that Iran still has Sam and other champions. Pashang sends both, bidding them march when the grass is green.",
+      "order": 3,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-nozar-s02"
+      ],
+      "spoilerLevel": 1,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-pashang",
+          "role": "king who calls for vengeance",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-afrasiab",
+          "role": "son eager for war",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-aghriras",
+          "role": "son who counsels against war",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-zadsham",
+          "role": "forebear remembered",
+          "presence": "deceased_subject"
+        },
+        {
+          "entityId": "character-viseh",
+          "role": "commander called to council",
+          "presence": "involved_in_selected_scenes"
+        },
+        {
+          "entityId": "character-garsivaz",
+          "role": "lord called to council",
+          "presence": "involved_in_selected_scenes"
+        },
+        {
+          "entityId": "character-barman-of-pashang",
+          "role": "warrior called to council",
+          "presence": "involved_in_selected_scenes"
+        },
+        {
+          "entityId": "character-kalbad-of-pashang",
+          "role": "warrior called to council",
+          "presence": "involved_in_selected_scenes"
+        },
+        {
+          "entityId": "character-qaren",
+          "role": "champion of Iran named as a foe",
+          "presence": "mentioned_only"
+        },
+        {
+          "entityId": "character-garshasp-hero",
+          "role": "champion of Iran named as a foe",
+          "presence": "mentioned_only"
+        },
+        {
+          "entityId": "character-sam",
+          "role": "champion of Iran named as a foe",
+          "presence": "mentioned_only"
+        },
+        {
+          "entityId": "character-manuchehr",
+          "role": "dead king of Iran",
+          "presence": "deceased_subject"
+        },
+        {
+          "entityId": "character-nowzar",
+          "role": "king whose affairs falter",
+          "presence": "mentioned_only"
+        },
+        {
+          "entityId": "place-turan",
+          "role": "land of the council",
+          "presence": "setting"
+        },
+        {
+          "entityId": "place-amol",
+          "role": "goal of the march",
+          "presence": "setting"
+        }
+      ],
+      "telling": "News of the death of Manuchehr reached the army of Turan, and with it word that Nowzar’s affairs were going badly. When Pashang, lord of the Turks, heard it, he resolved to make war on Iran. He remembered his forebear Zadsham and the fate of Tur, and spoke of Manuchehr, his army and his champions. He called the famous men of his land and the great men of his army: Arjasp, Garsivaz and Barman, the warlike Kalbad, fierce as a raging lion, and Viseh, the commander of his host. Then he summoned his son Afrasiab, the champion of the world, who came in haste.\n\nPashang spoke of Tur and of Salm and said that vengeance should not be hidden under the hem of the robe: everyone with a sound mind knew what the Iranians had done to them. Now was the day of fury, when the eyes must be washed with tears of blood. His father’s words stirred Afrasiab out of rest, food and sleep. He came before Pashang with his heart full of vengeance and said that he was the one fit to fight lions and to meet the commander of Iran. Had Zadsham taken up the sword, he would not have left the world to its old masters; whatever their forefathers had left undone, he would now open with his sharp blade. Pashang, seeing the tall youth with a lion’s arms and an elephant’s strength, a tongue like a sword, a heart like the sea and a hand like a raining cloud, told him to draw the sword of war and lead the army into Iran.\n\nWhen all was ready, the wise Aghriras came to his father with a troubled heart. If Manuchehr was gone from Iran, he said, Sam was still its commander, with Garshasp, Qaren and other famous men, and Pashang knew what had befallen Salm and Tur at the hands of that old wolf. Their grandfather Zadsham had never spoken of this vengeance; better not to rise, for the movement would only bring turmoil on their own land.\n\nPashang answered that Afrasiab was a lion in the hunt and a war elephant in battle, and that Aghriras too must go with him and give him good counsel: a grandson who did not seek vengeance for his forefathers had no true lineage. When the clouds cleared and the deserts filled with rain, when the hills became pasture and the grass grew over the manes of the horses, they were to pitch their tents on the plain and lead the army toward Amol, trample Dehestan and Gorgan, fight Qaren and Garshasp, and make the souls of their ancestors glad. Afrasiab answered that he would make blood run in streams for that vengeance."
+    },
+    {
+      "id": "event-04",
+      "label": "The armies at Dehestan",
+      "summary": "The Turanian host crosses toward the Jeyhun; Nowzar’s army, under Qaren, marches to Dehestan and camps before its fortress. Afrasiab sends Shamasas and Khazarvan with thirty thousand riders against Zabulistan. Hearing that Sam has died, he writes joyfully to his father that Iran is now his for the taking.",
+      "order": 4,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-nozar-s03"
+      ],
+      "spoilerLevel": 1,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-afrasiab",
+          "role": "invading commander",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-nowzar",
+          "role": "king who marches out",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-qaren",
+          "role": "commander of Iran",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-shamasas",
+          "role": "commander sent to Zabulistan",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-khazarvan",
+          "role": "commander sent to Zabulistan",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-sam",
+          "role": "champion whose death is reported",
+          "presence": "deceased_subject"
+        },
+        {
+          "entityId": "character-zal",
+          "role": "son building a tomb",
+          "presence": "mentioned_only"
+        },
+        {
+          "entityId": "character-pashang",
+          "role": "king who receives the letter",
+          "presence": "mentioned_only"
+        },
+        {
+          "entityId": "place-jeyhun",
+          "role": "river reached by the invaders",
+          "presence": "setting"
+        },
+        {
+          "entityId": "place-dehestan",
+          "role": "place of the two camps",
+          "presence": "setting"
+        },
+        {
+          "entityId": "place-zabulistan",
+          "role": "goal of the second army",
+          "presence": "setting"
+        }
+      ],
+      "telling": "When the plain grew soft as silk with grass, the warriors of Turan girded themselves, and an army without middle or end came from the Turks and from Chin and from the mace-bearers of the eastern lands. When it reached the Jeyhun, the news came to the son of Fereydun’s line. The army of Iran went out from the royal palace onto the plain and took the road to Dehestan, with the warlike Qaren as its commander and King Nowzar behind him. When they reached Dehestan, the king’s pavilion was pitched on the plain before the fortress.\n\nAfrasiab, now inside the bounds of Iran, chose two commanders from among his great men, Shamasas and the warrior Khazarvan, and gave them some thirty thousand fighting riders, and they turned toward Zabulistan to take vengeance on Dastan. Then word came that Sam son of Nariman had died and that Zal was building a tomb for him. Afrasiab rejoiced, for he saw that his enemy’s fortune had fallen asleep. He came to Dehestan and pitched his own pavilion opposite. No one could count his army: four hundred thousand men swarmed over sand and hill like ants and locusts, while Nowzar had a hundred and forty thousand riders.\n\nAfrasiab looked at the host of Iran and, at the hour of sleep, sent off a swift camel with a letter to Pashang. They had sought good fortune, he wrote, and it had come into their grasp: if they defeated Nowzar’s army, all of it would be their prey. Sam had gone from the king’s court and would not come to this war; golden-haired Zal was building his tomb and had neither foot nor wing for battle. Sam had been the only one he feared in Iran; now that Sam was gone they would take their vengeance on Iran, and Shamasas, he believed, would soon sit crowned in Nimruz. The swift camel spread its wings and went to the king."
+    },
+    {
+      "id": "event-05",
+      "label": "Qobad and Barman",
+      "summary": "Barman scouts the Iranian camp and asks to fight; Aghriras warns against risking him, but Afrasiab sends him out. No one answers his challenge except Qaren’s aged brother Qobad, who goes out ready to die. They fight from dawn to dusk until Barman kills Qobad with a javelin.",
+      "order": 5,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-nozar-s04"
+      ],
+      "spoilerLevel": 2,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-barman-of-pashang",
+          "role": "Turanian challenger",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-qobad-hero",
+          "role": "old warrior who answers the challenge",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-qaren",
+          "role": "brother who tries to hold him back",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-aghriras",
+          "role": "prince who counsels caution",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-afrasiab",
+          "role": "commander who sends the challenger",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-nowzar",
+          "role": "king whose army is challenged",
+          "presence": "mentioned_only"
+        },
+        {
+          "entityId": "place-dehestan",
+          "role": "field of the duel",
+          "presence": "setting"
+        }
+      ],
+      "telling": "At dawn the scouts reached Dehestan; two leagues lay between the armies. A Turk named Barman rode out, looked over the Iranian host and saw the pavilion of King Nowzar, then reported to Afrasiab and asked leave to seek a fighter from that company, so that all would see his prowess. The wise Aghriras warned that if harm came to Barman the hearts of the marchlords would break; better to choose a man of no name. The son of Pashang frowned, felt shamed by his brother’s words, and told Barman to put on his armour and string his bow, for he would stand above that company.\n\nBarman rode to the field and called to Qaren, son of Kaveh: who in Nowzar’s army would fight him? Qaren looked over his men, but none of the famous answered except the old warrior Qobad. Qaren’s eyes filled with angry tears that among so many young men only an old one sought the fight, and he told his brother that his years now called him to withdraw from war: he was the stay of the army and the king’s counsellor, and if his white hair were reddened with blood the warriors would lose heart.\n\nQobad answered that the body belongs to death and the warrior’s head to the helmet. Since the day of the blessed Manuchehr he had been ready to go; no one passes living to the sky. One man’s life is taken by the sword when two armies clash, another’s comes to its end in his bed. If he went, his brother remained, and would build him a royal tomb, lay his head in camphor, musk and rosewater, and bury him in that place of eternal sleep. Then he took his spear and went to the field like a raging elephant.\n\nBarman told him his time had come; Qobad answered that the world had given him his due and that a man dies when his hour comes. They fought from dawn until the sun spread its shadow, and at last Barman struck Qobad’s hip with a javelin that loosed the belt of his waist; the lion-hearted old commander fell headlong from his horse and died. Barman returned to Afrasiab with a glowing face, and the king gave him a robe of honour such as no servant had ever received from a lord."
+    },
+    {
+      "id": "event-06",
+      "label": "Qaren against Afrasiab",
+      "summary": "After Qobad’s death Qaren leads the whole army into battle and fights Afrasiab himself until nightfall. Back in the camp, Nowzar weeps for Qobad; Qaren tells him he was born for death in Fereydun’s cause, and that Afrasiab fought him with sorcery that darkened his sight.",
+      "order": 6,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-nozar-s04"
+      ],
+      "spoilerLevel": 2,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-qaren",
+          "role": "commander avenging his brother",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-afrasiab",
+          "role": "opponent who fights with sorcery",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-nowzar",
+          "role": "king who mourns",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-qobad-hero",
+          "role": "slain brother mourned",
+          "presence": "deceased_subject"
+        },
+        {
+          "entityId": "character-sam",
+          "role": "champion remembered",
+          "presence": "deceased_subject"
+        },
+        {
+          "entityId": "place-dehestan",
+          "role": "battlefield and camp",
+          "presence": "setting"
+        }
+      ],
+      "telling": "When Qobad was slain, the warlike Qaren led out the army, and the two hosts met like the sea of Chin, so that the earth seemed to shake. Diamond-bright blades turned red with blood, the drums filled the brain of the clouds, and wherever Qaren spurred his horse the iron flashed like the fire of Azargoshasb, scattering coral that was not coral but lives poured out in vengeance. Seeing this, Afrasiab spurred his horse and drove his army against him, and they fought until night rose over the mountain, without their hearts tiring of vengeance.\n\nWhen night grew dark, Qaren brought the army back to Dehestan and came to Nowzar’s pavilion, his heart torn by his brother’s death. Nowzar’s sleepless eyes overflowed: not since the death of Sam the rider, he said, had his soul mourned so; may Qobad’s soul shine like the sun, for there was no escape from war and death, and the earth has no cradle but the grave.\n\nQaren answered that since the day he was born he had given his body to death. Fereydun had set this helmet on his head to trample the earth in vengeance for Iraj, and he had not yet loosed that belt nor laid down that steel sword. His brother, a man of weight and wisdom, was gone, and in the end he too would go the same way. But that day the son of Pashang had pressed hard; when part of his army was destroyed he called for fresh troops, saw Qaren with his ox-headed mace and came at him. Qaren rode so close that they were eye to eye, but Afrasiab worked a sorcery on him that took the light from his eyes; night came, the world went dark, his arm grew weary of striking, and it seemed as if the age were ending and the air sinking into the earth. They had to leave the field, for the dust was thick and the night black."
+    },
+    {
+      "id": "event-07",
+      "label": "Nowzar’s farewell to his sons",
+      "summary": "On the second day Nowzar himself meets Afrasiab with the spear until dark, but the Iranians are beaten. That night the king recalls his father’s warning and sends his sons Tus and Gostaham secretly to Pars, to bring the women to the mountains, and bids them farewell.",
+      "order": 7,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-nozar-s05"
+      ],
+      "spoilerLevel": 2,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-nowzar",
+          "role": "king who sends his sons away",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-afrasiab",
+          "role": "opponent in the spear fight",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-tus",
+          "role": "son sent away",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-gostaham-son-of-nowzar",
+          "role": "son sent away",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-qaren",
+          "role": "commander in the battle",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-manuchehr",
+          "role": "father whose warning is recalled",
+          "presence": "deceased_subject"
+        },
+        {
+          "entityId": "place-pars",
+          "role": "where the sons are sent",
+          "presence": "setting"
+        },
+        {
+          "entityId": "place-dehestan",
+          "role": "field of the second day",
+          "presence": "setting"
+        }
+      ],
+      "telling": "The armies rested and on the second day came out again. The Iranians drew up their lines in the manner of royal war, Afrasiab beat his brazen drum and drew up his own, and the dust of riders hid the sun. The cry of battle rose from both sides until the desert could not be told from the hills, and blood flowed like a river. Wherever Qaren went, he poured down blood from the dark ranks; wherever Afrasiab rose, the plain turned to blood. At last Nowzar came out from the centre of his army to meet him, and the two kings cast spear upon spear and raised their points against each other, twisting more closely than serpents, until dark night came and the hand of Pashang’s son grew weary.\n\nMost of the Iranian army was wounded, and in the end they turned their faces away and left the field. Nowzar’s heart was full of grief, for his crown was dusty from his star. When the drums fell silent he sent for Tus, and Tus came with Gostaham, their lips full of sighs. He told them what pain lay in his heart, spoke and wept, and recalled his blessed father’s counsel: that an army would come from the Turks and Chin, would wound his heart and bring much harm upon his host. The sign of those words had now appeared; no one had read in the books of the famous that the Turks ever brought so great an army.\n\nThey must go to Pars, he told them, bring the women of the royal house and take them to the mountain of Zaveh, to Alborz; from here they should make for Isfahan, hiding their going from the army, lest the wounded men lose heart. Perhaps one or two of Fereydun’s seed would escape this countless host. He did not know whether they would meet again; tonight they would make a last stand. They must keep watchers day and night and follow the world with care; if bad news came of this army, the royal glory would be darkened, but they should not grieve too much: one man’s time comes in battle, another lives crowned and happy, and the slain and the dead are alike once the brief struggle is over. Having given them this counsel, the king stretched out his royal arms, held his two sons to his breast and wept."
+    },
+    {
+      "id": "event-08",
+      "label": "The third day and Qaren’s departure",
+      "summary": "On the third day the Iranian right wing breaks and Shapur is killed; the army falls back into Dehestan and is besieged. Afrasiab sends Karukhan of Viseh’s line through the desert toward Pars. Qaren and the lords resolve to go after him; leaving Gazhdaham to hold the fortress, Qaren breaks out at night, kills Barman, who blocks the way, and makes for Pars.",
+      "order": 8,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-nozar-s06"
+      ],
+      "spoilerLevel": 2,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-qaren",
+          "role": "commander who breaks out",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-shapur-hero",
+          "role": "warrior killed on the right wing",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-nowzar",
+          "role": "besieged king",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-afrasiab",
+          "role": "besieger",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-karukhan",
+          "role": "commander sent toward Pars",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-viseh",
+          "role": "forebear of Karukhan",
+          "presence": "mentioned_only"
+        },
+        {
+          "entityId": "character-keshvad",
+          "role": "warrior in the council",
+          "presence": "involved_in_selected_scenes"
+        },
+        {
+          "entityId": "character-gazhdaham",
+          "role": "keeper of the fortress",
+          "presence": "involved_in_selected_scenes"
+        },
+        {
+          "entityId": "character-barman-of-pashang",
+          "role": "warrior who blocks the way",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-tus",
+          "role": "son gone for the baggage",
+          "presence": "mentioned_only"
+        },
+        {
+          "entityId": "character-gostaham-son-of-nowzar",
+          "role": "son gone for the baggage",
+          "presence": "mentioned_only"
+        },
+        {
+          "entityId": "place-dehestan",
+          "role": "besieged fortress",
+          "presence": "setting"
+        },
+        {
+          "entityId": "place-pars",
+          "role": "goal of the riders",
+          "presence": "setting"
+        }
+      ],
+      "telling": "After two days of rest the king had no strength for battle, yet had to fight from necessity. Afrasiab’s army surged like a boiling sea, the drums and Indian bells sounded from the pavilions, and all night the Turanians made ready their swords and javelins. At dawn the armoured men covered the land from mountain to mountain. Qaren took the centre, to be the pillar of the army beside the king; the warrior Taliman stood on the left, and the steadfast Shapur on the right. From dawn until the sun turned in the sky neither mountain nor sea nor plain could be seen. When the shadows of the spears lengthened, defeat came upon the Iranians: their fortune darkened, the Turks gained the upper hand, the right wing where Shapur stood was scattered, and Shapur held his ground until he was killed.\n\nThe Iranians turned toward Dehestan, fighting day and night at its passes, until Nowzar set foot inside the walls and the way for riders was shut. Then Afrasiab, in haste, called on a famous Turk, the commander Karukhan of the line of Viseh, and sent him through the desert toward Pars, where the Iranians had their baggage and families. When Qaren heard of it he burned with anger and came to Nowzar like a leopard: the lord of Turan, that unmanly man, had sent a countless army against the veiled women of the host; if he took the royal women, shame would bring down these famous men. Nowzar should stay, for he had food and running water and an army that loved him; Qaren would go after that army himself.\n\nNowzar said this was no plan, for the army had no commander like Qaren; Tus and Gostaham had already gone for the baggage when the drums first sounded, and would soon reach the women. They sat at table, drank wine and for a while freed their hearts of sorrow, then went to Qaren’s tent with eyes like winter clouds. They weighed every word and agreed that they must go to Pars, for if the veiled women of Iran became captives, who on this plain would hold a spear or find rest? Shidush, Keshvad and Qaren took counsel together.\n\nWhen half the long night had passed, the warriors made ready. On this side of the fortress the keeper was Gazhdaham with his watchful men; on the other side Barman sat across the road with his army, drums and elephants – the man who had wounded Qaren’s heart, and against whom Qaren had girded himself for his brother’s blood. Qaren fell upon him like a lion, gave him no time to look for a way out, and struck his belt with a spear that broke his frame and his bonds. Barman’s army broke and scattered, and the commander turned toward Pars with his famous host."
+    },
+    {
+      "id": "event-09",
+      "label": "Nowzar taken captive",
+      "summary": "Hearing that Qaren has gone, Nowzar rides after him, but Afrasiab overtakes him and after a fight from night until noon takes him prisoner with twelve hundred of his nobles. Learning that Qaren has escaped, Afrasiab sends Viseh after him.",
+      "order": 9,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-nozar-s07"
+      ],
+      "spoilerLevel": 3,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-nowzar",
+          "role": "king taken captive",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-afrasiab",
+          "role": "captor",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-qaren",
+          "role": "commander who escapes",
+          "presence": "mentioned_only"
+        },
+        {
+          "entityId": "character-viseh",
+          "role": "commander sent in pursuit",
+          "presence": "acts_in_selected_scenes"
+        }
+      ],
+      "telling": "When Nowzar heard that Qaren had gone, he set out after him in haste, riding to escape his evil day, hoping the sky would not trample him underfoot. Afrasiab learned that he had turned toward the desert, gathered his army and followed like a lion. When he came close upon the king he found both flight and battle before him, and Nowzar sought a way out as best he could. From dark night until the sun rose high Afrasiab circled about him; the dust of the riders darkened the world, and at last Nowzar was taken, he and twelve hundred famous men, so many that the earth seemed to have no room for them. They looked for every road and fled, yet were caught in the trap of misfortune, and Afrasiab brought that great army in chains along with the lofty king.\n\nThe poet reflects: even if the turning sky sits with you in secret, you will not escape its turning. It gives crown and high throne, and it gives darkness and wretchedness; it is like an enemy and like a friend, sometimes giving the kernel and sometimes the husk. Even if your head touches the black cloud, in the end its place is the dust.\n\nThen Afrasiab ordered that caves, mountains, deserts and waters be searched so that Qaren should not escape. When he heard that Qaren had already gone, angered over the affair of the royal women, he lost his food, rest and sleep, writhing with suspicion that Qaren had slipped from his grasp. He told the famous Viseh to harden his heart against the death of his son, for Qaren son of Kaveh was a warrior whose speed made the leopard pause, and sent him out girded at the head of a skilled army."
+    },
+    {
+      "id": "event-10",
+      "label": "Viseh and Qaren",
+      "summary": "Before Viseh reaches Qaren he finds his son Karukhan slain on the road with many Turanians. Mad with grief he marches on Pars; when the armies meet he boasts that the whole land is in Turan’s grip, and Qaren answers that he came to avenge himself on the son and now on the father. Viseh is beaten and flees to Afrasiab.",
+      "order": 10,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-nozar-s08"
+      ],
+      "spoilerLevel": 3,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-viseh",
+          "role": "father seeking vengeance",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-qaren",
+          "role": "commander who defeats Viseh",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-karukhan",
+          "role": "slain son",
+          "presence": "deceased_subject"
+        },
+        {
+          "entityId": "character-afrasiab",
+          "role": "king to whom Viseh flees",
+          "presence": "mentioned_only"
+        },
+        {
+          "entityId": "place-pars",
+          "role": "field of the battle",
+          "presence": "setting"
+        },
+        {
+          "entityId": "place-kabul",
+          "role": "border named in Viseh’s boast",
+          "presence": "setting"
+        }
+      ],
+      "telling": "Viseh, the commander of Turan’s host, set out with a famous army bent on vengeance. Before he reached Qaren he found his dear son slain and thrown down on the road, with many of the warriors of Turan beside him, their banner torn, their drums overturned and their faces yellow as amber in shrouds red as tulips. Qaren learned that Viseh was coming in triumph; he sent his Arab horses toward Nimruz and went on himself, while Viseh, in pain for his son, rushed toward Pars like the wind.\n\nWhen Qaren came out from Pars onto the plain, an army appeared on his left, with a black banner and the Turkish commander before it. Lines were drawn up on both sides, and from the centre Viseh called out that crown and throne of greatness had gone to the wind: from Qanuj to the borders of Kabul, as far as Bost and Zabulistan, all was now in their grasp, the images of their rule painted on every palace; where would Qaren find a resting place now that his king was a captive?\n\nQaren answered: I am Qaren, and I throw my blanket into running water. I did not flee from fear or from talk; I came to your son seeking vengeance, and now that I have done with his blood, I have made ready my war with you. Dust rose black on left and right, the air and the moon lost their light, the armies clashed and blood flowed like a running river. Qaren went at Viseh, and Viseh turned his face from the fight; many warriors were killed, and when the star of defeat came upon Viseh, Qaren did not pursue him. Viseh went back to Afrasiab, his lashes wet with grief for his son."
+    },
+    {
+      "id": "event-11",
+      "label": "Mehrab’s ruse",
+      "summary": "Shamasas and Khazarvan reach the Hirmand while Zal is away building his father’s tomb. Mehrab, in the city, sends an envoy to Shamasas offering to submit to Afrasiab and asking for time, while secretly sending a rider to tell Zal to come at once.",
+      "order": 11,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-nozar-s09"
+      ],
+      "spoilerLevel": 3,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-mehrab",
+          "role": "king who plays for time",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-shamasas",
+          "role": "commander deceived",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-khazarvan",
+          "role": "commander beside Shamasas",
+          "presence": "involved_in_selected_scenes"
+        },
+        {
+          "entityId": "character-zal",
+          "role": "son building his father’s tomb",
+          "presence": "mentioned_only"
+        },
+        {
+          "entityId": "character-sam",
+          "role": "father whose tomb is built",
+          "presence": "deceased_subject"
+        },
+        {
+          "entityId": "character-afrasiab",
+          "role": "king Mehrab pretends to serve",
+          "presence": "mentioned_only"
+        },
+        {
+          "entityId": "place-hirmand",
+          "role": "river where the Turanians camp",
+          "presence": "setting"
+        },
+        {
+          "entityId": "place-zabulistan",
+          "role": "land under threat",
+          "presence": "setting"
+        }
+      ],
+      "telling": "Meanwhile the others had come from the city of Arman to Zabulistan bent on vengeance. Shamasas, who had set out from the banks of the Jeyhun, made for Sistan, and Khazarvan with thirty thousand sword-wielding Turks went with him, watchful, as far as the Hirmand, with swords and maces and high hopes. Zal, in grief and pain for his father, was building a tomb at Gurab, and in the city was Mehrab, a man of bright and sleepless mind.\n\nMehrab sent an envoy to Shamasas, who dismounted before his pavilion and gave him many greetings: may the watchful king of the Turanian host keep his crown for ever. We are of the race of Zahhak the Arab, said the message, and I am not glad of this kingdom; I bought my life by the alliance I made and saw no other way. Now this house and seat are mine, and Zabulistan is in my hand. Since Dastan left in mourning to build Sam’s tomb, my heart has rejoiced at his grief, and I hope never to see his face again. Let the champion grant me time to send a swift camel and a clear-sighted man to Afrasiab, so that he may know my secret; I will send him a fitting offering and, if he summons me, stand before his throne and hand over the whole kingdom; nor will I trouble the champion, but send him every kind of treasure.\n\nSo on one side Mehrab bound the champion’s heart with words, and on the other he reached for a remedy. He sent a swift courier to Zal, telling him to fly like a bird and not to hold back from coming: two champions had come with a host of Turks like a plain full of leopards and drawn up their armies on the Hirmand, and Mehrab had chained their feet with gold; but if Zal delayed even a moment, the ill-wisher would have his way."
+    },
+    {
+      "id": "event-12",
+      "label": "Zal’s return",
+      "summary": "Zal hurries back, shoots three arrows into the enemy camp by night so that all know he has come, and at dawn leads out the army. He kills Khazarvan with his father’s mace and pins Kalbad to his saddle with an arrow. Shamasas flees, only to run into Qaren returning from his victory over Viseh, and escapes with a few men.",
+      "order": 12,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-nozar-s10"
+      ],
+      "spoilerLevel": 3,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-zal",
+          "role": "champion who returns to fight",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-mehrab",
+          "role": "ally in the city",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-khazarvan",
+          "role": "commander killed by Zal",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-kalbad-of-pashang",
+          "role": "warrior pinned to his saddle",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-shamasas",
+          "role": "commander who flees",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-qaren",
+          "role": "commander who bars the way",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-sam",
+          "role": "father whose mace Zal wields",
+          "presence": "deceased_subject"
+        },
+        {
+          "entityId": "place-kabul",
+          "role": "land of Mehrab’s warriors",
+          "presence": "setting"
+        },
+        {
+          "entityId": "place-zabulistan",
+          "role": "land defended",
+          "presence": "setting"
+        }
+      ],
+      "telling": "The messenger reached Dastan, and his heart flared up like fire. He rode with a warlike army toward Mehrab, and finding him steadfast, wise and well-advised, said to himself that he need not fear the army now: Khazarvan before him was no more than a handful of dust. Entering the city, he praised Mehrab and said he would strike at the enemy that very night, so that they would know he had come back, full of vengeance. He took up a strong bow and an arrow like the branch of a tree, looked to see where the warriors lay, and shot three arrows into three places of the camp; a cry of alarm went up, and when day came the Turanians gathered round the arrows and said that no one but Zal drew such arrows from a bow.\n\nWhen the sun turned from the height, the drums sounded on the plain and in the city the trumpets and Indian bells, and Zal led out his army, pavilions and elephants. Khazarvan came charging with club and shield and struck Zal a blow on the chest that split his famous armour, and the warriors of Kabulistan went forward. Zal put on a coat of mail and entered the fight like a lion, his father’s mace in his hand and his heart full of anger. He struck Khazarvan on the head with the ox-coloured mace, so that the earth spotted with his blood like a leopard’s back, threw him down, trampled him and rode on.\n\nHe called for Shamasas, but Shamasas, whose blood had dried with fear, would not come out. In the dust Zal found Kalbad, who, seeing Dastan’s mace, tried to hide himself; Zal strung his bow and shot an arrow at his belt that pierced the steel chain and sewed his waist to the saddle-bow. With these two struck down, Shamasas lost heart, and he and his army scattered from the field, the warriors of Zabul and the king of Kabulistan pursuing them, until the field was so full of dead that the world seemed too narrow for the army. The fugitives made for the king of the Turks, their weapons loosed and belts broken.\n\nWhen Shamasas reached the desert, Qaren son of Kaveh appeared on his road, returning from his victory over Viseh’s army, in which he had shamefully slain Viseh’s son. Qaren knew who these were, and that they had come from Zabulistan; he sounded the brazen trumpet and barred the way. From that wounded and broken army he raised dust to the shining sun, and Shamasas fled with a handful of men from the dark dust of the fight."
+    },
+    {
+      "id": "event-13",
+      "label": "The death of Nowzar",
+      "summary": "Told that his commanders are lost, Afrasiab has Nowzar brought out bound and bareheaded, reproaches him with the old blood of Tur and Salm and beheads him with his own sword. Aghriras pleads for the other captives, and they are sent in chains to Sari. Afrasiab goes to Ray and sets the royal crown on his head.",
+      "order": 13,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-nozar-s11"
+      ],
+      "spoilerLevel": 4,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-afrasiab",
+          "role": "king who executes Nowzar",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-nowzar",
+          "role": "captive king who is killed",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-aghriras",
+          "role": "prince who pleads for the captives",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-viseh",
+          "role": "father seeking vengeance",
+          "presence": "mentioned_only"
+        },
+        {
+          "entityId": "character-manuchehr",
+          "role": "father whose line ends",
+          "presence": "deceased_subject"
+        },
+        {
+          "entityId": "place-sari",
+          "role": "prison of the captives",
+          "presence": "setting"
+        },
+        {
+          "entityId": "place-dehestan",
+          "role": "place of the execution",
+          "presence": "setting"
+        }
+      ],
+      "telling": "News reached the king of the Turks that the world was emptied of those famous men, and his heart filled with fire and grief. Enraged, he asked where Nowzar was, on whom Viseh wished to take vengeance: what remedy was there but to shed his blood and stir up a new vengeance? He ordered the executioner to drag him out. When Nowzar learned of it he knew his day had grown short. A clamorous troop came to him, bound his arms tight and dragged him out of his tent onto the plain, his head and feet bare and his fortune overturned. When Afrasiab saw him from afar he spoke of the vengeance of their forefathers, beginning with Tur and Salm, and said that every evil that came to him was deserved. Then, in fury, he called for a sword, struck off the head of the crowned king and threw his body in the dust. So the last of Manuchehr’s line was gone, and Iran was left without throne or crown.\n\nThe poet warns the wise man not to wrap himself in the veil of greed: throne and crown have seen many like him, and he has heard this tale many times; whatever he seeks from this dark and gloomy earth, it will send him back grieving, and even if the turning sky carries his saddle, in the end his pillow is dust.\n\nThen the captives were dragged out, and they begged for their lives. When the gifted Aghriras saw it, his heart blazed like fire: so many innocent heads parted from their bodies at the king’s command! He came weeping to plead and argued his case before his brother. To kill so many proud riders taken without helmet or armour, outside the battle, was not noble; it was a low place disguised as a high one. Let no harm come to their lives; let them be handed over to him in chains, and he would keep them in a cave guarded by wise men, where they would die miserably in Sari; let the king keep his hands from blood. Afrasiab granted their lives at his plea and ordered them taken to Sari in fetters and nails. Then he made ready to leave, and from Dehestan rode toward Ray, his horses sweating with the effort. There he set the royal crown on his head and opened the doors of his treasury."
+    },
+    {
+      "id": "event-14",
+      "label": "Mourning and the freeing of the captives",
+      "summary": "Tus and Gostaham hear of their father’s death and go mourning to Zal, who vows to keep his sword unsheathed until he has his revenge. The captives in Sari beg Aghriras to free them; he agrees to withdraw his men if an army from Zal comes near. Keshvad volunteers, finds the captives left behind and brings them all to Zabul, where Zal receives them with honour.",
+      "order": 14,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-nozar-s12"
+      ],
+      "spoilerLevel": 4,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-tus",
+          "role": "mourning son",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-gostaham-son-of-nowzar",
+          "role": "mourning son",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-zal",
+          "role": "champion who vows revenge",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-nowzar",
+          "role": "slain king mourned",
+          "presence": "deceased_subject"
+        },
+        {
+          "entityId": "character-aghriras",
+          "role": "prince who lets the captives go",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-keshvad",
+          "role": "warrior who frees the captives",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-qaren",
+          "role": "champion named by the captives",
+          "presence": "mentioned_only"
+        },
+        {
+          "entityId": "character-mehrab",
+          "role": "king of Kabulistan named by the captives",
+          "presence": "mentioned_only"
+        },
+        {
+          "entityId": "character-afrasiab",
+          "role": "king the captives fear",
+          "presence": "mentioned_only"
+        },
+        {
+          "entityId": "place-sari",
+          "role": "place of the captives",
+          "presence": "setting"
+        },
+        {
+          "entityId": "place-amol",
+          "role": "town Aghriras leaves",
+          "presence": "setting"
+        },
+        {
+          "entityId": "place-zabulistan",
+          "role": "where the mourners gather",
+          "presence": "setting"
+        }
+      ],
+      "telling": "The news came to Gostaham and Tus that the royal glory was darkened: the crowned head had been cruelly cut off with a sharp sword. They tore their hair and clawed their faces, and a cry rose from Iran; all heads were full of dust, all eyes of blood, all garments torn. They went to Zabulistan with the king’s name on their tongues and came to Zal in grief, lamenting the brave king, guardian of Iran and back of the great, in whom Fereydun’s mark had lived: his head had been cut off in shame, and they called on all to draw their poisoned swords and seek vengeance, and to weep tears of blood.\n\nThe whole assembly wept as though roasting on a fire. Dastan swore that until the day of resurrection his scabbard would not see his sharp sword; his throne would be the horse beneath him, the spear his tree, the stirrup his feet’s place and a dark helmet his crown; there would be no rest or sleep in this vengeance. He prayed that the soul of the king of the world might shine among the great, and told them that all are born of their mothers for death.\n\nWhen the warriors hastened to vengeance, the captive lords in Sari heard of it and lost their rest, fearing Afrasiab. They sent word to Aghriras: by his words they lived, and they were all his servants. Dastan was in Zabulistan with the king of Kabulistan, with Borzin, Qaren, Kharrad and Keshvad, warriors with long arms who would not give up Iran; when they turned their reins this way, Afrasiab would grow fierce and send a whole flock of innocent heads into the dust. If Aghriras would loosen their bonds, they would scatter through the world and praise him before the great and before God. Aghriras answered that this would show his enmity openly and stir the demon in his brother’s head; instead he would find another way. If Dastan came with an army near Sari, he would leave Amol and hand them all over without a fight, accepting the shame of it.\n\nThe great men of Iran bowed their faces to the ground, and a courier rode from Sari to Dastan with their message that Aghriras had become their friend. Zal gathered the great men and asked who would undertake this raid; Keshvad struck his chest and said he would. Zal blessed him, and an army of warriors set out from Zabul for Amol. When Aghriras heard of it he left all the captives in Sari and drew off his army to the sound of the brazen trumpet. Keshvad reached Sari, found the key to those chains, gave each man a horse and rode back to Zabulistan. Zal gave a treasure to the poor and his own robe to the messenger, went out to meet Keshvad, wept long over the captives who had been in the lion’s claws, poured dust on his head for the famous Nowzar, and brought them into the city with honour, adorning high halls for them as in the days of Nowzar, when they had crown, throne and diadem, until the whole army wanted for nothing."
+    },
+    {
+      "id": "event-15",
+      "label": "The death of Aghriras",
+      "summary": "When Aghriras comes to Ray, Afrasiab rebukes him for mixing poison with honey; Aghriras answers that he should fear God and do no evil. In a rage Afrasiab cuts his brother in two. Hearing of it, Zal marches toward Pars, and Afrasiab brings his army to Khar of Ray, where the two hosts skirmish day and night.",
+      "order": 15,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-nozar-s13"
+      ],
+      "spoilerLevel": 4,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-afrasiab",
+          "role": "king who kills his brother",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-aghriras",
+          "role": "brother killed for his mercy",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-zal",
+          "role": "champion who marches to war",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "place-khar-of-ray",
+          "role": "where the armies meet",
+          "presence": "setting"
+        },
+        {
+          "entityId": "place-amol",
+          "role": "town Aghriras comes from",
+          "presence": "setting"
+        },
+        {
+          "entityId": "place-pars",
+          "role": "goal of Zal’s march",
+          "presence": "setting"
+        }
+      ],
+      "telling": "When Aghriras came from Amol to Ray, the king had already learned what he had done, and asked him what this was that he had stirred up, mixing bitter colocynth with honey. He had told his brother to kill, for this was no time for wisdom; a warrior’s head does not bow to learning, and in war there is no place for honour. Aghriras answered that a little shame and dignity were needed: whenever evil comes within your reach, fear God and do harm to no one, for crown and belt have seen many like you and will not stay tame for every man. One heart is full of fire and another of wisdom; how should wisdom suit the head of a demon?\n\nThe commander flew into a rage like a raging elephant and in answer reached for his sword, and that stone-hearted, senseless man cut his brother in two at the waist. When the news of the famous Aghriras reached Zal the rider, he said that now Afrasiab’s fortune would grow dark and his throne be ruined. He sounded the brazen trumpet, bound on the drums, arrayed his army bright as a cock’s eye and set out toward Pars, angry and bent on vengeance, with men from sea to sea and the faces of moon and sun full of dust.\n\nWhen Afrasiab heard what the warlike Dastan had begun, he brought his army to Khar of Ray, drew up for battle and stood his ground. The scouts fought night and day, as though the world had grown narrow for them, and many champions were killed on both sides, all of them famous and warlike."
+    },
+    {
+      "id": "event-16",
+      "label": "Zav made king",
+      "summary": "Zal reflects that the army needs a king of royal blood with the divine glory, which Tus and Gostaham lack. Of Fereydun’s seed only Zav, son of Tahmasp, is found worthy. Qaren and the priests bring him the news; he comes to the army, is crowned and blessed by Zal, and though eighty years old renews the world with justice.",
+      "order": 16,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-zutahmasb-s01"
+      ],
+      "spoilerLevel": 5,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-zav",
+          "role": "old prince made king",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-tahmasp",
+          "role": "father of the new king",
+          "presence": "mentioned_only"
+        },
+        {
+          "entityId": "character-zal",
+          "role": "champion who seeks a king",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-qaren",
+          "role": "envoy who brings the news",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-tus",
+          "role": "son of Nowzar passed over",
+          "presence": "mentioned_only"
+        },
+        {
+          "entityId": "character-gostaham-son-of-nowzar",
+          "role": "son of Nowzar passed over",
+          "presence": "mentioned_only"
+        },
+        {
+          "entityId": "character-afrasiab",
+          "role": "enemy in Zal’s thoughts",
+          "presence": "mentioned_only"
+        },
+        {
+          "entityId": "place-iran",
+          "role": "kingdom given a new king",
+          "presence": "setting"
+        }
+      ],
+      "telling": "One night at the hour of sleep Zal sat and spoke long of Afrasiab, of his own famous warriors and champions and companions. However wakeful the fortune and bright the mind of a champion, he said, there must be a king of royal birth who remembers the words of the past. The army is like a ship: the king’s throne is both its wind and its sail. Tus and Gostaham had armies and many warriors, but crown and throne did not suit them; there must be a wakeful king on whom the divine glory rests and from whose diadem wisdom shines.\n\nThey searched among the seed of Fereydun for a king fit for the high throne and found none but Zav, son of Tahmasp, who had the strength of kings and the wisdom of a hero. Qaren went with a priest and a marchlord and an army from Bamin and Gorzban and brought the good news to Zav: Fereydun’s crown was renewed in him, for commander Dastan and the whole army had chosen him as worthy of the throne.\n\nWhen Zav heard the words of the priests, of Qaren and of the wise, he came to the army of Iran with the royal crown on his head. Zal hailed him as king, and Zav sat on the throne for five years. He was an old man of eighty years, yet he renewed the world with justice and goodness. He kept the army from evil deeds, for he held a secret counsel with the pure God; no one dared seize or bind another, and after that there was little killing."
+    },
+    {
+      "id": "event-17",
+      "label": "The drought and the peace",
+      "summary": "A drought falls on the world; for eight months the two armies face each other without a great battle, until hunger leaves them no remedy. Both sides call for peace and divide the world: the lands from the sea of Peykand to the border of Tur and on to Chin and Khotan go to the Turks. Zav returns to Pars, Zal to Zabulistan; the rains come back, and after five years of feasting Zav dies.",
+      "order": 17,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-zutahmasb-s01"
+      ],
+      "spoilerLevel": 5,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-zav",
+          "role": "king who makes peace",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-zal",
+          "role": "champion who returns home",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "place-turan",
+          "role": "share given to the Turks",
+          "presence": "setting"
+        },
+        {
+          "entityId": "place-pars",
+          "role": "where Zav leads his army",
+          "presence": "setting"
+        },
+        {
+          "entityId": "place-zabulistan",
+          "role": "where Zal returns",
+          "presence": "setting"
+        }
+      ],
+      "telling": "But there was scarcity in the world: the earth was parched and the mouths of the plants dry, no moisture fell from the sky, and bread was weighed out against silver. For eight months the two armies stood face to face without one heavy day of battle, neither a day for champions nor a fight of chiefs. Hunger left them no remedy; the army had neither warp nor weft left, and both sides said with one voice that the misfortune from the sky had come from themselves.\n\nA cry rose from both armies, and an envoy came to Zav: since this fleeting house had brought them nothing but pain and grief, let them divide the face of the earth and praise one another. The heads of the famous were emptied of war, and scarcity left no time for delay. They agreed to keep no old vengeance in their hearts, to divide the world by custom and justice and not to speak of the past. From the sea of Peykand to the border of Tur, and on to Chin and Khotan, they gave that share of the world to the Turks; from the border of the tents of the steppe Zal kept his hand away, and on this side the Turks would seek no road. So they divided throne and crown.\n\nZav led his army to Pars, old in years but making the world new, and golden-haired Zal went to Zabulistan. The mountains filled with the roar of thunder, the earth with colour, scent and beauty, and the world became like a young bride, full of springs, gardens and running water. The poet adds that when a man takes on the nature of a leopard, the age turns dark and narrow upon him. Zav gathered the great men and praised the Creator anew, for He held the key to the plenty that came out of the scarcity; feasts were held on every side and hearts were emptied of vengeance and curses. So five years passed without anyone knowing pain or sorrow, until the fortune of the Iranians slowed and the just king Zav passed away."
+    }
+  ],
+  "media": []
+}

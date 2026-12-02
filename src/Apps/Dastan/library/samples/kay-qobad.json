@@ -1,0 +1,2716 @@
+{
+  "schemaVersion": "dastan-pilot-0.2",
+  "datasetId": "kay-qobad",
+  "worldId": "world-shahnameh",
+  "subjectId": "story-reign-kay-qobad",
+  "topic": "culture",
+  "documentVersion": "0.1",
+  "preparedAt": "2026-12-02",
+  "status": "source_backed_editorial_sample_complete_arc",
+  "editionContext": {
+    "id": "edition-ganjoor-kqobad-2026-12-02",
+    "workId": "work-shahnameh",
+    "baseText": "Ganjoor online transcription of Ferdowsi’s Shahnameh: the reign of Garshasp, sections 1 to 5, and the reign of Kay Qobad, sections 1 to 5.",
+    "baseUrl": "https://ganjoor.net/ferdousi/shahname/kqobad",
+    "criticalPrintEdition": "Not independently established for this online transcription.",
+    "scope": "The reign of Kay Qobad as the poem tells it, from the invasion of Afrasiab under Garshasp, Rostam’s choice of Rakhsh and the bringing of Kay Qobad from Mount Alborz, which Ganjoor places in the reign of Garshasp, to the peace with Pashang and the death of Kay Qobad. The reign of Kay Kavus that follows is not part of it.",
+    "evidencePolicy": "Use actual verse for narrative assertions. Site-generated summaries are not the selected base text.",
+    "calendarMapping": null,
+    "summaryLanguage": "English",
+    "translationPolicy": "Original English paraphrases prepared for this collection; not a quoted modern translation.",
+    "editorialReview": "A specialist edition and verse-locator check remains pending before release."
+  },
+  "spoilerPolicy": {
+    "kind": "minimum_reader_progress_level",
+    "levels": [
+      {
+        "level": 0,
+        "label": "A horse for Rostam"
+      },
+      {
+        "level": 1,
+        "label": "The king on Mount Alborz"
+      },
+      {
+        "level": 2,
+        "label": "The crowning"
+      },
+      {
+        "level": 3,
+        "label": "Rostam and Afrasiab"
+      },
+      {
+        "level": 4,
+        "label": "The peace"
+      },
+      {
+        "level": 5,
+        "label": "Estakhr"
+      }
+    ],
+    "defaultLevel": 0,
+    "rule": "Show a record only when spoilerLevel is at or below the selected boundary and all other publication/access checks pass. Recompute graph layout, labels, counts, media and recommendations after filtering."
+  },
+  "publication": {
+    "state": "editorial_sample",
+    "localDemoAllowed": true,
+    "publicReleaseApproved": false
+  },
+  "inputContract": {
+    "rawDatasetPubliclyServable": false,
+    "reviewerFilesPubliclyServable": false
+  },
+  "sources": [
+    {
+      "id": "src-ganjoor-garshasp-index",
+      "title": "Ganjoor: the reign of Garshasp, its sections",
+      "url": "https://ganjoor.net/ferdousi/shahname/garshasp",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-02",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-ganjoor-kqobad-index",
+      "title": "Ganjoor: Kay Qobad, its sections",
+      "url": "https://ganjoor.net/ferdousi/shahname/kqobad",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-02",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-ganjoor-garshasp-s01",
+      "title": "Ganjoor: بخش ۱ - تاج‌گذاری گرشاسپ، حملهٔ دوبارهٔ افراسیاب و آمادگی رستم برای نبرد",
+      "url": "https://ganjoor.net/ferdousi/shahname/garshasp/sh1",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-02",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۱ - تاج‌گذاری گرشاسپ، حملهٔ دوبارهٔ افراسیاب و آمادگی رستم برای نبرد"
+    },
+    {
+      "id": "src-ganjoor-garshasp-s02",
+      "title": "Ganjoor: بخش ۲ - جستجوی رستم به دنبال اسب، یافتن رخش و رام کردن او",
+      "url": "https://ganjoor.net/ferdousi/shahname/garshasp/sh2",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-02",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۲ - جستجوی رستم به دنبال اسب، یافتن رخش و رام کردن او"
+    },
+    {
+      "id": "src-ganjoor-garshasp-s03",
+      "title": "Ganjoor: بخش ۳ - آرایش سپاه زال و افراسیاب در خوار ری و برگزیدن کیقباد برای پادشاهی ایران",
+      "url": "https://ganjoor.net/ferdousi/shahname/garshasp/sh3",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-02",
+      "spoilerLevel": 1,
+      "passageLocator": "بخش ۳ - آرایش سپاه زال و افراسیاب در خوار ری و برگزیدن کیقباد برای پادشاهی ایران"
+    },
+    {
+      "id": "src-ganjoor-garshasp-s04",
+      "title": "Ganjoor: بخش ۴ - فرمان زال به رستم برای آوردن کیقباد از البرزکوه و نشاندن او بر تخت شاهی",
+      "url": "https://ganjoor.net/ferdousi/shahname/garshasp/sh4",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-02",
+      "spoilerLevel": 1,
+      "passageLocator": "بخش ۴ - فرمان زال به رستم برای آوردن کیقباد از البرزکوه و نشاندن او بر تخت شاهی"
+    },
+    {
+      "id": "src-ganjoor-garshasp-s05",
+      "title": "Ganjoor: بخش ۵ - دیدار رستم با کیقباد در البرزکوه و آگاهی او از خواب شاه و بازگشت هر دو به ایران پس از شکست قلون",
+      "url": "https://ganjoor.net/ferdousi/shahname/garshasp/sh5",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-02",
+      "spoilerLevel": 1,
+      "passageLocator": "بخش ۵ - دیدار رستم با کیقباد در البرزکوه و آگاهی او از خواب شاه و بازگشت هر دو به ایران پس از شکست قلون"
+    },
+    {
+      "id": "src-ganjoor-kqobad-s01",
+      "title": "Ganjoor: بخش ۱ - تاج‌گذاری کیقباد و آرایش سپاه ایران و توران و کشته شدن شماساس به دست قارن",
+      "url": "https://ganjoor.net/ferdousi/shahname/kqobad/sh1",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-02",
+      "spoilerLevel": 2,
+      "passageLocator": "بخش ۱ - تاج‌گذاری کیقباد و آرایش سپاه ایران و توران و کشته شدن شماساس به دست قارن"
+    },
+    {
+      "id": "src-ganjoor-kqobad-s02",
+      "title": "Ganjoor: بخش ۲ - رویاریی رستم با افراسیاب و گریز او از چنگ رستم و شکست سپاه توران",
+      "url": "https://ganjoor.net/ferdousi/shahname/kqobad/sh2",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-02",
+      "spoilerLevel": 3,
+      "passageLocator": "بخش ۲ - رویاریی رستم با افراسیاب و گریز او از چنگ رستم و شکست سپاه توران"
+    },
+    {
+      "id": "src-ganjoor-kqobad-s03",
+      "title": "Ganjoor: بخش ۳- آگاهی از پشنگ شکست سپاه توران و دلاوری رستم و سفارش او افراسیاب را به آشتی با کیقباد",
+      "url": "https://ganjoor.net/ferdousi/shahname/kqobad/sh3",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-02",
+      "spoilerLevel": 4,
+      "passageLocator": "بخش ۳- آگاهی از پشنگ شکست سپاه توران و دلاوری رستم و سفارش او افراسیاب را به آشتی با کیقباد"
+    },
+    {
+      "id": "src-ganjoor-kqobad-s04",
+      "title": "Ganjoor: بخش ۴ - آشتی پشنگ و کیقباد و بازگشت تورانیان از جنگ و خلعت دادن کیقباد به زال و پهلوانان",
+      "url": "https://ganjoor.net/ferdousi/shahname/kqobad/sh4",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-02",
+      "spoilerLevel": 4,
+      "passageLocator": "بخش ۴ - آشتی پشنگ و کیقباد و بازگشت تورانیان از جنگ و خلعت دادن کیقباد به زال و پهلوانان"
+    },
+    {
+      "id": "src-ganjoor-kqobad-s05",
+      "title": "Ganjoor: بخش ۵ - پادشاهی کیقباد در اسطخر و فرمان او به دادگری و بخشش و واگذاری پادشاهی به کاووس پیش از مرگ",
+      "url": "https://ganjoor.net/ferdousi/shahname/kqobad/sh5",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-02",
+      "spoilerLevel": 5,
+      "passageLocator": "بخش ۵ - پادشاهی کیقباد در اسطخر و فرمان او به دادگری و بخشش و واگذاری پادشاهی به کاووس پیش از مرگ"
+    },
+    {
+      "id": "src-iranica-ferdowsi-i",
+      "title": "Ferdowsi, Abu’l-Qasem i. Life – Encyclopaedia Iranica",
+      "url": "https://www.iranicaonline.org/articles/ferdowsi-i/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-23",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-golha-ferdowsi",
+      "title": "Firdawsi – Golha project, people/587",
+      "url": "https://www.golha.co.uk/en/people/587",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-23",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-agakhan-firdausi-court-poets",
+      "title": "Firdausi and the Three Poets of Ghazna, AKM156 – Aga Khan Museum",
+      "url": "https://collections.agakhanmuseum.org/collection/artifact/firdausi-and-the-three-poets-of-ghazna-akm156",
+      "kind": "museum_object_record",
+      "accessedAt": "2026-11-23",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-ganjoor-index",
+      "title": "Ganjoor, Ferdowsi’s Shahnameh: the table of contents",
+      "url": "https://ganjoor.net/ferdousi/shahname",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-23",
+      "spoilerLevel": 0
+    }
+  ],
+  "entities": [
+    {
+      "id": "work-shahnameh",
+      "type": "Work",
+      "kinds": [
+        "poem"
+      ],
+      "label": "The Shahnameh",
+      "summary": "The literary work in which the reign of Kay Qobad is told.",
+      "sourceIds": [
+        "src-ganjoor-kqobad-index",
+        "src-iranica-ferdowsi-i",
+        "src-agakhan-firdausi-court-poets",
+        "src-golha-ferdowsi",
+        "src-ganjoor-index"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "creator",
+          "entityId": "person-ferdowsi"
+        },
+        {
+          "fact": "created",
+          "time": {
+            "kind": "period",
+            "start": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "commonEra",
+                "year": 977,
+                "approximate": true
+              }
+            },
+            "end": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "commonEra",
+                "year": 1010
+              }
+            },
+            "continuity": "notAsserted"
+          }
+        }
+      ]
+    },
+    {
+      "id": "person-ferdowsi",
+      "type": "Person",
+      "kinds": [
+        "poet"
+      ],
+      "label": "Ferdowsi",
+      "summary": "The poet of the Shahnameh.",
+      "sourceIds": [
+        "src-ganjoor-index",
+        "src-iranica-ferdowsi-i",
+        "src-golha-ferdowsi",
+        "src-agakhan-firdausi-court-poets"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 939
+            },
+            "latest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 940
+            }
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1020
+            },
+            "latest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1025
+            }
+          }
+        },
+        {
+          "fact": "knownFor",
+          "text": "The poet of the Shahnameh."
+        }
+      ]
+    },
+    {
+      "id": "story-reign-kay-qobad",
+      "type": "NarrativeArc",
+      "kinds": [
+        "reignStory"
+      ],
+      "label": "The reign of Kay Qobad",
+      "summary": "How Iran, its throne idle and invaded by Afrasiab, finds a new king and a new champion: young Rostam chooses his horse, and the war with Turan follows.",
+      "sourceIds": [
+        "src-ganjoor-garshasp-index",
+        "src-ganjoor-kqobad-index",
+        "src-ganjoor-garshasp-s01"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "partOf",
+          "entityId": "work-shahnameh"
+        }
+      ]
+    },
+    {
+      "id": "character-garshasp",
+      "type": "Character",
+      "kinds": [
+        "king"
+      ],
+      "label": "Garshasp",
+      "summary": "The son of Zav, who takes his father’s throne and crown.",
+      "sourceIds": [
+        "src-ganjoor-garshasp-s01"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "King of Iran"
+        }
+      ]
+    },
+    {
+      "id": "character-zav",
+      "type": "Character",
+      "kinds": [
+        "king"
+      ],
+      "label": "Zav",
+      "summary": "The former king of Iran, father of Garshasp; the Turks hear that he has passed away.",
+      "sourceIds": [
+        "src-ganjoor-garshasp-s01"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Father of Garshasp"
+        }
+      ]
+    },
+    {
+      "id": "character-afrasiab",
+      "type": "Character",
+      "kinds": [
+        "king"
+      ],
+      "label": "Afrasiab",
+      "summary": "A prince of Turan, shunned by Pashang for shedding his brother’s blood, whom Pashang sends across the Jeyhun against Iran.",
+      "sourceIds": [
+        "src-ganjoor-garshasp-s01"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Commander of the army of Turan"
+        }
+      ]
+    },
+    {
+      "id": "character-pashang",
+      "type": "Character",
+      "kinds": [
+        "king"
+      ],
+      "label": "Pashang",
+      "summary": "The lord of Turan, who will not see Afrasiab for the death of Aghriras, yet sends him to war when he hears that Iran’s throne is idle.",
+      "sourceIds": [
+        "src-ganjoor-garshasp-s01"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Lord of Turan"
+        }
+      ]
+    },
+    {
+      "id": "character-aghriras",
+      "type": "Character",
+      "kinds": [
+        "royal"
+      ],
+      "label": "Aghriras",
+      "summary": "Afrasiab’s brother, whose blood Afrasiab shed and for whom Pashang grieves.",
+      "sourceIds": [
+        "src-ganjoor-garshasp-s01"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Brother of Afrasiab"
+        }
+      ]
+    },
+    {
+      "id": "character-zal",
+      "type": "Character",
+      "kinds": [
+        "hero"
+      ],
+      "label": "Zal",
+      "summary": "The champion of Iran after Sam, now old, to whom the nobles of Iran turn when the army of Turan comes; the father of Rostam.",
+      "sourceIds": [
+        "src-ganjoor-garshasp-s01"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "Dastan",
+          "language": "en",
+          "kind": "alternative"
+        }
+      ],
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Champion of Iran"
+        }
+      ]
+    },
+    {
+      "id": "character-sam",
+      "type": "Character",
+      "kinds": [
+        "hero"
+      ],
+      "label": "Sam",
+      "summary": "The father of Zal, champion of Iran before him.",
+      "sourceIds": [
+        "src-ganjoor-garshasp-s01"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Father of Zal"
+        }
+      ]
+    },
+    {
+      "id": "character-rostam",
+      "type": "Character",
+      "kinds": [
+        "hero"
+      ],
+      "label": "Rostam",
+      "summary": "The young son of Zal, tall as a cypress, who asks for a horse and a mace to go to war against Turan.",
+      "sourceIds": [
+        "src-ganjoor-garshasp-s01",
+        "src-ganjoor-garshasp-s02"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "Tahamtan",
+          "language": "en",
+          "kind": "title"
+        }
+      ],
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Young champion"
+        }
+      ]
+    },
+    {
+      "id": "character-rakhsh",
+      "type": "AnimalCharacter",
+      "kinds": [
+        "steed"
+      ],
+      "label": "Rakhsh",
+      "summary": "A bay-dappled colt of great size and fiery temper, three years ready for the saddle, whom no rider has yet held and whom the herdsmen call Rostam’s Rakhsh.",
+      "sourceIds": [
+        "src-ganjoor-garshasp-s02"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Horse of Rostam"
+        }
+      ]
+    },
+    {
+      "id": "character-mare",
+      "type": "AnimalCharacter",
+      "kinds": [
+        "steed"
+      ],
+      "label": "The mare",
+      "summary": "A swift grey mare with a lion’s chest, who fights like a lion when a rider’s lasso falls on her colt.",
+      "sourceIds": [
+        "src-ganjoor-garshasp-s02"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Mother of Rakhsh"
+        }
+      ]
+    },
+    {
+      "id": "character-old-herdsman",
+      "type": "Character",
+      "kinds": [
+        "commoner"
+      ],
+      "label": "The old herdsman",
+      "summary": "The keeper of the herds, who warns Rostam not to take another’s horse and tells him what is known of Rakhsh.",
+      "sourceIds": [
+        "src-ganjoor-garshasp-s02"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Keeper of the herds"
+        }
+      ]
+    },
+    {
+      "id": "place-iran",
+      "type": "NarrativeRegion",
+      "kinds": [
+        "land",
+        "state"
+      ],
+      "label": "Iran",
+      "summary": "The kingdom of Garshasp, against which the army of Turan marches.",
+      "sourceIds": [
+        "src-ganjoor-garshasp-s01"
+      ],
+      "spoilerLevel": 0
+    },
+    {
+      "id": "place-turan",
+      "type": "NarrativeRegion",
+      "kinds": [
+        "land",
+        "state"
+      ],
+      "label": "Turan",
+      "summary": "The land of Pashang and Afrasiab, beyond the Jeyhun.",
+      "sourceIds": [
+        "src-ganjoor-garshasp-s01"
+      ],
+      "spoilerLevel": 0
+    },
+    {
+      "id": "place-jeyhun",
+      "type": "NarrativePlace",
+      "kinds": [
+        "river"
+      ],
+      "label": "Jeyhun",
+      "summary": "The river between Turan and Iran, which Afrasiab crosses with his army.",
+      "sourceIds": [
+        "src-ganjoor-garshasp-s01"
+      ],
+      "spoilerLevel": 0
+    },
+    {
+      "id": "place-khar-of-ray",
+      "type": "NarrativePlace",
+      "kinds": [
+        "landscape"
+      ],
+      "label": "Khar of Ray",
+      "summary": "A place in Iran with a meadow of water and reeds, where Afrasiab comes with his army.",
+      "sourceIds": [
+        "src-ganjoor-garshasp-s01"
+      ],
+      "spoilerLevel": 0
+    },
+    {
+      "id": "place-zabulistan",
+      "type": "NarrativeRegion",
+      "kinds": [
+        "land"
+      ],
+      "label": "Zabulistan",
+      "summary": "The land of Zal and Rostam, to which the nobles of Iran go for help, and where Zal keeps his herds.",
+      "sourceIds": [
+        "src-ganjoor-garshasp-s01",
+        "src-ganjoor-garshasp-s02"
+      ],
+      "spoilerLevel": 0
+    },
+    {
+      "id": "place-kabul",
+      "type": "NarrativeRegion",
+      "kinds": [
+        "land",
+        "state"
+      ],
+      "label": "Kabul",
+      "summary": "A land beside Zabulistan, to which Zal brings his herds so that Rostam may choose a horse.",
+      "sourceIds": [
+        "src-ganjoor-garshasp-s02"
+      ],
+      "spoilerLevel": 0
+    },
+    {
+      "id": "character-fereydun",
+      "type": "Character",
+      "kinds": [
+        "king"
+      ],
+      "label": "Fereydun",
+      "summary": "A king of old, from whose seed Kay Qobad descends.",
+      "sourceIds": [
+        "src-ganjoor-garshasp-s03"
+      ],
+      "spoilerLevel": 1,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "King of old"
+        }
+      ]
+    },
+    {
+      "id": "character-kay-qobad",
+      "type": "Character",
+      "kinds": [
+        "king"
+      ],
+      "label": "Kay Qobad",
+      "summary": "A young prince of the seed of Fereydun, living by Mount Alborz, whom a mobad names to Zal as the king Iran needs.",
+      "sourceIds": [
+        "src-ganjoor-garshasp-s03",
+        "src-ganjoor-garshasp-s05"
+      ],
+      "spoilerLevel": 1,
+      "names": [
+        {
+          "name": "Qobad",
+          "language": "en",
+          "kind": "alternative"
+        }
+      ],
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Prince of the seed of Fereydun"
+        }
+      ]
+    },
+    {
+      "id": "place-alborz",
+      "type": "NarrativePlace",
+      "kinds": [
+        "mountain"
+      ],
+      "label": "Mount Alborz",
+      "summary": "The mountain near which Kay Qobad lives, and to which Zal sends Rostam.",
+      "sourceIds": [
+        "src-ganjoor-garshasp-s04",
+        "src-ganjoor-garshasp-s05"
+      ],
+      "spoilerLevel": 1
+    },
+    {
+      "id": "character-qolun",
+      "type": "Character",
+      "kinds": [
+        "hero"
+      ],
+      "label": "Qolun",
+      "summary": "A bold and cunning Turk whom Afrasiab sends with riders and elephants to close the road to the mountains.",
+      "sourceIds": [
+        "src-ganjoor-garshasp-s05"
+      ],
+      "spoilerLevel": 1,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Turanian warrior"
+        }
+      ]
+    },
+    {
+      "id": "object-ox-headed-mace",
+      "type": "NarrativeObject",
+      "kinds": [
+        "weapon"
+      ],
+      "label": "The ox-headed mace",
+      "summary": "Rostam’s mace, its head in the shape of an ox, with which he breaks the Turkish outposts.",
+      "sourceIds": [
+        "src-ganjoor-garshasp-s05"
+      ],
+      "spoilerLevel": 1
+    },
+    {
+      "id": "character-qaren",
+      "type": "Character",
+      "kinds": [
+        "hero"
+      ],
+      "label": "Qaren",
+      "summary": "A warlike noble of Iran, at the crowning of Kay Qobad, who leads the centre of the army and fights like a lion.",
+      "sourceIds": [
+        "src-ganjoor-kqobad-s01"
+      ],
+      "spoilerLevel": 2,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Commander of the centre"
+        }
+      ]
+    },
+    {
+      "id": "character-keshvad",
+      "type": "Character",
+      "kinds": [
+        "hero"
+      ],
+      "label": "Keshvad",
+      "summary": "A noble of Iran at the crowning of Kay Qobad, who stands with Qaren in the centre of the army.",
+      "sourceIds": [
+        "src-ganjoor-kqobad-s01"
+      ],
+      "spoilerLevel": 2,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Noble of Iran"
+        }
+      ]
+    },
+    {
+      "id": "character-kharrad",
+      "type": "Character",
+      "kinds": [
+        "noble"
+      ],
+      "label": "Kharrad",
+      "summary": "A noble of Iran who scatters jewels on the new crown of Kay Qobad.",
+      "sourceIds": [
+        "src-ganjoor-kqobad-s01"
+      ],
+      "spoilerLevel": 2,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Noble of Iran"
+        }
+      ]
+    },
+    {
+      "id": "character-barzin",
+      "type": "Character",
+      "kinds": [
+        "hero"
+      ],
+      "label": "Barzin",
+      "summary": "A warrior of Iran who scatters jewels on the new crown of Kay Qobad.",
+      "sourceIds": [
+        "src-ganjoor-kqobad-s01"
+      ],
+      "spoilerLevel": 2,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Noble of Iran"
+        }
+      ]
+    },
+    {
+      "id": "character-mehrab",
+      "type": "Character",
+      "kinds": [
+        "king"
+      ],
+      "label": "Mehrab",
+      "summary": "The lord of Kabul, who commands one wing of the army of Iran.",
+      "sourceIds": [
+        "src-ganjoor-kqobad-s01"
+      ],
+      "spoilerLevel": 2,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Lord of Kabul"
+        }
+      ]
+    },
+    {
+      "id": "character-gazhdaham",
+      "type": "Character",
+      "kinds": [
+        "hero"
+      ],
+      "label": "Gazhdaham",
+      "summary": "A warrior of Iran who commands the other wing of the army.",
+      "sourceIds": [
+        "src-ganjoor-kqobad-s01"
+      ],
+      "spoilerLevel": 2,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Warrior of Iran"
+        }
+      ]
+    },
+    {
+      "id": "object-kaviani-banner",
+      "type": "NarrativeObject",
+      "kinds": [
+        "emblem"
+      ],
+      "label": "The Kaviani banner",
+      "summary": "The banner carried before the army of Iran, which colours the world red, yellow and violet.",
+      "sourceIds": [
+        "src-ganjoor-kqobad-s01"
+      ],
+      "spoilerLevel": 2
+    },
+    {
+      "id": "character-shamasas",
+      "type": "Character",
+      "kinds": [
+        "hero"
+      ],
+      "label": "Shamasas",
+      "summary": "A warrior of the Turks who roars on the field like a lion and meets Qaren in the battle.",
+      "sourceIds": [
+        "src-ganjoor-kqobad-s01"
+      ],
+      "spoilerLevel": 2,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Turanian warrior"
+        }
+      ]
+    },
+    {
+      "id": "place-damghan",
+      "type": "NarrativePlace",
+      "kinds": [
+        "city"
+      ],
+      "label": "Damghan",
+      "summary": "A place toward which the defeated Turks lead their army on their way back to the Jeyhun.",
+      "sourceIds": [
+        "src-ganjoor-kqobad-s02"
+      ],
+      "spoilerLevel": 3
+    },
+    {
+      "id": "character-iraj",
+      "type": "Character",
+      "kinds": [
+        "royal"
+      ],
+      "label": "Iraj",
+      "summary": "A prince of old to whom Fereydun gave Iran; the wrong done to him by Tur is recalled in the letters of the peace.",
+      "sourceIds": [
+        "src-ganjoor-kqobad-s03",
+        "src-ganjoor-kqobad-s04"
+      ],
+      "spoilerLevel": 4,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Prince of old"
+        }
+      ]
+    },
+    {
+      "id": "character-tur",
+      "type": "Character",
+      "kinds": [
+        "royal"
+      ],
+      "label": "Tur",
+      "summary": "A prince of old to whom Fereydun gave the land beyond the Jeyhun, and from whom the first wrong against Iran came.",
+      "sourceIds": [
+        "src-ganjoor-kqobad-s03",
+        "src-ganjoor-kqobad-s04"
+      ],
+      "spoilerLevel": 4,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Prince of old"
+        }
+      ]
+    },
+    {
+      "id": "character-manuchehr",
+      "type": "Character",
+      "kinds": [
+        "king"
+      ],
+      "label": "Manuchehr",
+      "summary": "A king of old who, as Pashang’s letter recalls, took full revenge for Iraj.",
+      "sourceIds": [
+        "src-ganjoor-kqobad-s04"
+      ],
+      "spoilerLevel": 4,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "King of old"
+        }
+      ]
+    },
+    {
+      "id": "character-nowzar",
+      "type": "Character",
+      "kinds": [
+        "king"
+      ],
+      "label": "Nowzar",
+      "summary": "A king of Iran whom Afrasiab wronged, as Kay Qobad recalls in his answer to Pashang.",
+      "sourceIds": [
+        "src-ganjoor-kqobad-s04"
+      ],
+      "spoilerLevel": 4,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "King of old"
+        }
+      ]
+    },
+    {
+      "id": "place-pars",
+      "type": "NarrativeRegion",
+      "kinds": [
+        "land"
+      ],
+      "label": "Pars",
+      "summary": "The land where the keys of the treasuries are, to which Kay Qobad goes after the peace.",
+      "sourceIds": [
+        "src-ganjoor-kqobad-s05"
+      ],
+      "spoilerLevel": 5
+    },
+    {
+      "id": "place-estakhr",
+      "type": "NarrativePlace",
+      "kinds": [
+        "capital"
+      ],
+      "label": "Estakhr",
+      "summary": "The seat of Kay Qobad in Pars, the pride of the Kayanians.",
+      "sourceIds": [
+        "src-ganjoor-kqobad-s05"
+      ],
+      "spoilerLevel": 5
+    },
+    {
+      "id": "character-kay-kavus",
+      "type": "Character",
+      "kinds": [
+        "king"
+      ],
+      "label": "Kay Kavus",
+      "summary": "The first of the four wise sons of Kay Qobad.",
+      "sourceIds": [
+        "src-ganjoor-kqobad-s05"
+      ],
+      "spoilerLevel": 5,
+      "names": [
+        {
+          "name": "Kavus",
+          "language": "en",
+          "kind": "alternative"
+        }
+      ],
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Son of Kay Qobad"
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "id": "relation-01",
+      "from": "story-reign-kay-qobad",
+      "to": "work-shahnameh",
+      "type": "partOf",
+      "directionality": "directed",
+      "label": "Part of",
+      "sourceIds": [
+        "src-ganjoor-kqobad-index",
+        "src-ganjoor-index"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "work_structure",
+        "storyId": "story-reign-kay-qobad",
+        "eventIds": [],
+        "calendarPeriod": null
+      }
+    },
+    {
+      "id": "relation-02",
+      "from": "person-ferdowsi",
+      "to": "work-shahnameh",
+      "type": "authorOf",
+      "directionality": "directed",
+      "label": "Poet",
+      "sourceIds": [
+        "src-iranica-ferdowsi-i",
+        "src-golha-ferdowsi"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-03",
+      "from": "character-zav",
+      "to": "character-garshasp",
+      "type": "parentOf",
+      "directionality": "directed",
+      "label": "Father of",
+      "sourceIds": [
+        "src-ganjoor-garshasp-s01"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-kay-qobad",
+        "eventIds": [
+          "event-01"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      }
+    },
+    {
+      "id": "relation-04",
+      "from": "character-garshasp",
+      "to": "place-iran",
+      "type": "leaderOf",
+      "directionality": "directed",
+      "label": "King of",
+      "sourceIds": [
+        "src-ganjoor-garshasp-s01"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-kay-qobad",
+        "eventIds": [
+          "event-01"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      }
+    },
+    {
+      "id": "relation-05",
+      "from": "character-afrasiab",
+      "to": "character-aghriras",
+      "type": "siblingOf",
+      "directionality": "symmetric",
+      "label": "Brothers",
+      "sourceIds": [
+        "src-ganjoor-garshasp-s01"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-kay-qobad",
+        "eventIds": [
+          "event-01"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      }
+    },
+    {
+      "id": "relation-06",
+      "from": "character-sam",
+      "to": "character-zal",
+      "type": "parentOf",
+      "directionality": "directed",
+      "label": "Father of",
+      "sourceIds": [
+        "src-ganjoor-garshasp-s01"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-kay-qobad",
+        "eventIds": [
+          "event-02"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      }
+    },
+    {
+      "id": "relation-07",
+      "from": "character-zal",
+      "to": "character-rostam",
+      "type": "parentOf",
+      "directionality": "directed",
+      "label": "Father of",
+      "sourceIds": [
+        "src-ganjoor-garshasp-s01"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-kay-qobad",
+        "eventIds": [
+          "event-02"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      }
+    },
+    {
+      "id": "relation-08",
+      "from": "character-mare",
+      "to": "character-rakhsh",
+      "type": "parentOf",
+      "directionality": "directed",
+      "label": "Mother of",
+      "sourceIds": [
+        "src-ganjoor-garshasp-s02"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-kay-qobad",
+        "eventIds": [
+          "event-04"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      }
+    },
+    {
+      "id": "relation-09",
+      "from": "character-rostam",
+      "to": "character-rakhsh",
+      "type": "rides",
+      "directionality": "directed",
+      "label": "Rides",
+      "sourceIds": [
+        "src-ganjoor-garshasp-s02"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-kay-qobad",
+        "eventIds": [
+          "event-05"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      }
+    },
+    {
+      "id": "relation-10",
+      "from": "character-rostam",
+      "to": "object-ox-headed-mace",
+      "type": "carries",
+      "directionality": "directed",
+      "label": "Carries",
+      "sourceIds": [
+        "src-ganjoor-garshasp-s05"
+      ],
+      "spoilerLevel": 1,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-kay-qobad",
+        "eventIds": [
+          "event-09"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      }
+    },
+    {
+      "id": "relation-11",
+      "from": "character-rostam",
+      "to": "character-qolun",
+      "type": "opponentOf",
+      "directionality": "symmetric",
+      "label": "Enemies",
+      "sourceIds": [
+        "src-ganjoor-garshasp-s05"
+      ],
+      "spoilerLevel": 2,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-kay-qobad",
+        "eventIds": [
+          "event-13"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      }
+    },
+    {
+      "id": "relation-12",
+      "from": "character-kay-qobad",
+      "to": "place-iran",
+      "type": "leaderOf",
+      "directionality": "directed",
+      "label": "King of",
+      "sourceIds": [
+        "src-ganjoor-kqobad-s01"
+      ],
+      "spoilerLevel": 2,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-kay-qobad",
+        "eventIds": [
+          "event-15"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      }
+    },
+    {
+      "id": "relation-13",
+      "from": "character-mehrab",
+      "to": "place-kabul",
+      "type": "leaderOf",
+      "directionality": "directed",
+      "label": "Lord of",
+      "sourceIds": [
+        "src-ganjoor-kqobad-s01"
+      ],
+      "spoilerLevel": 2,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-kay-qobad",
+        "eventIds": [
+          "event-16"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      }
+    },
+    {
+      "id": "relation-14",
+      "from": "character-qaren",
+      "to": "character-shamasas",
+      "type": "opponentOf",
+      "directionality": "symmetric",
+      "label": "Enemies",
+      "sourceIds": [
+        "src-ganjoor-kqobad-s01"
+      ],
+      "spoilerLevel": 2,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-kay-qobad",
+        "eventIds": [
+          "event-17"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      }
+    },
+    {
+      "id": "relation-15",
+      "from": "character-rostam",
+      "to": "character-afrasiab",
+      "type": "opponentOf",
+      "directionality": "symmetric",
+      "label": "Enemies",
+      "sourceIds": [
+        "src-ganjoor-kqobad-s02"
+      ],
+      "spoilerLevel": 3,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-kay-qobad",
+        "eventIds": [
+          "event-19"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      }
+    },
+    {
+      "id": "relation-16",
+      "from": "character-tur",
+      "to": "character-iraj",
+      "type": "opponentOf",
+      "directionality": "symmetric",
+      "label": "Enemies",
+      "sourceIds": [
+        "src-ganjoor-kqobad-s04"
+      ],
+      "spoilerLevel": 4,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-kay-qobad",
+        "eventIds": [
+          "event-24"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      }
+    },
+    {
+      "id": "relation-17",
+      "from": "character-rostam",
+      "to": "place-zabulistan",
+      "type": "leaderOf",
+      "directionality": "directed",
+      "label": "Lord of",
+      "sourceIds": [
+        "src-ganjoor-kqobad-s04"
+      ],
+      "spoilerLevel": 4,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-kay-qobad",
+        "eventIds": [
+          "event-25"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      }
+    },
+    {
+      "id": "relation-18",
+      "from": "character-kay-qobad",
+      "to": "character-kay-kavus",
+      "type": "parentOf",
+      "directionality": "directed",
+      "label": "Father of",
+      "sourceIds": [
+        "src-ganjoor-kqobad-s05"
+      ],
+      "spoilerLevel": 5,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-kay-qobad",
+        "eventIds": [
+          "event-28"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      }
+    },
+    {
+      "id": "relation-19",
+      "from": "character-kay-kavus",
+      "to": "character-kay-qobad",
+      "type": "successorOf",
+      "directionality": "directed",
+      "label": "Successor of",
+      "sourceIds": [
+        "src-ganjoor-kqobad-s05"
+      ],
+      "spoilerLevel": 5,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-kay-qobad",
+        "eventIds": [
+          "event-28"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      }
+    }
+  ],
+  "events": [
+    {
+      "id": "event-01",
+      "label": "Garshasp on the throne",
+      "summary": "Garshasp, son of Zav, takes his father’s throne. Pashang, who has turned from Afrasiab for shedding the blood of his brother Aghriras, hears that the throne of Iran stands idle and sends Afrasiab across the Jeyhun with a great army.",
+      "order": 1,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-garshasp-s01"
+      ],
+      "spoilerLevel": 0,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-garshasp",
+          "role": "new king of Iran",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-zav",
+          "role": "king who has passed away",
+          "presence": "mentioned_only"
+        },
+        {
+          "entityId": "character-pashang",
+          "role": "lord who sends the army",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-afrasiab",
+          "role": "commander who crosses the river",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-aghriras",
+          "role": "brother whose death is mourned",
+          "presence": "mentioned_only"
+        },
+        {
+          "entityId": "place-jeyhun",
+          "role": "river crossed by the army",
+          "presence": "setting"
+        },
+        {
+          "entityId": "place-khar-of-ray",
+          "role": "where Afrasiab comes",
+          "presence": "setting"
+        },
+        {
+          "entityId": "place-turan",
+          "role": "land of the invaders",
+          "presence": "setting"
+        },
+        {
+          "entityId": "place-iran",
+          "role": "kingdom invaded",
+          "presence": "setting"
+        }
+      ],
+      "telling": "Zav had a son who was dear to him, and he had named him Garshasp. Garshasp came and sat on his father’s throne and set the crown of the Kayanians on his head, and for a while he kept the world in its splendour. But as the days went by, the tree of calamity began to bear the fruit of hatred.\n\nIn Turan, Pashang had turned his face from Afrasiab. His heart had grown weary of throne and crown in his grief for Aghriras, and he would not let Afrasiab see him; when Afrasiab sent messengers, Pashang showed him no face, month after month. If the throne had a head, he said, Aghriras would have been a fit companion for it; but you shed your brother’s blood and flee even from a bird you raised yourself. I have nothing to do with you for ever.\n\nThen word came to the Turks that Zav had passed away, and the ears of the world rang with the news that the throne of the kings of kings stood idle. A message as hard as stone came from Pashang to Afrasiab: cross the Jeyhun and lead out the army, and let nobody sit on that throne. Afrasiab gathered an army from the plain of Sepijab to the river, so great that the earth seemed to move like the sky, and he crossed the water and came as far as Khar of Ray."
+    },
+    {
+      "id": "event-02",
+      "label": "The nobles turn to Zal",
+      "summary": "The nobles of Iran go to Zabulistan and reproach Zal. Zal answers that he is old, but that Rostam is grown and needs a war-horse; Rostam asks for a horse as tall as a mountain and a mace to strike the heads of Turan.",
+      "order": 2,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-garshasp-s01"
+      ],
+      "spoilerLevel": 0,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-zal",
+          "role": "old champion who is reproached",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-rostam",
+          "role": "young son who asks for arms",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-sam",
+          "role": "champion of the past",
+          "presence": "mentioned_only"
+        },
+        {
+          "entityId": "place-zabulistan",
+          "role": "where the nobles go",
+          "presence": "setting"
+        }
+      ],
+      "telling": "When the news reached Iran that a claimant to the throne had come, the nobles turned toward Zabulistan, and the whole land was full of talk. They spoke harshly to Zal: you have taken the world too lightly. Since Sam passed and you became champion, we have not had one bright day; now an army has come from the Jeyhun that hides the sun. If you know a remedy, prepare it, for the enemy is upon us.\n\nZal answered that since he first girded himself, no rider like him had set foot in the stirrup, and nobody could lift his sword and mace; day and night he had been the same in battle. But now his champion’s neck was bent with age and could no longer wield the dagger of Kabul. Now Rostam had grown like a straight cypress, and the crown of greatness would suit him. He needed a war-horse, for these Arab horses would not do; Zal would seek out a mount fit for an elephant-bodied rider, and he would tell Rostam to gird himself against the seed of Zadsham. The people of Iran rejoiced at his words, and swift camels set out on every side, and weapons were made ready.\n\nZal said to Rostam: a great labour lies ahead, that will rob us of sleep and ease. You are still young for battle, my son; milk is still on your lips and your heart seeks pleasure. How can I send you against the vengeful Turks? Rostam answered his father that he was no man of rest and the wine-cup; such arms and such a frame were not made to be nursed in comfort. God would be his helper. He needed a horse as tall as a mountain that he could bring under his lasso, and a mace like a piece of a mountain, to beat down the heads of Turan so that the clouds of the battlefield would rain blood."
+    },
+    {
+      "id": "event-03",
+      "label": "Horses that bend",
+      "summary": "Zal brings his herds from Zabulistan to Kabul, and they are driven before Rostam; every horse on whose back he presses his hand bends down until its belly touches the ground.",
+      "order": 3,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-garshasp-s02"
+      ],
+      "spoilerLevel": 0,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-rostam",
+          "role": "rider seeking a horse",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-zal",
+          "role": "father who brings the herds",
+          "presence": "involved_in_selected_scenes"
+        },
+        {
+          "entityId": "place-zabulistan",
+          "role": "whence the herds come",
+          "presence": "setting"
+        },
+        {
+          "entityId": "place-kabul",
+          "role": "where the herds are brought",
+          "presence": "setting"
+        }
+      ],
+      "telling": "Rostam’s words so moved the champion that he seemed ready to scatter his soul for joy. Zal brought a part of every herd he had in Zabulistan to Kabul, and they drove them one after another before Rostam, calling out the brands of the kings on each.\n\nEvery horse that was led before Rostam, he pressed his hand down on its back. Under his strength the horse’s back bent, and it sank until its belly lay on the ground. So it went on, herd after herd of every colour galloping in, and none of them could bear his hand."
+    },
+    {
+      "id": "event-04",
+      "label": "The colt and the mare",
+      "summary": "Rostam sees a grey mare and the great bay-dappled colt that follows her. The old herdsman tells him the colt has no known owner and is called Rakhsh; Rostam lassoes it, and when the mare attacks, he stuns her with a roar and a blow and she runs back to the herd.",
+      "order": 4,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-garshasp-s02"
+      ],
+      "spoilerLevel": 0,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-rostam",
+          "role": "rider who throws the lasso",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-rakhsh",
+          "role": "colt caught by the lasso",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-mare",
+          "role": "mother who defends her colt",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-old-herdsman",
+          "role": "herdsman who warns and explains",
+          "presence": "acts_in_selected_scenes"
+        }
+      ],
+      "telling": "Then a swift grey mare went by, her chest like a lion’s and her legs short, her ears like two sharp daggers, broad in the chest and thin in the waist. Behind her came a colt as tall as she was, as broad in the haunch and the chest: black-eyed, bay and dappled, with an ox’s tail, black-skinned below, fiery and with hooves of steel. His coat was marked from end to end like red rose petals laid on saffron. When Rostam looked at the mare and saw that elephant-bodied colt, he twisted his royal lasso to catch him.\n\nThe old herdsman said: great lord, do not take other men’s horses. Rostam asked whose horse this was, for there was no brand of fire on his thighs. The herdsman answered: do not look for his brand; there is much talk about him. We call him Rakhsh; he is bay and dappled, fire in his nature and fire in his colour. Nobody knows his owner; we only call him Rostam’s Rakhsh. For three years he has been ready for the saddle, and the great have looked on him with longing; but when his mother sees a rider’s lasso, she comes into the fight like a lion.\n\nRostam threw the royal lasso and caught the colt’s head in its noose. The mother came at him like a raging lion, seeking to tear off his head with her teeth. Rostam roared like a lion, and the mare stood stunned at his voice; he struck her neck with his fist so that her whole body shook. She fell, rose, turned from him and ran swiftly back toward the herd."
+    },
+    {
+      "id": "event-05",
+      "label": "The price of Rakhsh",
+      "summary": "The colt does not bend under Rostam’s hand, and Rostam knows he has found his mount. Asked the price, the herdsman says that its price is the land of Iran, if Rostam will set Iran right with it; Rostam saddles Rakhsh, and Zal rejoices and opens his treasury.",
+      "order": 5,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-garshasp-s02"
+      ],
+      "spoilerLevel": 0,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-rostam",
+          "role": "rider who finds his mount",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-rakhsh",
+          "role": "colt who bears the hand",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-old-herdsman",
+          "role": "herdsman who names the price",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-zal",
+          "role": "father who rejoices",
+          "presence": "involved_in_selected_scenes"
+        }
+      ],
+      "telling": "Rostam pressed his thighs hard and drew the noose of the lasso tighter. With all a champion’s strength he pressed one hand down on the bay’s back, and the colt did not bend under it at all; it was as if he did not feel the weight. Rostam said in his heart: this is my mount; now the work is in my own hands.\n\nHe asked the herdsman what this dragon cost and who would take payment for him. The herdsman answered: if you are Rostam, mount him and set the land of Iran straight. His price is the land and soil of Iran; on his back you will set the world right. Rostam’s lips turned red as coral with laughter, and he said that good comes from God.\n\nHe put the saddle on the rose-coloured horse, and Rakhsh’s head was keen for vengeance and war. Rostam saw that he was wide in the jaw and swift, with heart and strength and spirit, able to carry the armour, helmet and mace of an elephant-bodied rider. Rakhsh became such that every night they burned wild rue for him against the evil eye; to left and right it seemed as if he were bewitched, swift as a living deer in the fight. Zal’s heart grew glad as spring at the new Rakhsh and his fortunate rider; he opened his treasury and gave away gold, without a thought for today or tomorrow."
+    },
+    {
+      "id": "event-06",
+      "label": "Two armies at Khar of Ray",
+      "summary": "Drums sound in Zabulistan, and Zal’s army sets out at the time of blossoms with Rostam at its head. Afrasiab brings his army to a meadow of water and reeds at Khar of Ray, and the two camps halt two farsangs apart.",
+      "order": 6,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-garshasp-s03"
+      ],
+      "spoilerLevel": 1,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-zal",
+          "role": "leader of the army",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-rostam",
+          "role": "champion at the head of the army",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-afrasiab",
+          "role": "commander who comes to meet them",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "place-zabulistan",
+          "role": "whence the army marches",
+          "presence": "setting"
+        },
+        {
+          "entityId": "place-khar-of-ray",
+          "role": "where the armies halt",
+          "presence": "setting"
+        }
+      ],
+      "telling": "The bell was struck in the cup on an elephant’s back, and its sound rose for miles; drums and trumpets roared, with great elephants and Indian bells. A clamour like the day of resurrection rose from Zabulistan, waking the sleeping earth. Rostam the champion rode in front, and behind him came the old warriors. The army so covered plain and valley that a crow dared not fly overhead, and the world had neither beginning nor end to be seen.\n\nAt the season when the rose garden blossoms, Zal brought his army out of Zabulistan. When Afrasiab heard of it, he lost his rest, his food and his sleep. He led his army to Khar of Ray, to a meadow of water and reeds. The army of Iran came on without pause by the road of the desert toward the field of battle, until only two farsangs lay between camp and camp."
+    },
+    {
+      "id": "event-07",
+      "label": "A king for Iran",
+      "summary": "Zal tells the experienced men that without a king the army has no head; a king of the Kayanian seed is needed, and a mobad has shown him one: Kay Qobad, of the seed of Fereydun.",
+      "order": 7,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-garshasp-s03"
+      ],
+      "spoilerLevel": 1,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-zal",
+          "role": "champion who seeks a king",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-kay-qobad",
+          "role": "prince named as king",
+          "presence": "mentioned_only"
+        },
+        {
+          "entityId": "character-fereydun",
+          "role": "ancestor of the prince",
+          "presence": "mentioned_only"
+        },
+        {
+          "entityId": "character-zav",
+          "role": "king remembered",
+          "presence": "mentioned_only"
+        },
+        {
+          "entityId": "place-khar-of-ray",
+          "role": "camp of the council",
+          "presence": "setting"
+        }
+      ],
+      "telling": "The commander called together the men who had seen the world and done great deeds. Wise and experienced lords, he said, I have gathered and arrayed this army here and sought much lordship and greatness; but without a king on the throne all counsel is scattered, and the army has neither face nor head. When fortunate Zav sat on the throne, a new praise rose from the world.\n\nNow, said Zal, a king of the seed of the Kayanians must sit on the throne of the Kayanians with his belt girded, a king who takes his splendour from the throne, for a man’s body is nothing without a head. A mobad has shown me at once such a king, with glory and young fortune: Kay Qobad, the hero of the seed of Fereydun, who has glory and stature, wisdom and justice."
+    },
+    {
+      "id": "event-08",
+      "label": "Zal sends Rostam to Alborz",
+      "summary": "Zal tells Rostam to take his mace, ride to Mount Alborz with a chosen company, greet Kay Qobad and bring him back within two weeks; Rostam bows to the ground and sets out like the wind.",
+      "order": 8,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-garshasp-s04"
+      ],
+      "spoilerLevel": 1,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-zal",
+          "role": "father who gives the command",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-rostam",
+          "role": "son sent as messenger",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-kay-qobad",
+          "role": "prince to be brought",
+          "presence": "mentioned_only"
+        },
+        {
+          "entityId": "place-alborz",
+          "role": "destination of the ride",
+          "presence": "setting"
+        }
+      ],
+      "telling": "Fortunate Zal said to Rostam: take up your mace and raise your neck, and ride swiftly to Mount Alborz with a company of chosen men. Greet Kay Qobad with praise, and do not delay before him for a moment. You must be back here in two weeks, without sleeping day or night from your riding.\n\nTell him, said Zal, that the army has asked for him and has made ready the royal throne, for we see nobody but you worthy of the crown of the Kayanians; you are our helper, king. Tahamtan swept the ground with his eyelashes, girded his belt and went off like the wind."
+    },
+    {
+      "id": "event-09",
+      "label": "Qolun closes the road",
+      "summary": "On his way Rostam breaks the Turkish outposts with his ox-headed mace. The fugitives tell Afrasiab, who sends the bold and cunning Qolun with riders and elephants to close the road to the mountains.",
+      "order": 9,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-garshasp-s05"
+      ],
+      "spoilerLevel": 1,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-rostam",
+          "role": "champion who breaks the outposts",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "object-ox-headed-mace",
+          "role": "Rostam’s weapon",
+          "presence": "object_in_selected_scenes"
+        },
+        {
+          "entityId": "character-afrasiab",
+          "role": "commander who sends a guard",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-qolun",
+          "role": "warrior sent to close the road",
+          "presence": "acts_in_selected_scenes"
+        }
+      ],
+      "telling": "Many Turkish outposts lay along the road, and the champion who was a shield to the ranks came upon them. He fought with their famous men, an ox-headed mace in his fist; the brave men of Turan closed with him, but in the end they fled from the fight. They turned their heads toward Afrasiab with hearts full of blood and eyes full of tears, and told him all that had happened, and the commander was troubled by what they had done.\n\nHe ordered Qolun to come to him, a bold Turk full of cunning, and told him: choose riders from the army and go from here to the gate of the mountains. Be brave and wise and watchful, and keep awake on your guard, for the Iranians are a crafty people who strike at outposts without warning. Qolun went out from the king with guides before him and closed the road against the famous men with fighting men and raging elephants."
+    },
+    {
+      "id": "event-10",
+      "label": "The feast by the stream",
+      "summary": "Near Mount Alborz Rostam comes upon a feast under the trees by running water, where a moon-faced youth sits on a throne. Invited to drink, he refuses while Iran has no king, but dismounts when one of the company promises him news of Kay Qobad.",
+      "order": 10,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-garshasp-s05"
+      ],
+      "spoilerLevel": 1,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-rostam",
+          "role": "messenger on his way",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-kay-qobad",
+          "role": "youth on the throne",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-rakhsh",
+          "role": "horse from which Rostam dismounts",
+          "presence": "involved_in_selected_scenes"
+        },
+        {
+          "entityId": "place-alborz",
+          "role": "mountain nearby",
+          "presence": "setting"
+        }
+      ],
+      "telling": "Rostam, brave and chosen, rode on toward the king of Iran. A mile short of Mount Alborz he saw a splendid place: many trees and running water, a resting place for young men. A throne had been set by the water, sprinkled with pure musk and rosewater, and on it in the shade sat a youth shining like the moon. Many heroes stood in rows about him, belts girded in the manner of the great, at a feast arrayed like a paradise in colour and adornment.\n\nWhen they saw the champion on the road, they came out from the shade to meet him: we are your hosts and you are our guest; dismount here at our bidding, so that we may all be merry and drink to your famous face. Tahamtan answered: proud lords, I must go to Mount Alborz on an errand of great weight. This is no time to lay my head on a pillow; while the throne of Iran is without a king, drinking wine is not for me. Give me news of Kay Qobad, if any of you knows of him.\n\nOne of those brave men spoke: I have news of Kay Qobad. If you dismount and eat our bread and light up our souls with your face, we will tell you all about Qobad and what his ways are. Hearing this, Tahamtan sprang down from Rakhsh like the wind and came eagerly to the bank of the stream, and they sat down together in the shade."
+    },
+    {
+      "id": "event-11",
+      "label": "I am Kay Qobad",
+      "summary": "The youth takes Rostam by the hand, gives him a cup and asks who told him the name of Qobad. When Rostam explains that Zal has sent him, the youth laughs and says that he himself is Kay Qobad of the seed of Fereydun; Rostam bows and delivers Zal’s message.",
+      "order": 11,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-garshasp-s05"
+      ],
+      "spoilerLevel": 1,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-kay-qobad",
+          "role": "youth who reveals himself",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-rostam",
+          "role": "messenger who bows",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-zal",
+          "role": "sender of the message",
+          "presence": "mentioned_only"
+        },
+        {
+          "entityId": "character-fereydun",
+          "role": "ancestor named",
+          "presence": "mentioned_only"
+        },
+        {
+          "entityId": "place-alborz",
+          "role": "place of the meeting",
+          "presence": "setting"
+        }
+      ],
+      "telling": "The youth sat on his throne and took Rostam’s hand in one hand; with the other he filled a cup with wine and drank to the memory of free men. He gave a second cup into Rostam’s hand and said: famous warrior, you asked me for news of Qobad; from whom do you know this name? Rostam answered: I bring a message from the champion with a clear heart. They have made ready the throne of Iran, and the great have asked for Qobad as their king. My father, the chosen of heroes, whom they call Zal the golden, told me: go to Mount Alborz and see brave Qobad and his company; greet him as king and make no delay. If you know him and can, give me news of him and help bring him to the throne.\n\nAt Rostam’s words the brave youth laughed and said: champion, I am Kay Qobad of the seed of Fereydun, and I remember the names of my fathers, father after father. When Rostam heard this, he bowed his head and came down from the golden throne in service: king of the kings of the world, refuge of the great and support of the lords, may the throne of Iran follow your wish and the bodies of great elephants be in your snare. I bring greetings to the king of the world from Zal, the chosen champion; if the king commands, I will open my lips and speak his message.\n\nBrave Qobad rose from his place, his heart, mind and judgement stirred by Rostam’s words. Tahamtan gave the message of the commander of Iran, and when the words reached the prince’s ears, his heart leapt in his breast for joy. He took a cup brimming with wine and drained it to Tahamtan; Tahamtan likewise drank a cup of wine and praised the soul of the prince. The sound of strings high and low rose up, and joy grew great and sorrow small."
+    },
+    {
+      "id": "event-12",
+      "label": "The dream of the white falcons",
+      "summary": "Kay Qobad tells Rostam that he dreamed two white falcons from Iran set a shining crown on his head, and that Rostam is that falcon. Rostam calls the dream a sign from the prophets, and they set out together for Iran.",
+      "order": 12,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-garshasp-s05"
+      ],
+      "spoilerLevel": 1,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-kay-qobad",
+          "role": "prince who tells his dream",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-rostam",
+          "role": "champion who reads the dream",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "place-alborz",
+          "role": "place of the feast",
+          "presence": "setting"
+        }
+      ],
+      "telling": "The king of kings said to the champion: with a clear soul I saw a dream. Two white falcons came from the direction of Iran, carrying a shining crown like the sun; they came to me proudly and gracefully and set the crown on my head. When I woke, I was full of hope from that shining crown and the white falcon, and I arranged this royal feast as you see it in this meadow. Tahamtan has become my white falcon; from him the crown of the great has come to me as good news.\n\nWhen Tahamtan heard the king’s dream of the falcon and the crown shining like the moon, he said to the king of the brave: your dream is a sign from the prophets. Now rise, so that we may go to Iran and help the brave. Qobad sprang up from his place like fire and set his foot on his war-horse, and Rostam girded his belt like the wind and came striding after Kay Qobad."
+    },
+    {
+      "id": "event-13",
+      "label": "Qolun on the spear",
+      "summary": "At the outposts Qolun attacks. Rostam tells the king that battle is not for him, charges on Rakhsh, wrests Qolun’s spear from his hand and lifts him from the saddle on it, and Qolun’s army flees.",
+      "order": 13,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-garshasp-s05"
+      ],
+      "spoilerLevel": 2,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-rostam",
+          "role": "champion who fights",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-qolun",
+          "role": "Turk who attacks",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-kay-qobad",
+          "role": "king who would fight",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-rakhsh",
+          "role": "horse of the charge",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "object-ox-headed-mace",
+          "role": "Rostam’s weapon",
+          "presence": "object_in_selected_scenes"
+        }
+      ],
+      "telling": "Day and night they rode without rest, until they reached the outpost. Bold Qolun learned of it and came to the fight like fire. When the king of Iran saw this, he wished to draw up his ranks against him, but Tahamtan said to him: king, seeking battle is not your work. Me, Rakhsh, my mace and my horse’s armour – these men have no strength against me.\n\nWith that he spurred Rakhsh from his place and scattered riders at a single blow each. Qolun saw a demon broken loose from its bonds, a mace and a lasso in his hand, and charged at him like the wind; he thrust his spear and opened the fastening of Rostam’s armour. Tahamtan put out his hand and caught the spear, and Qolun was left amazed at his daring.\n\nThe famous man took the spear from his hand and roared like thunder from the mountains. He thrust it, lifted Qolun from the saddle and set the butt of the spear on the ground: Qolun hung on it like a bird on a spit, and the whole army saw it, man by man. Qolun’s army fled before him, brought low all at once by their ill fortune."
+    },
+    {
+      "id": "event-14",
+      "label": "Brought to Zal by night",
+      "summary": "Rostam rests by a meadow until dark, prepares royal garments, a crown and a royal horse, and brings the king to Zal by night without a word. For a week they take counsel with the mobads, and on the eighth day an ivory throne is set out and the crown hung above it.",
+      "order": 14,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-garshasp-s05"
+      ],
+      "spoilerLevel": 2,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-rostam",
+          "role": "champion who brings the king",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-kay-qobad",
+          "role": "king brought by night",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-zal",
+          "role": "champion who receives the king",
+          "presence": "acts_in_selected_scenes"
+        }
+      ],
+      "telling": "Tahamtan passed the outpost riders and came hurrying toward the mountains, and where there were pastures and running water, the champion dismounted. There he stayed until the dark night came on, and all the while he made ready everything needed: the Pahlavi robes of state, the crown, and a royal horse.\n\nWhen night grew dark, the far-seeing champion set out with the king of Iran and brought him to Zal by night, opening his lips to nobody along the way. For a week they sat in counsel, and the mobads gathered in that assembly. On the eighth day an ivory throne was made ready, and the crown was hung above the ivory."
+    },
+    {
+      "id": "event-15",
+      "label": "The crowning of Kay Qobad",
+      "summary": "Kay Qobad sits on the throne and sets the jewelled crown on his head; Zal, Qaren, Keshvad, Kharrad and Barzin gather and scatter jewels on the new crown. The king hears the nobles and then looks out on Afrasiab and his army.",
+      "order": 15,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-kqobad-s01"
+      ],
+      "spoilerLevel": 2,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-kay-qobad",
+          "role": "new king",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-zal",
+          "role": "noble at the crowning",
+          "presence": "involved_in_selected_scenes"
+        },
+        {
+          "entityId": "character-qaren",
+          "role": "noble at the crowning",
+          "presence": "involved_in_selected_scenes"
+        },
+        {
+          "entityId": "character-keshvad",
+          "role": "noble at the crowning",
+          "presence": "involved_in_selected_scenes"
+        },
+        {
+          "entityId": "character-kharrad",
+          "role": "noble at the crowning",
+          "presence": "involved_in_selected_scenes"
+        },
+        {
+          "entityId": "character-barzin",
+          "role": "noble at the crowning",
+          "presence": "involved_in_selected_scenes"
+        },
+        {
+          "entityId": "character-afrasiab",
+          "role": "enemy in view",
+          "presence": "mentioned_only"
+        },
+        {
+          "entityId": "place-iran",
+          "role": "kingdom of the new king",
+          "presence": "setting"
+        }
+      ],
+      "telling": "Kay Qobad sat on the throne as king and set the jewelled crown on his head. All the famous men gathered about him – Dastan, and Qaren the warrior, Keshvad and Kharrad and Barzin the hero – and they scattered jewels over the new crown.\n\nQobad listened to the words of the great, and then he looked out on Afrasiab and his army."
+    },
+    {
+      "id": "event-16",
+      "label": "The armies arrayed",
+      "summary": "The next day the army of Iran marches out with Rostam armed like a raging elephant: Mehrab of Kabul on one wing, Gazhdaham on the other, Qaren and Keshvad in the centre, Zal with Kay Qobad behind them and the Kaviani banner in front.",
+      "order": 16,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-kqobad-s01"
+      ],
+      "spoilerLevel": 2,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-rostam",
+          "role": "champion in arms",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-mehrab",
+          "role": "commander of one wing",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-gazhdaham",
+          "role": "commander of the other wing",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-qaren",
+          "role": "leader of the centre",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-keshvad",
+          "role": "companion in the centre",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-zal",
+          "role": "champion behind the centre",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-kay-qobad",
+          "role": "king behind the lines",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "object-kaviani-banner",
+          "role": "banner before the army",
+          "presence": "object_in_selected_scenes"
+        }
+      ],
+      "telling": "The next day the army moved from its place, and a roar rose from the royal tents. Rostam put on his armour for battle and was like a raging elephant when the dust rises. The Iranians drew up their ranks and girded themselves to shed blood.\n\nOn one wing stood Mehrab, lord of Kabul; on the other, Gazhdaham the warrior. In the centre was Qaren the warrior with Keshvad, breaker of armies, and behind them Zal with Kay Qobad – fire in one hand and wind in the other. Before them went the Kaviani banner, by which the world turned red, yellow and violet.\n\nThe army covered the whole earth like ships on a sea where the waves rise from the sea of Chin; shield was woven to shield across plain and meadow, and the swords flashed like lamps. The world became a sea of pitch with a hundred thousand candles lit in it, and with the blare of horns and the shouting of the army one would have said that the sun had lost its way."
+    },
+    {
+      "id": "event-17",
+      "label": "Qaren and Shamasas",
+      "summary": "Qaren shouts like thunder and rides into the Turkish army, killing on every side until the dead lie like a mountain. He finds Shamasas roaring like a lion, strikes his head with a poisoned sword and names himself, and Shamasas falls.",
+      "order": 17,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-kqobad-s01"
+      ],
+      "spoilerLevel": 2,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-qaren",
+          "role": "champion who charges",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-shamasas",
+          "role": "Turanian who falls",
+          "presence": "acts_in_selected_scenes"
+        }
+      ],
+      "telling": "When Qaren the warrior saw this, he raised a shout like thunder and rode boldly into the midst of the enemy, like a lion, now to the left and now to the right, seeking vengeance on every side. With mace and sword and long spear he struck them down, until he had made the ground a mountain of the slain and the brave men of the Turks were worn out.\n\nThen the bold warrior saw Shamasas roaring like a male lion. He rushed on until he reached him, quickly drew his sharp sword from his belt and struck him on the head with the poisoned blade, saying: I am Qaren the famous. Shamasas the warrior fell headlong when he felt Qaren’s blow. Such, says the poet, is the way of the old wheel of the sky: sometimes it is like the bow and sometimes like the arrow."
+    },
+    {
+      "id": "event-18",
+      "label": "Rostam asks about Afrasiab",
+      "summary": "Seeing Qaren’s deeds, Rostam asks Zal where Afrasiab stands in battle, meaning to seize him by the belt. Zal warns him that Afrasiab is a dragon in war, describes his black banner and armour, and tells him to guard himself; Rostam answers that God is his helper.",
+      "order": 18,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-kqobad-s02"
+      ],
+      "spoilerLevel": 3,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-rostam",
+          "role": "son who asks",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-zal",
+          "role": "father who warns",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-afrasiab",
+          "role": "enemy described",
+          "presence": "mentioned_only"
+        }
+      ],
+      "telling": "When Rostam saw what Qaren had done and how the business of honour and battle went, he went to his father and asked: champion of the world, tell me where that evil-minded Afrasiab takes his place on the day of battle, what he wears and where he raises his banner, for I can see a shining violet banner. Today I will seize the fastening of his belt and drag him here before you.\n\nZal said to him: listen, my son, and keep your wits about you for this one day, for that Turk is a male dragon in battle, a cloud of calamity in his attack and his hatred. His banner is black and his coat of mail is black; his forearms are of iron and his helmet of iron, all its iron face covered with gold, with a black mark bound upon his helmet. Guard yourself well against him, for he is a bold man and fortunate.\n\nRostam answered: champion, do not trouble your soul for me. The Creator of the world is my helper; my heart, my sword and my arm are my fortress."
+    },
+    {
+      "id": "event-19",
+      "label": "The broken belt",
+      "summary": "Rostam rides at Afrasiab, who wonders at the boy and learns he is the son of Dastan. Rostam seizes him by the belt and lifts him from the saddle to carry him to Kay Qobad, but the belt breaks, Afrasiab falls and his riders carry him off.",
+      "order": 19,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-kqobad-s02"
+      ],
+      "spoilerLevel": 3,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-rostam",
+          "role": "champion who seizes the enemy",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-afrasiab",
+          "role": "commander who escapes",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-rakhsh",
+          "role": "horse of the charge",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-kay-qobad",
+          "role": "king for whom the prize is meant",
+          "presence": "mentioned_only"
+        },
+        {
+          "entityId": "character-sam",
+          "role": "grandfather whose mace Rostam bears",
+          "presence": "mentioned_only"
+        }
+      ],
+      "telling": "Rostam spurred on Rakhsh, whose hooves were as if of brass, and the blare of the trumpets rose. When Afrasiab saw him on the plain, he wondered at that unripe boy. He asked the Turks: which is this dragon, broken loose from his bonds? I do not know his name. One answered: this is the son of Dastan son of Sam; do you not see that he has come with the mace of Sam? He is young, and has come seeking a name.\n\nAfrasiab came out in front of his army like a ship lifted by the waves. When Rostam saw him, he pressed his thighs and raised his heavy mace to his neck; as he closed with him, he laid the mace down across his saddle, gripped the fastening of his belt and pulled him from his leopard-skin saddle. He meant to carry him to Qobad as the gift of his first day of battle.\n\nBut against the strength of the commander and the grip of the rider, the strap of the belt could not hold. It broke, and Afrasiab came down head first in the dust; his riders gathered round him, and so the commander slipped out of Rostam’s grip. Rostam bit the back of his hand: why, he said, did I not take him under my arm, instead of trusting to the fastening of his belt?"
+    },
+    {
+      "id": "event-20",
+      "label": "The rout of the Turks",
+      "summary": "News reaches Kay Qobad that Rostam has broken the centre and thrown down the king of the Turks. Qobad charges with the whole army; the Turks are routed and flee by way of Damghan back to the Jeyhun.",
+      "order": 20,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-kqobad-s02"
+      ],
+      "spoilerLevel": 3,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-kay-qobad",
+          "role": "king who charges",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-rostam",
+          "role": "champion whose deed is reported",
+          "presence": "subject_of_report"
+        },
+        {
+          "entityId": "character-afrasiab",
+          "role": "commander thrown down",
+          "presence": "subject_of_report"
+        },
+        {
+          "entityId": "place-damghan",
+          "role": "way of the flight",
+          "presence": "setting"
+        },
+        {
+          "entityId": "place-jeyhun",
+          "role": "river to which the Turks flee",
+          "presence": "setting"
+        }
+      ],
+      "telling": "The sound of bells came from the elephants’ backs and the roar of drums for miles. Good news was carried to the king: Rostam has torn through the centre of the enemy army and reached the king of the Turks; the commander’s banner has vanished, and Rostam seized his belt and flung him down in shame. A wail of grief rose from the Turks.\n\nQobad rose from his place like fire, and the army moved like the sea in the wind. The clash of blows rose up, daggers flashed and clubs fell; golden helmets and golden shields were split by axes. It was as if a cloud had risen from a corner and painted the sky with vermilion; from the dust of the riders on that wide plain, one would have said the earth had six layers and the sky eight. Eleven hundred and sixty bold warriors fell, each at a single stroke.\n\nThe Turks went away before the magi and led their army toward Damghan, and from there they turned toward the Jeyhun, wounded at heart and full of grief and complaint, their weapons broken and their belts snapped, with neither trumpet nor drum, neither foot nor head left to them."
+    },
+    {
+      "id": "event-21",
+      "label": "Afrasiab before Pashang",
+      "summary": "Afrasiab goes from the riverbank to Pashang and tells him that he was wrong to seek this war: a new king of the seed of Iraj has been crowned, and a rider of the seed of Sam named Rostam tore through the army and lifted him from his saddle, until the belt broke and his riders dragged him away.",
+      "order": 21,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-kqobad-s03"
+      ],
+      "spoilerLevel": 4,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-afrasiab",
+          "role": "defeated commander who reports",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-pashang",
+          "role": "lord who listens",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-rostam",
+          "role": "champion described",
+          "presence": "subject_of_report"
+        },
+        {
+          "entityId": "character-kay-qobad",
+          "role": "new king described",
+          "presence": "subject_of_report"
+        },
+        {
+          "entityId": "character-iraj",
+          "role": "ancestor of the kings of Iran",
+          "presence": "mentioned_only"
+        },
+        {
+          "entityId": "character-sam",
+          "role": "ancestor of Rostam",
+          "presence": "mentioned_only"
+        },
+        {
+          "entityId": "place-turan",
+          "role": "land of Pashang",
+          "presence": "setting"
+        }
+      ],
+      "telling": "Afrasiab went from the bank of the river to Pashang, his tongue full of words and his hand grown short. Famous king, he said, the sin of seeking this war was yours. First, the great men of old never saw a way to breaking a covenant made with a king. The seed of Iraj has not been wiped from the world, and poison has not turned into antidote; when one goes, another takes his place, and the world is never left without a master. Qobad has come and set the crown on his head and opened a new door of vengeance.\n\nA rider has appeared from the seed of Sam, he said, whom Dastan has named Rostam. He came like an angry crocodile, as if he would burn the earth with his breath; he galloped over high ground and low, striking with mace and sword and stirrup, until the air was split by his mace and my life was not worth a handful of dust. He tore our whole army apart. He saw my banner at one edge of the field, laid his heavy mace across his saddle and lifted me from my saddle as if I weighed less than a gnat. The belt broke, and the fastening of my coat, and I fell headlong from his grip beneath the horses’ feet; my riders, all together, dragged me away from before that mountain of a man.\n\nYou know my heart and my grip, the strength and the courage I bring to battle, he said; yet in his hand I am a gnat, and his making fills me with thought. I saw a man with the body of an elephant and the claws of a lion, with no fear and no pause, his reins given to that raging elephant of a horse and an ox-headed mace in his hand. One would think three hundred thousand maces had beaten on his helmeted head and he was made of iron, of stone and brass. Sea or tiger, lion or raging elephant, it was all the same to him; he rode through the battle as if it were a day’s hunting, and the fight was play to him."
+    },
+    {
+      "id": "event-22",
+      "label": "Counsel of peace",
+      "summary": "Afrasiab counsels Pashang that there is no way but peace. He recounts what has been lost – riches, famous warriors such as Shamasas, more than a hundred thousand men and, worst of all, the shame of defeat – and warns that Rostam, Qaren, Keshvad and Mehrab would surround any new war.",
+      "order": 22,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-kqobad-s03"
+      ],
+      "spoilerLevel": 4,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-afrasiab",
+          "role": "commander who counsels peace",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-pashang",
+          "role": "lord who is counselled",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-shamasas",
+          "role": "fallen warrior recalled",
+          "presence": "mentioned_only"
+        },
+        {
+          "entityId": "character-qaren",
+          "role": "champion named in warning",
+          "presence": "mentioned_only"
+        },
+        {
+          "entityId": "character-keshvad",
+          "role": "champion named in warning",
+          "presence": "mentioned_only"
+        },
+        {
+          "entityId": "character-mehrab",
+          "role": "lord named in warning",
+          "presence": "mentioned_only"
+        },
+        {
+          "entityId": "character-zal",
+          "role": "champion recalled",
+          "presence": "mentioned_only"
+        },
+        {
+          "entityId": "character-aghriras",
+          "role": "brother recalled",
+          "presence": "mentioned_only"
+        },
+        {
+          "entityId": "character-fereydun",
+          "role": "king who divided the world",
+          "presence": "mentioned_only"
+        },
+        {
+          "entityId": "character-tur",
+          "role": "prince given the land of Turan",
+          "presence": "mentioned_only"
+        },
+        {
+          "entityId": "place-turan",
+          "role": "land of Pashang",
+          "presence": "setting"
+        }
+      ],
+      "telling": "You have no way but to seek peace, Afrasiab said, for your army cannot stand against him. The land that Fereydun once gave to Tur had been given to us and rightly granted; you should not have sought the old vengeance. You know that seeing is not like hearing. A rose garden that blooms today will be no use if you gather it tomorrow; leave nothing of today’s work for tomorrow, for who knows how the times will turn?\n\nThe war with Iran seemed a game to you, he said, and the game has lengthened the army’s grief. Look how many saddles trimmed with gold, golden helmets and golden shields, Arab horses with golden bridles and Indian swords in golden sheaths have gone; and more than these, famous warriors whom Qobad came upon and carried off in shame, such as Kolbad and brave Barman, who used to hunt the male lion; Khazarvan, whose strength Zal broke and shattered with his heavy mace; and Shamasas the avenger, the refuge of the army, whom Qaren killed on the field. Besides these famous men, more than a hundred thousand were slain in the battle. Worse than all of these is the name and the shame of the defeat, a break that can never be mended. And I remember too that wise Aghriras was killed by me.\n\nNow remember nothing of what has passed, he said, and reach out for peace with Kay Qobad. If another desire comes to you, an army will close round you from four sides: on one side Rostam, the shining sun, whom nobody can match in strength in battle; on another Qaren the warrior, whose eye has never seen a rout; third, Keshvad of the golden helmet, who went to Amol and carried off that army; fourth, Mehrab, lord of Kabul, minister of the king and lord of Zabul."
+    },
+    {
+      "id": "event-23",
+      "label": "Pashang’s letter",
+      "summary": "Pashang, weeping and amazed at Afrasiab, sends a wise envoy to Iran with a letter: the feud began with Tur and Iraj and Manuchehr avenged it; let both sides keep to the division Fereydun made, with the Jeyhun between them, and seek no more vengeance.",
+      "order": 23,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-kqobad-s04"
+      ],
+      "spoilerLevel": 4,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-pashang",
+          "role": "lord who writes for peace",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-afrasiab",
+          "role": "son whose words move him",
+          "presence": "mentioned_only"
+        },
+        {
+          "entityId": "character-fereydun",
+          "role": "king who divided the world",
+          "presence": "mentioned_only"
+        },
+        {
+          "entityId": "character-tur",
+          "role": "prince of the first wrong",
+          "presence": "mentioned_only"
+        },
+        {
+          "entityId": "character-iraj",
+          "role": "prince who was wronged",
+          "presence": "mentioned_only"
+        },
+        {
+          "entityId": "character-manuchehr",
+          "role": "king who took vengeance",
+          "presence": "mentioned_only"
+        },
+        {
+          "entityId": "character-kay-qobad",
+          "role": "king to whom the letter goes",
+          "presence": "mentioned_only"
+        },
+        {
+          "entityId": "place-jeyhun",
+          "role": "border proposed",
+          "presence": "setting"
+        }
+      ],
+      "telling": "The commander of the Turks, his eyes full of tears, was left in wonder at Afrasiab. He chose a man of good sense and sent him to Iran as was fitting, with a letter painted like the book of Mani, adorned in a hundred colours. It began in the name of the Lord of sun and moon, and sent greetings to the soul of Fereydun, from whom our seed takes its warp and weft. If evil came from Tur upon fortunate Iraj for the sake of crown and throne, it said, that is how the story must be told, and the bond must remain at its root; if this feud arose from Iraj, Manuchehr took the whole of that vengeance.\n\nLet us keep to what Fereydun first did when he sought the right in his division, the letter said, and not turn from the custom and the way of the great. From the Jeyhun to the lands beyond the river – for the Jeyhun is the mediator at the crossing – was our land in the king’s time, and Iraj never looked to that border; the share of Iraj was the land of Iran, which Fereydun gave him with his blessing. If we turn from that and make war, we make the world narrow for ourselves: there will be the wound of the sword and the wrath of God, and we will have no share in either world. But if we divide as Fereydun the hero did among Tur and Salm and Iraj, and seek no vengeance after this, so many calamities are not worth the land.\n\nThe singer of these words, says the poet, has grown white as snow with years, and the earth has been reddened with the blood of kings; in the end nobody gains more from his place than his own height, and on the last day we all lie under the earth in a shroud. So, the letter ended, let Kay Qobad agree to this, for the head of a wise man does not turn from justice. None of us will see the Jeyhun even in a dream, and none from Iran will come to this side of the water except with greetings, salutations and messages, and the two countries will be glad of these words. The king sealed the letter and sent it to the army of Iran."
+    },
+    {
+      "id": "event-24",
+      "label": "Kay Qobad’s answer",
+      "summary": "Kay Qobad answers that the first wrong came from Tur against Iraj, and recalls what Afrasiab did to Nowzar and to Aghriras; but if they repent, he will renew the covenant and leave them the land beyond the water. The Turks cross the Jeyhun, and the enemy departs without another battle.",
+      "order": 24,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-kqobad-s04"
+      ],
+      "spoilerLevel": 4,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-kay-qobad",
+          "role": "king who answers",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-pashang",
+          "role": "lord who receives the treaty",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-afrasiab",
+          "role": "commander whose deeds are recalled",
+          "presence": "mentioned_only"
+        },
+        {
+          "entityId": "character-tur",
+          "role": "prince of the first wrong",
+          "presence": "mentioned_only"
+        },
+        {
+          "entityId": "character-iraj",
+          "role": "prince who was wronged",
+          "presence": "mentioned_only"
+        },
+        {
+          "entityId": "character-nowzar",
+          "role": "king whom Afrasiab wronged",
+          "presence": "mentioned_only"
+        },
+        {
+          "entityId": "character-aghriras",
+          "role": "prince whom Afrasiab wronged",
+          "presence": "mentioned_only"
+        },
+        {
+          "entityId": "place-jeyhun",
+          "role": "river the Turks recross",
+          "presence": "setting"
+        }
+      ],
+      "telling": "They brought the letter to Kay Qobad and repeated its words. He answered: you know well that we were not the first to strike. The first injustice came from Tur, when a king like Iraj was taken from the throne; and in these days Afrasiab came in haste and crossed the water. You have heard what he did to king Nowzar, so that the hearts of beasts wild and tame were filled with pain; and in his hatred he did to wise Aghriras what no humanity allows.\n\nIf you repent of your evil deeds, he said, renew the covenant from the beginning. I have no pain of hatred or greed; I am ready to go from this passing house. I give you the land beyond the water, so that Afrasiab may find rest. He wrote a new covenant once more, planting a tree in the garden of greatness.\n\nThe envoy came back like a leopard and delivered the letter to Pashang. Pashang loaded his baggage and drove off his army, scattering dust to the sky, and crossed the Jeyhun like the wind. The news reached Kay Qobad that the enemy had gone without a battle, and the king’s heart was glad."
+    },
+    {
+      "id": "event-25",
+      "label": "Rostam’s reward",
+      "summary": "Rostam objects that peace should not be sought in the hour of battle; Kay Qobad answers that nothing is better than justice. He gives Rostam a covenant on silk for the land from Zabulistan to the sea of Sind, with the throne and crown of Nimruz, gives Kabul to Mehrab, and crowns Rostam with gold.",
+      "order": 25,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-kqobad-s04"
+      ],
+      "spoilerLevel": 4,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-rostam",
+          "role": "champion rewarded",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-kay-qobad",
+          "role": "king who rewards",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-mehrab",
+          "role": "lord given Kabul",
+          "presence": "mentioned_only"
+        },
+        {
+          "entityId": "character-pashang",
+          "role": "lord who has had enough of war",
+          "presence": "mentioned_only"
+        },
+        {
+          "entityId": "place-zabulistan",
+          "role": "land granted",
+          "presence": "setting"
+        },
+        {
+          "entityId": "place-kabul",
+          "role": "land granted to Mehrab",
+          "presence": "setting"
+        }
+      ],
+      "telling": "Rostam said to him: king, do not seek peace at the hour of battle. Before this there was no sign of peace; my mace brought them to it today. The famous Kay Qobad answered that he had seen nothing better than justice. Fortunate Pashang, a descendant of Fereydun, has had his fill of war and turns his head away from it; it is fitting that whoever has wisdom should not look toward crookedness and untruth.\n\nFrom Zabulistan to the sea of Sind, said the king, we have written you a covenant on silk. Keep the throne with the crown of Nimruz and light up the world. On this side give Kabul to Mehrab, and steep all your spearheads in poison; there is no kingdom without war, though the face of the earth is not narrow.\n\nHe adorned Rostam’s head with a crown of gold and his waist with a golden belt, and gave a part of the world into his keeping; the warrior kissed the face of the earth."
+    },
+    {
+      "id": "event-26",
+      "label": "Robes of honour",
+      "summary": "Kay Qobad declares that the throne must never be without Zal, and sends him a royal robe, a crown and belt of rubies and turquoise and a treasure on the backs of five elephants. He gives robes, money and arms to Qaren, Keshvad, Barzin, Kharrad and every worthy warrior.",
+      "order": 26,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-kqobad-s04"
+      ],
+      "spoilerLevel": 4,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-kay-qobad",
+          "role": "king who gives gifts",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-zal",
+          "role": "champion honoured",
+          "presence": "involved_in_selected_scenes"
+        },
+        {
+          "entityId": "character-qaren",
+          "role": "warrior rewarded",
+          "presence": "involved_in_selected_scenes"
+        },
+        {
+          "entityId": "character-keshvad",
+          "role": "warrior rewarded",
+          "presence": "involved_in_selected_scenes"
+        },
+        {
+          "entityId": "character-barzin",
+          "role": "warrior rewarded",
+          "presence": "involved_in_selected_scenes"
+        },
+        {
+          "entityId": "character-kharrad",
+          "role": "warrior rewarded",
+          "presence": "involved_in_selected_scenes"
+        }
+      ],
+      "telling": "After that fortunate Qobad said: may the throne of greatness never be without Zal. The whole world is not worth one hair of Dastan, who is left to us as a memorial of the great. A royal robe woven with gold, a crown and belt of ruby and turquoise were made ready; a litter was set on five elephants, shining with turquoise like indigo, and spread with cloth of gold, with a treasure beyond counting. He sent it to Dastan son of Sam with the message: my wish was to give you more than this robe; if my life is long, I will keep you free of want in the world.\n\nLikewise he cast robes of honour as was fitting on brave Qaren and on Keshvad, on Barzin and on Kharrad of steel, on everyone he found worthy; he gave silver and gold, swords and shields, and crowns and belts to whom they suited."
+    },
+    {
+      "id": "event-27",
+      "label": "The king at Estakhr",
+      "summary": "Kay Qobad goes to Pars and takes his seat at Estakhr. He tells the great men that he wants nothing but righteousness, that soldier and townsman are one army to him and that his court is the pasture of anyone in need; he rules with justice and generosity for a hundred years.",
+      "order": 27,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-kqobad-s05"
+      ],
+      "spoilerLevel": 5,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-kay-qobad",
+          "role": "just king",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "place-pars",
+          "role": "land of the treasuries",
+          "presence": "setting"
+        },
+        {
+          "entityId": "place-estakhr",
+          "role": "seat of the king",
+          "presence": "setting"
+        }
+      ],
+      "telling": "From there the king went to Pars, for in Pars were the keys of the treasuries. His seat in those days was at Estakhr, the place that was the pride of the Kayanians. The whole world turned toward him, for he was the lord of the diadem, and he set foot on the throne of the Kayanians with justice and fortunate custom.\n\nHe said to the famous great men: in all the world, from end to end, if an elephant makes war on a gnat, it breaches justice and faith. I want nothing in the world but righteousness, for the wrath of God brings decline. The ease of others comes from my labour; wherever there is earth and water, that is my treasure. Soldier and townsman are all one; the whole kingdom is my army. Stay all of you in the refuge of the Lord of the world, be wise and harmless; whoever has, let him eat and give, and lay the thanks for his eating on me. Whoever is left without food and has no provision for his work, my court is his pasture, as for anyone in my army.\n\nHe remembered the famous men who had gone before, and made the world prosper with justice and giving. In this way he lived happily for a hundred years; look, says the poet, and see what king in the world has lived like that."
+    },
+    {
+      "id": "event-28",
+      "label": "The passing of Kay Qobad",
+      "summary": "Kay Qobad has four wise sons, Kavus the first of them. After a hundred years, knowing his death is near, he calls Kavus, hands him the throne and counsels him to be just; then he leaves the world, and the poem turns to the story of Kavus.",
+      "order": 28,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-kqobad-s05"
+      ],
+      "spoilerLevel": 5,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "entityAssociations": [
+        {
+          "entityId": "character-kay-qobad",
+          "role": "dying king",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-kay-kavus",
+          "role": "son who receives the throne",
+          "presence": "acts_in_selected_scenes"
+        }
+      ],
+      "telling": "He had four wise sons, who remained as his memorial in the world: first Kavus, worthy of praise, then Kay Arash, then Kay Pashin, and a fourth, whom the text also calls Arash. They passed through the world in peace and contentment.\n\nWhen a hundred years had gone by with crown and throne, at last a turn came in his fortune. When he knew that death was near and that the green leaf must wither, he called Kay Kavus at the beginning of the month and spoke to him for a while of justice and giving. We have packed our baggage, he said; hand over the coffin and take up the throne. I feel as though I had only now come happily from Mount Alborz with my company. Fortune passes without warning, and whoever worships it has no wisdom. If you are just and pure in faith, you will find nothing but praise from everyone; but if greed catches your head in its snare, you will draw a sharp sword from its sheath.\n\nHe said this and left this wide world, choosing a coffin in place of a palace. Here, says the poet, the tale of Kay Qobad is ended, and now the story of Kavus must be told."
+    }
+  ],
+  "media": []
+}
