@@ -1960,6 +1960,62 @@
       "kind": "scholarly_reference",
       "accessedAt": "2026-11-28",
       "spoilerLevel": 0
+    },
+    {
+      "id": "src-web-horace",
+      "title": "Horace – World History Encyclopedia",
+      "url": "https://www.worldhistory.org/Horace/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-02",
+      "spoilerLevel": 0,
+      "authors": [
+        "Donald L. Wasson"
+      ],
+      "publishedAt": "2017-05-18"
+    },
+    {
+      "id": "src-web-attila-the-hun",
+      "title": "Attila the Hun – World History Encyclopedia",
+      "url": "https://www.worldhistory.org/Attila_the_Hun/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-02",
+      "spoilerLevel": 0,
+      "authors": [
+        "Joshua J. Mark"
+      ],
+      "publishedAt": "2018-03-19"
+    },
+    {
+      "id": "src-britannica-ricimer",
+      "title": "Ricimer – Britannica",
+      "url": "https://www.britannica.com/biography/Ricimer",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-02",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-britannica-leo-i-roman-emperor",
+      "title": "Leo I – Britannica",
+      "url": "https://www.britannica.com/biography/Leo-I-Roman-emperor",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-02",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-pleiades-393480",
+      "title": "Pleiades: Ravenna",
+      "url": "https://pleiades.stoa.org/places/393480",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-02",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-pleiades-442847",
+      "title": "Pleiades: Venusia",
+      "url": "https://pleiades.stoa.org/places/442847",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-02",
+      "spoilerLevel": 0
     }
   ],
   "entities": [
@@ -10779,6 +10835,10 @@
               "year": 476
             }
           }
+        },
+        {
+          "fact": "seat",
+          "entityId": "place-ravenna"
         }
       ]
     },
@@ -10848,6 +10908,10 @@
         {
           "fact": "knownFor",
           "text": "The first barbarian king of Italy."
+        },
+        {
+          "fact": "deathPlace",
+          "entityId": "place-ravenna"
         }
       ]
     },
@@ -10889,6 +10953,10 @@
         {
           "fact": "knownFor",
           "text": "King of Italy from Ravenna."
+        },
+        {
+          "fact": "deathPlace",
+          "entityId": "place-ravenna"
         }
       ]
     },
@@ -10940,7 +11008,8 @@
       "label": "Attila",
       "summary": "King of the Huns from 434 to 453, first with his brother Bleda, whom he murdered in 445; he took a yearly tribute in gold from the eastern empire and invaded Gaul and Italy.",
       "sourceIds": [
-        "src-britannica-attila-king-of-the-huns"
+        "src-britannica-attila-king-of-the-huns",
+        "src-web-attila-the-hun"
       ],
       "spoilerLevel": 0,
       "facts": [
@@ -10948,7 +11017,10 @@
           "fact": "born",
           "time": {
             "kind": "unknown"
-          }
+          },
+          "sourceIds": [
+            "src-web-attila-the-hun"
+          ]
         },
         {
           "fact": "died",
@@ -10964,6 +11036,13 @@
         {
           "fact": "knownFor",
           "text": "Called the Scourge of God."
+        }
+      ],
+      "names": [
+        {
+          "name": "Attila the Hun",
+          "language": "en",
+          "kind": "alternative"
         }
       ]
     },
@@ -14249,9 +14328,11 @@
         "ruler"
       ],
       "label": "Libius Severus",
-      "summary": "Emperor of the West from 461 to 465 CE, between Majorian and Anthemius.",
+      "summary": "Emperor of the West from 461 to 465 CE, between Majorian and Anthemius: the general Ricimer raised him on 19 November 461 after Majorian’s fall, the eastern emperor Leo I withheld recognition, and he died on 15 August 465.",
       "sourceIds": [
-        "src-britannica-list-of-emperors"
+        "src-britannica-list-of-emperors",
+        "src-britannica-ricimer",
+        "src-britannica-leo-i-roman-emperor"
       ],
       "spoilerLevel": 0,
       "facts": [
@@ -14264,8 +14345,16 @@
         {
           "fact": "died",
           "time": {
-            "kind": "unknown"
-          }
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 465
+            }
+          },
+          "sourceIds": [
+            "src-britannica-ricimer"
+          ]
         },
         {
           "fact": "knownFor",
@@ -14403,6 +14492,332 @@
           "entityId": "place-constantinople"
         }
       ]
+    },
+    {
+      "id": "person-horace",
+      "type": "Person",
+      "kinds": [
+        "poet"
+      ],
+      "label": "Horace",
+      "summary": "Roman poet born at Venusia in Apulia in 65 BCE, who fought for Brutus at Philippi, found a patron in Maecenas and became a friend of Augustus; author of the Epodes, the Satires, the Odes and the Epistles, he died in 8 BCE.",
+      "sourceIds": [
+        "src-web-horace"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "Quintus Horatius Flaccus",
+          "language": "en",
+          "kind": "alternative"
+        }
+      ],
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 65
+            }
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 8
+            }
+          }
+        },
+        {
+          "fact": "birthPlace",
+          "entityId": "place-venusia"
+        },
+        {
+          "fact": "knownFor",
+          "text": "Poet of the Odes."
+        }
+      ]
+    },
+    {
+      "id": "person-maecenas",
+      "type": "Person",
+      "kinds": [
+        "political"
+      ],
+      "label": "Maecenas",
+      "summary": "A wealthy Roman, friend and adviser of Augustus and patron of a circle of young poets, who gave Horace an estate in the Sabine hills; he died two months before Horace, in 8 BCE.",
+      "sourceIds": [
+        "src-web-horace"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "Gaius Maecenas",
+          "language": "en",
+          "kind": "alternative"
+        }
+      ],
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 8
+            }
+          }
+        },
+        {
+          "fact": "knownFor",
+          "text": "Patron of the poets of Augustus’ time."
+        }
+      ]
+    },
+    {
+      "id": "person-ricimer",
+      "type": "Person",
+      "kinds": [
+        "general"
+      ],
+      "label": "Ricimer",
+      "summary": "A general of Suebian and Visigothic descent who made and unmade the emperors of the West from 456 until his death in 472, among them Majorian, Libius Severus, Anthemius and Olybrius.",
+      "sourceIds": [
+        "src-britannica-ricimer"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "Flavius Ricimer",
+          "language": "en",
+          "kind": "alternative"
+        }
+      ],
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 472
+            }
+          }
+        },
+        {
+          "fact": "knownFor",
+          "text": "Kingmaker of the western empire."
+        }
+      ]
+    },
+    {
+      "id": "work-epodes",
+      "type": "Work",
+      "kinds": [
+        "poem"
+      ],
+      "label": "The Epodes",
+      "summary": "Seventeen poems of Horace, many written before he met Maecenas, published about 30 BCE.",
+      "sourceIds": [
+        "src-web-horace"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "Iambi",
+          "language": "la",
+          "kind": "alternative"
+        }
+      ],
+      "facts": [
+        {
+          "fact": "creator",
+          "entityId": "person-horace"
+        },
+        {
+          "fact": "created",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 30,
+              "approximate": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "work-satires",
+      "type": "Work",
+      "kinds": [
+        "poem"
+      ],
+      "label": "The Satires",
+      "summary": "Horace’s two books of conversational poems on the vices of Rome and on his own life.",
+      "sourceIds": [
+        "src-web-horace"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "Sermones",
+          "language": "la",
+          "kind": "alternative"
+        }
+      ],
+      "facts": [
+        {
+          "fact": "creator",
+          "entityId": "person-horace"
+        }
+      ]
+    },
+    {
+      "id": "work-odes",
+      "type": "Work",
+      "kinds": [
+        "poem"
+      ],
+      "label": "The Odes",
+      "summary": "Horace’s lyric poems after Greek models, three books of 88 poems celebrating the age of Augustus, to which a fourth book was added at the emperor’s wish.",
+      "sourceIds": [
+        "src-web-horace"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "Carmina",
+          "language": "la",
+          "kind": "alternative"
+        }
+      ],
+      "facts": [
+        {
+          "fact": "creator",
+          "entityId": "person-horace"
+        }
+      ]
+    },
+    {
+      "id": "work-epistles",
+      "type": "Work",
+      "kinds": [
+        "poem"
+      ],
+      "label": "The Epistles",
+      "summary": "Horace’s two books of verse letters on the right way of life, the first published about 21 BCE; the second holds the Ars Poetica, on the art of poetry.",
+      "sourceIds": [
+        "src-web-horace"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "creator",
+          "entityId": "person-horace"
+        }
+      ]
+    },
+    {
+      "id": "place-venusia",
+      "type": "Place",
+      "kinds": [
+        "city"
+      ],
+      "label": "Venusia",
+      "summary": "A town in Apulia in south-eastern Italy, the birthplace of Horace.",
+      "sourceIds": [
+        "src-web-horace",
+        "src-pleiades-442847"
+      ],
+      "spoilerLevel": 0,
+      "position": {
+        "latitude": 40.96889922390714,
+        "longitude": 15.82726823923303,
+        "precision": "approximate"
+      },
+      "facts": [
+        {
+          "fact": "partOf",
+          "entityId": "subject-ancient-rome"
+        }
+      ]
+    },
+    {
+      "id": "place-ravenna",
+      "type": "Place",
+      "kinds": [
+        "capital"
+      ],
+      "label": "Ravenna",
+      "summary": "The city where Odoacer held out against Theodoric until 493 and died, and which Theodoric made the capital of his kingdom of Italy.",
+      "sourceIds": [
+        "src-britannica-theodoric-king-of-italy",
+        "src-pleiades-393480"
+      ],
+      "spoilerLevel": 0,
+      "position": {
+        "latitude": 44.415718,
+        "longitude": 12.196604,
+        "precision": "approximate"
+      },
+      "facts": [
+        {
+          "fact": "partOf",
+          "entityId": "subject-ancient-rome"
+        }
+      ]
+    },
+    {
+      "id": "office-king-of-the-huns",
+      "type": "Office",
+      "kinds": [
+        "kingship"
+      ],
+      "label": "King of the Huns",
+      "summary": "The kingship of the Huns, held by Rua and then jointly by Attila and his brother Bleda from 434, and by Attila alone after 445.",
+      "sourceIds": [
+        "src-britannica-attila-king-of-the-huns",
+        "src-web-attila-the-hun"
+      ],
+      "spoilerLevel": 0,
+      "facts": []
+    },
+    {
+      "id": "office-king-of-the-ostrogoths",
+      "type": "Office",
+      "kinds": [
+        "kingship"
+      ],
+      "label": "King of the Ostrogoths",
+      "summary": "The kingship of the Ostrogoths, which Theodoric held from 471 before he became king of Italy.",
+      "sourceIds": [
+        "src-britannica-theodoric-king-of-italy"
+      ],
+      "spoilerLevel": 0,
+      "facts": []
     }
   ],
   "relations": [
@@ -31513,6 +31928,254 @@
         "by": "Shahram Vafadar",
         "on": "2026-11-29",
         "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+      },
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-horace-author-of-epodes",
+      "from": "person-horace",
+      "to": "work-epodes",
+      "type": "authorOf",
+      "directionality": "directed",
+      "label": "Poet",
+      "sourceIds": [
+        "src-web-horace"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-horace-author-of-satires",
+      "from": "person-horace",
+      "to": "work-satires",
+      "type": "authorOf",
+      "directionality": "directed",
+      "label": "Poet",
+      "sourceIds": [
+        "src-web-horace"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-horace-author-of-odes",
+      "from": "person-horace",
+      "to": "work-odes",
+      "type": "authorOf",
+      "directionality": "directed",
+      "label": "Poet",
+      "sourceIds": [
+        "src-web-horace"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-horace-author-of-epistles",
+      "from": "person-horace",
+      "to": "work-epistles",
+      "type": "authorOf",
+      "directionality": "directed",
+      "label": "Poet",
+      "sourceIds": [
+        "src-web-horace"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-horace-participant-in-philippi",
+      "from": "person-horace",
+      "to": "event-philippi",
+      "type": "participantIn",
+      "directionality": "directed",
+      "label": "Took part in",
+      "sourceIds": [
+        "src-web-horace"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "note": "He served in the army of Brutus as a military tribune.",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-maecenas-patron-of-horace",
+      "from": "person-maecenas",
+      "to": "person-horace",
+      "type": "patronOf",
+      "directionality": "directed",
+      "label": "Patron of",
+      "sourceIds": [
+        "src-web-horace"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-libius-severus-successor-of-majorian",
+      "from": "person-libius-severus",
+      "to": "person-majorian",
+      "type": "successorOf",
+      "directionality": "directed",
+      "label": "Successor of",
+      "sourceIds": [
+        "src-britannica-leo-i-roman-emperor",
+        "src-britannica-ricimer"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-anthemius-successor-of-libius-severus",
+      "from": "person-anthemius",
+      "to": "person-libius-severus",
+      "type": "successorOf",
+      "directionality": "directed",
+      "label": "Successor of",
+      "sourceIds": [
+        "src-britannica-ricimer"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "note": "Almost two years passed between the death of Severus in 465 and the appointment of Anthemius.",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-attila-holder-of-king-of-the-huns",
+      "from": "person-attila",
+      "to": "office-king-of-the-huns",
+      "type": "holderOf",
+      "directionality": "directed",
+      "label": "King",
+      "sourceIds": [
+        "src-britannica-attila-king-of-the-huns",
+        "src-web-attila-the-hun"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "time": {
+        "kind": "period",
+        "start": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 434
+          }
+        },
+        "end": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 453
+          }
+        },
+        "continuity": "notAsserted"
+      },
+      "note": "Jointly with his brother Bleda until 445.",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-theodoric-holder-of-king-of-the-ostrogoths",
+      "from": "person-theodoric",
+      "to": "office-king-of-the-ostrogoths",
+      "type": "holderOf",
+      "directionality": "directed",
+      "label": "King",
+      "sourceIds": [
+        "src-britannica-theodoric-king-of-italy"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "time": {
+        "kind": "period",
+        "start": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 471
+          }
+        },
+        "end": {
+          "state": "unknown"
+        },
+        "continuity": "notAsserted"
+      },
+      "note": "The source gives the beginning, 471, and no end of this kingship.",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-ravenna-capital-of-kingdom-of-italy",
+      "from": "place-ravenna",
+      "to": "government-kingdom-of-italy",
+      "type": "capitalOf",
+      "directionality": "directed",
+      "label": "Capital of",
+      "sourceIds": [
+        "src-britannica-theodoric-king-of-italy"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "time": {
+        "kind": "period",
+        "start": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 493
+          }
+        },
+        "end": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 526
+          }
+        },
+        "continuity": "notAsserted"
       },
       "scope": {
         "kind": "outside_the_story",
