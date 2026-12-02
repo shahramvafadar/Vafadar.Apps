@@ -4,6 +4,10 @@ Changes a visitor or the owner can notice, newest first. Technical decisions are
 
 ## Unreleased
 
+- A new story of the Shahnameh, the first kings: Kayumars, Hushang who found fire, and Tahmuras who bound the demons,
+  in 22 steps, each told in full.
+- Every full telling of a step was read against the verse or text it is told from; 160 steps were corrected where they
+  said what the source does not.
 - Three more titles are plain names: the Western Roman Empire, Rivniz son of Kay Kavus and King of Iran; the Turanian
   champion Houman is spelled one way in every story.
 - The tool of the editors has an assistant. On a record it proposes a text – checked against the sources, in Persian,
