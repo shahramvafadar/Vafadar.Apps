@@ -97,6 +97,24 @@ public sealed class LibrarySiteTests
         }
     }
 
+    [Theory]
+    [InlineData("Firuzabad", "Ardašir Khureh")]
+    [InlineData("Wu Zhao", "Wu Zetian")]
+    [InlineData("Dur-Untaš", "Choga Zanbil")]
+    public async Task A_record_is_found_by_the_name_its_title_left_out(string asked, string title)
+    {
+        if (LibrarySite.Collections.Count == 0)
+        {
+            return;
+        }
+
+        // D-119: a title is the better-known name; the other one stays among the names of the record and is found.
+        using var site = new LibrarySite();
+        var page = await site.Visitor().Get($"/en/search?q={Uri.EscapeDataString(asked)}");
+        Assert.Equal(HttpStatusCode.OK, page.Status);
+        Assert.Contains(title, System.Net.WebUtility.HtmlDecode(page.Main), StringComparison.Ordinal);
+    }
+
     [Fact]
     public async Task The_chart_of_a_history_leaves_out_the_pictures_made_today()
     {

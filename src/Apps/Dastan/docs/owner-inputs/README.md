@@ -120,7 +120,8 @@ correction, since a statement of the site rests on its source.
 * **R09** (2026-12-02): the owner chose all ten persons of [R09-wide-heads.csv](R09-wide-heads.csv). Each has its
   painting as the picture of its profile and as its wide head, with the band of the list; the eight collections are
   published as their next revision. The paper of the folio still shows at the sides of most heads; a picture cut to
-  its painting is a further step, not yet asked for. Decision D-116.
+  its painting is a further step, not yet asked for. Decision D-116. Since D-123 the ten heads show Dastan's own pictures
+  (R10); the paintings stay in the galleries.
 * **R01** (2026-11-30): the owner allowed the download. All 121 files were fetched from the addresses of the
   list and taken in; 120 paintings are described and shown. One record is a folio of text without a painting
   (`media-met-699516`) and stays a reference. The originals lie in `.local/inbox/R01/`. Decision D-107.

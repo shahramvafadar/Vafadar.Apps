@@ -55,5 +55,13 @@ public sealed class FeaturedJourneyTests : IClassFixture<LibrarySite>
 
         Assert.Matches("<figure class=\"featured-picture\"><img src=\"[^\"]+\"[^>]* alt=\"[^\"]+\"", journey);
         Assert.Contains("class=\"action warm\"", journey, StringComparison.Ordinal);
+
+        // D-124: the project's own picture first, and the way in by pictures shows another one than the story.
+        var featured = Regex.Match(journey, "<img src=\"([^\"]+)\"").Groups[1].Value;
+        Assert.Contains("media-dastan-head-", featured, StringComparison.Ordinal);
+        var ways = Regex.Match(page.Main, "<section class=\"ways-in\".*?</section>", RegexOptions.Singleline).Value;
+        var other = Regex.Match(ways, "<img src=\"([^\"]+)\"").Groups[1].Value;
+        Assert.NotEmpty(other);
+        Assert.NotEqual(featured, other);
     }
 }

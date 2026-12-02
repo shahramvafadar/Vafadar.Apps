@@ -20,7 +20,7 @@
     "localDemoAllowed": true,
     "publicReleaseApproved": true,
     "revision": {
-      "number": 3,
+      "number": 4,
       "publishedAt": "2026-12-02"
     },
     "history": [
@@ -81,6 +81,34 @@
             "record": "period-epartid-dynasty",
             "recordKind": "entity",
             "label": "The Epartids",
+            "spoilerLevel": 0
+          }
+        ]
+      },
+      {
+        "number": 4,
+        "publishedAt": "2026-12-02",
+        "note": "Other names that repeated the title are taken out (D-124).",
+        "changes": [
+          {
+            "kind": "changed",
+            "record": "place-chogha-zanbil",
+            "recordKind": "entity",
+            "label": "Choga Zanbil",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "person-roxane",
+            "recordKind": "entity",
+            "label": "Roxane",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "person-peroz-iii",
+            "recordKind": "entity",
+            "label": "Peroz III",
             "spoilerLevel": 0
           }
         ]
@@ -2407,11 +2435,6 @@
       ],
       "spoilerLevel": 0,
       "names": [
-        {
-          "name": "Choga Zanbil",
-          "language": "en",
-          "kind": "alternative"
-        },
         {
           "name": "Dur-Untaš",
           "language": "en",
@@ -5391,11 +5414,6 @@
       ],
       "spoilerLevel": 0,
       "names": [
-        {
-          "name": "Roxane",
-          "language": "en",
-          "kind": "alternative"
-        },
         {
           "name": "Roshanak",
           "language": "en",
@@ -13010,13 +13028,6 @@
         "src-iranica-chinese-iranian-i"
       ],
       "spoilerLevel": 0,
-      "names": [
-        {
-          "name": "Peroz III",
-          "language": "en",
-          "kind": "alternative"
-        }
-      ],
       "facts": [
         {
           "fact": "born",

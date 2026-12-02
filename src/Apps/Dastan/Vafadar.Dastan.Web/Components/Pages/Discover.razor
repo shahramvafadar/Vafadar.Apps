@@ -220,10 +220,17 @@
     private ConnectionsChart? _chart;
     private static readonly IReadOnlyList<EntityId> _none = [];
 
+    // Which picture the start prefers (D-124): the project's own picture of a person first – made for Dastan to be
+    // looked at –, then a painting of a museum, a diagram made today last.
+    private static int Rank(MediaItem item) => item.Representation == MediaRepresentation.PresentDayExplanatoryDiagram
+        ? 2
+        : item.Rights.Status == RightsStatus.OriginalProjectContent ? 0 : 1;
+
     protected override void OnInitialized()
     {
         // A story to read from its first step: of the collection the site begins with, else of the first that
         // tells one. A picture: the first image of the library this visitor may see whose file is there.
+        var pictures = new List<(DastanSite Site, MediaItem Item)>();
         foreach (var site in Library.Collections)
         {
             if (Visitor.Of(site) is not { } seen)
@@ -235,8 +242,9 @@
             // such a one, the first that tells steps at all, with its words alone.
             if (seen.Stories.FirstOrDefault() is { } story && seen.Profile(story) is { } told && seen.Story(story) is { Steps.IsEmpty: false })
             {
-                var ownPicture = seen.Media.FirstOrDefault(item => item.Kind == MediaKind.Image && site.ContentFile(item.File) is not null);
-                if (_featured is null || (_featured.Value.Image is null && ownPicture is not null))
+                var ownPicture = seen.Media.Where(item => item.Kind == MediaKind.Image && site.ContentFile(item.File) is not null).OrderBy(Rank).FirstOrDefault();
+                if (_featured is null
+                    || (ownPicture is not null && (_featured.Value.Image is null || Rank(ownPicture) < Rank(_featured.Value.Image!))))
                 {
                     _featured = (site, told, $"{StoryAddress.Of(site, Visitor, story)}?step=1#reading", ownPicture);
                 }
@@ -244,14 +252,12 @@
 
             // A picture rather than a diagram made today (2026-12-01: an explanatory map of small words stood white
             // on the dark start, unreadable at the size of a card); a diagram only where the library has no other.
-            if ((_picture is null || _picture.Value.Item.Representation == MediaRepresentation.PresentDayExplanatoryDiagram)
-                && seen.Media.Where(item => item.Kind == MediaKind.Image && site.ContentFile(item.File) is not null)
-                    .OrderBy(item => item.Representation == MediaRepresentation.PresentDayExplanatoryDiagram)
-                    .FirstOrDefault(item => _picture is null || item.Representation != MediaRepresentation.PresentDayExplanatoryDiagram) is { } image)
-            {
-                _picture = (site, image);
-            }
+            // Not the picture the story to begin with already shows: the same picture twice on one page says nothing new.
+            pictures.AddRange(seen.Media.Where(item => item.Kind == MediaKind.Image && site.ContentFile(item.File) is not null).Select(item => (site, item)));
         }
+
+        _picture = pictures.Where(entry => entry.Item.Id != _featured?.Image?.Id).OrderBy(entry => Rank(entry.Item)).Cast<(DastanSite, MediaItem)?>().FirstOrDefault()
+            ?? pictures.OrderBy(entry => Rank(entry.Item)).Cast<(DastanSite, MediaItem)?>().FirstOrDefault();
 
         _comparison = Library.Comparisons.FirstOrDefault();
 

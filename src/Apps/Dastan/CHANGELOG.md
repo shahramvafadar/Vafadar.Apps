@@ -4,6 +4,7 @@ Changes a visitor or the owner can notice, newest first. Technical decisions are
 
 ## Unreleased
 
+- The start shows a picture made for Dastan with its story to begin with, and another one beside the other ways in.
 - Ten figures of the Shahnameh open with a picture made for Dastan: Rostam with Rakhsh, Zal under the wings of the
   Simorgh, Siavash riding out of the fire and seven more.
 - A chart of time no longer reaches to the present for a diagram or map drawn today; it shows the history alone.
@@ -12,8 +13,6 @@ Changes a visitor or the owner can notice, newest first. Technical decisions are
 - Titles are names: Bahram son of Bahram, Yazdegerd the Third, Peroz III and others no longer carry an explanation in
   their title; it stands under it.
 - A very long name is set smaller at the top of its page, so that it no longer fills the screen.
-- Ten figures of the Shahnameh – Rostam, Bahram Gur, Zal, the Simorgh, Siavash, Kay Kavus, Bizhan, Kay Khosrow,
-  Esfandiar and Bozorgmehr – open with a painting of them across the page.
 - The page of an important person can open with a wide picture and the name over it.
 - A graph on a tablet or a phone is first shown large enough to read, around the name in the middle.
 - On a map, places close together are one mark with their number, which makes the map larger there.

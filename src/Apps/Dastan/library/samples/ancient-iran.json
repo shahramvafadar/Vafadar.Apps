@@ -2341,11 +2341,6 @@
       "spoilerLevel": 0,
       "names": [
         {
-          "name": "Choga Zanbil",
-          "language": "en",
-          "kind": "alternative"
-        },
-        {
           "name": "Dur-Untaš",
           "language": "en",
           "kind": "former"
@@ -5324,11 +5319,6 @@
       ],
       "spoilerLevel": 0,
       "names": [
-        {
-          "name": "Roxane",
-          "language": "en",
-          "kind": "alternative"
-        },
         {
           "name": "Roshanak",
           "language": "en",
@@ -12943,13 +12933,6 @@
         "src-iranica-chinese-iranian-i"
       ],
       "spoilerLevel": 0,
-      "names": [
-        {
-          "name": "Peroz III",
-          "language": "en",
-          "kind": "alternative"
-        }
-      ],
       "facts": [
         {
           "fact": "born",

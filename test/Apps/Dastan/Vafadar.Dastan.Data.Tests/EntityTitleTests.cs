@@ -39,4 +39,25 @@ public sealed class EntityTitleTests
 
         Assert.True(wrong.Count == 0, "Titles that carry an explanation – it belongs to the summary:\n" + string.Join('\n', wrong));
     }
+
+    [Fact]
+    public void Another_name_of_a_record_of_the_library_is_not_its_title_again()
+    {
+        // The other names (D-119) are what else a record is called: the title repeated among them says nothing more.
+        var samples = Path.Combine(SampleFiles.App, "library", "samples");
+        var wrong = new List<string>();
+        foreach (var file in Directory.EnumerateFiles(samples, "*.json").Where(file => Path.GetFileName(file).Count(c => c == '.') == 1))
+        {
+            foreach (var entity in JsonNode.Parse(File.ReadAllText(file))!["entities"]!.AsArray())
+            {
+                var label = (string)entity!["label"]!;
+                if (entity["names"]?.AsArray().Any(name => (string?)name!["name"] == label) == true)
+                {
+                    wrong.Add($"{Path.GetFileName(file)}, {(string)entity["id"]!}: \"{label}\"");
+                }
+            }
+        }
+
+        Assert.True(wrong.Count == 0, "Records whose other names repeat their title:\n" + string.Join('\n', wrong));
+    }
 }

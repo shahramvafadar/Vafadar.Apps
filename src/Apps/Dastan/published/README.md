@@ -29,6 +29,8 @@ kinds.json      the list of kinds, and kinds.fa.json its Persian
   from the stage that first names it (D-121).
 * The next revision (2026-12-02) of eight Shahnameh collections: the ten wide heads show Dastan's own pictures, whose
   files lie in `media/` (D-123).
+* The next revision (2026-12-02) of three collections takes out other names that repeated the title; the captions of
+  the ten pictures in Persian name the site as Dastan (D-124).
 * Look at it as the public gets it:
 
   ```powershell
