@@ -88,10 +88,42 @@
       "label": "The Mauryas",
       "summary": "The dynasty of Chandragupta Maurya, who took the Nanda throne of Magadha and united the Indus and Ganges valleys; after Ashoka its empire declined.",
       "sourceIds": [
-        "src-livius-dynasty-maurya"
+        "src-livius-dynasty-maurya",
+        "src-britannica-magadha"
       ],
       "spoilerLevel": 0,
-      "facts": []
+      "facts": [
+        {
+          "fact": "founded",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 321,
+              "approximate": true
+            }
+          },
+          "sourceIds": [
+            "src-britannica-magadha"
+          ]
+        },
+        {
+          "fact": "dissolved",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 185,
+              "approximate": true
+            }
+          },
+          "sourceIds": [
+            "src-britannica-magadha"
+          ]
+        }
+      ]
     },
     {
       "id": "dynasty-kushan",
@@ -102,10 +134,49 @@
       "label": "The Kushans",
       "summary": "A ruling line descended from the Yuezhi, which ruled most of the northern Indian subcontinent, Afghanistan and parts of Central Asia in the first three centuries CE.",
       "sourceIds": [
-        "src-britannica-kushan-dynasty"
+        "src-britannica-kushan-dynasty",
+        "src-iranica-kushan-dynasty-i"
       ],
       "spoilerLevel": 0,
-      "facts": []
+      "facts": [
+        {
+          "fact": "founded",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1,
+              "approximate": true
+            }
+          },
+          "sourceIds": [
+            "src-iranica-kushan-dynasty-i"
+          ]
+        },
+        {
+          "fact": "dissolved",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 320,
+              "approximate": true
+            }
+          },
+          "sourceIds": [
+            "src-iranica-kushan-dynasty-i"
+          ]
+        },
+        {
+          "fact": "founder",
+          "entityId": "person-kujula-kadphises",
+          "sourceIds": [
+            "src-britannica-kushan-dynasty"
+          ]
+        }
+      ]
     },
     {
       "id": "dynasty-gupta",
@@ -943,6 +1014,2069 @@
           "entityId": "person-harsha"
         }
       ]
+    },
+    {
+      "id": "office-kushan-king",
+      "type": "Office",
+      "kinds": [
+        "kingship"
+      ],
+      "label": "Kushan king",
+      "summary": "The kingship of the Kushans, whose rulers styled themselves king of kings on their coins and inscriptions.",
+      "sourceIds": [
+        "src-iranica-kushan-dynasty-i"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "partOf",
+          "entityId": "dynasty-kushan"
+        }
+      ]
+    },
+    {
+      "id": "person-kujula-kadphises",
+      "type": "Person",
+      "kinds": [
+        "ruler"
+      ],
+      "label": "Kujula Kadphises",
+      "summary": "The Kushan chief who united the Yuezhi chiefdoms of Bactria under his own rule and took Kabul; Iranica takes him to have become king around the start of the common era and to have lived, past eighty, until nearly 50 CE.",
+      "sourceIds": [
+        "src-iranica-kushan-dynasty-i",
+        "src-britannica-kushan-dynasty"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "Qiu Jiuque",
+          "language": "en",
+          "kind": "alternative"
+        },
+        {
+          "name": "Kujula Kadphises I",
+          "language": "en",
+          "kind": "alternative"
+        }
+      ],
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "knownFor",
+          "text": "United the Yuezhi kingdom and founded Kushan rule."
+        }
+      ]
+    },
+    {
+      "id": "person-vima-takto",
+      "type": "Person",
+      "kinds": [
+        "ruler"
+      ],
+      "label": "Vima Takto",
+      "summary": "Grandfather of Kanishka the Great and a king by the Rabatak inscription; he may be the “Nameless King” of the coins styled Soter Megas, but the reading rests on damaged inscriptions and coins and is disputed.",
+      "sourceIds": [
+        "src-iranica-kushan-dynasty-i"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "Vima Taktu",
+          "language": "en",
+          "kind": "alternative"
+        },
+        {
+          "name": "Soter Megas",
+          "language": "en",
+          "kind": "title"
+        }
+      ],
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "knownFor",
+          "text": "Named as king in the genealogy of Kanishka."
+        }
+      ]
+    },
+    {
+      "id": "person-vima-kadphises",
+      "type": "Person",
+      "kinds": [
+        "ruler"
+      ],
+      "label": "Vima Kadphises",
+      "summary": "Kushan king whose unified copper and new gold coinage shows an undivided and prospering kingdom; his accession is not fixed precisely and is likely to have fallen around 100 CE.",
+      "sourceIds": [
+        "src-iranica-kushan-dynasty-i"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "knownFor",
+          "text": "Began the Kushan gold coinage."
+        }
+      ]
+    },
+    {
+      "id": "person-kanishka-i",
+      "type": "Person",
+      "kinds": [
+        "ruler"
+      ],
+      "label": "Kanishka I",
+      "summary": "The greatest Kushan king, a patron of Buddhism, whose capital was probably Peshawar. When he came to the throne is disputed: Britannica gives estimates between 78 and 144 CE and a reign of about 23 years; Iranica, following Falk, dates the start of his era to 127/8 CE.",
+      "sourceIds": [
+        "src-britannica-kanishka",
+        "src-iranica-kushan-dynasty-i"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "Kanishka the Great",
+          "language": "en",
+          "kind": "alternative"
+        },
+        {
+          "name": "Kaniska",
+          "language": "en",
+          "kind": "alternative"
+        }
+      ],
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "knownFor",
+          "text": "Patron of Buddhism under whom the Kushan kingdom reached its height."
+        }
+      ]
+    },
+    {
+      "id": "person-huvishka",
+      "type": "Person",
+      "kinds": [
+        "ruler"
+      ],
+      "label": "Huvishka",
+      "summary": "Kushan king after Kanishka I, with one of the richest coinages of any time; his inscriptions run, on Iranica’s reckoning, from 154/5 to 186/7 CE, a reign of thirty-two years.",
+      "sourceIds": [
+        "src-iranica-kushan-dynasty-i"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "knownFor",
+          "text": "His varied gold and copper coinage."
+        }
+      ]
+    },
+    {
+      "id": "person-vasudeva-i",
+      "type": "Person",
+      "kinds": [
+        "ruler"
+      ],
+      "label": "Vasudeva I",
+      "summary": "Kushan king whose reign lasted twenty-six years; his inscriptions at Mathura end in 224/5 CE, about when the Sasanians rose, and whether his death came before or after the Persian invasion is uncertain.",
+      "sourceIds": [
+        "src-iranica-kushan-dynasty-i"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "Vasudeva",
+          "language": "en",
+          "kind": "alternative"
+        }
+      ],
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "knownFor",
+          "text": "The last great Kushan king before the Sasanian conquest."
+        }
+      ]
+    },
+    {
+      "id": "person-kanishka-ii",
+      "type": "Person",
+      "kinds": [
+        "ruler"
+      ],
+      "label": "Kanishka II",
+      "summary": "Successor of Vasudeva I in the eastern lands left to the Kushans; he seems to have won some victories against the Persians and to have begun a second Kushan era a hundred years after Kanishka I’s.",
+      "sourceIds": [
+        "src-iranica-kushan-dynasty-i"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "knownFor",
+          "text": "Began the second Kushan era."
+        }
+      ]
+    },
+    {
+      "id": "person-vasishka",
+      "type": "Person",
+      "kinds": [
+        "ruler"
+      ],
+      "label": "Vasishka",
+      "summary": "Kushan king in the east after Kanishka II, named in four inscriptions; one at Mathura is of 250 CE, and his rule reached the Indus.",
+      "sourceIds": [
+        "src-iranica-kushan-dynasty-i"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "knownFor",
+          "text": "Named in inscriptions from Mathura to the Indus."
+        }
+      ]
+    },
+    {
+      "id": "person-kanishka-iii",
+      "type": "Person",
+      "kinds": [
+        "ruler"
+      ],
+      "label": "Kanishka III",
+      "summary": "Son of Vasishka, named in an inscription near the Indus of 267 CE, who is believed to have used the Roman title kaisara.",
+      "sourceIds": [
+        "src-iranica-kushan-dynasty-i"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "knownFor",
+          "text": "Named with the title kaisara in the Ara inscription."
+        }
+      ]
+    },
+    {
+      "id": "period-vedic",
+      "type": "Period",
+      "kinds": [
+        "era"
+      ],
+      "label": "The Vedic period",
+      "summary": "The age of the Vedas, the oldest religious texts of India, composed and handed down by word of mouth over about ten centuries from about the 15th to the 5th century BCE, after Indo-European-speaking peoples entered India about 1500 BCE.",
+      "sourceIds": [
+        "src-britannica-vedic-religion"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "began",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 1500,
+              "approximate": true
+            }
+          }
+        },
+        {
+          "fact": "ended",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 500
+            },
+            "latest": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 401
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "period-mahajanapadas",
+      "type": "Period",
+      "kinds": [
+        "era"
+      ],
+      "label": "The Mahajanapadas",
+      "summary": "The age of the sixteen “great states” of northern India that contended for supremacy from the end of the 7th century BCE, with which a systematic history of India begins; Magadha later rose over them. The sources read give no year for its end.",
+      "sourceIds": [
+        "src-britannica-uttar-pradesh-history",
+        "src-britannica-magadha"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "began",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 600,
+              "approximate": true
+            }
+          }
+        },
+        {
+          "fact": "ended",
+          "time": {
+            "kind": "unknown"
+          }
+        }
+      ]
+    },
+    {
+      "id": "region-magadha",
+      "type": "Region",
+      "kinds": [
+        "land",
+        "state"
+      ],
+      "label": "Magadha",
+      "summary": "Ancient kingdom in present-day west-central Bihar on the Ganges, the core of several larger kingdoms and empires – the Nandas, the Mauryas, the Guptas – from the 6th century BCE to the 8th century CE.",
+      "sourceIds": [
+        "src-britannica-magadha"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "partOf",
+          "entityId": "subject-ancient-india"
+        }
+      ]
+    },
+    {
+      "id": "office-king-of-magadha",
+      "type": "Office",
+      "kinds": [
+        "kingship"
+      ],
+      "label": "King of Magadha",
+      "summary": "The kingship of Magadha, held in turn by the Haryanka line and later dynasties.",
+      "sourceIds": [
+        "src-britannica-magadha"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "partOf",
+          "entityId": "region-magadha"
+        }
+      ]
+    },
+    {
+      "id": "person-bimbisara",
+      "type": "Person",
+      "kinds": [
+        "ruler"
+      ],
+      "label": "Bimbisara",
+      "summary": "King of Magadha of the Haryanka line, reigning about 543 to about 491 BCE, who added the kingdom of Anga to Magadha.",
+      "sourceIds": [
+        "src-britannica-magadha"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "knownFor",
+          "text": "Added Anga to Magadha."
+        }
+      ]
+    },
+    {
+      "id": "dynasty-shunga",
+      "type": "Dynasty",
+      "kinds": [
+        "rulingHouse"
+      ],
+      "label": "The Shungas",
+      "summary": "The ruling house founded by Pushyamitra about 185 BCE, which replaced the Mauryas; its history after Pushyamitra is largely uncertain, and by the Puranic tradition it ruled 112 years, ending about 73 BCE.",
+      "sourceIds": [
+        "src-britannica-shunga-dynasty"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "founded",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 185,
+              "approximate": true
+            }
+          }
+        },
+        {
+          "fact": "dissolved",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 73,
+              "approximate": true
+            }
+          }
+        },
+        {
+          "fact": "founder",
+          "entityId": "person-pushyamitra"
+        }
+      ]
+    },
+    {
+      "id": "office-shunga-king",
+      "type": "Office",
+      "kinds": [
+        "kingship"
+      ],
+      "label": "Shunga king",
+      "summary": "The kingship of the Shunga house, whose rule reached Pataliputra, Ayodhya and Vidisha.",
+      "sourceIds": [
+        "src-britannica-shunga-dynasty"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "partOf",
+          "entityId": "dynasty-shunga"
+        }
+      ]
+    },
+    {
+      "id": "person-pushyamitra",
+      "type": "Person",
+      "kinds": [
+        "ruler"
+      ],
+      "label": "Pushyamitra",
+      "summary": "A Brahman who killed the last Mauryan ruler at a military parade about 185 BCE, took royal power and founded the Shunga house; he fought the Indo-Greeks and ruled for roughly 36 years.",
+      "sourceIds": [
+        "src-britannica-shunga-dynasty"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "Pushyamitra Shunga",
+          "language": "en",
+          "kind": "alternative"
+        }
+      ],
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "knownFor",
+          "text": "Founder of the Shunga dynasty."
+        }
+      ]
+    },
+    {
+      "id": "person-agnimitra",
+      "type": "Person",
+      "kinds": [
+        "ruler"
+      ],
+      "label": "Agnimitra",
+      "summary": "Successor of Pushyamitra on the Shunga throne, of whom nothing substantial is known; he is the hero of Kalidasa’s play Malavikagnimitra.",
+      "sourceIds": [
+        "src-britannica-shunga-dynasty"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "knownFor",
+          "text": "Hero of Kalidasa’s play Malavikagnimitra."
+        }
+      ]
+    },
+    {
+      "id": "person-brihadratha",
+      "type": "Person",
+      "kinds": [
+        "ruler"
+      ],
+      "label": "Brihadratha",
+      "summary": "The last Mauryan ruler, killed by Pushyamitra at a military parade about 185 BCE.",
+      "sourceIds": [
+        "src-britannica-shunga-dynasty"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "knownFor",
+          "text": "Last ruler of the Mauryas."
+        }
+      ]
+    },
+    {
+      "id": "event-pushyamitra-overthrows-the-mauryas",
+      "type": "Event",
+      "kinds": [
+        "accession",
+        "death"
+      ],
+      "label": "Pushyamitra overthrows the Mauryas",
+      "summary": "About 185 BCE Pushyamitra killed Brihadratha, the last Mauryan ruler, during a military parade and took the throne, ending the Mauryan empire.",
+      "sourceIds": [
+        "src-britannica-shunga-dynasty",
+        "src-britannica-magadha"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "happened",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 185,
+              "approximate": true
+            }
+          }
+        },
+        {
+          "fact": "participant",
+          "entityId": "person-pushyamitra"
+        },
+        {
+          "fact": "participant",
+          "entityId": "person-brihadratha"
+        }
+      ]
+    },
+    {
+      "id": "government-hephthalites",
+      "type": "Government",
+      "kinds": [
+        "state"
+      ],
+      "label": "The Hephthalites",
+      "summary": "The second wave of “Hunnish” invaders, also called White Huns and named Hunas in Indian sources; around 510 their ruler Toramana won power over much of northern and western India.",
+      "sourceIds": [
+        "src-iranica-hephthalites"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "White Huns",
+          "language": "en",
+          "kind": "alternative"
+        },
+        {
+          "name": "Hunas",
+          "language": "en",
+          "kind": "alternative"
+        }
+      ],
+      "facts": []
+    },
+    {
+      "id": "office-hephthalite-king",
+      "type": "Office",
+      "kinds": [
+        "kingship"
+      ],
+      "label": "Hephthalite king",
+      "summary": "The kingship of the Hephthalite rulers in India and Afghanistan.",
+      "sourceIds": [
+        "src-iranica-hephthalites"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "partOf",
+          "entityId": "government-hephthalites"
+        }
+      ]
+    },
+    {
+      "id": "person-toramana",
+      "type": "Person",
+      "kinds": [
+        "ruler"
+      ],
+      "label": "Toramana",
+      "summary": "Hephthalite ruler who around 510 CE established his power over much of northern and western India; father of Mihirakula.",
+      "sourceIds": [
+        "src-iranica-hephthalites"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "knownFor",
+          "text": "Hephthalite conqueror of northern India."
+        }
+      ]
+    },
+    {
+      "id": "person-mihirakula",
+      "type": "Person",
+      "kinds": [
+        "ruler"
+      ],
+      "label": "Mihirakula",
+      "summary": "Son and successor of Toramana from about 525, notorious for his cruelty; defeated and captured by Yashodharman, he was released and ruled again in Kashmir until about 540.",
+      "sourceIds": [
+        "src-iranica-hephthalites"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "knownFor",
+          "text": "Hephthalite king remembered for his cruelty."
+        }
+      ]
+    },
+    {
+      "id": "event-huna-invasion-repelled",
+      "type": "Event",
+      "kinds": [
+        "war"
+      ],
+      "label": "Skandagupta repels the Hunas",
+      "summary": "In the last year of Kumaragupta, 454–455 CE, the Gupta empire faced a Hunnish invasion, which the crown prince Skandagupta drove back; as emperor he met further attacks with varying success.",
+      "sourceIds": [
+        "src-iranica-hephthalites"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "happened",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 454
+            },
+            "latest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 455
+            }
+          }
+        },
+        {
+          "fact": "participant",
+          "entityId": "person-skandagupta"
+        },
+        {
+          "fact": "participant",
+          "entityId": "person-kumaragupta"
+        }
+      ]
+    },
+    {
+      "id": "dynasty-pala",
+      "type": "Dynasty",
+      "kinds": [
+        "rulingHouse"
+      ],
+      "label": "The Palas",
+      "summary": "Ruling house of Bihar and Bengal from the 8th to the 12th century, founded by the chieftain Gopala in the mid-8th century; supporters of Buddhism, whose main capital seems to have been Mudgagiri (Munger).",
+      "sourceIds": [
+        "src-britannica-pala-dynasty"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "founded",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 750,
+              "approximate": true
+            }
+          }
+        },
+        {
+          "fact": "founder",
+          "entityId": "person-gopala"
+        }
+      ]
+    },
+    {
+      "id": "office-pala-king",
+      "type": "Office",
+      "kinds": [
+        "kingship"
+      ],
+      "label": "Pala king",
+      "summary": "The kingship of the Pala house of Bihar and Bengal.",
+      "sourceIds": [
+        "src-britannica-pala-dynasty"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "partOf",
+          "entityId": "dynasty-pala"
+        }
+      ]
+    },
+    {
+      "id": "person-gopala",
+      "type": "Person",
+      "kinds": [
+        "ruler"
+      ],
+      "label": "Gopala",
+      "summary": "Local chieftain who rose to power in the mid-8th century in a time of anarchy and founded the Pala house.",
+      "sourceIds": [
+        "src-britannica-pala-dynasty"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "knownFor",
+          "text": "Founder of the Pala dynasty."
+        }
+      ]
+    },
+    {
+      "id": "person-dharmapala",
+      "type": "Person",
+      "kinds": [
+        "ruler"
+      ],
+      "label": "Dharmapala",
+      "summary": "Pala king, reigning about 770 to 810, who greatly enlarged the kingdom and for a while held Kannauj.",
+      "sourceIds": [
+        "src-britannica-pala-dynasty"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "knownFor",
+          "text": "Enlarged the Pala kingdom."
+        }
+      ]
+    },
+    {
+      "id": "person-devapala",
+      "type": "Person",
+      "kinds": [
+        "ruler"
+      ],
+      "label": "Devapala",
+      "summary": "Pala king, reigning about 810 to 850, who kept the power of the house and raided into the north, the Deccan and the peninsula.",
+      "sourceIds": [
+        "src-britannica-pala-dynasty"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "knownFor",
+          "text": "Raids into the Deccan and the south."
+        }
+      ]
+    },
+    {
+      "id": "person-mahipala-i",
+      "type": "Person",
+      "kinds": [
+        "ruler"
+      ],
+      "label": "Mahipala I",
+      "summary": "Pala king, reigning about 988 to 1038, who restored the strength of the house and whose influence reached Varanasi.",
+      "sourceIds": [
+        "src-britannica-pala-dynasty"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "knownFor",
+          "text": "Restored Pala power."
+        }
+      ]
+    },
+    {
+      "id": "place-kannauj",
+      "type": "Place",
+      "kinds": [
+        "capital",
+        "city"
+      ],
+      "label": "Kannauj",
+      "summary": "City on the Ganges plain, Harsha’s capital, which the Gurjara-Pratiharas made their capital about 816 and which Palas and Rashtrakutas fought over; Mahmud of Ghazni took it in 1018.",
+      "sourceIds": [
+        "src-britannica-uttar-pradesh-history",
+        "src-britannica-gurjara-pratihara-dynasty",
+        "src-britannica-mahmud",
+        "src-geonames-1268011"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "Kanyakubja",
+          "language": "en",
+          "kind": "former"
+        }
+      ],
+      "facts": [
+        {
+          "fact": "partOf",
+          "entityId": "subject-ancient-india"
+        }
+      ],
+      "position": {
+        "latitude": 27.05528,
+        "longitude": 79.91889,
+        "precision": "approximate"
+      }
+    },
+    {
+      "id": "dynasty-gurjara-pratihara",
+      "type": "Dynasty",
+      "kinds": [
+        "rulingHouse"
+      ],
+      "label": "The Gurjara-Pratiharas",
+      "summary": "The line of Nagabhata, which ruled first at Ujjain and from about 816 at Kannauj from the 8th to the 11th century; at its height under Mihira Bhoja and Mahendrapala it rivalled the Guptas in extent, and Mahmud of Ghazni drove its last important king from Kannauj in 1018.",
+      "sourceIds": [
+        "src-britannica-gurjara-pratihara-dynasty"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "The Pratiharas",
+          "language": "en",
+          "kind": "alternative"
+        }
+      ],
+      "facts": [
+        {
+          "fact": "seat",
+          "entityId": "place-kannauj"
+        },
+        {
+          "fact": "founder",
+          "entityId": "person-nagabhata-i"
+        }
+      ]
+    },
+    {
+      "id": "office-pratihara-king",
+      "type": "Office",
+      "kinds": [
+        "kingship"
+      ],
+      "label": "Pratihara king",
+      "summary": "The kingship of the Gurjara-Pratihara line of Nagabhata.",
+      "sourceIds": [
+        "src-britannica-gurjara-pratihara-dynasty"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "partOf",
+          "entityId": "dynasty-gurjara-pratihara"
+        }
+      ]
+    },
+    {
+      "id": "person-nagabhata-i",
+      "type": "Person",
+      "kinds": [
+        "ruler"
+      ],
+      "label": "Nagabhata I",
+      "summary": "Founder of the later Pratihara line in the 8th century, who appears to have ruled in Malwa.",
+      "sourceIds": [
+        "src-britannica-gurjara-pratihara-dynasty"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "knownFor",
+          "text": "Founder of the Pratihara line of Kannauj."
+        }
+      ]
+    },
+    {
+      "id": "person-nagabhata-ii",
+      "type": "Person",
+      "kinds": [
+        "ruler"
+      ],
+      "label": "Nagabhata II",
+      "summary": "Pratihara king who about 816 took Kannauj from a protégé of the Pala Dharmapala, became the strongest ruler of northern India and made Kannauj his capital; his son Ramabhadra followed him about 833.",
+      "sourceIds": [
+        "src-britannica-gurjara-pratihara-dynasty"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "knownFor",
+          "text": "Made Kannauj the Pratihara capital."
+        }
+      ]
+    },
+    {
+      "id": "person-ramabhadra",
+      "type": "Person",
+      "kinds": [
+        "ruler"
+      ],
+      "label": "Ramabhadra",
+      "summary": "Son of Nagabhata II, Pratihara king from about 833 for a brief reign, followed by his son Mihira Bhoja about 836.",
+      "sourceIds": [
+        "src-britannica-gurjara-pratihara-dynasty"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "knownFor",
+          "text": "Brief reign between Nagabhata II and Mihira Bhoja."
+        }
+      ]
+    },
+    {
+      "id": "person-mihira-bhoja",
+      "type": "Person",
+      "kinds": [
+        "ruler"
+      ],
+      "label": "Mihira Bhoja",
+      "summary": "Son of Ramabhadra, Pratihara king from about 836, under whom the empire reached its peak of prosperity and power.",
+      "sourceIds": [
+        "src-britannica-gurjara-pratihara-dynasty"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "Bhoja",
+          "language": "en",
+          "kind": "alternative"
+        }
+      ],
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "knownFor",
+          "text": "The Pratihara empire at its height."
+        }
+      ]
+    },
+    {
+      "id": "person-mahendrapala",
+      "type": "Person",
+      "kinds": [
+        "ruler"
+      ],
+      "label": "Mahendrapala",
+      "summary": "Successor of Mihira Bhoja, Pratihara king about 890 to 910, whose empire reached from Gujarat and Kathiawar to northern Bengal; after his death the succession is obscure.",
+      "sourceIds": [
+        "src-britannica-gurjara-pratihara-dynasty",
+        "src-britannica-pala-dynasty"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "knownFor",
+          "text": "Ruled from Gujarat to northern Bengal."
+        }
+      ]
+    },
+    {
+      "id": "person-rajyapala",
+      "type": "Person",
+      "kinds": [
+        "ruler"
+      ],
+      "label": "Rajyapala",
+      "summary": "The last important Pratihara king, whom Mahmud of Ghazni drove from Kannauj in 1018; he was later killed by the forces of the Chandela king Vidyadhara.",
+      "sourceIds": [
+        "src-britannica-gurjara-pratihara-dynasty"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "knownFor",
+          "text": "Lost Kannauj to Mahmud of Ghazni."
+        }
+      ]
+    },
+    {
+      "id": "event-nagabhata-ii-takes-kannauj",
+      "type": "Event",
+      "kinds": [
+        "conquest"
+      ],
+      "label": "Nagabhata II takes Kannauj",
+      "summary": "About 816 the Pratihara Nagabhata II invaded the Ganges plain and took Kannauj from its king Chakrayudha, a protégé of the Pala Dharmapala, and made it his capital.",
+      "sourceIds": [
+        "src-britannica-gurjara-pratihara-dynasty"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "happened",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 816,
+              "approximate": true
+            }
+          }
+        },
+        {
+          "fact": "where",
+          "entityId": "place-kannauj"
+        },
+        {
+          "fact": "participant",
+          "entityId": "person-nagabhata-ii"
+        }
+      ]
+    },
+    {
+      "id": "dynasty-rashtrakuta",
+      "type": "Dynasty",
+      "kinds": [
+        "rulingHouse"
+      ],
+      "label": "The Rashtrakutas",
+      "summary": "Hindu ruling house of the Deccan from about 755 to 975, whose empire reached from Malwa to Kanchi; a Muslim traveller counted its king among the four great rulers of the world.",
+      "sourceIds": [
+        "src-britannica-rashtrakuta-dynasty"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "founded",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 755,
+              "approximate": true
+            }
+          }
+        },
+        {
+          "fact": "dissolved",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 975,
+              "approximate": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "office-rashtrakuta-king",
+      "type": "Office",
+      "kinds": [
+        "kingship"
+      ],
+      "label": "Rashtrakuta king",
+      "summary": "The kingship of the Rashtrakuta house of the Deccan.",
+      "sourceIds": [
+        "src-britannica-rashtrakuta-dynasty"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "partOf",
+          "entityId": "dynasty-rashtrakuta"
+        }
+      ]
+    },
+    {
+      "id": "person-krishna-i",
+      "type": "Person",
+      "kinds": [
+        "ruler"
+      ],
+      "label": "Krishna I",
+      "summary": "Rashtrakuta king, reigning about 756 to 773, who built the rock-cut temple of Kailasa at Ellora.",
+      "sourceIds": [
+        "src-britannica-rashtrakuta-dynasty"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "knownFor",
+          "text": "Built the Kailasa temple at Ellora."
+        }
+      ]
+    },
+    {
+      "id": "person-amoghavarsha-i",
+      "type": "Person",
+      "kinds": [
+        "ruler",
+        "poet"
+      ],
+      "label": "Amoghavarsha I",
+      "summary": "Rashtrakuta king from about 814 to 878, author of part of the Kavirajamarga, the earliest known Kannada poem.",
+      "sourceIds": [
+        "src-britannica-rashtrakuta-dynasty"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "knownFor",
+          "text": "Part-author of the earliest known Kannada poem."
+        }
+      ]
+    },
+    {
+      "id": "person-krishna-ii",
+      "type": "Person",
+      "kinds": [
+        "ruler"
+      ],
+      "label": "Krishna II",
+      "summary": "Rashtrakuta king from 878, who won back Gujarat but failed to retake Vengi; grandfather of Indra III.",
+      "sourceIds": [
+        "src-britannica-rashtrakuta-dynasty"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "knownFor",
+          "text": "Won back Gujarat."
+        }
+      ]
+    },
+    {
+      "id": "person-indra-iii",
+      "type": "Person",
+      "kinds": [
+        "ruler"
+      ],
+      "label": "Indra III",
+      "summary": "Rashtrakuta king from 914, grandson of Krishna II, who took and sacked Kannauj about 916 and brought the house to its peak.",
+      "sourceIds": [
+        "src-britannica-rashtrakuta-dynasty",
+        "src-britannica-gurjara-pratihara-dynasty"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "knownFor",
+          "text": "Sacked Kannauj."
+        }
+      ]
+    },
+    {
+      "id": "event-indra-iii-sacks-kannauj",
+      "type": "Event",
+      "kinds": [
+        "conquest"
+      ],
+      "label": "Indra III sacks Kannauj",
+      "summary": "About 916 the Rashtrakuta king Indra III led a great raid from the Deccan and sacked Kannauj, weakening the Pratiharas for good.",
+      "sourceIds": [
+        "src-britannica-gurjara-pratihara-dynasty",
+        "src-britannica-rashtrakuta-dynasty"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "happened",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 916,
+              "approximate": true
+            }
+          }
+        },
+        {
+          "fact": "where",
+          "entityId": "place-kannauj"
+        },
+        {
+          "fact": "participant",
+          "entityId": "person-indra-iii"
+        }
+      ]
+    },
+    {
+      "id": "dynasty-chola",
+      "type": "Dynasty",
+      "kinds": [
+        "rulingHouse"
+      ],
+      "label": "The Cholas",
+      "summary": "Tamil ruling house of the Kaveri valley of unknown antiquity, older than the early Sangam poems; from Vijayalaya in the 9th century it grew into an empire that under Rajaraja I and Rajendra I reached Sri Lanka, the Ganges and the Malay lands. Its chronology is difficult.",
+      "sourceIds": [
+        "src-britannica-chola-dynasty"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "founded",
+          "time": {
+            "kind": "unknown"
+          }
+        }
+      ]
+    },
+    {
+      "id": "office-chola-king",
+      "type": "Office",
+      "kinds": [
+        "kingship"
+      ],
+      "label": "Chola king",
+      "summary": "The kingship of the Chola house, whose kings bore the titles Parakesharivarman and Rajakesharivarman in turn.",
+      "sourceIds": [
+        "src-britannica-chola-dynasty"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "partOf",
+          "entityId": "dynasty-chola"
+        }
+      ]
+    },
+    {
+      "id": "person-vijayalaya",
+      "type": "Person",
+      "kinds": [
+        "ruler"
+      ],
+      "label": "Vijayalaya",
+      "summary": "Chola king, reigning about 850 to 870, who began taking over the land of the Pallavas.",
+      "sourceIds": [
+        "src-britannica-chola-dynasty"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "knownFor",
+          "text": "Began the rise of the Chola empire."
+        }
+      ]
+    },
+    {
+      "id": "person-aditya-i",
+      "type": "Person",
+      "kinds": [
+        "ruler"
+      ],
+      "label": "Aditya I",
+      "summary": "Chola king, reigning about 870 to 907, who extended the occupation of the Pallava lands.",
+      "sourceIds": [
+        "src-britannica-chola-dynasty"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "knownFor",
+          "text": "Extended Chola rule over the Pallava lands."
+        }
+      ]
+    },
+    {
+      "id": "person-parantaka-i",
+      "type": "Person",
+      "kinds": [
+        "ruler"
+      ],
+      "label": "Parantaka I",
+      "summary": "Chola king from 907 to about 955, the destroyer of Madurai, who united the lands of the Cholas and the Pandyas between 926 and 942.",
+      "sourceIds": [
+        "src-britannica-chola-dynasty"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "knownFor",
+          "text": "United the Chola and Pandya lands."
+        }
+      ]
+    },
+    {
+      "id": "person-rajaraja-i",
+      "type": "Person",
+      "kinds": [
+        "ruler"
+      ],
+      "label": "Rajaraja I",
+      "summary": "Chola king from 985 to 1014, who took Kerala and northern Sri Lanka by 996 and built the great Brihadishvara temple at Thanjavur with the booty.",
+      "sourceIds": [
+        "src-britannica-chola-dynasty"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "knownFor",
+          "text": "Built the Brihadishvara temple at Thanjavur."
+        }
+      ]
+    },
+    {
+      "id": "person-rajendra-i",
+      "type": "Person",
+      "kinds": [
+        "ruler"
+      ],
+      "label": "Rajendra I",
+      "summary": "Son of Rajaraja I, Chola king from 1014 to 1044, who completed the conquest of Sri Lanka, sent an expedition to the Ganges in 1023 and founded the new capital Gangaikondacholapuram.",
+      "sourceIds": [
+        "src-britannica-chola-dynasty"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "Rajendracola Deva I",
+          "language": "en",
+          "kind": "alternative"
+        }
+      ],
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "knownFor",
+          "text": "The Chola expedition to the Ganges."
+        }
+      ]
+    },
+    {
+      "id": "event-rajendra-expedition-to-the-ganges",
+      "type": "Event",
+      "kinds": [
+        "war"
+      ],
+      "label": "Rajendra I’s expedition to the Ganges",
+      "summary": "In 1023 Rajendra I sent an army north that reached the Ganges and brought its water back to his new capital, Gangaikondacholapuram.",
+      "sourceIds": [
+        "src-britannica-chola-dynasty"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "happened",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1023
+            }
+          }
+        },
+        {
+          "fact": "participant",
+          "entityId": "person-rajendra-i"
+        }
+      ]
+    },
+    {
+      "id": "person-mahmud-of-ghazni",
+      "type": "Person",
+      "kinds": [
+        "ruler"
+      ],
+      "label": "Mahmud of Ghazni",
+      "summary": "Sultan of Ghazna from 998 to 1030, son of Sebüktigin, who led about seventeen expeditions into India between 1001 and 1026, from the Punjab to Kannauj and, in his last, to Somnath.",
+      "sourceIds": [
+        "src-britannica-mahmud"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "Mahmud of Ghazna",
+          "language": "en",
+          "kind": "alternative"
+        }
+      ],
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 971
+            }
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1030
+            }
+          }
+        },
+        {
+          "fact": "knownFor",
+          "text": "His campaigns in India."
+        }
+      ]
+    },
+    {
+      "id": "person-jaipal",
+      "type": "Person",
+      "kinds": [
+        "ruler"
+      ],
+      "label": "Jaipal",
+      "summary": "Ruler of the Punjab and Mahmud’s chief opponent in northern India, defeated near Peshawar in 1001; after his release he abdicated for his son Anandpal and burnt himself on his own pyre.",
+      "sourceIds": [
+        "src-britannica-mahmud"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "knownFor",
+          "text": "Fought Mahmud of Ghazni in 1001."
+        }
+      ]
+    },
+    {
+      "id": "person-anandpal",
+      "type": "Person",
+      "kinds": [
+        "ruler"
+      ],
+      "label": "Anandpal",
+      "summary": "Son of Jaipal, who gathered the rajas of India against Mahmud and was defeated between Und and Peshawar in 1008.",
+      "sourceIds": [
+        "src-britannica-mahmud"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "knownFor",
+          "text": "Led the Indian allies against Mahmud in 1008."
+        }
+      ]
+    },
+    {
+      "id": "event-mahmud-campaigns-in-india",
+      "type": "Event",
+      "kinds": [
+        "war"
+      ],
+      "label": "Mahmud’s campaigns in India",
+      "summary": "Mahmud of Ghazni is said to have vowed to invade India every year and led about seventeen expeditions, the first large one in 1001 and the last ending in 1026 at Somnath in Gujarat.",
+      "sourceIds": [
+        "src-britannica-mahmud"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "happened",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1001
+            },
+            "latest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1026
+            }
+          }
+        },
+        {
+          "fact": "participant",
+          "entityId": "person-mahmud-of-ghazni"
+        }
+      ]
+    },
+    {
+      "id": "event-mahmud-defeats-jaipal",
+      "type": "Event",
+      "kinds": [
+        "battle"
+      ],
+      "label": "Mahmud defeats Jaipal",
+      "summary": "In 1001 Mahmud with 15,000 horsemen defeated Jaipal’s larger army with its elephants in a battle near Peshawar and took him captive.",
+      "sourceIds": [
+        "src-britannica-mahmud"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "happened",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1001
+            }
+          }
+        },
+        {
+          "fact": "where",
+          "entityId": "place-peshawar"
+        },
+        {
+          "fact": "participant",
+          "entityId": "person-mahmud-of-ghazni"
+        },
+        {
+          "fact": "participant",
+          "entityId": "person-jaipal"
+        }
+      ]
+    },
+    {
+      "id": "event-mahmud-defeats-anandpal",
+      "type": "Event",
+      "kinds": [
+        "battle"
+      ],
+      "label": "Mahmud defeats Anandpal",
+      "summary": "In 1008 the armies of Mahmud and of Anandpal’s Indian allies faced each other between Und and Peshawar for forty days; when Anandpal’s elephant fled, his army broke, and the victory opened the heart of India to Mahmud.",
+      "sourceIds": [
+        "src-britannica-mahmud"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "happened",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1008
+            }
+          }
+        },
+        {
+          "fact": "participant",
+          "entityId": "person-mahmud-of-ghazni"
+        },
+        {
+          "fact": "participant",
+          "entityId": "person-anandpal"
+        }
+      ]
+    },
+    {
+      "id": "event-mahmud-takes-kannauj",
+      "type": "Event",
+      "kinds": [
+        "conquest"
+      ],
+      "label": "Mahmud takes Kannauj",
+      "summary": "In 1018 Mahmud of Ghazni took the wealthy city of Kannauj and drove out the last important Pratihara king, Rajyapala.",
+      "sourceIds": [
+        "src-britannica-mahmud",
+        "src-britannica-gurjara-pratihara-dynasty"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "happened",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1018
+            }
+          }
+        },
+        {
+          "fact": "where",
+          "entityId": "place-kannauj"
+        },
+        {
+          "fact": "participant",
+          "entityId": "person-mahmud-of-ghazni"
+        },
+        {
+          "fact": "participant",
+          "entityId": "person-rajyapala"
+        }
+      ]
+    },
+    {
+      "id": "place-peshawar",
+      "type": "Place",
+      "kinds": [
+        "city"
+      ],
+      "label": "Peshawar",
+      "summary": "City in present-day Pakistan, probably the capital of the Kushan king Kanishka I; near it Mahmud of Ghazni defeated Jaipal in 1001.",
+      "sourceIds": [
+        "src-britannica-kanishka",
+        "src-britannica-mahmud",
+        "src-geonames-1168197"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "Purusapura",
+          "language": "en",
+          "kind": "former"
+        }
+      ],
+      "facts": [
+        {
+          "fact": "partOf",
+          "entityId": "subject-ancient-india"
+        }
+      ],
+      "position": {
+        "latitude": 34.00806,
+        "longitude": 71.57861,
+        "precision": "approximate"
+      }
     }
   ],
   "relations": [
@@ -1995,6 +4129,2536 @@
         "kind": "outside_the_story",
         "eventIds": []
       }
+    },
+    {
+      "id": "relation-kujula-kadphises-holder-of-kushan-king",
+      "from": "person-kujula-kadphises",
+      "to": "office-kushan-king",
+      "type": "holderOf",
+      "directionality": "directed",
+      "label": "King",
+      "sourceIds": [
+        "src-iranica-kushan-dynasty-i",
+        "src-britannica-kushan-dynasty"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "note": "Iranica’s estimate: he probably became king of the Tochari around the start of the common era and could have lived until nearly 50 CE; the Chinese annals say only that he died past eighty.",
+      "time": {
+        "kind": "period",
+        "start": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 1,
+            "approximate": true
+          }
+        },
+        "end": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 50,
+            "approximate": true
+          }
+        },
+        "continuity": "notAsserted"
+      },
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-kujula-kadphises-founder-of-kushan",
+      "from": "person-kujula-kadphises",
+      "to": "dynasty-kushan",
+      "type": "founderOf",
+      "directionality": "directed",
+      "label": "Founder of",
+      "sourceIds": [
+        "src-britannica-kushan-dynasty"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-kujula-kadphises-member-of-kushan",
+      "from": "person-kujula-kadphises",
+      "to": "dynasty-kushan",
+      "type": "memberOf",
+      "directionality": "directed",
+      "label": "Member of the house",
+      "sourceIds": [
+        "src-iranica-kushan-dynasty-i"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-vima-takto-holder-of-kushan-king",
+      "from": "person-vima-takto",
+      "to": "office-kushan-king",
+      "type": "holderOf",
+      "directionality": "directed",
+      "label": "King",
+      "sourceIds": [
+        "src-iranica-kushan-dynasty-i"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "note": "The Rabatak inscription calls him king; whether he is the “Nameless King” Soter Megas is inferred from a damaged coin and is questioned by several scholars. No years are given.",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-vima-takto-member-of-kushan",
+      "from": "person-vima-takto",
+      "to": "dynasty-kushan",
+      "type": "memberOf",
+      "directionality": "directed",
+      "label": "Member of the house",
+      "sourceIds": [
+        "src-iranica-kushan-dynasty-i"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-vima-kadphises-holder-of-kushan-king",
+      "from": "person-vima-kadphises",
+      "to": "office-kushan-king",
+      "type": "holderOf",
+      "directionality": "directed",
+      "label": "King",
+      "sourceIds": [
+        "src-iranica-kushan-dynasty-i"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "note": "Iranica: his accession is not precisely fixed and is likely to have fallen around 100 CE.",
+      "time": {
+        "kind": "period",
+        "start": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 100,
+            "approximate": true
+          }
+        },
+        "end": {
+          "state": "unknown"
+        },
+        "continuity": "notAsserted"
+      },
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-vima-kadphises-successor-of-vima-takto",
+      "from": "person-vima-kadphises",
+      "to": "person-vima-takto",
+      "type": "successorOf",
+      "directionality": "directed",
+      "label": "Successor of",
+      "sourceIds": [
+        "src-iranica-kushan-dynasty-i"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "note": "Iranica calls Vima Kadphises’s the next reign after the uncertain succession to Kujula and the uncertain Vima Takto.",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-vima-kadphises-member-of-kushan",
+      "from": "person-vima-kadphises",
+      "to": "dynasty-kushan",
+      "type": "memberOf",
+      "directionality": "directed",
+      "label": "Member of the house",
+      "sourceIds": [
+        "src-iranica-kushan-dynasty-i"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-kanishka-i-holder-of-kushan-king",
+      "from": "person-kanishka-i",
+      "to": "office-kushan-king",
+      "type": "holderOf",
+      "directionality": "directed",
+      "label": "King",
+      "sourceIds": [
+        "src-britannica-kanishka",
+        "src-iranica-kushan-dynasty-i"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "length": {
+        "value": 23,
+        "unit": "years"
+      },
+      "note": "The sources differ: Britannica gives estimates of his accession between 78 and 144 CE and a reign believed to have lasted 23 years; Iranica takes Falk’s reading that his era began in 127/8 CE, with his inscriptions running to 149/50 CE.",
+      "time": {
+        "kind": "period",
+        "start": {
+          "state": "between",
+          "earliest": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 78
+          },
+          "latest": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 144
+          }
+        },
+        "end": {
+          "state": "unknown"
+        },
+        "continuity": "notAsserted"
+      },
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-kanishka-i-successor-of-vima-kadphises",
+      "from": "person-kanishka-i",
+      "to": "person-vima-kadphises",
+      "type": "successorOf",
+      "directionality": "directed",
+      "label": "Successor of",
+      "sourceIds": [
+        "src-iranica-kushan-dynasty-i"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-kanishka-i-member-of-kushan",
+      "from": "person-kanishka-i",
+      "to": "dynasty-kushan",
+      "type": "memberOf",
+      "directionality": "directed",
+      "label": "Member of the house",
+      "sourceIds": [
+        "src-britannica-kanishka"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-peshawar-capital-of-kushan",
+      "from": "place-peshawar",
+      "to": "dynasty-kushan",
+      "type": "capitalOf",
+      "directionality": "directed",
+      "label": "Capital of",
+      "sourceIds": [
+        "src-britannica-kanishka"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "note": "Britannica: probably the capital of Kanishka I.",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-huvishka-holder-of-kushan-king",
+      "from": "person-huvishka",
+      "to": "office-kushan-king",
+      "type": "holderOf",
+      "directionality": "directed",
+      "label": "King",
+      "sourceIds": [
+        "src-iranica-kushan-dynasty-i"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "length": {
+        "value": 32,
+        "unit": "years"
+      },
+      "note": "The years of his inscriptions, converted by Iranica from the era of Kanishka on Falk’s reckoning; other reckonings of that era give other years.",
+      "time": {
+        "kind": "period",
+        "start": {
+          "state": "between",
+          "earliest": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 154
+          },
+          "latest": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 155
+          }
+        },
+        "end": {
+          "state": "between",
+          "earliest": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 186
+          },
+          "latest": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 187
+          }
+        },
+        "continuity": "notAsserted"
+      },
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-huvishka-member-of-kushan",
+      "from": "person-huvishka",
+      "to": "dynasty-kushan",
+      "type": "memberOf",
+      "directionality": "directed",
+      "label": "Member of the house",
+      "sourceIds": [
+        "src-iranica-kushan-dynasty-i"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-vasudeva-i-holder-of-kushan-king",
+      "from": "person-vasudeva-i",
+      "to": "office-kushan-king",
+      "type": "holderOf",
+      "directionality": "directed",
+      "label": "King",
+      "sourceIds": [
+        "src-iranica-kushan-dynasty-i"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "length": {
+        "value": 26,
+        "unit": "years"
+      },
+      "note": "The years of his inscriptions on Iranica’s reckoning: from 189/90 or 193/4 to 224/5 CE.",
+      "time": {
+        "kind": "period",
+        "start": {
+          "state": "between",
+          "earliest": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 189
+          },
+          "latest": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 194
+          }
+        },
+        "end": {
+          "state": "between",
+          "earliest": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 224
+          },
+          "latest": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 225
+          }
+        },
+        "continuity": "notAsserted"
+      },
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-vasudeva-i-successor-of-huvishka",
+      "from": "person-vasudeva-i",
+      "to": "person-huvishka",
+      "type": "successorOf",
+      "directionality": "directed",
+      "label": "Successor of",
+      "sourceIds": [
+        "src-iranica-kushan-dynasty-i"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-vasudeva-i-member-of-kushan",
+      "from": "person-vasudeva-i",
+      "to": "dynasty-kushan",
+      "type": "memberOf",
+      "directionality": "directed",
+      "label": "Member of the house",
+      "sourceIds": [
+        "src-iranica-kushan-dynasty-i"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-kanishka-ii-holder-of-kushan-king",
+      "from": "person-kanishka-ii",
+      "to": "office-kushan-king",
+      "type": "holderOf",
+      "directionality": "directed",
+      "label": "King",
+      "sourceIds": [
+        "src-iranica-kushan-dynasty-i"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "note": "No years of his reign are given; he is taken to have begun the second Kushan era, which Iranica puts at 227/8 CE.",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-kanishka-ii-successor-of-vasudeva-i",
+      "from": "person-kanishka-ii",
+      "to": "person-vasudeva-i",
+      "type": "successorOf",
+      "directionality": "directed",
+      "label": "Successor of",
+      "sourceIds": [
+        "src-iranica-kushan-dynasty-i"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-kanishka-ii-member-of-kushan",
+      "from": "person-kanishka-ii",
+      "to": "dynasty-kushan",
+      "type": "memberOf",
+      "directionality": "directed",
+      "label": "Member of the house",
+      "sourceIds": [
+        "src-iranica-kushan-dynasty-i"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-vasishka-holder-of-kushan-king",
+      "from": "person-vasishka",
+      "to": "office-kushan-king",
+      "type": "holderOf",
+      "directionality": "directed",
+      "label": "King",
+      "sourceIds": [
+        "src-iranica-kushan-dynasty-i"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "note": "Known from inscriptions of years 24 to 28 of the second Kushan era; Iranica converts the first to 250 CE.",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-vasishka-successor-of-kanishka-ii",
+      "from": "person-vasishka",
+      "to": "person-kanishka-ii",
+      "type": "successorOf",
+      "directionality": "directed",
+      "label": "Successor of",
+      "sourceIds": [
+        "src-iranica-kushan-dynasty-i"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-vasishka-member-of-kushan",
+      "from": "person-vasishka",
+      "to": "dynasty-kushan",
+      "type": "memberOf",
+      "directionality": "directed",
+      "label": "Member of the house",
+      "sourceIds": [
+        "src-iranica-kushan-dynasty-i"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-vasishka-parent-of-kanishka-iii",
+      "from": "person-vasishka",
+      "to": "person-kanishka-iii",
+      "type": "parentOf",
+      "directionality": "directed",
+      "label": "Father of",
+      "sourceIds": [
+        "src-iranica-kushan-dynasty-i"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-kanishka-iii-holder-of-kushan-king",
+      "from": "person-kanishka-iii",
+      "to": "office-kushan-king",
+      "type": "holderOf",
+      "directionality": "directed",
+      "label": "King",
+      "sourceIds": [
+        "src-iranica-kushan-dynasty-i"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "note": "Known from the Ara inscription of year 41 of the second Kushan era, 267 CE on Iranica’s reckoning.",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-kanishka-iii-member-of-kushan",
+      "from": "person-kanishka-iii",
+      "to": "dynasty-kushan",
+      "type": "memberOf",
+      "directionality": "directed",
+      "label": "Member of the house",
+      "sourceIds": [
+        "src-iranica-kushan-dynasty-i"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-bimbisara-holder-of-king-of-magadha",
+      "from": "person-bimbisara",
+      "to": "office-king-of-magadha",
+      "type": "holderOf",
+      "directionality": "directed",
+      "label": "King",
+      "sourceIds": [
+        "src-britannica-magadha"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "time": {
+        "kind": "period",
+        "start": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "beforeCommonEra",
+            "year": 543,
+            "approximate": true
+          }
+        },
+        "end": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "beforeCommonEra",
+            "year": 491,
+            "approximate": true
+          }
+        },
+        "continuity": "notAsserted"
+      },
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-pushyamitra-holder-of-shunga-king",
+      "from": "person-pushyamitra",
+      "to": "office-shunga-king",
+      "type": "holderOf",
+      "directionality": "directed",
+      "label": "King",
+      "sourceIds": [
+        "src-britannica-shunga-dynasty"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "length": {
+        "value": 36,
+        "unit": "years",
+        "approximate": true
+      },
+      "time": {
+        "kind": "period",
+        "start": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "beforeCommonEra",
+            "year": 185,
+            "approximate": true
+          }
+        },
+        "end": {
+          "state": "unknown"
+        },
+        "continuity": "notAsserted"
+      },
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-pushyamitra-founder-of-shunga",
+      "from": "person-pushyamitra",
+      "to": "dynasty-shunga",
+      "type": "founderOf",
+      "directionality": "directed",
+      "label": "Founder of",
+      "sourceIds": [
+        "src-britannica-shunga-dynasty"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-pushyamitra-member-of-shunga",
+      "from": "person-pushyamitra",
+      "to": "dynasty-shunga",
+      "type": "memberOf",
+      "directionality": "directed",
+      "label": "Member of the house",
+      "sourceIds": [
+        "src-britannica-shunga-dynasty"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-pushyamitra-participant-in-pushyamitra-overthrows-the-mauryas",
+      "from": "person-pushyamitra",
+      "to": "event-pushyamitra-overthrows-the-mauryas",
+      "type": "participantIn",
+      "directionality": "directed",
+      "label": "Took part in",
+      "sourceIds": [
+        "src-britannica-shunga-dynasty"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-brihadratha-participant-in-pushyamitra-overthrows-the-mauryas",
+      "from": "person-brihadratha",
+      "to": "event-pushyamitra-overthrows-the-mauryas",
+      "type": "participantIn",
+      "directionality": "directed",
+      "label": "Took part in",
+      "sourceIds": [
+        "src-britannica-shunga-dynasty"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-brihadratha-holder-of-mauryan-emperor",
+      "from": "person-brihadratha",
+      "to": "office-mauryan-emperor",
+      "type": "holderOf",
+      "directionality": "directed",
+      "label": "Emperor",
+      "sourceIds": [
+        "src-britannica-shunga-dynasty"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "note": "Britannica names him the last Mauryan ruler, killed when Pushyamitra founded his house about 185 BCE; when his reign began is not given.",
+      "time": {
+        "kind": "period",
+        "start": {
+          "state": "unknown"
+        },
+        "end": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "beforeCommonEra",
+            "year": 185,
+            "approximate": true
+          }
+        },
+        "continuity": "notAsserted"
+      },
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-brihadratha-member-of-maurya",
+      "from": "person-brihadratha",
+      "to": "dynasty-maurya",
+      "type": "memberOf",
+      "directionality": "directed",
+      "label": "Member of the house",
+      "sourceIds": [
+        "src-britannica-shunga-dynasty"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-pushyamitra-successor-of-brihadratha",
+      "from": "person-pushyamitra",
+      "to": "person-brihadratha",
+      "type": "successorOf",
+      "directionality": "directed",
+      "label": "Successor of",
+      "sourceIds": [
+        "src-britannica-shunga-dynasty"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-shunga-successor-of-maurya",
+      "from": "dynasty-shunga",
+      "to": "dynasty-maurya",
+      "type": "successorOf",
+      "directionality": "directed",
+      "label": "Successor of",
+      "sourceIds": [
+        "src-britannica-shunga-dynasty"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-agnimitra-holder-of-shunga-king",
+      "from": "person-agnimitra",
+      "to": "office-shunga-king",
+      "type": "holderOf",
+      "directionality": "directed",
+      "label": "King",
+      "sourceIds": [
+        "src-britannica-shunga-dynasty"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-agnimitra-successor-of-pushyamitra",
+      "from": "person-agnimitra",
+      "to": "person-pushyamitra",
+      "type": "successorOf",
+      "directionality": "directed",
+      "label": "Successor of",
+      "sourceIds": [
+        "src-britannica-shunga-dynasty"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-agnimitra-member-of-shunga",
+      "from": "person-agnimitra",
+      "to": "dynasty-shunga",
+      "type": "memberOf",
+      "directionality": "directed",
+      "label": "Member of the house",
+      "sourceIds": [
+        "src-britannica-shunga-dynasty"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-toramana-holder-of-hephthalite-king",
+      "from": "person-toramana",
+      "to": "office-hephthalite-king",
+      "type": "holderOf",
+      "directionality": "directed",
+      "label": "King",
+      "sourceIds": [
+        "src-iranica-hephthalites"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "time": {
+        "kind": "period",
+        "start": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 510,
+            "approximate": true
+          }
+        },
+        "end": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 525,
+            "approximate": true
+          }
+        },
+        "continuity": "notAsserted"
+      },
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-toramana-member-of-hephthalites",
+      "from": "person-toramana",
+      "to": "government-hephthalites",
+      "type": "memberOf",
+      "directionality": "directed",
+      "label": "Member of",
+      "sourceIds": [
+        "src-iranica-hephthalites"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-toramana-parent-of-mihirakula",
+      "from": "person-toramana",
+      "to": "person-mihirakula",
+      "type": "parentOf",
+      "directionality": "directed",
+      "label": "Father of",
+      "sourceIds": [
+        "src-iranica-hephthalites"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-mihirakula-successor-of-toramana",
+      "from": "person-mihirakula",
+      "to": "person-toramana",
+      "type": "successorOf",
+      "directionality": "directed",
+      "label": "Successor of",
+      "sourceIds": [
+        "src-iranica-hephthalites"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-mihirakula-holder-of-hephthalite-king",
+      "from": "person-mihirakula",
+      "to": "office-hephthalite-king",
+      "type": "holderOf",
+      "directionality": "directed",
+      "label": "King",
+      "sourceIds": [
+        "src-iranica-hephthalites"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "note": "Iranica: defeated and captured by Yashodharman, then released, he ruled again in Kashmir, where he survived until about 540.",
+      "time": {
+        "kind": "period",
+        "start": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 525,
+            "approximate": true
+          }
+        },
+        "end": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 540,
+            "approximate": true
+          }
+        },
+        "continuity": "notAsserted"
+      },
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-mihirakula-member-of-hephthalites",
+      "from": "person-mihirakula",
+      "to": "government-hephthalites",
+      "type": "memberOf",
+      "directionality": "directed",
+      "label": "Member of",
+      "sourceIds": [
+        "src-iranica-hephthalites"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-skandagupta-participant-in-huna-invasion-repelled",
+      "from": "person-skandagupta",
+      "to": "event-huna-invasion-repelled",
+      "type": "participantIn",
+      "directionality": "directed",
+      "label": "Took part in",
+      "sourceIds": [
+        "src-iranica-hephthalites"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-kumaragupta-participant-in-huna-invasion-repelled",
+      "from": "person-kumaragupta",
+      "to": "event-huna-invasion-repelled",
+      "type": "participantIn",
+      "directionality": "directed",
+      "label": "Took part in",
+      "sourceIds": [
+        "src-iranica-hephthalites"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-hephthalites-participant-in-huna-invasion-repelled",
+      "from": "government-hephthalites",
+      "to": "event-huna-invasion-repelled",
+      "type": "participantIn",
+      "directionality": "directed",
+      "label": "Took part in",
+      "sourceIds": [
+        "src-iranica-hephthalites"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "note": "Indian sources call the invaders Hunas without telling Kidarites and Hephthalites apart; that this invasion was Hephthalite is not stated.",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-huna-invasion-repelled-during-gupta",
+      "from": "event-huna-invasion-repelled",
+      "to": "period-gupta",
+      "type": "during",
+      "directionality": "directed",
+      "label": "During",
+      "sourceIds": [
+        "src-iranica-hephthalites"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-gopala-founder-of-pala",
+      "from": "person-gopala",
+      "to": "dynasty-pala",
+      "type": "founderOf",
+      "directionality": "directed",
+      "label": "Founder of",
+      "sourceIds": [
+        "src-britannica-pala-dynasty"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-gopala-holder-of-pala-king",
+      "from": "person-gopala",
+      "to": "office-pala-king",
+      "type": "holderOf",
+      "directionality": "directed",
+      "label": "King",
+      "sourceIds": [
+        "src-britannica-pala-dynasty"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-gopala-member-of-pala",
+      "from": "person-gopala",
+      "to": "dynasty-pala",
+      "type": "memberOf",
+      "directionality": "directed",
+      "label": "Member of the house",
+      "sourceIds": [
+        "src-britannica-pala-dynasty"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-dharmapala-holder-of-pala-king",
+      "from": "person-dharmapala",
+      "to": "office-pala-king",
+      "type": "holderOf",
+      "directionality": "directed",
+      "label": "King",
+      "sourceIds": [
+        "src-britannica-pala-dynasty"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "time": {
+        "kind": "period",
+        "start": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 770,
+            "approximate": true
+          }
+        },
+        "end": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 810,
+            "approximate": true
+          }
+        },
+        "continuity": "notAsserted"
+      },
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-dharmapala-successor-of-gopala",
+      "from": "person-dharmapala",
+      "to": "person-gopala",
+      "type": "successorOf",
+      "directionality": "directed",
+      "label": "Successor of",
+      "sourceIds": [
+        "src-britannica-pala-dynasty"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-dharmapala-member-of-pala",
+      "from": "person-dharmapala",
+      "to": "dynasty-pala",
+      "type": "memberOf",
+      "directionality": "directed",
+      "label": "Member of the house",
+      "sourceIds": [
+        "src-britannica-pala-dynasty"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-devapala-holder-of-pala-king",
+      "from": "person-devapala",
+      "to": "office-pala-king",
+      "type": "holderOf",
+      "directionality": "directed",
+      "label": "King",
+      "sourceIds": [
+        "src-britannica-pala-dynasty"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "time": {
+        "kind": "period",
+        "start": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 810,
+            "approximate": true
+          }
+        },
+        "end": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 850,
+            "approximate": true
+          }
+        },
+        "continuity": "notAsserted"
+      },
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-devapala-member-of-pala",
+      "from": "person-devapala",
+      "to": "dynasty-pala",
+      "type": "memberOf",
+      "directionality": "directed",
+      "label": "Member of the house",
+      "sourceIds": [
+        "src-britannica-pala-dynasty"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-mahipala-i-holder-of-pala-king",
+      "from": "person-mahipala-i",
+      "to": "office-pala-king",
+      "type": "holderOf",
+      "directionality": "directed",
+      "label": "King",
+      "sourceIds": [
+        "src-britannica-pala-dynasty"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "time": {
+        "kind": "period",
+        "start": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 988,
+            "approximate": true
+          }
+        },
+        "end": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 1038,
+            "approximate": true
+          }
+        },
+        "continuity": "notAsserted"
+      },
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-mahipala-i-member-of-pala",
+      "from": "person-mahipala-i",
+      "to": "dynasty-pala",
+      "type": "memberOf",
+      "directionality": "directed",
+      "label": "Member of the house",
+      "sourceIds": [
+        "src-britannica-pala-dynasty"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-nagabhata-i-founder-of-gurjara-pratihara",
+      "from": "person-nagabhata-i",
+      "to": "dynasty-gurjara-pratihara",
+      "type": "founderOf",
+      "directionality": "directed",
+      "label": "Founder of",
+      "sourceIds": [
+        "src-britannica-gurjara-pratihara-dynasty"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-nagabhata-i-member-of-gurjara-pratihara",
+      "from": "person-nagabhata-i",
+      "to": "dynasty-gurjara-pratihara",
+      "type": "memberOf",
+      "directionality": "directed",
+      "label": "Member of the house",
+      "sourceIds": [
+        "src-britannica-gurjara-pratihara-dynasty"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-nagabhata-ii-holder-of-pratihara-king",
+      "from": "person-nagabhata-ii",
+      "to": "office-pratihara-king",
+      "type": "holderOf",
+      "directionality": "directed",
+      "label": "King",
+      "sourceIds": [
+        "src-britannica-gurjara-pratihara-dynasty"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "time": {
+        "kind": "period",
+        "start": {
+          "state": "unknown"
+        },
+        "end": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 833,
+            "approximate": true
+          }
+        },
+        "continuity": "notAsserted"
+      },
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-nagabhata-ii-member-of-gurjara-pratihara",
+      "from": "person-nagabhata-ii",
+      "to": "dynasty-gurjara-pratihara",
+      "type": "memberOf",
+      "directionality": "directed",
+      "label": "Member of the house",
+      "sourceIds": [
+        "src-britannica-gurjara-pratihara-dynasty"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-nagabhata-ii-parent-of-ramabhadra",
+      "from": "person-nagabhata-ii",
+      "to": "person-ramabhadra",
+      "type": "parentOf",
+      "directionality": "directed",
+      "label": "Father of",
+      "sourceIds": [
+        "src-britannica-gurjara-pratihara-dynasty"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-ramabhadra-successor-of-nagabhata-ii",
+      "from": "person-ramabhadra",
+      "to": "person-nagabhata-ii",
+      "type": "successorOf",
+      "directionality": "directed",
+      "label": "Successor of",
+      "sourceIds": [
+        "src-britannica-gurjara-pratihara-dynasty"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-ramabhadra-holder-of-pratihara-king",
+      "from": "person-ramabhadra",
+      "to": "office-pratihara-king",
+      "type": "holderOf",
+      "directionality": "directed",
+      "label": "King",
+      "sourceIds": [
+        "src-britannica-gurjara-pratihara-dynasty"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "time": {
+        "kind": "period",
+        "start": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 833,
+            "approximate": true
+          }
+        },
+        "end": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 836,
+            "approximate": true
+          }
+        },
+        "continuity": "notAsserted"
+      },
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-ramabhadra-member-of-gurjara-pratihara",
+      "from": "person-ramabhadra",
+      "to": "dynasty-gurjara-pratihara",
+      "type": "memberOf",
+      "directionality": "directed",
+      "label": "Member of the house",
+      "sourceIds": [
+        "src-britannica-gurjara-pratihara-dynasty"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-ramabhadra-parent-of-mihira-bhoja",
+      "from": "person-ramabhadra",
+      "to": "person-mihira-bhoja",
+      "type": "parentOf",
+      "directionality": "directed",
+      "label": "Father of",
+      "sourceIds": [
+        "src-britannica-gurjara-pratihara-dynasty"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-mihira-bhoja-successor-of-ramabhadra",
+      "from": "person-mihira-bhoja",
+      "to": "person-ramabhadra",
+      "type": "successorOf",
+      "directionality": "directed",
+      "label": "Successor of",
+      "sourceIds": [
+        "src-britannica-gurjara-pratihara-dynasty"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-mihira-bhoja-holder-of-pratihara-king",
+      "from": "person-mihira-bhoja",
+      "to": "office-pratihara-king",
+      "type": "holderOf",
+      "directionality": "directed",
+      "label": "King",
+      "sourceIds": [
+        "src-britannica-gurjara-pratihara-dynasty"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "time": {
+        "kind": "period",
+        "start": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 836,
+            "approximate": true
+          }
+        },
+        "end": {
+          "state": "unknown"
+        },
+        "continuity": "notAsserted"
+      },
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-mihira-bhoja-member-of-gurjara-pratihara",
+      "from": "person-mihira-bhoja",
+      "to": "dynasty-gurjara-pratihara",
+      "type": "memberOf",
+      "directionality": "directed",
+      "label": "Member of the house",
+      "sourceIds": [
+        "src-britannica-gurjara-pratihara-dynasty"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-mahendrapala-successor-of-mihira-bhoja",
+      "from": "person-mahendrapala",
+      "to": "person-mihira-bhoja",
+      "type": "successorOf",
+      "directionality": "directed",
+      "label": "Successor of",
+      "sourceIds": [
+        "src-britannica-gurjara-pratihara-dynasty"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-mahendrapala-holder-of-pratihara-king",
+      "from": "person-mahendrapala",
+      "to": "office-pratihara-king",
+      "type": "holderOf",
+      "directionality": "directed",
+      "label": "King",
+      "sourceIds": [
+        "src-britannica-gurjara-pratihara-dynasty"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "time": {
+        "kind": "period",
+        "start": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 890,
+            "approximate": true
+          }
+        },
+        "end": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 910,
+            "approximate": true
+          }
+        },
+        "continuity": "notAsserted"
+      },
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-mahendrapala-member-of-gurjara-pratihara",
+      "from": "person-mahendrapala",
+      "to": "dynasty-gurjara-pratihara",
+      "type": "memberOf",
+      "directionality": "directed",
+      "label": "Member of the house",
+      "sourceIds": [
+        "src-britannica-pala-dynasty"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-rajyapala-holder-of-pratihara-king",
+      "from": "person-rajyapala",
+      "to": "office-pratihara-king",
+      "type": "holderOf",
+      "directionality": "directed",
+      "label": "King",
+      "sourceIds": [
+        "src-britannica-gurjara-pratihara-dynasty"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "note": "Britannica: the last important Pratihara king, driven from Kannauj by Mahmud of Ghazni in 1018; the source gives no beginning of his reign.",
+      "time": {
+        "kind": "period",
+        "start": {
+          "state": "unknown"
+        },
+        "end": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 1018
+          }
+        },
+        "continuity": "notAsserted"
+      },
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-rajyapala-member-of-gurjara-pratihara",
+      "from": "person-rajyapala",
+      "to": "dynasty-gurjara-pratihara",
+      "type": "memberOf",
+      "directionality": "directed",
+      "label": "Member of the house",
+      "sourceIds": [
+        "src-britannica-gurjara-pratihara-dynasty"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-kannauj-capital-of-gurjara-pratihara",
+      "from": "place-kannauj",
+      "to": "dynasty-gurjara-pratihara",
+      "type": "capitalOf",
+      "directionality": "directed",
+      "label": "Capital of",
+      "sourceIds": [
+        "src-britannica-gurjara-pratihara-dynasty"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "time": {
+        "kind": "period",
+        "start": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 816,
+            "approximate": true
+          }
+        },
+        "end": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 1018
+          }
+        },
+        "continuity": "notAsserted"
+      },
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-nagabhata-ii-participant-in-nagabhata-ii-takes-kannauj",
+      "from": "person-nagabhata-ii",
+      "to": "event-nagabhata-ii-takes-kannauj",
+      "type": "participantIn",
+      "directionality": "directed",
+      "label": "Took part in",
+      "sourceIds": [
+        "src-britannica-gurjara-pratihara-dynasty"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-nagabhata-ii-takes-kannauj-took-place-in-kannauj",
+      "from": "event-nagabhata-ii-takes-kannauj",
+      "to": "place-kannauj",
+      "type": "tookPlaceIn",
+      "directionality": "directed",
+      "label": "Took place in",
+      "sourceIds": [
+        "src-britannica-gurjara-pratihara-dynasty"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-krishna-i-holder-of-rashtrakuta-king",
+      "from": "person-krishna-i",
+      "to": "office-rashtrakuta-king",
+      "type": "holderOf",
+      "directionality": "directed",
+      "label": "King",
+      "sourceIds": [
+        "src-britannica-rashtrakuta-dynasty"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "time": {
+        "kind": "period",
+        "start": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 756,
+            "approximate": true
+          }
+        },
+        "end": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 773,
+            "approximate": true
+          }
+        },
+        "continuity": "notAsserted"
+      },
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-krishna-i-member-of-rashtrakuta",
+      "from": "person-krishna-i",
+      "to": "dynasty-rashtrakuta",
+      "type": "memberOf",
+      "directionality": "directed",
+      "label": "Member of the house",
+      "sourceIds": [
+        "src-britannica-rashtrakuta-dynasty"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-amoghavarsha-i-holder-of-rashtrakuta-king",
+      "from": "person-amoghavarsha-i",
+      "to": "office-rashtrakuta-king",
+      "type": "holderOf",
+      "directionality": "directed",
+      "label": "King",
+      "sourceIds": [
+        "src-britannica-rashtrakuta-dynasty"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "time": {
+        "kind": "period",
+        "start": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 814,
+            "approximate": true
+          }
+        },
+        "end": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 878,
+            "approximate": true
+          }
+        },
+        "continuity": "notAsserted"
+      },
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-amoghavarsha-i-member-of-rashtrakuta",
+      "from": "person-amoghavarsha-i",
+      "to": "dynasty-rashtrakuta",
+      "type": "memberOf",
+      "directionality": "directed",
+      "label": "Member of the house",
+      "sourceIds": [
+        "src-britannica-rashtrakuta-dynasty"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-krishna-ii-holder-of-rashtrakuta-king",
+      "from": "person-krishna-ii",
+      "to": "office-rashtrakuta-king",
+      "type": "holderOf",
+      "directionality": "directed",
+      "label": "King",
+      "sourceIds": [
+        "src-britannica-rashtrakuta-dynasty"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "time": {
+        "kind": "period",
+        "start": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 878
+          }
+        },
+        "end": {
+          "state": "unknown"
+        },
+        "continuity": "notAsserted"
+      },
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-krishna-ii-successor-of-amoghavarsha-i",
+      "from": "person-krishna-ii",
+      "to": "person-amoghavarsha-i",
+      "type": "successorOf",
+      "directionality": "directed",
+      "label": "Successor of",
+      "sourceIds": [
+        "src-britannica-rashtrakuta-dynasty"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "note": "Britannica: Amoghavarsha I reigned to 878 and Krishna II succeeded in 878.",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-krishna-ii-member-of-rashtrakuta",
+      "from": "person-krishna-ii",
+      "to": "dynasty-rashtrakuta",
+      "type": "memberOf",
+      "directionality": "directed",
+      "label": "Member of the house",
+      "sourceIds": [
+        "src-britannica-rashtrakuta-dynasty"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-indra-iii-holder-of-rashtrakuta-king",
+      "from": "person-indra-iii",
+      "to": "office-rashtrakuta-king",
+      "type": "holderOf",
+      "directionality": "directed",
+      "label": "King",
+      "sourceIds": [
+        "src-britannica-rashtrakuta-dynasty"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "time": {
+        "kind": "period",
+        "start": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 914
+          }
+        },
+        "end": {
+          "state": "unknown"
+        },
+        "continuity": "notAsserted"
+      },
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-indra-iii-member-of-rashtrakuta",
+      "from": "person-indra-iii",
+      "to": "dynasty-rashtrakuta",
+      "type": "memberOf",
+      "directionality": "directed",
+      "label": "Member of the house",
+      "sourceIds": [
+        "src-britannica-rashtrakuta-dynasty"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-indra-iii-participant-in-indra-iii-sacks-kannauj",
+      "from": "person-indra-iii",
+      "to": "event-indra-iii-sacks-kannauj",
+      "type": "participantIn",
+      "directionality": "directed",
+      "label": "Took part in",
+      "sourceIds": [
+        "src-britannica-gurjara-pratihara-dynasty"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-indra-iii-sacks-kannauj-took-place-in-kannauj",
+      "from": "event-indra-iii-sacks-kannauj",
+      "to": "place-kannauj",
+      "type": "tookPlaceIn",
+      "directionality": "directed",
+      "label": "Took place in",
+      "sourceIds": [
+        "src-britannica-gurjara-pratihara-dynasty"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-vijayalaya-holder-of-chola-king",
+      "from": "person-vijayalaya",
+      "to": "office-chola-king",
+      "type": "holderOf",
+      "directionality": "directed",
+      "label": "King",
+      "sourceIds": [
+        "src-britannica-chola-dynasty"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "time": {
+        "kind": "period",
+        "start": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 850,
+            "approximate": true
+          }
+        },
+        "end": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 870,
+            "approximate": true
+          }
+        },
+        "continuity": "notAsserted"
+      },
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-vijayalaya-member-of-chola",
+      "from": "person-vijayalaya",
+      "to": "dynasty-chola",
+      "type": "memberOf",
+      "directionality": "directed",
+      "label": "Member of the house",
+      "sourceIds": [
+        "src-britannica-chola-dynasty"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-aditya-i-holder-of-chola-king",
+      "from": "person-aditya-i",
+      "to": "office-chola-king",
+      "type": "holderOf",
+      "directionality": "directed",
+      "label": "King",
+      "sourceIds": [
+        "src-britannica-chola-dynasty"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "time": {
+        "kind": "period",
+        "start": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 870,
+            "approximate": true
+          }
+        },
+        "end": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 907,
+            "approximate": true
+          }
+        },
+        "continuity": "notAsserted"
+      },
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-aditya-i-member-of-chola",
+      "from": "person-aditya-i",
+      "to": "dynasty-chola",
+      "type": "memberOf",
+      "directionality": "directed",
+      "label": "Member of the house",
+      "sourceIds": [
+        "src-britannica-chola-dynasty"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-parantaka-i-holder-of-chola-king",
+      "from": "person-parantaka-i",
+      "to": "office-chola-king",
+      "type": "holderOf",
+      "directionality": "directed",
+      "label": "King",
+      "sourceIds": [
+        "src-britannica-chola-dynasty"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "time": {
+        "kind": "period",
+        "start": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 907
+          }
+        },
+        "end": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 955,
+            "approximate": true
+          }
+        },
+        "continuity": "notAsserted"
+      },
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-parantaka-i-member-of-chola",
+      "from": "person-parantaka-i",
+      "to": "dynasty-chola",
+      "type": "memberOf",
+      "directionality": "directed",
+      "label": "Member of the house",
+      "sourceIds": [
+        "src-britannica-chola-dynasty"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-rajaraja-i-holder-of-chola-king",
+      "from": "person-rajaraja-i",
+      "to": "office-chola-king",
+      "type": "holderOf",
+      "directionality": "directed",
+      "label": "King",
+      "sourceIds": [
+        "src-britannica-chola-dynasty"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "time": {
+        "kind": "period",
+        "start": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 985
+          }
+        },
+        "end": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 1014
+          }
+        },
+        "continuity": "notAsserted"
+      },
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-rajaraja-i-member-of-chola",
+      "from": "person-rajaraja-i",
+      "to": "dynasty-chola",
+      "type": "memberOf",
+      "directionality": "directed",
+      "label": "Member of the house",
+      "sourceIds": [
+        "src-britannica-chola-dynasty"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-rajaraja-i-parent-of-rajendra-i",
+      "from": "person-rajaraja-i",
+      "to": "person-rajendra-i",
+      "type": "parentOf",
+      "directionality": "directed",
+      "label": "Father of",
+      "sourceIds": [
+        "src-britannica-chola-dynasty"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-rajendra-i-successor-of-rajaraja-i",
+      "from": "person-rajendra-i",
+      "to": "person-rajaraja-i",
+      "type": "successorOf",
+      "directionality": "directed",
+      "label": "Successor of",
+      "sourceIds": [
+        "src-britannica-chola-dynasty"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "note": "Britannica: Rajaraja I reigned to 1014 and his son Rajendra I from 1014.",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-rajendra-i-holder-of-chola-king",
+      "from": "person-rajendra-i",
+      "to": "office-chola-king",
+      "type": "holderOf",
+      "directionality": "directed",
+      "label": "King",
+      "sourceIds": [
+        "src-britannica-chola-dynasty"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "time": {
+        "kind": "period",
+        "start": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 1014
+          }
+        },
+        "end": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 1044
+          }
+        },
+        "continuity": "notAsserted"
+      },
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-rajendra-i-member-of-chola",
+      "from": "person-rajendra-i",
+      "to": "dynasty-chola",
+      "type": "memberOf",
+      "directionality": "directed",
+      "label": "Member of the house",
+      "sourceIds": [
+        "src-britannica-chola-dynasty"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-rajendra-i-participant-in-rajendra-expedition-to-the-ganges",
+      "from": "person-rajendra-i",
+      "to": "event-rajendra-expedition-to-the-ganges",
+      "type": "participantIn",
+      "directionality": "directed",
+      "label": "Took part in",
+      "sourceIds": [
+        "src-britannica-chola-dynasty"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-mahmud-of-ghazni-participant-in-mahmud-campaigns-in-india",
+      "from": "person-mahmud-of-ghazni",
+      "to": "event-mahmud-campaigns-in-india",
+      "type": "participantIn",
+      "directionality": "directed",
+      "label": "Took part in",
+      "sourceIds": [
+        "src-britannica-mahmud"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-mahmud-of-ghazni-participant-in-mahmud-defeats-jaipal",
+      "from": "person-mahmud-of-ghazni",
+      "to": "event-mahmud-defeats-jaipal",
+      "type": "participantIn",
+      "directionality": "directed",
+      "label": "Took part in",
+      "sourceIds": [
+        "src-britannica-mahmud"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-jaipal-participant-in-mahmud-defeats-jaipal",
+      "from": "person-jaipal",
+      "to": "event-mahmud-defeats-jaipal",
+      "type": "participantIn",
+      "directionality": "directed",
+      "label": "Took part in",
+      "sourceIds": [
+        "src-britannica-mahmud"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-mahmud-defeats-jaipal-took-place-in-peshawar",
+      "from": "event-mahmud-defeats-jaipal",
+      "to": "place-peshawar",
+      "type": "tookPlaceIn",
+      "directionality": "directed",
+      "label": "Took place in",
+      "sourceIds": [
+        "src-britannica-mahmud"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-jaipal-parent-of-anandpal",
+      "from": "person-jaipal",
+      "to": "person-anandpal",
+      "type": "parentOf",
+      "directionality": "directed",
+      "label": "Father of",
+      "sourceIds": [
+        "src-britannica-mahmud"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-mahmud-of-ghazni-participant-in-mahmud-defeats-anandpal",
+      "from": "person-mahmud-of-ghazni",
+      "to": "event-mahmud-defeats-anandpal",
+      "type": "participantIn",
+      "directionality": "directed",
+      "label": "Took part in",
+      "sourceIds": [
+        "src-britannica-mahmud"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-anandpal-participant-in-mahmud-defeats-anandpal",
+      "from": "person-anandpal",
+      "to": "event-mahmud-defeats-anandpal",
+      "type": "participantIn",
+      "directionality": "directed",
+      "label": "Took part in",
+      "sourceIds": [
+        "src-britannica-mahmud"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-mahmud-of-ghazni-participant-in-mahmud-takes-kannauj",
+      "from": "person-mahmud-of-ghazni",
+      "to": "event-mahmud-takes-kannauj",
+      "type": "participantIn",
+      "directionality": "directed",
+      "label": "Took part in",
+      "sourceIds": [
+        "src-britannica-mahmud"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-rajyapala-participant-in-mahmud-takes-kannauj",
+      "from": "person-rajyapala",
+      "to": "event-mahmud-takes-kannauj",
+      "type": "participantIn",
+      "directionality": "directed",
+      "label": "Took part in",
+      "sourceIds": [
+        "src-britannica-gurjara-pratihara-dynasty"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-mahmud-takes-kannauj-took-place-in-kannauj",
+      "from": "event-mahmud-takes-kannauj",
+      "to": "place-kannauj",
+      "type": "tookPlaceIn",
+      "directionality": "directed",
+      "label": "Took place in",
+      "sourceIds": [
+        "src-britannica-mahmud"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
     }
   ],
   "sources": [
@@ -2108,6 +6772,126 @@
       "url": "https://www.worldhistory.org/Chandragupta_Maurya/",
       "kind": "scholarly_reference",
       "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-iranica-kushan-dynasty-i",
+      "title": "Kushan dynasty i. Dynastic history – Encyclopaedia Iranica",
+      "url": "https://www.iranicaonline.org/articles/kushan-dynasty-i-history/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-02",
+      "spoilerLevel": 0,
+      "authors": [
+        "Adrian David Hugh Bivar"
+      ],
+      "publishedAt": "2009-07-15"
+    },
+    {
+      "id": "src-britannica-kanishka",
+      "title": "Kanishka – Britannica",
+      "url": "https://www.britannica.com/biography/Kaniska",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-02",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-iranica-hephthalites",
+      "title": "Hephthalites – Encyclopaedia Iranica",
+      "url": "https://www.iranicaonline.org/articles/hephthalites/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-02",
+      "spoilerLevel": 0,
+      "authors": [
+        "Adrian David Hugh Bivar"
+      ],
+      "publishedAt": "2003-12-15"
+    },
+    {
+      "id": "src-geonames-1168197",
+      "title": "GeoNames: Peshawar",
+      "url": "https://www.geonames.org/1168197/peshawar.html",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-02",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-geonames-1268011",
+      "title": "GeoNames: Kannauj",
+      "url": "https://www.geonames.org/1268011/kannauj.html",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-02",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-britannica-vedic-religion",
+      "title": "Vedic religion – Britannica",
+      "url": "https://www.britannica.com/topic/Vedic-religion",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-02",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-britannica-uttar-pradesh-history",
+      "title": "Uttar Pradesh: History – Britannica",
+      "url": "https://www.britannica.com/place/Uttar-Pradesh/History",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-02",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-britannica-magadha",
+      "title": "Magadha – Britannica",
+      "url": "https://www.britannica.com/place/Magadha",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-02",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-britannica-shunga-dynasty",
+      "title": "Shunga dynasty – Britannica",
+      "url": "https://www.britannica.com/topic/Shunga-dynasty",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-02",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-britannica-pala-dynasty",
+      "title": "Pala dynasty – Britannica",
+      "url": "https://www.britannica.com/topic/Pala-dynasty",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-02",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-britannica-gurjara-pratihara-dynasty",
+      "title": "Gurjara-Pratihara dynasty – Britannica",
+      "url": "https://www.britannica.com/topic/Gurjara-Pratihara-dynasty",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-02",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-britannica-rashtrakuta-dynasty",
+      "title": "Rashtrakuta dynasty – Britannica",
+      "url": "https://www.britannica.com/topic/Rashtrakuta-dynasty",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-02",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-britannica-chola-dynasty",
+      "title": "Chola dynasty – Britannica",
+      "url": "https://www.britannica.com/topic/Chola-dynasty",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-02",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-britannica-mahmud",
+      "title": "Mahmud – Britannica",
+      "url": "https://www.britannica.com/biography/Mahmud-king-of-Ghazna",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-02",
       "spoilerLevel": 0
     }
   ],
