@@ -1,7 +1,9 @@
+using Microsoft.AspNetCore.DataProtection;
 using Vafadar.Dastan.Data;
 using Vafadar.Dastan.Store;
 using Vafadar.Dastan.Studio.Components;
 using Vafadar.Dastan.Studio.Site;
+using Vafadar.Dastan.Studio.Site.Assistance;
 using Vafadar.Web;
 
 // Started with "--probe" the program is not the tool: it asks the tool of this machine whether it is alive and
@@ -28,6 +30,7 @@ builder.Services.Configure<SiteLanguageOptions>(options =>
     options.UnlocalizedPaths.Add("/preferences");
     options.UnlocalizedPaths.Add(StudioAccess.SignOutPath);
     options.UnlocalizedPaths.Add(StudioHealth.Address);
+    options.UnlocalizedPaths.Add(PictureDrafts.Address);
 });
 
 builder.Services.Configure<StudioOptions>(builder.Configuration.GetSection("Studio"));
@@ -44,12 +47,24 @@ builder.Services.AddSingleton<StudioStore>();
 builder.Services.AddScoped<EditorialStore>(services => services.GetRequiredService<StudioStore>().Open());
 builder.Services.AddScoped<Editor>();
 
+// The assistance (D-125, ADR 0034): Claude and the pictures of OpenAI, with the keys the owner gives in the
+// settings. A request is sent only when an editor asks for one; nothing it brings back is kept without them.
+builder.Services.AddHttpClient(AssistantClient.OpenAiClient, client => client.Timeout = TimeSpan.FromMinutes(5));
+builder.Services.AddSingleton<IAssistantClient, AssistantClient>();
+builder.Services.AddSingleton<PictureDrafts>();
+builder.Services.AddScoped<AssistantDesk>();
+
 // With accounts the tool answers other machines and knows who an editor is (step 11.7); without them it stays
 // on the machine it runs on.
 var accounts = builder.Configuration.GetValue<bool>("Studio:Accounts");
 if (accounts)
 {
     builder.AddStudioAccounts();
+}
+else if (builder.Configuration["Studio:Keys"] is { Length: > 0 } keys)
+{
+    // The keys of the services of assistance are encrypted with these keys: named, they outlive the process.
+    builder.Services.AddDataProtection().SetApplicationName("dastan-studio").PersistKeysToFileSystem(new DirectoryInfo(keys));
 }
 
 var app = builder.Build();
@@ -112,6 +127,10 @@ if (accounts)
 {
     app.MapSignOut();
 }
+
+// A picture that was made waits here for the editor who asked for it, never for the site (D-125).
+app.MapGet(PictureDrafts.Address + "/{name}", (string name, PictureDrafts drafts) =>
+    drafts.FileOf(name) is { } file ? Results.File(file, "image/jpeg") : Results.NotFound());
 
 app.MapRazorComponents<App>();
 

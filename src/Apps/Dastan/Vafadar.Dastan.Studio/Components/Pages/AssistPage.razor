@@ -1,0 +1,473 @@
+@page "/{Collection}/assist/{Group}/{Record}"
+@using Vafadar.Dastan.Studio.Site.Assistance
+@inject EditorialStore Store
+@inject Editor Editor
+@inject AssistantDesk Desk
+@inject NavigationManager Navigation
+@inject IStringLocalizer<Ui> T
+
+@* The text tasks of the assistance on one record (D-125): a prompt that starts as the settings say and that the
+   editor may change, sent with the record; what comes back is a proposal beside the text as it is, which
+   becomes a change only when an editor accepts it – as their change, waiting for a review again. *@
+@if (_record is { } record)
+{
+    var name = record.Info.Label;
+    <PageTitle>@T["Assist_Title"] – @name – @T["Site_Name"]</PageTitle>
+
+    <header class="page-header">
+        <p class="meta">
+            <a href="@Collection"><bdi dir="ltr">@Collection</bdi></a> –
+            <a href="@($"{Collection}/records/{Group}")">@T[$"Group_{Group}"]</a> –
+            <a href="@RecordPage"><bdi>@name</bdi></a>
+        </p>
+        <h1>@T["Assist_Title"]</h1>
+        <p class="lead">@T["Assist_Lead"]</p>
+    </header>
+
+    <nav aria-label="@T["Assist_Tasks"]">
+        <ul class="assist-tasks" role="list">
+            @foreach (var offered in Offered)
+            {
+                <li>
+                    @if (offered.Id == _task?.Id)
+                    {
+                        <span aria-current="page">@T[$"Assist_Task_{offered.Id}"]</span>
+                    }
+                    else
+                    {
+                        <a href="@($"{Here}?task={offered.Id}")">@T[$"Assist_Task_{offered.Id}"]</a>
+                    }
+                </li>
+            }
+        </ul>
+    </nav>
+
+    @if (_task is { } task)
+    {
+        <section aria-labelledby="ask">
+            <h2 id="ask">@T[$"Assist_Task_{task.Id}"]</h2>
+            <p class="note">@T[$"Assist_Task_{task.Id}_Hint"]</p>
+            <p class="note">@string.Format(CultureInfo.CurrentCulture, T["Assist_Uses_Model"], T[$"Assist_Provider_{Desk.Settings.Provider(task)}"], Desk.Settings.Model(task))</p>
+            @if (Desk.Ready(task) is not AssistantProblem.None and var waiting)
+            {
+                <p class="problems" role="alert">@Problem(waiting, null)</p>
+            }
+            <ActOutcome Problems="_askProblems" />
+            <Allowed Role="EditorRoles.Writer">
+                <form method="post" @formname="ask" @onsubmit="Ask" class="act" action="@($"{Here}?task={task.Id}")">
+                    <AntiforgeryToken />
+                    <input type="hidden" name="@Seen.Input" value="@_seen" />
+                    @if (task.Kind == AssistantKind.Text)
+                    {
+                        <p class="field">
+                            <label for="ask-field">@T["Assist_Field"]</label>
+                            <select id="ask-field" name="field">
+                                @foreach (var field in AssistantTasks.Fields[Group])
+                                {
+                                    <option value="@field" selected="@(field == _field)">@field</option>
+                                }
+                            </select>
+                        </p>
+                        @if (task.Id == "translate")
+                        {
+                            <input type="hidden" name="language" value="fa" />
+                        }
+                        else
+                        {
+                            <fieldset class="field">
+                                <legend>@T["Assist_Language"]</legend>
+                                @foreach (var language in Languages)
+                                {
+                                    <label class="choice"><input type="radio" name="language" value="@language" checked="@(language == _language)" /> @T[$"Assist_Language_{language}"]</label>
+                                }
+                            </fieldset>
+                        }
+                    }
+                    <p class="field">
+                        <label for="ask-prompt">@T["Assist_Prompt"]</label>
+                        <textarea id="ask-prompt" name="prompt" rows="8" maxlength="8000" dir="ltr" required aria-describedby="ask-prompt-hint">@(_prompt ?? Desk.Settings.Prompt(task))</textarea>
+                        <span class="hint" id="ask-prompt-hint">@T["Assist_PromptHint"]</span>
+                    </p>
+                    <WhoAndWhy Form="ask" Model="Asking" By="@(Asking?.By ?? Editor.Name)" />
+                    <p><button type="submit" class="action">@T["Assist_Send"]</button></p>
+                </form>
+            </Allowed>
+        </section>
+
+        @if (_proposal is { } proposal)
+        {
+            <section aria-labelledby="proposal" class="proposal">
+                <h2 id="proposal">@T["Assist_Proposal"]</h2>
+                <p class="note">@string.Format(CultureInfo.CurrentCulture, T["Assist_ProposalLead"], _model)</p>
+                @if (proposal.Notes is { Length: > 0 } notes)
+                {
+                    <h3>@T["Assist_Notes"]</h3>
+                    <div class="assist-notes" dir="auto">
+                        @foreach (var paragraph in notes.Split('\n', StringSplitOptions.RemoveEmptyEntries))
+                        {
+                            <p><bdi>@paragraph</bdi></p>
+                        }
+                    </div>
+                }
+                @if (task.Kind == AssistantKind.Text)
+                {
+                    <h3>@T["Assist_Changes"]</h3>
+                    <p class="diff" dir="@(_language == "fa" ? "rtl" : "ltr")" lang="@_language">
+                        @foreach (var part in TextDiff.Words(Current(_field!, _language!), proposal.Proposal))
+                        {
+                            @switch (part.Kind)
+                            {
+                                case "added":
+                                    <ins>@part.Text</ins>
+                                    break;
+                                case "removed":
+                                    <del>@part.Text</del>
+                                    break;
+                                default:
+                                    @part.Text
+                                    break;
+                            }
+                        }
+                    </p>
+                }
+                <ActOutcome Problems="_acceptProblems" />
+                <Allowed Role="EditorRoles.Writer">
+                    <form method="post" @formname="accept" @onsubmit="Accept" class="act" action="@($"{Here}?task={task.Id}")">
+                        <AntiforgeryToken />
+                        <input type="hidden" name="@Seen.Input" value="@_seen" />
+                        <input type="hidden" name="model" value="@_model" />
+                        @if (task.Kind == AssistantKind.Text)
+                        {
+                            <input type="hidden" name="field" value="@_field" />
+                            <input type="hidden" name="language" value="@_language" />
+                            <p class="field">
+                                <label for="accept-text">@string.Format(CultureInfo.CurrentCulture, T["Assist_TextOf"], _field, T[$"Assist_Language_{_language}"])</label>
+                                <textarea id="accept-text" name="text" rows="@Rows(proposal.Proposal)" maxlength="20000" dir="@(_language == "fa" ? "rtl" : "ltr")" lang="@_language" required>@proposal.Proposal</textarea>
+                            </p>
+                        }
+                        else
+                        {
+                            <p class="field">
+                                <label for="accept-english">@string.Format(CultureInfo.CurrentCulture, T["Assist_TextOf"], "altText", T["Assist_Language_en"])</label>
+                                <textarea id="accept-english" name="english" rows="4" maxlength="2000" dir="ltr" lang="en" required>@proposal.Proposal</textarea>
+                            </p>
+                            <p class="field">
+                                <label for="accept-persian">@string.Format(CultureInfo.CurrentCulture, T["Assist_TextOf"], "altText", T["Assist_Language_fa"])</label>
+                                <textarea id="accept-persian" name="persian" rows="4" maxlength="2000" dir="rtl" lang="fa">@_persian</textarea>
+                            </p>
+                        }
+                        <p class="hint">@T["Assist_AcceptHint"]</p>
+                        <WhoAndWhy Form="accept" Model="Accepting" By="@(Accepting?.By ?? Editor.Name)" Reason="@(Accepting?.Reason ?? string.Format(CultureInfo.CurrentCulture, T["Assist_AcceptReason"], _model, T[$"Assist_Task_{task.Id}"]))" />
+                        <p><button type="submit" class="action">@T["Assist_Accept"]</button> <a href="@RecordPage">@T["Assist_Leave"]</a></p>
+                    </form>
+                </Allowed>
+            </section>
+        }
+    }
+}
+
+@code {
+    private static readonly string[] Languages = ["en", "fa"];
+
+    private RecordView? _record;
+    private AssistantTask? _task;
+    private string? _field;
+    private string? _language;
+    private string? _prompt;
+    private string? _model;
+    private string? _persian;
+    private string _seen = string.Empty;
+    private AssistantProposal? _proposal;
+    private List<string>? _askProblems;
+    private List<string>? _acceptProblems;
+
+    [CascadingParameter]
+    private HttpContext Context { get; set; } = null!;
+
+    /// <summary>Gets or sets the identifier of the collection in the address.</summary>
+    [Parameter]
+    public string Collection { get; set; } = string.Empty;
+
+    /// <summary>Gets or sets the group of the record in the address.</summary>
+    [Parameter]
+    public string Group { get; set; } = string.Empty;
+
+    /// <summary>Gets or sets the identifier of the record in the address.</summary>
+    [Parameter]
+    public string Record { get; set; } = string.Empty;
+
+    /// <summary>Gets or sets the task that was chosen.</summary>
+    [SupplyParameterFromQuery(Name = "task")]
+    public string? TaskName { get; set; }
+
+    /// <summary>Gets or sets who asks.</summary>
+    [SupplyParameterFromForm(FormName = "ask")]
+    public FieldsInput? Asking { get; set; }
+
+    /// <summary>Gets or sets who accepts, and why.</summary>
+    [SupplyParameterFromForm(FormName = "accept")]
+    public FieldsInput? Accepting { get; set; }
+
+    private string Here => $"{Collection}/assist/{Group}/{Record}";
+
+    private string RecordPage => $"{Collection}/record/{Group}/{Record}";
+
+    // The tasks this group of records is offered.
+    private IEnumerable<AssistantTask> Offered => AssistantTasks.All.Where(task => task.Kind != AssistantKind.Picture && task.Groups.Contains(Group));
+
+    protected override void OnInitialized()
+    {
+        _record = AssistantTasks.Fields.ContainsKey(Group) ? Store.Record(Collection, Group, Record) : null;
+        if (_record is null)
+        {
+            Navigation.NotFound();
+            return;
+        }
+
+        _task = AssistantTasks.Named(TaskName) is { } named && Offered.Contains(named) ? named : null;
+        _field = AssistantTasks.Fields[Group][0];
+        _language = _task?.Id == "translate" ? "fa" : "en";
+        _seen = Seen.Of([_record.Body.ToJsonString(), .. Store.Texts(Collection, Group, Record).Select(text => text.Texts.ToJsonString())]);
+
+        // The form that accepts a proposal is on the page only beside a proposal: when it is sent, the proposal it
+        // carries is put back, so that the form is there to take what it sends.
+        if (HttpMethods.IsPost(Context.Request.Method) && Context.Request.HasFormContentType && Context.Request.Form["_handler"] == "accept")
+        {
+            var form = Context.Request.Form;
+            _proposal = new AssistantProposal(_task?.Kind == AssistantKind.Description ? form["english"].ToString() : form["text"].ToString(), null);
+            (_persian, _model) = (form["persian"].ToString(), form["model"].ToString());
+            (_field, _language) = (form["field"].ToString() is { Length: > 0 } field ? field : _field, form["language"].ToString() is { Length: > 0 } language ? language : _language);
+        }
+    }
+
+    // The text of a field as it is now, in a language.
+    private string Current(string field, string language) =>
+        language == "fa"
+            ? (string?)Store.Texts(Collection, Group, Record).FirstOrDefault(text => text.Language == "fa").Texts?[field] ?? string.Empty
+            : (string?)_record!.Body[field] ?? string.Empty;
+
+    private async Task Ask()
+    {
+        var problems = new List<string>();
+        var form = Context.Request.Form;
+        var by = Editor.By(Asking?.By);
+        if (by is null)
+        {
+            problems.Add(T["Act_NeedsName"]);
+        }
+
+        if (!Editor.May(EditorRoles.Writer))
+        {
+            problems.Add(T["Role_Needs_Writer"]);
+        }
+
+        var task = _task!;
+        _prompt = form["prompt"].ToString().Replace("\r\n", "\n", StringComparison.Ordinal);
+        if (string.IsNullOrWhiteSpace(_prompt))
+        {
+            problems.Add(T["Assist_NeedsPrompt"]);
+        }
+
+        if (task.Kind == AssistantKind.Text)
+        {
+            _field = AssistantTasks.Fields[Group].Contains(form["field"].ToString()) ? form["field"].ToString() : null;
+            _language = task.Id == "translate" ? "fa" : Languages.Contains(form["language"].ToString()) ? form["language"].ToString() : null;
+            if (_field is null || _language is null)
+            {
+                problems.Add(T["Assist_NeedsField"]);
+            }
+            else if (task.Id == "translate" && Current(_field, "en").Length == 0)
+            {
+                problems.Add(T["Assist_NothingToTranslate"]);
+            }
+        }
+
+        var image = task.Kind == AssistantKind.Description ? Picture() : null;
+        if (task.Kind == AssistantKind.Description && image is null)
+        {
+            problems.Add(T["Assist_NoPicture"]);
+        }
+
+        if (problems.Count > 0)
+        {
+            _askProblems = problems;
+            return;
+        }
+
+        EditorName.Keep(Context, by!);
+        var (system, text) = task.Kind == AssistantKind.Text
+            ? (AssistantDesk.Instructions(_language == "fa" ? "Persian" : "English"), Desk.Request(_prompt, Collection, Group, _record!.Body, _field!, _language!))
+            : (AssistantDesk.DescriptionSystem, AssistantDesk.DescriptionRequest(_prompt, _record!.Info.Label, (string?)_record.Body["caption"]));
+        var outcome = await Desk.Write(task, by!, Collection, Record, system, text, image, Context.RequestAborted);
+        _model = Desk.Settings.Model(task);
+        if (outcome.Answer is not { } answer)
+        {
+            _askProblems = [Problem(outcome.Problem, outcome.Said)];
+            return;
+        }
+
+        if (task.Kind == AssistantKind.Text)
+        {
+            _proposal = AssistantDesk.Read(answer.Text);
+        }
+        else
+        {
+            var (english, persian) = AssistantDesk.ReadDescription(answer.Text);
+            _proposal = new AssistantProposal(english ?? answer.Text.Trim(), null);
+            _persian = persian;
+        }
+    }
+
+    private void Accept()
+    {
+        var problems = new List<string>();
+        var form = Context.Request.Form;
+        if (!Seen.Holds(Context, _seen))
+        {
+            problems.Add(T["Act_Stale"]);
+        }
+
+        var by = Editor.By(Accepting?.By);
+        if (by is null)
+        {
+            problems.Add(T["Act_NeedsName"]);
+        }
+
+        var reason = ActInput.Text(Accepting?.Reason);
+        if (reason is null)
+        {
+            problems.Add(T["Act_NeedsReason"]);
+        }
+
+        var task = _task!;
+        var record = _record!.Body.DeepClone().AsObject();
+        Dictionary<string, JsonObject>? texts = null;
+        var persian = Store.Texts(Collection, Group, Record).FirstOrDefault(text => text.Language == "fa").Texts?.DeepClone().AsObject();
+        if (task.Kind == AssistantKind.Text)
+        {
+            var field = AssistantTasks.Fields[Group].Contains(form["field"].ToString()) ? form["field"].ToString() : null;
+            var language = Languages.Contains(form["language"].ToString()) ? form["language"].ToString() : null;
+            var text = Clean(form["text"]);
+            if (field is null || language is null || text is null)
+            {
+                problems.Add(T["Assist_NeedsText"]);
+            }
+            else if (language == "fa")
+            {
+                // A record without Persian texts yet gets them; a collection without Persian is refused by the store.
+                persian ??= [];
+                persian[field] = text;
+                texts = new() { ["fa"] = persian };
+                Waiting(record, field);
+            }
+            else
+            {
+                record[field] = text;
+                Waiting(record, field);
+            }
+
+            (_field, _language) = (field, language);
+            _proposal = new AssistantProposal(text ?? string.Empty, null);
+        }
+        else
+        {
+            var (english, persianText) = (Clean(form["english"]), Clean(form["persian"]));
+            if (english is null)
+            {
+                problems.Add(T["Assist_NeedsText"]);
+            }
+            else
+            {
+                record["altText"] = english;
+                Waiting(record, "altText");
+                if (persianText is not null)
+                {
+                    persian ??= [];
+                    persian["altText"] = persianText;
+                    texts = new() { ["fa"] = persian };
+                }
+            }
+
+            _proposal = new AssistantProposal(english ?? string.Empty, null);
+            _persian = persianText;
+        }
+
+        _model = form["model"].ToString();
+        if (problems.Count == 0)
+        {
+            var result = Store.Put(Collection, Group, record, by!, reason!, texts, read: new ReadRecord(Group, Record, _record.Info.Version));
+            if (result.Done)
+            {
+                EditorName.Keep(Context, by!);
+                Navigation.NavigateTo($"{RecordPage}?done={(result.Changed == 0 ? "unchanged" : "changed")}");
+                return;
+            }
+
+            problems.AddRange(result.Problems);
+        }
+
+        _acceptProblems = problems;
+    }
+
+    // A text that an editor accepts from a proposal is new to the record: what a review found about the record no
+    // longer holds, and a text alternative that was written is a draft until somebody has looked again.
+    private static void Waiting(JsonObject record, string field)
+    {
+        if (record.ContainsKey("reviewStatus"))
+        {
+            record["reviewStatus"] = "source_backed_editorial_review_pending";
+            record.Remove("review");
+        }
+
+        if (field == "altText")
+        {
+            record["altTextStatus"] = "draft_pending_visual_review";
+        }
+    }
+
+    // The picture of a media record, to be looked at: its middle size when it has one.
+    private AssistantImage? Picture()
+    {
+        if (Store.FilesFolder is not { } folder || _record!.Body["type"]?.ToString() != "image")
+        {
+            return null;
+        }
+
+        var url = (_record.Body["sizes"] as JsonArray)?.Select(size => (string?)size?["url"]).LastOrDefault(found => found is not null) ?? (string?)_record.Body["url"];
+        if (url is null)
+        {
+            return null;
+        }
+
+        var content = Path.GetFullPath(Path.Combine(folder, ".."));
+        var file = Path.GetFullPath(Path.Combine(folder, url));
+        if (!file.StartsWith(content, StringComparison.OrdinalIgnoreCase) || !File.Exists(file))
+        {
+            return null;
+        }
+
+        var type = Path.GetExtension(file).ToLowerInvariant() switch
+        {
+            ".jpg" or ".jpeg" => "image/jpeg",
+            ".png" => "image/png",
+            ".webp" => "image/webp",
+            _ => null,
+        };
+        return type is null ? null : new AssistantImage(File.ReadAllBytes(file), type);
+    }
+
+    private string Problem(AssistantProblem problem, string? said) => problem switch
+    {
+        AssistantProblem.NoKey => T["Assist_Problem_NoKey"],
+        AssistantProblem.KeyUnreadable => T["Assist_KeyUnreadable"],
+        AssistantProblem.NoPrice => T["Assist_Problem_NoPrice"],
+        AssistantProblem.Limit => T["Assist_Problem_Limit"],
+        AssistantProblem.Declined => T["Assist_Problem_Declined"],
+        _ => string.Format(CultureInfo.CurrentCulture, T["Assist_Problem_Failed"], said),
+    };
+
+    private static string? Clean(string? text) =>
+        string.IsNullOrWhiteSpace(text) ? null : text.Replace("\r\n", "\n", StringComparison.Ordinal).Trim();
+
+    private static int Rows(string text) => Math.Clamp((text.Length / 90) + text.Count(character => character == '\n') + 2, 4, 30);
+}

@@ -39,6 +39,8 @@ docker build -f src/Apps/Dastan/Dockerfile.studio -t dastan-studio .
 | `Studio__TrustedProxies__0`, `__1`, … | The address or network of the proxy that is believed about how an editor came | has to be given |
 | `Studio__Reports` | `true`: the tool has a page of the reports of the visitors of the site ([ADR 0012](adr/0012-visitor-reports.md)). They lie in the database of the store (`Studio__Store`), in the table `delivery."Reports"` – so the site that takes them is told the same database The same setting gives the tool the page of the places visitors proposed (`/proposals`, D-085), from the table `delivery."Proposals"` | not set: the tool has no page of reports and none of proposed places |
 | `Studio__Files` | The folder of the files of the collections (`content/samples`). With it the tool checks that the file of a media item exists, and editors can bring files in: they are kept in the folder `media` beside it, which the tool must be able to write to. On a server that is a folder of the volume, such as `/data/content/samples` – copy the folder `media` of the collections there first, or every change is refused for the files that are missing | not set: files are not looked for, and no file can be brought in |
+| `Studio__Sources` | The folder of the saved texts of the sources (`<collection>/<source>.txt`), which a task of the assistance sends with a record (ADR 0034) | not set: a request says that the text of a source is not at hand |
+| `Studio__Drafts` | The folder in which a picture that was made waits for the editor, a day at most | not set: the temporary folder of the system (`/tmp`, in memory) |
 
 The tool answers a request from another machine only when it came by https. It learns that from the proxy
 (`X-Forwarded-Proto`) and believes it only from the proxies it was told. **A proxy that is not named is not
@@ -207,3 +209,12 @@ With `Studio__Files` set, the files editors bring in lie in the folder `media` b
 are part of what has to be copied when the store is copied (a copy of the database does not hold the files),
 and part of what a site is given: beside a published revision, the folder `media` goes into the content
 folder of the site. A file that an item no longer names stays in that folder; nothing deletes it.
+
+## Assistance (ADR 0034)
+
+The owner gives the keys of Anthropic and OpenAI on the page `/assistance` of the tool, signed in with every role;
+they are never put into a setting, a file or a command. They are kept encrypted with the keys of `Studio__Keys`:
+keep that folder with the volume, or the kept keys can no longer be read after a restart and must be given again.
+The tool then needs to reach `api.anthropic.com` and `api.openai.com` over https. The page shows what the
+requests of the month cost; at the monthly limit nothing more is sent. A key is changed by giving a new one and
+withdrawn by "Remove the key" – and, at the service, by revoking it there.

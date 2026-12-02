@@ -35,6 +35,17 @@
                 }
             </p>
             <JsonView Node="record.Body" />
+            @if (Vafadar.Dastan.Studio.Site.Assistance.AssistantTasks.Fields.ContainsKey(Group))
+            {
+                @* The assistance (D-125): proposals for the texts of the record, and a picture for an entity or a step. *@
+                <p class="assist-links">
+                    <a href="@($"{Collection}/assist/{Group}/{Record}")">@T["Assist_Open"]</a>
+                    @if (Group is "entities" or "events")
+                    {
+                        <text> · </text><a href="@($"{Collection}/picture/{Group}/{Record}")">@T["Picture_Open"]</a>
+                    }
+                </p>
+            }
         </section>
 
         @if (_sameTheme.Length > 0)

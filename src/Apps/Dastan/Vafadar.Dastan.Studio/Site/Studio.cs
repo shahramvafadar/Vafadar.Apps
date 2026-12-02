@@ -36,6 +36,19 @@ public sealed class StudioOptions
     /// </summary>
     public bool Reports { get; set; }
 
+    /// <summary>
+    /// Gets or sets the folder of the saved texts of the sources (`<collection>/<source>.txt`, as the evidence of
+    /// the content reads them), which a task of the assistance sends with a record (D-125). Empty, a request says
+    /// that the text of a source is not at hand.
+    /// </summary>
+    public string Sources { get; set; } = string.Empty;
+
+    /// <summary>
+    /// Gets or sets the folder in which a picture that was made waits until an editor accepts it or makes another
+    /// (D-125). Empty, a folder of the system for passing files.
+    /// </summary>
+    public string Drafts { get; set; } = string.Empty;
+
     /// <summary>Gets the proxies in front of the tool that are believed about how an editor came.</summary>
     public IList<string> TrustedProxies { get; } = [];
 }

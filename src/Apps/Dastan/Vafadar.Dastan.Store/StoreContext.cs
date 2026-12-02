@@ -199,6 +199,73 @@ public sealed class DocumentChange
     public string? After { get; set; }
 }
 
+/// <summary>
+/// One setting of the writing and drawing assistance of the tool (D-125, ADR 0034): which service and model a
+/// task uses, the prompt it starts with, the monthly limit, the price of a model – and the keys of the services,
+/// which are kept only encrypted by the tool. A setting that is not kept has its default.
+/// </summary>
+public sealed class AssistantSetting
+{
+    /// <summary>Gets or sets the name of the setting, such as <c>task:shorten:model</c> or <c>key:anthropic</c>.</summary>
+    public required string Name { get; set; }
+
+    /// <summary>Gets or sets its value; for a key, what the tool encrypted.</summary>
+    public required string Value { get; set; }
+
+    /// <summary>Gets or sets when it was last set.</summary>
+    public DateTime UpdatedAt { get; set; }
+
+    /// <summary>Gets or sets who set it last.</summary>
+    public required string UpdatedBy { get; set; }
+}
+
+/// <summary>
+/// One request the tool sent to a service of assistance (D-125): who asked for which task on which record, which
+/// service and model answered, what it counted and what it cost, and whether it answered. What was sent and what
+/// came back is not kept: a proposal becomes something only when an editor accepts it, as a change of its own.
+/// </summary>
+public sealed class AssistantUse
+{
+    /// <summary>Gets or sets the number of the request in the store.</summary>
+    public long Number { get; set; }
+
+    /// <summary>Gets or sets when it was sent.</summary>
+    public DateTime At { get; set; }
+
+    /// <summary>Gets or sets who asked.</summary>
+    public required string By { get; set; }
+
+    /// <summary>Gets or sets the task.</summary>
+    public required string Task { get; set; }
+
+    /// <summary>Gets or sets the service: <c>anthropic</c> or <c>openai</c>.</summary>
+    public required string Provider { get; set; }
+
+    /// <summary>Gets or sets the model that was asked.</summary>
+    public required string Model { get; set; }
+
+    /// <summary>Gets or sets the collection of the record the task was about.</summary>
+    public string? CollectionId { get; set; }
+
+    /// <summary>Gets or sets the record the task was about.</summary>
+    public string? RecordId { get; set; }
+
+    /// <summary>Gets or sets how many tokens went in, as the service counted them.</summary>
+    public long InputTokens { get; set; }
+
+    /// <summary>Gets or sets how many tokens came out, as the service counted them.</summary>
+    public long OutputTokens { get; set; }
+
+    /// <summary>Gets or sets what the request cost in US dollars, by the prices of the settings.</summary>
+    public decimal Cost { get; set; }
+
+    /// <summary>Gets or sets how it ended: <c>answered</c>, <c>refused</c> or <c>failed</c>.</summary>
+    public required string Outcome { get; set; }
+
+    /// <summary>Gets or sets what went wrong, when it did not answer.</summary>
+    public string? Problem { get; set; }
+}
+
 /// <summary>The database of the editors' store.</summary>
 public sealed class StoreContext(DbContextOptions<StoreContext> options) : DbContext(options)
 {
@@ -238,6 +305,12 @@ public sealed class StoreContext(DbContextOptions<StoreContext> options) : DbCon
 
     /// <summary>Gets the history of every document.</summary>
     public DbSet<DocumentChange> DocumentChanges => Set<DocumentChange>();
+
+    /// <summary>Gets the settings of the assistance (D-125).</summary>
+    public DbSet<AssistantSetting> AssistantSettings => Set<AssistantSetting>();
+
+    /// <summary>Gets the requests sent to the services of assistance, with what they cost (D-125).</summary>
+    public DbSet<AssistantUse> AssistantUses => Set<AssistantUse>();
 
     /// <inheritdoc />
     protected override void OnModelCreating(ModelBuilder modelBuilder)
@@ -367,6 +440,28 @@ public sealed class StoreContext(DbContextOptions<StoreContext> options) : DbCon
             entry.HasKey(item => item.Number);
             entry.Property(item => item.EditorId).HasMaxLength(200);
             entry.HasIndex(item => new { item.EditorId, item.Number });
+        });
+
+        modelBuilder.Entity<AssistantSetting>(setting =>
+        {
+            setting.HasKey(item => item.Name);
+            setting.Property(item => item.Name).HasMaxLength(100);
+            setting.Property(item => item.UpdatedBy).HasMaxLength(200);
+        });
+
+        modelBuilder.Entity<AssistantUse>(use =>
+        {
+            use.HasKey(item => item.Number);
+            use.Property(item => item.By).HasMaxLength(200);
+            use.Property(item => item.Task).HasMaxLength(40);
+            use.Property(item => item.Provider).HasMaxLength(20);
+            use.Property(item => item.Model).HasMaxLength(100);
+            use.Property(item => item.CollectionId).HasMaxLength(200);
+            use.Property(item => item.RecordId).HasMaxLength(200);
+            use.Property(item => item.Cost).HasPrecision(12, 6);
+            use.Property(item => item.Outcome).HasMaxLength(20);
+            use.Property(item => item.Problem).HasMaxLength(2000);
+            use.HasIndex(item => item.At);
         });
 
         modelBuilder.Entity<StoredDocument>(document =>

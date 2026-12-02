@@ -891,4 +891,328 @@
   <data name="Theme_Same_Lead" xml:space="preserve">
     <value>These themes carry one of the identifiers of this theme as exact. The site shows what stands under them together, each under the name of its collection – unless a collection has two of them: then they contradict each other and the site joins none. A name alone joins nothing.</value>
   </data>
+  <data name="Nav_Assistance" xml:space="preserve">
+    <value>Assistance</value>
+  </data>
+  <data name="Role_Needs_All" xml:space="preserve">
+    <value>Only an editor with every role – writer, reviewer and publisher – may change these settings.</value>
+  </data>
+  <data name="Assist_SettingsTitle" xml:space="preserve">
+    <value>Settings of the assistance</value>
+  </data>
+  <data name="Assist_SettingsLead" xml:space="preserve">
+    <value>Claude writes proposals for texts and OpenAI makes pictures. A request is sent only when an editor asks for one, and nothing it brings back changes a record until an editor accepts it. Nothing private – family trees, photographs of members – is ever sent.</value>
+  </data>
+  <data name="Assist_Saved" xml:space="preserve">
+    <value>The settings were saved.</value>
+  </data>
+  <data name="Assist_Month" xml:space="preserve">
+    <value>This month</value>
+  </data>
+  <data name="Assist_Spent" xml:space="preserve">
+    <value>The requests of this month cost {0} so far; the limit is {1}.</value>
+  </data>
+  <data name="Assist_Keys" xml:space="preserve">
+    <value>Keys of the services</value>
+  </data>
+  <data name="Assist_KeysLead" xml:space="preserve">
+    <value>A key is kept encrypted and is never shown again: only its last four characters tell which one is kept. Give a new key to replace it.</value>
+  </data>
+  <data name="Assist_Provider_anthropic" xml:space="preserve">
+    <value>Anthropic (Claude)</value>
+  </data>
+  <data name="Assist_Provider_openai" xml:space="preserve">
+    <value>OpenAI</value>
+  </data>
+  <data name="Assist_KeyKept" xml:space="preserve">
+    <value>A key is kept; it ends with {0}.</value>
+  </data>
+  <data name="Assist_KeyNone" xml:space="preserve">
+    <value>No key is kept.</value>
+  </data>
+  <data name="Assist_KeyUnreadable" xml:space="preserve">
+    <value>A key is kept that can no longer be read – the keys of the tool changed. Give the key again.</value>
+  </data>
+  <data name="Assist_KeyNew" xml:space="preserve">
+    <value>New key</value>
+  </data>
+  <data name="Assist_KeyRemove" xml:space="preserve">
+    <value>Remove the key</value>
+  </data>
+  <data name="Assist_KeyNotAKey" xml:space="preserve">
+    <value>The key of {0} is not a key: it is one word of at least 20 characters, without spaces.</value>
+  </data>
+  <data name="Assist_Save" xml:space="preserve">
+    <value>Save</value>
+  </data>
+  <data name="Assist_Tasks" xml:space="preserve">
+    <value>Tasks</value>
+  </data>
+  <data name="Assist_TasksLead" xml:space="preserve">
+    <value>Which service and which model each task uses, and the prompt it starts with. An editor may change the prompt before sending; what is here is where it starts.</value>
+  </data>
+  <data name="Assist_Service" xml:space="preserve">
+    <value>Service</value>
+  </data>
+  <data name="Assist_Model" xml:space="preserve">
+    <value>Model</value>
+  </data>
+  <data name="Assist_Prompt" xml:space="preserve">
+    <value>Prompt</value>
+  </data>
+  <data name="Assist_PromptHint" xml:space="preserve">
+    <value>Change it as you need. The record, its Persian texts and the texts of its sources are sent with it.</value>
+  </data>
+  <data name="Assist_Reset" xml:space="preserve">
+    <value>Back to the default</value>
+  </data>
+  <data name="Assist_TaskIncomplete" xml:space="preserve">
+    <value>{0}: a task needs a service, a model without spaces and a prompt.</value>
+  </data>
+  <data name="Assist_PicturesByOpenAi" xml:space="preserve">
+    <value>Pictures are made by OpenAI: Anthropic makes no pictures.</value>
+  </data>
+  <data name="Assist_Limits" xml:space="preserve">
+    <value>Limit, pictures and prices</value>
+  </data>
+  <data name="Assist_LimitsLead" xml:space="preserve">
+    <value>When the requests of a month cost as much as the limit, no new request is sent until the next month or a higher limit. The cost is counted from the tokens each service reports and the prices below, in US dollars per million tokens; a model without a price is not asked.</value>
+  </data>
+  <data name="Assist_Limit" xml:space="preserve">
+    <value>Monthly limit (US dollars)</value>
+  </data>
+  <data name="Assist_LimitNotANumber" xml:space="preserve">
+    <value>The limit is a number, written with a point, such as 20 or 12.5.</value>
+  </data>
+  <data name="Assist_Size" xml:space="preserve">
+    <value>Size of a picture</value>
+  </data>
+  <data name="Assist_Quality" xml:space="preserve">
+    <value>Quality of a picture</value>
+  </data>
+  <data name="Assist_Prices" xml:space="preserve">
+    <value>Prices, in US dollars per million tokens</value>
+  </data>
+  <data name="Assist_PriceIn" xml:space="preserve">
+    <value>In</value>
+  </data>
+  <data name="Assist_PriceOut" xml:space="preserve">
+    <value>Out</value>
+  </data>
+  <data name="Assist_PriceNewModel" xml:space="preserve">
+    <value>Another model</value>
+  </data>
+  <data name="Assist_PriceNotANumber" xml:space="preserve">
+    <value>{0}: a price names its model and gives two numbers written with a point.</value>
+  </data>
+  <data name="Assist_Uses" xml:space="preserve">
+    <value>Requests of this month</value>
+  </data>
+  <data name="Assist_UsesNone" xml:space="preserve">
+    <value>No request was sent this month.</value>
+  </data>
+  <data name="Assist_UseAt" xml:space="preserve">
+    <value>When</value>
+  </data>
+  <data name="Assist_UseBy" xml:space="preserve">
+    <value>Who</value>
+  </data>
+  <data name="Assist_UseTask" xml:space="preserve">
+    <value>Task</value>
+  </data>
+  <data name="Assist_UseRecord" xml:space="preserve">
+    <value>Record</value>
+  </data>
+  <data name="Assist_UseTokens" xml:space="preserve">
+    <value>Tokens in / out</value>
+  </data>
+  <data name="Assist_UseCost" xml:space="preserve">
+    <value>Cost</value>
+  </data>
+  <data name="Assist_UseOutcome" xml:space="preserve">
+    <value>Outcome</value>
+  </data>
+  <data name="Assist_Outcome_answered" xml:space="preserve">
+    <value>Answered</value>
+  </data>
+  <data name="Assist_Outcome_refused" xml:space="preserve">
+    <value>Declined</value>
+  </data>
+  <data name="Assist_Outcome_failed" xml:space="preserve">
+    <value>Failed</value>
+  </data>
+  <data name="Assist_Task_review" xml:space="preserve">
+    <value>Review against the sources</value>
+  </data>
+  <data name="Assist_Task_review_Hint" xml:space="preserve">
+    <value>Reads the text against the saved texts of the record's sources and proposes a text that says only what they support.</value>
+  </data>
+  <data name="Assist_Task_translate" xml:space="preserve">
+    <value>Persian text</value>
+  </data>
+  <data name="Assist_Task_translate_Hint" xml:space="preserve">
+    <value>Writes the Persian text of a field from its English, or reviews the Persian that is there.</value>
+  </data>
+  <data name="Assist_Task_shorten" xml:space="preserve">
+    <value>Title and summary by the rules</value>
+  </data>
+  <data name="Assist_Task_shorten_Hint" xml:space="preserve">
+    <value>Makes a title the short, well-known name and a summary one or two plain sentences (D-119).</value>
+  </data>
+  <data name="Assist_Task_telling" xml:space="preserve">
+    <value>Telling of a step</value>
+  </data>
+  <data name="Assist_Task_telling_Hint" xml:space="preserve">
+    <value>Writes or rewrites the telling of a step from its summary and its sources, without what comes later.</value>
+  </data>
+  <data name="Assist_Task_picture" xml:space="preserve">
+    <value>Picture</value>
+  </data>
+  <data name="Assist_Task_picture_Hint" xml:space="preserve">
+    <value>Makes a picture for an entity or a step from a prompt.</value>
+  </data>
+  <data name="Assist_Task_describe" xml:space="preserve">
+    <value>Text alternative of a picture</value>
+  </data>
+  <data name="Assist_Task_describe_Hint" xml:space="preserve">
+    <value>Looks at the picture and writes its text alternative in English and Persian.</value>
+  </data>
+  <data name="Assist_Open" xml:space="preserve">
+    <value>Ask the assistance about the texts</value>
+  </data>
+  <data name="Assist_Title" xml:space="preserve">
+    <value>Assistance with the texts</value>
+  </data>
+  <data name="Assist_Lead" xml:space="preserve">
+    <value>Choose a task. What comes back is a proposal beside the text as it is: it changes nothing until you accept it, and an accepted text waits for a review again.</value>
+  </data>
+  <data name="Assist_Uses_Model" xml:space="preserve">
+    <value>Sent to {0}, model {1}.</value>
+  </data>
+  <data name="Assist_Field" xml:space="preserve">
+    <value>Field</value>
+  </data>
+  <data name="Assist_Language" xml:space="preserve">
+    <value>Language of the text</value>
+  </data>
+  <data name="Assist_Language_en" xml:space="preserve">
+    <value>English</value>
+  </data>
+  <data name="Assist_Language_fa" xml:space="preserve">
+    <value>Persian</value>
+  </data>
+  <data name="Assist_Send" xml:space="preserve">
+    <value>Send</value>
+  </data>
+  <data name="Assist_NeedsPrompt" xml:space="preserve">
+    <value>A request needs a prompt.</value>
+  </data>
+  <data name="Assist_NeedsField" xml:space="preserve">
+    <value>Choose the field and the language of the text.</value>
+  </data>
+  <data name="Assist_NothingToTranslate" xml:space="preserve">
+    <value>The field has no English text to write the Persian from.</value>
+  </data>
+  <data name="Assist_NoPicture" xml:space="preserve">
+    <value>This record has no image file the tool can read.</value>
+  </data>
+  <data name="Assist_NeedsText" xml:space="preserve">
+    <value>The text to keep is empty.</value>
+  </data>
+  <data name="Assist_Proposal" xml:space="preserve">
+    <value>The proposal</value>
+  </data>
+  <data name="Assist_ProposalLead" xml:space="preserve">
+    <value>Written by {0}. Read it against the sources before you accept it; you may change it first.</value>
+  </data>
+  <data name="Assist_Notes" xml:space="preserve">
+    <value>What it says about it</value>
+  </data>
+  <data name="Assist_Changes" xml:space="preserve">
+    <value>What changes</value>
+  </data>
+  <data name="Assist_TextOf" xml:space="preserve">
+    <value>{0} – {1}</value>
+  </data>
+  <data name="Assist_AcceptHint" xml:space="preserve">
+    <value>Accepting keeps the text as your change. A statement goes back to waiting for a review; a text alternative is a draft until somebody has looked at the picture again.</value>
+  </data>
+  <data name="Assist_AcceptReason" xml:space="preserve">
+    <value>Proposed by {0} ({1}), read and accepted.</value>
+  </data>
+  <data name="Assist_Accept" xml:space="preserve">
+    <value>Accept and keep</value>
+  </data>
+  <data name="Assist_Leave" xml:space="preserve">
+    <value>Leave it</value>
+  </data>
+  <data name="Assist_Problem_NoKey" xml:space="preserve">
+    <value>The key of this service has not been given: the owner gives it in the settings of the assistance.</value>
+  </data>
+  <data name="Assist_Problem_NoPrice" xml:space="preserve">
+    <value>The model of this task has no price, so the monthly limit could not count it: give it a price in the settings.</value>
+  </data>
+  <data name="Assist_Problem_Limit" xml:space="preserve">
+    <value>The requests of this month cost as much as the limit allows: no new request is sent.</value>
+  </data>
+  <data name="Assist_Problem_Declined" xml:space="preserve">
+    <value>The service declined to answer this request.</value>
+  </data>
+  <data name="Assist_Problem_Failed" xml:space="preserve">
+    <value>The service did not answer: {0}</value>
+  </data>
+  <data name="Picture_Open" xml:space="preserve">
+    <value>Make a picture</value>
+  </data>
+  <data name="Picture_Title" xml:space="preserve">
+    <value>A picture made for the record</value>
+  </data>
+  <data name="Picture_Lead" xml:space="preserve">
+    <value>The picture is made from the prompt below, which starts from the record; change it as you need. A picture you accept becomes a media item of the project's own, shown to nobody until an editor says so.</value>
+  </data>
+  <data name="Picture_Draw" xml:space="preserve">
+    <value>The prompt</value>
+  </data>
+  <data name="Picture_Make" xml:space="preserve">
+    <value>Make the picture</value>
+  </data>
+  <data name="Picture_MakeAgain" xml:space="preserve">
+    <value>Make another picture</value>
+  </data>
+  <data name="Picture_Look" xml:space="preserve">
+    <value>The picture</value>
+  </data>
+  <data name="Picture_LookLead" xml:space="preserve">
+    <value>Look at it whole. When it is not right, change the prompt and make another; when it is, describe it and accept it.</value>
+  </data>
+  <data name="Picture_DraftAlt" xml:space="preserve">
+    <value>A picture made for {0}, not yet described.</value>
+  </data>
+  <data name="Picture_Describe" xml:space="preserve">
+    <value>Describe it</value>
+  </data>
+  <data name="Picture_DescribeLead" xml:space="preserve">
+    <value>{0} looks at the picture and writes its text alternative in English and Persian, for you to read and correct.</value>
+  </data>
+  <data name="Picture_Accept" xml:space="preserve">
+    <value>Accept the picture</value>
+  </data>
+  <data name="Picture_AcceptHint" xml:space="preserve">
+    <value>The picture becomes a media item of the project's own that shows this record, with smaller sizes beside it. Its text alternative is a draft, and it is shown to nobody until an editor says so on its page.</value>
+  </data>
+  <data name="Picture_AcceptReason" xml:space="preserve">
+    <value>A picture made with {0}, looked at and accepted.</value>
+  </data>
+  <data name="Picture_AcceptSubmit" xml:space="preserve">
+    <value>Accept and bring in</value>
+  </data>
+  <data name="Picture_Gone" xml:space="preserve">
+    <value>The picture is no longer there: make it again.</value>
+  </data>
+  <data name="Picture_NeedsTexts" xml:space="preserve">
+    <value>The item needs its label, caption and text alternative in English.</value>
+  </data>
+  <data name="Picture_NeedsKind" xml:space="preserve">
+    <value>Choose what the picture is and the source it rests on.</value>
+  </data>
 </root>

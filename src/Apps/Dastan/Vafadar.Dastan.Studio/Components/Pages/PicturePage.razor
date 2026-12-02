@@ -1,0 +1,436 @@
+@page "/{Collection}/picture/{Group}/{Record}"
+@using Vafadar.Dastan.Studio.Site.Assistance
+@inject EditorialStore Store
+@inject Editor Editor
+@inject AssistantDesk Desk
+@inject PictureDrafts Drafts
+@inject NavigationManager Navigation
+@inject IStringLocalizer<Ui> T
+
+@* A picture for an entity or a step, made by a service of pictures (D-125): from a prompt that starts from the
+   record and that the editor may change; looked at, made again or accepted. An accepted picture becomes a media
+   item of the project's own like any brought in – its text alternative a draft, shown to nobody until an editor
+   says so. *@
+@if (_record is { } record)
+{
+    var name = record.Info.Label;
+    <PageTitle>@T["Picture_Title"] – @name – @T["Site_Name"]</PageTitle>
+
+    <header class="page-header">
+        <p class="meta">
+            <a href="@Collection"><bdi dir="ltr">@Collection</bdi></a> –
+            <a href="@($"{Collection}/records/{Group}")">@T[$"Group_{Group}"]</a> –
+            <a href="@RecordPage"><bdi>@name</bdi></a>
+        </p>
+        <h1>@T["Picture_Title"]</h1>
+        <p class="lead">@T["Picture_Lead"]</p>
+    </header>
+
+    <section aria-labelledby="draw">
+        <h2 id="draw">@T["Picture_Draw"]</h2>
+        <p class="note">@string.Format(CultureInfo.CurrentCulture, T["Assist_Uses_Model"], T[$"Assist_Provider_{Desk.Settings.Provider(Drawing)}"], Desk.Settings.Model(Drawing)) – @Desk.Settings.Size, @Desk.Settings.Quality</p>
+        @if (Desk.Ready(Drawing) is not AssistantProblem.None and var waiting)
+        {
+            <p class="problems" role="alert">@Problem(waiting, null)</p>
+        }
+        <ActOutcome Problems="_drawProblems" />
+        <Allowed Role="EditorRoles.Writer">
+            <form method="post" @formname="draw" @onsubmit="Draw" class="act" action="@Here">
+                <AntiforgeryToken />
+                <input type="hidden" name="draft" value="@_draft" />
+                <p class="field">
+                    <label for="draw-prompt">@T["Assist_Prompt"]</label>
+                    <textarea id="draw-prompt" name="prompt" rows="10" maxlength="30000" dir="ltr" required>@(_prompt ?? Prompt())</textarea>
+                </p>
+                <WhoAndWhy Form="draw" Model="Drawn" By="@(Drawn?.By ?? Editor.Name)" />
+                <p><button type="submit" class="action">@(_draft is null ? T["Picture_Make"] : T["Picture_MakeAgain"])</button></p>
+            </form>
+        </Allowed>
+    </section>
+
+    @if (_draft is { } draft)
+    {
+        <section aria-labelledby="look">
+            <h2 id="look">@T["Picture_Look"]</h2>
+            <p class="note">@T["Picture_LookLead"]</p>
+            <img class="picture-draft" src="@($"{PictureDrafts.Address}/{draft}")" alt="@(_english ?? string.Format(CultureInfo.CurrentCulture, T["Picture_DraftAlt"], name))" />
+
+            <ActOutcome Problems="_describeProblems" />
+            <Allowed Role="EditorRoles.Writer">
+                <form method="post" @formname="describe" @onsubmit="Describe" class="act" action="@Here">
+                    <AntiforgeryToken />
+                    <input type="hidden" name="draft" value="@draft" />
+                    <input type="hidden" name="prompt" value="@_prompt" />
+                    <p class="hint">@string.Format(CultureInfo.CurrentCulture, T["Picture_DescribeLead"], Desk.Settings.Model(Describing))</p>
+                    <WhoAndWhy Form="describe" Model="Looking" By="@(Looking?.By ?? Editor.Name)" />
+                    <p><button type="submit" class="action secondary">@T["Picture_Describe"]</button></p>
+                </form>
+            </Allowed>
+
+            <h3 id="accept">@T["Picture_Accept"]</h3>
+            <ActOutcome Problems="_acceptProblems" />
+            <Allowed Role="EditorRoles.Writer">
+                <form method="post" @formname="accept" @onsubmit="Accept" class="act" action="@Here">
+                    <AntiforgeryToken />
+                    <input type="hidden" name="draft" value="@draft" />
+                    <input type="hidden" name="prompt" value="@_prompt" />
+                    <p class="field">
+                        <label for="accept-id"><code>id</code></label>
+                        <input id="accept-id" name="id" value="@(_id ?? NewId())" required maxlength="200" dir="ltr" aria-describedby="accept-id-hint" />
+                        <span class="hint" id="accept-id-hint">@T["New_IdHint"]</span>
+                    </p>
+                    @foreach (var (field, english, persian, lines) in Texts)
+                    {
+                        <p class="field">
+                            <label for="@($"accept-{field}-en")">@string.Format(CultureInfo.CurrentCulture, T["Assist_TextOf"], field, T["Assist_Language_en"])</label>
+                            <textarea id="@($"accept-{field}-en")" name="@($"{field}-en")" rows="@lines" maxlength="2000" dir="ltr" lang="en" required>@english</textarea>
+                        </p>
+                        <p class="field">
+                            <label for="@($"accept-{field}-fa")">@string.Format(CultureInfo.CurrentCulture, T["Assist_TextOf"], field, T["Assist_Language_fa"])</label>
+                            <textarea id="@($"accept-{field}-fa")" name="@($"{field}-fa")" rows="@lines" maxlength="2000" dir="rtl" lang="fa">@persian</textarea>
+                        </p>
+                    }
+                    <p class="field">
+                        <label for="accept-kind"><code>depictedContext.kind</code></label>
+                        <select id="accept-kind" name="kind">
+                            @foreach (var kind in Kinds)
+                            {
+                                <option value="@kind" selected="@(kind == (_kind ?? Kinds[0]))">@kind</option>
+                            }
+                        </select>
+                    </p>
+                    <p class="field">
+                        <label for="accept-source"><code>sourceIds</code></label>
+                        <select id="accept-source" name="source">
+                            @foreach (var source in Sources)
+                            {
+                                <option value="@source" selected="@(source == _source)">@source</option>
+                            }
+                        </select>
+                    </p>
+                    <p class="hint">@T["Picture_AcceptHint"]</p>
+                    <WhoAndWhy Form="accept" Model="Accepting" By="@(Accepting?.By ?? Editor.Name)" Reason="@(Accepting?.Reason ?? string.Format(CultureInfo.CurrentCulture, T["Picture_AcceptReason"], Desk.Settings.Model(Drawing)))" />
+                    <p><button type="submit" class="action">@T["Picture_AcceptSubmit"]</button></p>
+                </form>
+            </Allowed>
+        </section>
+    }
+}
+
+@code {
+    // What a picture made for a record can be: a later work after a story, or a picture of history made now.
+    private static readonly string[] Kinds = ["later_artwork_of_literary_narrative", "later_depiction_of_history", "present_day_reconstruction"];
+
+    private static readonly AssistantTask Drawing = AssistantTasks.Named("picture")!;
+    private static readonly AssistantTask Describing = AssistantTasks.Named("describe")!;
+
+    private RecordView? _record;
+    private string? _draft;
+    private string? _prompt;
+    private string? _id;
+    private string? _kind;
+    private string? _source;
+    private string? _english;
+    private string? _persian;
+    private Dictionary<string, (string? English, string? Persian)> _sent = [];
+    private List<string>? _drawProblems;
+    private List<string>? _describeProblems;
+    private List<string>? _acceptProblems;
+
+    [CascadingParameter]
+    private HttpContext Context { get; set; } = null!;
+
+    /// <summary>Gets or sets the identifier of the collection in the address.</summary>
+    [Parameter]
+    public string Collection { get; set; } = string.Empty;
+
+    /// <summary>Gets or sets the group of the record in the address: entities or events.</summary>
+    [Parameter]
+    public string Group { get; set; } = string.Empty;
+
+    /// <summary>Gets or sets the identifier of the record in the address.</summary>
+    [Parameter]
+    public string Record { get; set; } = string.Empty;
+
+    /// <summary>Gets or sets who asks for a picture.</summary>
+    [SupplyParameterFromForm(FormName = "draw")]
+    public FieldsInput? Drawn { get; set; }
+
+    /// <summary>Gets or sets who asks for a description.</summary>
+    [SupplyParameterFromForm(FormName = "describe")]
+    public FieldsInput? Looking { get; set; }
+
+    /// <summary>Gets or sets who accepts the picture, and why.</summary>
+    [SupplyParameterFromForm(FormName = "accept")]
+    public FieldsInput? Accepting { get; set; }
+
+    private string Here => $"{Collection}/picture/{Group}/{Record}";
+
+    private string RecordPage => $"{Collection}/record/{Group}/{Record}";
+
+    private IEnumerable<string> Sources => (_record!.Body["sourceIds"] as JsonArray ?? []).Select(id => (string?)id).OfType<string>();
+
+    // The texts the new item gets, with what they start as.
+    private IEnumerable<(string Field, string? English, string? Persian, int Lines)> Texts
+    {
+        get
+        {
+            var name = _record!.Info.Label;
+            var persianName = (string?)Store.Texts(Collection, Group, Record).FirstOrDefault(text => text.Language == "fa").Texts?["label"];
+            yield return ("label", Kept("label").English ?? name, Kept("label").Persian ?? persianName, 1);
+            yield return ("caption", Kept("caption").English ?? string.Format(CultureInfo.InvariantCulture, "A picture made for Dastan of {0}.", name), Kept("caption").Persian ?? (persianName is null ? null : $"تصویری که برای Dastan ساخته شده: {persianName}."), 2);
+            yield return ("altText", Kept("altText").English ?? _english, Kept("altText").Persian ?? _persian, 4);
+        }
+    }
+
+    private (string? English, string? Persian) Kept(string field) => _sent.GetValueOrDefault(field);
+
+    protected override void OnInitialized()
+    {
+        _record = Group is "entities" or "events" ? Store.Record(Collection, Group, Record) : null;
+        if (_record is null)
+        {
+            Navigation.NotFound();
+            return;
+        }
+
+        _source = Sources.FirstOrDefault();
+
+        // The forms beside a picture are on the page only while it waits: when one is sent, the picture it names is
+        // put back, so that the form is there to take what it sends.
+        if (HttpMethods.IsPost(Context.Request.Method) && Context.Request.HasFormContentType)
+        {
+            Read();
+        }
+    }
+
+    // The prompt a picture starts with: the one of the settings, with the name and the summary of the record.
+    private string Prompt() =>
+        Desk.Settings.Prompt(Drawing)
+            .Replace("{label}", _record!.Info.Label, StringComparison.Ordinal)
+            .Replace("{summary}", (string?)_record.Body["summary"] ?? string.Empty, StringComparison.Ordinal);
+
+    private string NewId()
+    {
+        var stem = "media-dastan-" + Record;
+        var id = stem;
+        for (var number = 2; EditorialStore.Groups.Any(group => Store.Record(Collection, group, id) is not null); number++)
+        {
+            id = $"{stem}-{number}";
+        }
+
+        return id;
+    }
+
+    // What the form sent, so that a form shown again keeps it.
+    private void Read()
+    {
+        var form = Context.Request.Form;
+        _prompt = form["prompt"].ToString().Replace("\r\n", "\n", StringComparison.Ordinal);
+        _draft = Drafts.FileOf(form["draft"]) is null ? null : form["draft"].ToString();
+        if (form.ContainsKey("id"))
+        {
+            _id = form["id"].ToString().Trim();
+            _kind = form["kind"].ToString();
+            _source = form["source"].ToString();
+            _sent = new[] { "label", "caption", "altText" }.ToDictionary(field => field, field => (Clean(form[$"{field}-en"]), Clean(form[$"{field}-fa"])));
+        }
+    }
+
+    private async Task Draw()
+    {
+        Read();
+        var problems = new List<string>();
+        var by = Who(Drawn?.By, problems);
+        if (string.IsNullOrWhiteSpace(_prompt))
+        {
+            problems.Add(T["Assist_NeedsPrompt"]);
+        }
+
+        if (problems.Count > 0)
+        {
+            _drawProblems = problems;
+            return;
+        }
+
+        EditorName.Keep(Context, by!);
+        var outcome = await Desk.Draw(Drawing, by!, Collection, Record, _prompt!, Context.RequestAborted);
+        if (outcome.Answer is not { } picture)
+        {
+            _drawProblems = [Problem(outcome.Problem, outcome.Said)];
+            return;
+        }
+
+        // The picture that was made before is not wanted any longer: another one replaces it.
+        Drafts.Discard(_draft);
+        _draft = Drafts.Keep(picture.Bytes);
+        _english = _persian = null;
+    }
+
+    private async Task Describe()
+    {
+        Read();
+        var problems = new List<string>();
+        var by = Who(Looking?.By, problems);
+        if (_draft is null)
+        {
+            problems.Add(T["Picture_Gone"]);
+        }
+
+        if (problems.Count > 0)
+        {
+            _describeProblems = problems;
+            return;
+        }
+
+        EditorName.Keep(Context, by!);
+        var image = new AssistantImage(await File.ReadAllBytesAsync(Drafts.FileOf(_draft)!, Context.RequestAborted), "image/jpeg");
+        var request = AssistantDesk.DescriptionRequest(Desk.Settings.Prompt(Describing), _record!.Info.Label, (string?)_record.Body["summary"]);
+        var outcome = await Desk.Write(Describing, by!, Collection, Record, AssistantDesk.DescriptionSystem, request, image, Context.RequestAborted);
+        if (outcome.Answer is not { } answer)
+        {
+            _describeProblems = [Problem(outcome.Problem, outcome.Said)];
+            return;
+        }
+
+        (_english, _persian) = AssistantDesk.ReadDescription(answer.Text);
+        _english ??= answer.Text.Trim();
+        _sent.Remove("altText");
+    }
+
+    private void Accept()
+    {
+        Read();
+        var problems = new List<string>();
+        var by = Who(Accepting?.By, problems);
+        var reason = ActInput.Text(Accepting?.Reason);
+        if (reason is null)
+        {
+            problems.Add(T["Act_NeedsReason"]);
+        }
+
+        if (_draft is null)
+        {
+            problems.Add(T["Picture_Gone"]);
+        }
+
+        var id = _id ?? string.Empty;
+        if (id.Length == 0 || id.Any(char.IsWhiteSpace))
+        {
+            problems.Add(T["Add_NeedsId"]);
+        }
+        else if (EditorialStore.Groups.Any(group => Store.Record(Collection, group, id) is not null))
+        {
+            problems.Add(string.Format(CultureInfo.CurrentCulture, T["Add_Exists"], id));
+        }
+
+        if (Kept("label").English is null || Kept("caption").English is null || Kept("altText").English is null)
+        {
+            problems.Add(T["Picture_NeedsTexts"]);
+        }
+
+        if (!Kinds.Contains(_kind) || _source is null || !Sources.Contains(_source))
+        {
+            problems.Add(T["Picture_NeedsKind"]);
+        }
+
+        if (Store.FilesFolder is not { } folder)
+        {
+            problems.Add(T["Files_NoFolder"]);
+        }
+        else if (problems.Count == 0)
+        {
+            TakenFile? taken;
+            string? refused;
+            using (var content = File.OpenRead(Drafts.FileOf(_draft)!))
+            {
+                (taken, refused) = MediaIntake.Take(folder, id, "file", null, content, MediaForm.Sizes);
+            }
+
+            if (taken is null)
+            {
+                _acceptProblems = [refused!];
+                return;
+            }
+
+            var model = Desk.Settings.Model(Drawing);
+            var record = MediaForm.New(
+                id, Kept("label").English!, Kept("caption").English!,
+                $"Made for Dastan with {model} of OpenAI, from a prompt an editor wrote and accepted",
+                _source!, Store.WorldId(Collection)!, "original_project_content",
+                "The project's own picture, made for Dastan by a service of pictures from its own prompt; no found or museum picture is in it.",
+                Editor.Today, taken);
+            record[Group == "events" ? "depictedEventIds" : "depictedEntityIds"] = new JsonArray(Record);
+            record["depictedContext"] = new JsonObject
+            {
+                ["kind"] = _kind,
+                ["worldId"] = Store.WorldId(Collection),
+                ["scope"] = $"A picture made for Dastan of {_record!.Info.Label}; the prompt is kept in the history of this record.",
+            };
+            record["altText"] = Kept("altText").English;
+            record["altTextStatus"] = "draft_pending_visual_review";
+            var persian = new JsonObject();
+            foreach (var field in new[] { "label", "caption", "altText" })
+            {
+                if (Kept(field).Persian is { } text)
+                {
+                    persian[field] = text;
+                }
+            }
+
+            ActResult result;
+            try
+            {
+                // The prompt the picture was made from is kept with the change that brought it in.
+                result = Store.Put(Collection, "media", record, by!, $"{reason}\n\nPrompt ({model}): {_prompt}", persian.Count > 0 ? new Dictionary<string, JsonObject> { ["fa"] = persian } : null, read: new ReadRecord("media", id, 0));
+            }
+            catch
+            {
+                MediaIntake.Discard(taken);
+                throw;
+            }
+
+            if (result.Done)
+            {
+                Drafts.Discard(_draft);
+                EditorName.Keep(Context, by!);
+                Navigation.NavigateTo($"{Collection}/record/media/{id}?done=added");
+                return;
+            }
+
+            MediaIntake.Discard(taken);
+            problems.AddRange(result.Problems);
+        }
+
+        _acceptProblems = problems;
+    }
+
+    private string? Who(string? given, List<string> problems)
+    {
+        if (!Editor.May(EditorRoles.Writer))
+        {
+            problems.Add(T["Role_Needs_Writer"]);
+        }
+
+        var by = Editor.By(given);
+        if (by is null)
+        {
+            problems.Add(T["Act_NeedsName"]);
+        }
+
+        return by;
+    }
+
+    private string Problem(AssistantProblem problem, string? said) => problem switch
+    {
+        AssistantProblem.NoKey => T["Assist_Problem_NoKey"],
+        AssistantProblem.KeyUnreadable => T["Assist_KeyUnreadable"],
+        AssistantProblem.NoPrice => T["Assist_Problem_NoPrice"],
+        AssistantProblem.Limit => T["Assist_Problem_Limit"],
+        AssistantProblem.Declined => T["Assist_Problem_Declined"],
+        _ => string.Format(CultureInfo.CurrentCulture, T["Assist_Problem_Failed"], said),
+    };
+
+    private static string? Clean(string? text) =>
+        string.IsNullOrWhiteSpace(text) ? null : text.Replace("\r\n", "\n", StringComparison.Ordinal).Trim();
+}

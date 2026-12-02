@@ -10,6 +10,8 @@
   <ItemGroup>
     <ProjectReference Include="..\Vafadar.Dastan.Store\Vafadar.Dastan.Store.csproj" />
     <ProjectReference Include="..\..\..\Libraries\Vafadar.Web\Vafadar.Web.csproj" />
+    <!-- The official client of the Messages API (D-125); OpenAI is called with HttpClient. -->
+    <PackageReference Include="Anthropic" />
   </ItemGroup>
 
   <ItemGroup>

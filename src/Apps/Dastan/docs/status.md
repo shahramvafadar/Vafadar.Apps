@@ -19,6 +19,7 @@ added since were run in Chromium. CI on `main` is checked once after the merge.
 | Offline cache generations (F10, ADR 0032) | yes | yes – three engines | – | – | yes | no |
 | 375 px library timeline (F05) | yes | yes – 320/360/375/390 px, both languages | screenshots | – | yes | no |
 | Shared projection contracts (ADR 0033) | yes | yes | – | – | – | – |
+| Assistance in the tool of the editors (ADR 0034, D-125) | yes | yes – a service that sends nothing, a stand-in for OpenAI | – | – | needs the owner's keys and reach to the two services | no |
 | Stable introductions in 35 stories (F04) | yes | known endings (`StagedTextTests`) | – | released by decision D-104, not read statement by statement | – | yes – revision 1 |
 | Curated start and library page (F08) | yes | yes | screenshots | – | yes | no |
 | Reader: explicit way on, later step answered | yes | yes | screenshots | – | yes | no |

@@ -4,6 +4,11 @@ Changes a visitor or the owner can notice, newest first. Technical decisions are
 
 ## Unreleased
 
+- The tool of the editors has an assistant. On a record it proposes a text – checked against the sources, in Persian,
+  shortened to the rules of titles, or the telling of a step – beside the text as it is; nothing changes until an
+  editor accepts it, and a changed statement waits for a review again. On a person or a step it makes a picture,
+  which an editor looks at, has described and brings in as the project's own, shown to nobody yet. The owner gives
+  the keys of the services, chooses the model of each task and sets what a month may cost.
 - The start shows a picture made for Dastan with its story to begin with, and another one beside the other ways in.
 - Ten figures of the Shahnameh open with a picture made for Dastan: Rostam with Rakhsh, Zal under the wings of the
   Simorgh, Siavash riding out of the fire and seven more.

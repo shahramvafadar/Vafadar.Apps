@@ -29,6 +29,12 @@ public sealed class Studio : WebApplicationFactory<Program>
     /// <summary>Gets the folder of the reports of visitors the tool is told, when a test has one.</summary>
     internal bool Reports { get; init; }
 
+    /// <summary>Gets what a test puts in place of the services of the tool, such as a service of assistance that sends nothing.</summary>
+    internal Action<IServiceCollection>? Replacing { get; init; }
+
+    /// <summary>Gets the settings a test gives the tool besides its store.</summary>
+    internal IReadOnlyDictionary<string, string> Settings { get; init; } = new Dictionary<string, string>();
+
     public Studio()
         : this(accounts: false)
     {
@@ -90,8 +96,17 @@ public sealed class Studio : WebApplicationFactory<Program>
             builder.UseSetting("Studio:Reports", "true");
         }
 
+        foreach (var (name, value) in Settings)
+        {
+            builder.UseSetting(name, value);
+        }
+
         // The tool runs by the clock of the test, as its store does.
-        builder.ConfigureTestServices(services => services.AddSingleton<TimeProvider>(_copy.Clock));
+        builder.ConfigureTestServices(services =>
+        {
+            services.AddSingleton<TimeProvider>(_copy.Clock);
+            Replacing?.Invoke(services);
+        });
     }
 
     /// <summary>Asks the tool for a page.</summary>

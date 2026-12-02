@@ -245,6 +245,15 @@ of this file that says otherwise**:
   only when one year is stated – "about" and "between" stay what they are.
 * A relationship keeps its type, direction, scope and source. Nothing is derived from proximity in a picture, a
   shared event or a similar name. Someone mentioned in an event is not present in it.
+* The assistance (owner's word of 2026-12-02, D-125, [ADR 0034](docs/adr/0034-writing-and-drawing-assistance.md))
+  lives in the tool of the editors only and calls the APIs of the services (Anthropic, OpenAI), never a
+  command-line tool. What it brings back is a proposal: it is kept only when an editor accepts it, as their change
+  with the model in the reason, and a changed statement or text alternative goes back to waiting for a review. It
+  never records a review and never publishes. Nothing of the accounts of visitors – trees, photographs, names – is
+  ever sent to a service. The keys are given by the owner on the page of settings, kept encrypted and shown by
+  their last four characters only; they never appear in a file, a log, a test or an answer. Every request is kept
+  with what it cost, and the monthly limit stops new ones. Tests use a service that sends nothing; the first real
+  request is the owner's.
 
 ## 4. Languages
 

@@ -40,6 +40,7 @@ the whole repository are in [`docs/adr`](../../../../../docs/adr/README.md); the
 | [0031](0031-external-sign-in-intent.md) | A sign-in through a provider is bound to what began it and to the account that began it; changes of the ways in need a recent sign-in | Accepted; review finding F03 |
 | [0032](0032-offline-cache-generations.md) | What the service worker keeps belongs to a generation of the visitor’s state; collection images are kept only on the site’s word | Accepted; review finding F10 |
 | [0033](0033-shared-projection-contracts.md) | Shared contracts of the projection: stable introductions with level-gated disclosures, reading boundary apart from position, media of its owning collection, claim identity and hash, collection-scoped identity, bounded discovery | Accepted; review stage 2 |
+| [0034](0034-writing-and-drawing-assistance.md) | Assistance in the tool of the editors: proposals from Claude and pictures from OpenAI that become changes only when an editor accepts them, keys kept encrypted, a monthly limit | Accepted; owner's request of 2026-12-02, D-125 |
 
 Related repository decisions: [0011](../../../../../docs/adr/0011-languages-per-app.md) (languages per app),
 [0012](../../../../../docs/adr/0012-temporal-model.md) (stated time), [0013](../../../../../docs/adr/0013-web-library.md) (the web library).
