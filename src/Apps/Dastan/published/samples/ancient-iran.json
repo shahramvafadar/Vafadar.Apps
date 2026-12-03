@@ -20,8 +20,8 @@
     "localDemoAllowed": true,
     "publicReleaseApproved": true,
     "revision": {
-      "number": 4,
-      "publishedAt": "2026-12-02"
+      "number": 5,
+      "publishedAt": "2026-12-03"
     },
     "history": [
       {
@@ -112,6 +112,748 @@
             "spoilerLevel": 0
           }
         ]
+      },
+      {
+        "number": 5,
+        "publishedAt": "2026-12-03",
+        "note": "Completed from further sources (plan of the whole content, phase 3): new records, years, positions and quotes, and the titles and summaries of phase 1; on the owner's decision L5, not read against its sources statement by statement.",
+        "changes": [
+          {
+            "kind": "added",
+            "record": "src-iranica-sasanian-i",
+            "recordKind": "source",
+            "label": "SASANIAN i. History – Encyclopaedia Iranica",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "src-iranica-kawad-ii",
+            "recordKind": "source",
+            "label": "KAWĀD II – Encyclopaedia Iranica",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "src-iranica-mamun",
+            "recordKind": "source",
+            "label": "MAʾMUN – Encyclopaedia Iranica",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "src-iranica-shapur-i",
+            "recordKind": "source",
+            "label": "ŠĀPUR I: History – Encyclopaedia Iranica",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "src-iranica-sebuktegin",
+            "recordKind": "source",
+            "label": "SEBÜKTEGIN – Encyclopaedia Iranica",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "src-iranica-antiochus",
+            "recordKind": "source",
+            "label": "ANTIOCHUS – Encyclopaedia Iranica",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "src-iranica-apama",
+            "recordKind": "source",
+            "label": "APAMA – Encyclopaedia Iranica",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "src-iranica-darius-ii",
+            "recordKind": "source",
+            "label": "DARIUS iv. Darius II – Encyclopaedia Iranica",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "src-iranica-firuzabad",
+            "recordKind": "source",
+            "label": "FĪRŪZĀBĀD – Encyclopaedia Iranica",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "src-iranica-hormozd-v",
+            "recordKind": "source",
+            "label": "HORMOZD V – Encyclopaedia Iranica",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "src-iranica-hormozd-i",
+            "recordKind": "source",
+            "label": "HORMOZD I – Encyclopaedia Iranica",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "src-iranica-yazdegerd-i",
+            "recordKind": "source",
+            "label": "YAZDEGERD I – Encyclopaedia Iranica",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "src-iranica-narseh",
+            "recordKind": "source",
+            "label": "NARSEH – Encyclopaedia Iranica",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "src-iranica-nasr-b-ahmad-b-esmail",
+            "recordKind": "source",
+            "label": "NAṢR B. AḤMAD B. ESMĀʿIL – Encyclopaedia Iranica",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "src-iranica-esmail-b-ahmad",
+            "recordKind": "source",
+            "label": "ESMĀʿĪL B. AḤMAD B. ASAD SĀMĀNĪ – Encyclopaedia Iranica",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "src-iranica-taher-b-hosayn",
+            "recordKind": "source",
+            "label": "ABU’L-ṬAYYEB ṬĀHER – Encyclopaedia Iranica",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "src-iranica-abdallah-b-taher",
+            "recordKind": "source",
+            "label": "ʿABDALLĀH B. ṬĀHER – Encyclopaedia Iranica",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "src-livius-person-zarathustra",
+            "recordKind": "source",
+            "label": "Zarathustra – Livius",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "src-ias-crone-zoroastrian-communism",
+            "recordKind": "source",
+            "label": "Zoroastrian Communism – Patricia Crone",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "src-archive-noldeke-tabari",
+            "recordKind": "source",
+            "label": "Geschichte der Perser und Araber zur Zeit der Sasaniden – Theodor Nöldeke",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "src-archive-barthold-turkestan",
+            "recordKind": "source",
+            "label": "Turkestan Down to the Mongol Invasion – W. Barthold",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "src-ku-ganj-dareh-goat-herders",
+            "recordKind": "source",
+            "label": "10,000-year-old bones reveal earliest goat herders’ practices – University of Copenhagen",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "src-pmc-ganj-dareh-aceramic-neolithic",
+            "recordKind": "source",
+            "label": "New insights into the spatial organization, stratigraphy and human occupations of the Aceramic Neolithic at Ganj Dareh, Iran – PLoS One",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "src-upenn-halil-rud-project",
+            "recordKind": "source",
+            "label": "Halil Rud Archaeological Project (Iran) – University of Pennsylvania",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "src-ora-wencel-chronology",
+            "recordKind": "source",
+            "label": "Towards an Absolute Chronology of Early Mesopotamia – Maciej Mateusz Wencel, University of Oxford",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "src-geonames-6925362",
+            "recordKind": "source",
+            "label": "GeoNames: Jīroft",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "src-iranica-atossa",
+            "recordKind": "source",
+            "label": "ATOSSA – Encyclopaedia Iranica",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "src-livius-person-amestris",
+            "recordKind": "source",
+            "label": "Amestris – Livius",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "src-iranica-cyrus-i",
+            "recordKind": "source",
+            "label": "CYRUS ii. Cyrus I – Encyclopaedia Iranica",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "src-iranica-kartir",
+            "recordKind": "source",
+            "label": "KARTIR – Encyclopaedia Iranica",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "src-britannica-al-mamun",
+            "recordKind": "source",
+            "label": "al-Maʾmūn – Britannica",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "src-iranica-emad-al-dawla",
+            "recordKind": "source",
+            "label": "ʿEMĀD-AL-DAWLA – Encyclopaedia Iranica",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "src-iranica-moezz-al-dawla",
+            "recordKind": "source",
+            "label": "MOʿEZZ-AL-DAWLA – Encyclopaedia Iranica",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "src-iranica-abarsam",
+            "recordKind": "source",
+            "label": "ABARSĀM – Encyclopaedia Iranica",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "src-iranica-mehr-narseh",
+            "recordKind": "source",
+            "label": "MEHR-NARSEH – Encyclopaedia Iranica",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "src-geonames-116725",
+            "recordKind": "source",
+            "label": "GeoNames: Sarvestān",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "person-untash-napirisha",
+            "recordKind": "entity",
+            "label": "Untaš-Napiriša",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "person-achaemenes",
+            "recordKind": "entity",
+            "label": "Achaemenes",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "person-teispes",
+            "recordKind": "entity",
+            "label": "Teispes",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "person-cyrus-i",
+            "recordKind": "entity",
+            "label": "Cyrus I",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "person-ariaramnes",
+            "recordKind": "entity",
+            "label": "Ariaramnes",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "person-arsames",
+            "recordKind": "entity",
+            "label": "Arsames",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "person-hystaspes",
+            "recordKind": "entity",
+            "label": "Hystaspes",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "person-atossa",
+            "recordKind": "entity",
+            "label": "Atossa",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "person-amestris",
+            "recordKind": "entity",
+            "label": "Amestris",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "person-apame",
+            "recordKind": "entity",
+            "label": "Apame I",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "place-sarvestan",
+            "recordKind": "entity",
+            "label": "Sarvestan",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "person-kartir",
+            "recordKind": "entity",
+            "label": "Kartir",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "person-amr-ibn-adi",
+            "recordKind": "entity",
+            "label": "ʿAmr b. ʿAdi",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "person-imru-al-qays-ibn-amr",
+            "recordKind": "entity",
+            "label": "Emroʾ-al-Qays b. ʿAmr",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "person-al-mamun",
+            "recordKind": "entity",
+            "label": "al-Maʾmun",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "person-imad-al-dawla",
+            "recordKind": "entity",
+            "label": "ʿAli b. Buya ʿImad al-Dawla",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "person-muizz-al-dawla",
+            "recordKind": "entity",
+            "label": "Ahmad b. Buya Muʿizz al-Dawla",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "person-masud-i",
+            "recordKind": "entity",
+            "label": "Masʿud I",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "person-peroz-iii",
+            "recordKind": "entity",
+            "label": "Peroz III",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "person-kindattu",
+            "recordKind": "entity",
+            "label": "Kindattu",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "person-zarathustra",
+            "recordKind": "entity",
+            "label": "Zarathustra",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "person-mazdak",
+            "recordKind": "entity",
+            "label": "Mazdak",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "person-mansur-i",
+            "recordKind": "entity",
+            "label": "Mansur I",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "office-wuzurg-framadar",
+            "recordKind": "entity",
+            "label": "Wuzurg framadar",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "office-mobadan-mobad",
+            "recordKind": "entity",
+            "label": "Mobadan mobad",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "office-spahbed",
+            "recordKind": "entity",
+            "label": "Spahbed",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "person-abarsam",
+            "recordKind": "entity",
+            "label": "Abarsam",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "person-mihr-narseh",
+            "recordKind": "entity",
+            "label": "Mihr-Narseh",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "place-jiroft",
+            "recordKind": "entity",
+            "label": "Jiroft",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "place-ganj-dareh",
+            "recordKind": "entity",
+            "label": "Ganj Dareh",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "relation-atossa-parent-of-xerxes-i",
+            "recordKind": "relation",
+            "label": "Mother of",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "relation-darius-ii-successor-of-sogdianus",
+            "recordKind": "relation",
+            "label": "Successor of",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "relation-darius-ii-member-of-achaemenid",
+            "recordKind": "relation",
+            "label": "Member of the house",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "relation-seleucus-i-participant-in-susa-weddings",
+            "recordKind": "relation",
+            "label": "Took part in",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "relation-seleucus-i-spouse-of-apame",
+            "recordKind": "relation",
+            "label": "Married",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "relation-antiochus-iii-parent-of-antiochus-iv",
+            "recordKind": "relation",
+            "label": "Father of",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "relation-phraates-iv-parent-of-phraataces",
+            "recordKind": "relation",
+            "label": "Father of",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "relation-arsacid-governs-media",
+            "recordKind": "relation",
+            "label": "Ruled",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "relation-artabanus-iv-sibling-of-vologases-vi",
+            "recordKind": "relation",
+            "label": "Brother of",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "relation-narseh-member-of-sasanian",
+            "recordKind": "relation",
+            "label": "Member of the house",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "relation-yazdgard-i-member-of-sasanian",
+            "recordKind": "relation",
+            "label": "Member of the house",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "relation-hormizd-v-holder-of-sasanian-king",
+            "recordKind": "relation",
+            "label": "Held the office of",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "relation-hormizd-i-sibling-of-bahram-i",
+            "recordKind": "relation",
+            "label": "Brother of",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "relation-shapur-i-participant-in-defeat-of-gordian-iii",
+            "recordKind": "relation",
+            "label": "Took part in",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "relation-carus-takes-ctesiphon-took-place-in-ctesiphon",
+            "recordKind": "relation",
+            "label": "Took place in",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "relation-khusrau-ii-participant-in-fall-of-khusrau-ii",
+            "recordKind": "relation",
+            "label": "Took part in",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "relation-kavad-ii-participant-in-fall-of-khusrau-ii",
+            "recordKind": "relation",
+            "label": "Took part in",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "relation-yazdgard-iii-participant-in-death-of-yazdgard-iii",
+            "recordKind": "relation",
+            "label": "Took part in",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "relation-ardashir-i-founder-of-firuzabad",
+            "recordKind": "relation",
+            "label": "Founded",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "relation-mundhir-iii-employed-by-sasanian",
+            "recordKind": "relation",
+            "label": "Ally of",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "relation-al-mamun-holder-of-abbasid-caliph",
+            "recordKind": "relation",
+            "label": "Caliph",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "relation-rukn-al-dawla-sibling-of-imad-al-dawla",
+            "recordKind": "relation",
+            "label": "Brother of",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "relation-sebuktigin-employed-by-samanid",
+            "recordKind": "relation",
+            "label": "Nominal vassal of",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "relation-sebuktigin-parent-of-mahmud-of-ghazni",
+            "recordKind": "relation",
+            "label": "Father of",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "relation-tahir-ibn-husayn-founder-of-tahirid",
+            "recordKind": "relation",
+            "label": "Founder of",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "relation-tahir-ibn-husayn-parent-of-talha-ibn-tahir",
+            "recordKind": "relation",
+            "label": "Father of",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "relation-abdallah-ibn-tahir-member-of-tahirid",
+            "recordKind": "relation",
+            "label": "Member of the house",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "relation-abdallah-ibn-tahir-successor-of-talha-ibn-tahir",
+            "recordKind": "relation",
+            "label": "Successor of",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "relation-ismail-samani-successor-of-nasr-i",
+            "recordKind": "relation",
+            "label": "Successor of",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "relation-nuh-i-successor-of-nasr-ii",
+            "recordKind": "relation",
+            "label": "Successor of",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "relation-mazdak-participant-in-suppression-of-mazdakism",
+            "recordKind": "relation",
+            "label": "Took part in",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "relation-mansur-i-holder-of-samanid-amir",
+            "recordKind": "relation",
+            "label": "Amir",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "relation-mansur-i-member-of-samanid",
+            "recordKind": "relation",
+            "label": "Member of the house",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "relation-mansur-i-successor-of-abd-al-malik-i",
+            "recordKind": "relation",
+            "label": "Successor of",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "relation-mansur-i-parent-of-nuh-ii",
+            "recordKind": "relation",
+            "label": "Father of",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "relation-nuh-ii-successor-of-mansur-i",
+            "recordKind": "relation",
+            "label": "Successor of",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "relation-abarsam-holder-of-wuzurg-framadar",
+            "recordKind": "relation",
+            "label": "Held the office of",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "relation-mihr-narseh-holder-of-wuzurg-framadar",
+            "recordKind": "relation",
+            "label": "Held the office of",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "media-dastan-map-ancient-iran",
+            "recordKind": "media",
+            "label": "The places of the history of Iran",
+            "spoilerLevel": 0
+          }
+        ]
       }
     ]
   },
@@ -120,6 +862,142 @@
     "reviewerFilesPubliclyServable": false
   },
   "sources": [
+    {
+      "id": "src-iranica-sasanian-i",
+      "title": "SASANIAN i. History – Encyclopaedia Iranica",
+      "url": "https://www.iranicaonline.org/articles/sasanian/i-history/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-iranica-kawad-ii",
+      "title": "KAWĀD II – Encyclopaedia Iranica",
+      "url": "https://www.iranicaonline.org/articles/kawad-ii/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-iranica-mamun",
+      "title": "MAʾMUN – Encyclopaedia Iranica",
+      "url": "https://www.iranicaonline.org/articles/mamun-abul-abbas-abd-allah/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-iranica-shapur-i",
+      "title": "ŠĀPUR I: History – Encyclopaedia Iranica",
+      "url": "https://www.iranicaonline.org/articles/shapur-i/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-iranica-sebuktegin",
+      "title": "SEBÜKTEGIN – Encyclopaedia Iranica",
+      "url": "https://www.iranicaonline.org/articles/sebuktegin/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-iranica-antiochus",
+      "title": "ANTIOCHUS – Encyclopaedia Iranica",
+      "url": "https://www.iranicaonline.org/articles/antiochus-1-thirteen-kings-of-the-seleucid-dynasty/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-iranica-apama",
+      "title": "APAMA – Encyclopaedia Iranica",
+      "url": "https://www.iranicaonline.org/articles/apama-women-achaemenid-and-hellenisiic/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-iranica-darius-ii",
+      "title": "DARIUS iv. Darius II – Encyclopaedia Iranica",
+      "url": "https://www.iranicaonline.org/articles/darius-iv/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-iranica-firuzabad",
+      "title": "FĪRŪZĀBĀD – Encyclopaedia Iranica",
+      "url": "https://www.iranicaonline.org/articles/firuzabad/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-iranica-hormozd-v",
+      "title": "HORMOZD V – Encyclopaedia Iranica",
+      "url": "https://www.iranicaonline.org/articles/hormozd-v/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-iranica-hormozd-i",
+      "title": "HORMOZD I – Encyclopaedia Iranica",
+      "url": "https://www.iranicaonline.org/articles/hormozd-i/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-iranica-yazdegerd-i",
+      "title": "YAZDEGERD I – Encyclopaedia Iranica",
+      "url": "https://www.iranicaonline.org/articles/yazdegerd-i/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-iranica-narseh",
+      "title": "NARSEH – Encyclopaedia Iranica",
+      "url": "https://www.iranicaonline.org/articles/narseh-sasanian-king/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-iranica-nasr-b-ahmad-b-esmail",
+      "title": "NAṢR B. AḤMAD B. ESMĀʿIL – Encyclopaedia Iranica",
+      "url": "https://www.iranicaonline.org/articles/nasr-i-b-ahmad-i-b-esmail/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-iranica-esmail-b-ahmad",
+      "title": "ESMĀʿĪL B. AḤMAD B. ASAD SĀMĀNĪ – Encyclopaedia Iranica",
+      "url": "https://www.iranicaonline.org/articles/esmail-b-ahmad-b-asad-samani/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-iranica-taher-b-hosayn",
+      "title": "ABU’L-ṬAYYEB ṬĀHER – Encyclopaedia Iranica",
+      "url": "https://www.iranicaonline.org/articles/abul-ayyeb-tiher-b/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-iranica-abdallah-b-taher",
+      "title": "ʿABDALLĀH B. ṬĀHER – Encyclopaedia Iranica",
+      "url": "https://www.iranicaonline.org/articles/abdallah-b-taher-governor/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
     {
       "id": "src-livius-place-elam",
       "title": "Elam – Livius",
@@ -2247,6 +3125,182 @@
       "kind": "scholarly_reference",
       "accessedAt": "2026-11-28",
       "spoilerLevel": 0
+    },
+    {
+      "id": "src-livius-person-zarathustra",
+      "title": "Zarathustra – Livius",
+      "url": "https://www.livius.org/articles/person/zarathustra/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-02",
+      "spoilerLevel": 0,
+      "authors": [
+        "Jona Lendering"
+      ]
+    },
+    {
+      "id": "src-ias-crone-zoroastrian-communism",
+      "title": "Zoroastrian Communism – Patricia Crone",
+      "url": "https://www.ias.edu/sites/default/files/hs/Crone_Articles/Crone_Zoroastrian_Communism.pdf",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-02",
+      "spoilerLevel": 0,
+      "authors": [
+        "Patricia Crone"
+      ],
+      "passageLocator": "pp. 448–450"
+    },
+    {
+      "id": "src-archive-noldeke-tabari",
+      "title": "Geschichte der Perser und Araber zur Zeit der Sasaniden – Theodor Nöldeke",
+      "url": "https://archive.org/details/32882018002272-geschichtederpe",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-02",
+      "spoilerLevel": 0,
+      "authors": [
+        "Theodor Nöldeke"
+      ],
+      "passageLocator": "pp. 9, 106, 110–111, 155, 464–465"
+    },
+    {
+      "id": "src-archive-barthold-turkestan",
+      "title": "Turkestan Down to the Mongol Invasion – W. Barthold",
+      "url": "https://archive.org/details/dli.pahar.2374",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-02",
+      "spoilerLevel": 0,
+      "authors": [
+        "W. Barthold"
+      ],
+      "passageLocator": "pp. 250–252 and the index"
+    },
+    {
+      "id": "src-ku-ganj-dareh-goat-herders",
+      "title": "10,000-year-old bones reveal earliest goat herders’ practices – University of Copenhagen",
+      "url": "https://humanities.ku.dk/news/2021/10000-year-old-bones-reveal-earliest-goat-herders-practices/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-02",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-pmc-ganj-dareh-aceramic-neolithic",
+      "title": "New insights into the spatial organization, stratigraphy and human occupations of the Aceramic Neolithic at Ganj Dareh, Iran – PLoS One",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8372917/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-02",
+      "spoilerLevel": 0,
+      "authors": [
+        "Julien Riel-Salvatore",
+        "Andrew Lythe",
+        "Alejandra Uribe Albornoz"
+      ]
+    },
+    {
+      "id": "src-upenn-halil-rud-project",
+      "title": "Halil Rud Archaeological Project (Iran) – University of Pennsylvania",
+      "url": "https://aamw.sas.upenn.edu/node/4067",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-02",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-ora-wencel-chronology",
+      "title": "Towards an Absolute Chronology of Early Mesopotamia – Maciej Mateusz Wencel, University of Oxford",
+      "url": "https://ora.ox.ac.uk/objects/uuid:d5145ffb-3a6c-46c7-ab2b-79ed6df33d41",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-02",
+      "spoilerLevel": 0,
+      "authors": [
+        "Maciej Mateusz Wencel"
+      ],
+      "passageLocator": "section 6.7.5, Konar Sandal Complex"
+    },
+    {
+      "id": "src-geonames-6925362",
+      "title": "GeoNames: Jīroft",
+      "url": "https://www.geonames.org/6925362/jiroft.html",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-02",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-iranica-atossa",
+      "title": "ATOSSA – Encyclopaedia Iranica",
+      "url": "https://www.iranicaonline.org/articles/atossa/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-livius-person-amestris",
+      "title": "Amestris – Livius",
+      "url": "https://www.livius.org/articles/person/amestris/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-iranica-cyrus-i",
+      "title": "CYRUS ii. Cyrus I – Encyclopaedia Iranica",
+      "url": "https://www.iranicaonline.org/articles/cyrus-ii/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-iranica-kartir",
+      "title": "KARTIR – Encyclopaedia Iranica",
+      "url": "https://www.iranicaonline.org/articles/kartir/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-britannica-al-mamun",
+      "title": "al-Maʾmūn – Britannica",
+      "url": "https://www.britannica.com/biography/al-Mamun",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-iranica-emad-al-dawla",
+      "title": "ʿEMĀD-AL-DAWLA – Encyclopaedia Iranica",
+      "url": "https://www.iranicaonline.org/articles/emad-al-dawla/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-iranica-moezz-al-dawla",
+      "title": "MOʿEZZ-AL-DAWLA – Encyclopaedia Iranica",
+      "url": "https://www.iranicaonline.org/articles/moezz-al-dawla/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-iranica-abarsam",
+      "title": "ABARSĀM – Encyclopaedia Iranica",
+      "url": "https://www.iranicaonline.org/articles/abarsam/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-iranica-mehr-narseh",
+      "title": "MEHR-NARSEH – Encyclopaedia Iranica",
+      "url": "https://www.iranicaonline.org/articles/mehr-narse/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-geonames-116725",
+      "title": "GeoNames: Sarvestān",
+      "url": "https://www.geonames.org/116725/sarvestan.html",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
     }
   ],
   "entities": [
@@ -3260,7 +4314,7 @@
         },
         {
           "fact": "knownFor",
-          "text": "Built Dur-Untaš (Choga Zanbil)."
+          "text": "Built Choga Zanbil."
         }
       ]
     },
@@ -3781,7 +4835,8 @@
       "summary": "The legendary founder of the Achaemenid house, named by Darius I as the father of Teispes.",
       "sourceIds": [
         "src-livius-person-ariaramnes",
-        "src-livius-achaemenids-achaemenid-kings"
+        "src-livius-achaemenids-achaemenid-kings",
+        "src-iranica-cyrus-i"
       ],
       "spoilerLevel": 0,
       "names": [
@@ -3808,6 +4863,32 @@
           "fact": "knownFor",
           "text": "Legendary founder of the Achaemenid house."
         }
+      ],
+      "dated": [
+        {
+          "key": "person-achaemenes-born-reckoned",
+          "label": "Born, by a tentative reckoning",
+          "summary": "Iranica fixes his birth tentatively by counting thirty years to a generation back from Cyrus the Great; it is not a recorded date, and the founder of the house is legendary to other sources.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 720,
+              "approximate": true
+            }
+          },
+          "sourceIds": [
+            "src-iranica-cyrus-i"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "reviewed",
+          "review": {
+            "by": "Shahram Vafadar",
+            "on": "2026-12-03",
+            "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+          }
+        }
       ]
     },
     {
@@ -3820,7 +4901,8 @@
       "summary": "A king of Anšan, named as an ancestor both by Cyrus the Great in his Cylinder and by Darius I at Behistun.",
       "sourceIds": [
         "src-livius-person-ariaramnes",
-        "src-livius-cyrus-cylinder-cyrus-cylinder-translation"
+        "src-livius-cyrus-cylinder-cyrus-cylinder-translation",
+        "src-iranica-cyrus-i"
       ],
       "spoilerLevel": 0,
       "facts": [
@@ -3840,6 +4922,32 @@
           "fact": "knownFor",
           "text": "Ancestor of both Cyrus the Great and Darius I."
         }
+      ],
+      "dated": [
+        {
+          "key": "person-teispes-born-reckoned",
+          "label": "Born, by a tentative reckoning",
+          "summary": "Iranica fixes his birth tentatively by counting thirty years to a generation back from Cyrus the Great; it is not a recorded date.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 690,
+              "approximate": true
+            }
+          },
+          "sourceIds": [
+            "src-iranica-cyrus-i"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "reviewed",
+          "review": {
+            "by": "Shahram Vafadar",
+            "on": "2026-12-03",
+            "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+          }
+        }
       ]
     },
     {
@@ -3852,7 +4960,8 @@
       "summary": "King of Anšan, grandfather of Cyrus the Great, as the Cyrus Cylinder names him.",
       "sourceIds": [
         "src-livius-cyrus-cylinder-cyrus-cylinder-translation",
-        "src-livius-person-cambyses-i"
+        "src-livius-person-cambyses-i",
+        "src-iranica-cyrus-i"
       ],
       "spoilerLevel": 0,
       "facts": [
@@ -3871,6 +4980,32 @@
         {
           "fact": "knownFor",
           "text": "Grandfather of Cyrus the Great."
+        }
+      ],
+      "dated": [
+        {
+          "key": "person-cyrus-i-born-reckoned",
+          "label": "Born, by a tentative reckoning",
+          "summary": "Iranica fixes his birth tentatively by counting thirty years to a generation back from Cyrus the Great; it is not a recorded date.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 660,
+              "approximate": true
+            }
+          },
+          "sourceIds": [
+            "src-iranica-cyrus-i"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "reviewed",
+          "review": {
+            "by": "Shahram Vafadar",
+            "on": "2026-12-03",
+            "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+          }
         }
       ]
     },
@@ -3945,6 +5080,38 @@
           "fact": "knownFor",
           "text": "Great-grandfather of Darius I."
         }
+      ],
+      "dated": [
+        {
+          "key": "person-ariaramnes-active",
+          "label": "Ruled, by Livius’s reckoning",
+          "summary": "Livius concludes that he must have ruled in the first quarter of the sixth century BCE.",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 600,
+              "approximate": true
+            },
+            "latest": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 575,
+              "approximate": true
+            }
+          },
+          "sourceIds": [
+            "src-livius-person-ariaramnes"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "reviewed",
+          "review": {
+            "by": "Shahram Vafadar",
+            "on": "2026-12-03",
+            "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+          }
+        }
       ]
     },
     {
@@ -3975,6 +5142,31 @@
         {
           "fact": "knownFor",
           "text": "Grandfather of Darius I."
+        }
+      ],
+      "dated": [
+        {
+          "key": "person-arsames-alive",
+          "label": "Still alive",
+          "summary": "Darius I names him as still living in an inscription from Susa.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 520
+            }
+          },
+          "sourceIds": [
+            "src-livius-person-arsames"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "reviewed",
+          "review": {
+            "by": "Shahram Vafadar",
+            "on": "2026-12-03",
+            "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+          }
         }
       ]
     },
@@ -4007,6 +5199,31 @@
         {
           "fact": "knownFor",
           "text": "Father of Darius I, satrap of Parthia."
+        }
+      ],
+      "dated": [
+        {
+          "key": "person-hystaspes-active",
+          "label": "Satrap of Parthia in the civil war",
+          "summary": "As satrap of Parthia he played an important part in the civil war that broke out in 522 BCE.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 522
+            }
+          },
+          "sourceIds": [
+            "src-livius-darius-the-great-3-youth"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "reviewed",
+          "review": {
+            "by": "Shahram Vafadar",
+            "on": "2026-12-03",
+            "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+          }
         }
       ]
     },
@@ -4160,15 +5377,25 @@
       "summary": "Daughter of Cyrus the Great and the first wife of Darius I, mother of Xerxes; she was born before 545 BCE and probably died before 515 BCE.",
       "sourceIds": [
         "src-livius-person-atossa",
-        "src-livius-darius-the-great-4-dynastic-marriages"
+        "src-livius-darius-the-great-4-dynastic-marriages",
+        "src-iranica-atossa"
       ],
       "spoilerLevel": 0,
       "facts": [
         {
           "fact": "born",
           "time": {
-            "kind": "unknown"
-          }
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 550,
+              "approximate": true
+            }
+          },
+          "sourceIds": [
+            "src-iranica-atossa"
+          ]
         },
         {
           "fact": "died",
@@ -4288,7 +5515,8 @@
       "summary": "Wife of Xerxes I and mother of Artaxerxes I.",
       "sourceIds": [
         "src-livius-person-xerxes-i",
-        "src-livius-person-artaxerxes-i-makrocheir"
+        "src-livius-person-artaxerxes-i-makrocheir",
+        "src-livius-person-amestris"
       ],
       "spoilerLevel": 0,
       "facts": [
@@ -4307,6 +5535,31 @@
         {
           "fact": "knownFor",
           "text": "Wife of Xerxes I."
+        }
+      ],
+      "dated": [
+        {
+          "key": "person-amestris-active",
+          "label": "Wife of the crown prince Xerxes",
+          "summary": "When Darius I died in 486 BCE she was in her thirties and married to the crown prince Xerxes.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 486
+            }
+          },
+          "sourceIds": [
+            "src-livius-person-amestris"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "reviewed",
+          "review": {
+            "by": "Shahram Vafadar",
+            "on": "2026-12-03",
+            "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+          }
         }
       ]
     },
@@ -5637,6 +6890,31 @@
         {
           "fact": "knownFor",
           "text": "Wife of Seleucus I."
+        }
+      ],
+      "dated": [
+        {
+          "key": "person-apame-married",
+          "label": "Married Seleucus at Susa",
+          "summary": "She married Seleucus in the mass weddings at Susa.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 324
+            }
+          },
+          "sourceIds": [
+            "src-livius-person-seleucus-i-nicator"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "reviewed",
+          "review": {
+            "by": "Shahram Vafadar",
+            "on": "2026-12-03",
+            "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+          }
         }
       ]
     },
@@ -7699,7 +8977,8 @@
       "label": "Sarvestan",
       "summary": "A town in eastern Fars with a small palace built by Bahram V, whose use – palace, hunting lodge or sanctuary – is not known.",
       "sourceIds": [
-        "src-livius-place-sarvestan"
+        "src-livius-place-sarvestan",
+        "src-geonames-116725"
       ],
       "spoilerLevel": 0,
       "facts": [
@@ -7707,7 +8986,12 @@
           "fact": "partOf",
           "entityId": "region-persis"
         }
-      ]
+      ],
+      "position": {
+        "latitude": 29.2735,
+        "longitude": 53.2203,
+        "precision": "approximate"
+      }
     },
     {
       "id": "place-taq-e-bostan",
@@ -9203,7 +10487,8 @@
       "summary": "A Zoroastrian high priest to whom Bahram II in the end lost power; he added his own image to a relief at Naqš-e Rajab.",
       "sourceIds": [
         "src-livius-person-bahram-ii",
-        "src-livius-place-naqs-e-rajab"
+        "src-livius-place-naqs-e-rajab",
+        "src-iranica-kartir"
       ],
       "spoilerLevel": 0,
       "facts": [
@@ -9222,6 +10507,36 @@
         {
           "fact": "knownFor",
           "text": "High priest under Bahram II."
+        }
+      ],
+      "dated": [
+        {
+          "key": "person-kartir-active",
+          "label": "Active",
+          "summary": "A prominent Zoroastrian priest of the second half of the third century CE.",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 251
+            },
+            "latest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 300
+            }
+          },
+          "sourceIds": [
+            "src-iranica-kartir"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "reviewed",
+          "review": {
+            "by": "Shahram Vafadar",
+            "on": "2026-12-03",
+            "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+          }
         }
       ]
     },
@@ -10728,6 +12043,36 @@
           "fact": "knownFor",
           "text": "Made Hira the Lakhmid capital."
         }
+      ],
+      "dated": [
+        {
+          "key": "person-amr-ibn-adi-active",
+          "label": "Made Hira his capital",
+          "summary": "The Lakhmid family came to prominence at the end of the third century, when he made Hira his capital.",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 271
+            },
+            "latest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 300
+            }
+          },
+          "sourceIds": [
+            "src-iranica-lakhmids"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "reviewed",
+          "review": {
+            "by": "Shahram Vafadar",
+            "on": "2026-12-03",
+            "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+          }
+        }
       ]
     },
     {
@@ -10759,6 +12104,31 @@
         {
           "fact": "knownFor",
           "text": "Called king of all the Arabs in 328."
+        }
+      ],
+      "dated": [
+        {
+          "key": "person-imru-al-qays-ibn-amr-namara",
+          "label": "Named in the Namara inscription",
+          "summary": "The proto-Arabic inscription of Namara in southern Syria, of 328 CE, calls him king of all the Arabs.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 328
+            }
+          },
+          "sourceIds": [
+            "src-iranica-lakhmids"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "reviewed",
+          "review": {
+            "by": "Shahram Vafadar",
+            "on": "2026-12-03",
+            "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+          }
         }
       ]
     },
@@ -11394,7 +12764,8 @@
       "summary": "Abbasid caliph who from his governorate in Marv commanded the resources of Persia and defeated his brother Amin in 813; the Samanid brothers were rewarded with provinces for their service to him.",
       "sourceIds": [
         "src-iranica-abbasid-caliphate",
-        "src-britannica-samanid-dynasty"
+        "src-britannica-samanid-dynasty",
+        "src-britannica-al-mamun"
       ],
       "spoilerLevel": 0,
       "names": [
@@ -11408,14 +12779,30 @@
         {
           "fact": "born",
           "time": {
-            "kind": "unknown"
-          }
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 786
+            }
+          },
+          "sourceIds": [
+            "src-britannica-al-mamun"
+          ]
         },
         {
           "fact": "died",
           "time": {
-            "kind": "unknown"
-          }
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 833
+            }
+          },
+          "sourceIds": [
+            "src-britannica-al-mamun"
+          ]
         },
         {
           "fact": "knownFor",
@@ -12291,21 +13678,45 @@
       "label": "ʿAli b. Buya ʿImad al-Dawla",
       "summary": "The eldest of the Buyid brothers, who served Mardavij, took Fars and Shiraz and exerted some supremacy over his brothers.",
       "sourceIds": [
-        "src-iranica-buyids"
+        "src-iranica-buyids",
+        "src-iranica-emad-al-dawla"
       ],
       "spoilerLevel": 0,
       "facts": [
         {
           "fact": "born",
           "time": {
-            "kind": "unknown"
-          }
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 894,
+              "approximate": true
+            },
+            "latest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 895,
+              "approximate": true
+            }
+          },
+          "sourceIds": [
+            "src-iranica-emad-al-dawla"
+          ]
         },
         {
           "fact": "died",
           "time": {
-            "kind": "unknown"
-          }
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 949
+            }
+          },
+          "sourceIds": [
+            "src-iranica-emad-al-dawla"
+          ]
         },
         {
           "fact": "knownFor",
@@ -12354,7 +13765,8 @@
       "label": "Ahmad b. Buya Muʿizz al-Dawla",
       "summary": "The youngest Buyid brother, who gained Kerman and Khuzestan and entered Baghdad without a fight on 19 December 945.",
       "sourceIds": [
-        "src-iranica-buyids"
+        "src-iranica-buyids",
+        "src-iranica-moezz-al-dawla"
       ],
       "spoilerLevel": 0,
       "facts": [
@@ -12367,8 +13779,16 @@
         {
           "fact": "died",
           "time": {
-            "kind": "unknown"
-          }
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 967
+            }
+          },
+          "sourceIds": [
+            "src-iranica-moezz-al-dawla"
+          ]
         },
         {
           "fact": "knownFor",
@@ -12657,6 +14077,31 @@
         {
           "fact": "knownFor",
           "text": "Succeeded Mahmud in 1030."
+        }
+      ],
+      "dated": [
+        {
+          "key": "person-masud-i-accession",
+          "label": "Took over the Ghaznavid empire",
+          "summary": "After setting aside his brother Muhammad he took over his father’s empire and army.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1030
+            }
+          },
+          "sourceIds": [
+            "src-iranica-ghaznavids"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "reviewed",
+          "review": {
+            "by": "Shahram Vafadar",
+            "on": "2026-12-03",
+            "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+          }
         }
       ]
     },
@@ -13044,6 +14489,36 @@
         {
           "fact": "knownFor",
           "text": "Sought Tang help against the Arabs."
+        }
+      ],
+      "dated": [
+        {
+          "key": "person-peroz-iii-tang-court",
+          "label": "Refuge at the Tang court",
+          "summary": "Unable to hold out against the Arabs, he took refuge at the Tang court between 670 and 673.",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 670
+            },
+            "latest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 673
+            }
+          },
+          "sourceIds": [
+            "src-iranica-chinese-iranian-i"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "reviewed",
+          "review": {
+            "by": "Shahram Vafadar",
+            "on": "2026-12-03",
+            "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+          }
         }
       ]
     },
@@ -13619,6 +15094,31 @@
         {
           "fact": "knownFor",
           "text": "Conquered Ur."
+        }
+      ],
+      "dated": [
+        {
+          "key": "person-kindattu-ur",
+          "label": "Conquered Ur",
+          "summary": "At the head of the Elamites and the Susianans he conquered Ur and led its king Ibbi-Sin away as a prisoner.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 2004
+            }
+          },
+          "sourceIds": [
+            "src-iranica-elam-i"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "reviewed",
+          "review": {
+            "by": "Shahram Vafadar",
+            "on": "2026-12-03",
+            "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+          }
         }
       ]
     },
@@ -14476,6 +15976,506 @@
           }
         }
       ]
+    },
+    {
+      "id": "person-zarathustra",
+      "type": "Person",
+      "kinds": [
+        "religious"
+      ],
+      "label": "Zarathustra",
+      "summary": "The prophet of Zoroastrianism, of whose life hardly anything is known: the sources differ on when and where he lived. Many scholars hold him to be the author of the Gathas of the Avesta, whose language points to a tribe of eastern Iran.",
+      "sourceIds": [
+        "src-livius-person-zarathustra"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "Zoroaster",
+          "language": "en",
+          "kind": "alternative"
+        }
+      ],
+      "dated": [
+        {
+          "key": "placement-zarathustra-gathas",
+          "label": "Hypothetical lifetime",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 1400
+            },
+            "latest": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 1201
+            }
+          },
+          "placement": {
+            "basis": "editorialHypothesis",
+            "confidence": "low",
+            "explanation": "The fourteenth or thirteenth century BCE: the time to which scholars who hold him to be the author of the Gathas date those hymns on linguistic grounds. Placed here by the editors from that scholarly reading; it is no date of history."
+          },
+          "sourceIds": [
+            "src-livius-person-zarathustra"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "reviewed",
+          "review": {
+            "by": "Shahram Vafadar",
+            "on": "2026-12-03",
+            "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+          }
+        },
+        {
+          "key": "placement-zarathustra-sixth-century",
+          "label": "Hypothetical lifetime",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 600
+            },
+            "latest": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 551
+            }
+          },
+          "placement": {
+            "basis": "editorialHypothesis",
+            "confidence": "low",
+            "explanation": "The beginning of the sixth century BCE, for which several scholars have argued; written as the first half of that century. Placed here by the editors from that scholarly reading; it is no date of history."
+          },
+          "sourceIds": [
+            "src-livius-person-zarathustra"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "reviewed",
+          "review": {
+            "by": "Shahram Vafadar",
+            "on": "2026-12-03",
+            "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+          }
+        }
+      ],
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "knownFor",
+          "text": "Founded Zoroastrianism; held by many scholars to be the author of the Gathas."
+        }
+      ]
+    },
+    {
+      "id": "person-mazdak",
+      "type": "Person",
+      "kinds": [
+        "religious",
+        "rebel"
+      ],
+      "label": "Mazdak",
+      "summary": "A Zoroastrian priest, called the son of Bamdad in the Islamic and Zoroastrian tradition, who about the time of Kavad I’s death took up a heresy that held women and property should be shared, and raised a peasant revolt, probably centred in Iraq, that Khusrau I crushed. No Greek or Syriac source names him, and the sources differ on when the revolt ended: Nöldeke put the massacre of his followers at the end of 528 or early 529 and thought Mazdak probably fell then, Crone has Khusrau I finish the task by 540 at the latest.",
+      "sourceIds": [
+        "src-ias-crone-zoroastrian-communism",
+        "src-archive-noldeke-tabari"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "knownFor",
+          "text": "Led the revolt of the Mazdakites, who held that women and wealth should be shared by all."
+        }
+      ]
+    },
+    {
+      "id": "person-mansur-i",
+      "type": "Person",
+      "kinds": [
+        "ruler"
+      ],
+      "label": "Mansur I",
+      "summary": "Samanid amir who, with the help of Faʾiq, seized the throne after ʿAbd al-Malik I died in 961 and the late amir’s young son Nasr had reigned for a single day; he died in June 976 and was followed by his son Nuh II.",
+      "sourceIds": [
+        "src-archive-barthold-turkestan"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "Abu Salih Mansur ibn Nuh",
+          "language": "en",
+          "kind": "alternative"
+        }
+      ],
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 976
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "office-wuzurg-framadar",
+      "type": "Office",
+      "kinds": [
+        "magistracy"
+      ],
+      "label": "Wuzurg framadar",
+      "summary": "The highest minister of the Sasanian kings – the “grand vizier” or “highest holder of power”, as Nöldeke rendered the title in his translation of Tabari.",
+      "sourceIds": [
+        "src-archive-noldeke-tabari"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "Buzurgframadhar",
+          "language": "de",
+          "kind": "alternative"
+        }
+      ],
+      "facts": [
+        {
+          "fact": "partOf",
+          "entityId": "dynasty-sasanian"
+        }
+      ]
+    },
+    {
+      "id": "office-mobadan-mobad",
+      "type": "Office",
+      "kinds": [
+        "religiousOffice"
+      ],
+      "label": "Mobadan mobad",
+      "summary": "The chief of the Zoroastrian priests under the Sasanian kings; Tabari, as Nöldeke translated him, has Ardashir I appoint the first holder, whose name the text gives uncertainly.",
+      "sourceIds": [
+        "src-archive-noldeke-tabari"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "Ober-Möbedh",
+          "language": "de",
+          "kind": "alternative"
+        }
+      ],
+      "facts": [
+        {
+          "fact": "partOf",
+          "entityId": "dynasty-sasanian"
+        }
+      ]
+    },
+    {
+      "id": "office-spahbed",
+      "type": "Office",
+      "kinds": [
+        "magistracy"
+      ],
+      "label": "Spahbed",
+      "summary": "The commander of the troops of the Sasanian kings. Before Khusrau I one man held the command over the whole realm; Khusrau I divided it among four spahbeds – of the East, that is Khorasan, of the West, of Nimruz and of Azerbaijan.",
+      "sourceIds": [
+        "src-archive-noldeke-tabari"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "Spahbedh",
+          "language": "de",
+          "kind": "alternative"
+        }
+      ],
+      "facts": [
+        {
+          "fact": "partOf",
+          "entityId": "dynasty-sasanian"
+        }
+      ]
+    },
+    {
+      "id": "person-abarsam",
+      "type": "Person",
+      "kinds": [
+        "statesman"
+      ],
+      "label": "Abarsam",
+      "summary": "The man whom Ardashir I made his wuzurg framadar and gave great power, according to Tabari as Nöldeke translated him.",
+      "sourceIds": [
+        "src-archive-noldeke-tabari",
+        "src-iranica-abarsam"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "knownFor",
+          "text": "Wuzurg framadar of Ardashir I."
+        }
+      ],
+      "dated": [
+        {
+          "key": "person-abarsam-active",
+          "label": "At the court of Ardashir I",
+          "summary": "A dignitary and high officeholder at the court of Ardashir I, whose reign Iranica dates 226–242.",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 226
+            },
+            "latest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 242
+            }
+          },
+          "sourceIds": [
+            "src-iranica-abarsam"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "reviewed",
+          "review": {
+            "by": "Shahram Vafadar",
+            "on": "2026-12-03",
+            "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+          }
+        }
+      ]
+    },
+    {
+      "id": "person-mihr-narseh",
+      "type": "Person",
+      "kinds": [
+        "statesman"
+      ],
+      "label": "Mihr-Narseh",
+      "summary": "Son of Buraza, whom Bahram V made his vizier, his confidant and wuzurg framadar, according to Tabari as Nöldeke translated him; he was said to come from the village of Abruwan in the district of Ardashir-Khurra, where he built a fire temple, and his sons held high offices too.",
+      "sourceIds": [
+        "src-archive-noldeke-tabari",
+        "src-iranica-mehr-narseh"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "Mihr-Narse",
+          "language": "de",
+          "kind": "alternative"
+        }
+      ],
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 301
+            },
+            "latest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 400
+            }
+          },
+          "sourceIds": [
+            "src-iranica-mehr-narseh"
+          ]
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "knownFor",
+          "text": "Wuzurg framadar of Bahram V."
+        }
+      ]
+    },
+    {
+      "id": "place-jiroft",
+      "type": "Place",
+      "kinds": [
+        "city"
+      ],
+      "label": "Jiroft",
+      "summary": "The Bronze Age mounds of Konar Sandal South and North, near the town of Jiroft in the valley of the Halil river, first revealed by looting in 2000 and 2001 and excavated from 2003. They held a hitherto unknown civilization that dealt with Mesopotamia, the Indus valley and Central Asia; a brick tile there is inscribed in Linear Elamite.",
+      "sourceIds": [
+        "src-upenn-halil-rud-project",
+        "src-ora-wencel-chronology",
+        "src-geonames-6925362"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "Konar Sandal",
+          "language": "en",
+          "kind": "alternative"
+        }
+      ],
+      "dated": [
+        {
+          "key": "place-jiroft-occupied",
+          "label": "Occupied",
+          "time": {
+            "kind": "period",
+            "start": {
+              "state": "between",
+              "earliest": {
+                "frame": "calendar",
+                "era": "beforeCommonEra",
+                "year": 4000
+              },
+              "latest": {
+                "frame": "calendar",
+                "era": "beforeCommonEra",
+                "year": 3001
+              }
+            },
+            "end": {
+              "state": "between",
+              "earliest": {
+                "frame": "calendar",
+                "era": "beforeCommonEra",
+                "year": 3000
+              },
+              "latest": {
+                "frame": "calendar",
+                "era": "beforeCommonEra",
+                "year": 2001
+              }
+            },
+            "continuity": "notAsserted"
+          },
+          "sourceIds": [
+            "src-ora-wencel-chronology"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "reviewed",
+          "review": {
+            "by": "Shahram Vafadar",
+            "on": "2026-12-03",
+            "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+          }
+        }
+      ],
+      "facts": [],
+      "position": {
+        "latitude": 28.67806,
+        "longitude": 57.74056,
+        "precision": "approximate"
+      }
+    },
+    {
+      "id": "place-ganj-dareh",
+      "type": "Place",
+      "kinds": [
+        "city"
+      ],
+      "label": "Ganj Dareh",
+      "summary": "An aceramic Neolithic settlement in the Zagros mountains of Kermanshah province, which has yielded the earliest evidence of goat herding in the world; excavated in the 1960s and 1970s and again in 2017 and 2018.",
+      "sourceIds": [
+        "src-ku-ganj-dareh-goat-herders",
+        "src-pmc-ganj-dareh-aceramic-neolithic"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "Ganj Dareh Tappeh",
+          "language": "en",
+          "kind": "alternative"
+        }
+      ],
+      "dated": [
+        {
+          "key": "place-ganj-dareh-occupied",
+          "label": "Occupied",
+          "time": {
+            "kind": "period",
+            "start": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "beforeCommonEra",
+                "year": 8200
+              }
+            },
+            "end": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "beforeCommonEra",
+                "year": 7600
+              }
+            },
+            "continuity": "notAsserted"
+          },
+          "sourceIds": [
+            "src-ku-ganj-dareh-goat-herders"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "reviewed",
+          "review": {
+            "by": "Shahram Vafadar",
+            "on": "2026-12-03",
+            "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+          }
+        }
+      ],
+      "facts": []
     }
   ],
   "relations": [
@@ -16383,7 +18383,8 @@
       "directionality": "directed",
       "label": "Mother of",
       "sourceIds": [
-        "src-livius-person-atossa"
+        "src-livius-person-atossa",
+        "src-iranica-atossa"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -16868,7 +18869,8 @@
       "directionality": "directed",
       "label": "Successor of",
       "sourceIds": [
-        "src-livius-person-xerxes-ii-and-sogdianus"
+        "src-livius-person-xerxes-ii-and-sogdianus",
+        "src-iranica-darius-ii"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -17093,7 +19095,8 @@
       "directionality": "directed",
       "label": "Member of the house",
       "sourceIds": [
-        "src-livius-achaemenids-achaemenid-kings"
+        "src-livius-achaemenids-achaemenid-kings",
+        "src-iranica-darius-ii"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -18631,7 +20634,8 @@
       "label": "Took part in",
       "sourceIds": [
         "src-livius-alexander-the-great-alexander-2-15",
-        "src-livius-person-seleucus-i-nicator"
+        "src-livius-person-seleucus-i-nicator",
+        "src-iranica-apama"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -19285,7 +21289,8 @@
       "directionality": "symmetric",
       "label": "Married",
       "sourceIds": [
-        "src-livius-person-seleucus-i-nicator"
+        "src-livius-person-seleucus-i-nicator",
+        "src-iranica-apama"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -19417,7 +21422,8 @@
       "directionality": "directed",
       "label": "Father of",
       "sourceIds": [
-        "src-livius-person-antiochus-iv-epiphanes"
+        "src-livius-person-antiochus-iv-epiphanes",
+        "src-iranica-antiochus"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -21688,7 +23694,8 @@
       "directionality": "directed",
       "label": "Father of",
       "sourceIds": [
-        "src-livius-person-phraates-iv"
+        "src-livius-person-phraates-iv",
+        "src-iranica-arsacids-ii"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -22152,7 +24159,8 @@
       "directionality": "directed",
       "label": "Ruled",
       "sourceIds": [
-        "src-livius-person-arsaces-vi-mithradates-i-the-great"
+        "src-livius-person-arsaces-vi-mithradates-i-the-great",
+        "src-iranica-arsacids-ii"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -23248,7 +25256,8 @@
       "label": "Brother of",
       "sourceIds": [
         "src-livius-person-vologases-vi",
-        "src-livius-person-artabanus-iv"
+        "src-livius-person-artabanus-iv",
+        "src-iranica-arsacids-ii"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -23959,7 +25968,8 @@
       "directionality": "directed",
       "label": "Member of the house",
       "sourceIds": [
-        "src-livius-sasanians-sasanian-kings"
+        "src-livius-sasanians-sasanian-kings",
+        "src-iranica-narseh"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -24353,7 +26363,8 @@
       "directionality": "directed",
       "label": "Member of the house",
       "sourceIds": [
-        "src-livius-sasanians-sasanian-kings"
+        "src-livius-sasanians-sasanian-kings",
+        "src-iranica-yazdegerd-i"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -25174,7 +27185,8 @@
       "directionality": "directed",
       "label": "Held the office of",
       "sourceIds": [
-        "src-livius-sasanians-sasanian-kings"
+        "src-livius-sasanians-sasanian-kings",
+        "src-iranica-hormozd-v"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -25906,7 +27918,8 @@
       "directionality": "symmetric",
       "label": "Brother of",
       "sourceIds": [
-        "src-livius-person-bahram-i"
+        "src-livius-person-bahram-i",
+        "src-iranica-hormozd-i"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -27457,7 +29470,8 @@
       "sourceIds": [
         "src-livius-dynasty-sasanians",
         "src-livius-person-shapur-i",
-        "src-livius-person-gordian-iii"
+        "src-livius-person-gordian-iii",
+        "src-iranica-shapur-i"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -27626,7 +29640,8 @@
       "label": "Took place in",
       "sourceIds": [
         "src-livius-place-ctesiphon",
-        "src-livius-person-bahram-ii"
+        "src-livius-person-bahram-ii",
+        "src-iranica-ctesiphon"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -28587,7 +30602,8 @@
       "sourceIds": [
         "src-livius-dynasty-sasanians",
         "src-livius-person-kavad-ii",
-        "src-livius-person-heraclius"
+        "src-livius-person-heraclius",
+        "src-iranica-kawad-ii"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -28611,7 +30627,8 @@
       "sourceIds": [
         "src-livius-dynasty-sasanians",
         "src-livius-person-kavad-ii",
-        "src-livius-person-heraclius"
+        "src-livius-person-heraclius",
+        "src-iranica-kawad-ii"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -28932,7 +30949,8 @@
       "label": "Took part in",
       "sourceIds": [
         "src-livius-dynasty-sasanians",
-        "src-livius-person-yazdgard-iii"
+        "src-livius-person-yazdgard-iii",
+        "src-iranica-sasanian-i"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -28999,7 +31017,8 @@
       "directionality": "directed",
       "label": "Founded",
       "sourceIds": [
-        "src-livius-place-ardasir-khureh-firuzabad"
+        "src-livius-place-ardasir-khureh-firuzabad",
+        "src-iranica-firuzabad"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -29172,7 +31191,8 @@
       "directionality": "directed",
       "label": "Ally of",
       "sourceIds": [
-        "src-iranica-lakhmids"
+        "src-iranica-lakhmids",
+        "src-iranica-sasanian-i"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -29652,7 +31672,8 @@
       "directionality": "directed",
       "label": "Caliph",
       "sourceIds": [
-        "src-iranica-abbasid-caliphate"
+        "src-iranica-abbasid-caliphate",
+        "src-iranica-mamun"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -30767,7 +32788,8 @@
       "directionality": "symmetric",
       "label": "Brother of",
       "sourceIds": [
-        "src-iranica-buyids"
+        "src-iranica-buyids",
+        "src-iranica-emad-al-dawla"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -31094,7 +33116,8 @@
       "directionality": "directed",
       "label": "Nominal vassal of",
       "sourceIds": [
-        "src-iranica-ghaznavids"
+        "src-iranica-ghaznavids",
+        "src-iranica-sebuktegin"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -31139,7 +33162,8 @@
       "directionality": "directed",
       "label": "Father of",
       "sourceIds": [
-        "src-iranica-ghaznavids"
+        "src-iranica-ghaznavids",
+        "src-iranica-sebuktegin"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -32191,7 +34215,8 @@
       "directionality": "directed",
       "label": "Founder of",
       "sourceIds": [
-        "src-iranica-taherids"
+        "src-iranica-taherids",
+        "src-iranica-taher-b-hosayn"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -32299,7 +34324,8 @@
       "directionality": "directed",
       "label": "Father of",
       "sourceIds": [
-        "src-iranica-taherids"
+        "src-iranica-taherids",
+        "src-iranica-taher-b-hosayn"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -32385,7 +34411,8 @@
       "directionality": "directed",
       "label": "Member of the house",
       "sourceIds": [
-        "src-iranica-taherids"
+        "src-iranica-taherids",
+        "src-iranica-abdallah-b-taher"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -32429,7 +34456,8 @@
       "directionality": "directed",
       "label": "Successor of",
       "sourceIds": [
-        "src-iranica-taherids"
+        "src-iranica-taherids",
+        "src-iranica-abdallah-b-taher"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -32754,7 +34782,8 @@
       "directionality": "directed",
       "label": "Successor of",
       "sourceIds": [
-        "src-iranica-khorasan-vi"
+        "src-iranica-khorasan-vi",
+        "src-iranica-esmail-b-ahmad"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -32994,7 +35023,8 @@
       "directionality": "directed",
       "label": "Successor of",
       "sourceIds": [
-        "src-iranica-khorasan-vi"
+        "src-iranica-khorasan-vi",
+        "src-iranica-nasr-b-ahmad-b-esmail"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -33723,6 +35753,206 @@
         "kind": "outside_the_story",
         "eventIds": []
       }
+    },
+    {
+      "id": "relation-mazdak-participant-in-suppression-of-mazdakism",
+      "from": "person-mazdak",
+      "to": "event-suppression-of-mazdakism",
+      "type": "participantIn",
+      "directionality": "directed",
+      "label": "Took part in",
+      "note": "Crone calls him the rebel whom Khusrau I crushed; that he fell in the massacre is Nöldeke’s supposition.",
+      "sourceIds": [
+        "src-ias-crone-zoroastrian-communism"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-mansur-i-holder-of-samanid-amir",
+      "from": "person-mansur-i",
+      "to": "office-samanid-amir",
+      "type": "holderOf",
+      "directionality": "directed",
+      "label": "Amir",
+      "sourceIds": [
+        "src-archive-barthold-turkestan"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "time": {
+        "kind": "period",
+        "start": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 961
+          }
+        },
+        "end": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 976
+          }
+        },
+        "continuity": "notAsserted"
+      },
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-mansur-i-member-of-samanid",
+      "from": "person-mansur-i",
+      "to": "dynasty-samanid",
+      "type": "memberOf",
+      "directionality": "directed",
+      "label": "Member of the house",
+      "sourceIds": [
+        "src-archive-barthold-turkestan"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-mansur-i-successor-of-abd-al-malik-i",
+      "from": "person-mansur-i",
+      "to": "person-abd-al-malik-i",
+      "type": "successorOf",
+      "directionality": "directed",
+      "label": "Successor of",
+      "note": "Between them ʿAbd al-Malik’s young son Nasr was raised to the throne for a single day.",
+      "sourceIds": [
+        "src-archive-barthold-turkestan"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-mansur-i-parent-of-nuh-ii",
+      "from": "person-mansur-i",
+      "to": "person-nuh-ii",
+      "type": "parentOf",
+      "directionality": "directed",
+      "label": "Father of",
+      "sourceIds": [
+        "src-archive-barthold-turkestan"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-nuh-ii-successor-of-mansur-i",
+      "from": "person-nuh-ii",
+      "to": "person-mansur-i",
+      "type": "successorOf",
+      "directionality": "directed",
+      "label": "Successor of",
+      "sourceIds": [
+        "src-archive-barthold-turkestan"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-abarsam-holder-of-wuzurg-framadar",
+      "from": "person-abarsam",
+      "to": "office-wuzurg-framadar",
+      "type": "holderOf",
+      "directionality": "directed",
+      "label": "Held the office of",
+      "note": "Under Ardashir I, according to Tabari; the text gives no years.",
+      "sourceIds": [
+        "src-archive-noldeke-tabari"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-mihr-narseh-holder-of-wuzurg-framadar",
+      "from": "person-mihr-narseh",
+      "to": "office-wuzurg-framadar",
+      "type": "holderOf",
+      "directionality": "directed",
+      "label": "Held the office of",
+      "note": "Under Bahram V, according to Tabari; the text gives no years.",
+      "sourceIds": [
+        "src-archive-noldeke-tabari"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
     }
   ],
   "events": [],
@@ -33980,7 +36210,7 @@
         "src-pleiades-903002"
       ],
       "caption": "A present-day map of the places of the history of Iran, drawn from the positions of the collection.",
-      "altText": "Map of points: Susa (32.2° N, 48.3° E); Anšan (30.0° N, 52.4° E); Dur-Untaš (Choga Zanbil) (32.0° N, 48.5° E); Ecbatana (34.8° N, 48.5° E); Pasargadae (30.2° N, 53.2° E); Persepolis (29.9° N, 52.9° E); Naqš-e Rustam (30.0° N, 52.9° E); Behistun (34.4° N, 47.4° E); Babylon (32.5° N, 44.4° E); Sardis (38.5° N, 28.0° E); Seleucia on the Tigris (33.1° N, 44.5° E); Ctesiphon (33.1° N, 44.6° E); Nisa (38.0° N, 58.2° E); Hecatompylos (36.0° N, 54.0° E); Choara (35.3° N, 52.5° E); Nineveh (36.4° N, 43.2° E); Gaugamela (36.6° N, 43.5° E); Issus (36.9° N, 36.2° E); Carrhae (36.9° N, 39.0° E); Thermopylae (38.8° N, 22.5° E); Plataea (38.2° N, 23.3° E); Ardašir Khureh (Firuzabad) (28.9° N, 52.5° E); Istakhr (30.0° N, 52.9° E); Bishapur (29.8° N, 51.6° E); Naqš-e Rajab (30.0° N, 52.9° E); Taq-e Bostan (34.4° N, 47.1° E); Nisibis (37.1° N, 41.2° E); Amida (37.9° N, 40.2° E); Nehavand (34.2° N, 48.4° E); Hira (31.9° N, 44.4° E); Baghdad (33.3° N, 44.4° E); Bukhara (39.8° N, 64.4° E); Ghazni (33.6° N, 68.4° E); Ray (35.6° N, 51.4° E); Nishapur (36.2° N, 58.8° E); Shahr-i Sokhta (30.6° N, 61.3° E).",
+      "altText": "Map of points: Susa (32.2° N, 48.3° E); Anšan (30.0° N, 52.4° E); Choga Zanbil (32.0° N, 48.5° E); Ecbatana (34.8° N, 48.5° E); Pasargadae (30.2° N, 53.2° E); Persepolis (29.9° N, 52.9° E); Naqš-e Rustam (30.0° N, 52.9° E); Behistun (34.4° N, 47.4° E); Babylon (32.5° N, 44.4° E); Sardis (38.5° N, 28.0° E); Seleucia on the Tigris (33.1° N, 44.5° E); Ctesiphon (33.1° N, 44.6° E); Nisa (38.0° N, 58.2° E); Hecatompylos (36.0° N, 54.0° E); Choara (35.3° N, 52.5° E); Nineveh (36.4° N, 43.2° E); Gaugamela (36.6° N, 43.5° E); Issus (36.9° N, 36.2° E); Carrhae (36.9° N, 39.0° E); Thermopylae (38.8° N, 22.5° E); Plataea (38.2° N, 23.3° E); Ardašir Khureh (28.9° N, 52.5° E); Istakhr (30.0° N, 52.9° E); Bishapur (29.8° N, 51.6° E); Naqš-e Rajab (30.0° N, 52.9° E); Taq-e Bostan (34.4° N, 47.1° E); Nisibis (37.1° N, 41.2° E); Amida (37.9° N, 40.2° E); Nehavand (34.2° N, 48.4° E); Hira (31.9° N, 44.4° E); Baghdad (33.3° N, 44.4° E); Bukhara (39.8° N, 64.4° E); Ghazni (33.6° N, 68.4° E); Ray (35.6° N, 51.4° E); Nishapur (36.2° N, 58.8° E); Shahr-i Sokhta (30.6° N, 61.3° E).",
       "altTextStatus": "project_authored_for_exact_diagram",
       "deliveryStatus": "bundled_local_image_not_product_delivery_or_access_control",
       "digitalCaptureDate": null,

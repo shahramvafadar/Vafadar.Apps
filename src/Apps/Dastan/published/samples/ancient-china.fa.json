@@ -49,7 +49,7 @@
     },
     "place-xianyang": {
       "label": "شیان‌یانگ",
-      "summary": "پایتخت چین (Qin) که در ۳۵۰ پیش از میلاد نزدیک شی‌آن امروزی بنیاد نهاده شد و شیانگ یو در ۲۰۷ پیش از میلاد آن را سوزاند. گاه‌نمای کلمبیا به جای آن چانگ‌آن را پایتخت چین می‌خواند."
+      "summary": "پایتخت دولت چین که در ۳۵۰ پیش از میلاد نزدیک شی‌آن امروزی بنیاد نهاده شد و شیانگ یو در ۲۰۷ پیش از میلاد آن را سوزاند. گاه‌نمای کلمبیا به جای آن چانگ‌آن را پایتخت چین می‌خواند."
     },
     "place-changan": {
       "label": "چانگ‌آن",
@@ -81,7 +81,7 @@
     },
     "period-warring-states": {
       "label": "دورهٔ دولت‌های جنگنده",
-      "summary": "از حدود ۴۸۰ تا ۴۷۵ پیش از میلاد تا یکپارچگی زیر فرمان چین (Qin) در ۲۲۱ پیش از میلاد، هنگامی که دولت‌های کوچک بسیار در هفت پادشاهی گرد آمدند."
+      "summary": "از حدود ۴۸۰ تا ۴۷۵ پیش از میلاد تا یکپارچگی زیر فرمان دولت چین در ۲۲۱ پیش از میلاد، هنگامی که دولت‌های کوچک بسیار در هفت پادشاهی گرد آمدند."
     },
     "dynasty-shang": {
       "label": "شانگ",
@@ -1324,6 +1324,293 @@
     "object-terracotta-army": {
       "label": "سپاه سفالین",
       "summary": "حدود ۸۰۰۰ سرباز و اسب سفالین به اندازهٔ واقعی که رو به خاور برای نگهبانی آرامگاه نخستین امپراتور چین به خاک سپرده شدند؛ کشاورزانی که چاه می‌کندند در مارس ۱۹۷۴ آن را یافتند."
+    },
+    "person-tang-muzong": {
+      "label": "مو‌زونگ تانگ",
+      "summary": "پسر سوم شیان‌زونگ، امپراتور تانگ از ۸۲۰ تا مرگش در ۸۲۴.",
+      "facts": {
+        "knownFor": "در ۸۲۰ جانشین پدرش شیان‌زونگ شد."
+      }
+    },
+    "person-tang-jingzong": {
+      "label": "جینگ‌زونگ تانگ",
+      "summary": "پسر بزرگ مو‌زونگ، امپراتور تانگ از ۸۲۴؛ در ماه آخر سال دوم بائولی، پایان ۸۲۶ یا آغاز ۸۲۷، درگذشت، در ماهی که خواجه لیو که‌مینگ سر به شورش برداشت.",
+      "facts": {
+        "knownFor": "پس از نزدیک به دو سال پادشاهی درگذشت."
+      }
+    },
+    "person-tang-xuanzong-ii": {
+      "label": "شوان‌زونگ دوم تانگ",
+      "summary": "پسر سیزدهم شیان‌زونگ، که چون ووزونگ رو به مرگ بود به‌عنوان عموی امپراتور ولیعهد شد و از ۸۴۶ تا مرگش در ۸۵۹ امپراتور تانگ بود؛ جز شوان‌زونگ سدهٔ هشتم.",
+      "facts": {
+        "knownFor": "عمو و جانشین ووزونگ."
+      }
+    },
+    "person-jin-huidi": {
+      "label": "هویی‌دی جین",
+      "summary": "پسر دوم وودی و امپراتور جین باختری از ۲۹۰ تا مرگش در پایان ۳۰۶ یا آغاز ۳۰۷.",
+      "facts": {
+        "knownFor": "دومین امپراتور جین باختری."
+      }
+    },
+    "person-jin-huaidi": {
+      "label": "هوای‌دی جین",
+      "summary": "پسر بیست‌وپنجم وودی، امپراتور جین باختری از پایان ۳۰۶ یا آغاز ۳۰۷؛ در ۳۱۳ در پینگ‌یانگ کشته شد.",
+      "facts": {
+        "knownFor": "در ۳۱۳ در پینگ‌یانگ کشته شد."
+      }
+    },
+    "person-jin-mindi": {
+      "label": "مین‌دی جین",
+      "summary": "نوهٔ وودی و واپسین امپراتور جین باختری، که در ۳۱۳ بر تخت نشست؛ در ۳۱۶ به شیونگ‌نو تسلیم شد و در ۳۱۷ یا ۳۱۸ در پینگ‌یانگ کشته شد.",
+      "facts": {
+        "knownFor": "واپسین امپراتور جین باختری."
+      }
+    },
+    "person-jin-yuandi": {
+      "label": "یوان‌دی جین",
+      "summary": "نبیرهٔ شوان‌دی، نیای جین، که در ۳۱۸ پس از رسیدن خبر مرگ مین‌دی عنوان امپراتوری گرفت و نخستین امپراتور جین خاوری شد؛ در پایان ۳۲۲ یا آغاز ۳۲۳ درگذشت.",
+      "facts": {
+        "knownFor": "نخستین امپراتور جین خاوری."
+      }
+    },
+    "person-jin-mingdi": {
+      "label": "مینگ‌دی جین",
+      "summary": "پسر بزرگ یوان‌دی، امپراتور جین خاوری از پایان ۳۲۲ یا آغاز ۳۲۳ تا مرگش در ۳۲۵.",
+      "facts": {
+        "knownFor": "دومین امپراتور جین خاوری."
+      }
+    },
+    "person-jin-chengdi": {
+      "label": "چنگ‌دی جین",
+      "summary": "پسر بزرگ مینگ‌دی، امپراتور جین خاوری از ۳۲۵، نخست در کودکی، تا مرگش در ۳۴۲.",
+      "facts": {
+        "knownFor": "هفده سال امپراتور جین خاوری بود."
+      }
+    },
+    "person-jin-kangdi": {
+      "label": "کانگ‌دی جین",
+      "summary": "برادر کوچک‌تر و هم‌مادر چنگ‌دی، که در ۳۴۲ جانشین او خوانده شد؛ امپراتور جین خاوری تا مرگش در ۳۴۴.",
+      "facts": {
+        "knownFor": "برادر و جانشین چنگ‌دی."
+      }
+    },
+    "person-jin-mudi": {
+      "label": "مودی جین",
+      "summary": "پسر کانگ‌دی، که در ۳۴۴ در دوسالگی زیر نیابت ملکهٔ مادر بر تخت نشست؛ امپراتور جین خاوری تا مرگش در ۳۶۱.",
+      "facts": {
+        "knownFor": "در دوسالگی بر تخت نشست."
+      }
+    },
+    "person-jin-aidi": {
+      "label": "آی‌دی جین",
+      "summary": "پسر بزرگ چنگ‌دی، که چون مودی بی‌وارث درگذشت برگزیده شد؛ امپراتور جین خاوری از ۳۶۱ تا مرگش در ۳۶۵.",
+      "facts": {
+        "knownFor": "امپراتور جین خاوری از ۳۶۱ تا ۳۶۵."
+      }
+    },
+    "person-jin-feidi": {
+      "label": "فی‌دی جین",
+      "summary": "برادر کوچک‌تر و هم‌مادر آی‌دی، امپراتور جین خاوری از ۳۶۵ تا آن‌که سردار هوان ون در پایان ۳۷۱ یا آغاز ۳۷۲ او را برکنار کرد؛ به شاهزادهٔ دونگ‌های فروکاسته شد و بعدها دوک هائی‌شی خوانده شد و در ۳۸۶ در وو درگذشت.",
+      "facts": {
+        "knownFor": "به دست هوان ون برکنار شد."
+      }
+    },
+    "person-jin-jianwendi": {
+      "label": "جیان‌ون‌دی جین",
+      "summary": "کوچک‌ترین پسر یوان‌دی، که هوان ون او را در پایان ۳۷۱ یا آغاز ۳۷۲ بر تخت نشاند؛ امپراتور جین خاوری تا مرگش در ۳۷۲.",
+      "facts": {
+        "knownFor": "هوان ون او را بر تخت نشاند."
+      }
+    },
+    "person-jin-xiaowudi": {
+      "label": "شیائو‌وو‌دی جین",
+      "summary": "پسر سوم جیان‌ون‌دی، امپراتور جین خاوری از ۳۷۲ تا مرگ ناگهانی‌اش در ۳۹۶.",
+      "facts": {
+        "knownFor": "بیست‌وچهار سال امپراتور جین خاوری بود."
+      }
+    },
+    "person-jin-andi": {
+      "label": "آن‌دی جین",
+      "summary": "پسر بزرگ شیائو‌وو‌دی، امپراتور جین خاوری از ۳۹۶ تا مرگش در پایان ۴۱۸ یا آغاز ۴۱۹، در حالی که قدرت به نایب‌السلطنه دائوزی و سپس به لیو یو رسید.",
+      "facts": {
+        "knownFor": "امپراتوری که قدرت در روزگارش به لیو یو رسید."
+      }
+    },
+    "person-jin-gongdi": {
+      "label": "گونگ‌دی جین",
+      "summary": "برادر کوچک‌تر و هم‌مادر آن‌دی و واپسین امپراتور جین، که در پایان ۴۱۸ یا آغاز ۴۱۹ بر تخت نشست؛ در ۴۲۰ تخت را به لیو یو واگذاشت و در ۴۲۱ کشته شد.",
+      "facts": {
+        "knownFor": "واپسین امپراتور جین."
+      }
+    },
+    "person-wei-daowudi": {
+      "label": "دائو‌وو‌دی وی شمالی",
+      "summary": "توئوبا گویی، که در ۳۸۶ پادشاهی دای را گرفت و در همان سال کشورش را وی خواند و بنیادگذار وی شمالی شد؛ در ۴۰۹ درگذشت.",
+      "facts": {
+        "knownFor": "بنیادگذار وی شمالی."
+      }
+    },
+    "person-wei-mingyuandi": {
+      "label": "مینگ‌یوان‌دی وی شمالی",
+      "summary": "پسر بزرگ دائو‌وو‌دی، که در ۴۰۹ پس از فرونشاندن شورشی که پدرش در آن مرد بر تخت نشست؛ امپراتور وی شمالی تا مرگش در پایان ۴۲۳ یا آغاز ۴۲۴.",
+      "facts": {
+        "knownFor": "دومین امپراتور وی شمالی."
+      }
+    },
+    "person-wei-taiwudi": {
+      "label": "تای‌وو‌دی وی شمالی",
+      "summary": "پسر بزرگ مینگ‌یوان‌دی، امپراتور وی شمالی از پایان ۴۲۳ یا آغاز ۴۲۴ تا مرگش در ۴۵۲.",
+      "facts": {
+        "knownFor": "نزدیک به سی سال امپراتور وی شمالی بود."
+      }
+    },
+    "person-wei-wenchengdi": {
+      "label": "ون‌چنگ‌دی وی شمالی",
+      "summary": "نوهٔ تای‌وو‌دی از ولیعهد جینگ‌مو، امپراتور وی شمالی از ۴۵۲ تا مرگش در ۴۶۵.",
+      "facts": {
+        "knownFor": "امپراتور وی شمالی از ۴۵۲ تا ۴۶۵."
+      }
+    },
+    "person-wei-xianwendi": {
+      "label": "شیان‌ون‌دی وی شمالی",
+      "summary": "پسر بزرگ ون‌چنگ‌دی، امپراتور وی شمالی از ۴۶۵؛ در ۴۷۱ تخت را به پسر خردسالش سپرد و عنوان امپراتور کناره‌گیر گرفت، و در ۴۷۶ درگذشت.",
+      "facts": {
+        "knownFor": "در ۴۷۱ تخت را به پسرش سپرد."
+      }
+    },
+    "person-wei-xuanwudi": {
+      "label": "شوان‌وو‌دی وی شمالی",
+      "summary": "پسر دوم شیائو‌ون‌دی، امپراتور وی شمالی از ۴۹۹ تا مرگش در ۵۱۵.",
+      "facts": {
+        "knownFor": "امپراتور وی شمالی از ۴۹۹ تا ۵۱۵."
+      }
+    },
+    "person-wei-xiaomingdi": {
+      "label": "شیائو‌مینگ‌دی وی شمالی",
+      "summary": "پسر دوم شوان‌وو‌دی، که در ۵۱۵ در کودکی بر تخت نشست؛ امپراتور وی شمالی تا مرگش در ۵۲۸.",
+      "facts": {
+        "knownFor": "در ۵۱۵ در کودکی بر تخت نشست."
+      }
+    },
+    "person-shang-waibing": {
+      "label": "وای‌بینگ",
+      "summary": "شاهی از شانگ در فهرست سنتی. برادر کوچک‌تر ولیعهد تای‌دینگ، که چون تانگ درگذشت شاه شد، زیرا برادر بزرگش پیش از رسیدن به پادشاهی مرده بود؛ سه سال بر تخت.",
+      "facts": {
+        "knownFor": "شاه شانگ در فهرست سنتی."
+      }
+    },
+    "person-shang-zhongren": {
+      "label": "جونگ‌رن",
+      "summary": "شاهی از شانگ در فهرست سنتی. برادر کوچک‌تر و جانشین وای‌بینگ، که چهار سال پادشاهی کرد.",
+      "facts": {
+        "knownFor": "شاه شانگ در فهرست سنتی."
+      }
+    },
+    "person-shang-taijia": {
+      "label": "تای‌جیا",
+      "summary": "شاهی از شانگ در فهرست سنتی. پسر تای‌دینگ و نوهٔ تانگ، که وزیر یی یین او را بر تخت نشاند و به سبب بدفرمانی تبعیدش کرد و پس از آن‌که به راه آمد بازش گرداند؛ با نام تای‌زونگ بزرگ داشته شد.",
+      "facts": {
+        "knownFor": "شاه شانگ در فهرست سنتی."
+      }
+    },
+    "person-shang-woding": {
+      "label": "وُدینگ",
+      "summary": "شاهی از شانگ در فهرست سنتی. پسر و جانشین تای‌جیا، که یی یین در روزگار او درگذشت.",
+      "facts": {
+        "knownFor": "شاه شانگ در فهرست سنتی."
+      }
+    },
+    "person-shang-taigeng": {
+      "label": "تای‌گنگ",
+      "summary": "شاهی از شانگ در فهرست سنتی. برادر کوچک‌تر و جانشین وُدینگ.",
+      "facts": {
+        "knownFor": "شاه شانگ در فهرست سنتی."
+      }
+    },
+    "person-shang-xiaojia": {
+      "label": "شیائو‌جیا",
+      "summary": "شاهی از شانگ در فهرست سنتی. پسر و جانشین تای‌گنگ.",
+      "facts": {
+        "knownFor": "شاه شانگ در فهرست سنتی."
+      }
+    },
+    "person-shang-yongji": {
+      "label": "یونگ‌جی",
+      "summary": "شاهی از شانگ در فهرست سنتی. برادر کوچک‌تر و جانشین شیائو‌جیا.",
+      "facts": {
+        "knownFor": "شاه شانگ در فهرست سنتی."
+      }
+    },
+    "person-shang-taiwu": {
+      "label": "تای‌وو",
+      "summary": "شاهی از شانگ در فهرست سنتی. برادر کوچک‌تر و جانشین یونگ‌جی، که شانگ در روزگار او دوباره نیرو گرفت؛ با نام جونگ‌زونگ بزرگ داشته شد.",
+      "facts": {
+        "knownFor": "شاه شانگ در فهرست سنتی."
+      }
+    },
+    "person-shang-zhongding": {
+      "label": "جونگ‌دینگ",
+      "summary": "شاهی از شانگ در فهرست سنتی. پسر و جانشین تای‌وو، که پایتخت را به آئو برد.",
+      "facts": {
+        "knownFor": "شاه شانگ در فهرست سنتی."
+      }
+    },
+    "person-shang-wairen": {
+      "label": "وای‌رن",
+      "summary": "شاهی از شانگ در فهرست سنتی. برادر کوچک‌تر و جانشین جونگ‌دینگ.",
+      "facts": {
+        "knownFor": "شاه شانگ در فهرست سنتی."
+      }
+    },
+    "person-shang-hedanjia": {
+      "label": "هه‌دان‌جیا",
+      "summary": "شاهی از شانگ در فهرست سنتی. برادر کوچک‌تر و جانشین وای‌رن، که در شیانگ می‌زیست.",
+      "facts": {
+        "knownFor": "شاه شانگ در فهرست سنتی."
+      }
+    },
+    "person-shang-zuyi": {
+      "label": "زو‌یی",
+      "summary": "شاهی از شانگ در فهرست سنتی. پسر و جانشین هه‌دان‌جیا، که به شینگ رفت و شانگ در روزگار او دوباره نیرو گرفت.",
+      "facts": {
+        "knownFor": "شاه شانگ در فهرست سنتی."
+      }
+    },
+    "person-shang-zuxin": {
+      "label": "زو‌شین",
+      "summary": "شاهی از شانگ در فهرست سنتی. پسر و جانشین زو‌یی.",
+      "facts": {
+        "knownFor": "شاه شانگ در فهرست سنتی."
+      }
+    },
+    "person-shang-wojia": {
+      "label": "وُجیا",
+      "summary": "شاهی از شانگ در فهرست سنتی. برادر کوچک‌تر و جانشین زو‌شین.",
+      "facts": {
+        "knownFor": "شاه شانگ در فهرست سنتی."
+      }
+    },
+    "person-shang-zuding": {
+      "label": "زو‌دینگ",
+      "summary": "شاهی از شانگ در فهرست سنتی. پسر زو‌شین، که پس از عمویش وُجیا بر تخت نشست.",
+      "facts": {
+        "knownFor": "شاه شانگ در فهرست سنتی."
+      }
+    },
+    "person-shang-nangeng": {
+      "label": "نان‌گنگ",
+      "summary": "شاهی از شانگ در فهرست سنتی. پسر وُجیا، که پس از پسرعمویش زو‌دینگ بر تخت نشست.",
+      "facts": {
+        "knownFor": "شاه شانگ در فهرست سنتی."
+      }
+    },
+    "person-shang-yangjia": {
+      "label": "یانگ‌جیا",
+      "summary": "شاهی از شانگ در فهرست سنتی. پسر زو‌دینگ، که پس از نان‌گنگ بر تخت نشست و برادر کوچک‌ترش پانگ‌گنگ جانشینش شد.",
+      "facts": {
+        "knownFor": "شاه شانگ در فهرست سنتی."
+      }
     }
   },
   "relations": {
@@ -2446,13 +2733,633 @@
     },
     "relation-object-terracotta-army-kept-at-tomb-of-qin-shi-huang": {
       "label": "نگهبانِ"
+    },
+    "relation-tang-muzong-holder-of-tang-emperor": {
+      "label": "امپراتور",
+      "note": "سال‌ها از سال‌شماری دوره‌های پادشاهی در تاریخ نوین تانگ برگردانده شده‌اند."
+    },
+    "relation-tang-jingzong-holder-of-tang-emperor": {
+      "label": "امپراتور",
+      "note": "سال‌ها از سال‌شماری دوره‌های پادشاهی در تاریخ نوین تانگ برگردانده شده‌اند."
+    },
+    "relation-tang-xuanzong-ii-holder-of-tang-emperor": {
+      "label": "امپراتور",
+      "note": "سال‌ها از سال‌شماری دوره‌های پادشاهی در تاریخ نوین تانگ برگردانده شده‌اند."
+    },
+    "relation-tang-muzong-member-of-tang": {
+      "label": "از خاندانِ"
+    },
+    "relation-tang-jingzong-member-of-tang": {
+      "label": "از خاندانِ"
+    },
+    "relation-tang-xuanzong-ii-member-of-tang": {
+      "label": "از خاندانِ"
+    },
+    "relation-tang-muzong-successor-of-tang-xianzong": {
+      "label": "جانشینِ"
+    },
+    "relation-tang-jingzong-successor-of-tang-muzong": {
+      "label": "جانشینِ"
+    },
+    "relation-tang-wenzong-successor-of-tang-jingzong": {
+      "label": "جانشینِ"
+    },
+    "relation-tang-xuanzong-ii-successor-of-tang-wuzong": {
+      "label": "جانشینِ"
+    },
+    "relation-tang-yizong-successor-of-tang-xuanzong-ii": {
+      "label": "جانشینِ"
+    },
+    "relation-tang-xianzong-parent-of-tang-muzong": {
+      "label": "پدرِ"
+    },
+    "relation-tang-muzong-parent-of-tang-jingzong": {
+      "label": "پدرِ"
+    },
+    "relation-tang-muzong-parent-of-tang-wenzong": {
+      "label": "پدرِ"
+    },
+    "relation-tang-muzong-parent-of-tang-wuzong": {
+      "label": "پدرِ"
+    },
+    "relation-tang-xianzong-parent-of-tang-xuanzong-ii": {
+      "label": "پدرِ"
+    },
+    "relation-tang-xuanzong-ii-parent-of-tang-yizong": {
+      "label": "پدرِ"
+    },
+    "relation-jin-huidi-holder-of-jin-emperor": {
+      "label": "امپراتور",
+      "note": "سال‌ها از سال‌شماری دوره‌های پادشاهی در کتاب جین برگردانده شده‌اند."
+    },
+    "relation-jin-huaidi-holder-of-jin-emperor": {
+      "label": "امپراتور",
+      "note": "سال‌ها از سال‌شماری دوره‌های پادشاهی در کتاب جین برگردانده شده‌اند."
+    },
+    "relation-jin-mindi-holder-of-jin-emperor": {
+      "label": "امپراتور",
+      "note": "سال‌ها از سال‌شماری دوره‌های پادشاهی در کتاب جین برگردانده شده‌اند."
+    },
+    "relation-jin-yuandi-holder-of-jin-emperor": {
+      "label": "امپراتور",
+      "note": "سال‌ها از سال‌شماری دوره‌های پادشاهی در کتاب جین برگردانده شده‌اند."
+    },
+    "relation-jin-mingdi-holder-of-jin-emperor": {
+      "label": "امپراتور",
+      "note": "سال‌ها از سال‌شماری دوره‌های پادشاهی در کتاب جین برگردانده شده‌اند."
+    },
+    "relation-jin-chengdi-holder-of-jin-emperor": {
+      "label": "امپراتور",
+      "note": "سال‌ها از سال‌شماری دوره‌های پادشاهی در کتاب جین برگردانده شده‌اند."
+    },
+    "relation-jin-kangdi-holder-of-jin-emperor": {
+      "label": "امپراتور",
+      "note": "سال‌ها از سال‌شماری دوره‌های پادشاهی در کتاب جین برگردانده شده‌اند."
+    },
+    "relation-jin-mudi-holder-of-jin-emperor": {
+      "label": "امپراتور",
+      "note": "سال‌ها از سال‌شماری دوره‌های پادشاهی در کتاب جین برگردانده شده‌اند."
+    },
+    "relation-jin-aidi-holder-of-jin-emperor": {
+      "label": "امپراتور",
+      "note": "سال‌ها از سال‌شماری دوره‌های پادشاهی در کتاب جین برگردانده شده‌اند."
+    },
+    "relation-jin-feidi-holder-of-jin-emperor": {
+      "label": "امپراتور",
+      "note": "سال‌ها از سال‌شماری دوره‌های پادشاهی در کتاب جین برگردانده شده‌اند."
+    },
+    "relation-jin-jianwendi-holder-of-jin-emperor": {
+      "label": "امپراتور",
+      "note": "سال‌ها از سال‌شماری دوره‌های پادشاهی در کتاب جین برگردانده شده‌اند."
+    },
+    "relation-jin-xiaowudi-holder-of-jin-emperor": {
+      "label": "امپراتور",
+      "note": "سال‌ها از سال‌شماری دوره‌های پادشاهی در کتاب جین برگردانده شده‌اند."
+    },
+    "relation-jin-andi-holder-of-jin-emperor": {
+      "label": "امپراتور",
+      "note": "سال‌ها از سال‌شماری دوره‌های پادشاهی در کتاب جین برگردانده شده‌اند."
+    },
+    "relation-jin-gongdi-holder-of-jin-emperor": {
+      "label": "امپراتور",
+      "note": "سال‌ها از سال‌شماری دوره‌های پادشاهی در کتاب جین برگردانده شده‌اند."
+    },
+    "relation-jin-huidi-member-of-jin": {
+      "label": "از خاندانِ"
+    },
+    "relation-jin-huaidi-member-of-jin": {
+      "label": "از خاندانِ"
+    },
+    "relation-jin-mindi-member-of-jin": {
+      "label": "از خاندانِ"
+    },
+    "relation-jin-yuandi-member-of-jin": {
+      "label": "از خاندانِ"
+    },
+    "relation-jin-mingdi-member-of-jin": {
+      "label": "از خاندانِ"
+    },
+    "relation-jin-chengdi-member-of-jin": {
+      "label": "از خاندانِ"
+    },
+    "relation-jin-kangdi-member-of-jin": {
+      "label": "از خاندانِ"
+    },
+    "relation-jin-mudi-member-of-jin": {
+      "label": "از خاندانِ"
+    },
+    "relation-jin-aidi-member-of-jin": {
+      "label": "از خاندانِ"
+    },
+    "relation-jin-feidi-member-of-jin": {
+      "label": "از خاندانِ"
+    },
+    "relation-jin-jianwendi-member-of-jin": {
+      "label": "از خاندانِ"
+    },
+    "relation-jin-xiaowudi-member-of-jin": {
+      "label": "از خاندانِ"
+    },
+    "relation-jin-andi-member-of-jin": {
+      "label": "از خاندانِ"
+    },
+    "relation-jin-gongdi-member-of-jin": {
+      "label": "از خاندانِ"
+    },
+    "relation-jin-huidi-successor-of-jin-wudi": {
+      "label": "جانشینِ"
+    },
+    "relation-jin-huaidi-successor-of-jin-huidi": {
+      "label": "جانشینِ"
+    },
+    "relation-jin-mindi-successor-of-jin-huaidi": {
+      "label": "جانشینِ"
+    },
+    "relation-jin-yuandi-successor-of-jin-mindi": {
+      "label": "جانشینِ"
+    },
+    "relation-jin-mingdi-successor-of-jin-yuandi": {
+      "label": "جانشینِ"
+    },
+    "relation-jin-chengdi-successor-of-jin-mingdi": {
+      "label": "جانشینِ"
+    },
+    "relation-jin-kangdi-successor-of-jin-chengdi": {
+      "label": "جانشینِ"
+    },
+    "relation-jin-mudi-successor-of-jin-kangdi": {
+      "label": "جانشینِ"
+    },
+    "relation-jin-aidi-successor-of-jin-mudi": {
+      "label": "جانشینِ"
+    },
+    "relation-jin-feidi-successor-of-jin-aidi": {
+      "label": "جانشینِ"
+    },
+    "relation-jin-jianwendi-successor-of-jin-feidi": {
+      "label": "جانشینِ"
+    },
+    "relation-jin-xiaowudi-successor-of-jin-jianwendi": {
+      "label": "جانشینِ"
+    },
+    "relation-jin-andi-successor-of-jin-xiaowudi": {
+      "label": "جانشینِ"
+    },
+    "relation-jin-gongdi-successor-of-jin-andi": {
+      "label": "جانشینِ"
+    },
+    "relation-jin-wudi-parent-of-jin-huidi": {
+      "label": "پدرِ"
+    },
+    "relation-jin-wudi-parent-of-jin-huaidi": {
+      "label": "پدرِ"
+    },
+    "relation-jin-yuandi-parent-of-jin-mingdi": {
+      "label": "پدرِ"
+    },
+    "relation-jin-mingdi-parent-of-jin-chengdi": {
+      "label": "پدرِ"
+    },
+    "relation-jin-kangdi-parent-of-jin-mudi": {
+      "label": "پدرِ"
+    },
+    "relation-jin-chengdi-parent-of-jin-aidi": {
+      "label": "پدرِ"
+    },
+    "relation-jin-yuandi-parent-of-jin-jianwendi": {
+      "label": "پدرِ"
+    },
+    "relation-jin-jianwendi-parent-of-jin-xiaowudi": {
+      "label": "پدرِ"
+    },
+    "relation-jin-xiaowudi-parent-of-jin-andi": {
+      "label": "پدرِ"
+    },
+    "relation-jin-kangdi-sibling-of-jin-chengdi": {
+      "label": "برادرِ"
+    },
+    "relation-jin-feidi-sibling-of-jin-aidi": {
+      "label": "برادرِ"
+    },
+    "relation-jin-gongdi-sibling-of-jin-andi": {
+      "label": "برادرِ"
+    },
+    "relation-wei-mingyuandi-holder-of-northern-wei-emperor": {
+      "label": "امپراتور",
+      "note": "سال‌ها از سال‌شماری دوره‌های پادشاهی در کتاب وی برگردانده شده‌اند."
+    },
+    "relation-wei-taiwudi-holder-of-northern-wei-emperor": {
+      "label": "امپراتور",
+      "note": "سال‌ها از سال‌شماری دوره‌های پادشاهی در کتاب وی برگردانده شده‌اند."
+    },
+    "relation-wei-wenchengdi-holder-of-northern-wei-emperor": {
+      "label": "امپراتور",
+      "note": "سال‌ها از سال‌شماری دوره‌های پادشاهی در کتاب وی برگردانده شده‌اند."
+    },
+    "relation-wei-xianwendi-holder-of-northern-wei-emperor": {
+      "label": "امپراتور",
+      "note": "سال‌ها از سال‌شماری دوره‌های پادشاهی در کتاب وی برگردانده شده‌اند."
+    },
+    "relation-wei-xuanwudi-holder-of-northern-wei-emperor": {
+      "label": "امپراتور",
+      "note": "سال‌ها از سال‌شماری دوره‌های پادشاهی در کتاب وی برگردانده شده‌اند."
+    },
+    "relation-wei-xiaomingdi-holder-of-northern-wei-emperor": {
+      "label": "امپراتور",
+      "note": "سال‌ها از سال‌شماری دوره‌های پادشاهی در کتاب وی برگردانده شده‌اند."
+    },
+    "relation-wei-daowudi-member-of-northern-wei": {
+      "label": "از خاندانِ"
+    },
+    "relation-wei-mingyuandi-member-of-northern-wei": {
+      "label": "از خاندانِ"
+    },
+    "relation-wei-taiwudi-member-of-northern-wei": {
+      "label": "از خاندانِ"
+    },
+    "relation-wei-wenchengdi-member-of-northern-wei": {
+      "label": "از خاندانِ"
+    },
+    "relation-wei-xianwendi-member-of-northern-wei": {
+      "label": "از خاندانِ"
+    },
+    "relation-wei-xuanwudi-member-of-northern-wei": {
+      "label": "از خاندانِ"
+    },
+    "relation-wei-xiaomingdi-member-of-northern-wei": {
+      "label": "از خاندانِ"
+    },
+    "relation-wei-daowudi-founder-of-northern-wei": {
+      "label": "بنیادگذارِ"
+    },
+    "relation-wei-mingyuandi-successor-of-wei-daowudi": {
+      "label": "جانشینِ"
+    },
+    "relation-wei-taiwudi-successor-of-wei-mingyuandi": {
+      "label": "جانشینِ"
+    },
+    "relation-wei-xianwendi-successor-of-wei-wenchengdi": {
+      "label": "جانشینِ"
+    },
+    "relation-wei-xiaowendi-successor-of-wei-xianwendi": {
+      "label": "جانشینِ"
+    },
+    "relation-wei-xuanwudi-successor-of-wei-xiaowendi": {
+      "label": "جانشینِ"
+    },
+    "relation-wei-xiaomingdi-successor-of-wei-xuanwudi": {
+      "label": "جانشینِ"
+    },
+    "relation-wei-daowudi-parent-of-wei-mingyuandi": {
+      "label": "پدرِ"
+    },
+    "relation-wei-mingyuandi-parent-of-wei-taiwudi": {
+      "label": "پدرِ"
+    },
+    "relation-wei-wenchengdi-parent-of-wei-xianwendi": {
+      "label": "پدرِ"
+    },
+    "relation-wei-xianwendi-parent-of-wei-xiaowendi": {
+      "label": "پدرِ"
+    },
+    "relation-wei-xiaowendi-parent-of-wei-xuanwudi": {
+      "label": "پدرِ"
+    },
+    "relation-wei-xuanwudi-parent-of-wei-xiaomingdi": {
+      "label": "پدرِ"
+    },
+    "relation-shang-waibing-holder-of-shang-king": {
+      "label": "شاه",
+      "note": "به روایت یادداشت‌های تاریخ‌نگار بزرگ."
+    },
+    "relation-shang-waibing-member-of-shang": {
+      "label": "از خاندانِ",
+      "note": "به روایت یادداشت‌های تاریخ‌نگار بزرگ."
+    },
+    "relation-shang-zhongren-holder-of-shang-king": {
+      "label": "شاه",
+      "note": "به روایت یادداشت‌های تاریخ‌نگار بزرگ."
+    },
+    "relation-shang-zhongren-member-of-shang": {
+      "label": "از خاندانِ",
+      "note": "به روایت یادداشت‌های تاریخ‌نگار بزرگ."
+    },
+    "relation-shang-taijia-holder-of-shang-king": {
+      "label": "شاه",
+      "note": "به روایت یادداشت‌های تاریخ‌نگار بزرگ."
+    },
+    "relation-shang-taijia-member-of-shang": {
+      "label": "از خاندانِ",
+      "note": "به روایت یادداشت‌های تاریخ‌نگار بزرگ."
+    },
+    "relation-shang-woding-holder-of-shang-king": {
+      "label": "شاه",
+      "note": "به روایت یادداشت‌های تاریخ‌نگار بزرگ."
+    },
+    "relation-shang-woding-member-of-shang": {
+      "label": "از خاندانِ",
+      "note": "به روایت یادداشت‌های تاریخ‌نگار بزرگ."
+    },
+    "relation-shang-taigeng-holder-of-shang-king": {
+      "label": "شاه",
+      "note": "به روایت یادداشت‌های تاریخ‌نگار بزرگ."
+    },
+    "relation-shang-taigeng-member-of-shang": {
+      "label": "از خاندانِ",
+      "note": "به روایت یادداشت‌های تاریخ‌نگار بزرگ."
+    },
+    "relation-shang-xiaojia-holder-of-shang-king": {
+      "label": "شاه",
+      "note": "به روایت یادداشت‌های تاریخ‌نگار بزرگ."
+    },
+    "relation-shang-xiaojia-member-of-shang": {
+      "label": "از خاندانِ",
+      "note": "به روایت یادداشت‌های تاریخ‌نگار بزرگ."
+    },
+    "relation-shang-yongji-holder-of-shang-king": {
+      "label": "شاه",
+      "note": "به روایت یادداشت‌های تاریخ‌نگار بزرگ."
+    },
+    "relation-shang-yongji-member-of-shang": {
+      "label": "از خاندانِ",
+      "note": "به روایت یادداشت‌های تاریخ‌نگار بزرگ."
+    },
+    "relation-shang-taiwu-holder-of-shang-king": {
+      "label": "شاه",
+      "note": "به روایت یادداشت‌های تاریخ‌نگار بزرگ."
+    },
+    "relation-shang-taiwu-member-of-shang": {
+      "label": "از خاندانِ",
+      "note": "به روایت یادداشت‌های تاریخ‌نگار بزرگ."
+    },
+    "relation-shang-zhongding-holder-of-shang-king": {
+      "label": "شاه",
+      "note": "به روایت یادداشت‌های تاریخ‌نگار بزرگ."
+    },
+    "relation-shang-zhongding-member-of-shang": {
+      "label": "از خاندانِ",
+      "note": "به روایت یادداشت‌های تاریخ‌نگار بزرگ."
+    },
+    "relation-shang-wairen-holder-of-shang-king": {
+      "label": "شاه",
+      "note": "به روایت یادداشت‌های تاریخ‌نگار بزرگ."
+    },
+    "relation-shang-wairen-member-of-shang": {
+      "label": "از خاندانِ",
+      "note": "به روایت یادداشت‌های تاریخ‌نگار بزرگ."
+    },
+    "relation-shang-hedanjia-holder-of-shang-king": {
+      "label": "شاه",
+      "note": "به روایت یادداشت‌های تاریخ‌نگار بزرگ."
+    },
+    "relation-shang-hedanjia-member-of-shang": {
+      "label": "از خاندانِ",
+      "note": "به روایت یادداشت‌های تاریخ‌نگار بزرگ."
+    },
+    "relation-shang-zuyi-holder-of-shang-king": {
+      "label": "شاه",
+      "note": "به روایت یادداشت‌های تاریخ‌نگار بزرگ."
+    },
+    "relation-shang-zuyi-member-of-shang": {
+      "label": "از خاندانِ",
+      "note": "به روایت یادداشت‌های تاریخ‌نگار بزرگ."
+    },
+    "relation-shang-zuxin-holder-of-shang-king": {
+      "label": "شاه",
+      "note": "به روایت یادداشت‌های تاریخ‌نگار بزرگ."
+    },
+    "relation-shang-zuxin-member-of-shang": {
+      "label": "از خاندانِ",
+      "note": "به روایت یادداشت‌های تاریخ‌نگار بزرگ."
+    },
+    "relation-shang-wojia-holder-of-shang-king": {
+      "label": "شاه",
+      "note": "به روایت یادداشت‌های تاریخ‌نگار بزرگ."
+    },
+    "relation-shang-wojia-member-of-shang": {
+      "label": "از خاندانِ",
+      "note": "به روایت یادداشت‌های تاریخ‌نگار بزرگ."
+    },
+    "relation-shang-zuding-holder-of-shang-king": {
+      "label": "شاه",
+      "note": "به روایت یادداشت‌های تاریخ‌نگار بزرگ."
+    },
+    "relation-shang-zuding-member-of-shang": {
+      "label": "از خاندانِ",
+      "note": "به روایت یادداشت‌های تاریخ‌نگار بزرگ."
+    },
+    "relation-shang-nangeng-holder-of-shang-king": {
+      "label": "شاه",
+      "note": "به روایت یادداشت‌های تاریخ‌نگار بزرگ."
+    },
+    "relation-shang-nangeng-member-of-shang": {
+      "label": "از خاندانِ",
+      "note": "به روایت یادداشت‌های تاریخ‌نگار بزرگ."
+    },
+    "relation-shang-yangjia-holder-of-shang-king": {
+      "label": "شاه",
+      "note": "به روایت یادداشت‌های تاریخ‌نگار بزرگ."
+    },
+    "relation-shang-yangjia-member-of-shang": {
+      "label": "از خاندانِ",
+      "note": "به روایت یادداشت‌های تاریخ‌نگار بزرگ."
+    },
+    "relation-shang-waibing-successor-of-shang-tang": {
+      "label": "جانشینِ",
+      "note": "به روایت یادداشت‌های تاریخ‌نگار بزرگ."
+    },
+    "relation-shang-zhongren-successor-of-shang-waibing": {
+      "label": "جانشینِ",
+      "note": "به روایت یادداشت‌های تاریخ‌نگار بزرگ."
+    },
+    "relation-shang-taijia-successor-of-shang-zhongren": {
+      "label": "جانشینِ",
+      "note": "به روایت یادداشت‌های تاریخ‌نگار بزرگ."
+    },
+    "relation-shang-woding-successor-of-shang-taijia": {
+      "label": "جانشینِ",
+      "note": "به روایت یادداشت‌های تاریخ‌نگار بزرگ."
+    },
+    "relation-shang-taigeng-successor-of-shang-woding": {
+      "label": "جانشینِ",
+      "note": "به روایت یادداشت‌های تاریخ‌نگار بزرگ."
+    },
+    "relation-shang-xiaojia-successor-of-shang-taigeng": {
+      "label": "جانشینِ",
+      "note": "به روایت یادداشت‌های تاریخ‌نگار بزرگ."
+    },
+    "relation-shang-yongji-successor-of-shang-xiaojia": {
+      "label": "جانشینِ",
+      "note": "به روایت یادداشت‌های تاریخ‌نگار بزرگ."
+    },
+    "relation-shang-taiwu-successor-of-shang-yongji": {
+      "label": "جانشینِ",
+      "note": "به روایت یادداشت‌های تاریخ‌نگار بزرگ."
+    },
+    "relation-shang-zhongding-successor-of-shang-taiwu": {
+      "label": "جانشینِ",
+      "note": "به روایت یادداشت‌های تاریخ‌نگار بزرگ."
+    },
+    "relation-shang-wairen-successor-of-shang-zhongding": {
+      "label": "جانشینِ",
+      "note": "به روایت یادداشت‌های تاریخ‌نگار بزرگ."
+    },
+    "relation-shang-hedanjia-successor-of-shang-wairen": {
+      "label": "جانشینِ",
+      "note": "به روایت یادداشت‌های تاریخ‌نگار بزرگ."
+    },
+    "relation-shang-zuyi-successor-of-shang-hedanjia": {
+      "label": "جانشینِ",
+      "note": "به روایت یادداشت‌های تاریخ‌نگار بزرگ."
+    },
+    "relation-shang-zuxin-successor-of-shang-zuyi": {
+      "label": "جانشینِ",
+      "note": "به روایت یادداشت‌های تاریخ‌نگار بزرگ."
+    },
+    "relation-shang-wojia-successor-of-shang-zuxin": {
+      "label": "جانشینِ",
+      "note": "به روایت یادداشت‌های تاریخ‌نگار بزرگ."
+    },
+    "relation-shang-zuding-successor-of-shang-wojia": {
+      "label": "جانشینِ",
+      "note": "به روایت یادداشت‌های تاریخ‌نگار بزرگ."
+    },
+    "relation-shang-nangeng-successor-of-shang-zuding": {
+      "label": "جانشینِ",
+      "note": "به روایت یادداشت‌های تاریخ‌نگار بزرگ."
+    },
+    "relation-shang-yangjia-successor-of-shang-nangeng": {
+      "label": "جانشینِ",
+      "note": "به روایت یادداشت‌های تاریخ‌نگار بزرگ."
+    },
+    "relation-pangeng-successor-of-shang-yangjia": {
+      "label": "جانشینِ",
+      "note": "به روایت یادداشت‌های تاریخ‌نگار بزرگ."
+    },
+    "relation-shang-taijia-parent-of-shang-woding": {
+      "label": "پدرِ",
+      "note": "به روایت یادداشت‌های تاریخ‌نگار بزرگ."
+    },
+    "relation-shang-taigeng-parent-of-shang-xiaojia": {
+      "label": "پدرِ",
+      "note": "به روایت یادداشت‌های تاریخ‌نگار بزرگ."
+    },
+    "relation-shang-taiwu-parent-of-shang-zhongding": {
+      "label": "پدرِ",
+      "note": "به روایت یادداشت‌های تاریخ‌نگار بزرگ."
+    },
+    "relation-shang-hedanjia-parent-of-shang-zuyi": {
+      "label": "پدرِ",
+      "note": "به روایت یادداشت‌های تاریخ‌نگار بزرگ."
+    },
+    "relation-shang-zuyi-parent-of-shang-zuxin": {
+      "label": "پدرِ",
+      "note": "به روایت یادداشت‌های تاریخ‌نگار بزرگ."
+    },
+    "relation-shang-zuxin-parent-of-shang-zuding": {
+      "label": "پدرِ",
+      "note": "به روایت یادداشت‌های تاریخ‌نگار بزرگ."
+    },
+    "relation-shang-wojia-parent-of-shang-nangeng": {
+      "label": "پدرِ",
+      "note": "به روایت یادداشت‌های تاریخ‌نگار بزرگ."
+    },
+    "relation-shang-zuding-parent-of-shang-yangjia": {
+      "label": "پدرِ",
+      "note": "به روایت یادداشت‌های تاریخ‌نگار بزرگ."
+    },
+    "relation-shang-zhongren-sibling-of-shang-waibing": {
+      "label": "برادرِ",
+      "note": "به روایت یادداشت‌های تاریخ‌نگار بزرگ."
+    },
+    "relation-shang-taigeng-sibling-of-shang-woding": {
+      "label": "برادرِ",
+      "note": "به روایت یادداشت‌های تاریخ‌نگار بزرگ."
+    },
+    "relation-shang-yongji-sibling-of-shang-xiaojia": {
+      "label": "برادرِ",
+      "note": "به روایت یادداشت‌های تاریخ‌نگار بزرگ."
+    },
+    "relation-shang-taiwu-sibling-of-shang-yongji": {
+      "label": "برادرِ",
+      "note": "به روایت یادداشت‌های تاریخ‌نگار بزرگ."
+    },
+    "relation-shang-wairen-sibling-of-shang-zhongding": {
+      "label": "برادرِ",
+      "note": "به روایت یادداشت‌های تاریخ‌نگار بزرگ."
+    },
+    "relation-shang-hedanjia-sibling-of-shang-wairen": {
+      "label": "برادرِ",
+      "note": "به روایت یادداشت‌های تاریخ‌نگار بزرگ."
+    },
+    "relation-shang-wojia-sibling-of-shang-zuxin": {
+      "label": "برادرِ",
+      "note": "به روایت یادداشت‌های تاریخ‌نگار بزرگ."
+    },
+    "relation-pangeng-sibling-of-shang-yangjia": {
+      "label": "برادرِ",
+      "note": "به روایت یادداشت‌های تاریخ‌نگار بزرگ."
     }
   },
   "media": {
     "media-dastan-map-ancient-china": {
       "label": "جای‌های تاریخ چین",
       "caption": "نقشه‌ای امروزی از جای‌های تاریخ چین که از مختصات مجموعه کشیده شده است.",
-      "altText": "نقشهٔ نقطه‌ها: آنیانگ (36.1° شمالی، 114.4° خاوری)؛ ژنگ‌ژو (34.8° شمالی، 113.6° خاوری)؛ هائو (34.3° شمالی، 108.9° خاوری)؛ لوئویانگ (34.7° شمالی، 112.4° خاوری)؛ شیان‌یانگ (34.3° شمالی، 108.7° خاوری)؛ چانگ‌آن (34.3° شمالی، 108.9° خاوری)؛ کاشغر (39.5° شمالی، 76.0° خاوری)؛ جیان‌کانگ (نانجینگ) (32.1° شمالی، 118.8° خاوری)؛ کای‌فنگ (34.8° شمالی، 114.3° خاوری)."
+      "altText": "نقشهٔ نقطه‌ها: آنیانگ (36.1° شمالی، 114.4° خاوری)؛ ژنگ‌ژو (34.8° شمالی، 113.6° خاوری)؛ هائو (34.3° شمالی، 108.9° خاوری)؛ لوئویانگ (34.7° شمالی، 112.4° خاوری)؛ شیان‌یانگ (34.3° شمالی، 108.7° خاوری)؛ چانگ‌آن (34.3° شمالی، 108.9° خاوری)؛ کاشغر (39.5° شمالی، 76.0° خاوری)؛ جیان‌کانگ (32.1° شمالی، 118.8° خاوری)؛ کای‌فنگ (34.8° شمالی، 114.3° خاوری)."
+    }
+  },
+  "dated": {
+    "person-fu-hao-tomb": {
+      "label": "آرامگاهش",
+      "summary": "آرامگاه او در آنیانگ، تنها گور شاهی شانگ که غارت نشده، به حدود ۱۲۵۰ پیش از میلاد تاریخ‌گذاری می‌شود."
+    },
+    "person-duke-of-zhou-active": {
+      "label": "دوران فعالیت",
+      "summary": "بریتانیکا می‌گوید او در سدهٔ یازدهم پیش از میلاد می‌زیست."
+    },
+    "person-laozi-active": {
+      "label": "دوران فعالیت، بنا بر بریتانیکا",
+      "summary": "بریتانیکا او را در سدهٔ ششم پیش از میلاد جای می‌دهد؛ اینکه اصلاً زیسته باشد مورد بحث است."
+    },
+    "person-sunzi-active": {
+      "label": "دوران فعالیت",
+      "summary": "او درست پیش از دورهٔ کشورهای جنگنده، حدود سدهٔ پنجم پیش از میلاد، در خدمت فرمانروایان وو بود."
+    },
+    "person-gan-ying-mission": {
+      "label": "فرستاده‌شدن به باختر از سوی بان چائو",
+      "summary": "بان چائو او را به سوی دریای باختری فرستاد و او از آنجا بازگشت."
+    },
+    "person-pangeng-yinxu": {
+      "label": "در یین‌شو، بنا بر گاه‌شماری بلند سنتی",
+      "summary": "یکی از روایت‌های گاه‌شماری بلند سنتی دوازده شاه پایانی شانگ را، از پان‌گنگ به بعد، از ۱۳۹۸ پیش از میلاد در یین‌شو جای می‌دهد؛ این سنت است، نه تاریخی تأییدشده."
+    },
+    "person-later-jin-gaozu-founding": {
+      "label": "بنیاد نهادن جین پسین",
+      "summary": "جین پسین که او بنیاد نهاد در ۹۳۶ جای تانگ پسین را گرفت."
+    },
+    "person-later-han-gaozu-founding": {
+      "label": "بنیاد نهادن هان پسین",
+      "summary": "هان پسین که او بنیاد نهاد در ۹۴۷ جای جین پسین را گرفت."
     }
   }
 }

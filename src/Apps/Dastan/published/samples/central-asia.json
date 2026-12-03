@@ -20,8 +20,8 @@
     "localDemoAllowed": true,
     "publicReleaseApproved": true,
     "revision": {
-      "number": 3,
-      "publishedAt": "2026-12-02"
+      "number": 4,
+      "publishedAt": "2026-12-03"
     },
     "history": [
       {
@@ -53,6 +53,650 @@
             "record": "period-bmac",
             "recordKind": "entity",
             "label": "The Bactria–Margiana Archaeological Complex",
+            "spoilerLevel": 0
+          }
+        ]
+      },
+      {
+        "number": 4,
+        "publishedAt": "2026-12-03",
+        "note": "Completed from further sources (plan of the whole content, phase 3): new records, years, positions and quotes, and the titles and summaries of phase 1; on the owner's decision L5, not read against its sources statement by statement.",
+        "changes": [
+          {
+            "kind": "added",
+            "record": "src-iranica-sogdiana-iii",
+            "recordKind": "source",
+            "label": "SOGDIANA iii. HISTORY AND ARCHAEOLOGY – Encyclopaedia Iranica",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "src-iranica-euthydemus",
+            "recordKind": "source",
+            "label": "EUTHYDEMUS – Encyclopaedia Iranica",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "src-iranica-kushan-dynasty-i",
+            "recordKind": "source",
+            "label": "Kushan dynasty i. Dynastic history – Encyclopaedia Iranica",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "src-britannica-kanishka",
+            "recordKind": "source",
+            "label": "Kanishka – Britannica",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "src-iranica-hephthalites",
+            "recordKind": "source",
+            "label": "Hephthalites – Encyclopaedia Iranica",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "src-iranica-xiongnu",
+            "recordKind": "source",
+            "label": "Xiongnu – Encyclopaedia Iranica",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "src-britannica-xiongnu",
+            "recordKind": "source",
+            "label": "Xiongnu – Britannica",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "src-geonames-1168197",
+            "recordKind": "source",
+            "label": "GeoNames: Peshawar",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "src-livius-person-spitamenes",
+            "recordKind": "source",
+            "label": "Spitamenes – Livius",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "src-britannica-diodotus-i",
+            "recordKind": "source",
+            "label": "Diodotus I – Britannica",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "src-pleiades-59969",
+            "recordKind": "source",
+            "label": "Pleiades: Oxus (river)",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "place-oxus",
+            "recordKind": "entity",
+            "label": "The Oxus",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "person-spitamenes",
+            "recordKind": "entity",
+            "label": "Spitamenes",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "person-diodotus-i",
+            "recordKind": "entity",
+            "label": "Diodotus I",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "person-euthydemus-i",
+            "recordKind": "entity",
+            "label": "Euthydemus I",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "person-demetrius-i-of-bactria",
+            "recordKind": "entity",
+            "label": "Demetrius I of Bactria",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "person-eucratides-i",
+            "recordKind": "entity",
+            "label": "Eucratides I",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "person-pharasmanes-of-chorasmia",
+            "recordKind": "entity",
+            "label": "Pharasmanes",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "dynasty-kushan",
+            "recordKind": "entity",
+            "label": "The Kushans",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "office-kushan-king",
+            "recordKind": "entity",
+            "label": "Kushan king",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "person-kujula-kadphises",
+            "recordKind": "entity",
+            "label": "Kujula Kadphises",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "person-vima-takto",
+            "recordKind": "entity",
+            "label": "Vima Takto",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "person-vima-kadphises",
+            "recordKind": "entity",
+            "label": "Vima Kadphises",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "person-kanishka-i",
+            "recordKind": "entity",
+            "label": "Kanishka I",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "person-huvishka",
+            "recordKind": "entity",
+            "label": "Huvishka",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "person-vasudeva-i",
+            "recordKind": "entity",
+            "label": "Vasudeva I",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "person-kanishka-ii",
+            "recordKind": "entity",
+            "label": "Kanishka II",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "person-vasishka",
+            "recordKind": "entity",
+            "label": "Vasishka",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "person-kanishka-iii",
+            "recordKind": "entity",
+            "label": "Kanishka III",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "place-peshawar",
+            "recordKind": "entity",
+            "label": "Peshawar",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "government-xiongnu",
+            "recordKind": "entity",
+            "label": "The Xiongnu",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "office-chanyu",
+            "recordKind": "entity",
+            "label": "Chanyu",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "person-touman",
+            "recordKind": "entity",
+            "label": "Touman",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "person-maodun",
+            "recordKind": "entity",
+            "label": "Maodun",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "person-laoshang",
+            "recordKind": "entity",
+            "label": "Laoshang",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "event-qin-drives-out-the-xiongnu",
+            "recordKind": "entity",
+            "label": "Qin drives the Xiongnu from the Ordos",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "event-xiongnu-treaty-with-gaozu",
+            "recordKind": "entity",
+            "label": "Maodun’s treaty with Emperor Gaozu",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "event-maodun-defeats-the-yuezhi",
+            "recordKind": "entity",
+            "label": "Maodun defeats the Yuezhi",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "event-han-drives-xiongnu-north-of-gobi",
+            "recordKind": "entity",
+            "label": "Han drives the Xiongnu beyond the Gobi",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "event-division-of-the-xiongnu",
+            "recordKind": "entity",
+            "label": "The Xiongnu divided",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "event-zhizhi-defeated-at-talas",
+            "recordKind": "entity",
+            "label": "Zhizhi defeated on the Talas",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "event-xiongnu-split-into-north-and-south",
+            "recordKind": "entity",
+            "label": "Northern and Southern Xiongnu",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "government-hephthalites",
+            "recordKind": "entity",
+            "label": "The Hephthalites",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "event-peroz-against-the-hephthalites",
+            "recordKind": "entity",
+            "label": "Peroz’s campaigns against the Hephthalites",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "event-defeat-of-the-hephthalites",
+            "recordKind": "entity",
+            "label": "The Hephthalites crushed near Bukhara",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "relation-euthydemus-i-participant-in-antiochus-iii-in-bactria",
+            "recordKind": "relation",
+            "label": "Took part in",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "relation-arabs-take-sogdia-took-place-in-sogdia",
+            "recordKind": "relation",
+            "label": "Took place in",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "relation-kujula-kadphises-holder-of-kushan-king",
+            "recordKind": "relation",
+            "label": "King",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "relation-kujula-kadphises-founder-of-kushan",
+            "recordKind": "relation",
+            "label": "Founder of",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "relation-kujula-kadphises-member-of-kushan",
+            "recordKind": "relation",
+            "label": "Member of the house",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "relation-vima-takto-holder-of-kushan-king",
+            "recordKind": "relation",
+            "label": "King",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "relation-vima-takto-member-of-kushan",
+            "recordKind": "relation",
+            "label": "Member of the house",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "relation-vima-kadphises-holder-of-kushan-king",
+            "recordKind": "relation",
+            "label": "King",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "relation-vima-kadphises-successor-of-vima-takto",
+            "recordKind": "relation",
+            "label": "Successor of",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "relation-vima-kadphises-member-of-kushan",
+            "recordKind": "relation",
+            "label": "Member of the house",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "relation-kanishka-i-holder-of-kushan-king",
+            "recordKind": "relation",
+            "label": "King",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "relation-kanishka-i-successor-of-vima-kadphises",
+            "recordKind": "relation",
+            "label": "Successor of",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "relation-kanishka-i-member-of-kushan",
+            "recordKind": "relation",
+            "label": "Member of the house",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "relation-peshawar-capital-of-kushan",
+            "recordKind": "relation",
+            "label": "Capital of",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "relation-huvishka-holder-of-kushan-king",
+            "recordKind": "relation",
+            "label": "King",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "relation-huvishka-member-of-kushan",
+            "recordKind": "relation",
+            "label": "Member of the house",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "relation-vasudeva-i-holder-of-kushan-king",
+            "recordKind": "relation",
+            "label": "King",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "relation-vasudeva-i-successor-of-huvishka",
+            "recordKind": "relation",
+            "label": "Successor of",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "relation-vasudeva-i-member-of-kushan",
+            "recordKind": "relation",
+            "label": "Member of the house",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "relation-kanishka-ii-holder-of-kushan-king",
+            "recordKind": "relation",
+            "label": "King",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "relation-kanishka-ii-successor-of-vasudeva-i",
+            "recordKind": "relation",
+            "label": "Successor of",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "relation-kanishka-ii-member-of-kushan",
+            "recordKind": "relation",
+            "label": "Member of the house",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "relation-vasishka-holder-of-kushan-king",
+            "recordKind": "relation",
+            "label": "King",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "relation-vasishka-successor-of-kanishka-ii",
+            "recordKind": "relation",
+            "label": "Successor of",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "relation-vasishka-member-of-kushan",
+            "recordKind": "relation",
+            "label": "Member of the house",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "relation-vasishka-parent-of-kanishka-iii",
+            "recordKind": "relation",
+            "label": "Father of",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "relation-kanishka-iii-holder-of-kushan-king",
+            "recordKind": "relation",
+            "label": "King",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "relation-kanishka-iii-member-of-kushan",
+            "recordKind": "relation",
+            "label": "Member of the house",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "relation-maodun-holder-of-chanyu",
+            "recordKind": "relation",
+            "label": "Ruler",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "relation-maodun-member-of-xiongnu",
+            "recordKind": "relation",
+            "label": "Member of",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "relation-maodun-founder-of-xiongnu",
+            "recordKind": "relation",
+            "label": "Founder of",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "relation-touman-holder-of-chanyu",
+            "recordKind": "relation",
+            "label": "Ruler",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "relation-touman-parent-of-maodun",
+            "recordKind": "relation",
+            "label": "Father of",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "relation-maodun-successor-of-touman",
+            "recordKind": "relation",
+            "label": "Successor of",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "relation-laoshang-holder-of-chanyu",
+            "recordKind": "relation",
+            "label": "Ruler",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "relation-maodun-parent-of-laoshang",
+            "recordKind": "relation",
+            "label": "Father of",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "relation-laoshang-successor-of-maodun",
+            "recordKind": "relation",
+            "label": "Successor of",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "relation-xiongnu-participant-in-maodun-defeats-the-yuezhi",
+            "recordKind": "relation",
+            "label": "Took part in",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "relation-maodun-participant-in-maodun-defeats-the-yuezhi",
+            "recordKind": "relation",
+            "label": "Took part in",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "relation-maodun-participant-in-xiongnu-treaty-with-gaozu",
+            "recordKind": "relation",
+            "label": "Took part in",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "relation-touman-participant-in-qin-drives-out-the-xiongnu",
+            "recordKind": "relation",
+            "label": "Took part in",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "relation-xiongnu-participant-in-han-drives-xiongnu-north-of-gobi",
+            "recordKind": "relation",
+            "label": "Took part in",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "relation-xiongnu-participant-in-zhizhi-defeated-at-talas",
+            "recordKind": "relation",
+            "label": "Took part in",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "relation-hephthalites-participant-in-peroz-against-the-hephthalites",
+            "recordKind": "relation",
+            "label": "Took part in",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "relation-hephthalites-participant-in-defeat-of-the-hephthalites",
+            "recordKind": "relation",
+            "label": "Took part in",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "relation-hephthalites-governs-bactria",
+            "recordKind": "relation",
+            "label": "Ruled",
             "spoilerLevel": 0
           }
         ]
@@ -165,7 +809,8 @@
       "label": "The Oxus",
       "summary": "The great river of Central Asia, the Amudar’ya, between Bactria and Sogdia.",
       "sourceIds": [
-        "src-livius-place-bactria"
+        "src-livius-place-bactria",
+        "src-pleiades-59969"
       ],
       "spoilerLevel": 0,
       "facts": [
@@ -173,7 +818,12 @@
           "fact": "partOf",
           "entityId": "subject-central-asia"
         }
-      ]
+      ],
+      "position": {
+        "latitude": 40.033,
+        "longitude": 62.932,
+        "precision": "centre_of_area"
+      }
     },
     {
       "id": "place-maracanda",
@@ -344,7 +994,44 @@
       "summary": "A Bactrian nobleman who handed Bessus to Alexander, then led the Sogdians and Bactrians in a guerrilla war against the Macedonians in 329/328 BCE.",
       "sourceIds": [
         "src-livius-place-margiana",
-        "src-livius-place-bactria"
+        "src-livius-place-bactria",
+        "src-livius-person-spitamenes"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 328
+            }
+          },
+          "sourceIds": [
+            "src-livius-person-spitamenes"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "person-diodotus-i",
+      "type": "Person",
+      "kinds": [
+        "ruler"
+      ],
+      "label": "Diodotus I",
+      "summary": "Leader of the Greeks of Bactria when they became an independent kingdom.",
+      "sourceIds": [
+        "src-livius-place-bactria",
+        "src-britannica-diodotus-i"
       ],
       "spoilerLevel": 0,
       "facts": [
@@ -360,31 +1047,34 @@
             "kind": "unknown"
           }
         }
-      ]
-    },
-    {
-      "id": "person-diodotus-i",
-      "type": "Person",
-      "kinds": [
-        "ruler"
       ],
-      "label": "Diodotus I",
-      "summary": "Leader of the Greeks of Bactria when they became an independent kingdom.",
-      "sourceIds": [
-        "src-livius-place-bactria"
-      ],
-      "spoilerLevel": 0,
-      "facts": [
+      "dated": [
         {
-          "fact": "born",
+          "key": "person-diodotus-i-active",
+          "label": "Active",
+          "summary": "Britannica says he flourished in the third century BCE.",
           "time": {
-            "kind": "unknown"
-          }
-        },
-        {
-          "fact": "died",
-          "time": {
-            "kind": "unknown"
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 300
+            },
+            "latest": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 201
+            }
+          },
+          "sourceIds": [
+            "src-britannica-diodotus-i"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "reviewed",
+          "review": {
+            "by": "Shahram Vafadar",
+            "on": "2026-12-03",
+            "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
           }
         }
       ]
@@ -414,6 +1104,31 @@
             "kind": "unknown"
           }
         }
+      ],
+      "dated": [
+        {
+          "key": "person-euthydemus-i-antiochus",
+          "label": "Kept Bactria independent",
+          "summary": "Bactria kept its independence when Antiochus III invaded.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 206
+            }
+          },
+          "sourceIds": [
+            "src-livius-place-bactria"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "reviewed",
+          "review": {
+            "by": "Shahram Vafadar",
+            "on": "2026-12-03",
+            "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+          }
+        }
       ]
     },
     {
@@ -439,6 +1154,45 @@
           "fact": "died",
           "time": {
             "kind": "unknown"
+          }
+        }
+      ],
+      "dated": [
+        {
+          "key": "person-demetrius-i-of-bactria-rule",
+          "label": "Rule in Gandara",
+          "summary": "His rule over the kingdom he created south of the Hindu Kush.",
+          "time": {
+            "kind": "period",
+            "start": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "beforeCommonEra",
+                "year": 184,
+                "approximate": true
+              }
+            },
+            "end": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "beforeCommonEra",
+                "year": 170,
+                "approximate": true
+              }
+            },
+            "continuity": "notAsserted"
+          },
+          "sourceIds": [
+            "src-livius-place-gandara"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "reviewed",
+          "review": {
+            "by": "Shahram Vafadar",
+            "on": "2026-12-03",
+            "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
           }
         }
       ]
@@ -468,6 +1222,45 @@
             "kind": "unknown"
           }
         }
+      ],
+      "dated": [
+        {
+          "key": "person-eucratides-i-reign",
+          "label": "Bactrian king",
+          "summary": "His reign as Livius dates it.",
+          "time": {
+            "kind": "period",
+            "start": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "beforeCommonEra",
+                "year": 170,
+                "approximate": true
+              }
+            },
+            "end": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "beforeCommonEra",
+                "year": 145,
+                "approximate": true
+              }
+            },
+            "continuity": "notAsserted"
+          },
+          "sourceIds": [
+            "src-livius-place-ai-khanum"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "reviewed",
+          "review": {
+            "by": "Shahram Vafadar",
+            "on": "2026-12-03",
+            "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+          }
+        }
       ]
     },
     {
@@ -495,6 +1288,36 @@
             "kind": "unknown"
           }
         }
+      ],
+      "dated": [
+        {
+          "key": "person-pharasmanes-of-chorasmia-treaty",
+          "label": "Peace with Alexander",
+          "summary": "He concluded a peace treaty with Alexander in the winter of 328/327 BCE.",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 328
+            },
+            "latest": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 327
+            }
+          },
+          "sourceIds": [
+            "src-livius-people-chorasmia"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "reviewed",
+          "review": {
+            "by": "Shahram Vafadar",
+            "on": "2026-12-03",
+            "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+          }
+        }
       ]
     },
     {
@@ -506,10 +1329,49 @@
       "label": "The Kushans",
       "summary": "A ruling line descended from the Yuezhi, which ruled most of the northern Indian subcontinent, Afghanistan and parts of Central Asia in the first three centuries CE.",
       "sourceIds": [
-        "src-britannica-kushan-dynasty"
+        "src-britannica-kushan-dynasty",
+        "src-iranica-kushan-dynasty-i"
       ],
       "spoilerLevel": 0,
-      "facts": []
+      "facts": [
+        {
+          "fact": "founded",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1,
+              "approximate": true
+            }
+          },
+          "sourceIds": [
+            "src-iranica-kushan-dynasty-i"
+          ]
+        },
+        {
+          "fact": "dissolved",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 320,
+              "approximate": true
+            }
+          },
+          "sourceIds": [
+            "src-iranica-kushan-dynasty-i"
+          ]
+        },
+        {
+          "fact": "founder",
+          "entityId": "person-kujula-kadphises",
+          "sourceIds": [
+            "src-britannica-kushan-dynasty"
+          ]
+        }
+      ]
     },
     {
       "id": "event-chorasmian-era",
@@ -975,6 +1837,972 @@
           "entityId": "region-sogdia"
         }
       ]
+    },
+    {
+      "id": "office-kushan-king",
+      "type": "Office",
+      "kinds": [
+        "kingship"
+      ],
+      "label": "Kushan king",
+      "summary": "The kingship of the Kushans, whose rulers styled themselves king of kings on their coins and inscriptions.",
+      "sourceIds": [
+        "src-iranica-kushan-dynasty-i"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "partOf",
+          "entityId": "dynasty-kushan"
+        }
+      ]
+    },
+    {
+      "id": "person-kujula-kadphises",
+      "type": "Person",
+      "kinds": [
+        "ruler"
+      ],
+      "label": "Kujula Kadphises",
+      "summary": "The Kushan chief who united the Yuezhi chiefdoms of Bactria under his own rule and took Kabul; Iranica takes him to have become king around the start of the common era and to have lived, past eighty, until nearly 50 CE.",
+      "sourceIds": [
+        "src-iranica-kushan-dynasty-i",
+        "src-britannica-kushan-dynasty"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "Qiu Jiuque",
+          "language": "en",
+          "kind": "alternative"
+        },
+        {
+          "name": "Kujula Kadphises I",
+          "language": "en",
+          "kind": "alternative"
+        }
+      ],
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "knownFor",
+          "text": "United the Yuezhi kingdom and founded Kushan rule."
+        }
+      ]
+    },
+    {
+      "id": "person-vima-takto",
+      "type": "Person",
+      "kinds": [
+        "ruler"
+      ],
+      "label": "Vima Takto",
+      "summary": "Grandfather of Kanishka the Great and a king by the Rabatak inscription; he may be the “Nameless King” of the coins styled Soter Megas, but the reading rests on damaged inscriptions and coins and is disputed.",
+      "sourceIds": [
+        "src-iranica-kushan-dynasty-i"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "Vima Taktu",
+          "language": "en",
+          "kind": "alternative"
+        },
+        {
+          "name": "Soter Megas",
+          "language": "en",
+          "kind": "title"
+        }
+      ],
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "knownFor",
+          "text": "Named as king in the genealogy of Kanishka."
+        }
+      ]
+    },
+    {
+      "id": "person-vima-kadphises",
+      "type": "Person",
+      "kinds": [
+        "ruler"
+      ],
+      "label": "Vima Kadphises",
+      "summary": "Kushan king whose unified copper and new gold coinage shows an undivided and prospering kingdom; his accession is not fixed precisely and is likely to have fallen around 100 CE.",
+      "sourceIds": [
+        "src-iranica-kushan-dynasty-i"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "knownFor",
+          "text": "Began the Kushan gold coinage."
+        }
+      ]
+    },
+    {
+      "id": "person-kanishka-i",
+      "type": "Person",
+      "kinds": [
+        "ruler"
+      ],
+      "label": "Kanishka I",
+      "summary": "The greatest Kushan king, a patron of Buddhism, whose capital was probably Peshawar. When he came to the throne is disputed: Britannica gives estimates between 78 and 144 CE and a reign of about 23 years; Iranica, following Falk, dates the start of his era to 127/8 CE.",
+      "sourceIds": [
+        "src-britannica-kanishka",
+        "src-iranica-kushan-dynasty-i"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "Kanishka the Great",
+          "language": "en",
+          "kind": "alternative"
+        },
+        {
+          "name": "Kaniska",
+          "language": "en",
+          "kind": "alternative"
+        }
+      ],
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "knownFor",
+          "text": "Patron of Buddhism under whom the Kushan kingdom reached its height."
+        }
+      ]
+    },
+    {
+      "id": "person-huvishka",
+      "type": "Person",
+      "kinds": [
+        "ruler"
+      ],
+      "label": "Huvishka",
+      "summary": "Kushan king after Kanishka I, with one of the richest coinages of any time; his inscriptions run, on Iranica’s reckoning, from 154/5 to 186/7 CE, a reign of thirty-two years.",
+      "sourceIds": [
+        "src-iranica-kushan-dynasty-i"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "knownFor",
+          "text": "His varied gold and copper coinage."
+        }
+      ]
+    },
+    {
+      "id": "person-vasudeva-i",
+      "type": "Person",
+      "kinds": [
+        "ruler"
+      ],
+      "label": "Vasudeva I",
+      "summary": "Kushan king whose reign lasted twenty-six years; his inscriptions at Mathura end in 224/5 CE, about when the Sasanians rose, and whether his death came before or after the Persian invasion is uncertain.",
+      "sourceIds": [
+        "src-iranica-kushan-dynasty-i"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "Vasudeva",
+          "language": "en",
+          "kind": "alternative"
+        }
+      ],
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "knownFor",
+          "text": "The last great Kushan king before the Sasanian conquest."
+        }
+      ]
+    },
+    {
+      "id": "person-kanishka-ii",
+      "type": "Person",
+      "kinds": [
+        "ruler"
+      ],
+      "label": "Kanishka II",
+      "summary": "Successor of Vasudeva I in the eastern lands left to the Kushans; he seems to have won some victories against the Persians and to have begun a second Kushan era a hundred years after Kanishka I’s.",
+      "sourceIds": [
+        "src-iranica-kushan-dynasty-i"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "knownFor",
+          "text": "Began the second Kushan era."
+        }
+      ]
+    },
+    {
+      "id": "person-vasishka",
+      "type": "Person",
+      "kinds": [
+        "ruler"
+      ],
+      "label": "Vasishka",
+      "summary": "Kushan king in the east after Kanishka II, named in four inscriptions; one at Mathura is of 250 CE, and his rule reached the Indus.",
+      "sourceIds": [
+        "src-iranica-kushan-dynasty-i"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "knownFor",
+          "text": "Named in inscriptions from Mathura to the Indus."
+        }
+      ],
+      "dated": [
+        {
+          "key": "person-vasishka-mathura",
+          "label": "Inscription at Mathura",
+          "summary": "A Brahmi inscription from Isapur, now at Mathura, names him in the year 24 of the new Kushan era, 250 CE.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 250
+            }
+          },
+          "sourceIds": [
+            "src-iranica-kushan-dynasty-i"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "reviewed",
+          "review": {
+            "by": "Shahram Vafadar",
+            "on": "2026-12-03",
+            "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+          }
+        }
+      ]
+    },
+    {
+      "id": "person-kanishka-iii",
+      "type": "Person",
+      "kinds": [
+        "ruler"
+      ],
+      "label": "Kanishka III",
+      "summary": "Son of Vasishka, named in an inscription near the Indus of 267 CE, who is believed to have used the Roman title kaisara.",
+      "sourceIds": [
+        "src-iranica-kushan-dynasty-i"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "knownFor",
+          "text": "Named with the title kaisara in the Ara inscription."
+        }
+      ],
+      "dated": [
+        {
+          "key": "person-kanishka-iii-ara",
+          "label": "Ara inscription",
+          "summary": "The Ara inscription of the year 41 of the new Kushan era, 267 CE, names him as son of Vasishka.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 267
+            }
+          },
+          "sourceIds": [
+            "src-iranica-kushan-dynasty-i"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "reviewed",
+          "review": {
+            "by": "Shahram Vafadar",
+            "on": "2026-12-03",
+            "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+          }
+        }
+      ]
+    },
+    {
+      "id": "place-peshawar",
+      "type": "Place",
+      "kinds": [
+        "capital",
+        "city"
+      ],
+      "label": "Peshawar",
+      "summary": "City in present-day Pakistan, probably the capital of Kanishka I, who is credited with its great stupa; it stayed in Kushan hands at least at times after the Persian conquest.",
+      "sourceIds": [
+        "src-britannica-kanishka",
+        "src-iranica-kushan-dynasty-i",
+        "src-geonames-1168197"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "Purusapura",
+          "language": "en",
+          "kind": "former"
+        }
+      ],
+      "facts": [],
+      "position": {
+        "latitude": 34.00806,
+        "longitude": 71.57861,
+        "precision": "approximate"
+      }
+    },
+    {
+      "id": "government-xiongnu",
+      "type": "Government",
+      "kinds": [
+        "state"
+      ],
+      "label": "The Xiongnu",
+      "summary": "The great nomadic empire north of China, formed as a tribal league under a ruler called the chanyu; reunited under Maodun in 209 BCE, it dominated the steppe and claimed the suzerainty of Central Asia, split in 57 and again in 48 CE, and its last traces in the Chinese records fade after the 5th century. Whether the Huns descend from it is disputed.",
+      "sourceIds": [
+        "src-iranica-xiongnu",
+        "src-britannica-xiongnu"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "Hsiung-nu",
+          "language": "en",
+          "kind": "alternative"
+        }
+      ],
+      "facts": [
+        {
+          "fact": "founded",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 209
+            }
+          },
+          "sourceIds": [
+            "src-iranica-xiongnu"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "office-chanyu",
+      "type": "Office",
+      "kinds": [
+        "kingship"
+      ],
+      "label": "Chanyu",
+      "summary": "The title of the supreme ruler of the Xiongnu confederation, which Britannica compares with the Chinese emperor’s title son of heaven.",
+      "sourceIds": [
+        "src-britannica-xiongnu",
+        "src-iranica-xiongnu"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "Shanyu",
+          "language": "en",
+          "kind": "alternative"
+        }
+      ],
+      "facts": [
+        {
+          "fact": "partOf",
+          "entityId": "government-xiongnu"
+        }
+      ]
+    },
+    {
+      "id": "person-touman",
+      "type": "Person",
+      "kinds": [
+        "ruler"
+      ],
+      "label": "Touman",
+      "summary": "Chanyu of the Xiongnu whom the Qin general Meng Tian drove north from the Ordos in 215 BCE; father of Maodun.",
+      "sourceIds": [
+        "src-iranica-xiongnu"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "knownFor",
+          "text": "Chanyu of the Xiongnu when Qin drove them from the Ordos."
+        }
+      ],
+      "dated": [
+        {
+          "key": "person-touman-ordos",
+          "label": "Driven from the Ordos",
+          "summary": "The Qin general Meng Tian drove the Xiongnu and their chanyu north from the Ordos.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 215
+            }
+          },
+          "sourceIds": [
+            "src-iranica-xiongnu"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "reviewed",
+          "review": {
+            "by": "Shahram Vafadar",
+            "on": "2026-12-03",
+            "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+          }
+        }
+      ]
+    },
+    {
+      "id": "person-maodun",
+      "type": "Person",
+      "kinds": [
+        "ruler"
+      ],
+      "label": "Maodun",
+      "summary": "Son of Touman, who reunited the Xiongnu in 209 BCE, forced the Han emperor Gaozu into a humiliating treaty in 198 and crushed the Yuezhi in 176; he died in 174 BCE.",
+      "sourceIds": [
+        "src-iranica-xiongnu",
+        "src-iranica-kushan-dynasty-i"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "Modu",
+          "language": "en",
+          "kind": "alternative"
+        }
+      ],
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 174
+            }
+          }
+        },
+        {
+          "fact": "knownFor",
+          "text": "Founder of the Xiongnu empire."
+        }
+      ]
+    },
+    {
+      "id": "person-laoshang",
+      "type": "Person",
+      "kinds": [
+        "ruler"
+      ],
+      "label": "Laoshang",
+      "summary": "Son and successor of Maodun as chanyu, who in 162 BCE again crushed the Yuezhi in the Ili valley and drove them southwest into Sogdia and Bactria.",
+      "sourceIds": [
+        "src-iranica-kushan-dynasty-i",
+        "src-iranica-xiongnu"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "Jizhu",
+          "language": "en",
+          "kind": "alternative"
+        }
+      ],
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "knownFor",
+          "text": "Drove the Yuezhi towards Bactria."
+        }
+      ],
+      "dated": [
+        {
+          "key": "person-laoshang-yuezhi",
+          "label": "Crushed the Yuezhi in the Ili valley",
+          "summary": "He crushed the Yuezhi refugees in the Ili valley and forced them southwest into Sogdiana and Bactria.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 162
+            }
+          },
+          "sourceIds": [
+            "src-iranica-xiongnu"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "reviewed",
+          "review": {
+            "by": "Shahram Vafadar",
+            "on": "2026-12-03",
+            "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+          }
+        }
+      ]
+    },
+    {
+      "id": "event-qin-drives-out-the-xiongnu",
+      "type": "Event",
+      "kinds": [
+        "war"
+      ],
+      "label": "Qin drives the Xiongnu from the Ordos",
+      "summary": "In 215 BCE the newly united Qin state sent the general Meng Tian to occupy and fortify the Ordos and drove the Xiongnu under Touman to the north.",
+      "sourceIds": [
+        "src-iranica-xiongnu"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "happened",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 215
+            }
+          }
+        },
+        {
+          "fact": "participant",
+          "entityId": "government-xiongnu"
+        },
+        {
+          "fact": "participant",
+          "entityId": "person-touman"
+        }
+      ]
+    },
+    {
+      "id": "event-xiongnu-treaty-with-gaozu",
+      "type": "Event",
+      "kinds": [
+        "treaty"
+      ],
+      "label": "Maodun’s treaty with Emperor Gaozu",
+      "summary": "After crushing the Han emperor Gaozu, Maodun forced him in 198 BCE to sign a humiliating treaty, and the Xiongnu took back the Ordos.",
+      "sourceIds": [
+        "src-iranica-xiongnu"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "happened",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 198
+            }
+          }
+        },
+        {
+          "fact": "participant",
+          "entityId": "person-maodun"
+        }
+      ]
+    },
+    {
+      "id": "event-maodun-defeats-the-yuezhi",
+      "type": "Event",
+      "kinds": [
+        "battle"
+      ],
+      "label": "Maodun defeats the Yuezhi",
+      "summary": "In 176 BCE Maodun crushed the Yuezhi of Gansu and subdued the peoples of the region; the defeat set the Yuezhi, the ancestors of the Kushans, on their long migration west.",
+      "sourceIds": [
+        "src-iranica-xiongnu",
+        "src-iranica-kushan-dynasty-i"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "happened",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 176
+            }
+          }
+        },
+        {
+          "fact": "participant",
+          "entityId": "person-maodun"
+        },
+        {
+          "fact": "participant",
+          "entityId": "government-xiongnu"
+        }
+      ]
+    },
+    {
+      "id": "event-han-drives-xiongnu-north-of-gobi",
+      "type": "Event",
+      "kinds": [
+        "war"
+      ],
+      "label": "Han drives the Xiongnu beyond the Gobi",
+      "summary": "In campaigns of 121 and 119 BCE the Han Chinese expelled the Xiongnu to the north of the Gobi, ending the long balance after Maodun’s treaty.",
+      "sourceIds": [
+        "src-iranica-xiongnu"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "happened",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 121
+            },
+            "latest": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 119
+            }
+          }
+        },
+        {
+          "fact": "participant",
+          "entityId": "government-xiongnu"
+        }
+      ]
+    },
+    {
+      "id": "event-division-of-the-xiongnu",
+      "type": "Event",
+      "kinds": [
+        "fall"
+      ],
+      "label": "The Xiongnu divided",
+      "summary": "The confederation broke apart between rival chanyu: Iranica dates the division to 57 BCE, with the southern chanyu submitting to China in 53; Britannica dates the split into an eastern and a western horde to 51 BCE.",
+      "sourceIds": [
+        "src-iranica-xiongnu",
+        "src-britannica-xiongnu"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "happened",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 57
+            },
+            "latest": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 51
+            }
+          }
+        },
+        {
+          "fact": "participant",
+          "entityId": "government-xiongnu"
+        }
+      ]
+    },
+    {
+      "id": "event-zhizhi-defeated-at-talas",
+      "type": "Event",
+      "kinds": [
+        "battle"
+      ],
+      "label": "Zhizhi defeated on the Talas",
+      "summary": "In 36 BCE the Chinese general Zhen Tang defeated the northern chanyu Zhizhi, who had carved out a kingdom in the Talas valley – the farthest the Xiongnu and Chinese armies came into the Iranian-speaking west.",
+      "sourceIds": [
+        "src-iranica-xiongnu"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "happened",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 36
+            }
+          }
+        },
+        {
+          "fact": "participant",
+          "entityId": "government-xiongnu"
+        }
+      ]
+    },
+    {
+      "id": "event-xiongnu-split-into-north-and-south",
+      "type": "Event",
+      "kinds": [
+        "fall"
+      ],
+      "label": "Northern and Southern Xiongnu",
+      "summary": "In 48 CE the Xiongnu split again into Southern and Northern Xiongnu; the southern group took refuge in northern China in 50 CE.",
+      "sourceIds": [
+        "src-iranica-xiongnu"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "happened",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 48
+            }
+          }
+        },
+        {
+          "fact": "participant",
+          "entityId": "government-xiongnu"
+        }
+      ]
+    },
+    {
+      "id": "government-hephthalites",
+      "type": "Government",
+      "kinds": [
+        "state"
+      ],
+      "label": "The Hephthalites",
+      "summary": "The second wave of “Hunnish” invaders, also called White Huns, who entered Bactria early in the 5th century; after Peroz I’s defeats they held Central Asia, Khorasan and Afghanistan, until the Sasanians and the Turks crushed them near Bukhara between 558 and 561. Hephthalite kingdoms lasted on in Afghanistan.",
+      "sourceIds": [
+        "src-iranica-hephthalites"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "White Huns",
+          "language": "en",
+          "kind": "alternative"
+        }
+      ],
+      "facts": []
+    },
+    {
+      "id": "event-peroz-against-the-hephthalites",
+      "type": "Event",
+      "kinds": [
+        "conquest"
+      ],
+      "label": "Peroz’s campaigns against the Hephthalites",
+      "summary": "The Sasanian king Peroz I led three campaigns against the Hephthalites, all of them disasters; in the last, in 484, he fell with his cavalry into a hidden ditch, and the Hephthalites took control of a wide land in Central Asia, Khorasan and Afghanistan.",
+      "sourceIds": [
+        "src-iranica-hephthalites"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "happened",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 484
+            }
+          }
+        },
+        {
+          "fact": "participant",
+          "entityId": "government-hephthalites"
+        }
+      ]
+    },
+    {
+      "id": "event-defeat-of-the-hephthalites",
+      "type": "Event",
+      "kinds": [
+        "battle"
+      ],
+      "label": "The Hephthalites crushed near Bukhara",
+      "summary": "Between 558 and 561 the Sasanians under Khusrau I, together with the newly arrived Turks, crushed the Hephthalites in a great battle near Bukhara and divided their land along the Oxus.",
+      "sourceIds": [
+        "src-iranica-hephthalites"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "happened",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 558
+            },
+            "latest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 561
+            }
+          }
+        },
+        {
+          "fact": "participant",
+          "entityId": "government-hephthalites"
+        }
+      ]
     }
   ],
   "relations": [
@@ -1141,7 +2969,8 @@
       "directionality": "directed",
       "label": "Took part in",
       "sourceIds": [
-        "src-livius-place-bactria"
+        "src-livius-place-bactria",
+        "src-iranica-euthydemus"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -1207,7 +3036,8 @@
       "directionality": "directed",
       "label": "Took place in",
       "sourceIds": [
-        "src-livius-people-sogdians"
+        "src-livius-people-sogdians",
+        "src-iranica-sogdiana-iii"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -1220,9 +3050,1160 @@
         "kind": "outside_the_story",
         "eventIds": []
       }
+    },
+    {
+      "id": "relation-kujula-kadphises-holder-of-kushan-king",
+      "from": "person-kujula-kadphises",
+      "to": "office-kushan-king",
+      "type": "holderOf",
+      "directionality": "directed",
+      "label": "King",
+      "sourceIds": [
+        "src-iranica-kushan-dynasty-i",
+        "src-britannica-kushan-dynasty"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "note": "Iranica’s estimate: he probably became king of the Tochari around the start of the common era and could have lived until nearly 50 CE; the Chinese annals say only that he died past eighty.",
+      "time": {
+        "kind": "period",
+        "start": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 1,
+            "approximate": true
+          }
+        },
+        "end": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 50,
+            "approximate": true
+          }
+        },
+        "continuity": "notAsserted"
+      },
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-kujula-kadphises-founder-of-kushan",
+      "from": "person-kujula-kadphises",
+      "to": "dynasty-kushan",
+      "type": "founderOf",
+      "directionality": "directed",
+      "label": "Founder of",
+      "sourceIds": [
+        "src-britannica-kushan-dynasty"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-kujula-kadphises-member-of-kushan",
+      "from": "person-kujula-kadphises",
+      "to": "dynasty-kushan",
+      "type": "memberOf",
+      "directionality": "directed",
+      "label": "Member of the house",
+      "sourceIds": [
+        "src-iranica-kushan-dynasty-i"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-vima-takto-holder-of-kushan-king",
+      "from": "person-vima-takto",
+      "to": "office-kushan-king",
+      "type": "holderOf",
+      "directionality": "directed",
+      "label": "King",
+      "sourceIds": [
+        "src-iranica-kushan-dynasty-i"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "note": "The Rabatak inscription calls him king; whether he is the “Nameless King” Soter Megas is inferred from a damaged coin and is questioned by several scholars. No years are given.",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-vima-takto-member-of-kushan",
+      "from": "person-vima-takto",
+      "to": "dynasty-kushan",
+      "type": "memberOf",
+      "directionality": "directed",
+      "label": "Member of the house",
+      "sourceIds": [
+        "src-iranica-kushan-dynasty-i"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-vima-kadphises-holder-of-kushan-king",
+      "from": "person-vima-kadphises",
+      "to": "office-kushan-king",
+      "type": "holderOf",
+      "directionality": "directed",
+      "label": "King",
+      "sourceIds": [
+        "src-iranica-kushan-dynasty-i"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "note": "Iranica: his accession is not precisely fixed and is likely to have fallen around 100 CE.",
+      "time": {
+        "kind": "period",
+        "start": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 100,
+            "approximate": true
+          }
+        },
+        "end": {
+          "state": "unknown"
+        },
+        "continuity": "notAsserted"
+      },
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-vima-kadphises-successor-of-vima-takto",
+      "from": "person-vima-kadphises",
+      "to": "person-vima-takto",
+      "type": "successorOf",
+      "directionality": "directed",
+      "label": "Successor of",
+      "sourceIds": [
+        "src-iranica-kushan-dynasty-i"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "note": "Iranica calls Vima Kadphises’s the next reign after the uncertain succession to Kujula and the uncertain Vima Takto.",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-vima-kadphises-member-of-kushan",
+      "from": "person-vima-kadphises",
+      "to": "dynasty-kushan",
+      "type": "memberOf",
+      "directionality": "directed",
+      "label": "Member of the house",
+      "sourceIds": [
+        "src-iranica-kushan-dynasty-i"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-kanishka-i-holder-of-kushan-king",
+      "from": "person-kanishka-i",
+      "to": "office-kushan-king",
+      "type": "holderOf",
+      "directionality": "directed",
+      "label": "King",
+      "sourceIds": [
+        "src-britannica-kanishka",
+        "src-iranica-kushan-dynasty-i"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "length": {
+        "value": 23,
+        "unit": "years"
+      },
+      "note": "The sources differ: Britannica gives estimates of his accession between 78 and 144 CE and a reign believed to have lasted 23 years; Iranica takes Falk’s reading that his era began in 127/8 CE, with his inscriptions running to 149/50 CE.",
+      "time": {
+        "kind": "period",
+        "start": {
+          "state": "between",
+          "earliest": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 78
+          },
+          "latest": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 144
+          }
+        },
+        "end": {
+          "state": "unknown"
+        },
+        "continuity": "notAsserted"
+      },
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-kanishka-i-successor-of-vima-kadphises",
+      "from": "person-kanishka-i",
+      "to": "person-vima-kadphises",
+      "type": "successorOf",
+      "directionality": "directed",
+      "label": "Successor of",
+      "sourceIds": [
+        "src-iranica-kushan-dynasty-i"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-kanishka-i-member-of-kushan",
+      "from": "person-kanishka-i",
+      "to": "dynasty-kushan",
+      "type": "memberOf",
+      "directionality": "directed",
+      "label": "Member of the house",
+      "sourceIds": [
+        "src-britannica-kanishka"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-peshawar-capital-of-kushan",
+      "from": "place-peshawar",
+      "to": "dynasty-kushan",
+      "type": "capitalOf",
+      "directionality": "directed",
+      "label": "Capital of",
+      "sourceIds": [
+        "src-britannica-kanishka"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "note": "Britannica: probably the capital of Kanishka I.",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-huvishka-holder-of-kushan-king",
+      "from": "person-huvishka",
+      "to": "office-kushan-king",
+      "type": "holderOf",
+      "directionality": "directed",
+      "label": "King",
+      "sourceIds": [
+        "src-iranica-kushan-dynasty-i"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "length": {
+        "value": 32,
+        "unit": "years"
+      },
+      "note": "The years of his inscriptions, converted by Iranica from the era of Kanishka on Falk’s reckoning; other reckonings of that era give other years.",
+      "time": {
+        "kind": "period",
+        "start": {
+          "state": "between",
+          "earliest": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 154
+          },
+          "latest": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 155
+          }
+        },
+        "end": {
+          "state": "between",
+          "earliest": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 186
+          },
+          "latest": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 187
+          }
+        },
+        "continuity": "notAsserted"
+      },
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-huvishka-member-of-kushan",
+      "from": "person-huvishka",
+      "to": "dynasty-kushan",
+      "type": "memberOf",
+      "directionality": "directed",
+      "label": "Member of the house",
+      "sourceIds": [
+        "src-iranica-kushan-dynasty-i"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-vasudeva-i-holder-of-kushan-king",
+      "from": "person-vasudeva-i",
+      "to": "office-kushan-king",
+      "type": "holderOf",
+      "directionality": "directed",
+      "label": "King",
+      "sourceIds": [
+        "src-iranica-kushan-dynasty-i"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "length": {
+        "value": 26,
+        "unit": "years"
+      },
+      "note": "The years of his inscriptions on Iranica’s reckoning: from 189/90 or 193/4 to 224/5 CE.",
+      "time": {
+        "kind": "period",
+        "start": {
+          "state": "between",
+          "earliest": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 189
+          },
+          "latest": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 194
+          }
+        },
+        "end": {
+          "state": "between",
+          "earliest": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 224
+          },
+          "latest": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 225
+          }
+        },
+        "continuity": "notAsserted"
+      },
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-vasudeva-i-successor-of-huvishka",
+      "from": "person-vasudeva-i",
+      "to": "person-huvishka",
+      "type": "successorOf",
+      "directionality": "directed",
+      "label": "Successor of",
+      "sourceIds": [
+        "src-iranica-kushan-dynasty-i"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-vasudeva-i-member-of-kushan",
+      "from": "person-vasudeva-i",
+      "to": "dynasty-kushan",
+      "type": "memberOf",
+      "directionality": "directed",
+      "label": "Member of the house",
+      "sourceIds": [
+        "src-iranica-kushan-dynasty-i"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-kanishka-ii-holder-of-kushan-king",
+      "from": "person-kanishka-ii",
+      "to": "office-kushan-king",
+      "type": "holderOf",
+      "directionality": "directed",
+      "label": "King",
+      "sourceIds": [
+        "src-iranica-kushan-dynasty-i"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "note": "No years of his reign are given; he is taken to have begun the second Kushan era, which Iranica puts at 227/8 CE.",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-kanishka-ii-successor-of-vasudeva-i",
+      "from": "person-kanishka-ii",
+      "to": "person-vasudeva-i",
+      "type": "successorOf",
+      "directionality": "directed",
+      "label": "Successor of",
+      "sourceIds": [
+        "src-iranica-kushan-dynasty-i"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-kanishka-ii-member-of-kushan",
+      "from": "person-kanishka-ii",
+      "to": "dynasty-kushan",
+      "type": "memberOf",
+      "directionality": "directed",
+      "label": "Member of the house",
+      "sourceIds": [
+        "src-iranica-kushan-dynasty-i"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-vasishka-holder-of-kushan-king",
+      "from": "person-vasishka",
+      "to": "office-kushan-king",
+      "type": "holderOf",
+      "directionality": "directed",
+      "label": "King",
+      "sourceIds": [
+        "src-iranica-kushan-dynasty-i"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "note": "Known from inscriptions of years 24 to 28 of the second Kushan era; Iranica converts the first to 250 CE.",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-vasishka-successor-of-kanishka-ii",
+      "from": "person-vasishka",
+      "to": "person-kanishka-ii",
+      "type": "successorOf",
+      "directionality": "directed",
+      "label": "Successor of",
+      "sourceIds": [
+        "src-iranica-kushan-dynasty-i"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-vasishka-member-of-kushan",
+      "from": "person-vasishka",
+      "to": "dynasty-kushan",
+      "type": "memberOf",
+      "directionality": "directed",
+      "label": "Member of the house",
+      "sourceIds": [
+        "src-iranica-kushan-dynasty-i"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-vasishka-parent-of-kanishka-iii",
+      "from": "person-vasishka",
+      "to": "person-kanishka-iii",
+      "type": "parentOf",
+      "directionality": "directed",
+      "label": "Father of",
+      "sourceIds": [
+        "src-iranica-kushan-dynasty-i"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-kanishka-iii-holder-of-kushan-king",
+      "from": "person-kanishka-iii",
+      "to": "office-kushan-king",
+      "type": "holderOf",
+      "directionality": "directed",
+      "label": "King",
+      "sourceIds": [
+        "src-iranica-kushan-dynasty-i"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "note": "Known from the Ara inscription of year 41 of the second Kushan era, 267 CE on Iranica’s reckoning.",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-kanishka-iii-member-of-kushan",
+      "from": "person-kanishka-iii",
+      "to": "dynasty-kushan",
+      "type": "memberOf",
+      "directionality": "directed",
+      "label": "Member of the house",
+      "sourceIds": [
+        "src-iranica-kushan-dynasty-i"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-maodun-holder-of-chanyu",
+      "from": "person-maodun",
+      "to": "office-chanyu",
+      "type": "holderOf",
+      "directionality": "directed",
+      "label": "Ruler",
+      "sourceIds": [
+        "src-iranica-xiongnu",
+        "src-iranica-kushan-dynasty-i"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "note": "From his reunion of the Xiongnu in 209 BCE (Iranica, de la Vaissière) to his death in 174 BCE (Iranica, Bivar).",
+      "time": {
+        "kind": "period",
+        "start": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "beforeCommonEra",
+            "year": 209
+          }
+        },
+        "end": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "beforeCommonEra",
+            "year": 174
+          }
+        },
+        "continuity": "notAsserted"
+      },
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-maodun-member-of-xiongnu",
+      "from": "person-maodun",
+      "to": "government-xiongnu",
+      "type": "memberOf",
+      "directionality": "directed",
+      "label": "Member of",
+      "sourceIds": [
+        "src-iranica-kushan-dynasty-i"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-maodun-founder-of-xiongnu",
+      "from": "person-maodun",
+      "to": "government-xiongnu",
+      "type": "founderOf",
+      "directionality": "directed",
+      "label": "Founder of",
+      "sourceIds": [
+        "src-iranica-xiongnu"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-touman-holder-of-chanyu",
+      "from": "person-touman",
+      "to": "office-chanyu",
+      "type": "holderOf",
+      "directionality": "directed",
+      "label": "Ruler",
+      "sourceIds": [
+        "src-iranica-xiongnu"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-touman-parent-of-maodun",
+      "from": "person-touman",
+      "to": "person-maodun",
+      "type": "parentOf",
+      "directionality": "directed",
+      "label": "Father of",
+      "sourceIds": [
+        "src-iranica-xiongnu"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-maodun-successor-of-touman",
+      "from": "person-maodun",
+      "to": "person-touman",
+      "type": "successorOf",
+      "directionality": "directed",
+      "label": "Successor of",
+      "sourceIds": [
+        "src-iranica-xiongnu"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "note": "Iranica says that the Xiongnu reunited under Touman’s son Maodun after Touman was driven north.",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-laoshang-holder-of-chanyu",
+      "from": "person-laoshang",
+      "to": "office-chanyu",
+      "type": "holderOf",
+      "directionality": "directed",
+      "label": "Ruler",
+      "sourceIds": [
+        "src-iranica-xiongnu"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-maodun-parent-of-laoshang",
+      "from": "person-maodun",
+      "to": "person-laoshang",
+      "type": "parentOf",
+      "directionality": "directed",
+      "label": "Father of",
+      "sourceIds": [
+        "src-iranica-kushan-dynasty-i"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-laoshang-successor-of-maodun",
+      "from": "person-laoshang",
+      "to": "person-maodun",
+      "type": "successorOf",
+      "directionality": "directed",
+      "label": "Successor of",
+      "sourceIds": [
+        "src-iranica-kushan-dynasty-i"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-xiongnu-participant-in-maodun-defeats-the-yuezhi",
+      "from": "government-xiongnu",
+      "to": "event-maodun-defeats-the-yuezhi",
+      "type": "participantIn",
+      "directionality": "directed",
+      "label": "Took part in",
+      "sourceIds": [
+        "src-iranica-xiongnu"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-maodun-participant-in-maodun-defeats-the-yuezhi",
+      "from": "person-maodun",
+      "to": "event-maodun-defeats-the-yuezhi",
+      "type": "participantIn",
+      "directionality": "directed",
+      "label": "Took part in",
+      "sourceIds": [
+        "src-iranica-xiongnu"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-maodun-participant-in-xiongnu-treaty-with-gaozu",
+      "from": "person-maodun",
+      "to": "event-xiongnu-treaty-with-gaozu",
+      "type": "participantIn",
+      "directionality": "directed",
+      "label": "Took part in",
+      "sourceIds": [
+        "src-iranica-xiongnu"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-touman-participant-in-qin-drives-out-the-xiongnu",
+      "from": "person-touman",
+      "to": "event-qin-drives-out-the-xiongnu",
+      "type": "participantIn",
+      "directionality": "directed",
+      "label": "Took part in",
+      "sourceIds": [
+        "src-iranica-xiongnu"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-xiongnu-participant-in-han-drives-xiongnu-north-of-gobi",
+      "from": "government-xiongnu",
+      "to": "event-han-drives-xiongnu-north-of-gobi",
+      "type": "participantIn",
+      "directionality": "directed",
+      "label": "Took part in",
+      "sourceIds": [
+        "src-iranica-xiongnu"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-xiongnu-participant-in-zhizhi-defeated-at-talas",
+      "from": "government-xiongnu",
+      "to": "event-zhizhi-defeated-at-talas",
+      "type": "participantIn",
+      "directionality": "directed",
+      "label": "Took part in",
+      "sourceIds": [
+        "src-iranica-xiongnu"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-hephthalites-participant-in-peroz-against-the-hephthalites",
+      "from": "government-hephthalites",
+      "to": "event-peroz-against-the-hephthalites",
+      "type": "participantIn",
+      "directionality": "directed",
+      "label": "Took part in",
+      "sourceIds": [
+        "src-iranica-hephthalites"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-hephthalites-participant-in-defeat-of-the-hephthalites",
+      "from": "government-hephthalites",
+      "to": "event-defeat-of-the-hephthalites",
+      "type": "participantIn",
+      "directionality": "directed",
+      "label": "Took part in",
+      "sourceIds": [
+        "src-iranica-hephthalites"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-hephthalites-governs-bactria",
+      "from": "government-hephthalites",
+      "to": "region-bactria",
+      "type": "governs",
+      "directionality": "directed",
+      "label": "Ruled",
+      "sourceIds": [
+        "src-iranica-hephthalites"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "note": "Iranica: they entered Bactria early in the 5th century; after the battle near Bukhara (558–561) their power in Transoxania was destroyed, though kingdoms of theirs remained in Afghanistan.",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
     }
   ],
   "sources": [
+    {
+      "id": "src-iranica-sogdiana-iii",
+      "title": "SOGDIANA iii. HISTORY AND ARCHAEOLOGY – Encyclopaedia Iranica",
+      "url": "https://www.iranicaonline.org/articles/sogdiana-iii-history-and-archaeology/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-iranica-euthydemus",
+      "title": "EUTHYDEMUS – Encyclopaedia Iranica",
+      "url": "https://www.iranicaonline.org/articles/euthydemus/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
     {
       "id": "src-livius-place-bactria",
       "title": "Bactria – Livius",
@@ -1333,6 +4314,90 @@
       "url": "https://pleiades.stoa.org/places/971693",
       "kind": "scholarly_reference",
       "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-iranica-kushan-dynasty-i",
+      "title": "Kushan dynasty i. Dynastic history – Encyclopaedia Iranica",
+      "url": "https://www.iranicaonline.org/articles/kushan-dynasty-i-history/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-02",
+      "spoilerLevel": 0,
+      "authors": [
+        "Adrian David Hugh Bivar"
+      ],
+      "publishedAt": "2009-07-15"
+    },
+    {
+      "id": "src-britannica-kanishka",
+      "title": "Kanishka – Britannica",
+      "url": "https://www.britannica.com/biography/Kaniska",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-02",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-iranica-hephthalites",
+      "title": "Hephthalites – Encyclopaedia Iranica",
+      "url": "https://www.iranicaonline.org/articles/hephthalites/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-02",
+      "spoilerLevel": 0,
+      "authors": [
+        "Adrian David Hugh Bivar"
+      ],
+      "publishedAt": "2003-12-15"
+    },
+    {
+      "id": "src-iranica-xiongnu",
+      "title": "Xiongnu – Encyclopaedia Iranica",
+      "url": "https://www.iranicaonline.org/articles/xiongnu/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-02",
+      "spoilerLevel": 0,
+      "authors": [
+        "Étienne de la Vaissière"
+      ],
+      "publishedAt": "2006-11-15"
+    },
+    {
+      "id": "src-britannica-xiongnu",
+      "title": "Xiongnu – Britannica",
+      "url": "https://www.britannica.com/topic/Xiongnu",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-02",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-geonames-1168197",
+      "title": "GeoNames: Peshawar",
+      "url": "https://www.geonames.org/1168197/peshawar.html",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-02",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-livius-person-spitamenes",
+      "title": "Spitamenes – Livius",
+      "url": "https://www.livius.org/articles/person/spitamenes/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-britannica-diodotus-i",
+      "title": "Diodotus I – Britannica",
+      "url": "https://www.britannica.com/biography/Diodotus-I",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-pleiades-59969",
+      "title": "Pleiades: Oxus (river)",
+      "url": "https://pleiades.stoa.org/places/59969",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
       "spoilerLevel": 0
     }
   ],

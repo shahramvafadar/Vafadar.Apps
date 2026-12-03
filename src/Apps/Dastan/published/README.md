@@ -35,6 +35,9 @@ kinds.json      the list of kinds, and kinds.fa.json its Persian
   sources and corrected, a few summaries and titles, the geological chart of 2026/06 for the end of the Cretaceous,
   and 18 new kinds (plan of the whole content, phase 1; decision L5 – published without being read statement by
   statement).
+* The next revision (2026-12-03) of the eleven histories, completed from further sources, and revision 1 of the
+  new collections of the Shahnameh and of the Persian works after Ferdowsi (plan of the whole content, phases 3–4;
+  decision L5 – published without being read statement by statement).
 * Look at it as the public gets it:
 
   ```powershell

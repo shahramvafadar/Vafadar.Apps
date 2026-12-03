@@ -134,6 +134,377 @@
     "event-harsha-envoy-to-china": {
       "label": "فرستادهٔ هرشا به چین",
       "summary": "در ۶۴۱ میلادی هرشا فرستاده‌ای نزد امپراتور چین فرستاد و نخستین پیوند دیپلماتیک هند و چین را برقرار کرد."
+    },
+    "office-kushan-king": {
+      "label": "شاه کوشانی",
+      "summary": "پادشاهی کوشانیان، که فرمانروایانش بر سکه‌ها و نبشته‌هایشان خود را شاه شاهان می‌خواندند."
+    },
+    "person-kujula-kadphises": {
+      "label": "کوجولا کدفیسس",
+      "summary": "سرکردهٔ کوشانی که سرکردگی‌های یوئه‌جی را در بلخ زیر فرمان خود یکی کرد و کابل را گرفت؛ به گفتهٔ ایرانیکا نزدیک آغاز دوران مشترک شاه شد و بیش از هشتاد سال زیست، تا نزدیک ۵۰ میلادی.",
+      "facts": {
+        "knownFor": "پادشاهی یوئه‌جی را یکی کرد و فرمانروایی کوشانی را بنیاد نهاد."
+      }
+    },
+    "person-vima-takto": {
+      "label": "ویما تکتو",
+      "summary": "پدربزرگ کنیشکای بزرگ و شاهی به گواهی نبشتهٔ رباطک؛ شاید همان «شاه بی‌نام» سکه‌هایی باشد که لقب سوتر مگاس دارند، ولی این خوانش بر نبشته‌ها و سکه‌های آسیب‌دیده استوار است و در آن اختلاف است.",
+      "facts": {
+        "knownFor": "در تبارنامهٔ کنیشکا شاه خوانده شده است."
+      }
+    },
+    "person-vima-kadphises": {
+      "label": "ویما کدفیسس",
+      "summary": "شاه کوشانی که سکه‌های مسی یکدست و سکه‌های زرین تازه‌اش از پادشاهی‌ای یکپارچه و رو به رونق خبر می‌دهد؛ آغاز فرمانروایی‌اش دقیق دانسته نیست و به احتمال نزدیک ۱۰۰ میلادی بوده است.",
+      "facts": {
+        "knownFor": "سکهٔ زرین کوشانی را آغاز کرد."
+      }
+    },
+    "person-kanishka-i": {
+      "label": "کنیشکای یکم",
+      "summary": "بزرگ‌ترین شاه کوشانی و پشتیبان آیین بودا، که پایتختش به احتمال پیشاور بود. در زمان بر تخت نشستنش اختلاف است: بریتانیکا برآوردهایی میان ۷۸ و ۱۴۴ میلادی و فرمانروایی‌ای نزدیک به ۲۳ سال می‌آورد؛ ایرانیکا به پیروی از فالک آغاز گاه‌شماری او را ۱۲۷/۱۲۸ میلادی می‌داند.",
+      "facts": {
+        "knownFor": "پشتیبان آیین بودا که پادشاهی کوشانی در روزگارش به اوج رسید."
+      }
+    },
+    "person-huvishka": {
+      "label": "هوویشکه",
+      "summary": "شاه کوشانی پس از کنیشکای یکم، با یکی از پربارترین سکه‌های هر روزگاری؛ نبشته‌هایش به حساب ایرانیکا از ۱۵۴/۱۵۵ تا ۱۸۶/۱۸۷ میلادی است، فرمانروایی‌ای سی‌ودوساله.",
+      "facts": {
+        "knownFor": "سکه‌های زرین و مسی گوناگونش."
+      }
+    },
+    "person-vasudeva-i": {
+      "label": "واسودیوای یکم",
+      "summary": "شاه کوشانی که فرمانروایی‌اش بیست‌وشش سال کشید؛ نبشته‌هایش در متورا در ۲۲۴/۲۲۵ میلادی، نزدیک برآمدن ساسانیان، پایان می‌یابد و روشن نیست مرگش پیش از یورش پارسیان بود یا پس از آن.",
+      "facts": {
+        "knownFor": "آخرین شاه بزرگ کوشانی پیش از گشودن سرزمینش به دست ساسانیان."
+      }
+    },
+    "person-kanishka-ii": {
+      "label": "کنیشکای دوم",
+      "summary": "جانشین واسودیوای یکم در سرزمین‌های خاوری که برای کوشانیان مانده بود؛ گویا بر پارسیان پیروزی‌هایی یافت و گاه‌شماری دوم کوشانی را صد سال پس از گاه‌شماری کنیشکای یکم آغاز کرد.",
+      "facts": {
+        "knownFor": "گاه‌شماری دوم کوشانی را آغاز کرد."
+      }
+    },
+    "person-vasishka": {
+      "label": "واسیشکه",
+      "summary": "شاه کوشانی در خاور پس از کنیشکای دوم که در چهار نبشته نامش آمده؛ یکی در متورا از ۲۵۰ میلادی است و فرمانش تا سند می‌رسید.",
+      "facts": {
+        "knownFor": "در نبشته‌هایی از متورا تا سند نامش آمده است."
+      }
+    },
+    "person-kanishka-iii": {
+      "label": "کنیشکای سوم",
+      "summary": "پسر واسیشکه که در نبشته‌ای نزدیک سند از ۲۶۷ میلادی نامش آمده و گمان می‌رود لقب رومی «کایسره» را به کار برده باشد.",
+      "facts": {
+        "knownFor": "در نبشتهٔ آرا با لقب کایسره آمده است."
+      }
+    },
+    "period-vedic": {
+      "label": "دورهٔ ودایی",
+      "summary": "روزگار وداها، کهن‌ترین متن‌های دینی هند، که در نزدیک ده سده، از حدود سدهٔ پانزدهم تا سدهٔ پنجم پیش از میلاد، سینه‌به‌سینه سروده و سپرده شدند، پس از آن که مردمانی هندواروپایی‌زبان حدود ۱۵۰۰ پیش از میلاد به هند درآمدند."
+    },
+    "period-mahajanapadas": {
+      "label": "مهاجنپدها",
+      "summary": "روزگار شانزده «کشور بزرگ» شمال هند که از پایان سدهٔ هفتم پیش از میلاد بر سر برتری با هم می‌جنگیدند و تاریخ پیوستهٔ هند با آن آغاز می‌شود؛ مگده بعدها بر آنان برآمد. منابع خوانده‌شده برای پایانش سالی نمی‌دهند."
+    },
+    "region-magadha": {
+      "label": "مگده",
+      "summary": "پادشاهی کهن در باختر و مرکز بیهار امروز بر کرانهٔ گنگ، که از سدهٔ ششم پیش از میلاد تا سدهٔ هشتم میلادی هستهٔ چند پادشاهی و امپراتوری بزرگ‌تر – ننده‌ها، موریاییان، گوپتاها – بود."
+    },
+    "office-king-of-magadha": {
+      "label": "پادشاه مگده",
+      "summary": "پادشاهی مگده که به نوبت در دست خاندان هریانکه و دودمان‌های پسین بود."
+    },
+    "person-bimbisara": {
+      "label": "بیمبیسارا",
+      "summary": "پادشاه مگده از خاندان هریانکه، از حدود ۵۴۳ تا حدود ۴۹۱ پیش از میلاد، که پادشاهی انگه را به مگده افزود.",
+      "facts": {
+        "knownFor": "انگه را به مگده افزود."
+      }
+    },
+    "dynasty-shunga": {
+      "label": "شونگه‌ها",
+      "summary": "خاندانی فرمانروا که پوشیامیتره حدود ۱۸۵ پیش از میلاد بنیاد نهاد و جای موریاییان را گرفت؛ تاریخش پس از پوشیامیتره بیشتر نامعلوم است و به روایت پوراناها ۱۱۲ سال فرمان راند و حدود ۷۳ پیش از میلاد پایان یافت."
+    },
+    "office-shunga-king": {
+      "label": "پادشاه شونگه",
+      "summary": "پادشاهی خاندان شونگه که فرمانش به پاتلیپوترا، ایودهیا و ویدیشا می‌رسید."
+    },
+    "person-pushyamitra": {
+      "label": "پوشیامیتره",
+      "summary": "برهمنی که حدود ۱۸۵ پیش از میلاد واپسین فرمانروای موریایی را در سان سپاه کشت، فرمانروایی را به دست گرفت و خاندان شونگه را بنیاد نهاد؛ با هندو-یونانیان جنگید و نزدیک ۳۶ سال فرمان راند.",
+      "facts": {
+        "knownFor": "بنیادگذار دودمان شونگه."
+      }
+    },
+    "person-agnimitra": {
+      "label": "اگنیمیتره",
+      "summary": "جانشین پوشیامیتره بر تخت شونگه که چیز چندانی از او دانسته نیست؛ قهرمان نمایشنامهٔ «مالویکاگنیمیتره» از کالیداسا است.",
+      "facts": {
+        "knownFor": "قهرمان نمایشنامهٔ «مالویکاگنیمیتره» از کالیداسا."
+      }
+    },
+    "person-brihadratha": {
+      "label": "بریهدرته",
+      "summary": "واپسین فرمانروای موریایی که پوشیامیتره حدود ۱۸۵ پیش از میلاد او را در سان سپاه کشت.",
+      "facts": {
+        "knownFor": "واپسین فرمانروای موریاییان."
+      }
+    },
+    "event-pushyamitra-overthrows-the-mauryas": {
+      "label": "پوشیامیتره موریاییان را برمی‌اندازد",
+      "summary": "حدود ۱۸۵ پیش از میلاد پوشیامیتره بریهدرته، واپسین فرمانروای موریایی، را در سان سپاه کشت و بر تخت نشست و شاهنشاهی موریایی پایان یافت."
+    },
+    "government-hephthalites": {
+      "label": "هپتالیان",
+      "summary": "موج دوم یورشگران «هونی»، که هون‌های سپید هم خوانده می‌شوند و در منابع هندی هونه نام دارند؛ حدود ۵۱۰ فرمانروایشان تورمانه بر بخش بزرگی از شمال و باختر هند چیره شد."
+    },
+    "office-hephthalite-king": {
+      "label": "شاه هپتالی",
+      "summary": "پادشاهی فرمانروایان هپتالی در هند و افغانستان."
+    },
+    "person-toramana": {
+      "label": "تورمانه",
+      "summary": "فرمانروای هپتالی که حدود ۵۱۰ میلادی فرمان خود را بر بخش بزرگی از شمال و باختر هند استوار کرد؛ پدر میهیرکوله.",
+      "facts": {
+        "knownFor": "گشایندهٔ هپتالی شمال هند."
+      }
+    },
+    "person-mihirakula": {
+      "label": "میهیرکوله",
+      "summary": "پسر و جانشین تورمانه از حدود ۵۲۵، که بیدادگری‌اش زبانزد شد؛ یشودرمن او را شکست داد و گرفت، ولی آزاد شد و تا حدود ۵۴۰ باز در کشمیر فرمان راند.",
+      "facts": {
+        "knownFor": "شاه هپتالی که به بیدادگری‌اش یاد می‌شود."
+      }
+    },
+    "event-huna-invasion-repelled": {
+      "label": "اسکندگوپت هونه‌ها را بازمی‌راند",
+      "summary": "در واپسین سال کوماراگوپت، ۴۵۴–۴۵۵ میلادی، شاهنشاهی گوپتا با یورشی هونی روبه‌رو شد که اسکندگوپت، ولیعهد، آن را بازگرداند؛ او در پادشاهی خود با یورش‌های دیگری روبه‌رو شد و گاه پیروز شد و گاه نه."
+    },
+    "dynasty-pala": {
+      "label": "پالاها",
+      "summary": "خاندان فرمانروای بیهار و بنگال از سدهٔ هشتم تا سدهٔ دوازدهم که گوپاله، سرکرده‌ای محلی، در میانهٔ سدهٔ هشتم بنیاد نهاد؛ پشتیبانان آیین بودا که پایتخت اصلی‌شان گویا مودگگیری (مونگر) بود."
+    },
+    "office-pala-king": {
+      "label": "پادشاه پالا",
+      "summary": "پادشاهی خاندان پالا در بیهار و بنگال."
+    },
+    "person-gopala": {
+      "label": "گوپاله",
+      "summary": "سرکرده‌ای محلی که در میانهٔ سدهٔ هشتم، در روزگار آشوب، به قدرت رسید و خاندان پالا را بنیاد نهاد.",
+      "facts": {
+        "knownFor": "بنیادگذار دودمان پالا."
+      }
+    },
+    "person-dharmapala": {
+      "label": "دهرمپاله",
+      "summary": "پادشاه پالا، از حدود ۷۷۰ تا ۸۱۰، که پادشاهی را بسیار گسترد و چندی قنوج را در دست داشت.",
+      "facts": {
+        "knownFor": "پادشاهی پالا را گسترد."
+      }
+    },
+    "person-devapala": {
+      "label": "دیوپاله",
+      "summary": "پادشاه پالا، از حدود ۸۱۰ تا ۸۵۰، که توان خاندان را نگه داشت و به شمال، دکن و شبه‌جزیره یورش برد.",
+      "facts": {
+        "knownFor": "یورش‌هایش به دکن و جنوب."
+      }
+    },
+    "person-mahipala-i": {
+      "label": "مهیپالهٔ یکم",
+      "summary": "پادشاه پالا، از حدود ۹۸۸ تا ۱۰۳۸، که توان خاندان را بازگرداند و نفوذش تا وارانسی رسید.",
+      "facts": {
+        "knownFor": "توان پالاها را بازگرداند."
+      }
+    },
+    "place-kannauj": {
+      "label": "قنوج",
+      "summary": "شهری در دشت گنگ، پایتخت هرشا، که گورجره-پرتیهاره‌ها حدود ۸۱۶ پایتخت خود کردند و پالاها و راشترکوته‌ها بر سرش جنگیدند؛ محمود غزنوی در ۱۰۱۸ آن را گرفت."
+    },
+    "dynasty-gurjara-pratihara": {
+      "label": "گورجره-پرتیهاره‌ها",
+      "summary": "خاندان ناگبهته که از سدهٔ هشتم تا یازدهم نخست در اوجین و از حدود ۸۱۶ در قنوج فرمان راند؛ در اوج خود زیر فرمان میهیره بهوجه و مهندرپاله در پهناوری با گوپتاها همسری می‌کرد، و محمود غزنوی در ۱۰۱۸ واپسین شاه مهمش را از قنوج بیرون راند."
+    },
+    "office-pratihara-king": {
+      "label": "پادشاه پرتیهاره",
+      "summary": "پادشاهی خاندان گورجره-پرتیهارهٔ ناگبهته."
+    },
+    "person-nagabhata-i": {
+      "label": "ناگبهتهٔ یکم",
+      "summary": "بنیادگذار خاندان پسین پرتیهاره در سدهٔ هشتم که گویا در مالوه فرمان می‌راند.",
+      "facts": {
+        "knownFor": "بنیادگذار خاندان پرتیهارهٔ قنوج."
+      }
+    },
+    "person-nagabhata-ii": {
+      "label": "ناگبهتهٔ دوم",
+      "summary": "پادشاه پرتیهاره که حدود ۸۱۶ قنوج را از دست‌نشاندهٔ دهرمپالهٔ پالا گرفت، نیرومندترین فرمانروای شمال هند شد و قنوج را پایتخت کرد؛ پسرش رامبهدره حدود ۸۳۳ جانشین او شد.",
+      "facts": {
+        "knownFor": "قنوج را پایتخت پرتیهاره‌ها کرد."
+      }
+    },
+    "person-ramabhadra": {
+      "label": "رامبهدره",
+      "summary": "پسر ناگبهتهٔ دوم که از حدود ۸۳۳ کوتاه‌زمانی پادشاه پرتیهاره بود و پسرش میهیره بهوجه حدود ۸۳۶ جانشین او شد.",
+      "facts": {
+        "knownFor": "فرمانروایی کوتاه میان ناگبهتهٔ دوم و میهیره بهوجه."
+      }
+    },
+    "person-mihira-bhoja": {
+      "label": "میهیره بهوجه",
+      "summary": "پسر رامبهدره و پادشاه پرتیهاره از حدود ۸۳۶، که شاهنشاهی در روزگارش به اوج رونق و توان رسید.",
+      "facts": {
+        "knownFor": "شاهنشاهی پرتیهاره در اوج خود."
+      }
+    },
+    "person-mahendrapala": {
+      "label": "مهندرپاله",
+      "summary": "جانشین میهیره بهوجه و پادشاه پرتیهاره از حدود ۸۹۰ تا ۹۱۰، که شاهنشاهی‌اش از گجرات و کاتیاوار تا شمال بنگال می‌رسید؛ پس از مرگش جانشینی نامعلوم است.",
+      "facts": {
+        "knownFor": "از گجرات تا شمال بنگال فرمان راند."
+      }
+    },
+    "person-rajyapala": {
+      "label": "راجیه‌پاله",
+      "summary": "واپسین شاه مهم پرتیهاره که محمود غزنوی در ۱۰۱۸ او را از قنوج بیرون راند؛ بعدها سپاهیان ویدیادهره، شاه چندیله، او را کشتند.",
+      "facts": {
+        "knownFor": "قنوج را به محمود غزنوی باخت."
+      }
+    },
+    "event-nagabhata-ii-takes-kannauj": {
+      "label": "ناگبهتهٔ دوم قنوج را می‌گیرد",
+      "summary": "حدود ۸۱۶ ناگبهتهٔ دوم پرتیهاره به دشت گنگ لشکر کشید و قنوج را از شاهش چکرایودهه، دست‌نشاندهٔ دهرمپالهٔ پالا، گرفت و پایتخت خود کرد."
+    },
+    "dynasty-rashtrakuta": {
+      "label": "راشترکوته‌ها",
+      "summary": "خاندان فرمانروای هندو در دکن از حدود ۷۵۵ تا ۹۷۵، که شاهنشاهی‌اش از مالوه تا کانچی می‌رسید؛ جهانگردی مسلمان شاه آن را یکی از چهار فرمانروای بزرگ جهان می‌شمرد."
+    },
+    "office-rashtrakuta-king": {
+      "label": "پادشاه راشترکوته",
+      "summary": "پادشاهی خاندان راشترکوته در دکن."
+    },
+    "person-krishna-i": {
+      "label": "کریشنهٔ یکم",
+      "summary": "پادشاه راشترکوته، از حدود ۷۵۶ تا ۷۷۳، که پرستشگاه سنگی کایلاسه را در الورا ساخت.",
+      "facts": {
+        "knownFor": "پرستشگاه کایلاسه را در الورا ساخت."
+      }
+    },
+    "person-amoghavarsha-i": {
+      "label": "اموگهورشهٔ یکم",
+      "summary": "پادشاه راشترکوته از حدود ۸۱۴ تا ۸۷۸ و سرایندهٔ بخشی از «کویراجه‌مارگه»، کهن‌ترین شعر شناخته‌شدهٔ کنره.",
+      "facts": {
+        "knownFor": "سرایندهٔ بخشی از کهن‌ترین شعر شناخته‌شدهٔ کنره."
+      }
+    },
+    "person-krishna-ii": {
+      "label": "کریشنهٔ دوم",
+      "summary": "پادشاه راشترکوته از ۸۷۸ که گجرات را باز گرفت ولی نتوانست ونگی را بازستاند؛ پدربزرگ ایندرهٔ سوم.",
+      "facts": {
+        "knownFor": "گجرات را باز گرفت."
+      }
+    },
+    "person-indra-iii": {
+      "label": "ایندرهٔ سوم",
+      "summary": "پادشاه راشترکوته از ۹۱۴ و نوهٔ کریشنهٔ دوم، که حدود ۹۱۶ قنوج را گرفت و تاراج کرد و خاندان را به اوج رساند.",
+      "facts": {
+        "knownFor": "قنوج را تاراج کرد."
+      }
+    },
+    "event-indra-iii-sacks-kannauj": {
+      "label": "ایندرهٔ سوم قنوج را تاراج می‌کند",
+      "summary": "حدود ۹۱۶ ایندرهٔ سوم، پادشاه راشترکوته، یورشی بزرگ از دکن کرد و قنوج را تاراج کرد و پرتیهاره‌ها را برای همیشه ناتوان ساخت."
+    },
+    "dynasty-chola": {
+      "label": "چولاها",
+      "summary": "خاندان فرمانروای تامیل در درهٔ کاوری با پیشینه‌ای نامعلوم، کهن‌تر از نخستین سروده‌های سنگم؛ از ویجیالیه در سدهٔ نهم به شاهنشاهی‌ای بدل شد که زیر فرمان راجه‌راجهٔ یکم و راجندرهٔ یکم به سریلانکا، گنگ و سرزمین‌های مالایی رسید. گاه‌شماری‌اش دشوار است."
+    },
+    "office-chola-king": {
+      "label": "پادشاه چولا",
+      "summary": "پادشاهی خاندان چولا، که شاهانش به نوبت لقب‌های پرکیشری‌ورمن و راجکیشری‌ورمن داشتند."
+    },
+    "person-vijayalaya": {
+      "label": "ویجیالیه",
+      "summary": "پادشاه چولا، از حدود ۸۵۰ تا ۸۷۰، که گرفتن سرزمین پلّوه‌ها را آغاز کرد.",
+      "facts": {
+        "knownFor": "برآمدن شاهنشاهی چولا را آغاز کرد."
+      }
+    },
+    "person-aditya-i": {
+      "label": "آدیتیهٔ یکم",
+      "summary": "پادشاه چولا، از حدود ۸۷۰ تا ۹۰۷، که گرفتن سرزمین‌های پلّوه را گسترد.",
+      "facts": {
+        "knownFor": "فرمان چولا را بر سرزمین‌های پلّوه گسترد."
+      }
+    },
+    "person-parantaka-i": {
+      "label": "پرانتکهٔ یکم",
+      "summary": "پادشاه چولا از ۹۰۷ تا حدود ۹۵۵، ویرانگر مدورای، که میان ۹۲۶ و ۹۴۲ سرزمین‌های چولا و پاندیه را یکی کرد.",
+      "facts": {
+        "knownFor": "سرزمین‌های چولا و پاندیه را یکی کرد."
+      }
+    },
+    "person-rajaraja-i": {
+      "label": "راجه‌راجهٔ یکم",
+      "summary": "پادشاه چولا از ۹۸۵ تا ۱۰۱۴، که تا ۹۹۶ کرالا و شمال سریلانکا را گرفت و با غنیمت آن پرستشگاه بزرگ بریهدیشوره را در تنجاور ساخت.",
+      "facts": {
+        "knownFor": "پرستشگاه بریهدیشوره را در تنجاور ساخت."
+      }
+    },
+    "person-rajendra-i": {
+      "label": "راجندرهٔ یکم",
+      "summary": "پسر راجه‌راجهٔ یکم و پادشاه چولا از ۱۰۱۴ تا ۱۰۴۴، که گشودن سریلانکا را به پایان برد، در ۱۰۲۳ سپاهی به گنگ فرستاد و پایتخت تازهٔ گنگای‌کنده‌چولاپورم را بنیاد نهاد.",
+      "facts": {
+        "knownFor": "لشکرکشی چولا به گنگ."
+      }
+    },
+    "event-rajendra-expedition-to-the-ganges": {
+      "label": "لشکرکشی راجندرهٔ یکم به گنگ",
+      "summary": "در ۱۰۲۳ راجندرهٔ یکم سپاهی به شمال فرستاد که تا گنگ رسید و آب آن را به پایتخت تازه‌اش، گنگای‌کنده‌چولاپورم، آورد."
+    },
+    "person-mahmud-of-ghazni": {
+      "label": "محمود غزنوی",
+      "summary": "سلطان غزنه از ۹۹۸ تا ۱۰۳۰ و پسر سبکتگین، که میان ۱۰۰۱ و ۱۰۲۶ نزدیک هفده بار به هند لشکر کشید، از پنجاب تا قنوج و در آخرین بار تا سومنات.",
+      "facts": {
+        "knownFor": "لشکرکشی‌هایش به هند."
+      }
+    },
+    "person-jaipal": {
+      "label": "جیپال",
+      "summary": "فرمانروای پنجاب و سرسخت‌ترین هماورد محمود در شمال هند، که در ۱۰۰۱ نزدیک پیشاور شکست خورد؛ پس از آزادی به سود پسرش آنندپال کناره گرفت و خود را بر هیزم سوزاند.",
+      "facts": {
+        "knownFor": "در ۱۰۰۱ با محمود غزنوی جنگید."
+      }
+    },
+    "person-anandpal": {
+      "label": "آنندپال",
+      "summary": "پسر جیپال که راجه‌های هند را در برابر محمود گرد آورد و در ۱۰۰۸ میان اوند و پیشاور شکست خورد.",
+      "facts": {
+        "knownFor": "در ۱۰۰۸ همپیمانان هندی را در برابر محمود رهبری کرد."
+      }
+    },
+    "event-mahmud-campaigns-in-india": {
+      "label": "لشکرکشی‌های محمود به هند",
+      "summary": "گویند محمود غزنوی پیمان بست هر سال به هند لشکر کشد و نزدیک هفده بار چنین کرد؛ نخستین لشکرکشی بزرگ در ۱۰۰۱ بود و آخرین در ۱۰۲۶ در سومنات گجرات پایان یافت."
+    },
+    "event-mahmud-defeats-jaipal": {
+      "label": "پیروزی محمود بر جیپال",
+      "summary": "در ۱۰۰۱ محمود با ۱۵۰۰۰ سوار سپاه بزرگ‌تر و پیل‌دار جیپال را در نبردی نزدیک پیشاور شکست داد و او را اسیر کرد."
+    },
+    "event-mahmud-defeats-anandpal": {
+      "label": "پیروزی محمود بر آنندپال",
+      "summary": "در ۱۰۰۸ سپاه محمود و همپیمانان هندی آنندپال چهل روز میان اوند و پیشاور روبه‌روی هم ماندند؛ چون پیل آنندپال گریخت سپاهش از هم پاشید، و این پیروزی دل هند را به روی محمود گشود."
+    },
+    "event-mahmud-takes-kannauj": {
+      "label": "محمود قنوج را می‌گیرد",
+      "summary": "در ۱۰۱۸ محمود غزنوی شهر توانگر قنوج را گرفت و واپسین شاه مهم پرتیهاره، راجیه‌پاله، را بیرون راند."
+    },
+    "place-peshawar": {
+      "label": "پیشاور",
+      "summary": "شهری در پاکستان امروز که به احتمال پایتخت کنیشکای یکم، شاه کوشانی، بود؛ محمود غزنوی در ۱۰۰۱ نزدیک آن جیپال را شکست داد."
     }
   },
   "relations": {
@@ -250,6 +621,362 @@
     },
     "relation-harsha-participant-in-harsha-envoy-to-china": {
       "label": "شرکت در"
+    },
+    "relation-kujula-kadphises-holder-of-kushan-king": {
+      "label": "پادشاه",
+      "note": "برآورد ایرانیکا: به احتمال نزدیک آغاز دوران مشترک شاه تخاریان شد و شاید تا نزدیک ۵۰ میلادی زیست؛ سالنامه‌های چینی تنها می‌گویند پس از هشتادسالگی درگذشت."
+    },
+    "relation-kujula-kadphises-founder-of-kushan": {
+      "label": "بنیادگذارِ"
+    },
+    "relation-kujula-kadphises-member-of-kushan": {
+      "label": "از خاندان"
+    },
+    "relation-vima-takto-holder-of-kushan-king": {
+      "label": "پادشاه",
+      "note": "نبشتهٔ رباطک او را شاه می‌خواند؛ این که او همان «شاه بی‌نام» سوتر مگاس باشد از سکه‌ای آسیب‌دیده برداشت شده و چند پژوهشگر در آن تردید کرده‌اند. سالی داده نشده است."
+    },
+    "relation-vima-takto-member-of-kushan": {
+      "label": "از خاندان"
+    },
+    "relation-vima-kadphises-holder-of-kushan-king": {
+      "label": "پادشاه",
+      "note": "ایرانیکا: آغاز فرمانروایی‌اش دقیق دانسته نیست و به احتمال نزدیک ۱۰۰ میلادی بوده است."
+    },
+    "relation-vima-kadphises-successor-of-vima-takto": {
+      "label": "جانشینِ",
+      "note": "ایرانیکا فرمانروایی ویما کدفیسس را فرمانروایی بعدی پس از جانشینی نامعلوم کوجولا و ویما تکتوی نامعلوم می‌خواند."
+    },
+    "relation-vima-kadphises-member-of-kushan": {
+      "label": "از خاندان"
+    },
+    "relation-kanishka-i-holder-of-kushan-king": {
+      "label": "پادشاه",
+      "note": "منابع ناهمسان‌اند: بریتانیکا برآوردهای بر تخت نشستن او را میان ۷۸ و ۱۴۴ میلادی و فرمانروایی‌اش را به گمان ۲۳ سال می‌داند؛ ایرانیکا خوانش فالک را می‌پذیرد که گاه‌شماری او در ۱۲۷/۱۲۸ میلادی آغاز شد و نبشته‌هایش تا ۱۴۹/۱۵۰ میلادی می‌رسد."
+    },
+    "relation-kanishka-i-successor-of-vima-kadphises": {
+      "label": "جانشینِ"
+    },
+    "relation-kanishka-i-member-of-kushan": {
+      "label": "از خاندان"
+    },
+    "relation-peshawar-capital-of-kushan": {
+      "label": "پایتختِ",
+      "note": "بریتانیکا: به احتمال پایتخت کنیشکای یکم."
+    },
+    "relation-huvishka-holder-of-kushan-king": {
+      "label": "پادشاه",
+      "note": "سال‌های نبشته‌هایش که ایرانیکا به حساب فالک از گاه‌شماری کنیشکا برگردانده است؛ حساب‌های دیگر این گاه‌شماری سال‌های دیگری می‌دهند."
+    },
+    "relation-huvishka-member-of-kushan": {
+      "label": "از خاندان"
+    },
+    "relation-vasudeva-i-holder-of-kushan-king": {
+      "label": "پادشاه",
+      "note": "سال‌های نبشته‌هایش به حساب ایرانیکا: از ۱۸۹/۱۹۰ یا ۱۹۳/۱۹۴ تا ۲۲۴/۲۲۵ میلادی."
+    },
+    "relation-vasudeva-i-successor-of-huvishka": {
+      "label": "جانشینِ"
+    },
+    "relation-vasudeva-i-member-of-kushan": {
+      "label": "از خاندان"
+    },
+    "relation-kanishka-ii-holder-of-kushan-king": {
+      "label": "پادشاه",
+      "note": "سال‌های فرمانروایی‌اش داده نشده است؛ آغاز گاه‌شماری دوم کوشانی را به او نسبت می‌دهند که ایرانیکا آن را ۲۲۷/۲۲۸ میلادی می‌داند."
+    },
+    "relation-kanishka-ii-successor-of-vasudeva-i": {
+      "label": "جانشینِ"
+    },
+    "relation-kanishka-ii-member-of-kushan": {
+      "label": "از خاندان"
+    },
+    "relation-vasishka-holder-of-kushan-king": {
+      "label": "پادشاه",
+      "note": "از نبشته‌های سال‌های ۲۴ تا ۲۸ گاه‌شماری دوم کوشانی شناخته می‌شود؛ ایرانیکا نخستین را ۲۵۰ میلادی برمی‌گرداند."
+    },
+    "relation-vasishka-successor-of-kanishka-ii": {
+      "label": "جانشینِ"
+    },
+    "relation-vasishka-member-of-kushan": {
+      "label": "از خاندان"
+    },
+    "relation-vasishka-parent-of-kanishka-iii": {
+      "label": "پدرِ"
+    },
+    "relation-kanishka-iii-holder-of-kushan-king": {
+      "label": "پادشاه",
+      "note": "از نبشتهٔ آرا در سال ۴۱ گاه‌شماری دوم کوشانی شناخته می‌شود، به حساب ایرانیکا ۲۶۷ میلادی."
+    },
+    "relation-kanishka-iii-member-of-kushan": {
+      "label": "از خاندان"
+    },
+    "relation-bimbisara-holder-of-king-of-magadha": {
+      "label": "پادشاه"
+    },
+    "relation-pushyamitra-holder-of-shunga-king": {
+      "label": "پادشاه"
+    },
+    "relation-pushyamitra-founder-of-shunga": {
+      "label": "بنیادگذارِ"
+    },
+    "relation-pushyamitra-member-of-shunga": {
+      "label": "از خاندان"
+    },
+    "relation-pushyamitra-participant-in-pushyamitra-overthrows-the-mauryas": {
+      "label": "شرکت در"
+    },
+    "relation-brihadratha-participant-in-pushyamitra-overthrows-the-mauryas": {
+      "label": "شرکت در"
+    },
+    "relation-brihadratha-holder-of-mauryan-emperor": {
+      "label": "پادشاه",
+      "note": "بریتانیکا او را واپسین فرمانروای موریایی می‌خواند که هنگام بنیاد خاندان پوشیامیتره، حدود ۱۸۵ پیش از میلاد، کشته شد؛ آغاز فرمانروایی‌اش داده نشده است."
+    },
+    "relation-brihadratha-member-of-maurya": {
+      "label": "از خاندان"
+    },
+    "relation-pushyamitra-successor-of-brihadratha": {
+      "label": "جانشینِ"
+    },
+    "relation-shunga-successor-of-maurya": {
+      "label": "جانشینِ"
+    },
+    "relation-agnimitra-holder-of-shunga-king": {
+      "label": "پادشاه"
+    },
+    "relation-agnimitra-successor-of-pushyamitra": {
+      "label": "جانشینِ"
+    },
+    "relation-agnimitra-member-of-shunga": {
+      "label": "از خاندان"
+    },
+    "relation-toramana-holder-of-hephthalite-king": {
+      "label": "پادشاه"
+    },
+    "relation-toramana-member-of-hephthalites": {
+      "label": "از"
+    },
+    "relation-toramana-parent-of-mihirakula": {
+      "label": "پدرِ"
+    },
+    "relation-mihirakula-successor-of-toramana": {
+      "label": "جانشینِ"
+    },
+    "relation-mihirakula-holder-of-hephthalite-king": {
+      "label": "پادشاه",
+      "note": "ایرانیکا: یشودرمن او را شکست داد و گرفت، سپس آزاد شد و باز در کشمیر فرمان راند و تا حدود ۵۴۰ زنده بود."
+    },
+    "relation-mihirakula-member-of-hephthalites": {
+      "label": "از"
+    },
+    "relation-skandagupta-participant-in-huna-invasion-repelled": {
+      "label": "شرکت در"
+    },
+    "relation-kumaragupta-participant-in-huna-invasion-repelled": {
+      "label": "شرکت در"
+    },
+    "relation-hephthalites-participant-in-huna-invasion-repelled": {
+      "label": "شرکت در",
+      "note": "منابع هندی یورشگران را هونه می‌خوانند و کیداریان را از هپتالیان جدا نمی‌کنند؛ هپتالی بودن این یورش گفته نشده است."
+    },
+    "relation-huna-invasion-repelled-during-gupta": {
+      "label": "در دورهٔ"
+    },
+    "relation-gopala-founder-of-pala": {
+      "label": "بنیادگذارِ"
+    },
+    "relation-gopala-holder-of-pala-king": {
+      "label": "پادشاه"
+    },
+    "relation-gopala-member-of-pala": {
+      "label": "از خاندان"
+    },
+    "relation-dharmapala-holder-of-pala-king": {
+      "label": "پادشاه"
+    },
+    "relation-dharmapala-successor-of-gopala": {
+      "label": "جانشینِ"
+    },
+    "relation-dharmapala-member-of-pala": {
+      "label": "از خاندان"
+    },
+    "relation-devapala-holder-of-pala-king": {
+      "label": "پادشاه"
+    },
+    "relation-devapala-member-of-pala": {
+      "label": "از خاندان"
+    },
+    "relation-mahipala-i-holder-of-pala-king": {
+      "label": "پادشاه"
+    },
+    "relation-mahipala-i-member-of-pala": {
+      "label": "از خاندان"
+    },
+    "relation-nagabhata-i-founder-of-gurjara-pratihara": {
+      "label": "بنیادگذارِ"
+    },
+    "relation-nagabhata-i-member-of-gurjara-pratihara": {
+      "label": "از خاندان"
+    },
+    "relation-nagabhata-ii-holder-of-pratihara-king": {
+      "label": "پادشاه"
+    },
+    "relation-nagabhata-ii-member-of-gurjara-pratihara": {
+      "label": "از خاندان"
+    },
+    "relation-nagabhata-ii-parent-of-ramabhadra": {
+      "label": "پدرِ"
+    },
+    "relation-ramabhadra-successor-of-nagabhata-ii": {
+      "label": "جانشینِ"
+    },
+    "relation-ramabhadra-holder-of-pratihara-king": {
+      "label": "پادشاه"
+    },
+    "relation-ramabhadra-member-of-gurjara-pratihara": {
+      "label": "از خاندان"
+    },
+    "relation-ramabhadra-parent-of-mihira-bhoja": {
+      "label": "پدرِ"
+    },
+    "relation-mihira-bhoja-successor-of-ramabhadra": {
+      "label": "جانشینِ"
+    },
+    "relation-mihira-bhoja-holder-of-pratihara-king": {
+      "label": "پادشاه"
+    },
+    "relation-mihira-bhoja-member-of-gurjara-pratihara": {
+      "label": "از خاندان"
+    },
+    "relation-mahendrapala-successor-of-mihira-bhoja": {
+      "label": "جانشینِ"
+    },
+    "relation-mahendrapala-holder-of-pratihara-king": {
+      "label": "پادشاه"
+    },
+    "relation-mahendrapala-member-of-gurjara-pratihara": {
+      "label": "از خاندان"
+    },
+    "relation-rajyapala-holder-of-pratihara-king": {
+      "label": "پادشاه",
+      "note": "بریتانیکا: واپسین شاه مهم پرتیهاره که محمود غزنوی در ۱۰۱۸ او را از قنوج بیرون راند؛ منبع آغاز فرمانروایی‌اش را نمی‌دهد."
+    },
+    "relation-rajyapala-member-of-gurjara-pratihara": {
+      "label": "از خاندان"
+    },
+    "relation-kannauj-capital-of-gurjara-pratihara": {
+      "label": "پایتختِ"
+    },
+    "relation-nagabhata-ii-participant-in-nagabhata-ii-takes-kannauj": {
+      "label": "شرکت در"
+    },
+    "relation-nagabhata-ii-takes-kannauj-took-place-in-kannauj": {
+      "label": "رخ داد در"
+    },
+    "relation-krishna-i-holder-of-rashtrakuta-king": {
+      "label": "پادشاه"
+    },
+    "relation-krishna-i-member-of-rashtrakuta": {
+      "label": "از خاندان"
+    },
+    "relation-amoghavarsha-i-holder-of-rashtrakuta-king": {
+      "label": "پادشاه"
+    },
+    "relation-amoghavarsha-i-member-of-rashtrakuta": {
+      "label": "از خاندان"
+    },
+    "relation-krishna-ii-holder-of-rashtrakuta-king": {
+      "label": "پادشاه"
+    },
+    "relation-krishna-ii-successor-of-amoghavarsha-i": {
+      "label": "جانشینِ",
+      "note": "بریتانیکا: اموگهورشهٔ یکم تا ۸۷۸ فرمان راند و کریشنهٔ دوم در ۸۷۸ جانشین شد."
+    },
+    "relation-krishna-ii-member-of-rashtrakuta": {
+      "label": "از خاندان"
+    },
+    "relation-indra-iii-holder-of-rashtrakuta-king": {
+      "label": "پادشاه"
+    },
+    "relation-indra-iii-member-of-rashtrakuta": {
+      "label": "از خاندان"
+    },
+    "relation-indra-iii-participant-in-indra-iii-sacks-kannauj": {
+      "label": "شرکت در"
+    },
+    "relation-indra-iii-sacks-kannauj-took-place-in-kannauj": {
+      "label": "رخ داد در"
+    },
+    "relation-vijayalaya-holder-of-chola-king": {
+      "label": "پادشاه"
+    },
+    "relation-vijayalaya-member-of-chola": {
+      "label": "از خاندان"
+    },
+    "relation-aditya-i-holder-of-chola-king": {
+      "label": "پادشاه"
+    },
+    "relation-aditya-i-member-of-chola": {
+      "label": "از خاندان"
+    },
+    "relation-parantaka-i-holder-of-chola-king": {
+      "label": "پادشاه"
+    },
+    "relation-parantaka-i-member-of-chola": {
+      "label": "از خاندان"
+    },
+    "relation-rajaraja-i-holder-of-chola-king": {
+      "label": "پادشاه"
+    },
+    "relation-rajaraja-i-member-of-chola": {
+      "label": "از خاندان"
+    },
+    "relation-rajaraja-i-parent-of-rajendra-i": {
+      "label": "پدرِ"
+    },
+    "relation-rajendra-i-successor-of-rajaraja-i": {
+      "label": "جانشینِ",
+      "note": "بریتانیکا: راجه‌راجهٔ یکم تا ۱۰۱۴ و پسرش راجندرهٔ یکم از ۱۰۱۴ فرمان راند."
+    },
+    "relation-rajendra-i-holder-of-chola-king": {
+      "label": "پادشاه"
+    },
+    "relation-rajendra-i-member-of-chola": {
+      "label": "از خاندان"
+    },
+    "relation-rajendra-i-participant-in-rajendra-expedition-to-the-ganges": {
+      "label": "شرکت در"
+    },
+    "relation-mahmud-of-ghazni-participant-in-mahmud-campaigns-in-india": {
+      "label": "شرکت در"
+    },
+    "relation-mahmud-of-ghazni-participant-in-mahmud-defeats-jaipal": {
+      "label": "شرکت در"
+    },
+    "relation-jaipal-participant-in-mahmud-defeats-jaipal": {
+      "label": "شرکت در"
+    },
+    "relation-mahmud-defeats-jaipal-took-place-in-peshawar": {
+      "label": "رخ داد در"
+    },
+    "relation-jaipal-parent-of-anandpal": {
+      "label": "پدرِ"
+    },
+    "relation-mahmud-of-ghazni-participant-in-mahmud-defeats-anandpal": {
+      "label": "شرکت در"
+    },
+    "relation-anandpal-participant-in-mahmud-defeats-anandpal": {
+      "label": "شرکت در"
+    },
+    "relation-mahmud-of-ghazni-participant-in-mahmud-takes-kannauj": {
+      "label": "شرکت در"
+    },
+    "relation-rajyapala-participant-in-mahmud-takes-kannauj": {
+      "label": "شرکت در"
+    },
+    "relation-mahmud-takes-kannauj-took-place-in-kannauj": {
+      "label": "رخ داد در"
     }
   },
   "media": {
@@ -257,6 +984,44 @@
       "label": "جای‌های تاریخ هند",
       "caption": "نقشه‌ای امروزی از جای‌های تاریخ هند که از مختصات مجموعه کشیده شده است.",
       "altText": "نقشهٔ نقطه‌ها: تکسیلا (33.7° شمالی، 72.8° خاوری)؛ پاتلیپوترا (25.6° شمالی، 85.1° خاوری)؛ موهنجودارو (27.3° شمالی، 68.1° خاوری)."
+    }
+  },
+  "dated": {
+    "person-porus-hydaspes": {
+      "label": "شکست از اسکندر",
+      "summary": "شاهی در خاور پنجاب که از اسکندر بزرگ شکست خورد."
+    },
+    "person-demetrius-i-of-bactria-rule": {
+      "label": "فرمانروایی در گندهاره",
+      "summary": "فرمانروایی او بر پادشاهی‌ای که در جنوب هندوکش پدید آورد."
+    },
+    "person-menander-active": {
+      "label": "یکپارچه‌کردن دوبارهٔ پادشاهی هندو-یونانی",
+      "summary": "او پادشاهی هندو-یونانی را دوباره یکپارچه کرد و به دل سرزمین موریایی تاخت."
+    },
+    "person-vasishka-mathura": {
+      "label": "کتیبه‌ای در متورا",
+      "summary": "کتیبه‌ای براهمی از ایساپور، اکنون در متورا، او را در سال ۲۴ گاه‌شماری نو کوشانی، ۲۵۰ میلادی، نام می‌برد."
+    },
+    "person-kanishka-iii-ara": {
+      "label": "کتیبهٔ آرا",
+      "summary": "کتیبهٔ آرا از سال ۴۱ گاه‌شماری نو کوشانی، ۲۶۷ میلادی، او را پسر واسیشکه می‌خواند."
+    },
+    "person-gopala-rise": {
+      "label": "رسیدن به قدرت",
+      "summary": "سرکرده‌ای محلی که در میانهٔ سدهٔ هشتم، در روزگار آشوب، به قدرت رسید."
+    },
+    "person-nagabhata-i-active": {
+      "label": "دوران فعالیت",
+      "summary": "بنیادگذار شاخهٔ پسین پرتیهاره در سدهٔ هشتم."
+    },
+    "person-jaipal-defeat": {
+      "label": "نبرد با محمود",
+      "summary": "او با محمود غزنوی که به هند لشکر کشیده بود روبه‌رو شد و شکست خورد."
+    },
+    "person-anandpal-defeat": {
+      "label": "شکست از محمود",
+      "summary": "او اتحاد راجه‌های هند را رهبری کرد که محمود غزنوی با آن روبه‌رو شد و شکستش داد."
     }
   }
 }

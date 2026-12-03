@@ -282,6 +282,266 @@
     "event-drought-of-2200-bce": {
       "label": "خشکسالی بزرگ حدود ۲۲۰۰ پیش از میلاد",
       "summary": "خشکسالی‌ای چند دهه‌ای در حدود ۲۲۰۰ پیش از میلاد، هم‌زمان با افول امپراتوری اکد؛ در همان روزگار مردم شهرهای آبادان میان‌رودان و درهٔ سند را رها کردند. اینکه این خشکسالی تا چه اندازه سبب فروپاشی اکد بود، محل بحث است."
+    },
+    "office-king-of-akkad": {
+      "label": "پادشاه اکد",
+      "summary": "پادشاهی آگاده، شهر سارگن، که شاهانش نخستین کسانی بودند که همهٔ دولت‌شهرهای دشت آبرفتی را یکپارچه کردند."
+    },
+    "office-king-of-uruk": {
+      "label": "پادشاه اوروک",
+      "summary": "پادشاهی شهر اوروک که فهرست شاهان سومری چند بار آن را جایگاه پادشاهی سرزمین می‌خواند."
+    },
+    "dynasty-akkad": {
+      "label": "دودمان اکد",
+      "summary": "خاندانی که سارگن بنیاد نهاد و از آگاده بر میان‌رودان فرمان راند. بریتانیکا آن را از ۲۳۳۴ تا ۲۱۵۴ پیش از میلاد و فهرست شاهان سومری، با تاریخ‌گذاری Livius، از ۲۳۳۵ تا ۲۱۵۴ می‌داند؛ صفحهٔ Livius دربارهٔ بابلیه سارگن را حدود چهل سال دیرتر می‌گذارد."
+    },
+    "period-akkadian-empire": {
+      "label": "امپراتوری اکد",
+      "summary": "نخستین دولت نیرومند و متمرکز مردم دشت آبرفتی جنوب، که سارگنِ آگاده آن را ساخت و فرزندانش تا حدود ۲۱۵۴ پیش از میلاد نگاهش داشتند، تا آنکه جنگ با مردمان زاگرس آن را فرسود."
+    },
+    "place-akkad": {
+      "label": "آگاده",
+      "summary": "پایتختی که سارگن ساخت و زبان اکدی به نام آن خوانده می‌شود؛ در پایان دودمان او ویران شد و جایش هرگز یافته نشده است."
+    },
+    "person-lugalzagesi": {
+      "label": "لوگالزاگسی",
+      "summary": "پادشاه اوروک که پیش از آنکه سارگن شکستش دهد دولت‌شهرهای سومر را یکپارچه کرده بود؛ فهرست شاهان سومری ۲۵ سال، از ۲۳۴۱ تا ۲۳۱۶ پیش از میلاد بنا بر تاریخ‌هایی که Livius می‌افزاید، به او می‌دهد."
+    },
+    "person-sargon-of-akkad": {
+      "label": "سارگن اکدی",
+      "summary": "بنیادگذار دودمان اکد که آگاده را ساخت و نخستین کسی بود که همهٔ دولت‌شهرهای جنوب میان‌رودان را یکپارچه کرد. سال‌های او روشن نیست: حدود ۲۳۳۴ تا ۲۲۷۹ پیش از میلاد در بریتانیکا، ۲۳۳۵ تا ۲۲۷۹ در فهرست شاهان سومری با تاریخ‌گذاری Livius، و شاید ۲۲۹۶ تا ۲۲۴۰ در صفحهٔ Livius دربارهٔ بابلیه."
+    },
+    "person-rimush": {
+      "label": "ریموش",
+      "summary": "پسر سارگن، پادشاه اکد به مدت نه سال، از ۲۲۷۹ تا ۲۲۷۰ پیش از میلاد بنا بر تاریخ‌هایی که Livius به فهرست شاهان سومری می‌افزاید."
+    },
+    "person-manishtushu": {
+      "label": "مانیشتوشو",
+      "summary": "پسر سارگن و برادر بزرگ‌تر ریموش، پادشاه اکد به مدت پانزده سال، از ۲۲۷۰ تا ۲۲۵۵ پیش از میلاد بنا بر تاریخ‌هایی که Livius به فهرست شاهان سومری می‌افزاید."
+    },
+    "person-naram-sin": {
+      "label": "نرام-سین",
+      "summary": "نوهٔ سارگن و پسر مانیشتوشو، پادشاه اکد از حدود ۲۲۵۴ تا ۲۲۱۸ پیش از میلاد، که لولوبیان زاگرس را زیر فرمان آورد و پیروزی‌اش را بر سنگ‌نگاره‌ای نامدار نشاند."
+    },
+    "person-shar-kali-sharri": {
+      "label": "شر-کلی-شری",
+      "summary": "پسر نرام-سین، پادشاه اکد به مدت ۲۵ سال، از ۲۲۱۸ تا ۲۱۹۳ پیش از میلاد بنا بر تاریخ‌هایی که Livius به فهرست شاهان سومری می‌افزاید."
+    },
+    "person-utu-hegal": {
+      "label": "اوتو-هگال",
+      "summary": "پادشاه اوروک پس از فرمانروایی گوتیان، از ۲۱۲۴ تا ۲۱۱۳ پیش از میلاد بنا بر تاریخ‌هایی که Livius به فهرست شاهان سومری می‌افزاید؛ پس از او پادشاهی به اور رسید."
+    },
+    "person-ibbi-sin": {
+      "label": "ایبی-سین",
+      "summary": "پسر شو-سین و واپسین پادشاه اور در فهرست شاهان سومری، از ۲۰۲۹ تا ۲۰۰۴ پیش از میلاد بنا بر تاریخ‌هایی که Livius می‌افزاید؛ پس از او پادشاهی به ایسین رسید."
+    },
+    "person-ammisaduqa": {
+      "label": "امی‌صدوقا",
+      "summary": "پادشاه بابل از حدود ۱۶۴۶ تا ۱۶۲۶ پیش از میلاد که در روزگارش فهرستی از رصدهای منظم ناهید نوشته شد."
+    },
+    "event-first-writing": {
+      "label": "نخستین نوشتار",
+      "summary": "کهن‌ترین نوشته‌ها، لوح‌های تصویری به زبان سومری از اوروک که کالاها را با شمار و نام کسان فهرست می‌کنند، به حدود پایان هزارهٔ چهارم پیش از میلاد بازمی‌گردند."
+    },
+    "event-script-of-syllables": {
+      "label": "نخستین خط هجایی",
+      "summary": "حدود ۲۶۰۰ پیش از میلاد نشانه‌های تصویری کهن نخستین بار برای هجاها و مفهوم‌های انتزاعی به کار رفتند و خطی راستین پدید آمد؛ در آن زمان مردم دشت به سومری سخن می‌گفتند."
+    },
+    "place-kish": {
+      "label": "کیش",
+      "summary": "یکی از دولت‌شهرهای سومری روزگار دودمان‌های آغازین که گویا بر دیگران برتری می‌جست؛ فهرست شاهان سومری نخستین پادشاهی پس از توفان را در آنجا می‌گذارد."
+    },
+    "place-lagash": {
+      "label": "لاگاش",
+      "summary": "یکی از دولت‌شهرهای سومری روزگار دودمان‌های آغازین که در اواخر هزارهٔ سوم پیش از میلاد اهمیت داشت."
+    },
+    "place-umma": {
+      "label": "اوما",
+      "summary": "یکی از دولت‌شهرهای سومری روزگار دودمان‌های آغازین که معمولاً آن را در تل جوخه در جنوب عراق می‌دانند؛ کاوش علمی در آن نشده است."
+    },
+    "place-nippur": {
+      "label": "نیپور",
+      "summary": "یکی از دولت‌شهرهای سومری و مرکزی بسیار مهم در روزگار دودمان‌های آغازین، شهر انلیل، سرور خدایان سومری."
+    },
+    "place-eridu": {
+      "label": "اریدو",
+      "summary": "یکی از دولت‌شهرهای سومری حدود دوازده کیلومتری جنوب باختری اور، که از حدود ۵۳۰۰ پیش از میلاد مسکونی بود و شاید از نخستین شهرهای راستین باشد؛ فهرست شاهان سومری نخستین پادشاهی را در آنجا می‌گذارد."
+    },
+    "work-code-of-hammurabi": {
+      "label": "قانون حمورابی",
+      "summary": "قانون‌های حمورابیِ بابل که در روزگار او بر سنگ‌نبشته‌ای نوشته شد؛ این سنگ در شوش یافت شد و اکنون در لوور است، و دیگر تنها مجموعهٔ قانونِ شناخته‌شدهٔ خاور نزدیک باستان نیست."
+    },
+    "dynasty-kassite": {
+      "label": "دودمان کاسی",
+      "summary": "شاهانی از تبار کاسیِ زاگرس که تا سدهٔ دوازدهم پیش از میلاد از دور-کوریگالزو بر بابلیه فرمان راندند. منبع‌ها دربارهٔ آغاز آن همداستان نیستند: بریتانیکا آغاز نخستین شاه کاسی را حدود میانهٔ سدهٔ هجدهم و نه در بابل می‌داند؛ Livius گرفتن بابل به دست کاسی‌ها را در سدهٔ پانزدهم می‌گذارد."
+    },
+    "period-kassite": {
+      "label": "دورهٔ کاسی",
+      "summary": "روزگاری که شاهان کاسی بر بابلیه فرمان راندند، از نشستنشان در دشت پس از یورش هیتی‌ها تا آنکه ایلام در سدهٔ دوازدهم پیش از میلاد نیرویشان را درهم شکست؛ بابل زیر سایهٔ قوم‌های دیگر رفت اما فرهنگش را نگاه داشت."
+    },
+    "place-dur-kurigalzu": {
+      "label": "دور-کوریگالزو",
+      "summary": "پایتخت شاهان کاسی که کوریگالزوی کاسی حدود ۱۴۰۰ پیش از میلاد بنیادش نهاد؛ در اوج خود حدود ۲۲۵ هکتار وسعت داشت."
+    },
+    "event-kassites-take-babylon": {
+      "label": "گرفتن بابل به دست کاسی‌ها",
+      "summary": "پس از یورش هیتی‌ها به بابل، کاسی‌هایی که در دشت نشسته و سپاه‌آرایی آموخته بودند شهر را گرفتند؛ Livius این را در سدهٔ پانزدهم پیش از میلاد می‌گذارد."
+    },
+    "person-agum-kakrime": {
+      "label": "آگوم-کاکریمه",
+      "summary": "نخستین پادشاه دودمان کاسی در بابل خوانده می‌شود؛ گفته‌اند هیتی‌ها را شکست داد و پیکرهٔ مردوک را بازگرداند، که شاید تنها تبلیغ باشد."
+    },
+    "person-gandash": {
+      "label": "گنداش",
+      "summary": "بریتانیکا او را نخستین شاه کاسی می‌خواند که شاید حدود میانهٔ سدهٔ هجدهم پیش از میلاد، اما نه در بابل، به پادشاهی رسید."
+    },
+    "person-burnaburiash-ii": {
+      "label": "بورنابوریاش دوم",
+      "summary": "پادشاه کاسی بابلیه از ۱۳۵۹ تا ۱۳۳۳ پیش از میلاد، کهن‌ترین شاه این دودمان که با اندکی دقت تاریخ‌گذاری می‌شود؛ با آخناتون مصری نامه‌نگاری داشت."
+    },
+    "person-kurigalzu-ii": {
+      "label": "کوریگالزوی دوم",
+      "summary": "پسر بورنابوریاش که آشور-اوبالیط یکم پس از شورشی کاسی او را بر تخت پدرش نشاند؛ تا ۱۲۹۸ پیش از میلاد بر بابلیه فرمان راند."
+    },
+    "person-nazi-maruttash": {
+      "label": "نازی-ماروتاش",
+      "summary": "پادشاه بابلیه از ۱۲۹۷ تا ۱۲۷۲ پیش از میلاد که ادد-نیراری یکمِ آشور شکستش داد."
+    },
+    "person-adad-shuma-usur": {
+      "label": "ادد-شوما-اوصور",
+      "summary": "پادشاه بابلیه میان ۱۲۰۶ و ۱۱۷۷ پیش از میلاد، هم‌روزگار انلیل-کودوری-اوصور پادشاه آشور."
+    },
+    "person-enlil-nasir-ii": {
+      "label": "انلیل-ناصر دوم",
+      "summary": "پادشاه آشور به مدت ۶ سال، حدود ۱۴۲۰ تا ۱۴۱۵ پیش از میلاد بنا بر تاریخ‌هایی که Livius به فهرست شاهان آشور می‌افزاید."
+    },
+    "person-ashur-nirari-ii": {
+      "label": "آشور-نیراری دوم",
+      "summary": "پادشاه آشور به مدت ۷ سال، حدود ۱۴۱۴ تا ۱۴۰۸ پیش از میلاد بنا بر تاریخ‌هایی که Livius به فهرست شاهان آشور می‌افزاید؛ این فهرست او را پسرِ انلیل-ناصر دوم می‌خواند."
+    },
+    "person-ashur-bel-nishesu": {
+      "label": "آشور-بل-نیششو",
+      "summary": "پادشاه آشور به مدت ۹ سال، حدود ۱۴۰۷ تا ۱۳۹۹ پیش از میلاد بنا بر تاریخ‌هایی که Livius به فهرست شاهان آشور می‌افزاید؛ این فهرست او را پسرِ آشور-نیراری دوم می‌خواند."
+    },
+    "person-ashur-rem-nishesu": {
+      "label": "آشور-رم-نیششو",
+      "summary": "پادشاه آشور به مدت ۸ سال، حدود ۱۳۹۸ تا ۱۳۹۱ پیش از میلاد بنا بر تاریخ‌هایی که Livius به فهرست شاهان آشور می‌افزاید؛ این فهرست او را پسرِ آشور-بل-نیششو می‌خواند."
+    },
+    "person-ashur-nadin-ahhe-ii": {
+      "label": "آشور-نادین-اخه دوم",
+      "summary": "پادشاه آشور به مدت ۱۰ سال، حدود ۱۳۹۰ تا ۱۳۸۱ پیش از میلاد بنا بر تاریخ‌هایی که Livius به فهرست شاهان آشور می‌افزاید؛ این فهرست او را پسرِ آشور-رم-نیششو می‌خواند."
+    },
+    "person-eriba-adad-i": {
+      "label": "اریبا-ادد یکم",
+      "summary": "پادشاه آشور به مدت ۲۷ سال، حدود ۱۳۸۰ تا ۱۳۵۴ پیش از میلاد بنا بر تاریخ‌هایی که Livius به فهرست شاهان آشور می‌افزاید؛ این فهرست او را پسرِ آشور-بل-نیششو می‌خواند."
+    },
+    "person-enlil-nirari": {
+      "label": "انلیل-نیراری",
+      "summary": "پادشاه آشور به مدت ۱۰ سال، حدود ۱۳۱۷ تا ۱۳۰۸ پیش از میلاد بنا بر تاریخ‌هایی که Livius به فهرست شاهان آشور می‌افزاید؛ این فهرست او را پسرِ آشور-اوبالیط یکم می‌خواند."
+    },
+    "person-arik-den-ili": {
+      "label": "اریک-دن-ایلی",
+      "summary": "پادشاه آشور به مدت ۱۲ سال، حدود ۱۳۰۷ تا ۱۲۹۶ پیش از میلاد بنا بر تاریخ‌هایی که Livius به فهرست شاهان آشور می‌افزاید؛ این فهرست او را پسرِ انلیل-نیراری می‌خواند."
+    },
+    "person-ashur-nadin-apli": {
+      "label": "آشور-نادین-اپلی",
+      "summary": "پادشاه آشور به مدت ۴ سال، حدود ۱۱۹۶ تا ۱۱۹۳ پیش از میلاد بنا بر تاریخ‌هایی که Livius به فهرست شاهان آشور می‌افزاید؛ این فهرست او را پسرِ توکولتی-نینورتا یکم می‌خواند؛ در زمان زندگی پدرش تخت را گرفت."
+    },
+    "person-ashur-nirari-iii": {
+      "label": "آشور-نیراری سوم",
+      "summary": "پادشاه آشور به مدت ۶ سال، حدود ۱۱۹۲ تا ۱۱۸۷ پیش از میلاد بنا بر تاریخ‌هایی که Livius به فهرست شاهان آشور می‌افزاید؛ این فهرست او را پسرِ آشور-نادین-اپلی می‌خواند."
+    },
+    "person-enlil-kudurri-usur": {
+      "label": "انلیل-کودوری-اوصور",
+      "summary": "پادشاه آشور به مدت ۵ سال، حدود ۱۱۸۶ تا ۱۱۸۲ پیش از میلاد بنا بر تاریخ‌هایی که Livius به فهرست شاهان آشور می‌افزاید؛ این فهرست او را پسرِ توکولتی-نینورتا یکم می‌خواند."
+    },
+    "person-ninurta-apil-ekur": {
+      "label": "نینورتا-اپیل-اکور",
+      "summary": "پادشاه آشور به مدت ۳ سال، حدود ۱۱۸۱ تا ۱۱۷۹ پیش از میلاد بنا بر تاریخ‌هایی که Livius به فهرست شاهان آشور می‌افزاید؛ از نوادگان اریبا-ادد یکم بود و از بابلیه برآمد و تخت را گرفت."
+    },
+    "person-ashur-dan-i": {
+      "label": "آشور-دان یکم",
+      "summary": "پادشاه آشور به مدت ۴۶ سال، حدود ۱۱۷۸ تا ۱۱۳۳ پیش از میلاد بنا بر تاریخ‌هایی که Livius به فهرست شاهان آشور می‌افزاید؛ این فهرست او را پسرِ آشور-نادین-اپلی می‌خواند."
+    },
+    "person-ashur-resh-ishi-i": {
+      "label": "آشور-رش-ایشی یکم",
+      "summary": "پادشاه آشور به مدت ۱۸ سال، ۱۱۳۲ تا ۱۱۱۵ پیش از میلاد بنا بر تاریخ‌هایی که Livius به فهرست شاهان آشور می‌افزاید."
+    },
+    "person-asharid-apil-ekur": {
+      "label": "اشرید-اپیل-اکور",
+      "summary": "پادشاه آشور به مدت ۲ سال، ۱۰۷۵ تا ۱۰۷۴ پیش از میلاد بنا بر تاریخ‌هایی که Livius به فهرست شاهان آشور می‌افزاید؛ این فهرست او را پسرِ تیگلات‌پیلسر یکم می‌خواند."
+    },
+    "person-ashur-bel-kala": {
+      "label": "آشور-بل-کالا",
+      "summary": "پادشاه آشور به مدت ۱۸ سال، ۱۰۷۳ تا ۱۰۵۶ پیش از میلاد بنا بر تاریخ‌هایی که Livius به فهرست شاهان آشور می‌افزاید؛ این فهرست او را پسرِ تیگلات‌پیلسر یکم می‌خواند."
+    },
+    "person-eriba-adad-ii": {
+      "label": "اریبا-ادد دوم",
+      "summary": "پادشاه آشور به مدت ۲ سال، ۱۰۵۵ تا ۱۰۵۴ پیش از میلاد بنا بر تاریخ‌هایی که Livius به فهرست شاهان آشور می‌افزاید؛ این فهرست او را پسرِ آشور-بل-کالا می‌خواند."
+    },
+    "person-shamshi-adad-iv": {
+      "label": "شمشی-ادد چهارم",
+      "summary": "پادشاه آشور به مدت ۴ سال، ۱۰۵۳ تا ۱۰۵۰ پیش از میلاد بنا بر تاریخ‌هایی که Livius به فهرست شاهان آشور می‌افزاید؛ این فهرست او را پسرِ تیگلات‌پیلسر یکم می‌خواند؛ از بابلیه برآمد و اریبا-ادد دوم را برکنار کرد."
+    },
+    "person-ashurnasirpal-i": {
+      "label": "آشورنصیرپال یکم",
+      "summary": "پادشاه آشور به مدت ۱۹ سال، ۱۰۴۹ تا ۱۰۳۱ پیش از میلاد بنا بر تاریخ‌هایی که Livius به فهرست شاهان آشور می‌افزاید؛ این فهرست او را پسرِ شمشی-ادد چهارم می‌خواند."
+    },
+    "person-shalmaneser-ii": {
+      "label": "شلمنصر دوم",
+      "summary": "پادشاه آشور به مدت ۱۲ سال، ۱۰۳۰ تا ۱۰۱۹ پیش از میلاد بنا بر تاریخ‌هایی که Livius به فهرست شاهان آشور می‌افزاید؛ این فهرست او را پسرِ آشورنصیرپال یکم می‌خواند."
+    },
+    "person-ashur-nirari-iv": {
+      "label": "آشور-نیراری چهارم",
+      "summary": "پادشاه آشور به مدت ۶ سال، ۱۰۱۸ تا ۱۰۱۳ پیش از میلاد بنا بر تاریخ‌هایی که Livius به فهرست شاهان آشور می‌افزاید؛ این فهرست او را پسرِ شلمنصر دوم می‌خواند."
+    },
+    "person-ashur-rabi-ii": {
+      "label": "آشور-ربی دوم",
+      "summary": "پادشاه آشور به مدت ۴۱ سال، ۱۰۱۲ تا ۹۷۲ پیش از میلاد بنا بر تاریخ‌هایی که Livius به فهرست شاهان آشور می‌افزاید؛ این فهرست او را پسرِ آشورنصیرپال یکم می‌خواند."
+    },
+    "person-ashur-resh-ishi-ii": {
+      "label": "آشور-رش-ایشی دوم",
+      "summary": "پادشاه آشور به مدت ۵ سال، ۹۷۱ تا ۹۶۷ پیش از میلاد بنا بر تاریخ‌هایی که Livius به فهرست شاهان آشور می‌افزاید؛ این فهرست او را پسرِ آشور-ربی دوم می‌خواند."
+    },
+    "person-tiglath-pileser-ii": {
+      "label": "تیگلات‌پیلسر دوم",
+      "summary": "پادشاه آشور به مدت ۳۲ سال، ۹۶۶ تا ۹۳۵ پیش از میلاد بنا بر تاریخ‌هایی که Livius به فهرست شاهان آشور می‌افزاید؛ این فهرست او را پسرِ آشور-رش-ایشی دوم می‌خواند."
+    },
+    "person-ashur-dan-ii": {
+      "label": "آشور-دان دوم",
+      "summary": "پادشاه آشور به مدت ۲۳ سال، ۹۳۴ تا ۹۱۲ پیش از میلاد بنا بر تاریخ‌هایی که Livius به فهرست شاهان آشور می‌افزاید؛ این فهرست او را پسرِ تیگلات‌پیلسر دوم می‌خواند."
+    },
+    "person-adad-nirari-ii": {
+      "label": "ادد-نیراری دوم",
+      "summary": "پادشاه آشور به مدت ۲۱ سال، ۹۱۱ تا ۸۹۱ پیش از میلاد بنا بر تاریخ‌هایی که Livius به فهرست شاهان آشور می‌افزاید؛ این فهرست او را پسرِ آشور-دان دوم می‌خواند."
+    },
+    "person-tukulti-ninurta-ii": {
+      "label": "توکولتی-نینورتا دوم",
+      "summary": "پادشاه آشور به مدت ۷ سال، ۸۹۰ تا ۸۸۴ پیش از میلاد بنا بر تاریخ‌هایی که Livius به فهرست شاهان آشور می‌افزاید؛ این فهرست او را پسرِ ادد-نیراری دوم می‌خواند."
+    },
+    "person-shamshi-adad-v": {
+      "label": "شمشی-ادد پنجم",
+      "summary": "پادشاه آشور به مدت ۱۳ سال، ۸۲۳ تا ۸۱۱ پیش از میلاد بنا بر تاریخ‌هایی که Livius به فهرست شاهان آشور می‌افزاید؛ این فهرست او را پسرِ شلمنصر سوم می‌خواند."
+    },
+    "person-shalmaneser-iv": {
+      "label": "شلمنصر چهارم",
+      "summary": "پادشاه آشور به مدت ۱۰ سال، ۷۸۲ تا ۷۷۳ پیش از میلاد بنا بر تاریخ‌هایی که Livius به فهرست شاهان آشور می‌افزاید؛ این فهرست او را پسرِ ادد-نیراری سوم می‌خواند."
+    },
+    "person-ashur-dan-iii": {
+      "label": "آشور-دان سوم",
+      "summary": "پادشاه آشور به مدت ۱۸ سال، ۷۷۲ تا ۷۵۵ پیش از میلاد بنا بر تاریخ‌هایی که Livius به فهرست شاهان آشور می‌افزاید؛ این فهرست او را پسرِ شلمنصر چهارم می‌خواند."
+    },
+    "person-ashur-nirari-v": {
+      "label": "آشور-نیراری پنجم",
+      "summary": "پادشاه آشور به مدت ۱۰ سال، ۷۵۴ تا ۷۴۵ پیش از میلاد بنا بر تاریخ‌هایی که Livius به فهرست شاهان آشور می‌افزاید؛ این فهرست او را پسرِ ادد-نیراری سوم می‌خواند."
+    },
+    "event-sargon-defeats-lugalzagesi": {
+      "label": "شکست لوگالزاگسی از سارگن",
+      "summary": "شکست لوگالزاگسیِ اوروک، که دولت‌شهرهای سومر را یکپارچه کرده بود، سارگن را پادشاه همهٔ جنوب میان‌رودان کرد؛ شهرها را هنوز باید در نبردهای بسیار به دست می‌آورد. سال آن دانسته نیست."
+    },
+    "event-fall-of-akkad": {
+      "label": "فروپاشی اکد",
+      "summary": "آگاده در ۲۱۵۴ پیش از میلاد، بنا بر تاریخ‌هایی که Livius به فهرست شاهان سومری می‌افزاید، پادشاهی را به اوروک باخت؛ بریتانیکا نیز پایان دودمان را همین سال می‌داند و می‌گوید لولوبیان زاگرس در فروپاشی امپراتوری دست داشتند."
     }
   },
   "relations": {
@@ -572,13 +832,368 @@
     },
     "relation-alexander-takes-babylon-took-place-in-babylon": {
       "label": "رخ داد در"
+    },
+    "relation-enlil-nasir-ii-holder-of-king-of-assyria": {
+      "label": "پادشاه"
+    },
+    "relation-ashur-nirari-ii-holder-of-king-of-assyria": {
+      "label": "پادشاه"
+    },
+    "relation-enlil-nasir-ii-parent-of-ashur-nirari-ii": {
+      "label": "پدرِ"
+    },
+    "relation-ashur-bel-nishesu-holder-of-king-of-assyria": {
+      "label": "پادشاه"
+    },
+    "relation-ashur-nirari-ii-parent-of-ashur-bel-nishesu": {
+      "label": "پدرِ"
+    },
+    "relation-ashur-rem-nishesu-holder-of-king-of-assyria": {
+      "label": "پادشاه"
+    },
+    "relation-ashur-bel-nishesu-parent-of-ashur-rem-nishesu": {
+      "label": "پدرِ"
+    },
+    "relation-ashur-nadin-ahhe-ii-holder-of-king-of-assyria": {
+      "label": "پادشاه"
+    },
+    "relation-ashur-rem-nishesu-parent-of-ashur-nadin-ahhe-ii": {
+      "label": "پدرِ"
+    },
+    "relation-eriba-adad-i-holder-of-king-of-assyria": {
+      "label": "پادشاه"
+    },
+    "relation-ashur-bel-nishesu-parent-of-eriba-adad-i": {
+      "label": "پدرِ"
+    },
+    "relation-enlil-nirari-holder-of-king-of-assyria": {
+      "label": "پادشاه"
+    },
+    "relation-ashur-uballit-i-parent-of-enlil-nirari": {
+      "label": "پدرِ"
+    },
+    "relation-arik-den-ili-holder-of-king-of-assyria": {
+      "label": "پادشاه"
+    },
+    "relation-enlil-nirari-parent-of-arik-den-ili": {
+      "label": "پدرِ"
+    },
+    "relation-ashur-nadin-apli-holder-of-king-of-assyria": {
+      "label": "پادشاه"
+    },
+    "relation-tukulti-ninurta-i-parent-of-ashur-nadin-apli": {
+      "label": "پدرِ"
+    },
+    "relation-ashur-nirari-iii-holder-of-king-of-assyria": {
+      "label": "پادشاه"
+    },
+    "relation-ashur-nadin-apli-parent-of-ashur-nirari-iii": {
+      "label": "پدرِ"
+    },
+    "relation-enlil-kudurri-usur-holder-of-king-of-assyria": {
+      "label": "پادشاه"
+    },
+    "relation-tukulti-ninurta-i-parent-of-enlil-kudurri-usur": {
+      "label": "پدرِ"
+    },
+    "relation-ninurta-apil-ekur-holder-of-king-of-assyria": {
+      "label": "پادشاه"
+    },
+    "relation-ashur-dan-i-holder-of-king-of-assyria": {
+      "label": "پادشاه"
+    },
+    "relation-ashur-nadin-apli-parent-of-ashur-dan-i": {
+      "label": "پدرِ"
+    },
+    "relation-ashur-resh-ishi-i-holder-of-king-of-assyria": {
+      "label": "پادشاه"
+    },
+    "relation-asharid-apil-ekur-holder-of-king-of-assyria": {
+      "label": "پادشاه"
+    },
+    "relation-tiglath-pileser-i-parent-of-asharid-apil-ekur": {
+      "label": "پدرِ"
+    },
+    "relation-ashur-bel-kala-holder-of-king-of-assyria": {
+      "label": "پادشاه"
+    },
+    "relation-tiglath-pileser-i-parent-of-ashur-bel-kala": {
+      "label": "پدرِ"
+    },
+    "relation-eriba-adad-ii-holder-of-king-of-assyria": {
+      "label": "پادشاه"
+    },
+    "relation-ashur-bel-kala-parent-of-eriba-adad-ii": {
+      "label": "پدرِ"
+    },
+    "relation-shamshi-adad-iv-holder-of-king-of-assyria": {
+      "label": "پادشاه"
+    },
+    "relation-tiglath-pileser-i-parent-of-shamshi-adad-iv": {
+      "label": "پدرِ"
+    },
+    "relation-ashurnasirpal-i-holder-of-king-of-assyria": {
+      "label": "پادشاه"
+    },
+    "relation-shamshi-adad-iv-parent-of-ashurnasirpal-i": {
+      "label": "پدرِ"
+    },
+    "relation-shalmaneser-ii-holder-of-king-of-assyria": {
+      "label": "پادشاه"
+    },
+    "relation-ashurnasirpal-i-parent-of-shalmaneser-ii": {
+      "label": "پدرِ"
+    },
+    "relation-ashur-nirari-iv-holder-of-king-of-assyria": {
+      "label": "پادشاه"
+    },
+    "relation-shalmaneser-ii-parent-of-ashur-nirari-iv": {
+      "label": "پدرِ"
+    },
+    "relation-ashur-rabi-ii-holder-of-king-of-assyria": {
+      "label": "پادشاه"
+    },
+    "relation-ashurnasirpal-i-parent-of-ashur-rabi-ii": {
+      "label": "پدرِ"
+    },
+    "relation-ashur-resh-ishi-ii-holder-of-king-of-assyria": {
+      "label": "پادشاه"
+    },
+    "relation-ashur-rabi-ii-parent-of-ashur-resh-ishi-ii": {
+      "label": "پدرِ"
+    },
+    "relation-tiglath-pileser-ii-holder-of-king-of-assyria": {
+      "label": "پادشاه"
+    },
+    "relation-ashur-resh-ishi-ii-parent-of-tiglath-pileser-ii": {
+      "label": "پدرِ"
+    },
+    "relation-ashur-dan-ii-holder-of-king-of-assyria": {
+      "label": "پادشاه"
+    },
+    "relation-tiglath-pileser-ii-parent-of-ashur-dan-ii": {
+      "label": "پدرِ"
+    },
+    "relation-adad-nirari-ii-holder-of-king-of-assyria": {
+      "label": "پادشاه"
+    },
+    "relation-ashur-dan-ii-parent-of-adad-nirari-ii": {
+      "label": "پدرِ"
+    },
+    "relation-tukulti-ninurta-ii-holder-of-king-of-assyria": {
+      "label": "پادشاه"
+    },
+    "relation-adad-nirari-ii-parent-of-tukulti-ninurta-ii": {
+      "label": "پدرِ"
+    },
+    "relation-shamshi-adad-v-holder-of-king-of-assyria": {
+      "label": "پادشاه"
+    },
+    "relation-shalmaneser-iii-parent-of-shamshi-adad-v": {
+      "label": "پدرِ"
+    },
+    "relation-shalmaneser-iv-holder-of-king-of-assyria": {
+      "label": "پادشاه"
+    },
+    "relation-adad-nirari-iii-parent-of-shalmaneser-iv": {
+      "label": "پدرِ"
+    },
+    "relation-ashur-dan-iii-holder-of-king-of-assyria": {
+      "label": "پادشاه"
+    },
+    "relation-shalmaneser-iv-parent-of-ashur-dan-iii": {
+      "label": "پدرِ"
+    },
+    "relation-ashur-nirari-v-holder-of-king-of-assyria": {
+      "label": "پادشاه"
+    },
+    "relation-adad-nirari-iii-parent-of-ashur-nirari-v": {
+      "label": "پدرِ"
+    },
+    "relation-eriba-adad-i-parent-of-ashur-uballit-i": {
+      "label": "پدرِ"
+    },
+    "relation-arik-den-ili-parent-of-adad-nirari-i": {
+      "label": "پدرِ"
+    },
+    "relation-adad-nirari-i-parent-of-shalmaneser-i": {
+      "label": "پدرِ"
+    },
+    "relation-shalmaneser-i-parent-of-tukulti-ninurta-i": {
+      "label": "پدرِ"
+    },
+    "relation-ashur-resh-ishi-i-parent-of-tiglath-pileser-i": {
+      "label": "پدرِ"
+    },
+    "relation-tukulti-ninurta-ii-parent-of-ashurnasirpal-ii": {
+      "label": "پدرِ"
+    },
+    "relation-shamshi-adad-v-parent-of-adad-nirari-iii": {
+      "label": "پدرِ"
+    },
+    "relation-ashur-nirari-v-parent-of-tiglath-pileser-iii": {
+      "label": "پدرِ"
+    },
+    "relation-ashur-nadin-apli-successor-of-tukulti-ninurta-i": {
+      "label": "جانشینِ"
+    },
+    "relation-shamshi-adad-iv-successor-of-eriba-adad-ii": {
+      "label": "جانشینِ"
+    },
+    "relation-ishme-dagan-holder-of-king-of-assyria": {
+      "label": "پادشاه",
+      "note": "فهرست شاهان آشور درازای پادشاهی را می‌دهد، نه سال‌هایش را."
+    },
+    "relation-lugalzagesi-holder-of-king-of-uruk": {
+      "label": "پادشاه",
+      "note": "سال‌ها همان‌هایی است که Livius بنا بر گاه‌شماری میانه به فهرست شاهان سومری می‌افزاید."
+    },
+    "relation-sargon-of-akkad-holder-of-king-of-akkad": {
+      "label": "پادشاه",
+      "note": "فهرست شاهان سومری با تاریخ‌گذاری Livius ۲۳۳۵ تا ۲۲۷۹ پیش از میلاد، بریتانیکا حدود ۲۳۳۴ تا ۲۲۷۹، و صفحهٔ Livius دربارهٔ بابلیه شاید ۲۲۹۶ تا ۲۲۴۰ را می‌دهد."
+    },
+    "relation-sargon-of-akkad-founder-of-akkad": {
+      "label": "بنیادگذارِ"
+    },
+    "relation-sargon-of-akkad-member-of-akkad": {
+      "label": "از خاندان"
+    },
+    "relation-sargon-of-akkad-founder-of-akkad-2": {
+      "label": "بنیادگذارِ"
+    },
+    "relation-akkad-capital-of-akkad": {
+      "label": "پایتختِ"
+    },
+    "relation-rimush-holder-of-king-of-akkad": {
+      "label": "پادشاه",
+      "note": "سال‌ها همان‌هایی است که Livius بنا بر گاه‌شماری میانه به فهرست شاهان سومری می‌افزاید."
+    },
+    "relation-sargon-of-akkad-parent-of-rimush": {
+      "label": "پدرِ"
+    },
+    "relation-manishtushu-holder-of-king-of-akkad": {
+      "label": "پادشاه",
+      "note": "سال‌ها همان‌هایی است که Livius بنا بر گاه‌شماری میانه به فهرست شاهان سومری می‌افزاید."
+    },
+    "relation-sargon-of-akkad-parent-of-manishtushu": {
+      "label": "پدرِ"
+    },
+    "relation-manishtushu-sibling-of-rimush": {
+      "label": "برادرِ"
+    },
+    "relation-naram-sin-holder-of-king-of-akkad": {
+      "label": "پادشاه",
+      "note": "فهرست شاهان سومری با تاریخ‌گذاری Livius ۲۲۵۵ تا ۲۲۱۸ پیش از میلاد و بریتانیکا حدود ۲۲۵۴ تا ۲۲۱۸ را می‌دهد."
+    },
+    "relation-manishtushu-parent-of-naram-sin": {
+      "label": "پدرِ"
+    },
+    "relation-naram-sin-member-of-akkad": {
+      "label": "از خاندان"
+    },
+    "relation-shar-kali-sharri-holder-of-king-of-akkad": {
+      "label": "پادشاه",
+      "note": "سال‌ها همان‌هایی است که Livius بنا بر گاه‌شماری میانه به فهرست شاهان سومری می‌افزاید."
+    },
+    "relation-naram-sin-parent-of-shar-kali-sharri": {
+      "label": "پدرِ"
+    },
+    "relation-utu-hegal-holder-of-king-of-uruk": {
+      "label": "پادشاه",
+      "note": "سال‌ها همان‌هایی است که Livius بنا بر گاه‌شماری میانه به فهرست شاهان سومری می‌افزاید."
+    },
+    "relation-ibbi-sin-holder-of-king-of-ur": {
+      "label": "پادشاه",
+      "note": "سال‌ها همان‌هایی است که Livius بنا بر گاه‌شماری میانه به فهرست شاهان سومری می‌افزاید."
+    },
+    "relation-shu-sin-parent-of-ibbi-sin": {
+      "label": "پدرِ"
+    },
+    "relation-ammisaduqa-holder-of-king-of-babylon": {
+      "label": "پادشاه"
+    },
+    "relation-hammurabi-commissioner-of-code-of-hammurabi": {
+      "label": "فرمان‌دهندهٔ ساختِ"
+    },
+    "relation-sargon-of-akkad-participant-in-sargon-defeats-lugalzagesi": {
+      "label": "شرکت در"
+    },
+    "relation-lugalzagesi-participant-in-sargon-defeats-lugalzagesi": {
+      "label": "شرکت در"
+    },
+    "relation-fall-of-akkad-took-place-in-akkad": {
+      "label": "رخ داد در"
+    },
+    "relation-fall-of-akkad-during-akkadian-empire": {
+      "label": "در دورهٔ"
+    },
+    "relation-first-writing-took-place-in-uruk": {
+      "label": "رخ داد در"
+    },
+    "relation-agum-kakrime-holder-of-king-of-babylon": {
+      "label": "پادشاه"
+    },
+    "relation-agum-kakrime-member-of-kassite": {
+      "label": "از خاندان"
+    },
+    "relation-gandash-member-of-kassite": {
+      "label": "از خاندان",
+      "note": "بریتانیکا او را نخستین شاه کاسی می‌خواند؛ Livius آگوم-کاکریمه را نخستین شاه این دودمان در بابل می‌داند."
+    },
+    "relation-burnaburiash-ii-holder-of-king-of-babylon": {
+      "label": "پادشاه"
+    },
+    "relation-burnaburiash-ii-member-of-kassite": {
+      "label": "از خاندان"
+    },
+    "relation-kurigalzu-ii-holder-of-king-of-babylon": {
+      "label": "پادشاه"
+    },
+    "relation-burnaburiash-ii-parent-of-kurigalzu-ii": {
+      "label": "پدرِ"
+    },
+    "relation-nazi-maruttash-holder-of-king-of-babylon": {
+      "label": "پادشاه"
+    },
+    "relation-adad-shuma-usur-holder-of-king-of-babylon": {
+      "label": "پادشاه"
+    },
+    "relation-dur-kurigalzu-capital-of-kassite": {
+      "label": "پایتختِ"
+    },
+    "relation-kassite-participant-in-kassites-take-babylon": {
+      "label": "شرکت در"
+    },
+    "relation-kassites-take-babylon-took-place-in-babylon": {
+      "label": "رخ داد در"
+    },
+    "relation-second-isin-successor-of-kassite": {
+      "label": "جانشینِ"
     }
   },
   "media": {
     "media-dastan-map-ancient-mesopotamia": {
       "label": "جای‌های تاریخ میان‌رودان",
       "caption": "نقشه‌ای امروزی از جای‌های تاریخ میان‌رودان که از مختصات مجموعه کشیده شده است.",
-      "altText": "نقشهٔ نقطه‌ها: بابل (32.5° شمالی، 44.4° خاوری)؛ نینوا (36.4° شمالی، 43.2° خاوری)؛ آشور (شهر) (35.5° شمالی، 43.3° خاوری)؛ کلخو (36.1° شمالی، 43.3° خاوری)؛ اور (31.0° شمالی، 46.1° خاوری)؛ اوروک (31.3° شمالی، 45.6° خاوری)؛ حران (36.9° شمالی، 39.0° خاوری)."
+      "altText": "نقشهٔ نقطه‌ها: بابل (32.5° شمالی، 44.4° خاوری)؛ نینوا (36.4° شمالی، 43.2° خاوری)؛ شهر آشور (35.5° شمالی، 43.3° خاوری)؛ کلخو (36.1° شمالی، 43.3° خاوری)؛ اور (31.0° شمالی، 46.1° خاوری)؛ اوروک (31.3° شمالی، 45.6° خاوری)؛ حران (36.9° شمالی، 39.0° خاوری)."
+    }
+  },
+  "dated": {
+    "person-cyaxares-reign": {
+      "label": "شاه مادها",
+      "summary": "لیویوس پادشاهی او را شاید از حدود ۶۲۵ تا حدود ۵۸۵ پیش از میلاد می‌داند؛ این گزارش بر هرودوت تکیه دارد."
+    },
+    "person-mursili-i-reign": {
+      "label": "شاه هیتی",
+      "summary": "پادشاهی او در پادشاهی کهن هیتی، چنان‌که بریتانیکا تاریخ می‌گذارد."
+    },
+    "person-necho-ii-reign": {
+      "label": "فرعون مصر",
+      "summary": "فرمانروایی او بر مصر."
+    },
+    "person-gandash-reign": {
+      "label": "آغاز پادشاهی",
+      "summary": "بریتانیکا می‌گوید شاید او حدود میانهٔ سدهٔ هجدهم پیش از میلاد پادشاهی را آغاز کرد، نه در بابل؛ فهرست‌های شاهان کاسی دقیق نیستند."
     }
   }
 }

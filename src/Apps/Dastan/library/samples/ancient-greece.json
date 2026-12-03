@@ -384,7 +384,12 @@
             "src-livius-person-hippias"
           ],
           "spoilerLevel": 0,
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed",
+          "review": {
+            "by": "Shahram Vafadar",
+            "on": "2026-12-03",
+            "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+          }
         }
       ]
     },
@@ -2279,7 +2284,12 @@
             "src-web-homer"
           ],
           "spoilerLevel": 0,
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed",
+          "review": {
+            "by": "Shahram Vafadar",
+            "on": "2026-12-03",
+            "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+          }
         }
       ],
       "facts": [
@@ -4326,10 +4336,15 @@
         "src-web-minoan-civilization"
       ],
       "spoilerLevel": 0,
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
       "scope": {
         "kind": "outside_the_story",
         "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
       }
     },
     {
@@ -4343,10 +4358,15 @@
         "src-web-mycenaean-civilization"
       ],
       "spoilerLevel": 0,
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
       "scope": {
         "kind": "outside_the_story",
         "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
       }
     },
     {
@@ -4360,11 +4380,16 @@
         "src-web-homer"
       ],
       "spoilerLevel": 0,
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
       "note": "Ascribed to Homer; whether one poet composed both epics, and who Homer was, is debated (the Homeric question).",
       "scope": {
         "kind": "outside_the_story",
         "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
       }
     },
     {
@@ -4378,11 +4403,16 @@
         "src-web-homer"
       ],
       "spoilerLevel": 0,
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
       "note": "Ascribed to Homer; whether one poet composed both epics, and who Homer was, is debated (the Homeric question).",
       "scope": {
         "kind": "outside_the_story",
         "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
       }
     },
     {
@@ -4396,10 +4426,15 @@
         "src-web-plato"
       ],
       "spoilerLevel": 0,
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
       "scope": {
         "kind": "outside_the_story",
         "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
       }
     },
     {
@@ -4413,10 +4448,15 @@
         "src-web-aristotle"
       ],
       "spoilerLevel": 0,
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
       "scope": {
         "kind": "outside_the_story",
         "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
       }
     },
     {
@@ -4430,7 +4470,7 @@
         "src-web-aristotle"
       ],
       "spoilerLevel": 0,
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
       "time": {
         "kind": "period",
         "start": {
@@ -4454,6 +4494,11 @@
       "scope": {
         "kind": "outside_the_story",
         "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
       }
     },
     {
@@ -4467,10 +4512,15 @@
         "src-web-plato"
       ],
       "spoilerLevel": 0,
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
       "scope": {
         "kind": "outside_the_story",
         "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
       }
     },
     {
@@ -4484,10 +4534,15 @@
         "src-web-aristotle"
       ],
       "spoilerLevel": 0,
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
       "scope": {
         "kind": "outside_the_story",
         "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
       }
     },
     {
@@ -4501,10 +4556,15 @@
         "src-web-aristotle"
       ],
       "spoilerLevel": 0,
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
       "scope": {
         "kind": "outside_the_story",
         "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
       }
     },
     {
@@ -4518,10 +4578,15 @@
         "src-web-plato"
       ],
       "spoilerLevel": 0,
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
       "scope": {
         "kind": "outside_the_story",
         "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
       }
     },
     {
@@ -4535,10 +4600,15 @@
         "src-web-aristotle"
       ],
       "spoilerLevel": 0,
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
       "scope": {
         "kind": "outside_the_story",
         "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
       }
     }
   ],

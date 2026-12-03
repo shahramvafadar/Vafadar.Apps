@@ -20,8 +20,8 @@
     "localDemoAllowed": true,
     "publicReleaseApproved": true,
     "revision": {
-      "number": 3,
-      "publishedAt": "2026-12-02"
+      "number": 4,
+      "publishedAt": "2026-12-03"
     },
     "history": [
       {
@@ -46,6 +46,111 @@
             "record": "dynasty-egypt-27",
             "recordKind": "entity",
             "label": "The 27th dynasty",
+            "spoilerLevel": 0
+          }
+        ]
+      },
+      {
+        "number": 4,
+        "publishedAt": "2026-12-03",
+        "note": "Completed from further sources (plan of the whole content, phase 3): new records, years, positions and quotes, and the titles and summaries of phase 1; on the owner's decision L5, not read against its sources statement by statement.",
+        "changes": [
+          {
+            "kind": "added",
+            "record": "src-livius-nepherites-ii",
+            "recordKind": "source",
+            "label": "Nepherites II – Livius",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "src-livius-psammuthis",
+            "recordKind": "source",
+            "label": "Psammuthis – Livius",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "src-livius-nepherites-i",
+            "recordKind": "source",
+            "label": "Nepherites I – Livius",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "src-livius-person-vespasian",
+            "recordKind": "source",
+            "label": "Vespasian – Livius",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "src-livius-person-caracalla",
+            "recordKind": "source",
+            "label": "Caracalla – Livius",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "src-livius-person-diocletian",
+            "recordKind": "source",
+            "label": "Diocletian – Livius",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "src-britannica-amr-ibn-al-as",
+            "recordKind": "source",
+            "label": "ʿAmr ibn al-ʿĀṣ – Britannica",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "person-vespasian",
+            "recordKind": "entity",
+            "label": "Vespasian",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "person-caracalla",
+            "recordKind": "entity",
+            "label": "Caracalla",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "person-diocletian",
+            "recordKind": "entity",
+            "label": "Diocletian",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "person-amr-ibn-al-as",
+            "recordKind": "entity",
+            "label": "ʿAmr ibn al-ʿĀṣ",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "relation-nepherites-member-of-egypt-29",
+            "recordKind": "relation",
+            "label": "Member of the house",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "relation-psammuthis-member-of-egypt-29",
+            "recordKind": "relation",
+            "label": "Member of the house",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "relation-nepherites-ii-member-of-egypt-29",
+            "recordKind": "relation",
+            "label": "Member of the house",
             "spoilerLevel": 0
           }
         ]
@@ -7271,21 +7376,38 @@
       "label": "Vespasian",
       "summary": "Roman emperor, first proclaimed at Alexandria on 1 July 69 CE in a move contrived by the prefect of Egypt.",
       "sourceIds": [
-        "src-britannica-roman-byzantine-egypt"
+        "src-britannica-roman-byzantine-egypt",
+        "src-livius-person-vespasian"
       ],
       "spoilerLevel": 0,
       "facts": [
         {
           "fact": "born",
           "time": {
-            "kind": "unknown"
-          }
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 9
+            }
+          },
+          "sourceIds": [
+            "src-livius-person-vespasian"
+          ]
         },
         {
           "fact": "died",
           "time": {
-            "kind": "unknown"
-          }
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 79
+            }
+          },
+          "sourceIds": [
+            "src-livius-person-vespasian"
+          ]
         }
       ]
     },
@@ -7298,21 +7420,38 @@
       "label": "Caracalla",
       "summary": "Roman emperor whose edict of 212 CE gave Roman citizenship to practically all subjects of the empire, Egyptians among them.",
       "sourceIds": [
-        "src-britannica-roman-byzantine-egypt"
+        "src-britannica-roman-byzantine-egypt",
+        "src-livius-person-caracalla"
       ],
       "spoilerLevel": 0,
       "facts": [
         {
           "fact": "born",
           "time": {
-            "kind": "unknown"
-          }
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 186
+            }
+          },
+          "sourceIds": [
+            "src-livius-person-caracalla"
+          ]
         },
         {
           "fact": "died",
           "time": {
-            "kind": "unknown"
-          }
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 217
+            }
+          },
+          "sourceIds": [
+            "src-livius-person-caracalla"
+          ]
         }
       ]
     },
@@ -7325,21 +7464,38 @@
       "label": "Diocletian",
       "summary": "Roman emperor, the last reigning emperor to visit Egypt, in 302 CE.",
       "sourceIds": [
-        "src-britannica-roman-byzantine-egypt"
+        "src-britannica-roman-byzantine-egypt",
+        "src-livius-person-diocletian"
       ],
       "spoilerLevel": 0,
       "facts": [
         {
           "fact": "born",
           "time": {
-            "kind": "unknown"
-          }
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 245
+            }
+          },
+          "sourceIds": [
+            "src-livius-person-diocletian"
+          ]
         },
         {
           "fact": "died",
           "time": {
-            "kind": "unknown"
-          }
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 313
+            }
+          },
+          "sourceIds": [
+            "src-livius-person-diocletian"
+          ]
         }
       ]
     },
@@ -7353,7 +7509,8 @@
       "summary": "The Arab general who conquered Egypt and marched into Alexandria by September 642.",
       "sourceIds": [
         "src-britannica-byzantine-egypt",
-        "src-britannica-alexandria"
+        "src-britannica-alexandria",
+        "src-britannica-amr-ibn-al-as"
       ],
       "spoilerLevel": 0,
       "facts": [
@@ -7366,8 +7523,16 @@
         {
           "fact": "died",
           "time": {
-            "kind": "unknown"
-          }
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 663
+            }
+          },
+          "sourceIds": [
+            "src-britannica-amr-ibn-al-as"
+          ]
         }
       ]
     },
@@ -17612,7 +17777,8 @@
       "directionality": "directed",
       "label": "Member of the house",
       "sourceIds": [
-        "src-britannica-list-of-pharaohs"
+        "src-britannica-list-of-pharaohs",
+        "src-livius-nepherites-i"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -17676,7 +17842,8 @@
       "directionality": "directed",
       "label": "Member of the house",
       "sourceIds": [
-        "src-britannica-list-of-pharaohs"
+        "src-britannica-list-of-pharaohs",
+        "src-livius-psammuthis"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -17805,7 +17972,8 @@
       "directionality": "directed",
       "label": "Member of the house",
       "sourceIds": [
-        "src-britannica-list-of-pharaohs"
+        "src-britannica-list-of-pharaohs",
+        "src-livius-nepherites-ii"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -20754,6 +20922,30 @@
   ],
   "sources": [
     {
+      "id": "src-livius-nepherites-ii",
+      "title": "Nepherites II – Livius",
+      "url": "https://www.livius.org/articles/person/nepherites-ii/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-livius-psammuthis",
+      "title": "Psammuthis – Livius",
+      "url": "https://www.livius.org/articles/person/psammuthis/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-livius-nepherites-i",
+      "title": "Nepherites I – Livius",
+      "url": "https://www.livius.org/articles/person/nepherites-i/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
       "id": "src-britannica-list-of-pharaohs",
       "title": "List of pharaohs of ancient Egypt – Britannica",
       "url": "https://www.britannica.com/topic/list-of-pharaohs-of-ancient-Egypt",
@@ -21615,6 +21807,38 @@
       "url": "https://www.worldhistory.org/pharaoh/",
       "kind": "scholarly_reference",
       "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-livius-person-vespasian",
+      "title": "Vespasian – Livius",
+      "url": "https://www.livius.org/articles/person/vespasian/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-23",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-livius-person-caracalla",
+      "title": "Caracalla – Livius",
+      "url": "https://www.livius.org/articles/person/caracalla/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-27",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-livius-person-diocletian",
+      "title": "Diocletian – Livius",
+      "url": "https://www.livius.org/articles/person/diocletian/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-27",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-britannica-amr-ibn-al-as",
+      "title": "ʿAmr ibn al-ʿĀṣ – Britannica",
+      "url": "https://www.britannica.com/biography/Amr-ibn-al-As",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
       "spoilerLevel": 0
     }
   ],

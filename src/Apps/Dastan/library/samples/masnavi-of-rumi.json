@@ -1,0 +1,1713 @@
+{
+  "schemaVersion": "dastan-pilot-0.2",
+  "datasetId": "masnavi-of-rumi",
+  "worldId": "world-masnavi",
+  "subjectId": "work-masnavi",
+  "topic": "culture",
+  "language": "en",
+  "documentVersion": "0.1",
+  "preparedAt": "2026-12-03",
+  "status": "source_backed_editorial_sample",
+  "spoilerPolicy": {
+    "kind": "minimum_reader_progress_level",
+    "levels": [
+      {
+        "level": 0,
+        "label": "Everything"
+      }
+    ],
+    "defaultLevel": 0
+  },
+  "publication": {
+    "state": "editorial_sample",
+    "localDemoAllowed": true,
+    "publicReleaseApproved": false
+  },
+  "inputContract": {
+    "rawDatasetPubliclyServable": false,
+    "reviewerFilesPubliclyServable": false
+  },
+  "sources": [
+    {
+      "id": "src-iranica-rumi",
+      "title": "Rumi, Jalāl-al-Din – Encyclopaedia Iranica",
+      "url": "https://www.iranicaonline.org/articles/rumi-jalal-al-din/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-iranica-rumi-teachings",
+      "title": "Rumi, Jalāl-al-Din viii. Rumi’s Teachings – Encyclopaedia Iranica",
+      "url": "https://www.iranicaonline.org/articles/rumi-jalal-al-din-teachings/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0,
+      "authors": [
+        "Jawid Mojaddedi"
+      ]
+    },
+    {
+      "id": "src-iranica-hosam-al-din-calabi",
+      "title": "Ḥosām-al-Din Čalabi – Encyclopaedia Iranica",
+      "url": "https://www.iranicaonline.org/articles/hosam-al-din-calabi/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0,
+      "authors": [
+        "Mohammad Estelami"
+      ]
+    },
+    {
+      "id": "src-britannica-rumi",
+      "title": "Rūmī – Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/biography/Rumi",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0,
+      "authors": [
+        "Annemarie Schimmel"
+      ]
+    },
+    {
+      "id": "src-geonames-306571",
+      "title": "GeoNames: Konya",
+      "url": "https://www.geonames.org/306571/konya.html",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-geonames-1147290",
+      "title": "GeoNames: Balkh",
+      "url": "https://www.geonames.org/1147290/balkh.html",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-ganjoor-masnavi",
+      "title": "Ganjoor: Rumi, the Masnavi, its six books",
+      "url": "https://ganjoor.net/moulavi/masnavi",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-ganjoor-masnavi-book-one",
+      "title": "Ganjoor: مثنوی معنوی، دفتر اول",
+      "url": "https://ganjoor.net/moulavi/masnavi/daftar1",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0,
+      "passageLocator": "دفتر اول، بخش ۱ – سرآغاز"
+    },
+    {
+      "id": "src-ganjoor-masnavi-book-two",
+      "title": "Ganjoor: مثنوی معنوی، دفتر دوم",
+      "url": "https://ganjoor.net/moulavi/masnavi/daftar2",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0,
+      "passageLocator": "دفتر دوم، بخش ۱ – سرآغاز"
+    },
+    {
+      "id": "src-ganjoor-masnavi-book-three",
+      "title": "Ganjoor: مثنوی معنوی، دفتر سوم",
+      "url": "https://ganjoor.net/moulavi/masnavi/daftar3",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0,
+      "passageLocator": "دفتر سوم، بخش ۱ – سرآغاز"
+    },
+    {
+      "id": "src-ganjoor-masnavi-book-four",
+      "title": "Ganjoor: مثنوی معنوی، دفتر چهارم",
+      "url": "https://ganjoor.net/moulavi/masnavi/daftar4",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0,
+      "passageLocator": "دفتر چهارم، بخش ۱ – سرآغاز"
+    },
+    {
+      "id": "src-ganjoor-masnavi-book-five",
+      "title": "Ganjoor: مثنوی معنوی، دفتر پنجم",
+      "url": "https://ganjoor.net/moulavi/masnavi/daftar5",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0,
+      "passageLocator": "دفتر پنجم، بخش ۱ – سرآغاز"
+    },
+    {
+      "id": "src-ganjoor-masnavi-book-six",
+      "title": "Ganjoor: مثنوی معنوی، دفتر ششم",
+      "url": "https://ganjoor.net/moulavi/masnavi/daftar6",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0,
+      "passageLocator": "دفتر ششم، بخش ۱ – سرآغاز"
+    },
+    {
+      "id": "src-ganjoor-divan-e-shams",
+      "title": "Ganjoor: Rumi, the Divan-e Shams",
+      "url": "https://ganjoor.net/moulavi/shams",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    }
+  ],
+  "entities": [
+    {
+      "spoilerLevel": 0,
+      "id": "person-rumi",
+      "type": "Person",
+      "kinds": [
+        "poet",
+        "religious"
+      ],
+      "label": "Rumi",
+      "summary": "Jalal al-Din Mohammad Rumi, the greatest Sufi mystic and poet of the Persian language, author of the Masnavi and the lyrics of the Divan-e Shams. Born in Balkh about 1207, he grew up on his family’s travels, taught in Konya from his father’s death on and died there in 1273.",
+      "sourceIds": [
+        "src-britannica-rumi",
+        "src-iranica-rumi",
+        "src-iranica-rumi-teachings"
+      ],
+      "names": [
+        {
+          "name": "Jalāl-al-Din Rumi",
+          "language": "en",
+          "kind": "alternative",
+          "sourceIds": [
+            "src-iranica-rumi"
+          ]
+        },
+        {
+          "name": "Jalāl al-Dīn al-Rūmī",
+          "language": "en",
+          "kind": "alternative",
+          "sourceIds": [
+            "src-britannica-rumi"
+          ]
+        },
+        {
+          "name": "Jalāl-al-Din Moḥammad Balḵi Rumi",
+          "language": "en",
+          "kind": "alternative",
+          "sourceIds": [
+            "src-iranica-rumi-teachings"
+          ]
+        },
+        {
+          "name": "Mawlānā",
+          "language": "en",
+          "kind": "title",
+          "sourceIds": [
+            "src-britannica-rumi"
+          ]
+        },
+        {
+          "name": "مولانا جلال‌الدین محمد بلخی",
+          "language": "fa",
+          "kind": "original_script"
+        }
+      ],
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1207,
+              "approximate": true
+            }
+          },
+          "sourceIds": [
+            "src-britannica-rumi"
+          ]
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1273
+            }
+          },
+          "sourceIds": [
+            "src-britannica-rumi",
+            "src-iranica-rumi"
+          ]
+        },
+        {
+          "fact": "knownFor",
+          "text": "The poet of the Masnavi and of the Divan-e Shams."
+        },
+        {
+          "fact": "birthPlace",
+          "entityId": "place-balkh-city"
+        },
+        {
+          "fact": "deathPlace",
+          "entityId": "place-konya"
+        }
+      ],
+      "dated": [
+        {
+          "key": "person-rumi-leaves-balkh",
+          "label": "His family leaves Balkh",
+          "summary": "His father took the family away from Balkh about 1218, because of a quarrel with the ruler or the approaching Mongols.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1218,
+              "approximate": true
+            }
+          },
+          "sourceIds": [
+            "src-britannica-rumi"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "reviewed",
+          "review": {
+            "by": "Shahram Vafadar",
+            "on": "2026-12-03",
+            "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+          }
+        },
+        {
+          "key": "person-rumi-comes-to-konya",
+          "label": "The family is called to Konya",
+          "summary": "After a stay at Laranda the family was called to Konya, the capital of the Seljuqs of Anatolia, in 1228.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1228
+            }
+          },
+          "sourceIds": [
+            "src-britannica-rumi"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "reviewed",
+          "review": {
+            "by": "Shahram Vafadar",
+            "on": "2026-12-03",
+            "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+          }
+        },
+        {
+          "key": "person-rumi-succeeds-his-father",
+          "label": "Takes his father’s place as teacher",
+          "summary": "When his father died in 1231, Rumi succeeded him as teacher at his madrasa in Konya.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1231
+            }
+          },
+          "sourceIds": [
+            "src-britannica-rumi"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "reviewed",
+          "review": {
+            "by": "Shahram Vafadar",
+            "on": "2026-12-03",
+            "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+          }
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "person-baha-al-din-walad",
+      "type": "Person",
+      "kinds": [
+        "religious"
+      ],
+      "label": "Baha al-Din Walad",
+      "summary": "Rumi’s father, a noted mystical theologian, author and teacher, who led his family from Balkh to Konya and taught at a madrasa there until his death in 1231.",
+      "sourceIds": [
+        "src-britannica-rumi",
+        "src-iranica-rumi-teachings"
+      ],
+      "names": [
+        {
+          "name": "Bahāʾ al-Dīn Walad",
+          "language": "en",
+          "kind": "alternative",
+          "sourceIds": [
+            "src-britannica-rumi"
+          ]
+        },
+        {
+          "name": "Bahāʾ-al-Din Moḥammad Walad",
+          "language": "en",
+          "kind": "alternative",
+          "sourceIds": [
+            "src-iranica-rumi-teachings"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1231
+            }
+          },
+          "sourceIds": [
+            "src-britannica-rumi"
+          ]
+        },
+        {
+          "fact": "knownFor",
+          "text": "Mystical theologian and teacher, Rumi’s father."
+        },
+        {
+          "fact": "deathPlace",
+          "entityId": "place-konya"
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "person-shams-of-tabriz",
+      "type": "Person",
+      "kinds": [
+        "religious"
+      ],
+      "label": "Shams of Tabriz",
+      "summary": "Shams al-Din of Tabriz, the wandering dervish who became Rumi’s mystic mentor after they met in Konya in 1244. Driven from the town in 1246 and brought back, he disappeared in 1247; Britannica says he was murdered.",
+      "sourceIds": [
+        "src-britannica-rumi",
+        "src-iranica-rumi-teachings",
+        "src-iranica-hosam-al-din-calabi"
+      ],
+      "names": [
+        {
+          "name": "Shams al-Dīn of Tabrīz",
+          "language": "en",
+          "kind": "alternative",
+          "sourceIds": [
+            "src-britannica-rumi"
+          ]
+        },
+        {
+          "name": "Šams-al-Din Tabrizi",
+          "language": "en",
+          "kind": "alternative",
+          "sourceIds": [
+            "src-iranica-rumi-teachings"
+          ]
+        },
+        {
+          "name": "شمس‌الدین تبریزی",
+          "language": "fa",
+          "kind": "original_script"
+        }
+      ],
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1247
+            }
+          },
+          "sourceIds": [
+            "src-britannica-rumi"
+          ]
+        },
+        {
+          "fact": "knownFor",
+          "text": "The wandering dervish who was Rumi’s mystic mentor."
+        }
+      ],
+      "dated": [
+        {
+          "key": "person-shams-of-tabriz-forced-out",
+          "label": "Forced to leave Konya",
+          "summary": "Rumi’s scandalised circle forced Shams out of the town in February 1246; Rumi’s eldest son later brought him back from Syria.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1246
+            }
+          },
+          "sourceIds": [
+            "src-britannica-rumi"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "reviewed",
+          "review": {
+            "by": "Shahram Vafadar",
+            "on": "2026-12-03",
+            "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+          }
+        },
+        {
+          "key": "person-shams-of-tabriz-disappears",
+          "label": "Disappears",
+          "summary": "One night in 1247 he disappeared for good; Iranica gives the Hijri year 645.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1247
+            }
+          },
+          "sourceIds": [
+            "src-britannica-rumi",
+            "src-iranica-hosam-al-din-calabi"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "reviewed",
+          "review": {
+            "by": "Shahram Vafadar",
+            "on": "2026-12-03",
+            "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+          }
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "person-hosam-al-din-chalabi",
+      "type": "Person",
+      "kinds": [
+        "religious"
+      ],
+      "label": "Hosam al-Din Chalabi",
+      "summary": "Rumi’s leading disciple and deputy, born in Konya about 1225, who prompted him to compose the Masnavi, wrote it down as Rumi dictated and edited it with him; he led Rumi’s order after his death until his own in 1284.",
+      "sourceIds": [
+        "src-iranica-hosam-al-din-calabi",
+        "src-britannica-rumi"
+      ],
+      "names": [
+        {
+          "name": "Ḥosām-al-Din Čalabi",
+          "language": "en",
+          "kind": "alternative",
+          "sourceIds": [
+            "src-iranica-hosam-al-din-calabi"
+          ]
+        },
+        {
+          "name": "Ḥusām al-Dīn Chelebi",
+          "language": "en",
+          "kind": "alternative",
+          "sourceIds": [
+            "src-britannica-rumi"
+          ]
+        },
+        {
+          "name": "Ḍiyāʾ al-Ḥaqq",
+          "language": "en",
+          "kind": "title",
+          "sourceIds": [
+            "src-britannica-rumi"
+          ]
+        },
+        {
+          "name": "حسام‌الدین چلبی",
+          "language": "fa",
+          "kind": "original_script"
+        }
+      ],
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1225,
+              "approximate": true
+            }
+          },
+          "sourceIds": [
+            "src-iranica-hosam-al-din-calabi"
+          ]
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1284
+            }
+          },
+          "sourceIds": [
+            "src-iranica-hosam-al-din-calabi"
+          ]
+        },
+        {
+          "fact": "knownFor",
+          "text": "The disciple who wrote the Masnavi down as Rumi dictated it."
+        },
+        {
+          "fact": "birthPlace",
+          "entityId": "place-konya"
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "person-sultan-walad",
+      "type": "Person",
+      "kinds": [
+        "religious",
+        "poet"
+      ],
+      "label": "Sultan Walad",
+      "summary": "Rumi’s eldest son, who brought Shams back from Syria and after Hosam al-Din led his father’s disciples, organising them as the Mawlawiyya; his poems on his father’s life are the chief source of Rumi’s spiritual history.",
+      "sourceIds": [
+        "src-britannica-rumi",
+        "src-iranica-hosam-al-din-calabi"
+      ],
+      "names": [
+        {
+          "name": "Sulṭān Walad",
+          "language": "en",
+          "kind": "alternative",
+          "sourceIds": [
+            "src-britannica-rumi"
+          ]
+        },
+        {
+          "name": "Solṭān Valad",
+          "language": "en",
+          "kind": "alternative",
+          "sourceIds": [
+            "src-iranica-hosam-al-din-calabi"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "knownFor",
+          "text": "Rumi’s son, who organised his father’s disciples as the Mawlawiyya."
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "work-masnavi",
+      "type": "Work",
+      "kinds": [
+        "poem",
+        "philosophy"
+      ],
+      "label": "The Masnavi",
+      "summary": "Rumi’s didactic poem in rhyming couplets, in six books of some 26,000 verses, which teaches mystical thought through stories, anecdotes and allegories. He dictated it to Hosam al-Din, who wrote it down, from about the early 1260s to the last years of his life.",
+      "sourceIds": [
+        "src-britannica-rumi",
+        "src-iranica-rumi-teachings",
+        "src-iranica-hosam-al-din-calabi",
+        "src-ganjoor-masnavi"
+      ],
+      "names": [
+        {
+          "name": "Masnavi-ye Ma’navi",
+          "language": "en",
+          "kind": "alternative"
+        },
+        {
+          "name": "Mas̄navī-yi Maʿnavī",
+          "language": "en",
+          "kind": "alternative",
+          "sourceIds": [
+            "src-britannica-rumi"
+          ]
+        },
+        {
+          "name": "Mathnawi",
+          "language": "en",
+          "kind": "alternative",
+          "sourceIds": [
+            "src-iranica-hosam-al-din-calabi"
+          ]
+        },
+        {
+          "name": "Spiritual Couplets",
+          "language": "en",
+          "kind": "alternative",
+          "sourceIds": [
+            "src-britannica-rumi"
+          ]
+        },
+        {
+          "name": "Ḥosāmi-nāma",
+          "language": "en",
+          "kind": "title",
+          "sourceIds": [
+            "src-iranica-hosam-al-din-calabi"
+          ]
+        },
+        {
+          "name": "مثنوی معنوی",
+          "language": "fa",
+          "kind": "original_script"
+        }
+      ],
+      "facts": [
+        {
+          "fact": "creator",
+          "entityId": "person-rumi"
+        }
+      ],
+      "dated": [
+        {
+          "key": "work-masnavi-verses",
+          "label": "Its length",
+          "summary": "Iranica and Britannica both give some 26,000 verses.",
+          "quantity": {
+            "value": 26000,
+            "unit": "verses",
+            "approximate": true
+          },
+          "sourceIds": [
+            "src-iranica-rumi-teachings",
+            "src-britannica-rumi"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "reviewed",
+          "review": {
+            "by": "Shahram Vafadar",
+            "on": "2026-12-03",
+            "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+          }
+        },
+        {
+          "key": "work-masnavi-dictation-resumed",
+          "label": "The dictation resumes after a pause",
+          "summary": "After the first book a pause followed the death of Hosam al-Din’s wife; he took up his work as scribe and editor again in the Hijri year 662.",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1263
+            },
+            "latest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1264
+            }
+          },
+          "sourceIds": [
+            "src-iranica-hosam-al-din-calabi"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "reviewed",
+          "review": {
+            "by": "Shahram Vafadar",
+            "on": "2026-12-03",
+            "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+          }
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "work-masnavi-book-one",
+      "type": "Work",
+      "kinds": [
+        "poem"
+      ],
+      "label": "Book One",
+      "summary": "The first of the six books, of 172 sections on Ganjoor; it opens with the song of the reed. Iranica dates its completion to about 1262.",
+      "sourceIds": [
+        "src-ganjoor-masnavi-book-one",
+        "src-iranica-hosam-al-din-calabi"
+      ],
+      "names": [
+        {
+          "name": "مثنوی، دفتر اول",
+          "language": "fa",
+          "kind": "original_script"
+        }
+      ],
+      "facts": [
+        {
+          "fact": "creator",
+          "entityId": "person-rumi"
+        },
+        {
+          "fact": "partOf",
+          "entityId": "work-masnavi"
+        },
+        {
+          "fact": "created",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1262,
+              "approximate": true
+            }
+          },
+          "sourceIds": [
+            "src-iranica-hosam-al-din-calabi"
+          ]
+        }
+      ],
+      "dated": [
+        {
+          "key": "work-masnavi-book-one-completed",
+          "label": "Book One completed",
+          "summary": "Iranica, after Lewis, gives about the Hijri year 660 for the completion of the first book.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1262,
+              "approximate": true
+            }
+          },
+          "sourceIds": [
+            "src-iranica-hosam-al-din-calabi"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "reviewed",
+          "review": {
+            "by": "Shahram Vafadar",
+            "on": "2026-12-03",
+            "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+          }
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "work-masnavi-book-two",
+      "type": "Work",
+      "kinds": [
+        "poem"
+      ],
+      "label": "Book Two",
+      "summary": "The second book, of 115 sections on Ganjoor; its opening says that the poem was delayed for a time and names Hosam al-Din, Light of the Truth, as the one who turned back to it.",
+      "sourceIds": [
+        "src-ganjoor-masnavi-book-two"
+      ],
+      "names": [
+        {
+          "name": "مثنوی، دفتر دوم",
+          "language": "fa",
+          "kind": "original_script"
+        }
+      ],
+      "facts": [
+        {
+          "fact": "creator",
+          "entityId": "person-rumi"
+        },
+        {
+          "fact": "partOf",
+          "entityId": "work-masnavi"
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "work-masnavi-book-three",
+      "type": "Work",
+      "kinds": [
+        "poem"
+      ],
+      "label": "Book Three",
+      "summary": "The third book, of 228 sections on Ganjoor; its opening calls on Hosam al-Din to bring the third book.",
+      "sourceIds": [
+        "src-ganjoor-masnavi-book-three"
+      ],
+      "names": [
+        {
+          "name": "مثنوی، دفتر سوم",
+          "language": "fa",
+          "kind": "original_script"
+        }
+      ],
+      "facts": [
+        {
+          "fact": "creator",
+          "entityId": "person-rumi"
+        },
+        {
+          "fact": "partOf",
+          "entityId": "work-masnavi"
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "work-masnavi-book-four",
+      "type": "Work",
+      "kinds": [
+        "poem"
+      ],
+      "label": "Book Four",
+      "summary": "The fourth book, of 139 sections on Ganjoor; it opens by addressing Hosam al-Din.",
+      "sourceIds": [
+        "src-ganjoor-masnavi-book-four"
+      ],
+      "names": [
+        {
+          "name": "مثنوی، دفتر چهارم",
+          "language": "fa",
+          "kind": "original_script"
+        }
+      ],
+      "facts": [
+        {
+          "fact": "creator",
+          "entityId": "person-rumi"
+        },
+        {
+          "fact": "partOf",
+          "entityId": "work-masnavi"
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "work-masnavi-book-five",
+      "type": "Work",
+      "kinds": [
+        "poem"
+      ],
+      "label": "Book Five",
+      "summary": "The fifth book, of 178 sections on Ganjoor; its opening names Hosam al-Din as the one who asks for it.",
+      "sourceIds": [
+        "src-ganjoor-masnavi-book-five"
+      ],
+      "names": [
+        {
+          "name": "مثنوی، دفتر پنجم",
+          "language": "fa",
+          "kind": "original_script"
+        }
+      ],
+      "facts": [
+        {
+          "fact": "creator",
+          "entityId": "person-rumi"
+        },
+        {
+          "fact": "partOf",
+          "entityId": "work-masnavi"
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "work-masnavi-book-six",
+      "type": "Work",
+      "kinds": [
+        "poem"
+      ],
+      "label": "Book Six",
+      "summary": "The sixth and last book, of 140 sections on Ganjoor; its opening offers it to Hosam al-Din and calls the whole poem a Hosami-nama, a book of Hosam.",
+      "sourceIds": [
+        "src-ganjoor-masnavi-book-six",
+        "src-iranica-hosam-al-din-calabi"
+      ],
+      "names": [
+        {
+          "name": "مثنوی، دفتر ششم",
+          "language": "fa",
+          "kind": "original_script"
+        }
+      ],
+      "facts": [
+        {
+          "fact": "creator",
+          "entityId": "person-rumi"
+        },
+        {
+          "fact": "partOf",
+          "entityId": "work-masnavi"
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "work-divan-e-shams",
+      "type": "Work",
+      "kinds": [
+        "poem"
+      ],
+      "label": "The Divan-e Shams",
+      "summary": "Rumi’s collected lyrics – ghazals of about 30,000 verses and many quatrains – born of his love for Shams and his loss; most of the poems end with Shams’s name in place of Rumi’s own pen name.",
+      "sourceIds": [
+        "src-britannica-rumi",
+        "src-ganjoor-divan-e-shams"
+      ],
+      "names": [
+        {
+          "name": "Dīvān-e Shams",
+          "language": "en",
+          "kind": "alternative",
+          "sourceIds": [
+            "src-britannica-rumi"
+          ]
+        },
+        {
+          "name": "The Collected Poetry of Shams",
+          "language": "en",
+          "kind": "alternative",
+          "sourceIds": [
+            "src-britannica-rumi"
+          ]
+        },
+        {
+          "name": "Divān-e Šams-e Tabrizi",
+          "language": "en",
+          "kind": "alternative",
+          "sourceIds": [
+            "src-iranica-hosam-al-din-calabi"
+          ]
+        },
+        {
+          "name": "دیوان شمس",
+          "language": "fa",
+          "kind": "original_script"
+        }
+      ],
+      "facts": [
+        {
+          "fact": "creator",
+          "entityId": "person-rumi"
+        }
+      ],
+      "dated": [
+        {
+          "key": "work-divan-e-shams-ghazals",
+          "label": "Its ghazals",
+          "summary": "Britannica counts about 30,000 verses of ghazals, besides a large number of quatrains.",
+          "quantity": {
+            "value": 30000,
+            "unit": "verses",
+            "approximate": true
+          },
+          "sourceIds": [
+            "src-britannica-rumi"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "reviewed",
+          "review": {
+            "by": "Shahram Vafadar",
+            "on": "2026-12-03",
+            "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+          }
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "work-fihi-ma-fihi",
+      "type": "Work",
+      "kinds": [
+        "philosophy"
+      ],
+      "label": "Fihi ma fihi",
+      "summary": "Rumi’s chief prose work: 71 discourses gathered from the notes of students at his teaching circle, most likely from the mid- to late 1250s, in which the ideas of his poetry recur.",
+      "sourceIds": [
+        "src-iranica-rumi-teachings",
+        "src-britannica-rumi"
+      ],
+      "names": [
+        {
+          "name": "Fihe mā fihe",
+          "language": "en",
+          "kind": "alternative",
+          "sourceIds": [
+            "src-iranica-rumi-teachings"
+          ]
+        },
+        {
+          "name": "There Is in It What Is in It",
+          "language": "en",
+          "kind": "alternative",
+          "sourceIds": [
+            "src-britannica-rumi"
+          ]
+        },
+        {
+          "name": "فیه ما فیه",
+          "language": "fa",
+          "kind": "original_script"
+        }
+      ],
+      "facts": [
+        {
+          "fact": "creator",
+          "entityId": "person-rumi"
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "event-rumi-meets-shams",
+      "type": "Event",
+      "kinds": [
+        "religiousEvent"
+      ],
+      "label": "Rumi meets Shams",
+      "summary": "In the streets of Konya on 30 November 1244 Rumi met the wandering dervish Shams of Tabriz – the decisive moment of his life, by Britannica’s account, which turned him into a poet.",
+      "sourceIds": [
+        "src-britannica-rumi"
+      ],
+      "facts": [
+        {
+          "fact": "happened",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1244
+            }
+          }
+        },
+        {
+          "fact": "where",
+          "entityId": "place-konya"
+        },
+        {
+          "fact": "participant",
+          "entityId": "person-rumi"
+        },
+        {
+          "fact": "participant",
+          "entityId": "person-shams-of-tabriz"
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "place-konya",
+      "type": "Place",
+      "kinds": [
+        "city",
+        "capital"
+      ],
+      "label": "Konya",
+      "summary": "The capital of the Seljuqs of Anatolia, where Rumi’s family settled in 1228 and where he taught, wrote and died; his tomb, the Green Dome, is a museum there today. The position is that of the modern city.",
+      "sourceIds": [
+        "src-britannica-rumi",
+        "src-geonames-306571"
+      ],
+      "names": [
+        {
+          "name": "Iconium",
+          "language": "en",
+          "kind": "former"
+        },
+        {
+          "name": "قونیه",
+          "language": "fa",
+          "kind": "original_script"
+        }
+      ],
+      "identifiers": [
+        {
+          "issuer": "GeoNames",
+          "value": "306571",
+          "url": "https://www.geonames.org/306571/konya.html",
+          "match": "exact"
+        }
+      ],
+      "facts": [
+        {
+          "fact": "partOf",
+          "entityId": "region-anatolia"
+        }
+      ],
+      "position": {
+        "latitude": 37.87135,
+        "longitude": 32.48464,
+        "precision": "approximate"
+      }
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "place-balkh-city",
+      "type": "Place",
+      "kinds": [
+        "city"
+      ],
+      "label": "Balkh",
+      "summary": "The city in today’s Afghanistan where Rumi was born and which his family left about 1218; the position is that of the modern town.",
+      "sourceIds": [
+        "src-britannica-rumi",
+        "src-geonames-1147290"
+      ],
+      "names": [
+        {
+          "name": "Bactra",
+          "language": "en",
+          "kind": "former",
+          "sourceIds": [
+            "src-geonames-1147290"
+          ]
+        },
+        {
+          "name": "بلخ",
+          "language": "fa",
+          "kind": "original_script"
+        }
+      ],
+      "identifiers": [
+        {
+          "issuer": "GeoNames",
+          "value": "1147290",
+          "url": "https://www.geonames.org/1147290/balkh.html",
+          "match": "exact"
+        }
+      ],
+      "position": {
+        "latitude": 36.75635,
+        "longitude": 66.8972,
+        "precision": "approximate"
+      }
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "region-anatolia",
+      "type": "Region",
+      "kinds": [
+        "land"
+      ],
+      "label": "Anatolia",
+      "summary": "The land called Rum, peaceful and prosperous under the Seljuqs when Rumi’s family reached it – hence his surname Rumi.",
+      "sourceIds": [
+        "src-britannica-rumi"
+      ],
+      "names": [
+        {
+          "name": "Rūm",
+          "language": "en",
+          "kind": "alternative",
+          "sourceIds": [
+            "src-britannica-rumi"
+          ]
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "id": "relation-rumi-author-of-masnavi",
+      "from": "person-rumi",
+      "to": "work-masnavi",
+      "type": "authorOf",
+      "directionality": "directed",
+      "label": "Poet",
+      "sourceIds": [
+        "src-britannica-rumi",
+        "src-iranica-rumi-teachings"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-rumi-author-of-divan-e-shams",
+      "from": "person-rumi",
+      "to": "work-divan-e-shams",
+      "type": "authorOf",
+      "directionality": "directed",
+      "label": "Poet",
+      "sourceIds": [
+        "src-britannica-rumi"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-rumi-author-of-fihi-ma-fihi",
+      "from": "person-rumi",
+      "to": "work-fihi-ma-fihi",
+      "type": "authorOf",
+      "directionality": "directed",
+      "label": "Author",
+      "sourceIds": [
+        "src-iranica-rumi-teachings",
+        "src-britannica-rumi"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "note": "The talks were noted down by students and friends of his circle, not written by Rumi himself.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-hosam-al-din-chalabi-commissioner-of-masnavi",
+      "from": "person-hosam-al-din-chalabi",
+      "to": "work-masnavi",
+      "type": "commissionerOf",
+      "directionality": "directed",
+      "label": "Asked for",
+      "sourceIds": [
+        "src-britannica-rumi",
+        "src-iranica-hosam-al-din-calabi"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "note": "Hosam al-Din asked Rumi to compose a poem after the model of Sanai and Attar, then wrote the Masnavi down as Rumi dictated it and edited it with him (Iranica, after Sepahsalar).",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-shams-of-tabriz-teacher-of-rumi",
+      "from": "person-shams-of-tabriz",
+      "to": "person-rumi",
+      "type": "teacherOf",
+      "directionality": "directed",
+      "label": "Mentor of",
+      "sourceIds": [
+        "src-iranica-rumi-teachings",
+        "src-iranica-hosam-al-din-calabi"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-baha-al-din-walad-parent-of-rumi",
+      "from": "person-baha-al-din-walad",
+      "to": "person-rumi",
+      "type": "parentOf",
+      "directionality": "directed",
+      "label": "Father of",
+      "sourceIds": [
+        "src-britannica-rumi"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-rumi-parent-of-sultan-walad",
+      "from": "person-rumi",
+      "to": "person-sultan-walad",
+      "type": "parentOf",
+      "directionality": "directed",
+      "label": "Father of",
+      "sourceIds": [
+        "src-britannica-rumi"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-rumi-successor-of-baha-al-din-walad",
+      "from": "person-rumi",
+      "to": "person-baha-al-din-walad",
+      "type": "successorOf",
+      "directionality": "directed",
+      "label": "Succeeded as teacher",
+      "sourceIds": [
+        "src-britannica-rumi"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "time": {
+        "kind": "occurrence",
+        "at": {
+          "frame": "calendar",
+          "era": "commonEra",
+          "year": 1231
+        }
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-hosam-al-din-chalabi-successor-of-rumi",
+      "from": "person-hosam-al-din-chalabi",
+      "to": "person-rumi",
+      "type": "successorOf",
+      "directionality": "directed",
+      "label": "Succeeded as shaikh",
+      "sourceIds": [
+        "src-iranica-hosam-al-din-calabi",
+        "src-britannica-rumi"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "time": {
+        "kind": "period",
+        "start": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 1273
+          }
+        },
+        "end": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 1284
+          }
+        },
+        "continuity": "notAsserted"
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-sultan-walad-successor-of-hosam-al-din-chalabi",
+      "from": "person-sultan-walad",
+      "to": "person-hosam-al-din-chalabi",
+      "type": "successorOf",
+      "directionality": "directed",
+      "label": "Succeeded as shaikh",
+      "sourceIds": [
+        "src-iranica-hosam-al-din-calabi",
+        "src-britannica-rumi"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "time": {
+        "kind": "occurrence",
+        "at": {
+          "frame": "calendar",
+          "era": "commonEra",
+          "year": 1284
+        }
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-rumi-born-in-balkh-city",
+      "from": "person-rumi",
+      "to": "place-balkh-city",
+      "type": "bornIn",
+      "directionality": "directed",
+      "label": "Born in",
+      "sourceIds": [
+        "src-britannica-rumi"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-rumi-died-in-konya",
+      "from": "person-rumi",
+      "to": "place-konya",
+      "type": "diedIn",
+      "directionality": "directed",
+      "label": "Died in",
+      "sourceIds": [
+        "src-britannica-rumi"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-rumi-lived-in-konya",
+      "from": "person-rumi",
+      "to": "place-konya",
+      "type": "livedIn",
+      "directionality": "directed",
+      "label": "Lived in",
+      "sourceIds": [
+        "src-britannica-rumi"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "time": {
+        "kind": "period",
+        "start": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 1228
+          }
+        },
+        "end": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 1273
+          }
+        },
+        "continuity": "notAsserted"
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-hosam-al-din-chalabi-born-in-konya",
+      "from": "person-hosam-al-din-chalabi",
+      "to": "place-konya",
+      "type": "bornIn",
+      "directionality": "directed",
+      "label": "Born in",
+      "sourceIds": [
+        "src-iranica-hosam-al-din-calabi"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-rumi-participant-in-rumi-meets-shams",
+      "from": "person-rumi",
+      "to": "event-rumi-meets-shams",
+      "type": "participantIn",
+      "directionality": "directed",
+      "label": "Took part in",
+      "sourceIds": [
+        "src-britannica-rumi"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-shams-of-tabriz-participant-in-rumi-meets-shams",
+      "from": "person-shams-of-tabriz",
+      "to": "event-rumi-meets-shams",
+      "type": "participantIn",
+      "directionality": "directed",
+      "label": "Took part in",
+      "sourceIds": [
+        "src-britannica-rumi"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-rumi-meets-shams-took-place-in-konya",
+      "from": "event-rumi-meets-shams",
+      "to": "place-konya",
+      "type": "tookPlaceIn",
+      "directionality": "directed",
+      "label": "Took place in",
+      "sourceIds": [
+        "src-britannica-rumi"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-konya-capital-of-anatolia",
+      "from": "place-konya",
+      "to": "region-anatolia",
+      "type": "capitalOf",
+      "directionality": "directed",
+      "label": "Capital of",
+      "sourceIds": [
+        "src-britannica-rumi"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "note": "Britannica calls Konya the capital of the Seljuq realm in Anatolia when Rumi’s family came there.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    }
+  ],
+  "events": [],
+  "media": []
+}

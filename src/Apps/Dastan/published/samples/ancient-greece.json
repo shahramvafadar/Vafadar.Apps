@@ -20,8 +20,8 @@
     "localDemoAllowed": true,
     "publicReleaseApproved": true,
     "revision": {
-      "number": 2,
-      "publishedAt": "2026-12-01"
+      "number": 3,
+      "publishedAt": "2026-12-03"
     },
     "history": [
       {
@@ -35,6 +35,433 @@
         "publishedAt": "2026-12-01",
         "note": "The collection names the subject it is entered from on the start of the site (D-109).",
         "changes": []
+      },
+      {
+        "number": 3,
+        "publishedAt": "2026-12-03",
+        "note": "Completed from further sources (plan of the whole content, phase 3): new records, years, positions and quotes, and the titles and summaries of phase 1; on the owner's decision L5, not read against its sources statement by statement.",
+        "changes": [
+          {
+            "kind": "added",
+            "record": "src-britannica-antigonus-i-monophthalmus",
+            "recordKind": "source",
+            "label": "Antigonus I Monophthalmus – Britannica",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "src-web-antigonus-i",
+            "recordKind": "source",
+            "label": "Antigonus I – World History Encyclopedia",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "src-web-themistocles",
+            "recordKind": "source",
+            "label": "Themistocles – World History Encyclopedia",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "src-web-socrates",
+            "recordKind": "source",
+            "label": "Socrates – World History Encyclopedia",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "src-web-battle-of-pydna",
+            "recordKind": "source",
+            "label": "Battle of Pydna – World History Encyclopedia",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "src-web-minoan-civilization",
+            "recordKind": "source",
+            "label": "Minoan Civilization – World History Encyclopedia",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "src-web-mycenaean-civilization",
+            "recordKind": "source",
+            "label": "Mycenaean Civilization – World History Encyclopedia",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "src-web-greek-dark-age",
+            "recordKind": "source",
+            "label": "Greek Dark Age – World History Encyclopedia",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "src-web-homer",
+            "recordKind": "source",
+            "label": "Homer – World History Encyclopedia",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "src-web-plato",
+            "recordKind": "source",
+            "label": "Plato – World History Encyclopedia",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "src-web-aristotle",
+            "recordKind": "source",
+            "label": "Aristotle – World History Encyclopedia",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "src-pleiades-589872",
+            "recordKind": "source",
+            "label": "Pleiades: Knosos/Col. Iulia Nobilis Cnosos",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "src-pleiades-570491",
+            "recordKind": "source",
+            "label": "Pleiades: Mycenae",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "src-pleiades-501625",
+            "recordKind": "source",
+            "label": "Pleiades: Stageira",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "src-livius-person-pisistratus",
+            "recordKind": "source",
+            "label": "Pisistratus – Livius",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "src-livius-person-hippias",
+            "recordKind": "source",
+            "label": "Hippias – Livius",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "src-livius-person-miltiades",
+            "recordKind": "source",
+            "label": "Miltiades – Livius",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "src-livius-person-atossa",
+            "recordKind": "source",
+            "label": "Atossa (Livius) – Livius",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "src-livius-person-xerxes-i",
+            "recordKind": "source",
+            "label": "Xerxes I (Livius) – Livius",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "src-livius-person-darius-iii-codomannus",
+            "recordKind": "source",
+            "label": "Darius III Codomannus – Livius",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "src-livius-person-mardonius",
+            "recordKind": "source",
+            "label": "Mardonius – Livius",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "person-pisistratus",
+            "recordKind": "entity",
+            "label": "Pisistratus",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "person-hippias",
+            "recordKind": "entity",
+            "label": "Hippias",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "person-miltiades",
+            "recordKind": "entity",
+            "label": "Miltiades",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "person-xerxes-i",
+            "recordKind": "entity",
+            "label": "Xerxes I",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "person-darius-iii",
+            "recordKind": "entity",
+            "label": "Darius III",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "person-mardonius",
+            "recordKind": "entity",
+            "label": "Mardonius",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "period-minoan",
+            "recordKind": "entity",
+            "label": "The Minoan civilization",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "period-mycenaean",
+            "recordKind": "entity",
+            "label": "The Mycenaean civilization",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "period-greek-dark-age",
+            "recordKind": "entity",
+            "label": "The Greek Dark Age",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "place-knossos",
+            "recordKind": "entity",
+            "label": "Knossos",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "place-mycenae",
+            "recordKind": "entity",
+            "label": "Mycenae",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "place-stagira",
+            "recordKind": "entity",
+            "label": "Stagira",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "person-homer",
+            "recordKind": "entity",
+            "label": "Homer",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "work-iliad",
+            "recordKind": "entity",
+            "label": "The Iliad",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "work-odyssey",
+            "recordKind": "entity",
+            "label": "The Odyssey",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "person-plato",
+            "recordKind": "entity",
+            "label": "Plato",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "person-aristotle",
+            "recordKind": "entity",
+            "label": "Aristotle",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "university-academy",
+            "recordKind": "entity",
+            "label": "The Academy",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "university-lyceum",
+            "recordKind": "entity",
+            "label": "The Lyceum",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "relation-antigonus-i-member-of-antigonid",
+            "recordKind": "relation",
+            "label": "Member of the house",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "relation-demetrius-i-member-of-antigonid",
+            "recordKind": "relation",
+            "label": "Member of the house",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "relation-antigonus-ii-member-of-antigonid",
+            "recordKind": "relation",
+            "label": "Member of the house",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "relation-antigonus-i-founder-of-antigonid",
+            "recordKind": "relation",
+            "label": "Founder of",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "relation-expulsion-of-hippias-took-place-in-athens",
+            "recordKind": "relation",
+            "label": "Took place in",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "relation-death-of-socrates-took-place-in-athens",
+            "recordKind": "relation",
+            "label": "Took place in",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "relation-battle-of-pydna-took-place-in-pydna",
+            "recordKind": "relation",
+            "label": "Took place in",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "relation-themistocles-participant-in-silver-of-laurion",
+            "recordKind": "relation",
+            "label": "Took part in",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "relation-minoan-took-place-in-knossos",
+            "recordKind": "relation",
+            "label": "Took place in",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "relation-mycenaean-took-place-in-mycenae",
+            "recordKind": "relation",
+            "label": "Took place in",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "relation-homer-author-of-iliad",
+            "recordKind": "relation",
+            "label": "Poet",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "relation-homer-author-of-odyssey",
+            "recordKind": "relation",
+            "label": "Poet",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "relation-socrates-teacher-of-plato",
+            "recordKind": "relation",
+            "label": "Teacher of",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "relation-plato-teacher-of-aristotle",
+            "recordKind": "relation",
+            "label": "Teacher of",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "relation-aristotle-teacher-of-alexander-iii",
+            "recordKind": "relation",
+            "label": "Teacher of",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "relation-plato-founder-of-academy",
+            "recordKind": "relation",
+            "label": "Founder of",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "relation-aristotle-founder-of-lyceum",
+            "recordKind": "relation",
+            "label": "Founder of",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "relation-aristotle-studied-at-academy",
+            "recordKind": "relation",
+            "label": "Studied at",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "relation-academy-located-in-athens",
+            "recordKind": "relation",
+            "label": "Seat",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "relation-lyceum-located-in-athens",
+            "recordKind": "relation",
+            "label": "Seat",
+            "spoilerLevel": 0
+          }
+        ]
       }
     ]
   },
@@ -309,7 +736,49 @@
       "label": "Pisistratus",
       "summary": "Tyrant of Athens from about 545 to 528/527 BCE, whose sons Hipparchus and Hippias followed him.",
       "sourceIds": [
-        "src-livius-place-athens"
+        "src-livius-place-athens",
+        "src-livius-person-pisistratus"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 528
+            },
+            "latest": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 527
+            }
+          },
+          "sourceIds": [
+            "src-livius-person-pisistratus"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "person-hippias",
+      "type": "Person",
+      "kinds": [
+        "ruler"
+      ],
+      "label": "Hippias",
+      "summary": "Son of Pisistratus, tyrant of Athens, expelled in 510 BCE; the Persians tried to bring him back in 490.",
+      "sourceIds": [
+        "src-livius-place-athens",
+        "src-livius-person-hippias"
       ],
       "spoilerLevel": 0,
       "facts": [
@@ -325,31 +794,46 @@
             "kind": "unknown"
           }
         }
-      ]
-    },
-    {
-      "id": "person-hippias",
-      "type": "Person",
-      "kinds": [
-        "ruler"
       ],
-      "label": "Hippias",
-      "summary": "Son of Pisistratus, tyrant of Athens, expelled in 510 BCE; the Persians tried to bring him back in 490.",
-      "sourceIds": [
-        "src-livius-place-athens"
-      ],
-      "spoilerLevel": 0,
-      "facts": [
+      "dated": [
         {
-          "fact": "born",
+          "key": "person-hippias-tyranny",
+          "label": "Tyrant of Athens",
+          "summary": "He followed his father in 528 or 527 BCE and was expelled in 510.",
           "time": {
-            "kind": "unknown"
-          }
-        },
-        {
-          "fact": "died",
-          "time": {
-            "kind": "unknown"
+            "kind": "period",
+            "start": {
+              "state": "between",
+              "earliest": {
+                "frame": "calendar",
+                "era": "beforeCommonEra",
+                "year": 528
+              },
+              "latest": {
+                "frame": "calendar",
+                "era": "beforeCommonEra",
+                "year": 527
+              }
+            },
+            "end": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "beforeCommonEra",
+                "year": 510
+              }
+            },
+            "continuity": "notAsserted"
+          },
+          "sourceIds": [
+            "src-livius-person-hippias"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "reviewed",
+          "review": {
+            "by": "Shahram Vafadar",
+            "on": "2026-12-03",
+            "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
           }
         }
       ]
@@ -363,21 +847,39 @@
       "label": "Miltiades",
       "summary": "The Athenian commander who led the Athenians to victory over the Persians at Marathon in 490 BCE.",
       "sourceIds": [
-        "src-livius-place-athens"
+        "src-livius-place-athens",
+        "src-livius-person-miltiades"
       ],
       "spoilerLevel": 0,
       "facts": [
         {
           "fact": "born",
           "time": {
-            "kind": "unknown"
-          }
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 555,
+              "approximate": true
+            }
+          },
+          "sourceIds": [
+            "src-livius-person-miltiades"
+          ]
         },
         {
           "fact": "died",
           "time": {
-            "kind": "unknown"
-          }
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 489
+            }
+          },
+          "sourceIds": [
+            "src-livius-person-miltiades"
+          ]
         }
       ]
     },
@@ -883,21 +1385,42 @@
       "label": "Xerxes I",
       "summary": "The Persian king who invaded Greece in 480 BCE, sacked Athens and lost his fleet at Salamis.",
       "sourceIds": [
-        "src-livius-place-athens"
+        "src-livius-place-athens",
+        "src-livius-person-atossa",
+        "src-livius-person-xerxes-i"
       ],
       "spoilerLevel": 0,
       "facts": [
         {
           "fact": "born",
           "time": {
-            "kind": "unknown"
-          }
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 520,
+              "approximate": true
+            }
+          },
+          "sourceIds": [
+            "src-livius-person-atossa",
+            "src-livius-person-xerxes-i"
+          ]
         },
         {
           "fact": "died",
           "time": {
-            "kind": "unknown"
-          }
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 465
+            }
+          },
+          "sourceIds": [
+            "src-livius-person-atossa",
+            "src-livius-person-xerxes-i"
+          ]
         }
       ]
     },
@@ -910,7 +1433,8 @@
       "label": "Darius III",
       "summary": "The Persian king defeated by Alexander at Issus and Gaugamela.",
       "sourceIds": [
-        "src-livius-person-alexander-the-great"
+        "src-livius-person-alexander-the-great",
+        "src-livius-person-darius-iii-codomannus"
       ],
       "spoilerLevel": 0,
       "names": [
@@ -930,8 +1454,16 @@
         {
           "fact": "died",
           "time": {
-            "kind": "unknown"
-          }
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 330
+            }
+          },
+          "sourceIds": [
+            "src-livius-person-darius-iii-codomannus"
+          ]
         }
       ]
     },
@@ -944,7 +1476,8 @@
       "label": "Mardonius",
       "summary": "The Persian commander in Europe who took Athens again in 479 BCE and was defeated at Plataea.",
       "sourceIds": [
-        "src-livius-place-athens"
+        "src-livius-place-athens",
+        "src-livius-person-mardonius"
       ],
       "spoilerLevel": 0,
       "facts": [
@@ -957,8 +1490,16 @@
         {
           "fact": "died",
           "time": {
-            "kind": "unknown"
-          }
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 479
+            }
+          },
+          "sourceIds": [
+            "src-livius-person-mardonius"
+          ]
         }
       ]
     },
@@ -1940,6 +2481,502 @@
           }
         }
       ]
+    },
+    {
+      "id": "period-minoan",
+      "type": "Period",
+      "kinds": [
+        "culture"
+      ],
+      "label": "The Minoan civilization",
+      "summary": "The Bronze Age culture of Crete, named by Arthur Evans after the legendary king Minos, with its palaces at Knossos, Phaistos, Malia and Zakros; most of its sites burned about 1450 BCE, Knossos perhaps a century later.",
+      "sourceIds": [
+        "src-web-minoan-civilization",
+        "src-web-greek-dark-age"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "Minoan Crete",
+          "language": "en",
+          "kind": "alternative"
+        }
+      ],
+      "facts": [
+        {
+          "fact": "began",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 2000,
+              "approximate": true
+            }
+          }
+        },
+        {
+          "fact": "ended",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 1450,
+              "approximate": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "period-mycenaean",
+      "type": "Period",
+      "kinds": [
+        "culture"
+      ],
+      "label": "The Mycenaean civilization",
+      "summary": "The Late Bronze Age culture of mainland Greece, named after its chief city Mycenae and at its height from the fifteenth to the thirteenth century BCE; it took over Knossos and Crete and declined in stages from about 1230 BCE until its sites had become villages by about 1100.",
+      "sourceIds": [
+        "src-web-mycenaean-civilization",
+        "src-web-greek-dark-age"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "began",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 1700,
+              "approximate": true
+            }
+          }
+        },
+        {
+          "fact": "ended",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 1100,
+              "approximate": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "period-greek-dark-age",
+      "type": "Period",
+      "kinds": [
+        "era"
+      ],
+      "label": "The Greek Dark Age",
+      "summary": "A modern name for the centuries after the Bronze Age collapse, when the Mycenaean palaces fell and Linear B writing was lost, so that no written record of the time survives; it gave way to the Archaic period in the eighth century BCE.",
+      "sourceIds": [
+        "src-web-greek-dark-age"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "began",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 1200,
+              "approximate": true
+            }
+          }
+        },
+        {
+          "fact": "ended",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 800,
+              "approximate": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "place-knossos",
+      "type": "Place",
+      "kinds": [
+        "city"
+      ],
+      "label": "Knossos",
+      "summary": "The largest palace site of Minoan Crete, excavated by Arthur Evans from 1900; later held by the Mycenaeans.",
+      "sourceIds": [
+        "src-web-minoan-civilization",
+        "src-web-mycenaean-civilization",
+        "src-pleiades-589872"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "Knosos",
+          "language": "en",
+          "kind": "alternative"
+        }
+      ],
+      "position": {
+        "latitude": 35.297847,
+        "longitude": 25.163106,
+        "precision": "approximate"
+      },
+      "facts": [
+        {
+          "fact": "partOf",
+          "entityId": "subject-ancient-greece"
+        }
+      ]
+    },
+    {
+      "id": "place-mycenae",
+      "type": "Place",
+      "kinds": [
+        "city",
+        "fortress"
+      ],
+      "label": "Mycenae",
+      "summary": "The citadel of the Argolid after which the Mycenaean civilization is named, with its tholos tombs and the Lion Gate; by tradition the home of Agamemnon.",
+      "sourceIds": [
+        "src-web-mycenaean-civilization",
+        "src-pleiades-570491"
+      ],
+      "spoilerLevel": 0,
+      "position": {
+        "latitude": 37.7275368027941,
+        "longitude": 22.753833876518886,
+        "precision": "approximate"
+      },
+      "facts": [
+        {
+          "fact": "partOf",
+          "entityId": "subject-ancient-greece"
+        }
+      ]
+    },
+    {
+      "id": "place-stagira",
+      "type": "Place",
+      "kinds": [
+        "city"
+      ],
+      "label": "Stagira",
+      "summary": "A town on the border of Macedonia, the birthplace of Aristotle.",
+      "sourceIds": [
+        "src-web-aristotle",
+        "src-pleiades-501625"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "Stageira",
+          "language": "en",
+          "kind": "alternative"
+        }
+      ],
+      "position": {
+        "latitude": 40.591786917623004,
+        "longitude": 23.79532778498626,
+        "precision": "approximate"
+      },
+      "facts": [
+        {
+          "fact": "partOf",
+          "entityId": "subject-ancient-greece"
+        }
+      ]
+    },
+    {
+      "id": "person-homer",
+      "type": "Person",
+      "kinds": [
+        "poet"
+      ],
+      "label": "Homer",
+      "summary": "The epic poet to whom the Iliad and the Odyssey are ascribed, usually placed about 750 BCE; no source of his own time speaks of him, several places claimed to be his birthplace, and whether one poet composed both works is debated.",
+      "sourceIds": [
+        "src-web-homer"
+      ],
+      "spoilerLevel": 0,
+      "dated": [
+        {
+          "key": "person-homer-active",
+          "label": "Active by the usual dating",
+          "summary": "The usual dating of Homer; no source of his own time exists, and his person is a matter of debate.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 750,
+              "approximate": true
+            }
+          },
+          "sourceIds": [
+            "src-web-homer"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "reviewed",
+          "review": {
+            "by": "Shahram Vafadar",
+            "on": "2026-12-03",
+            "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+          }
+        }
+      ],
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          },
+          "sourceIds": [
+            "src-web-homer"
+          ]
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "unknown"
+          },
+          "sourceIds": [
+            "src-web-homer"
+          ]
+        },
+        {
+          "fact": "knownFor",
+          "text": "The poet of the Iliad and the Odyssey."
+        }
+      ]
+    },
+    {
+      "id": "work-iliad",
+      "type": "Work",
+      "kinds": [
+        "poem"
+      ],
+      "label": "The Iliad",
+      "summary": "Homer’s epic of the anger of Achilles in the tenth year of the Trojan War, in 24 books.",
+      "sourceIds": [
+        "src-web-homer"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "creator",
+          "entityId": "person-homer"
+        }
+      ]
+    },
+    {
+      "id": "work-odyssey",
+      "type": "Work",
+      "kinds": [
+        "poem"
+      ],
+      "label": "The Odyssey",
+      "summary": "Homer’s epic of the journey home of Odysseus after the Trojan War, in 24 books.",
+      "sourceIds": [
+        "src-web-homer"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "creator",
+          "entityId": "person-homer"
+        }
+      ]
+    },
+    {
+      "id": "person-plato",
+      "type": "Person",
+      "kinds": [
+        "philosopher"
+      ],
+      "label": "Plato",
+      "summary": "Athenian philosopher, student of Socrates, author of the Dialogues and founder of the Academy; born in 428/427 BCE by the traditional date or in 424/423 by the reckoning of Robin Waterfield, and died in 348/347.",
+      "sourceIds": [
+        "src-web-plato"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "Aristocles",
+          "language": "en",
+          "kind": "alternative",
+          "sourceIds": [
+            "src-web-plato"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 428
+            },
+            "latest": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 423
+            }
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 348
+            },
+            "latest": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 347
+            }
+          }
+        },
+        {
+          "fact": "knownFor",
+          "text": "The Dialogues and the Academy."
+        }
+      ]
+    },
+    {
+      "id": "person-aristotle",
+      "type": "Person",
+      "kinds": [
+        "philosopher"
+      ],
+      "label": "Aristotle",
+      "summary": "Greek philosopher of Stagira, 384 to 322 BCE, who studied at Plato’s Academy for twenty years, tutored the young Alexander from 343 BCE and founded the Lyceum at Athens in 335.",
+      "sourceIds": [
+        "src-web-aristotle"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "Aristotle of Stagira",
+          "language": "en",
+          "kind": "alternative"
+        }
+      ],
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 384
+            }
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 322
+            }
+          }
+        },
+        {
+          "fact": "birthPlace",
+          "entityId": "place-stagira"
+        },
+        {
+          "fact": "knownFor",
+          "text": "Systematic study of almost every field of knowledge."
+        }
+      ]
+    },
+    {
+      "id": "university-academy",
+      "type": "University",
+      "kinds": [
+        "university"
+      ],
+      "label": "The Academy",
+      "summary": "Plato’s school in a wooded garden near Athens, traditionally called the first university of the West; after his death it passed to his nephew Speusippus.",
+      "sourceIds": [
+        "src-web-plato"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "Plato’s Academy",
+          "language": "en",
+          "kind": "alternative"
+        }
+      ],
+      "facts": [
+        {
+          "fact": "founded",
+          "time": {
+            "kind": "unknown"
+          },
+          "sourceIds": [
+            "src-web-plato"
+          ]
+        },
+        {
+          "fact": "seat",
+          "entityId": "place-athens"
+        }
+      ]
+    },
+    {
+      "id": "university-lyceum",
+      "type": "University",
+      "kinds": [
+        "university"
+      ],
+      "label": "The Lyceum",
+      "summary": "The school Aristotle set up at Athens on his return in 335 BCE, a rival of Plato’s Academy.",
+      "sourceIds": [
+        "src-web-aristotle"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "founded",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 335
+            }
+          }
+        },
+        {
+          "fact": "seat",
+          "entityId": "place-athens"
+        }
+      ]
     }
   ],
   "relations": [
@@ -2317,7 +3354,8 @@
       "directionality": "directed",
       "label": "Member of the house",
       "sourceIds": [
-        "src-livius-dynasty-antigonids"
+        "src-livius-dynasty-antigonids",
+        "src-britannica-antigonus-i-monophthalmus"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -2381,7 +3419,8 @@
       "directionality": "directed",
       "label": "Member of the house",
       "sourceIds": [
-        "src-livius-dynasty-antigonids"
+        "src-livius-dynasty-antigonids",
+        "src-web-antigonus-i"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -2445,7 +3484,8 @@
       "directionality": "directed",
       "label": "Member of the house",
       "sourceIds": [
-        "src-livius-dynasty-antigonids"
+        "src-livius-dynasty-antigonids",
+        "src-web-antigonus-i"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -2723,7 +3763,8 @@
       "directionality": "directed",
       "label": "Founder of",
       "sourceIds": [
-        "src-livius-dynasty-antigonids"
+        "src-livius-dynasty-antigonids",
+        "src-britannica-antigonus-i-monophthalmus"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -2833,7 +3874,8 @@
       "directionality": "directed",
       "label": "Took place in",
       "sourceIds": [
-        "src-livius-place-athens"
+        "src-livius-place-athens",
+        "src-livius-person-hippias"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -3264,7 +4306,8 @@
       "directionality": "directed",
       "label": "Took place in",
       "sourceIds": [
-        "src-livius-place-athens"
+        "src-livius-place-athens",
+        "src-web-socrates"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -3576,7 +4619,8 @@
       "label": "Took place in",
       "sourceIds": [
         "src-livius-battle-pydna-168-bce",
-        "src-livius-dynasty-antigonids"
+        "src-livius-dynasty-antigonids",
+        "src-web-battle-of-pydna"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -3711,7 +4755,8 @@
       "directionality": "directed",
       "label": "Took part in",
       "sourceIds": [
-        "src-livius-person-themistocles"
+        "src-livius-person-themistocles",
+        "src-web-themistocles"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -3724,9 +4769,347 @@
         "kind": "outside_the_story",
         "eventIds": []
       }
+    },
+    {
+      "id": "relation-minoan-took-place-in-knossos",
+      "from": "period-minoan",
+      "to": "place-knossos",
+      "type": "tookPlaceIn",
+      "directionality": "directed",
+      "label": "Took place in",
+      "sourceIds": [
+        "src-web-minoan-civilization"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-mycenaean-took-place-in-mycenae",
+      "from": "period-mycenaean",
+      "to": "place-mycenae",
+      "type": "tookPlaceIn",
+      "directionality": "directed",
+      "label": "Took place in",
+      "sourceIds": [
+        "src-web-mycenaean-civilization"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-homer-author-of-iliad",
+      "from": "person-homer",
+      "to": "work-iliad",
+      "type": "authorOf",
+      "directionality": "directed",
+      "label": "Poet",
+      "sourceIds": [
+        "src-web-homer"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "note": "Ascribed to Homer; whether one poet composed both epics, and who Homer was, is debated (the Homeric question).",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-homer-author-of-odyssey",
+      "from": "person-homer",
+      "to": "work-odyssey",
+      "type": "authorOf",
+      "directionality": "directed",
+      "label": "Poet",
+      "sourceIds": [
+        "src-web-homer"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "note": "Ascribed to Homer; whether one poet composed both epics, and who Homer was, is debated (the Homeric question).",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-socrates-teacher-of-plato",
+      "from": "person-socrates",
+      "to": "person-plato",
+      "type": "teacherOf",
+      "directionality": "directed",
+      "label": "Teacher of",
+      "sourceIds": [
+        "src-web-plato"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-plato-teacher-of-aristotle",
+      "from": "person-plato",
+      "to": "person-aristotle",
+      "type": "teacherOf",
+      "directionality": "directed",
+      "label": "Teacher of",
+      "sourceIds": [
+        "src-web-aristotle"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-aristotle-teacher-of-alexander-iii",
+      "from": "person-aristotle",
+      "to": "person-alexander-iii",
+      "type": "teacherOf",
+      "directionality": "directed",
+      "label": "Teacher of",
+      "sourceIds": [
+        "src-web-aristotle"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "time": {
+        "kind": "period",
+        "start": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "beforeCommonEra",
+            "year": 343
+          }
+        },
+        "end": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "beforeCommonEra",
+            "year": 336
+          }
+        },
+        "continuity": "notAsserted"
+      },
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-plato-founder-of-academy",
+      "from": "person-plato",
+      "to": "university-academy",
+      "type": "founderOf",
+      "directionality": "directed",
+      "label": "Founder of",
+      "sourceIds": [
+        "src-web-plato"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-aristotle-founder-of-lyceum",
+      "from": "person-aristotle",
+      "to": "university-lyceum",
+      "type": "founderOf",
+      "directionality": "directed",
+      "label": "Founder of",
+      "sourceIds": [
+        "src-web-aristotle"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-aristotle-studied-at-academy",
+      "from": "person-aristotle",
+      "to": "university-academy",
+      "type": "studiedAt",
+      "directionality": "directed",
+      "label": "Studied at",
+      "sourceIds": [
+        "src-web-aristotle"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-academy-located-in-athens",
+      "from": "university-academy",
+      "to": "place-athens",
+      "type": "locatedIn",
+      "directionality": "directed",
+      "label": "Seat",
+      "sourceIds": [
+        "src-web-plato"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-lyceum-located-in-athens",
+      "from": "university-lyceum",
+      "to": "place-athens",
+      "type": "locatedIn",
+      "directionality": "directed",
+      "label": "Seat",
+      "sourceIds": [
+        "src-web-aristotle"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
     }
   ],
   "sources": [
+    {
+      "id": "src-britannica-antigonus-i-monophthalmus",
+      "title": "Antigonus I Monophthalmus – Britannica",
+      "url": "https://www.britannica.com/biography/Antigonus-I-Monophthalmus",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-web-antigonus-i",
+      "title": "Antigonus I – World History Encyclopedia",
+      "url": "https://www.worldhistory.org/Antigonus_I/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0,
+      "authors": [
+        "Donald L. Wasson"
+      ]
+    },
+    {
+      "id": "src-web-themistocles",
+      "title": "Themistocles – World History Encyclopedia",
+      "url": "https://www.worldhistory.org/Themistocles/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0,
+      "authors": [
+        "Mark Cartwright"
+      ]
+    },
+    {
+      "id": "src-web-socrates",
+      "title": "Socrates – World History Encyclopedia",
+      "url": "https://www.worldhistory.org/socrates/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0,
+      "authors": [
+        "Joshua J. Mark"
+      ]
+    },
+    {
+      "id": "src-web-battle-of-pydna",
+      "title": "Battle of Pydna – World History Encyclopedia",
+      "url": "https://www.worldhistory.org/Battle_of_Pydna/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0,
+      "authors": [
+        "Donald L. Wasson"
+      ]
+    },
     {
       "id": "src-livius-place-athens",
       "title": "Athens – Livius",
@@ -4045,6 +5428,158 @@
       "url": "https://www.britannica.com/event/Battle-of-Gaugamela",
       "kind": "scholarly_reference",
       "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-web-minoan-civilization",
+      "title": "Minoan Civilization – World History Encyclopedia",
+      "url": "https://www.worldhistory.org/Minoan_Civilization/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-02",
+      "spoilerLevel": 0,
+      "authors": [
+        "Mark Cartwright"
+      ],
+      "publishedAt": "2018-03-29"
+    },
+    {
+      "id": "src-web-mycenaean-civilization",
+      "title": "Mycenaean Civilization – World History Encyclopedia",
+      "url": "https://www.worldhistory.org/Mycenaean_Civilization/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-02",
+      "spoilerLevel": 0,
+      "authors": [
+        "Mark Cartwright"
+      ],
+      "publishedAt": "2019-10-02"
+    },
+    {
+      "id": "src-web-greek-dark-age",
+      "title": "Greek Dark Age – World History Encyclopedia",
+      "url": "https://www.worldhistory.org/Greek_Dark_Age/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-02",
+      "spoilerLevel": 0,
+      "authors": [
+        "Joshua J. Mark"
+      ],
+      "publishedAt": "2023-07-27"
+    },
+    {
+      "id": "src-web-homer",
+      "title": "Homer – World History Encyclopedia",
+      "url": "https://www.worldhistory.org/homer/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-02",
+      "spoilerLevel": 0,
+      "authors": [
+        "James Lloyd"
+      ],
+      "publishedAt": "2013-06-19"
+    },
+    {
+      "id": "src-web-plato",
+      "title": "Plato – World History Encyclopedia",
+      "url": "https://www.worldhistory.org/plato/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-02",
+      "spoilerLevel": 0,
+      "authors": [
+        "Joshua J. Mark"
+      ],
+      "publishedAt": "2023-04-03"
+    },
+    {
+      "id": "src-web-aristotle",
+      "title": "Aristotle – World History Encyclopedia",
+      "url": "https://www.worldhistory.org/aristotle/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-02",
+      "spoilerLevel": 0,
+      "authors": [
+        "Joshua J. Mark"
+      ],
+      "publishedAt": "2019-05-22"
+    },
+    {
+      "id": "src-pleiades-589872",
+      "title": "Pleiades: Knosos/Col. Iulia Nobilis Cnosos",
+      "url": "https://pleiades.stoa.org/places/589872",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-02",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-pleiades-570491",
+      "title": "Pleiades: Mycenae",
+      "url": "https://pleiades.stoa.org/places/570491",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-02",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-pleiades-501625",
+      "title": "Pleiades: Stageira",
+      "url": "https://pleiades.stoa.org/places/501625",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-02",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-livius-person-pisistratus",
+      "title": "Pisistratus – Livius",
+      "url": "https://www.livius.org/articles/person/pisistratus/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-livius-person-hippias",
+      "title": "Hippias – Livius",
+      "url": "https://www.livius.org/articles/person/hippias/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-livius-person-miltiades",
+      "title": "Miltiades – Livius",
+      "url": "https://www.livius.org/articles/person/miltiades/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-livius-person-atossa",
+      "title": "Atossa (Livius) – Livius",
+      "url": "https://www.livius.org/articles/person/atossa/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-23",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-livius-person-xerxes-i",
+      "title": "Xerxes I (Livius) – Livius",
+      "url": "https://www.livius.org/articles/person/xerxes-i/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-23",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-livius-person-darius-iii-codomannus",
+      "title": "Darius III Codomannus – Livius",
+      "url": "https://www.livius.org/articles/person/darius-iii-codomannus/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-23",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-livius-person-mardonius",
+      "title": "Mardonius – Livius",
+      "url": "https://www.livius.org/articles/person/mardonius/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
       "spoilerLevel": 0
     }
   ],

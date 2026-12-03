@@ -56,8 +56,8 @@
     "localDemoAllowed": true,
     "publicReleaseApproved": true,
     "revision": {
-      "number": 7,
-      "publishedAt": "2026-12-02"
+      "number": 8,
+      "publishedAt": "2026-12-03"
     },
     "history": [
       {
@@ -356,6 +356,55 @@
             "recordKind": "event",
             "label": "The sisters at the well",
             "spoilerLevel": 4
+          }
+        ]
+      },
+      {
+        "number": 8,
+        "publishedAt": "2026-12-03",
+        "note": "Completed from further sources (plan of the whole content, phase 3): new records, years, positions and quotes, and the titles and summaries of phase 1; on the owner's decision L5, not read against its sources statement by statement.",
+        "changes": [
+          {
+            "kind": "added",
+            "record": "character-homay-sister-of-esfandiar",
+            "recordKind": "entity",
+            "label": "Homay",
+            "spoilerLevel": 4
+          },
+          {
+            "kind": "removed",
+            "record": "character-homay",
+            "recordKind": "entity",
+            "label": "Homay",
+            "spoilerLevel": 4
+          },
+          {
+            "kind": "changed",
+            "record": "relation-03",
+            "recordKind": "relation",
+            "label": "Brother and sister",
+            "spoilerLevel": 4
+          },
+          {
+            "kind": "changed",
+            "record": "event-09",
+            "recordKind": "event",
+            "label": "The sisters at the well",
+            "spoilerLevel": 4
+          },
+          {
+            "kind": "changed",
+            "record": "event-11",
+            "recordKind": "event",
+            "label": "The death of Arjasp",
+            "spoilerLevel": 5
+          },
+          {
+            "kind": "changed",
+            "record": "event-13",
+            "recordKind": "event",
+            "label": "Return to Goshtasp",
+            "spoilerLevel": 5
           }
         ]
       }
@@ -886,7 +935,7 @@
       ]
     },
     {
-      "id": "character-homay",
+      "id": "character-homay-sister-of-esfandiar",
       "type": "Character",
       "kinds": [
         "royal"
@@ -1099,7 +1148,7 @@
     {
       "id": "relation-03",
       "from": "character-esfandiar",
-      "to": "character-homay",
+      "to": "character-homay-sister-of-esfandiar",
       "type": "siblingOf",
       "label": "Brother and sister",
       "sourceIds": [
@@ -1625,7 +1674,7 @@
       },
       "entityAssociations": [
         {
-          "entityId": "character-homay",
+          "entityId": "character-homay-sister-of-esfandiar",
           "role": "sister who knows him",
           "presence": "acts_in_selected_scenes"
         },
@@ -1730,7 +1779,7 @@
           "presence": "acts_in_selected_scenes"
         },
         {
-          "entityId": "character-homay",
+          "entityId": "character-homay-sister-of-esfandiar",
           "role": "freed sister",
           "presence": "acts_in_selected_scenes"
         },
@@ -1816,7 +1865,7 @@
           "presence": "acts_in_selected_scenes"
         },
         {
-          "entityId": "character-homay",
+          "entityId": "character-homay-sister-of-esfandiar",
           "role": "sister brought home",
           "presence": "acts_in_selected_scenes"
         },

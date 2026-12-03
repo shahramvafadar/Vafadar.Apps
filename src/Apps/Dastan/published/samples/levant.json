@@ -20,8 +20,8 @@
     "localDemoAllowed": true,
     "publicReleaseApproved": true,
     "revision": {
-      "number": 2,
-      "publishedAt": "2026-12-01"
+      "number": 3,
+      "publishedAt": "2026-12-03"
     },
     "history": [
       {
@@ -35,6 +35,804 @@
         "publishedAt": "2026-12-01",
         "note": "The collection names the subject it is entered from on the start of the site (D-109).",
         "changes": []
+      },
+      {
+        "number": 3,
+        "publishedAt": "2026-12-03",
+        "note": "Completed from further sources (plan of the whole content, phase 3): new records, years, positions and quotes, and the titles and summaries of phase 1; on the owner's decision L5, not read against its sources statement by statement.",
+        "changes": [
+          {
+            "kind": "added",
+            "record": "src-livius-place-samaria",
+            "recordKind": "source",
+            "label": "Samaria – Livius",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "src-livius-place-megiddo",
+            "recordKind": "source",
+            "label": "Megiddo – Livius",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "src-livius-people-aramaeans",
+            "recordKind": "source",
+            "label": "Aramaeans – Livius",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "src-britannica-israel-biblical-kingdom",
+            "recordKind": "source",
+            "label": "Israel (biblical kingdom) – Britannica",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "src-britannica-judah",
+            "recordKind": "source",
+            "label": "Judah – Britannica",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "src-britannica-hezekiah",
+            "recordKind": "source",
+            "label": "Hezekiah – Britannica",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "src-britannica-josiah",
+            "recordKind": "source",
+            "label": "Josiah – Britannica",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "src-britannica-zedekiah",
+            "recordKind": "source",
+            "label": "Zedekiah – Britannica",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "src-britannica-ahab",
+            "recordKind": "source",
+            "label": "Ahab – Britannica",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "src-britannica-omri",
+            "recordKind": "source",
+            "label": "Omri – Britannica",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "src-britannica-jehu",
+            "recordKind": "source",
+            "label": "Jehu – Britannica",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "src-britannica-hoshea",
+            "recordKind": "source",
+            "label": "Hoshea – Britannica",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "src-britannica-hazael",
+            "recordKind": "source",
+            "label": "Hazael – Britannica",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "src-britannica-ben-hadad-i",
+            "recordKind": "source",
+            "label": "Ben-hadad I – Britannica",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "src-britannica-aramaean",
+            "recordKind": "source",
+            "label": "Aramaean – Britannica",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "src-britannica-ugarit",
+            "recordKind": "source",
+            "label": "Ugarit – Britannica",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "src-britannica-byblos",
+            "recordKind": "source",
+            "label": "Byblos – Britannica",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "src-pleiades-678370",
+            "recordKind": "source",
+            "label": "Pleiades: Samaria/Sebaste",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "src-pleiades-668295",
+            "recordKind": "source",
+            "label": "Pleiades: Leukos Limen (Ugarit)",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "src-pleiades-26356565",
+            "recordKind": "source",
+            "label": "Pleiades: Magidû",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "src-britannica-tiglath-pileser-iii",
+            "recordKind": "source",
+            "label": "Tiglath-pileser III – Britannica",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "src-britannica-shalmaneser-v",
+            "recordKind": "source",
+            "label": "Shalmaneser V – Britannica",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "src-britannica-sennacherib",
+            "recordKind": "source",
+            "label": "Sennacherib – Britannica",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "src-livius-person-nebuchadnezzar-ii",
+            "recordKind": "source",
+            "label": "Nebuchadnezzar II – Livius",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "src-livius-person-necho-ii",
+            "recordKind": "source",
+            "label": "Necho II – Livius",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "src-britannica-thutmose-iii",
+            "recordKind": "source",
+            "label": "Thutmose III – Britannica",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "src-pleiades-678393",
+            "recordKind": "source",
+            "label": "Pleiades: Sidon/Col. Aurelia Pia",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "place-sidon",
+            "recordKind": "entity",
+            "label": "Sidon",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "place-ugarit",
+            "recordKind": "entity",
+            "label": "Ugarit",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "event-sea-people-destroy-ugarit",
+            "recordKind": "entity",
+            "label": "The Sea People destroy Ugarit",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "event-battle-of-qarqar",
+            "recordKind": "entity",
+            "label": "The battle of Qarqar",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "event-sennacherib-in-the-levant",
+            "recordKind": "entity",
+            "label": "Sennacherib in the Levant",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "event-babylonians-take-jerusalem",
+            "recordKind": "entity",
+            "label": "The Babylonians take Jerusalem",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "government-kingdom-of-israel",
+            "recordKind": "entity",
+            "label": "The kingdom of Israel",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "government-kingdom-of-judah",
+            "recordKind": "entity",
+            "label": "The kingdom of Judah",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "period-united-monarchy",
+            "recordKind": "entity",
+            "label": "The united monarchy",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "office-king-of-israel",
+            "recordKind": "entity",
+            "label": "King of Israel",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "office-king-of-judah",
+            "recordKind": "entity",
+            "label": "King of Judah",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "government-aram-damascus",
+            "recordKind": "entity",
+            "label": "Aram",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "office-king-of-damascus",
+            "recordKind": "entity",
+            "label": "King of Damascus",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "period-aramaean-kingdoms",
+            "recordKind": "entity",
+            "label": "The Aramaean kingdoms",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "person-omri",
+            "recordKind": "entity",
+            "label": "Omri",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "person-ahab",
+            "recordKind": "entity",
+            "label": "Ahab",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "person-jehu",
+            "recordKind": "entity",
+            "label": "Jehu",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "person-hoshea",
+            "recordKind": "entity",
+            "label": "Hoshea",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "person-hezekiah",
+            "recordKind": "entity",
+            "label": "Hezekiah",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "person-josiah",
+            "recordKind": "entity",
+            "label": "Josiah",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "person-zedekiah",
+            "recordKind": "entity",
+            "label": "Zedekiah",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "person-ben-hadad-i",
+            "recordKind": "entity",
+            "label": "Ben-hadad I",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "person-hazael",
+            "recordKind": "entity",
+            "label": "Hazael",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "person-shalmaneser-iii",
+            "recordKind": "entity",
+            "label": "Šalmaneser III",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "person-tiglath-pileser-iii",
+            "recordKind": "entity",
+            "label": "Tiglath-pileser III",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "person-shalmaneser-v",
+            "recordKind": "entity",
+            "label": "Šalmaneser V",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "person-sennacherib",
+            "recordKind": "entity",
+            "label": "Sennacherib",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "person-nebuchadnezzar-ii",
+            "recordKind": "entity",
+            "label": "Nebuchadnezzar II",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "person-necho-ii",
+            "recordKind": "entity",
+            "label": "Necho II",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "person-thutmose-iii",
+            "recordKind": "entity",
+            "label": "Thutmose III",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "place-samaria",
+            "recordKind": "entity",
+            "label": "Samaria",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "place-megiddo",
+            "recordKind": "entity",
+            "label": "Megiddo",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "period-golden-age-of-ugarit",
+            "recordKind": "entity",
+            "label": "The golden age of Ugarit",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "period-ugarit-under-egypt",
+            "recordKind": "entity",
+            "label": "Ugarit under Egypt",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "period-ugarit-under-the-hittites",
+            "recordKind": "entity",
+            "label": "Ugarit under the Hittites",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "period-byblos-and-the-old-kingdom",
+            "recordKind": "entity",
+            "label": "Byblos and the Old Kingdom",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "period-byblos-egyptian-dependency",
+            "recordKind": "entity",
+            "label": "Byblos under the Middle Kingdom",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "event-division-of-the-kingdom",
+            "recordKind": "entity",
+            "label": "The division of the kingdom",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "event-founding-of-samaria",
+            "recordKind": "entity",
+            "label": "The founding of Samaria",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "event-tiglath-pileser-takes-damascus",
+            "recordKind": "entity",
+            "label": "Tiglath-pileser III takes Damascus",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "event-fall-of-samaria",
+            "recordKind": "entity",
+            "label": "The fall of Samaria",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "event-death-of-josiah",
+            "recordKind": "entity",
+            "label": "The death of Josiah",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "event-thutmose-iii-conquers-canaan",
+            "recordKind": "entity",
+            "label": "Thutmose III conquers Canaan",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "event-amorites-take-byblos",
+            "recordKind": "entity",
+            "label": "The Amorites take Byblos",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "event-hyksos-at-byblos",
+            "recordKind": "entity",
+            "label": "The Hyksos at Byblos",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "object-tel-dan-stele",
+            "recordKind": "entity",
+            "label": "The Tel Dan Stele",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "object-mesha-stele",
+            "recordKind": "entity",
+            "label": "The Moabite Stone",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "relation-omri-holder-of-king-of-israel",
+            "recordKind": "relation",
+            "label": "King",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "relation-ahab-holder-of-king-of-israel",
+            "recordKind": "relation",
+            "label": "King",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "relation-jehu-holder-of-king-of-israel",
+            "recordKind": "relation",
+            "label": "King",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "relation-hoshea-holder-of-king-of-israel",
+            "recordKind": "relation",
+            "label": "King",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "relation-hezekiah-holder-of-king-of-judah",
+            "recordKind": "relation",
+            "label": "King",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "relation-josiah-holder-of-king-of-judah",
+            "recordKind": "relation",
+            "label": "King",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "relation-zedekiah-holder-of-king-of-judah",
+            "recordKind": "relation",
+            "label": "King",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "relation-ben-hadad-i-holder-of-king-of-damascus",
+            "recordKind": "relation",
+            "label": "King",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "relation-hazael-holder-of-king-of-damascus",
+            "recordKind": "relation",
+            "label": "King",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "relation-hazael-successor-of-ben-hadad-i",
+            "recordKind": "relation",
+            "label": "Successor of",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "relation-omri-parent-of-ahab",
+            "recordKind": "relation",
+            "label": "Father of",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "relation-josiah-parent-of-zedekiah",
+            "recordKind": "relation",
+            "label": "Father of",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "relation-omri-founder-of-samaria",
+            "recordKind": "relation",
+            "label": "Founder of",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "relation-samaria-capital-of-kingdom-of-israel",
+            "recordKind": "relation",
+            "label": "Capital of",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "relation-jerusalem-capital-of-kingdom-of-judah",
+            "recordKind": "relation",
+            "label": "Capital of",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "relation-damascus-capital-of-aram-damascus",
+            "recordKind": "relation",
+            "label": "Capital of",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "relation-ahab-participant-in-battle-of-qarqar",
+            "recordKind": "relation",
+            "label": "Took part in",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "relation-ben-hadad-i-participant-in-battle-of-qarqar",
+            "recordKind": "relation",
+            "label": "Took part in",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "relation-shalmaneser-iii-participant-in-battle-of-qarqar",
+            "recordKind": "relation",
+            "label": "Took part in",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "relation-tiglath-pileser-iii-participant-in-tiglath-pileser-takes-damascus",
+            "recordKind": "relation",
+            "label": "Took part in",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "relation-tiglath-pileser-takes-damascus-took-place-in-damascus",
+            "recordKind": "relation",
+            "label": "Took place in",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "relation-hoshea-participant-in-fall-of-samaria",
+            "recordKind": "relation",
+            "label": "Took part in",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "relation-shalmaneser-v-participant-in-fall-of-samaria",
+            "recordKind": "relation",
+            "label": "Took part in",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "relation-fall-of-samaria-took-place-in-samaria",
+            "recordKind": "relation",
+            "label": "Took place in",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "relation-hezekiah-participant-in-sennacherib-in-the-levant",
+            "recordKind": "relation",
+            "label": "Took part in",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "relation-sennacherib-participant-in-sennacherib-in-the-levant",
+            "recordKind": "relation",
+            "label": "Took part in",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "relation-josiah-participant-in-death-of-josiah",
+            "recordKind": "relation",
+            "label": "Took part in",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "relation-necho-ii-participant-in-death-of-josiah",
+            "recordKind": "relation",
+            "label": "Took part in",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "relation-death-of-josiah-took-place-in-megiddo",
+            "recordKind": "relation",
+            "label": "Took place in",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "relation-zedekiah-participant-in-babylonians-take-jerusalem",
+            "recordKind": "relation",
+            "label": "Took part in",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "relation-nebuchadnezzar-ii-participant-in-babylonians-take-jerusalem",
+            "recordKind": "relation",
+            "label": "Took part in",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "relation-babylonians-take-jerusalem-took-place-in-jerusalem",
+            "recordKind": "relation",
+            "label": "Took place in",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "relation-founding-of-samaria-took-place-in-samaria",
+            "recordKind": "relation",
+            "label": "Took place in",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "relation-thutmose-iii-participant-in-thutmose-iii-conquers-canaan",
+            "recordKind": "relation",
+            "label": "Took part in",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "relation-amorites-take-byblos-took-place-in-byblos",
+            "recordKind": "relation",
+            "label": "Took place in",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "relation-hyksos-at-byblos-took-place-in-byblos",
+            "recordKind": "relation",
+            "label": "Took place in",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "relation-battle-of-qarqar-during-aramaean-kingdoms",
+            "recordKind": "relation",
+            "label": "During",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "relation-tiglath-pileser-takes-damascus-during-aramaean-kingdoms",
+            "recordKind": "relation",
+            "label": "During",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "relation-fall-of-samaria-during-aramaean-kingdoms",
+            "recordKind": "relation",
+            "label": "During",
+            "spoilerLevel": 0
+          }
+        ]
       }
     ]
   },
@@ -190,7 +988,8 @@
       "summary": "A Phoenician city with a Chalcolithic village of about 4000 BCE; it revolted against the Persians in 350–346 BCE.",
       "sourceIds": [
         "src-livius-place-sidon",
-        "src-livius-people-phoenicians"
+        "src-livius-people-phoenicians",
+        "src-pleiades-678393"
       ],
       "spoilerLevel": 0,
       "facts": [
@@ -198,7 +997,12 @@
           "fact": "partOf",
           "entityId": "subject-levant"
         }
-      ]
+      ],
+      "position": {
+        "latitude": 33.5619,
+        "longitude": 35.3728,
+        "precision": "approximate"
+      }
     },
     {
       "id": "place-byblos",
@@ -236,7 +1040,9 @@
       "summary": "A Late Bronze Age port, whose society the Phoenicians continued, perhaps destroyed by the Sea People about 1175 BCE.",
       "sourceIds": [
         "src-livius-place-ugarit-ras-shamra",
-        "src-livius-people-phoenicians"
+        "src-livius-people-phoenicians",
+        "src-britannica-ugarit",
+        "src-pleiades-668295"
       ],
       "spoilerLevel": 0,
       "facts": [
@@ -244,7 +1050,22 @@
           "fact": "partOf",
           "entityId": "subject-levant"
         }
-      ]
+      ],
+      "names": [
+        {
+          "name": "Ras Shamra",
+          "language": "en",
+          "kind": "alternative",
+          "sourceIds": [
+            "src-britannica-ugarit"
+          ]
+        }
+      ],
+      "position": {
+        "latitude": 35.6079,
+        "longitude": 35.7764,
+        "precision": "approximate"
+      }
     },
     {
       "id": "place-kition",
@@ -344,9 +1165,10 @@
         "fall"
       ],
       "label": "The Sea People destroy Ugarit",
-      "summary": "In the age of the Sea People Ugarit was destroyed, perhaps by them, about 1175 BCE.",
+      "summary": "In the age of the Sea People Ugarit was destroyed, perhaps by them, about 1175 BCE; Britannica puts the end of the city soon after 1200, together with the invasion of the Sea Peoples and with earthquakes and famines.",
       "sourceIds": [
-        "src-livius-place-ugarit-ras-shamra"
+        "src-livius-place-ugarit-ras-shamra",
+        "src-britannica-ugarit"
       ],
       "spoilerLevel": 0,
       "facts": [
@@ -472,10 +1294,12 @@
         "battle"
       ],
       "label": "The battle of Qarqar",
-      "summary": "A Levantine coalition led by Hadad-Ezer of Damascus kept the Assyrians of Shalmaneser III away at Qarqar in 853 BCE.",
+      "summary": "A Levantine coalition led by Hadad-Ezer of Damascus kept the Assyrians of Shalmaneser III away at Qarqar in 853 BCE; Britannica names the armies of Hamath, Aram, Phoenicia and Israel, calls the battle indecisive and Ben-hadad I the leader of the coalition.",
       "sourceIds": [
         "src-livius-place-damascus",
-        "src-livius-place-tyre"
+        "src-livius-place-tyre",
+        "src-britannica-aramaean",
+        "src-britannica-ahab"
       ],
       "spoilerLevel": 0,
       "facts": [
@@ -531,7 +1355,8 @@
       "label": "Sennacherib in the Levant",
       "summary": "Sennacherib campaigned in the lands of Lulli of Tyre before his advance to Lachish and Jerusalem in 701 BCE.",
       "sourceIds": [
-        "src-livius-place-tyre"
+        "src-livius-place-tyre",
+        "src-britannica-hezekiah"
       ],
       "spoilerLevel": 0,
       "facts": [
@@ -582,9 +1407,11 @@
         "conquest"
       ],
       "label": "The Babylonians take Jerusalem",
-      "summary": "Jerusalem was taken in 597 BCE and, after its vassal king revolted, again in 587, when its people were deported to Babylonia.",
+      "summary": "Jerusalem was taken in 597 BCE and, after its vassal king revolted, again in 587, when its people were deported to Babylonia; Britannica gives 587/586 for the second capture, when the walls and houses were destroyed and the temple, by the biblical account Solomon’s, was sacked and burned.",
       "sourceIds": [
-        "src-livius-place-babylonian-empire"
+        "src-livius-place-babylonian-empire",
+        "src-britannica-zedekiah",
+        "src-britannica-judah"
       ],
       "spoilerLevel": 0,
       "facts": [
@@ -898,6 +1725,1739 @@
           "entityId": "place-jerusalem"
         }
       ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "government-kingdom-of-israel",
+      "type": "Government",
+      "kinds": [
+        "state"
+      ],
+      "label": "The kingdom of Israel",
+      "summary": "The northern kingdom of the Hebrew Bible, which broke away from the kingdom of Solomon after his death – about 931 BCE by the biblical reckoning in Livius, 922 in Britannica – and ended when Assyria took Samaria and deported its people, about 724 by Livius, 722/721 by Britannica. Its kings Omri, Ahab and Jehu are named in Moabite and Assyrian inscriptions, which called the land the House of Omri.",
+      "sourceIds": [
+        "src-britannica-israel-biblical-kingdom",
+        "src-livius-place-samaria"
+      ],
+      "names": [
+        {
+          "name": "House of Omri",
+          "language": "en",
+          "kind": "alternative",
+          "sourceIds": [
+            "src-britannica-israel-biblical-kingdom"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "fact": "founded",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 931
+            },
+            "latest": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 922
+            }
+          }
+        },
+        {
+          "fact": "dissolved",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 724,
+              "approximate": true
+            },
+            "latest": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 721
+            }
+          }
+        },
+        {
+          "fact": "seat",
+          "entityId": "place-samaria"
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "government-kingdom-of-judah",
+      "type": "Government",
+      "kinds": [
+        "state"
+      ],
+      "label": "The kingdom of Judah",
+      "summary": "The southern kingdom, ruled from Jerusalem by the house of David after the kingdom of Solomon was divided; it was an Assyrian vassal from 735 BCE and was overrun by the Babylonians in 587/586, when its temple was burned and many of its people were taken into exile.",
+      "sourceIds": [
+        "src-britannica-judah",
+        "src-britannica-israel-biblical-kingdom",
+        "src-livius-place-samaria",
+        "src-britannica-hezekiah"
+      ],
+      "facts": [
+        {
+          "fact": "founded",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 931
+            },
+            "latest": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 922
+            }
+          }
+        },
+        {
+          "fact": "dissolved",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 587
+            },
+            "latest": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 586
+            }
+          }
+        },
+        {
+          "fact": "seat",
+          "entityId": "place-jerusalem"
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "period-united-monarchy",
+      "type": "Period",
+      "kinds": [
+        "era"
+      ],
+      "label": "The united monarchy",
+      "summary": "The kingdom of Saul, David and Solomon as the Hebrew Bible tells it, which scholars date to about 1020–922 BCE by correspondences between biblical and other texts; others doubt that it existed as a state, and the archaeologist Israel Finkelstein sees David and Solomon as local chieftains around Jerusalem.",
+      "sourceIds": [
+        "src-britannica-israel-biblical-kingdom"
+      ],
+      "facts": [
+        {
+          "fact": "began",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 1020,
+              "approximate": true
+            }
+          }
+        },
+        {
+          "fact": "ended",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 922,
+              "approximate": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "office-king-of-israel",
+      "type": "Office",
+      "kinds": [
+        "kingship"
+      ],
+      "label": "King of Israel",
+      "summary": "The kingship of the northern kingdom, held after Jeroboam I by the houses of Baasha, Omri and Jehu among others, until Hoshea, the last king.",
+      "sourceIds": [
+        "src-britannica-israel-biblical-kingdom",
+        "src-britannica-hoshea"
+      ],
+      "facts": [
+        {
+          "fact": "partOf",
+          "entityId": "government-kingdom-of-israel"
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "office-king-of-judah",
+      "type": "Office",
+      "kinds": [
+        "kingship"
+      ],
+      "label": "King of Judah",
+      "summary": "The kingship of the southern kingdom, held by the house of David at Jerusalem.",
+      "sourceIds": [
+        "src-britannica-israel-biblical-kingdom",
+        "src-britannica-hezekiah"
+      ],
+      "facts": [
+        {
+          "fact": "partOf",
+          "entityId": "government-kingdom-of-judah"
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "government-aram-damascus",
+      "type": "Government",
+      "kinds": [
+        "state"
+      ],
+      "label": "Aram",
+      "summary": "The Aramaean kingdom with its capital at Damascus, held by the Aramaeans by the end of the eleventh century BCE; its kings fought Israel and led the coalition against Assyria at Qarqar, until Tiglath-pileser III took Damascus in 732.",
+      "sourceIds": [
+        "src-livius-people-aramaeans",
+        "src-britannica-aramaean",
+        "src-britannica-ben-hadad-i"
+      ],
+      "names": [
+        {
+          "name": "Aram-Damascus",
+          "language": "en",
+          "kind": "alternative"
+        }
+      ],
+      "facts": [
+        {
+          "fact": "founded",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "dissolved",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 732
+            }
+          }
+        },
+        {
+          "fact": "seat",
+          "entityId": "place-damascus"
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "office-king-of-damascus",
+      "type": "Office",
+      "kinds": [
+        "kingship"
+      ],
+      "label": "King of Damascus",
+      "summary": "The kingship of the Aramaean state of Damascus.",
+      "sourceIds": [
+        "src-britannica-hazael",
+        "src-britannica-ben-hadad-i"
+      ],
+      "facts": [
+        {
+          "fact": "partOf",
+          "entityId": "government-aram-damascus"
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "period-aramaean-kingdoms",
+      "type": "Period",
+      "kinds": [
+        "era"
+      ],
+      "label": "The Aramaean kingdoms",
+      "summary": "The city states and tribal kingdoms of Aramaic-speaking peoples in Syria – among them Bit Adini, Bit Agusi with Arpad, Hamath and Aram with Damascus – which arose after the Bronze Age collapse of the twelfth century BCE (Livius) or held Aram from the eleventh (Britannica), and were subjected by Assyria until Sargon II destroyed Hamath in 720.",
+      "sourceIds": [
+        "src-livius-people-aramaeans",
+        "src-britannica-aramaean"
+      ],
+      "facts": [
+        {
+          "fact": "began",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 1200
+            },
+            "latest": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 1001
+            }
+          }
+        },
+        {
+          "fact": "ended",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 720
+            }
+          }
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "person-omri",
+      "type": "Person",
+      "kinds": [
+        "ruler"
+      ],
+      "label": "Omri",
+      "summary": "King of Israel, 876–869 or about 884–872 BCE by the two datings Britannica gives (884–873 in Livius), who conquered Moab, allied himself with Tyre, moved the capital to Samaria and founded a dynasty that ruled some fifty years; the Moabite Stone and Assyrian texts name him.",
+      "sourceIds": [
+        "src-britannica-omri",
+        "src-britannica-israel-biblical-kingdom",
+        "src-livius-place-samaria"
+      ],
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "knownFor",
+          "text": "Founding Samaria and the house of Omri."
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "person-ahab",
+      "type": "Person",
+      "kinds": [
+        "ruler"
+      ],
+      "label": "Ahab",
+      "summary": "Son of Omri and king of Israel from 874 to about 853 BCE by the biblical reckoning; Shalmaneser III’s inscription from Kurkh names him with 2,000 chariots and 10,000 soldiers in the coalition at Qarqar in 853/852, the only mention of Israel by that name in Assyrian texts.",
+      "sourceIds": [
+        "src-britannica-ahab",
+        "src-britannica-israel-biblical-kingdom"
+      ],
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "knownFor",
+          "text": "Israel’s chariots at Qarqar."
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "person-jehu",
+      "type": "Person",
+      "kinds": [
+        "ruler"
+      ],
+      "label": "Jehu",
+      "summary": "A commander of chariots who overthrew the house of Omri and was king of Israel about 842–815 BCE; the Black Obelisk of Shalmaneser III records his tribute in 841 and calls him son of Omri.",
+      "sourceIds": [
+        "src-britannica-jehu",
+        "src-britannica-israel-biblical-kingdom"
+      ],
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "knownFor",
+          "text": "The end of the house of Omri."
+        }
+      ],
+      "names": [
+        {
+          "name": "Iaua",
+          "language": "akk",
+          "kind": "alternative",
+          "sourceIds": [
+            "src-britannica-israel-biblical-kingdom"
+          ]
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "person-hoshea",
+      "type": "Person",
+      "kinds": [
+        "ruler"
+      ],
+      "label": "Hoshea",
+      "summary": "The last king of Israel, about 732–724 BCE, whom Tiglath-pileser III claimed to have made king; when he revolted after 727, Shalmaneser V took him prisoner and besieged Samaria.",
+      "sourceIds": [
+        "src-britannica-hoshea"
+      ],
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "knownFor",
+          "text": "The last king of Israel."
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "person-hezekiah",
+      "type": "Person",
+      "kinds": [
+        "ruler"
+      ],
+      "label": "Hezekiah",
+      "summary": "Son of Ahaz and king of Judah at Jerusalem, often dated about 715–686 BCE, though the biblical and Assyrian records allow a wide range; he joined the revolt against Sennacherib, who overran Judah in 701, and had the Siloam tunnel dug to bring water into the city.",
+      "sourceIds": [
+        "src-britannica-hezekiah"
+      ],
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "knownFor",
+          "text": "The revolt against Sennacherib and the Siloam tunnel."
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "person-josiah",
+      "type": "Person",
+      "kinds": [
+        "ruler"
+      ],
+      "label": "Josiah",
+      "summary": "King of Judah from about 640 to 609 BCE, whose reform of about 621 purged the Temple of Jerusalem of foreign cults and made it the only place of sacrifice; he was killed confronting Necho II at Megiddo.",
+      "sourceIds": [
+        "src-britannica-josiah",
+        "src-livius-place-megiddo"
+      ],
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 648,
+              "approximate": true
+            }
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 609
+            }
+          }
+        },
+        {
+          "fact": "knownFor",
+          "text": "The reform that bears his name."
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "person-zedekiah",
+      "type": "Person",
+      "kinds": [
+        "ruler"
+      ],
+      "label": "Zedekiah",
+      "summary": "Son of Josiah, made king of Judah by Nebuchadnezzar in 597 BCE in place of his nephew Jehoiachin; after he revolted, Jerusalem was taken and its temple burned in 587/586, and he was blinded and taken to Babylon.",
+      "sourceIds": [
+        "src-britannica-zedekiah"
+      ],
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "knownFor",
+          "text": "The last king of Judah."
+        }
+      ],
+      "names": [
+        {
+          "name": "Mattaniah",
+          "language": "en",
+          "kind": "former",
+          "sourceIds": [
+            "src-britannica-zedekiah"
+          ]
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "person-ben-hadad-i",
+      "type": "Person",
+      "kinds": [
+        "ruler"
+      ],
+      "label": "Ben-hadad I",
+      "summary": "King of Damascus who, by Britannica’s account, led the coalition that repulsed Shalmaneser III at Qarqar in 853 BCE – Livius names Hadad-Ezer as its leader – and was murdered by Hazael.",
+      "sourceIds": [
+        "src-britannica-ben-hadad-i"
+      ],
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 841,
+              "approximate": true
+            }
+          }
+        },
+        {
+          "fact": "knownFor",
+          "text": "The coalition against Assyria at Qarqar."
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "person-hazael",
+      "type": "Person",
+      "kinds": [
+        "ruler"
+      ],
+      "label": "Hazael",
+      "summary": "King of Damascus after Ben-hadad I, whom he smothered; he took Israel’s lands east of the Jordan and withstood Shalmaneser III, who besieged Damascus without taking it. The Tel Dan inscription is generally ascribed to him.",
+      "sourceIds": [
+        "src-britannica-hazael",
+        "src-britannica-israel-biblical-kingdom"
+      ],
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "knownFor",
+          "text": "The wars of Damascus with Israel and Judah."
+        }
+      ],
+      "dated": [
+        {
+          "key": "person-hazael-active",
+          "label": "Active",
+          "summary": "Britannica says he flourished in the ninth century BCE.",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 900
+            },
+            "latest": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 801
+            }
+          },
+          "sourceIds": [
+            "src-britannica-hazael"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "reviewed",
+          "review": {
+            "by": "Shahram Vafadar",
+            "on": "2026-12-03",
+            "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+          }
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "person-shalmaneser-iii",
+      "type": "Person",
+      "kinds": [
+        "ruler"
+      ],
+      "label": "Šalmaneser III",
+      "summary": "King of Assyria from 859 to 824 BCE, who crossed the Euphrates and subjected the Aramaean states, fought the armies of Hamath, Aram, Phoenicia and Israel at Qarqar in 853 and received tribute from Jehu in 841.",
+      "sourceIds": [
+        "src-livius-people-aramaeans",
+        "src-britannica-aramaean",
+        "src-britannica-israel-biblical-kingdom"
+      ],
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "knownFor",
+          "text": "The wars with the Aramaean states and Israel."
+        }
+      ],
+      "dated": [
+        {
+          "key": "person-shalmaneser-iii-reign",
+          "label": "King of Assyria",
+          "summary": "His reign as Livius dates it.",
+          "time": {
+            "kind": "period",
+            "start": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "beforeCommonEra",
+                "year": 859
+              }
+            },
+            "end": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "beforeCommonEra",
+                "year": 824
+              }
+            },
+            "continuity": "notAsserted"
+          },
+          "sourceIds": [
+            "src-livius-people-aramaeans"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "reviewed",
+          "review": {
+            "by": "Shahram Vafadar",
+            "on": "2026-12-03",
+            "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+          }
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "person-tiglath-pileser-iii",
+      "type": "Person",
+      "kinds": [
+        "ruler"
+      ],
+      "label": "Tiglath-pileser III",
+      "summary": "King of Assyria who took Arpad in 740 BCE and Damascus in 732; his conquest of 732 left destruction layers at Dan, Hazor, Megiddo and other cities of Israel.",
+      "sourceIds": [
+        "src-britannica-aramaean",
+        "src-britannica-israel-biblical-kingdom",
+        "src-britannica-tiglath-pileser-iii"
+      ],
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "knownFor",
+          "text": "The conquest of Damascus."
+        }
+      ],
+      "dated": [
+        {
+          "key": "person-tiglath-pileser-iii-reign",
+          "label": "King of Assyria",
+          "summary": "His reign as Britannica dates it.",
+          "time": {
+            "kind": "period",
+            "start": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "beforeCommonEra",
+                "year": 745
+              }
+            },
+            "end": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "beforeCommonEra",
+                "year": 727
+              }
+            },
+            "continuity": "notAsserted"
+          },
+          "sourceIds": [
+            "src-britannica-tiglath-pileser-iii"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "reviewed",
+          "review": {
+            "by": "Shahram Vafadar",
+            "on": "2026-12-03",
+            "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+          }
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "person-shalmaneser-v",
+      "type": "Person",
+      "kinds": [
+        "ruler"
+      ],
+      "label": "Šalmaneser V",
+      "summary": "King of Assyria after Tiglath-pileser III, against whom Hoshea of Israel revolted; he took Hoshea prisoner and besieged Samaria.",
+      "sourceIds": [
+        "src-britannica-hoshea",
+        "src-britannica-shalmaneser-v"
+      ],
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "knownFor",
+          "text": "The siege of Samaria."
+        }
+      ],
+      "dated": [
+        {
+          "key": "person-shalmaneser-v-reign",
+          "label": "King of Assyria",
+          "summary": "His reign as Britannica dates it.",
+          "time": {
+            "kind": "period",
+            "start": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "beforeCommonEra",
+                "year": 726
+              }
+            },
+            "end": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "beforeCommonEra",
+                "year": 721
+              }
+            },
+            "continuity": "notAsserted"
+          },
+          "sourceIds": [
+            "src-britannica-shalmaneser-v"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "reviewed",
+          "review": {
+            "by": "Shahram Vafadar",
+            "on": "2026-12-03",
+            "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+          }
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "person-sennacherib",
+      "type": "Person",
+      "kinds": [
+        "ruler"
+      ],
+      "label": "Sennacherib",
+      "summary": "King of Assyria from 705 to 681 BCE, who put down the revolt in Palestine in 701, took 46 walled cities of Judah, besieged Lachish and received a heavy tribute from Hezekiah.",
+      "sourceIds": [
+        "src-britannica-hezekiah",
+        "src-britannica-sennacherib"
+      ],
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 681
+            }
+          },
+          "sourceIds": [
+            "src-britannica-sennacherib"
+          ]
+        },
+        {
+          "fact": "knownFor",
+          "text": "The campaign of 701 against Judah."
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "person-nebuchadnezzar-ii",
+      "type": "Person",
+      "kinds": [
+        "ruler"
+      ],
+      "label": "Nebuchadnezzar II",
+      "summary": "King of Babylon who besieged and captured Jerusalem in 597 BCE, made Zedekiah king of Judah, and took the city again after his revolt, when its walls were destroyed and its temple burned.",
+      "sourceIds": [
+        "src-britannica-zedekiah",
+        "src-livius-place-jerusalem",
+        "src-livius-person-nebuchadnezzar-ii"
+      ],
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "knownFor",
+          "text": "The destruction of Jerusalem."
+        }
+      ],
+      "dated": [
+        {
+          "key": "person-nebuchadnezzar-ii-reign",
+          "label": "King of Babylonia",
+          "summary": "His reign as Livius dates it.",
+          "time": {
+            "kind": "period",
+            "start": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "beforeCommonEra",
+                "year": 605
+              }
+            },
+            "end": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "beforeCommonEra",
+                "year": 562
+              }
+            },
+            "continuity": "notAsserted"
+          },
+          "sourceIds": [
+            "src-livius-person-nebuchadnezzar-ii"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "reviewed",
+          "review": {
+            "by": "Shahram Vafadar",
+            "on": "2026-12-03",
+            "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+          }
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "person-necho-ii",
+      "type": "Person",
+      "kinds": [
+        "ruler"
+      ],
+      "label": "Necho II",
+      "summary": "Pharaoh of Egypt who set out to aid the Assyrians after the fall of Nineveh and killed Josiah of Judah at Megiddo in 610/609 BCE.",
+      "sourceIds": [
+        "src-britannica-josiah",
+        "src-livius-place-megiddo",
+        "src-livius-person-necho-ii"
+      ],
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "knownFor",
+          "text": "The death of Josiah at Megiddo."
+        }
+      ],
+      "dated": [
+        {
+          "key": "person-necho-ii-reign",
+          "label": "Pharaoh of Egypt",
+          "summary": "His rule over Egypt.",
+          "time": {
+            "kind": "period",
+            "start": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "beforeCommonEra",
+                "year": 610
+              }
+            },
+            "end": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "beforeCommonEra",
+                "year": 595
+              }
+            },
+            "continuity": "notAsserted"
+          },
+          "sourceIds": [
+            "src-livius-person-necho-ii"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "reviewed",
+          "review": {
+            "by": "Shahram Vafadar",
+            "on": "2026-12-03",
+            "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+          }
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "person-thutmose-iii",
+      "type": "Person",
+      "kinds": [
+        "ruler"
+      ],
+      "label": "Thutmose III",
+      "summary": "King of Egypt, reigning 1479–1425 BCE, who conquered Canaan in 1457; after his conquests Megiddo was an Egyptian town for four centuries and Byblos a vassal kingdom.",
+      "sourceIds": [
+        "src-livius-place-megiddo",
+        "src-livius-place-byblos",
+        "src-britannica-thutmose-iii"
+      ],
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 1425,
+              "approximate": true
+            }
+          },
+          "sourceIds": [
+            "src-britannica-thutmose-iii"
+          ]
+        },
+        {
+          "fact": "knownFor",
+          "text": "The conquest of Canaan."
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "place-samaria",
+      "type": "Place",
+      "kinds": [
+        "capital"
+      ],
+      "label": "Samaria",
+      "summary": "The capital that Omri built for the kingdom of Israel on a hill commanding the north–south road; after Assyria took it about 724 BCE it was the capital of an Assyrian province, and Herod later renamed it Sebaste.",
+      "sourceIds": [
+        "src-livius-place-samaria",
+        "src-britannica-omri",
+        "src-pleiades-678370"
+      ],
+      "names": [
+        {
+          "name": "Šomron",
+          "language": "he",
+          "kind": "alternative",
+          "sourceIds": [
+            "src-livius-place-samaria"
+          ]
+        },
+        {
+          "name": "Sebaste",
+          "language": "en",
+          "kind": "former",
+          "sourceIds": [
+            "src-livius-place-samaria"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "fact": "partOf",
+          "entityId": "subject-levant"
+        }
+      ],
+      "position": {
+        "latitude": 32.2764,
+        "longitude": 35.1901,
+        "precision": "approximate"
+      }
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "place-megiddo",
+      "type": "Place",
+      "kinds": [
+        "city"
+      ],
+      "label": "Megiddo",
+      "summary": "A fortified city on the pass through the Carmel range on the road from Egypt to Syria: Egyptian from Thutmose III’s conquest of Canaan in 1457 BCE for more than four centuries, later a city of the kingdom of Israel, and the place where Josiah fell in 610/609.",
+      "sourceIds": [
+        "src-livius-place-megiddo",
+        "src-pleiades-26356565"
+      ],
+      "facts": [
+        {
+          "fact": "partOf",
+          "entityId": "subject-levant"
+        }
+      ],
+      "position": {
+        "latitude": 32.5838,
+        "longitude": 35.1837,
+        "precision": "approximate"
+      }
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "period-golden-age-of-ugarit",
+      "type": "Period",
+      "kinds": [
+        "era"
+      ],
+      "label": "The golden age of Ugarit",
+      "summary": "The most prosperous and best-documented age of Ugarit, from about 1450 to about 1200 BCE, with royal palaces, temples and libraries whose tablets are written in seven scripts, among them the alphabetic cuneiform invented in the city.",
+      "sourceIds": [
+        "src-britannica-ugarit"
+      ],
+      "facts": [
+        {
+          "fact": "began",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 1450,
+              "approximate": true
+            }
+          }
+        },
+        {
+          "fact": "ended",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 1200,
+              "approximate": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "period-ugarit-under-egypt",
+      "type": "Period",
+      "kinds": [
+        "era"
+      ],
+      "label": "Ugarit under Egypt",
+      "summary": "A time of Egyptian domination of Ugarit, about 1400–1350 BCE, within its golden age.",
+      "sourceIds": [
+        "src-britannica-ugarit"
+      ],
+      "facts": [
+        {
+          "fact": "began",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 1400,
+              "approximate": true
+            }
+          }
+        },
+        {
+          "fact": "ended",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 1350,
+              "approximate": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "period-ugarit-under-the-hittites",
+      "type": "Period",
+      "kinds": [
+        "era"
+      ],
+      "label": "Ugarit under the Hittites",
+      "summary": "A time of Hittite domination of Ugarit, about 1350–1200 BCE; its last king, Hammurapi, was a contemporary of the Hittite king Šuppiluliuma II.",
+      "sourceIds": [
+        "src-britannica-ugarit",
+        "src-livius-place-ugarit-ras-shamra"
+      ],
+      "facts": [
+        {
+          "fact": "began",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 1350,
+              "approximate": true
+            }
+          }
+        },
+        {
+          "fact": "ended",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 1200,
+              "approximate": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "period-byblos-and-the-old-kingdom",
+      "type": "Period",
+      "kinds": [
+        "era"
+      ],
+      "label": "Byblos and the Old Kingdom",
+      "summary": "The third millennium BCE, when Byblos grew into a city with a wide trade and sent timber, olive oil, wool, pitch and resin to the Old Kingdom of Egypt of dynasties 3 to 5, about 2675–2350 BCE, receiving papyrus, rope and grain in return.",
+      "sourceIds": [
+        "src-livius-place-byblos"
+      ],
+      "facts": [
+        {
+          "fact": "began",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 2675,
+              "approximate": true
+            }
+          }
+        },
+        {
+          "fact": "ended",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 2350,
+              "approximate": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "period-byblos-egyptian-dependency",
+      "type": "Period",
+      "kinds": [
+        "era"
+      ],
+      "label": "Byblos under the Middle Kingdom",
+      "summary": "The time of Egypt’s twelfth dynasty, when Byblos was again an Egyptian dependency and its goddess Baalat was worshipped in Egypt; the sources date the dynasty differently, Britannica 1938–1756 BCE, Livius about 2000–1780.",
+      "sourceIds": [
+        "src-britannica-byblos",
+        "src-livius-place-byblos"
+      ],
+      "facts": [
+        {
+          "fact": "began",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 2000,
+              "approximate": true
+            },
+            "latest": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 1938
+            }
+          }
+        },
+        {
+          "fact": "ended",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 1780
+            },
+            "latest": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 1756
+            }
+          }
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "event-division-of-the-kingdom",
+      "type": "Event",
+      "kinds": [
+        "founding"
+      ],
+      "label": "The division of the kingdom",
+      "summary": "According to the Bible the kingdom of Solomon split after his death: the northern tribes made Jeroboam I king of Israel, while Rehoboam kept Judah and Jerusalem. Livius gives about 931 BCE by the biblical reckoning, Britannica 922.",
+      "sourceIds": [
+        "src-livius-place-samaria",
+        "src-britannica-israel-biblical-kingdom"
+      ],
+      "facts": [
+        {
+          "fact": "happened",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 931
+            },
+            "latest": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 922
+            }
+          }
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "event-founding-of-samaria",
+      "type": "Event",
+      "kinds": [
+        "founding"
+      ],
+      "label": "The founding of Samaria",
+      "summary": "In the sixth year of his reign Omri built a new capital, Samaria, with a palace on a platform of about 180 by 90 metres on a hill; as his reign is dated differently, the year lies between 884 and 869 BCE.",
+      "sourceIds": [
+        "src-livius-place-samaria",
+        "src-britannica-omri"
+      ],
+      "facts": [
+        {
+          "fact": "happened",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 884
+            },
+            "latest": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 869
+            }
+          }
+        },
+        {
+          "fact": "where",
+          "entityId": "place-samaria"
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "event-tiglath-pileser-takes-damascus",
+      "type": "Event",
+      "kinds": [
+        "conquest",
+        "fall"
+      ],
+      "label": "Tiglath-pileser III takes Damascus",
+      "summary": "After taking Arpad in 740 BCE, Tiglath-pileser III of Assyria overthrew Damascus in 732, ending the Aramaean kingdom of Aram; his campaign of the same year left destruction layers in many cities of Israel.",
+      "sourceIds": [
+        "src-britannica-aramaean",
+        "src-britannica-israel-biblical-kingdom"
+      ],
+      "facts": [
+        {
+          "fact": "happened",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 732
+            }
+          }
+        },
+        {
+          "fact": "where",
+          "entityId": "place-damascus"
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "event-fall-of-samaria",
+      "type": "Event",
+      "kinds": [
+        "siege",
+        "fall"
+      ],
+      "label": "The fall of Samaria",
+      "summary": "When Hoshea of Israel revolted, Shalmaneser V invaded, took him prisoner and besieged Samaria for three years; its fall ended the kingdom of Israel and its people were deported to the east. Livius dates it about 724 BCE, Britannica 722/721.",
+      "sourceIds": [
+        "src-britannica-hoshea",
+        "src-livius-place-samaria",
+        "src-britannica-israel-biblical-kingdom",
+        "src-livius-place-megiddo"
+      ],
+      "facts": [
+        {
+          "fact": "happened",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 724,
+              "approximate": true
+            },
+            "latest": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 721
+            }
+          }
+        },
+        {
+          "fact": "where",
+          "entityId": "place-samaria"
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "event-death-of-josiah",
+      "type": "Event",
+      "kinds": [
+        "battle"
+      ],
+      "label": "The death of Josiah",
+      "summary": "King Josiah of Judah met the pharaoh Necho II at Megiddo, on his way to aid the Assyrians, and was slain there or mortally wounded in battle, in 610/609 BCE; the two books of the Bible tell it differently.",
+      "sourceIds": [
+        "src-livius-place-megiddo",
+        "src-britannica-josiah",
+        "src-livius-place-samaria"
+      ],
+      "facts": [
+        {
+          "fact": "happened",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 610
+            },
+            "latest": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 609
+            }
+          }
+        },
+        {
+          "fact": "where",
+          "entityId": "place-megiddo"
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "event-thutmose-iii-conquers-canaan",
+      "type": "Event",
+      "kinds": [
+        "conquest"
+      ],
+      "label": "Thutmose III conquers Canaan",
+      "summary": "In 1457 BCE the Egyptian king Thutmose III conquered Canaan and left an account of it in the temple of Karnak; Megiddo then remained an Egyptian town for more than four centuries.",
+      "sourceIds": [
+        "src-livius-place-megiddo"
+      ],
+      "facts": [
+        {
+          "fact": "happened",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 1457
+            }
+          }
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "event-amorites-take-byblos",
+      "type": "Event",
+      "kinds": [
+        "conquest"
+      ],
+      "label": "The Amorites take Byblos",
+      "summary": "When the Old Kingdom of Egypt collapsed during its sixth dynasty, about 2350–2200 BCE, the Amorites rose in the Levant and captured Byblos.",
+      "sourceIds": [
+        "src-livius-place-byblos"
+      ],
+      "facts": [
+        {
+          "fact": "happened",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 2350,
+              "approximate": true
+            },
+            "latest": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 2200,
+              "approximate": true
+            }
+          }
+        },
+        {
+          "fact": "where",
+          "entityId": "place-byblos"
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "event-hyksos-at-byblos",
+      "type": "Event",
+      "kinds": [
+        "construction"
+      ],
+      "label": "The Hyksos at Byblos",
+      "summary": "About 1700 BCE the Hyksos, who fought with horse-drawn chariots, appeared and rebuilt the city walls of Byblos.",
+      "sourceIds": [
+        "src-livius-place-byblos"
+      ],
+      "facts": [
+        {
+          "fact": "happened",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 1700,
+              "approximate": true
+            }
+          }
+        },
+        {
+          "fact": "where",
+          "entityId": "place-byblos"
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "object-tel-dan-stele",
+      "type": "Object",
+      "kinds": [
+        "inscription"
+      ],
+      "label": "The Tel Dan Stele",
+      "summary": "A fragmentary Aramaic inscription in which an Aramaean king, generally taken to be Hazael, claims to have killed a king of Israel and a king of bytdwd – read by most scholars as the house of David, by a minority as a place name.",
+      "sourceIds": [
+        "src-britannica-israel-biblical-kingdom"
+      ],
+      "facts": [
+        {
+          "fact": "created",
+          "time": {
+            "kind": "unknown"
+          }
+        }
+      ],
+      "dated": [
+        {
+          "key": "object-tel-dan-stele-found",
+          "label": "Found at Tel Dan",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1993
+            }
+          },
+          "sourceIds": [
+            "src-britannica-israel-biblical-kingdom"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "reviewed",
+          "review": {
+            "by": "Shahram Vafadar",
+            "on": "2026-12-03",
+            "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+          }
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "object-mesha-stele",
+      "type": "Object",
+      "kinds": [
+        "inscription"
+      ],
+      "label": "The Moabite Stone",
+      "summary": "The inscription of King Mesha of Moab, who took back Moabite cities from Israel that, he says, Omri had conquered; long doubted after it came to light in 1868, it is accepted as genuine by most scholars.",
+      "sourceIds": [
+        "src-britannica-israel-biblical-kingdom"
+      ],
+      "names": [
+        {
+          "name": "Mesha Stele",
+          "language": "en",
+          "kind": "alternative",
+          "sourceIds": [
+            "src-britannica-israel-biblical-kingdom"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "fact": "created",
+          "time": {
+            "kind": "unknown"
+          }
+        }
+      ],
+      "dated": [
+        {
+          "key": "object-mesha-stele-appears",
+          "label": "Comes to light",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1868
+            }
+          },
+          "sourceIds": [
+            "src-britannica-israel-biblical-kingdom"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "reviewed",
+          "review": {
+            "by": "Shahram Vafadar",
+            "on": "2026-12-03",
+            "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+          }
+        }
+      ]
     }
   ],
   "relations": [
@@ -1122,6 +3682,1043 @@
         "kind": "outside_the_story",
         "eventIds": []
       }
+    },
+    {
+      "id": "relation-omri-holder-of-king-of-israel",
+      "from": "person-omri",
+      "to": "office-king-of-israel",
+      "type": "holderOf",
+      "directionality": "directed",
+      "label": "King",
+      "sourceIds": [
+        "src-britannica-omri",
+        "src-livius-place-samaria"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "note": "Britannica gives 876–869 or about 884–872 BCE, Livius 884–873.",
+      "time": {
+        "kind": "period",
+        "start": {
+          "state": "between",
+          "earliest": {
+            "frame": "calendar",
+            "era": "beforeCommonEra",
+            "year": 884
+          },
+          "latest": {
+            "frame": "calendar",
+            "era": "beforeCommonEra",
+            "year": 876
+          }
+        },
+        "end": {
+          "state": "between",
+          "earliest": {
+            "frame": "calendar",
+            "era": "beforeCommonEra",
+            "year": 873
+          },
+          "latest": {
+            "frame": "calendar",
+            "era": "beforeCommonEra",
+            "year": 869
+          }
+        },
+        "continuity": "notAsserted"
+      },
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-ahab-holder-of-king-of-israel",
+      "from": "person-ahab",
+      "to": "office-king-of-israel",
+      "type": "holderOf",
+      "directionality": "directed",
+      "label": "King",
+      "sourceIds": [
+        "src-britannica-ahab"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "note": "The years of the reign follow the biblical reckoning.",
+      "time": {
+        "kind": "period",
+        "start": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "beforeCommonEra",
+            "year": 874
+          }
+        },
+        "end": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "beforeCommonEra",
+            "year": 853,
+            "approximate": true
+          }
+        },
+        "continuity": "notAsserted"
+      },
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-jehu-holder-of-king-of-israel",
+      "from": "person-jehu",
+      "to": "office-king-of-israel",
+      "type": "holderOf",
+      "directionality": "directed",
+      "label": "King",
+      "sourceIds": [
+        "src-britannica-jehu"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "time": {
+        "kind": "period",
+        "start": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "beforeCommonEra",
+            "year": 842,
+            "approximate": true
+          }
+        },
+        "end": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "beforeCommonEra",
+            "year": 815,
+            "approximate": true
+          }
+        },
+        "continuity": "notAsserted"
+      },
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-hoshea-holder-of-king-of-israel",
+      "from": "person-hoshea",
+      "to": "office-king-of-israel",
+      "type": "holderOf",
+      "directionality": "directed",
+      "label": "King",
+      "sourceIds": [
+        "src-britannica-hoshea"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "time": {
+        "kind": "period",
+        "start": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "beforeCommonEra",
+            "year": 732,
+            "approximate": true
+          }
+        },
+        "end": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "beforeCommonEra",
+            "year": 724,
+            "approximate": true
+          }
+        },
+        "continuity": "notAsserted"
+      },
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-hezekiah-holder-of-king-of-judah",
+      "from": "person-hezekiah",
+      "to": "office-king-of-judah",
+      "type": "holderOf",
+      "directionality": "directed",
+      "label": "King",
+      "sourceIds": [
+        "src-britannica-hezekiah"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "note": "The biblical and Assyrian records allow a wide range of other dates.",
+      "time": {
+        "kind": "period",
+        "start": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "beforeCommonEra",
+            "year": 715,
+            "approximate": true
+          }
+        },
+        "end": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "beforeCommonEra",
+            "year": 686,
+            "approximate": true
+          }
+        },
+        "continuity": "notAsserted"
+      },
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-josiah-holder-of-king-of-judah",
+      "from": "person-josiah",
+      "to": "office-king-of-judah",
+      "type": "holderOf",
+      "directionality": "directed",
+      "label": "King",
+      "sourceIds": [
+        "src-britannica-josiah"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "time": {
+        "kind": "period",
+        "start": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "beforeCommonEra",
+            "year": 640,
+            "approximate": true
+          }
+        },
+        "end": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "beforeCommonEra",
+            "year": 609
+          }
+        },
+        "continuity": "notAsserted"
+      },
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-zedekiah-holder-of-king-of-judah",
+      "from": "person-zedekiah",
+      "to": "office-king-of-judah",
+      "type": "holderOf",
+      "directionality": "directed",
+      "label": "King",
+      "sourceIds": [
+        "src-britannica-zedekiah"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "time": {
+        "kind": "period",
+        "start": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "beforeCommonEra",
+            "year": 597
+          }
+        },
+        "end": {
+          "state": "between",
+          "earliest": {
+            "frame": "calendar",
+            "era": "beforeCommonEra",
+            "year": 587
+          },
+          "latest": {
+            "frame": "calendar",
+            "era": "beforeCommonEra",
+            "year": 586
+          }
+        },
+        "continuity": "notAsserted"
+      },
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-ben-hadad-i-holder-of-king-of-damascus",
+      "from": "person-ben-hadad-i",
+      "to": "office-king-of-damascus",
+      "type": "holderOf",
+      "directionality": "directed",
+      "label": "King",
+      "sourceIds": [
+        "src-britannica-ben-hadad-i"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-hazael-holder-of-king-of-damascus",
+      "from": "person-hazael",
+      "to": "office-king-of-damascus",
+      "type": "holderOf",
+      "directionality": "directed",
+      "label": "King",
+      "sourceIds": [
+        "src-britannica-hazael"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-hazael-successor-of-ben-hadad-i",
+      "from": "person-hazael",
+      "to": "person-ben-hadad-i",
+      "type": "successorOf",
+      "directionality": "directed",
+      "label": "Successor of",
+      "sourceIds": [
+        "src-britannica-hazael"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-omri-parent-of-ahab",
+      "from": "person-omri",
+      "to": "person-ahab",
+      "type": "parentOf",
+      "directionality": "directed",
+      "label": "Father of",
+      "sourceIds": [
+        "src-britannica-omri",
+        "src-britannica-ahab"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-josiah-parent-of-zedekiah",
+      "from": "person-josiah",
+      "to": "person-zedekiah",
+      "type": "parentOf",
+      "directionality": "directed",
+      "label": "Father of",
+      "sourceIds": [
+        "src-britannica-zedekiah"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-omri-founder-of-samaria",
+      "from": "person-omri",
+      "to": "place-samaria",
+      "type": "founderOf",
+      "directionality": "directed",
+      "label": "Founder of",
+      "sourceIds": [
+        "src-livius-place-samaria",
+        "src-britannica-israel-biblical-kingdom"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-samaria-capital-of-kingdom-of-israel",
+      "from": "place-samaria",
+      "to": "government-kingdom-of-israel",
+      "type": "capitalOf",
+      "directionality": "directed",
+      "label": "Capital of",
+      "sourceIds": [
+        "src-britannica-omri",
+        "src-livius-place-samaria"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-jerusalem-capital-of-kingdom-of-judah",
+      "from": "place-jerusalem",
+      "to": "government-kingdom-of-judah",
+      "type": "capitalOf",
+      "directionality": "directed",
+      "label": "Capital of",
+      "sourceIds": [
+        "src-livius-place-jerusalem",
+        "src-britannica-hezekiah"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-damascus-capital-of-aram-damascus",
+      "from": "place-damascus",
+      "to": "government-aram-damascus",
+      "type": "capitalOf",
+      "directionality": "directed",
+      "label": "Capital of",
+      "sourceIds": [
+        "src-livius-people-aramaeans"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-ahab-participant-in-battle-of-qarqar",
+      "from": "person-ahab",
+      "to": "event-battle-of-qarqar",
+      "type": "participantIn",
+      "directionality": "directed",
+      "label": "Took part in",
+      "sourceIds": [
+        "src-britannica-ahab",
+        "src-britannica-israel-biblical-kingdom"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-ben-hadad-i-participant-in-battle-of-qarqar",
+      "from": "person-ben-hadad-i",
+      "to": "event-battle-of-qarqar",
+      "type": "participantIn",
+      "directionality": "directed",
+      "label": "Took part in",
+      "sourceIds": [
+        "src-britannica-ben-hadad-i"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-shalmaneser-iii-participant-in-battle-of-qarqar",
+      "from": "person-shalmaneser-iii",
+      "to": "event-battle-of-qarqar",
+      "type": "participantIn",
+      "directionality": "directed",
+      "label": "Took part in",
+      "sourceIds": [
+        "src-britannica-aramaean",
+        "src-britannica-ben-hadad-i"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-tiglath-pileser-iii-participant-in-tiglath-pileser-takes-damascus",
+      "from": "person-tiglath-pileser-iii",
+      "to": "event-tiglath-pileser-takes-damascus",
+      "type": "participantIn",
+      "directionality": "directed",
+      "label": "Took part in",
+      "sourceIds": [
+        "src-britannica-aramaean"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-tiglath-pileser-takes-damascus-took-place-in-damascus",
+      "from": "event-tiglath-pileser-takes-damascus",
+      "to": "place-damascus",
+      "type": "tookPlaceIn",
+      "directionality": "directed",
+      "label": "Took place in",
+      "sourceIds": [
+        "src-britannica-aramaean"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-hoshea-participant-in-fall-of-samaria",
+      "from": "person-hoshea",
+      "to": "event-fall-of-samaria",
+      "type": "participantIn",
+      "directionality": "directed",
+      "label": "Took part in",
+      "sourceIds": [
+        "src-britannica-hoshea"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-shalmaneser-v-participant-in-fall-of-samaria",
+      "from": "person-shalmaneser-v",
+      "to": "event-fall-of-samaria",
+      "type": "participantIn",
+      "directionality": "directed",
+      "label": "Took part in",
+      "sourceIds": [
+        "src-britannica-hoshea"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-fall-of-samaria-took-place-in-samaria",
+      "from": "event-fall-of-samaria",
+      "to": "place-samaria",
+      "type": "tookPlaceIn",
+      "directionality": "directed",
+      "label": "Took place in",
+      "sourceIds": [
+        "src-livius-place-megiddo",
+        "src-britannica-hoshea"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-hezekiah-participant-in-sennacherib-in-the-levant",
+      "from": "person-hezekiah",
+      "to": "event-sennacherib-in-the-levant",
+      "type": "participantIn",
+      "directionality": "directed",
+      "label": "Took part in",
+      "sourceIds": [
+        "src-britannica-hezekiah"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-sennacherib-participant-in-sennacherib-in-the-levant",
+      "from": "person-sennacherib",
+      "to": "event-sennacherib-in-the-levant",
+      "type": "participantIn",
+      "directionality": "directed",
+      "label": "Took part in",
+      "sourceIds": [
+        "src-britannica-hezekiah"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-josiah-participant-in-death-of-josiah",
+      "from": "person-josiah",
+      "to": "event-death-of-josiah",
+      "type": "participantIn",
+      "directionality": "directed",
+      "label": "Took part in",
+      "sourceIds": [
+        "src-livius-place-megiddo",
+        "src-britannica-josiah"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-necho-ii-participant-in-death-of-josiah",
+      "from": "person-necho-ii",
+      "to": "event-death-of-josiah",
+      "type": "participantIn",
+      "directionality": "directed",
+      "label": "Took part in",
+      "sourceIds": [
+        "src-livius-place-megiddo",
+        "src-britannica-josiah"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-death-of-josiah-took-place-in-megiddo",
+      "from": "event-death-of-josiah",
+      "to": "place-megiddo",
+      "type": "tookPlaceIn",
+      "directionality": "directed",
+      "label": "Took place in",
+      "sourceIds": [
+        "src-livius-place-megiddo",
+        "src-britannica-josiah"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-zedekiah-participant-in-babylonians-take-jerusalem",
+      "from": "person-zedekiah",
+      "to": "event-babylonians-take-jerusalem",
+      "type": "participantIn",
+      "directionality": "directed",
+      "label": "Took part in",
+      "sourceIds": [
+        "src-britannica-zedekiah"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-nebuchadnezzar-ii-participant-in-babylonians-take-jerusalem",
+      "from": "person-nebuchadnezzar-ii",
+      "to": "event-babylonians-take-jerusalem",
+      "type": "participantIn",
+      "directionality": "directed",
+      "label": "Took part in",
+      "sourceIds": [
+        "src-britannica-zedekiah",
+        "src-livius-place-jerusalem"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-babylonians-take-jerusalem-took-place-in-jerusalem",
+      "from": "event-babylonians-take-jerusalem",
+      "to": "place-jerusalem",
+      "type": "tookPlaceIn",
+      "directionality": "directed",
+      "label": "Took place in",
+      "sourceIds": [
+        "src-livius-place-jerusalem",
+        "src-britannica-zedekiah"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-founding-of-samaria-took-place-in-samaria",
+      "from": "event-founding-of-samaria",
+      "to": "place-samaria",
+      "type": "tookPlaceIn",
+      "directionality": "directed",
+      "label": "Took place in",
+      "sourceIds": [
+        "src-livius-place-samaria"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-thutmose-iii-participant-in-thutmose-iii-conquers-canaan",
+      "from": "person-thutmose-iii",
+      "to": "event-thutmose-iii-conquers-canaan",
+      "type": "participantIn",
+      "directionality": "directed",
+      "label": "Took part in",
+      "sourceIds": [
+        "src-livius-place-megiddo"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-amorites-take-byblos-took-place-in-byblos",
+      "from": "event-amorites-take-byblos",
+      "to": "place-byblos",
+      "type": "tookPlaceIn",
+      "directionality": "directed",
+      "label": "Took place in",
+      "sourceIds": [
+        "src-livius-place-byblos"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-hyksos-at-byblos-took-place-in-byblos",
+      "from": "event-hyksos-at-byblos",
+      "to": "place-byblos",
+      "type": "tookPlaceIn",
+      "directionality": "directed",
+      "label": "Took place in",
+      "sourceIds": [
+        "src-livius-place-byblos"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-battle-of-qarqar-during-aramaean-kingdoms",
+      "from": "event-battle-of-qarqar",
+      "to": "period-aramaean-kingdoms",
+      "type": "during",
+      "directionality": "directed",
+      "label": "During",
+      "sourceIds": [
+        "src-britannica-aramaean"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-tiglath-pileser-takes-damascus-during-aramaean-kingdoms",
+      "from": "event-tiglath-pileser-takes-damascus",
+      "to": "period-aramaean-kingdoms",
+      "type": "during",
+      "directionality": "directed",
+      "label": "During",
+      "sourceIds": [
+        "src-britannica-aramaean"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-fall-of-samaria-during-aramaean-kingdoms",
+      "from": "event-fall-of-samaria",
+      "to": "period-aramaean-kingdoms",
+      "type": "during",
+      "directionality": "directed",
+      "label": "During",
+      "sourceIds": [
+        "src-britannica-aramaean"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
     }
   ],
   "sources": [
@@ -1323,6 +4920,222 @@
       "url": "https://www.britannica.com/place/Aelia-Capitolina",
       "kind": "scholarly_reference",
       "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-livius-place-samaria",
+      "title": "Samaria – Livius",
+      "url": "https://www.livius.org/articles/place/samaria/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-02",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-livius-place-megiddo",
+      "title": "Megiddo – Livius",
+      "url": "https://www.livius.org/articles/place/megiddo/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-02",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-livius-people-aramaeans",
+      "title": "Aramaeans – Livius",
+      "url": "https://www.livius.org/articles/people/aramaeans/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-02",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-britannica-israel-biblical-kingdom",
+      "title": "Israel (biblical kingdom) – Britannica",
+      "url": "https://www.britannica.com/topic/Israel-Old-Testament-kingdom",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-02",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-britannica-judah",
+      "title": "Judah – Britannica",
+      "url": "https://www.britannica.com/topic/Judah-Hebrew-tribe",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-02",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-britannica-hezekiah",
+      "title": "Hezekiah – Britannica",
+      "url": "https://www.britannica.com/biography/Hezekiah",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-02",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-britannica-josiah",
+      "title": "Josiah – Britannica",
+      "url": "https://www.britannica.com/biography/Josiah",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-02",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-britannica-zedekiah",
+      "title": "Zedekiah – Britannica",
+      "url": "https://www.britannica.com/biography/Zedekiah",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-02",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-britannica-ahab",
+      "title": "Ahab – Britannica",
+      "url": "https://www.britannica.com/biography/Ahab",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-02",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-britannica-omri",
+      "title": "Omri – Britannica",
+      "url": "https://www.britannica.com/biography/Omri",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-02",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-britannica-jehu",
+      "title": "Jehu – Britannica",
+      "url": "https://www.britannica.com/biography/Jehu",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-02",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-britannica-hoshea",
+      "title": "Hoshea – Britannica",
+      "url": "https://www.britannica.com/biography/Hoshea",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-02",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-britannica-hazael",
+      "title": "Hazael – Britannica",
+      "url": "https://www.britannica.com/biography/Hazael",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-02",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-britannica-ben-hadad-i",
+      "title": "Ben-hadad I – Britannica",
+      "url": "https://www.britannica.com/biography/Ben-hadad-I",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-02",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-britannica-aramaean",
+      "title": "Aramaean – Britannica",
+      "url": "https://www.britannica.com/topic/Aramaean",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-02",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-britannica-ugarit",
+      "title": "Ugarit – Britannica",
+      "url": "https://www.britannica.com/place/Ugarit",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-02",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-britannica-byblos",
+      "title": "Byblos – Britannica",
+      "url": "https://www.britannica.com/place/Byblos",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-02",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-pleiades-678370",
+      "title": "Pleiades: Samaria/Sebaste",
+      "url": "https://pleiades.stoa.org/places/678370",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-02",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-pleiades-668295",
+      "title": "Pleiades: Leukos Limen (Ugarit)",
+      "url": "https://pleiades.stoa.org/places/668295",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-02",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-pleiades-26356565",
+      "title": "Pleiades: Magidû",
+      "url": "https://pleiades.stoa.org/places/26356565",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-02",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-britannica-tiglath-pileser-iii",
+      "title": "Tiglath-pileser III – Britannica",
+      "url": "https://www.britannica.com/biography/Tiglath-pileser-III",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-britannica-shalmaneser-v",
+      "title": "Shalmaneser V – Britannica",
+      "url": "https://www.britannica.com/biography/Shalmaneser-V",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-britannica-sennacherib",
+      "title": "Sennacherib – Britannica",
+      "url": "https://www.britannica.com/biography/Sennacherib",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-livius-person-nebuchadnezzar-ii",
+      "title": "Nebuchadnezzar II – Livius",
+      "url": "https://www.livius.org/articles/person/nebuchadnezzar-ii/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-livius-person-necho-ii",
+      "title": "Necho II – Livius",
+      "url": "https://www.livius.org/articles/person/necho-ii/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-britannica-thutmose-iii",
+      "title": "Thutmose III – Britannica",
+      "url": "https://www.britannica.com/biography/Thutmose-III",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-pleiades-678393",
+      "title": "Pleiades: Sidon/Col. Aurelia Pia",
+      "url": "https://pleiades.stoa.org/places/678393",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
       "spoilerLevel": 0
     }
   ],

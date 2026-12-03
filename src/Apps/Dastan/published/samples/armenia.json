@@ -20,8 +20,8 @@
     "localDemoAllowed": true,
     "publicReleaseApproved": true,
     "revision": {
-      "number": 2,
-      "publishedAt": "2026-12-01"
+      "number": 3,
+      "publishedAt": "2026-12-03"
     },
     "history": [
       {
@@ -35,6 +35,69 @@
         "publishedAt": "2026-12-01",
         "note": "The collection names the subject it is entered from on the start of the site (D-109).",
         "changes": []
+      },
+      {
+        "number": 3,
+        "publishedAt": "2026-12-03",
+        "note": "Completed from further sources (plan of the whole content, phase 3): new records, years, positions and quotes, and the titles and summaries of phase 1; on the owner's decision L5, not read against its sources statement by statement.",
+        "changes": [
+          {
+            "kind": "added",
+            "record": "src-livius-person-artaxias-ii-of-armenia",
+            "recordKind": "source",
+            "label": "Artaxias II of Armenia – Livius",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "src-livius-person-tigranes-i-of-armenia",
+            "recordKind": "source",
+            "label": "Tigranes I of Armenia – Livius",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "src-livius-person-artavasdes-i-of-armenia",
+            "recordKind": "source",
+            "label": "Artavasdes I of Armenia – Livius",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "added",
+            "record": "src-livius-person-orontes-iii-of-armenia",
+            "recordKind": "source",
+            "label": "Orontes III of Armenia – Livius",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "relation-orontes-iii-of-armenia-member-of-orontids",
+            "recordKind": "relation",
+            "label": "Member of the house",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "relation-artavasdes-i-of-armenia-member-of-artaxiads",
+            "recordKind": "relation",
+            "label": "Member of the house",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "relation-tigranes-i-of-armenia-member-of-artaxiads",
+            "recordKind": "relation",
+            "label": "Member of the house",
+            "spoilerLevel": 0
+          },
+          {
+            "kind": "changed",
+            "record": "relation-artaxias-ii-of-armenia-member-of-artaxiads",
+            "recordKind": "relation",
+            "label": "Member of the house",
+            "spoilerLevel": 0
+          }
+        ]
       }
     ]
   },
@@ -1188,7 +1251,8 @@
       "label": "Member of the house",
       "sourceIds": [
         "src-livius-place-armenia",
-        "src-livius-dynasty-orontids"
+        "src-livius-dynasty-orontids",
+        "src-livius-person-orontes-iii-of-armenia"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -1526,7 +1590,8 @@
       "directionality": "directed",
       "label": "Member of the house",
       "sourceIds": [
-        "src-livius-place-armenia"
+        "src-livius-place-armenia",
+        "src-livius-person-artavasdes-i-of-armenia"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -1592,7 +1657,8 @@
       "directionality": "directed",
       "label": "Member of the house",
       "sourceIds": [
-        "src-livius-place-armenia"
+        "src-livius-place-armenia",
+        "src-livius-person-tigranes-i-of-armenia"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -1791,7 +1857,8 @@
       "label": "Member of the house",
       "sourceIds": [
         "src-livius-place-armenia",
-        "src-livius-place-armenia-2"
+        "src-livius-place-armenia-2",
+        "src-livius-person-artaxias-ii-of-armenia"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -2289,6 +2356,38 @@
     }
   ],
   "sources": [
+    {
+      "id": "src-livius-person-artaxias-ii-of-armenia",
+      "title": "Artaxias II of Armenia – Livius",
+      "url": "https://www.livius.org/articles/person/artaxias-ii-of-armenia/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-livius-person-tigranes-i-of-armenia",
+      "title": "Tigranes I of Armenia – Livius",
+      "url": "https://www.livius.org/articles/person/tigranes-i-of-armenia/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-livius-person-artavasdes-i-of-armenia",
+      "title": "Artavasdes I of Armenia – Livius",
+      "url": "https://www.livius.org/articles/person/artavasdes-i-of-armenia/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-livius-person-orontes-iii-of-armenia",
+      "title": "Orontes III of Armenia – Livius",
+      "url": "https://www.livius.org/articles/person/orontes-iii-of-armenia/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
     {
       "id": "src-livius-place-armenia",
       "title": "Armenia – Livius",

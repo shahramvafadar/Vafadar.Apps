@@ -1,0 +1,1897 @@
+{
+  "schemaVersion": "dastan-pilot-0.2",
+  "datasetId": "masnavi-stories",
+  "worldId": "world-masnavi",
+  "subjectId": "story-masnavi-book-one",
+  "topic": "culture",
+  "documentVersion": "0.1",
+  "preparedAt": "2026-12-03",
+  "status": "source_backed_editorial_sample",
+  "editionContext": {
+    "id": "edition-ganjoor-masnavi-book-one-2026-12-03",
+    "workId": "work-masnavi",
+    "baseText": "Ganjoor online transcription of Rumi’s Masnavi, Book One.",
+    "baseUrl": "https://ganjoor.net/moulavi/masnavi/daftar1",
+    "criticalPrintEdition": "Not independently established for this online transcription.",
+    "scope": "The song of the reed and twelve tales of the first book of the Masnavi as transcribed on Ganjoor – the king and the handmaiden, the grocer and the parrot, the lion and the beasts, the merchant and the parrot, the old harpist, the Bedouin and the jug, the grammarian and the boatman, the man of Qazvin, the lion, the wolf and the fox, the Chinese and the Rumi painters, Ali and the knight. The poet’s long digressions and the many other tales of the book are left out; each tale is one step.",
+    "evidencePolicy": "Use actual verse for narrative assertions. Site-generated summaries are not the selected base text.",
+    "calendarMapping": null,
+    "summaryLanguage": "English",
+    "translationPolicy": "Original English paraphrases prepared for this collection; not a quoted modern translation.",
+    "editorialReview": "A specialist edition and verse-locator check remains pending before release."
+  },
+  "spoilerPolicy": {
+    "kind": "minimum_reader_progress_level",
+    "levels": [
+      {
+        "level": 0,
+        "label": "The reed and the king’s handmaiden"
+      },
+      {
+        "level": 1,
+        "label": "The lion and the parrot of India"
+      },
+      {
+        "level": 2,
+        "label": "The harpist and the Bedouin’s jug"
+      },
+      {
+        "level": 3,
+        "label": "The lion’s share and the painters"
+      }
+    ],
+    "defaultLevel": 0,
+    "rule": "Show a record only when spoilerLevel is at or below the selected boundary and all other publication/access checks pass."
+  },
+  "publication": {
+    "state": "editorial_sample",
+    "localDemoAllowed": true,
+    "publicReleaseApproved": false
+  },
+  "inputContract": {
+    "rawDatasetPubliclyServable": false,
+    "reviewerFilesPubliclyServable": false
+  },
+  "sources": [
+    {
+      "id": "src-ganjoor-masnavi-book-one",
+      "title": "Ganjoor: Rumi, the Masnavi, Book One",
+      "url": "https://ganjoor.net/moulavi/masnavi/daftar1",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-britannica-rumi",
+      "title": "Rūmī – Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/biography/Rumi",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0,
+      "authors": [
+        "Annemarie Schimmel"
+      ]
+    },
+    {
+      "id": "src-ganjoor-masnavi-1-001",
+      "title": "Ganjoor: مثنوی، دفتر اول، بخش ۱ - سرآغاز",
+      "url": "https://ganjoor.net/moulavi/masnavi/daftar1/sh1",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0,
+      "passageLocator": "دفتر اول، بخش ۱: سرآغاز"
+    },
+    {
+      "id": "src-ganjoor-masnavi-1-002",
+      "title": "Ganjoor: مثنوی، دفتر اول، بخش ۲ - عاشق شدن پادشاه بر کنیزک رنجور و تدبیر کردن در صحت او",
+      "url": "https://ganjoor.net/moulavi/masnavi/daftar1/sh2",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0,
+      "passageLocator": "دفتر اول، بخش ۲: عاشق شدن پادشاه بر کنیزک رنجور و تدبیر کردن در صحت او"
+    },
+    {
+      "id": "src-ganjoor-masnavi-1-003",
+      "title": "Ganjoor: مثنوی، دفتر اول، بخش ۳ - ظاهر شدن عجز حکیمان از معالجهٔ کنیزک و روی آوردن پادشاه به درگاه اله و در خواب دیدن او ولیی را",
+      "url": "https://ganjoor.net/moulavi/masnavi/daftar1/sh3",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0,
+      "passageLocator": "دفتر اول، بخش ۳: ظاهر شدن عجز حکیمان از معالجهٔ کنیزک و روی آوردن پادشاه به درگاه اله و در خواب دیدن او ولیی را"
+    },
+    {
+      "id": "src-ganjoor-masnavi-1-005",
+      "title": "Ganjoor: مثنوی، دفتر اول، بخش ۵ - ملاقات پادشاه با آن ولی که در خوابش نمودند",
+      "url": "https://ganjoor.net/moulavi/masnavi/daftar1/sh5",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0,
+      "passageLocator": "دفتر اول، بخش ۵: ملاقات پادشاه با آن ولی که در خوابش نمودند"
+    },
+    {
+      "id": "src-ganjoor-masnavi-1-006",
+      "title": "Ganjoor: مثنوی، دفتر اول، بخش ۶ - بردن پادشاه آن طبیب را بر بیمار تا حال او را ببیند",
+      "url": "https://ganjoor.net/moulavi/masnavi/daftar1/sh6",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0,
+      "passageLocator": "دفتر اول، بخش ۶: بردن پادشاه آن طبیب را بر بیمار تا حال او را ببیند"
+    },
+    {
+      "id": "src-ganjoor-masnavi-1-007",
+      "title": "Ganjoor: مثنوی، دفتر اول، بخش ۷ - خلوت طلبیدن آن ولی از پادشاه جهت دریافتن رنج کنیزک",
+      "url": "https://ganjoor.net/moulavi/masnavi/daftar1/sh7",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0,
+      "passageLocator": "دفتر اول، بخش ۷: خلوت طلبیدن آن ولی از پادشاه جهت دریافتن رنج کنیزک"
+    },
+    {
+      "id": "src-ganjoor-masnavi-1-008",
+      "title": "Ganjoor: مثنوی، دفتر اول، بخش ۸ - دریافتن آن ولی رنج را و عرض کردن رنج او را پیش پادشاه",
+      "url": "https://ganjoor.net/moulavi/masnavi/daftar1/sh8",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0,
+      "passageLocator": "دفتر اول، بخش ۸: دریافتن آن ولی رنج را و عرض کردن رنج او را پیش پادشاه"
+    },
+    {
+      "id": "src-ganjoor-masnavi-1-009",
+      "title": "Ganjoor: مثنوی، دفتر اول، بخش ۹ - فرستادن پادشاه رسولان به سمرقند به آوردن زرگر",
+      "url": "https://ganjoor.net/moulavi/masnavi/daftar1/sh9",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0,
+      "passageLocator": "دفتر اول، بخش ۹: فرستادن پادشاه رسولان به سمرقند به آوردن زرگر"
+    },
+    {
+      "id": "src-ganjoor-masnavi-1-010",
+      "title": "Ganjoor: مثنوی، دفتر اول، بخش ۱۰ - بیان آنک کشتن و زهر دادن مرد زرگر به اشارت الهی بود نه به هوای نفس و تأمّل فاسد",
+      "url": "https://ganjoor.net/moulavi/masnavi/daftar1/sh10",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0,
+      "passageLocator": "دفتر اول، بخش ۱۰: بیان آنک کشتن و زهر دادن مرد زرگر به اشارت الهی بود نه به هوای نفس و تأمّل فاسد"
+    },
+    {
+      "id": "src-ganjoor-masnavi-1-011",
+      "title": "Ganjoor: مثنوی، دفتر اول، بخش ۱۱ - حکایت بقال و طوطی و روغن ریختن طوطی در دکان",
+      "url": "https://ganjoor.net/moulavi/masnavi/daftar1/sh11",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0,
+      "passageLocator": "دفتر اول، بخش ۱۱: حکایت بقال و طوطی و روغن ریختن طوطی در دکان"
+    },
+    {
+      "id": "src-ganjoor-masnavi-1-042",
+      "title": "Ganjoor: مثنوی، دفتر اول، بخش ۴۲ - بیان توکّل و ترک جهد گفتن نخچیران به شیر",
+      "url": "https://ganjoor.net/moulavi/masnavi/daftar1/sh42",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 1,
+      "passageLocator": "دفتر اول، بخش ۴۲: بیان توکّل و ترک جهد گفتن نخچیران به شیر"
+    },
+    {
+      "id": "src-ganjoor-masnavi-1-052",
+      "title": "Ganjoor: مثنوی، دفتر اول، بخش ۵۲ - انکار کردن نخچیران بر خرگوش در تاخیر رفتن بر شیر",
+      "url": "https://ganjoor.net/moulavi/masnavi/daftar1/sh52",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 1,
+      "passageLocator": "دفتر اول، بخش ۵۲: انکار کردن نخچیران بر خرگوش در تاخیر رفتن بر شیر"
+    },
+    {
+      "id": "src-ganjoor-masnavi-1-059",
+      "title": "Ganjoor: مثنوی، دفتر اول، بخش ۵۹ - قصهٔ مکر خرگوش",
+      "url": "https://ganjoor.net/moulavi/masnavi/daftar1/sh59",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 1,
+      "passageLocator": "دفتر اول، بخش ۵۹: قصهٔ مکر خرگوش"
+    },
+    {
+      "id": "src-ganjoor-masnavi-1-061",
+      "title": "Ganjoor: مثنوی، دفتر اول، بخش ۶۱ - تولیدن شیر از دیر آمدن خرگوش",
+      "url": "https://ganjoor.net/moulavi/masnavi/daftar1/sh61",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 1,
+      "passageLocator": "دفتر اول، بخش ۶۱: تولیدن شیر از دیر آمدن خرگوش"
+    },
+    {
+      "id": "src-ganjoor-masnavi-1-063",
+      "title": "Ganjoor: مثنوی، دفتر اول، بخش ۶۳ - رسیدن خرگوش به شیر",
+      "url": "https://ganjoor.net/moulavi/masnavi/daftar1/sh63",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 1,
+      "passageLocator": "دفتر اول، بخش ۶۳: رسیدن خرگوش به شیر"
+    },
+    {
+      "id": "src-ganjoor-masnavi-1-064",
+      "title": "Ganjoor: مثنوی، دفتر اول، بخش ۶۴ - عذر گفتن خرگوش",
+      "url": "https://ganjoor.net/moulavi/masnavi/daftar1/sh64",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 1,
+      "passageLocator": "دفتر اول، بخش ۶۴: عذر گفتن خرگوش"
+    },
+    {
+      "id": "src-ganjoor-masnavi-1-065",
+      "title": "Ganjoor: مثنوی، دفتر اول، بخش ۶۵ - جواب گفتن شیر خرگوش را و روان شدن با او",
+      "url": "https://ganjoor.net/moulavi/masnavi/daftar1/sh65",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 1,
+      "passageLocator": "دفتر اول، بخش ۶۵: جواب گفتن شیر خرگوش را و روان شدن با او"
+    },
+    {
+      "id": "src-ganjoor-masnavi-1-070",
+      "title": "Ganjoor: مثنوی، دفتر اول، بخش ۷۰ - پا واپس کشیدن خرگوش از شیر چون نزدیک چاه رسید",
+      "url": "https://ganjoor.net/moulavi/masnavi/daftar1/sh70",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 1,
+      "passageLocator": "دفتر اول، بخش ۷۰: پا واپس کشیدن خرگوش از شیر چون نزدیک چاه رسید"
+    },
+    {
+      "id": "src-ganjoor-masnavi-1-071",
+      "title": "Ganjoor: مثنوی، دفتر اول، بخش ۷۱ - پرسیدن شیر از سبب پای واپس کشیدن خرگوش",
+      "url": "https://ganjoor.net/moulavi/masnavi/daftar1/sh71",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 1,
+      "passageLocator": "دفتر اول، بخش ۷۱: پرسیدن شیر از سبب پای واپس کشیدن خرگوش"
+    },
+    {
+      "id": "src-ganjoor-masnavi-1-072",
+      "title": "Ganjoor: مثنوی، دفتر اول، بخش ۷۲ - نظر کردن شیر در چاه و دیدن عکس خود را و آن خرگوش را",
+      "url": "https://ganjoor.net/moulavi/masnavi/daftar1/sh72",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 1,
+      "passageLocator": "دفتر اول، بخش ۷۲: نظر کردن شیر در چاه و دیدن عکس خود را و آن خرگوش را"
+    },
+    {
+      "id": "src-ganjoor-masnavi-1-073",
+      "title": "Ganjoor: مثنوی، دفتر اول، بخش ۷۳ - مژده بردن خرگوش سوی نخچیران کی شیر در چاه فتاد",
+      "url": "https://ganjoor.net/moulavi/masnavi/daftar1/sh73",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 1,
+      "passageLocator": "دفتر اول، بخش ۷۳: مژده بردن خرگوش سوی نخچیران کی شیر در چاه فتاد"
+    },
+    {
+      "id": "src-ganjoor-masnavi-1-084",
+      "title": "Ganjoor: مثنوی، دفتر اول، بخش ۸۴ - قصهٔ بازرگان کی طوطی محبوس او، او را پیغام داد به طوطیان هندوستان هنگام رفتن به تجارت",
+      "url": "https://ganjoor.net/moulavi/masnavi/daftar1/sh84",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 1,
+      "passageLocator": "دفتر اول، بخش ۸۴: قصهٔ بازرگان کی طوطی محبوس او، او را پیغام داد به طوطیان هندوستان هنگام رفتن به تجارت"
+    },
+    {
+      "id": "src-ganjoor-masnavi-1-086",
+      "title": "Ganjoor: مثنوی، دفتر اول، بخش ۸۶ - دیدن خواجه طوطیان هندوستان را در دشت و پیغام رسانیدن از آن طوطی",
+      "url": "https://ganjoor.net/moulavi/masnavi/daftar1/sh86",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 1,
+      "passageLocator": "دفتر اول، بخش ۸۶: دیدن خواجه طوطیان هندوستان را در دشت و پیغام رسانیدن از آن طوطی"
+    },
+    {
+      "id": "src-ganjoor-masnavi-1-089",
+      "title": "Ganjoor: مثنوی، دفتر اول، بخش ۸۹ - باز گفتن بازرگان با طوطی آنچ دید از طوطیان هندوستان",
+      "url": "https://ganjoor.net/moulavi/masnavi/daftar1/sh89",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 1,
+      "passageLocator": "دفتر اول، بخش ۸۹: باز گفتن بازرگان با طوطی آنچ دید از طوطیان هندوستان"
+    },
+    {
+      "id": "src-ganjoor-masnavi-1-090",
+      "title": "Ganjoor: مثنوی، دفتر اول، بخش ۹۰ - شنیدن آن طوطی حرکت آن طوطیان و مردن آن طوطی در قفص و نوحهٔ خواجه بر وی",
+      "url": "https://ganjoor.net/moulavi/masnavi/daftar1/sh90",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 1,
+      "passageLocator": "دفتر اول، بخش ۹۰: شنیدن آن طوطی حرکت آن طوطیان و مردن آن طوطی در قفص و نوحهٔ خواجه بر وی"
+    },
+    {
+      "id": "src-ganjoor-masnavi-1-093",
+      "title": "Ganjoor: مثنوی، دفتر اول، بخش ۹۳ - برون انداختن مرد تاجر طوطی را از قفس و پریدن طوطی مرده",
+      "url": "https://ganjoor.net/moulavi/masnavi/daftar1/sh93",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 1,
+      "passageLocator": "دفتر اول، بخش ۹۳: برون انداختن مرد تاجر طوطی را از قفس و پریدن طوطی مرده"
+    },
+    {
+      "id": "src-ganjoor-masnavi-1-094",
+      "title": "Ganjoor: مثنوی، دفتر اول، بخش ۹۴ - وداع کردن طوطی خواجه را و پریدن",
+      "url": "https://ganjoor.net/moulavi/masnavi/daftar1/sh94",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 1,
+      "passageLocator": "دفتر اول، بخش ۹۴: وداع کردن طوطی خواجه را و پریدن"
+    },
+    {
+      "id": "src-ganjoor-masnavi-1-097",
+      "title": "Ganjoor: مثنوی، دفتر اول، بخش ۹۷ - داستان پیر چنگی کی در عهد عمر رضی الله عنه از بهر خدا روز بی‌نوایی چنگ زد میان گورستان",
+      "url": "https://ganjoor.net/moulavi/masnavi/daftar1/sh97",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 2,
+      "passageLocator": "دفتر اول، بخش ۹۷: داستان پیر چنگی کی در عهد عمر رضی الله عنه از بهر خدا روز بی‌نوایی چنگ زد میان گورستان"
+    },
+    {
+      "id": "src-ganjoor-masnavi-1-103",
+      "title": "Ganjoor: مثنوی، دفتر اول، بخش ۱۰۳ - بقیهٔ قصهٔ پیر چنگی و بیان مخلص آن",
+      "url": "https://ganjoor.net/moulavi/masnavi/daftar1/sh103",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 2,
+      "passageLocator": "دفتر اول، بخش ۱۰۳: بقیهٔ قصهٔ پیر چنگی و بیان مخلص آن"
+    },
+    {
+      "id": "src-ganjoor-masnavi-1-104",
+      "title": "Ganjoor: مثنوی، دفتر اول، بخش ۱۰۴ - در خواب گفتن هاتف مر عمر را رضی الله عنه کی چندین زر از بیت المال به آن مرد ده کی در گورستان خفته است",
+      "url": "https://ganjoor.net/moulavi/masnavi/daftar1/sh104",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 2,
+      "passageLocator": "دفتر اول، بخش ۱۰۴: در خواب گفتن هاتف مر عمر را رضی الله عنه کی چندین زر از بیت المال به آن مرد ده کی در گورستان خفته است"
+    },
+    {
+      "id": "src-ganjoor-masnavi-1-107",
+      "title": "Ganjoor: مثنوی، دفتر اول، بخش ۱۰۷ - بقیهٔ قصهٔ مطرب و پیغام رسانیدن امیرالمؤمنین عُمَر -رضی الله عنه- به او آنچه هاتف آواز داد",
+      "url": "https://ganjoor.net/moulavi/masnavi/daftar1/sh107",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 2,
+      "passageLocator": "دفتر اول، بخش ۱۰۷: بقیهٔ قصهٔ مطرب و پیغام رسانیدن امیرالمؤمنین عُمَر -رضی الله عنه- به او آنچه هاتف آواز داد"
+    },
+    {
+      "id": "src-ganjoor-masnavi-1-108",
+      "title": "Ganjoor: مثنوی، دفتر اول، بخش ۱۰۸ - گردانیدن عمر رضی الله عنه نظر او را از مقام گریه کی هستیست به مقام استغراق",
+      "url": "https://ganjoor.net/moulavi/masnavi/daftar1/sh108",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 2,
+      "passageLocator": "دفتر اول، بخش ۱۰۸: گردانیدن عمر رضی الله عنه نظر او را از مقام گریه کی هستیست به مقام استغراق"
+    },
+    {
+      "id": "src-ganjoor-masnavi-1-111",
+      "title": "Ganjoor: مثنوی، دفتر اول، بخش ۱۱۱ - قصهٔ اعرابی درویش و ماجرای زن با او به سبب قلت و درویشی",
+      "url": "https://ganjoor.net/moulavi/masnavi/daftar1/sh111",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 2,
+      "passageLocator": "دفتر اول، بخش ۱۱۱: قصهٔ اعرابی درویش و ماجرای زن با او به سبب قلت و درویشی"
+    },
+    {
+      "id": "src-ganjoor-masnavi-1-128",
+      "title": "Ganjoor: مثنوی، دفتر اول، بخش ۱۲۸ - تعیین کردن زن طریق طلب روزی کدخدای خود را و قبول کردن او",
+      "url": "https://ganjoor.net/moulavi/masnavi/daftar1/sh128",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 2,
+      "passageLocator": "دفتر اول، بخش ۱۲۸: تعیین کردن زن طریق طلب روزی کدخدای خود را و قبول کردن او"
+    },
+    {
+      "id": "src-ganjoor-masnavi-1-129",
+      "title": "Ganjoor: مثنوی، دفتر اول، بخش ۱۲۹ - هدیه بردن عرب سبوی آب باران از میان بادیه سوی بغداد به امیرالمؤمنین بر پنداشت آنک آنجا هم قحط آبست",
+      "url": "https://ganjoor.net/moulavi/masnavi/daftar1/sh129",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 2,
+      "passageLocator": "دفتر اول، بخش ۱۲۹: هدیه بردن عرب سبوی آب باران از میان بادیه سوی بغداد به امیرالمؤمنین بر پنداشت آنک آنجا هم قحط آبست"
+    },
+    {
+      "id": "src-ganjoor-masnavi-1-130",
+      "title": "Ganjoor: مثنوی، دفتر اول، بخش ۱۳۰ - در نمد دوختن زن عرب سبوی آب باران را و مهر نهادن بر وی از غایت اعتقاد عرب",
+      "url": "https://ganjoor.net/moulavi/masnavi/daftar1/sh130",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 2,
+      "passageLocator": "دفتر اول، بخش ۱۳۰: در نمد دوختن زن عرب سبوی آب باران را و مهر نهادن بر وی از غایت اعتقاد عرب"
+    },
+    {
+      "id": "src-ganjoor-masnavi-1-133",
+      "title": "Ganjoor: مثنوی، دفتر اول، بخش ۱۳۳ - پیش آمدن نقیبان و دربانان خلیفه از بهر اکرام اعرابی و پذیرفتن هدیهٔ او را",
+      "url": "https://ganjoor.net/moulavi/masnavi/daftar1/sh133",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 2,
+      "passageLocator": "دفتر اول، بخش ۱۳۳: پیش آمدن نقیبان و دربانان خلیفه از بهر اکرام اعرابی و پذیرفتن هدیهٔ او را"
+    },
+    {
+      "id": "src-ganjoor-masnavi-1-136",
+      "title": "Ganjoor: مثنوی، دفتر اول، بخش ۱۳۶ - سپردن عرب هدیه را یعنی سبو را به  غلامان خلیفه",
+      "url": "https://ganjoor.net/moulavi/masnavi/daftar1/sh136",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 2,
+      "passageLocator": "دفتر اول، بخش ۱۳۶: سپردن عرب هدیه را یعنی سبو را به  غلامان خلیفه"
+    },
+    {
+      "id": "src-ganjoor-masnavi-1-137",
+      "title": "Ganjoor: مثنوی، دفتر اول، بخش ۱۳۷ - حکایت ماجرای نحوی و کشتیبان",
+      "url": "https://ganjoor.net/moulavi/masnavi/daftar1/sh137",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 2,
+      "passageLocator": "دفتر اول، بخش ۱۳۷: حکایت ماجرای نحوی و کشتیبان"
+    },
+    {
+      "id": "src-ganjoor-masnavi-1-138",
+      "title": "Ganjoor: مثنوی، دفتر اول، بخش ۱۳۸ - قبول کردن خلیفه هدیه را و عطا فرمودن با کمال بی‌نیازی از آن هدیه و از آن سبو",
+      "url": "https://ganjoor.net/moulavi/masnavi/daftar1/sh138",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 2,
+      "passageLocator": "دفتر اول، بخش ۱۳۸: قبول کردن خلیفه هدیه را و عطا فرمودن با کمال بی‌نیازی از آن هدیه و از آن سبو"
+    },
+    {
+      "id": "src-ganjoor-masnavi-1-141",
+      "title": "Ganjoor: مثنوی، دفتر اول، بخش ۱۴۱ - کبودی زدن قزوینی بر شانه‌گاه صورت شیر و پشیمان شدن او به سبب زخم سوزن",
+      "url": "https://ganjoor.net/moulavi/masnavi/daftar1/sh141",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 3,
+      "passageLocator": "دفتر اول، بخش ۱۴۱: کبودی زدن قزوینی بر شانه‌گاه صورت شیر و پشیمان شدن او به سبب زخم سوزن"
+    },
+    {
+      "id": "src-ganjoor-masnavi-1-142",
+      "title": "Ganjoor: مثنوی، دفتر اول، بخش ۱۴۲ - رفتن گرگ و روباه در خدمت شیر به شکار",
+      "url": "https://ganjoor.net/moulavi/masnavi/daftar1/sh142",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 3,
+      "passageLocator": "دفتر اول، بخش ۱۴۲: رفتن گرگ و روباه در خدمت شیر به شکار"
+    },
+    {
+      "id": "src-ganjoor-masnavi-1-143",
+      "title": "Ganjoor: مثنوی، دفتر اول، بخش ۱۴۳ - امتحان کردن شیر گرگ را و گفتن کی پیش آی ای گرگ بخش کن صیدها را میان ما",
+      "url": "https://ganjoor.net/moulavi/masnavi/daftar1/sh143",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 3,
+      "passageLocator": "دفتر اول، بخش ۱۴۳: امتحان کردن شیر گرگ را و گفتن کی پیش آی ای گرگ بخش کن صیدها را میان ما"
+    },
+    {
+      "id": "src-ganjoor-masnavi-1-145",
+      "title": "Ganjoor: مثنوی، دفتر اول، بخش ۱۴۵ - ادب کردن شیر گرگ را کی در قسمت بی‌ادبی کرده بود",
+      "url": "https://ganjoor.net/moulavi/masnavi/daftar1/sh145",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 3,
+      "passageLocator": "دفتر اول، بخش ۱۴۵: ادب کردن شیر گرگ را کی در قسمت بی‌ادبی کرده بود"
+    },
+    {
+      "id": "src-ganjoor-masnavi-1-157",
+      "title": "Ganjoor: مثنوی، دفتر اول، بخش ۱۵۷ - قصهٔ مری کردن رومیان و چینیان در علم نقاشی و صورت‌گری",
+      "url": "https://ganjoor.net/moulavi/masnavi/daftar1/sh157",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 3,
+      "passageLocator": "دفتر اول، بخش ۱۵۷: قصهٔ مری کردن رومیان و چینیان در علم نقاشی و صورت‌گری"
+    },
+    {
+      "id": "src-ganjoor-masnavi-1-164",
+      "title": "Ganjoor: مثنوی، دفتر اول، بخش ۱۶۴ - خدو انداختن خصم در روی امیر المؤمنین علی کرم الله وجهه و انداختن امیرالمؤمنین علی شمشیر از دست",
+      "url": "https://ganjoor.net/moulavi/masnavi/daftar1/sh164",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 3,
+      "passageLocator": "دفتر اول، بخش ۱۶۴: خدو انداختن خصم در روی امیر المؤمنین علی کرم الله وجهه و انداختن امیرالمؤمنین علی شمشیر از دست"
+    },
+    {
+      "id": "src-ganjoor-masnavi-1-165",
+      "title": "Ganjoor: مثنوی، دفتر اول، بخش ۱۶۵ - سؤال کردن آن کافر از علی کرم الله وجهه کی بر چون منی مظفر شدی شمشیر از دست چون انداختی",
+      "url": "https://ganjoor.net/moulavi/masnavi/daftar1/sh165",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 3,
+      "passageLocator": "دفتر اول، بخش ۱۶۵: سؤال کردن آن کافر از علی کرم الله وجهه کی بر چون منی مظفر شدی شمشیر از دست چون انداختی"
+    },
+    {
+      "id": "src-ganjoor-masnavi-1-166",
+      "title": "Ganjoor: مثنوی، دفتر اول، بخش ۱۶۶ - جواب گفتن امیر المؤمنین کی سبب افکندن شمشیر از دست چه بوده است  در آن حالت",
+      "url": "https://ganjoor.net/moulavi/masnavi/daftar1/sh166",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 3,
+      "passageLocator": "دفتر اول، بخش ۱۶۶: جواب گفتن امیر المؤمنین کی سبب افکندن شمشیر از دست چه بوده است  در آن حالت"
+    },
+    {
+      "id": "src-ganjoor-masnavi-1-172",
+      "title": "Ganjoor: مثنوی، دفتر اول، بخش ۱۷۲ - گفتن امیر المؤمنین علی کرم الله وجهه با قرین خود کی چون خدو انداختی در روی من نفس من جنبید و اخلاص عمل نماند مانع کشتن تو آن شد",
+      "url": "https://ganjoor.net/moulavi/masnavi/daftar1/sh172",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 3,
+      "passageLocator": "دفتر اول، بخش ۱۷۲: گفتن امیر المؤمنین علی کرم الله وجهه با قرین خود کی چون خدو انداختی در روی من نفس من جنبید و اخلاص عمل نماند مانع کشتن تو آن شد"
+    }
+  ],
+  "entities": [
+    {
+      "spoilerLevel": 0,
+      "id": "work-masnavi",
+      "type": "Work",
+      "kinds": [
+        "poem",
+        "philosophy"
+      ],
+      "label": "The Masnavi",
+      "summary": "Rumi’s didactic poem in rhyming couplets, in six books, which teaches mystical thought through stories, anecdotes and allegories.",
+      "sourceIds": [
+        "src-britannica-rumi",
+        "src-ganjoor-masnavi-book-one"
+      ],
+      "names": [
+        {
+          "name": "Masnavi-ye Ma’navi",
+          "language": "en",
+          "kind": "alternative"
+        },
+        {
+          "name": "مثنوی معنوی",
+          "language": "fa",
+          "kind": "original_script"
+        }
+      ],
+      "facts": [
+        {
+          "fact": "creator",
+          "entityId": "person-rumi"
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "person-rumi",
+      "type": "Person",
+      "kinds": [
+        "poet",
+        "religious"
+      ],
+      "label": "Rumi",
+      "summary": "Jalal al-Din Mohammad Rumi, the greatest Sufi mystic and poet of the Persian language, born in Balkh about 1207 and died in Konya in 1273; the poet of the Masnavi.",
+      "sourceIds": [
+        "src-britannica-rumi"
+      ],
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1207,
+              "approximate": true
+            }
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1273
+            }
+          }
+        },
+        {
+          "fact": "knownFor",
+          "text": "The poet of the Masnavi and of the Divan-e Shams."
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "story-masnavi-book-one",
+      "type": "NarrativeArc",
+      "kinds": [
+        "allegory"
+      ],
+      "label": "Tales of the first book",
+      "summary": "The song of the reed with which the Masnavi opens and twelve tales of its first book, each told by the poet for the teaching he draws from it.",
+      "sourceIds": [
+        "src-ganjoor-masnavi-book-one"
+      ],
+      "facts": [
+        {
+          "fact": "partOf",
+          "entityId": "work-masnavi"
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "object-reed",
+      "type": "NarrativeObject",
+      "kinds": [
+        "wonder"
+      ],
+      "label": "The reed",
+      "summary": "The reed flute that complains of its separation from the reed bed it was cut from.",
+      "sourceIds": [
+        "src-ganjoor-masnavi-1-001"
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "character-king-of-the-handmaiden",
+      "type": "Character",
+      "kinds": [
+        "king"
+      ],
+      "label": "The king",
+      "summary": "A king of former times who had the rule of this world and of faith.",
+      "sourceIds": [
+        "src-ganjoor-masnavi-1-002"
+      ],
+      "facts": [
+        {
+          "fact": "role",
+          "text": "A king of former times who had the rule of this world and of faith."
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "character-handmaiden",
+      "type": "Character",
+      "kinds": [
+        "commoner"
+      ],
+      "label": "The handmaiden",
+      "summary": "A slave girl the king saw on the highway and bought.",
+      "sourceIds": [
+        "src-ganjoor-masnavi-1-002"
+      ],
+      "facts": [
+        {
+          "fact": "role",
+          "text": "A slave girl the king saw on the highway and bought."
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "character-divine-physician",
+      "type": "Character",
+      "kinds": [
+        "sage"
+      ],
+      "label": "The physician",
+      "summary": "A stranger the king saw in a dream, a wise healer sent to him.",
+      "sourceIds": [
+        "src-ganjoor-masnavi-1-003",
+        "src-ganjoor-masnavi-1-005"
+      ],
+      "facts": [
+        {
+          "fact": "role",
+          "text": "A stranger the king saw in a dream, a wise healer sent to him."
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "character-goldsmith-of-samarqand",
+      "type": "Character",
+      "kinds": [
+        "commoner"
+      ],
+      "label": "The goldsmith",
+      "summary": "A goldsmith of Samarqand.",
+      "sourceIds": [
+        "src-ganjoor-masnavi-1-007",
+        "src-ganjoor-masnavi-1-009"
+      ],
+      "facts": [
+        {
+          "fact": "role",
+          "text": "A goldsmith of Samarqand."
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "place-samarqand-of-the-masnavi",
+      "type": "NarrativePlace",
+      "kinds": [
+        "city"
+      ],
+      "label": "Samarqand",
+      "summary": "The city of the goldsmith, as the tale names it.",
+      "sourceIds": [
+        "src-ganjoor-masnavi-1-007",
+        "src-ganjoor-masnavi-1-009"
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "character-grocer",
+      "type": "Character",
+      "kinds": [
+        "commoner"
+      ],
+      "label": "The grocer",
+      "summary": "A grocer who kept a talking parrot in his shop.",
+      "sourceIds": [
+        "src-ganjoor-masnavi-1-011"
+      ],
+      "facts": [
+        {
+          "fact": "role",
+          "text": "A grocer who kept a talking parrot in his shop."
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "character-parrot-of-the-grocer",
+      "type": "AnimalCharacter",
+      "kinds": [
+        "creature"
+      ],
+      "label": "The grocer’s parrot",
+      "summary": "A green, sweet-voiced parrot that kept the shop and spoke with the customers.",
+      "sourceIds": [
+        "src-ganjoor-masnavi-1-011"
+      ],
+      "facts": [
+        {
+          "fact": "role",
+          "text": "A green, sweet-voiced parrot that kept the shop and spoke with the customers."
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "character-bald-dervish",
+      "type": "Character",
+      "kinds": [
+        "commoner"
+      ],
+      "label": "The bald dervish",
+      "summary": "A dervish in a woollen cloak, with a head bare of hair, who passes the shop.",
+      "sourceIds": [
+        "src-ganjoor-masnavi-1-011"
+      ],
+      "facts": [
+        {
+          "fact": "role",
+          "text": "A dervish in a woollen cloak, with a head bare of hair, who passes the shop."
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 1,
+      "id": "character-lion-of-the-beasts",
+      "type": "AnimalCharacter",
+      "kinds": [
+        "creature"
+      ],
+      "label": "The lion",
+      "summary": "A lion that preyed on the beasts of a pleasant valley.",
+      "sourceIds": [
+        "src-ganjoor-masnavi-1-042"
+      ],
+      "facts": [
+        {
+          "fact": "role",
+          "text": "A lion that preyed on the beasts of a pleasant valley."
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 1,
+      "id": "character-beasts-of-the-valley",
+      "type": "AnimalCharacter",
+      "kinds": [
+        "creature"
+      ],
+      "label": "The beasts",
+      "summary": "The beasts of the valley, who offered the lion a daily share.",
+      "sourceIds": [
+        "src-ganjoor-masnavi-1-042"
+      ],
+      "facts": [
+        {
+          "fact": "role",
+          "text": "The beasts of the valley, who offered the lion a daily share."
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 1,
+      "id": "character-hare",
+      "type": "AnimalCharacter",
+      "kinds": [
+        "creature"
+      ],
+      "label": "The hare",
+      "summary": "A hare of the valley on whom the lot fell one day.",
+      "sourceIds": [
+        "src-ganjoor-masnavi-1-052",
+        "src-ganjoor-masnavi-1-059"
+      ],
+      "facts": [
+        {
+          "fact": "role",
+          "text": "A hare of the valley on whom the lot fell one day."
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 1,
+      "id": "character-merchant",
+      "type": "Character",
+      "kinds": [
+        "commoner"
+      ],
+      "label": "The merchant",
+      "summary": "A merchant who kept a beautiful parrot in a cage.",
+      "sourceIds": [
+        "src-ganjoor-masnavi-1-084"
+      ],
+      "facts": [
+        {
+          "fact": "role",
+          "text": "A merchant who kept a beautiful parrot in a cage."
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 1,
+      "id": "character-parrot-of-the-merchant",
+      "type": "AnimalCharacter",
+      "kinds": [
+        "creature"
+      ],
+      "label": "The caged parrot",
+      "summary": "The merchant’s parrot, who longs for the parrots of India.",
+      "sourceIds": [
+        "src-ganjoor-masnavi-1-084"
+      ],
+      "facts": [
+        {
+          "fact": "role",
+          "text": "The merchant’s parrot, who longs for the parrots of India."
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 1,
+      "id": "character-parrots-of-india",
+      "type": "AnimalCharacter",
+      "kinds": [
+        "creature"
+      ],
+      "label": "The parrots of India",
+      "summary": "The free parrots of India, to whom the caged parrot sends a message.",
+      "sourceIds": [
+        "src-ganjoor-masnavi-1-084",
+        "src-ganjoor-masnavi-1-086"
+      ],
+      "facts": [
+        {
+          "fact": "role",
+          "text": "The free parrots of India, to whom the caged parrot sends a message."
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 1,
+      "id": "region-india-of-the-masnavi",
+      "type": "NarrativeRegion",
+      "kinds": [
+        "land"
+      ],
+      "label": "India",
+      "summary": "The land the merchant travels to for trade, where the free parrots live.",
+      "sourceIds": [
+        "src-ganjoor-masnavi-1-084",
+        "src-ganjoor-masnavi-1-086"
+      ]
+    },
+    {
+      "spoilerLevel": 2,
+      "id": "character-old-harpist",
+      "type": "Character",
+      "kinds": [
+        "musician"
+      ],
+      "label": "The old harpist",
+      "summary": "A minstrel whose voice once filled every gathering with joy, grown old and poor.",
+      "sourceIds": [
+        "src-ganjoor-masnavi-1-097",
+        "src-ganjoor-masnavi-1-103"
+      ],
+      "facts": [
+        {
+          "fact": "role",
+          "text": "A minstrel whose voice once filled every gathering with joy, grown old and poor."
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 2,
+      "id": "character-omar-of-the-masnavi",
+      "type": "Character",
+      "kinds": [
+        "king"
+      ],
+      "label": "Omar",
+      "summary": "Omar, commander of the faithful, in whose days the tale is set.",
+      "sourceIds": [
+        "src-ganjoor-masnavi-1-097",
+        "src-ganjoor-masnavi-1-104"
+      ],
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Omar, commander of the faithful, in whose days the tale is set."
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 2,
+      "id": "character-bedouin",
+      "type": "Character",
+      "kinds": [
+        "commoner"
+      ],
+      "label": "The Bedouin",
+      "summary": "A poor Arab of the desert.",
+      "sourceIds": [
+        "src-ganjoor-masnavi-1-111"
+      ],
+      "facts": [
+        {
+          "fact": "role",
+          "text": "A poor Arab of the desert."
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 2,
+      "id": "character-bedouin-wife",
+      "type": "Character",
+      "kinds": [
+        "commoner"
+      ],
+      "label": "The Bedouin’s wife",
+      "summary": "The Bedouin’s wife, who will no longer bear their poverty in silence.",
+      "sourceIds": [
+        "src-ganjoor-masnavi-1-111"
+      ],
+      "facts": [
+        {
+          "fact": "role",
+          "text": "The Bedouin’s wife, who will no longer bear their poverty in silence."
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 2,
+      "id": "character-caliph-of-baghdad",
+      "type": "Character",
+      "kinds": [
+        "king"
+      ],
+      "label": "The caliph",
+      "summary": "The caliph of Baghdad, famed for his generosity.",
+      "sourceIds": [
+        "src-ganjoor-masnavi-1-128",
+        "src-ganjoor-masnavi-1-138"
+      ],
+      "facts": [
+        {
+          "fact": "role",
+          "text": "The caliph of Baghdad, famed for his generosity."
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 2,
+      "id": "place-baghdad-of-the-masnavi",
+      "type": "NarrativePlace",
+      "kinds": [
+        "city",
+        "capital"
+      ],
+      "label": "Baghdad",
+      "summary": "The caliph’s city, as the tale names it.",
+      "sourceIds": [
+        "src-ganjoor-masnavi-1-128",
+        "src-ganjoor-masnavi-1-129"
+      ]
+    },
+    {
+      "spoilerLevel": 2,
+      "id": "place-tigris-of-the-masnavi",
+      "type": "NarrativePlace",
+      "kinds": [
+        "river"
+      ],
+      "label": "The Tigris",
+      "summary": "The river by the caliph’s city.",
+      "sourceIds": [
+        "src-ganjoor-masnavi-1-138"
+      ]
+    },
+    {
+      "spoilerLevel": 2,
+      "id": "character-grammarian",
+      "type": "Character",
+      "kinds": [
+        "commoner"
+      ],
+      "label": "The grammarian",
+      "summary": "A proud scholar of grammar who takes passage on a boat.",
+      "sourceIds": [
+        "src-ganjoor-masnavi-1-137"
+      ],
+      "facts": [
+        {
+          "fact": "role",
+          "text": "A proud scholar of grammar who takes passage on a boat."
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 2,
+      "id": "character-boatman",
+      "type": "Character",
+      "kinds": [
+        "commoner"
+      ],
+      "label": "The boatman",
+      "summary": "The man who steers the boat.",
+      "sourceIds": [
+        "src-ganjoor-masnavi-1-137"
+      ],
+      "facts": [
+        {
+          "fact": "role",
+          "text": "The man who steers the boat."
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 3,
+      "id": "character-man-of-qazvin",
+      "type": "Character",
+      "kinds": [
+        "commoner"
+      ],
+      "label": "The man of Qazvin",
+      "summary": "A man of Qazvin who wants a lion pricked into his shoulder.",
+      "sourceIds": [
+        "src-ganjoor-masnavi-1-141"
+      ],
+      "facts": [
+        {
+          "fact": "role",
+          "text": "A man of Qazvin who wants a lion pricked into his shoulder."
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 3,
+      "id": "character-tattooer",
+      "type": "Character",
+      "kinds": [
+        "commoner"
+      ],
+      "label": "The tattooer",
+      "summary": "The barber who pricks blue figures into the skin with a needle.",
+      "sourceIds": [
+        "src-ganjoor-masnavi-1-141"
+      ],
+      "facts": [
+        {
+          "fact": "role",
+          "text": "The barber who pricks blue figures into the skin with a needle."
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 3,
+      "id": "character-lion-of-the-hunt",
+      "type": "AnimalCharacter",
+      "kinds": [
+        "creature"
+      ],
+      "label": "The lion of the hunt",
+      "summary": "A lion who goes hunting in the mountains with a wolf and a fox.",
+      "sourceIds": [
+        "src-ganjoor-masnavi-1-142"
+      ],
+      "facts": [
+        {
+          "fact": "role",
+          "text": "A lion who goes hunting in the mountains with a wolf and a fox."
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 3,
+      "id": "character-wolf",
+      "type": "AnimalCharacter",
+      "kinds": [
+        "creature"
+      ],
+      "label": "The wolf",
+      "summary": "The lion’s companion in the hunt.",
+      "sourceIds": [
+        "src-ganjoor-masnavi-1-142"
+      ],
+      "facts": [
+        {
+          "fact": "role",
+          "text": "The lion’s companion in the hunt."
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 3,
+      "id": "character-fox",
+      "type": "AnimalCharacter",
+      "kinds": [
+        "creature"
+      ],
+      "label": "The fox",
+      "summary": "The lion’s other companion in the hunt.",
+      "sourceIds": [
+        "src-ganjoor-masnavi-1-142"
+      ],
+      "facts": [
+        {
+          "fact": "role",
+          "text": "The lion’s other companion in the hunt."
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 3,
+      "id": "character-sultan-of-the-painters",
+      "type": "Character",
+      "kinds": [
+        "king"
+      ],
+      "label": "The sultan",
+      "summary": "A sultan before whom the painters of China and of Rum dispute.",
+      "sourceIds": [
+        "src-ganjoor-masnavi-1-157"
+      ],
+      "facts": [
+        {
+          "fact": "role",
+          "text": "A sultan before whom the painters of China and of Rum dispute."
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 3,
+      "id": "character-painters-of-china",
+      "type": "Character",
+      "kinds": [
+        "commoner"
+      ],
+      "label": "The Chinese",
+      "summary": "The painters of China, who claim to be the better painters.",
+      "sourceIds": [
+        "src-ganjoor-masnavi-1-157"
+      ],
+      "facts": [
+        {
+          "fact": "role",
+          "text": "The painters of China, who claim to be the better painters."
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 3,
+      "id": "character-painters-of-rum",
+      "type": "Character",
+      "kinds": [
+        "commoner"
+      ],
+      "label": "The Rumis",
+      "summary": "The painters of Rum, who claim the greater art.",
+      "sourceIds": [
+        "src-ganjoor-masnavi-1-157"
+      ],
+      "facts": [
+        {
+          "fact": "role",
+          "text": "The painters of Rum, who claim the greater art."
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 3,
+      "id": "character-ali-of-the-masnavi",
+      "type": "Character",
+      "kinds": [
+        "hero"
+      ],
+      "label": "Ali",
+      "summary": "Ali, commander of the faithful, the lion of God, fighting in a holy war.",
+      "sourceIds": [
+        "src-ganjoor-masnavi-1-164"
+      ],
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Ali, commander of the faithful, the lion of God, fighting in a holy war."
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 3,
+      "id": "character-knight-who-spat",
+      "type": "Character",
+      "kinds": [
+        "hero"
+      ],
+      "label": "The knight",
+      "summary": "An enemy champion whom Ali overcomes in battle.",
+      "sourceIds": [
+        "src-ganjoor-masnavi-1-164"
+      ],
+      "facts": [
+        {
+          "fact": "role",
+          "text": "An enemy champion whom Ali overcomes in battle."
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "id": "relation-01",
+      "from": "story-masnavi-book-one",
+      "to": "work-masnavi",
+      "type": "partOf",
+      "directionality": "directed",
+      "label": "Part of",
+      "sourceIds": [
+        "src-ganjoor-masnavi-book-one"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "work_structure",
+        "storyId": "story-masnavi-book-one",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-02",
+      "from": "person-rumi",
+      "to": "work-masnavi",
+      "type": "authorOf",
+      "directionality": "directed",
+      "label": "Poet",
+      "sourceIds": [
+        "src-britannica-rumi"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-03",
+      "from": "character-handmaiden",
+      "to": "character-goldsmith-of-samarqand",
+      "type": "spouseOf",
+      "directionality": "symmetric",
+      "label": "Joined with",
+      "sourceIds": [
+        "src-ganjoor-masnavi-1-009"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-masnavi-book-one",
+        "eventIds": [
+          "event-02"
+        ]
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-04",
+      "from": "character-hare",
+      "to": "character-lion-of-the-beasts",
+      "type": "opponentOf",
+      "directionality": "symmetric",
+      "label": "Opponent of",
+      "sourceIds": [
+        "src-ganjoor-masnavi-1-063"
+      ],
+      "spoilerLevel": 1,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-masnavi-book-one",
+        "eventIds": [
+          "event-04"
+        ]
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-05",
+      "from": "character-ali-of-the-masnavi",
+      "to": "character-knight-who-spat",
+      "type": "opponentOf",
+      "directionality": "symmetric",
+      "label": "Opponent of",
+      "sourceIds": [
+        "src-ganjoor-masnavi-1-164"
+      ],
+      "spoilerLevel": 3,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-masnavi-book-one",
+        "eventIds": [
+          "event-12"
+        ]
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    }
+  ],
+  "events": [
+    {
+      "id": "event-01",
+      "label": "The song of the reed",
+      "summary": "The poem opens by bidding the reader listen to the reed, which complains of separation and longs for the reed bed it was cut from.",
+      "order": 1,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-masnavi-1-001"
+      ],
+      "spoilerLevel": 0,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "object-reed",
+          "role": "the voice that laments",
+          "presence": "object_in_selected_scenes"
+        }
+      ],
+      "telling": "The Masnavi begins with a call to listen. Hear the reed, the poet says, how it complains and tells of separations. Ever since it was cut from the reed bed, men and women have wept at its cry. It wants a breast torn to shreds by parting, so that it can pour out the pain of longing; for whoever is kept far from his origin seeks again the time of union.\n\nThe reed has wailed in every gathering, the companion of the unhappy and the happy alike. Each took it for a friend by his own guess, and none looked for its secrets within. Its secret is not far from its lament, yet eye and ear lack the light to see it. The sound of the reed is fire, not wind, the poet says: it is the fire of love that has fallen into the reed, as the ferment of love has fallen into wine.\n\nThe reed is the friend of all who are cut off from a friend; it tells of a road full of blood and the tales of Majnun’s love. Only one who has lost his senses is close to this sense; the raw cannot grasp the state of the ripe, so the speech must be short. Break your bonds and be free, the poet urges – how long will you be a slave to silver and gold? – and he praises love as the physician of every ill, which raised the body of dust to the heavens and set the mountain dancing.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "event-02",
+      "label": "The king and the handmaiden",
+      "summary": "A king falls in love with a handmaiden who falls ill; his physicians fail, and a healer sent in a dream finds the true cause of her illness.",
+      "order": 2,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-masnavi-1-002",
+        "src-ganjoor-masnavi-1-003",
+        "src-ganjoor-masnavi-1-005",
+        "src-ganjoor-masnavi-1-006",
+        "src-ganjoor-masnavi-1-007",
+        "src-ganjoor-masnavi-1-008",
+        "src-ganjoor-masnavi-1-009",
+        "src-ganjoor-masnavi-1-010"
+      ],
+      "spoilerLevel": 0,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-king-of-the-handmaiden",
+          "role": "king who loves the handmaiden",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-handmaiden",
+          "role": "the sick handmaiden",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-divine-physician",
+          "role": "healer sent in a dream",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-goldsmith-of-samarqand",
+          "role": "the one she longs for",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "place-samarqand-of-the-masnavi",
+          "role": "city of the goldsmith",
+          "presence": "setting"
+        }
+      ],
+      "telling": "Listen to this tale, the poet tells his friends, for it is the very truth of our own state. There was once a king who held the rule of this world and of faith. Riding out one day to hunt, he saw a handmaiden on the highway and at once became her slave; he paid her price and bought her. But no sooner was she his than she fell ill. The king gathered physicians from every side and promised them treasure, and they boasted that each was a Messiah with a salve for every pain. They did not say “if God wills”, and so God showed them the helplessness of men: whatever they gave her only made her worse, until she grew thin as a hair.\n\nSeeing their failure, the king ran barefoot to the mosque and wept and prayed until sleep overcame him. In a dream an old man told him that a stranger would come the next day, a true and skilled physician. The stranger came, the king welcomed him like a long-sought treasure and led him to the sick girl. The healer saw at once that the others had only ruined her, for her pain was not of the body but of the heart. He asked the king to empty the house, and with his hand on her pulse he asked her gently about her homeland and her friends, naming town after town. Her pulse did not stir until he spoke of Samarqand: then it leapt and her face went red and pale, and he knew that she longed for a goldsmith of that city.\n\nOn the healer’s advice the king sent envoys with gold and robes of honour to bring the goldsmith, who left his town and children in his pride, not knowing that the king meant his death. The king gave him the handmaiden and for six months they lived together until she was wholly well. Then the healer gave the goldsmith a draught that wasted him away; as his beauty faded, her heart grew cold to him, and he died lamenting that his blood would not be spilled in vain. Love that follows a colour is no love, the poet says, and choose the love of the living who does not die; and he adds that the healer did not kill for the king’s desire, but at a command from God.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "event-03",
+      "label": "The grocer and the parrot",
+      "summary": "A grocer strikes his talking parrot for spilling oil, and the bird, gone bald, falls silent until it sees a bald dervish.",
+      "order": 3,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-masnavi-1-011"
+      ],
+      "spoilerLevel": 0,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-grocer",
+          "role": "shopkeeper",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-parrot-of-the-grocer",
+          "role": "the talking bird",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-bald-dervish",
+          "role": "passer-by",
+          "presence": "involved_in_selected_scenes"
+        }
+      ],
+      "telling": "A grocer had a green, sweet-voiced parrot that watched over his shop, spoke wittily with every customer and was a master of the songs of parrots. One day, while the grocer had gone home, a cat leapt suddenly into the shop after a mouse. The parrot fled in fright from one side of the shop to the other and knocked over the bottles of rose oil.\n\nThe grocer came back, sat down at ease and found the shop swimming in oil and his clothes greasy. He struck the parrot on the head, and the blow left it bald. For days the bird said nothing, and the grocer, full of remorse, tore at his beard, wished his hand had been broken, and gave gifts to every dervish in the hope of getting back his bird’s speech.\n\nAfter three days and nights, as he sat there in despair, a dervish passed by in his woollen cloak, his head bare of hair like the back of a bowl. At once the parrot found its voice and cried out to him: why, bald one, have you joined the bald? Did you too spill oil from a bottle? The people laughed at the parrot, who judged the dervish by itself. Do not measure the deeds of the pure by yourself, the poet warns: in writing lion and milk look the same, and from this error the whole world has gone astray.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "event-04",
+      "label": "The lion and the beasts",
+      "summary": "The beasts of a valley agree to send the lion a daily share; when the lot falls on a hare, he leads the lion to a well.",
+      "order": 4,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-masnavi-1-042",
+        "src-ganjoor-masnavi-1-052",
+        "src-ganjoor-masnavi-1-059",
+        "src-ganjoor-masnavi-1-061",
+        "src-ganjoor-masnavi-1-063",
+        "src-ganjoor-masnavi-1-064",
+        "src-ganjoor-masnavi-1-065",
+        "src-ganjoor-masnavi-1-070",
+        "src-ganjoor-masnavi-1-071",
+        "src-ganjoor-masnavi-1-072",
+        "src-ganjoor-masnavi-1-073"
+      ],
+      "spoilerLevel": 1,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-beasts-of-the-valley",
+          "role": "beasts who bargain with the lion",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-lion-of-the-beasts",
+          "role": "the lion of the valley",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-hare",
+          "role": "the hare whose lot it is",
+          "presence": "acts_in_selected_scenes"
+        }
+      ],
+      "telling": "The beasts of a pleasant valley were in constant strife with a lion who seized them from ambush, until their pasture turned bitter. So they came to him with a proposal: they would keep him fed with a daily share, if he would no longer hunt them. The lion and the beasts argued long over trust in God and striving, and at last the bargain was made, and each day the one on whom the lot fell went to the lion.\n\nWhen the lot fell on the hare, he dawdled. The other beasts reproached him for endangering their pact, but he told them he had a plan, and kept its secret to himself. He came late, and the lion, tearing at the ground and roaring, cursed the false promises of the beasts. Then he saw the hare running towards him boldly, and thundered at him. The hare begged leave to excuse himself: he had set out at breakfast time with a companion meant for the lion, but on the road another lion had seized them both, scorned the name of the king, and kept his companion as a pledge.\n\nIn a fury the lion told him to lead the way. The hare led him to a deep well he had chosen, then drew back as if in terror and said the other lion lived down there; he would only look if the king took him in his arms. Held against the lion, he looked down; the lion saw his own reflection in the water with a fat hare beside it, let go of the hare and leapt into the well at his foe. He fell into the pit he had dug himself, the poet says, as the darkness of the oppressor becomes his own dark well; and the hare ran dancing back to the beasts with the news.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "event-05",
+      "label": "The merchant and the parrot",
+      "summary": "A merchant bound for India carries his caged parrot’s greeting to the free parrots there, and brings back an answer that teaches the bird how to be free.",
+      "order": 5,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-masnavi-1-084",
+        "src-ganjoor-masnavi-1-086",
+        "src-ganjoor-masnavi-1-089",
+        "src-ganjoor-masnavi-1-090",
+        "src-ganjoor-masnavi-1-093",
+        "src-ganjoor-masnavi-1-094"
+      ],
+      "spoilerLevel": 1,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-merchant",
+          "role": "merchant on a journey",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-parrot-of-the-merchant",
+          "role": "the caged parrot",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-parrots-of-india",
+          "role": "the free parrots",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "region-india-of-the-masnavi",
+          "role": "land of the journey",
+          "presence": "setting"
+        }
+      ],
+      "telling": "A merchant had a beautiful parrot shut up in a cage. As he made ready to travel to India, he asked each of his servants what gift he should bring back, and asked the parrot too. The parrot asked only that he greet the parrots of India and tell them that one of their kind, longing for them, was held in a cage by the decree of heaven, and asked them for a remedy: was it right that it should die of longing in its prison while they were free on the grass and in the trees?\n\nIn the farthest part of India the merchant saw some parrots in the wilderness, stopped his horse and gave them the message. One of them trembled, fell and died. The merchant regretted that he had spoken and thought the two birds must be kin, two bodies with one soul. When he came home with gifts for everyone, the parrot asked what he had seen. Reluctantly he told it, and as soon as the parrot heard, it trembled, fell and grew cold in its cage. The merchant leapt up, threw down his cap, tore his collar and lamented his sweet-voiced companion.\n\nThen he threw the dead bird out of the cage, and it flew up to a high branch. Amazed, the merchant asked what lesson it had learned there. The parrot answered that the parrot of India had counselled it by its deed: give up your sweet voice and your affection, for your voice is what put you in chains – make yourself dead like me, and you will be free. It gave the merchant a word or two more of advice, bade him farewell and flew away, and the merchant said to himself that this was counsel for him too, and that he would take that bird’s way.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "event-06",
+      "label": "The old harpist",
+      "summary": "A minstrel grown old and poor plays his harp for God alone in a graveyard and falls asleep; Omar is told in a dream to go and give him gold.",
+      "order": 6,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-masnavi-1-097",
+        "src-ganjoor-masnavi-1-103",
+        "src-ganjoor-masnavi-1-104",
+        "src-ganjoor-masnavi-1-107",
+        "src-ganjoor-masnavi-1-108"
+      ],
+      "spoilerLevel": 2,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-old-harpist",
+          "role": "minstrel who plays for God",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-omar-of-the-masnavi",
+          "role": "caliph sent to him",
+          "presence": "acts_in_selected_scenes"
+        }
+      ],
+      "telling": "In the days of Omar there was a harpist and minstrel of great renown, whose voice sent nightingales out of their senses and lifted every gathering into joy. But time passed and he grew old: his back bent like a jar, his once sweet voice became as harsh as an old donkey’s braying, and nobody would pay a penny for it. Weak and without work, he came to depend on a single loaf.\n\nThen he turned to God. You gave me a long life and many kindnesses, he said, and for seventy years I have sinned, yet you never held back my daily bread; today I have no earnings, I am your guest, and I will play the harp for you. He took his harp to the graveyard of Yathrib, played long and weeping, and asking God for the price of new strings, he laid his head on the harp as a pillow and fell asleep on a grave. In his sleep his soul flew free of the body and roamed in a wide world of the spirit, where it longed to stay.\n\nAt that same hour sleep came upon Omar, and in a dream a voice told him: a chosen servant of ours is in the graveyard; take seven hundred dinars from the treasury and give them to him for the price of his strings. Omar ran there with the purse but found no one but the old harpist, and at last understood. He sat down beside him with respect; the old man woke, saw Omar and trembled, thinking the guardian of morals had caught him. Omar told him not to fear and gave him God’s greeting and the gold. The old man wept and shook, dashed his harp to the ground and broke it, crying out against the instrument that had stood between him and God for seventy years. Omar told him that even this weeping was still awareness of the self, and turned his gaze from regret to losing himself in God; and there, the poet says, the old man and his state went behind the veil.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "event-07",
+      "label": "The Bedouin and the jug of rainwater",
+      "summary": "Urged by his wife, a poor Bedouin carries a jug of rainwater across the desert as a gift for the caliph of Baghdad.",
+      "order": 7,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-masnavi-1-111",
+        "src-ganjoor-masnavi-1-128",
+        "src-ganjoor-masnavi-1-129",
+        "src-ganjoor-masnavi-1-130",
+        "src-ganjoor-masnavi-1-133",
+        "src-ganjoor-masnavi-1-136",
+        "src-ganjoor-masnavi-1-138"
+      ],
+      "spoilerLevel": 2,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-bedouin",
+          "role": "poor man who brings a gift",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-bedouin-wife",
+          "role": "wife who urges him",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-caliph-of-baghdad",
+          "role": "generous caliph",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "place-baghdad-of-the-masnavi",
+          "role": "city of the caliph",
+          "presence": "setting"
+        },
+        {
+          "entityId": "place-tigris-of-the-masnavi",
+          "role": "river of the way home",
+          "presence": "setting"
+        }
+      ],
+      "telling": "One night a Bedouin woman poured out her complaints to her husband: they had no bread, no jug, their only water was tears, their clothes by day were the sun and their quilt by night the moonlight, and even kin and strangers fled from them. After long argument between them over poverty and patience, he gave in and asked her to show him a way to earn their living.\n\nShe told him of a sun that shone over the world: the caliph, deputy of the Merciful, by whom Baghdad flourished like spring; whoever joined such a king became a king. But he asked how he could go to the king without a pretext. Then she said: we have rainwater in our jug, our whole wealth; take it as a gift to the king and say we have nothing else, and that nothing in the desert is better than this water. He agreed, she sewed the jug into felt and sealed it, and he carried it day and night through the desert, trembling for it, until he reached the city.\n\nAt the caliph’s gate the officers met him kindly and understood his need before he spoke. He gave them the jug of sweet rainwater; they laughed to themselves but received it as if it were their life, for the king’s kindness had touched them all. When the caliph saw it and heard his story, he filled the jug with gold, freed the Bedouin from want with gifts and robes, and ordered that he be taken home by way of the Tigris, which was nearer. When the Bedouin sat in the boat and saw the river, he bowed down in shame and wonder that so generous a king had accepted his water.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "event-08",
+      "label": "The grammarian and the boatman",
+      "summary": "A proud grammarian mocks a boatman who knows no grammar, until a storm drives the boat into a whirlpool.",
+      "order": 8,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-masnavi-1-137"
+      ],
+      "spoilerLevel": 2,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-grammarian",
+          "role": "proud passenger",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-boatman",
+          "role": "the man at the helm",
+          "presence": "acts_in_selected_scenes"
+        }
+      ],
+      "telling": "A grammarian, full of himself, took passage on a boat and turned to the boatman: have you ever studied grammar? No, said the boatman. Then half your life is lost, said the grammarian. The boatman was hurt to the heart but kept silent.\n\nThen the wind drove the boat into a whirlpool, and the boatman called out loudly to the grammarian: do you know how to swim? No, said the grammarian. Then all your life is lost, said the boatman, for the boat is sinking in these whirlpools. Here it is self-effacement that is needed, not grammar, the poet says: if you have passed away from yourself, you may enter the water without fear, for the sea carries the dead on its surface, but how should the living escape it?",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "event-09",
+      "label": "The man of Qazvin and the lion",
+      "summary": "A man of Qazvin asks to have a lion pricked into his shoulder, but cannot bear the needle for its tail, its ears or its belly.",
+      "order": 9,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-masnavi-1-141"
+      ],
+      "spoilerLevel": 3,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-man-of-qazvin",
+          "role": "the one who wants a lion",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-tattooer",
+          "role": "the one with the needle",
+          "presence": "acts_in_selected_scenes"
+        }
+      ],
+      "telling": "The men of Qazvin, the poet tells, have the custom of having blue figures pricked into their bodies with a needle. One of them went to a barber and asked for such a mark. What figure shall I make, hero? asked the barber. A raging lion, said the man, for my star is the Lion; make it deep blue, on my shoulder.\n\nAs soon as the needle went in, the pain settled in his shoulder and he cried out: what are you drawing? You are killing me! The lion you ordered, said the barber; I began with the tail. Leave out the tail, cried the man. The barber began elsewhere, and the man cried again: and what part is this? The ear, said the barber. Let it have no ear, said the man. A third time the needle went in, and it was the belly, and the man begged for a lion with no belly.\n\nThe barber stood astonished for a long while, then threw the needle to the ground in anger. Has this ever happened to anyone in the world? he said. Who ever saw a lion without a tail, a head or a belly? God himself never made such a lion. Bear the pain of the needle, brother, the poet says, so that you may escape the sting of your own lower self.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "event-10",
+      "label": "The wolf and the fox at the hunt",
+      "summary": "A lion hunts with a wolf and a fox and asks the wolf to divide the prey; the fox learns from the wolf’s answer.",
+      "order": 10,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-masnavi-1-142",
+        "src-ganjoor-masnavi-1-143",
+        "src-ganjoor-masnavi-1-145"
+      ],
+      "spoilerLevel": 3,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-lion-of-the-hunt",
+          "role": "king of the hunt",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-wolf",
+          "role": "the first to divide the prey",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-fox",
+          "role": "the second to divide the prey",
+          "presence": "acts_in_selected_scenes"
+        }
+      ],
+      "telling": "A lion, a wolf and a fox went hunting together in the mountains, so that between them they could bind fast many prey. Though the lion was ashamed of such company, he went with them out of kindness, as a king accompanies his army. They took a wild ox, a goat and a hare.\n\nThe lion told the wolf to divide the prey and show what he was made of. The wolf said: the wild ox is yours, for it is big and so are you; the goat, which is middling, is mine; and the fox shall have the hare. The lion said: where I am, you speak of “I” and “you”? What is a wolf to see himself beside such a lion? He called the wolf forward, tore him with his claw and stripped off his skin, so that no doubleness remained.\n\nThen the lion turned to the fox and told him to divide the food. The fox bowed down and said: the fat ox shall be your breakfast, the goat your midday meal, and the hare your supper. Where did you learn such justice? asked the lion. From the fate of the wolf, said the fox. Since you have pledged yourself to our love, said the lion, take all three and go; you are no fox, you are my lion. The wise man, the poet says, learns from the death of his companions.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "event-11",
+      "label": "The Chinese and the Rumi painters",
+      "summary": "Painters of China and of Rum dispute their art before a sultan, who gives each a house to decorate.",
+      "order": 11,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-masnavi-1-157"
+      ],
+      "spoilerLevel": 3,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-sultan-of-the-painters",
+          "role": "judge of the contest",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-painters-of-china",
+          "role": "painters with a hundred colours",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-painters-of-rum",
+          "role": "painters who polish",
+          "presence": "acts_in_selected_scenes"
+        }
+      ],
+      "telling": "The Chinese said they were the better painters, and the Rumis claimed the greater art. The sultan said he would put them to the test. The Chinese asked for a house for themselves and another for the Rumis, and the two houses stood facing each other, door to door.\n\nThe Chinese asked the king for a hundred colours, and every morning he opened his treasury and gave them paints. The Rumis said that neither figure nor colour suited their work, only the removal of rust; they shut their door and polished, until their walls were plain and clear as the sky. From two hundred colours there is a way to colourlessness, the poet says: colour is like a cloud, and colourlessness like the moon.\n\nWhen the Chinese had finished, they beat their drums for joy. The king came in and saw their pictures, which carried away his mind and understanding. Then he went to the Rumis, and they drew back the curtain between the two houses: the reflection of all those pictures fell on their polished walls, and everything the king had seen there appeared here still more beautifully. The Rumis, the poet explains, are the Sufis, without learning or books, who have polished their hearts clean of greed, avarice and hatred.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "event-12",
+      "label": "Ali and the knight who spat",
+      "summary": "In battle Ali overcomes an enemy champion, who spits in his face; Ali at once drops his sword, and the knight asks him why.",
+      "order": 12,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-masnavi-1-164",
+        "src-ganjoor-masnavi-1-165",
+        "src-ganjoor-masnavi-1-166",
+        "src-ganjoor-masnavi-1-172"
+      ],
+      "spoilerLevel": 3,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-ali-of-the-masnavi",
+          "role": "the lion of God",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-knight-who-spat",
+          "role": "the defeated champion",
+          "presence": "acts_in_selected_scenes"
+        }
+      ],
+      "telling": "Learn sincerity in action from Ali, the poet begins. In a holy war Ali overcame an enemy champion and swiftly drew his sword. The champion spat in the face of Ali, the pride of every prophet and saint. At that very moment Ali threw down his sword and held back from the fight.\n\nThe champion was amazed at this mercy and asked him: you had the victory over one like me – why did you throw away your sword? Ali answered: I strike the sword for God; I am the servant of God, not the servant of my body. I am the lion of God, not the lion of passion, and my deed bears witness to my faith.\n\nWhen you spat in my face, Ali told him, my self was stirred and my temper spoiled; then half the deed would have been for God and half for passion, and there is no partnership in God’s work. You are God’s handiwork, not mine: break God’s image only at God’s command. Hearing this, a light rose in the knight’s heart; he cut off his girdle of unbelief, asked Ali to teach him the profession of faith, and close to fifty of his kin and people turned to the faith with him. With the sword of forbearance, the poet says, Ali saved so many throats – a sword sharper than iron and more victorious than a hundred armies.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    }
+  ],
+  "media": []
+}
