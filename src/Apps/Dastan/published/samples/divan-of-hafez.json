@@ -1,0 +1,1872 @@
+{
+  "schemaVersion": "dastan-pilot-0.2",
+  "datasetId": "divan-of-hafez",
+  "worldId": "world-divan-of-hafez",
+  "subjectId": "work-divan-of-hafez",
+  "topic": "culture",
+  "language": "en",
+  "documentVersion": "0.1",
+  "preparedAt": "2026-12-03",
+  "status": "Draft of batch 4.15: Hafez, his Divan, his patrons, Shiraz and his tomb; statements not reviewed.",
+  "spoilerPolicy": {
+    "kind": "minimum_reader_progress_level",
+    "levels": [
+      {
+        "level": 0,
+        "label": "Everything"
+      }
+    ],
+    "defaultLevel": 0
+  },
+  "publication": {
+    "state": "published_revision",
+    "localDemoAllowed": true,
+    "publicReleaseApproved": true,
+    "revision": {
+      "number": 1,
+      "publishedAt": "2026-12-03"
+    },
+    "history": [
+      {
+        "number": 1,
+        "publishedAt": "2026-12-03",
+        "note": "The first publication, on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement.",
+        "changes": []
+      }
+    ]
+  },
+  "inputContract": {
+    "rawDatasetPubliclyServable": false,
+    "reviewerFilesPubliclyServable": false
+  },
+  "entities": [
+    {
+      "id": "work-divan-of-hafez",
+      "type": "Work",
+      "kinds": [
+        "poem"
+      ],
+      "label": "The Divan of Hafez",
+      "summary": "The collected poems of Hafez, mostly ghazals with a few odes, occasional poems and quatrains; no single original text survives, and its oldest manuscripts date from the first half of the 15th century.",
+      "sourceIds": [
+        "src-iranica-hafez-poetic-art",
+        "src-iranica-hafez-overview",
+        "src-britannica-hafez",
+        "src-ganjoor-hafez"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "Divan-e Hafez",
+          "language": "en",
+          "kind": "alternative"
+        },
+        {
+          "name": "Dīvān of Ḥāfeẓ",
+          "language": "en",
+          "kind": "alternative"
+        },
+        {
+          "name": "دیوان حافظ",
+          "language": "fa",
+          "kind": "original_script"
+        }
+      ],
+      "facts": [
+        {
+          "fact": "creator",
+          "entityId": "person-hafez"
+        }
+      ],
+      "dated": [
+        {
+          "key": "work-divan-of-hafez-oldest-manuscripts",
+          "label": "Oldest surviving manuscripts",
+          "summary": "The oldest documents of the text, which differ from one another in poems, order and readings, date from the first half of the 15th century.",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1401
+            },
+            "latest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1450
+            }
+          },
+          "sourceIds": [
+            "src-iranica-hafez-poetic-art"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "reviewed",
+          "review": {
+            "by": "Shahram Vafadar",
+            "on": "2026-12-03",
+            "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+          }
+        },
+        {
+          "key": "work-divan-of-hafez-ghazals",
+          "label": "Ghazals in the Qazvini–Ghani edition",
+          "summary": "The ghazals generally accepted as genuine number fewer than five hundred: 495 in the edition of Qazvini and Ghani, 486 in Khanlari’s and 484 in Saya’s.",
+          "quantity": {
+            "value": 495,
+            "unit": "count"
+          },
+          "sourceIds": [
+            "src-iranica-hafez-poetic-art"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "reviewed",
+          "review": {
+            "by": "Shahram Vafadar",
+            "on": "2026-12-03",
+            "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+          }
+        }
+      ]
+    },
+    {
+      "id": "person-hafez",
+      "type": "Person",
+      "kinds": [
+        "poet",
+        "literary"
+      ],
+      "label": "Hafez",
+      "summary": "Shams al-Din Mohammad of Shiraz, called Hafez, the master of the Persian ghazal and perhaps the most popular Persian poet. He was born in Shiraz about 1315 by Iranica (Ghani argued for 1317) and in 1325 or 1326 by Britannica, and died there in 1389 or 1390; little of his life is certain.",
+      "sourceIds": [
+        "src-iranica-hafez-life",
+        "src-iranica-hafez-overview",
+        "src-britannica-hafez"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "Ḥāfeẓ",
+          "language": "en",
+          "kind": "alternative"
+        },
+        {
+          "name": "Hafiz",
+          "language": "en",
+          "kind": "alternative",
+          "sourceIds": [
+            "src-britannica-hafez"
+          ]
+        },
+        {
+          "name": "Shams al-Din Mohammad",
+          "language": "en",
+          "kind": "alternative",
+          "sourceIds": [
+            "src-iranica-hafez-life"
+          ]
+        },
+        {
+          "name": "The Tongue of the Unseen",
+          "language": "en",
+          "kind": "title",
+          "sourceIds": [
+            "src-iranica-hafez-life",
+            "src-iranica-hafez-overview"
+          ]
+        },
+        {
+          "name": "Lesan al-Gheyb",
+          "language": "en",
+          "kind": "title",
+          "sourceIds": [
+            "src-iranica-hafez-life"
+          ]
+        },
+        {
+          "name": "حافظ",
+          "language": "fa",
+          "kind": "original_script"
+        }
+      ],
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1315
+            },
+            "latest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1326
+            }
+          },
+          "sourceIds": [
+            "src-iranica-hafez-life",
+            "src-britannica-hafez"
+          ]
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1389
+            },
+            "latest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1390
+            }
+          },
+          "sourceIds": [
+            "src-iranica-hafez-life",
+            "src-britannica-hafez"
+          ]
+        },
+        {
+          "fact": "knownFor",
+          "text": "The ghazals of his Divan."
+        },
+        {
+          "fact": "birthPlace",
+          "entityId": "place-shiraz"
+        },
+        {
+          "fact": "deathPlace",
+          "entityId": "place-shiraz"
+        }
+      ],
+      "dated": [
+        {
+          "key": "person-hafez-out-of-favour",
+          "label": "Falls out of favour at court",
+          "summary": "About 1368–69 he lost his place at the court of Shiraz, and regained it only some twenty years later, shortly before his death.",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1368,
+              "approximate": true
+            },
+            "latest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1369,
+              "approximate": true
+            }
+          },
+          "sourceIds": [
+            "src-britannica-hafez"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "reviewed",
+          "review": {
+            "by": "Shahram Vafadar",
+            "on": "2026-12-03",
+            "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+          }
+        }
+      ]
+    },
+    {
+      "id": "concept-ghazal",
+      "type": "Concept",
+      "kinds": [
+        "idea"
+      ],
+      "label": "Ghazal",
+      "summary": "The Persian lyric poem of some seven to twelve lines – Britannica says six to fifteen couplets – held together by one metre, one rhyme and often a repeated end word, the radif; love is its main subject. Hafez brought it to its height and widened it to ethical, mystical and even political themes.",
+      "sourceIds": [
+        "src-iranica-hafez-overview",
+        "src-iranica-hafez-poetic-art",
+        "src-britannica-hafez"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "Ḡazal",
+          "language": "en",
+          "kind": "alternative"
+        },
+        {
+          "name": "غزل",
+          "language": "fa",
+          "kind": "original_script"
+        }
+      ]
+    },
+    {
+      "id": "work-hafez-ghazal-1",
+      "type": "Work",
+      "kinds": [
+        "poem"
+      ],
+      "label": "Ala ya ayyoha al-saqi",
+      "summary": "The ghazal that opens the Divan in the Qazvini–Ghani order followed by Ganjoor; its first hemistich is in Arabic, the rest in Persian, and it ends with the poet’s pen-name.",
+      "sourceIds": [
+        "src-ganjoor-hafez-ghazal-1"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "الا یا ایها الساقی ادر کأسا و ناولها",
+          "language": "fa",
+          "kind": "original_script",
+          "sourceIds": [
+            "src-ganjoor-hafez-ghazal-1"
+          ]
+        },
+        {
+          "name": "Ghazal 1",
+          "language": "en",
+          "kind": "alternative",
+          "sourceIds": [
+            "src-ganjoor-hafez-ghazal-1"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "fact": "creator",
+          "entityId": "person-hafez"
+        },
+        {
+          "fact": "partOf",
+          "entityId": "work-divan-of-hafez"
+        }
+      ]
+    },
+    {
+      "id": "work-hafez-ghazal-3",
+      "type": "Work",
+      "kinds": [
+        "poem"
+      ],
+      "label": "Agar an Tork-e Shirazi",
+      "summary": "One of the famous ghazals in which Hafez names Shiraz and its cherished sites, the stream of Roknabad and the promenade of Mosalla.",
+      "sourceIds": [
+        "src-ganjoor-hafez-ghazal-3",
+        "src-iranica-hafez-life"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "اگر آن ترک شیرازی به دست آرد دل ما را",
+          "language": "fa",
+          "kind": "original_script",
+          "sourceIds": [
+            "src-ganjoor-hafez-ghazal-3"
+          ]
+        },
+        {
+          "name": "Ghazal 3",
+          "language": "en",
+          "kind": "alternative",
+          "sourceIds": [
+            "src-ganjoor-hafez-ghazal-3"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "fact": "creator",
+          "entityId": "person-hafez"
+        },
+        {
+          "fact": "partOf",
+          "entityId": "work-divan-of-hafez"
+        }
+      ]
+    },
+    {
+      "id": "work-hafez-ghazal-207",
+      "type": "Work",
+      "kinds": [
+        "poem"
+      ],
+      "label": "Yad bad an-ke sar-e kuy-e to-am manzel bud",
+      "summary": "An elegiac ghazal, usually read as a lament for the brief and brilliant rule of Abu Eshaq Inju, whom one of its lines names.",
+      "sourceIds": [
+        "src-ganjoor-hafez-ghazal-207",
+        "src-iranica-hafez-life"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "یاد باد آن که سر کوی توام منزل بود",
+          "language": "fa",
+          "kind": "original_script",
+          "sourceIds": [
+            "src-ganjoor-hafez-ghazal-207"
+          ]
+        },
+        {
+          "name": "Ghazal 207",
+          "language": "en",
+          "kind": "alternative",
+          "sourceIds": [
+            "src-ganjoor-hafez-ghazal-207"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "fact": "creator",
+          "entityId": "person-hafez"
+        },
+        {
+          "fact": "partOf",
+          "entityId": "work-divan-of-hafez"
+        }
+      ]
+    },
+    {
+      "id": "work-hafez-ghazal-255",
+      "type": "Work",
+      "kinds": [
+        "poem"
+      ],
+      "label": "Yusof-e gomgashte",
+      "summary": "A ghazal of consolation whose refrain says “do not grieve”; its opening image of the lost Joseph returning to Canaan is read as a message of hope for a change of the times.",
+      "sourceIds": [
+        "src-ganjoor-hafez-ghazal-255",
+        "src-iranica-hafez-overview"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "یوسف گم‌گشته بازآید به کنعان، غم مخور",
+          "language": "fa",
+          "kind": "original_script",
+          "sourceIds": [
+            "src-ganjoor-hafez-ghazal-255"
+          ]
+        },
+        {
+          "name": "Ghazal 255",
+          "language": "en",
+          "kind": "alternative",
+          "sourceIds": [
+            "src-ganjoor-hafez-ghazal-255"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "fact": "creator",
+          "entityId": "person-hafez"
+        },
+        {
+          "fact": "partOf",
+          "entityId": "work-divan-of-hafez"
+        }
+      ]
+    },
+    {
+      "id": "work-hafez-ghazal-279",
+      "type": "Work",
+      "kinds": [
+        "poem"
+      ],
+      "label": "Khosha Shiraz",
+      "summary": "A ghazal in praise of Shiraz, its stream of Roknabad and the ground between Jafarabad and Mosalla, one of the poems that show the poet’s attachment to his city.",
+      "sourceIds": [
+        "src-ganjoor-hafez-ghazal-279",
+        "src-iranica-hafez-life"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "خوشا شیراز و وضع بی‌مثالش",
+          "language": "fa",
+          "kind": "original_script",
+          "sourceIds": [
+            "src-ganjoor-hafez-ghazal-279"
+          ]
+        },
+        {
+          "name": "Ghazal 279",
+          "language": "en",
+          "kind": "alternative",
+          "sourceIds": [
+            "src-ganjoor-hafez-ghazal-279"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "fact": "creator",
+          "entityId": "person-hafez"
+        },
+        {
+          "fact": "partOf",
+          "entityId": "work-divan-of-hafez"
+        }
+      ]
+    },
+    {
+      "id": "work-hafez-ghazal-283",
+      "type": "Work",
+      "kinds": [
+        "poem"
+      ],
+      "label": "Sahar ze hatef-e gheyb",
+      "summary": "A ghazal that greets the reign of Shah Shoja by name as a time when wine may be drunk openly again, after the harsh rule of his father.",
+      "sourceIds": [
+        "src-ganjoor-hafez-ghazal-283",
+        "src-iranica-hafez-life"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "سحر ز هاتف غیبم رسید مژده به گوش",
+          "language": "fa",
+          "kind": "original_script",
+          "sourceIds": [
+            "src-ganjoor-hafez-ghazal-283"
+          ]
+        },
+        {
+          "name": "Ghazal 283",
+          "language": "en",
+          "kind": "alternative",
+          "sourceIds": [
+            "src-ganjoor-hafez-ghazal-283"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "fact": "creator",
+          "entityId": "person-hafez"
+        },
+        {
+          "fact": "partOf",
+          "entityId": "work-divan-of-hafez"
+        }
+      ]
+    },
+    {
+      "id": "person-abu-eshaq-inju",
+      "type": "Person",
+      "kinds": [
+        "ruler"
+      ],
+      "label": "Abu Eshaq Inju",
+      "summary": "The Inju ruler of Fars from 1343 to 1354, from his capital Shiraz; a poor general but a great patron of poets, among them Hafez. He was captured by the Mozaffarids and executed at Shiraz in 1357 or 1358 – the sources differ.",
+      "sourceIds": [
+        "src-iranica-abu-eshaq-inju",
+        "src-iranica-hafez-life"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "Shah Shaikh Abu Eshaq",
+          "language": "en",
+          "kind": "alternative",
+          "sourceIds": [
+            "src-iranica-abu-eshaq-inju"
+          ]
+        },
+        {
+          "name": "Abū Esḥāq Īnjū",
+          "language": "en",
+          "kind": "alternative"
+        },
+        {
+          "name": "ابواسحاق اینجو",
+          "language": "fa",
+          "kind": "original_script"
+        }
+      ],
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1321
+            }
+          },
+          "sourceIds": [
+            "src-iranica-abu-eshaq-inju",
+            "src-iranica-hafez-life"
+          ]
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1357
+            },
+            "latest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1358
+            }
+          },
+          "sourceIds": [
+            "src-iranica-abu-eshaq-inju",
+            "src-iranica-hafez-life"
+          ]
+        },
+        {
+          "fact": "knownFor",
+          "text": "The Inju ruler of Fars and patron of poets."
+        }
+      ]
+    },
+    {
+      "id": "person-mobarez-al-din-mohammad",
+      "type": "Person",
+      "kinds": [
+        "ruler"
+      ],
+      "label": "Mobarez al-Din Mohammad",
+      "summary": "The Mozaffarid ruler, governor of Yazd from 1318, who took Shiraz in 1353 and had Abu Eshaq executed; known for harsh piety, he was deposed and blinded by his son Shah Shoja in 1358 and died in 1363.",
+      "sourceIds": [
+        "src-iranica-mozaffarids",
+        "src-iranica-hafez-life"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "Amir Mobārez-al-Din Moḥammad",
+          "language": "en",
+          "kind": "alternative"
+        },
+        {
+          "name": "مبارزالدین محمد",
+          "language": "fa",
+          "kind": "original_script"
+        }
+      ],
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1363
+            }
+          },
+          "sourceIds": [
+            "src-iranica-hafez-life"
+          ]
+        },
+        {
+          "fact": "knownFor",
+          "text": "The Mozaffarid ruler who took Shiraz from the Inju."
+        }
+      ]
+    },
+    {
+      "id": "person-shah-shoja",
+      "type": "Person",
+      "kinds": [
+        "ruler",
+        "poet"
+      ],
+      "label": "Shah Shoja",
+      "summary": "The Mozaffarid ruler of Shiraz from 1359 to 1384, a learned prince and poet himself, and the patron about whom Hafez wrote more than about any other ruler.",
+      "sourceIds": [
+        "src-iranica-hafez-life",
+        "src-iranica-mozaffarids"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "Jalal al-Din Abu’l-Fawares Shah Shoja",
+          "language": "en",
+          "kind": "alternative",
+          "sourceIds": [
+            "src-iranica-hafez-life"
+          ]
+        },
+        {
+          "name": "Šāh Šojāʿ",
+          "language": "en",
+          "kind": "alternative"
+        },
+        {
+          "name": "شاه شجاع",
+          "language": "fa",
+          "kind": "original_script"
+        }
+      ],
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1384
+            }
+          },
+          "sourceIds": [
+            "src-iranica-mozaffarids"
+          ]
+        },
+        {
+          "fact": "knownFor",
+          "text": "The Mozaffarid ruler of Shiraz and patron of Hafez."
+        }
+      ],
+      "dated": [
+        {
+          "key": "person-shah-shoja-deposes-his-father",
+          "label": "Deposes and blinds his father",
+          "summary": "He deposed and blinded his father Mobarez al-Din Mohammad in 1358.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1358
+            }
+          },
+          "sourceIds": [
+            "src-iranica-hafez-life"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "reviewed",
+          "review": {
+            "by": "Shahram Vafadar",
+            "on": "2026-12-03",
+            "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+          }
+        },
+        {
+          "key": "person-shah-shoja-returns-to-shiraz",
+          "label": "Returns to Shiraz",
+          "summary": "Driven out by his brother Shah Mahmud, he was invited back by the notables of Shiraz in 1366; Hafez marked his triumphant return in ghazals.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1366
+            }
+          },
+          "sourceIds": [
+            "src-iranica-mozaffarids",
+            "src-iranica-hafez-life"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "reviewed",
+          "review": {
+            "by": "Shahram Vafadar",
+            "on": "2026-12-03",
+            "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+          }
+        }
+      ]
+    },
+    {
+      "id": "dynasty-inju",
+      "type": "Dynasty",
+      "kinds": [
+        "rulingHouse"
+      ],
+      "label": "The Inju",
+      "summary": "A local dynasty of Fars, governors under the last Mongol Il-khans and then rulers in their own right, from 1304 to 1357; their last ruler was Abu Eshaq.",
+      "sourceIds": [
+        "src-iranica-hafez-life",
+        "src-iranica-abu-eshaq-inju"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "Injuids",
+          "language": "en",
+          "kind": "alternative"
+        },
+        {
+          "name": "آل اینجو",
+          "language": "fa",
+          "kind": "original_script"
+        }
+      ],
+      "facts": [
+        {
+          "fact": "founded",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1304
+            }
+          },
+          "sourceIds": [
+            "src-iranica-hafez-life"
+          ]
+        },
+        {
+          "fact": "dissolved",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1357
+            }
+          },
+          "sourceIds": [
+            "src-iranica-hafez-life"
+          ]
+        },
+        {
+          "fact": "seat",
+          "entityId": "place-shiraz"
+        }
+      ]
+    },
+    {
+      "id": "dynasty-mozaffarids",
+      "type": "Dynasty",
+      "kinds": [
+        "rulingHouse"
+      ],
+      "label": "The Mozaffarids",
+      "summary": "A family of governors of Yazd under the Il-khans who built a dynasty in Yazd, Kerman, Fars and Isfahan from 1314 until Timur destroyed it in 1393.",
+      "sourceIds": [
+        "src-iranica-mozaffarids",
+        "src-iranica-hafez-life"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "Āl-e Moẓaffar",
+          "language": "en",
+          "kind": "alternative"
+        },
+        {
+          "name": "آل مظفر",
+          "language": "fa",
+          "kind": "original_script"
+        }
+      ],
+      "facts": [
+        {
+          "fact": "founded",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1314
+            }
+          },
+          "sourceIds": [
+            "src-iranica-mozaffarids"
+          ]
+        },
+        {
+          "fact": "dissolved",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1393
+            }
+          },
+          "sourceIds": [
+            "src-iranica-mozaffarids"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "place-shiraz",
+      "type": "Place",
+      "kinds": [
+        "city"
+      ],
+      "label": "Shiraz",
+      "summary": "The city of Fars where Hafez was born, lived and died, and which he praised in many poems; the capital of Abu Eshaq Inju. The position is that of the modern city.",
+      "sourceIds": [
+        "src-iranica-hafez-life",
+        "src-geonames-115019"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "شیراز",
+          "language": "fa",
+          "kind": "original_script"
+        }
+      ],
+      "identifiers": [
+        {
+          "issuer": "GeoNames",
+          "value": "115019",
+          "url": "https://www.geonames.org/115019/shiraz.html",
+          "match": "exact"
+        }
+      ],
+      "facts": [
+        {
+          "fact": "partOf",
+          "entityId": "region-fars"
+        }
+      ],
+      "position": {
+        "latitude": 29.61031,
+        "longitude": 52.53113,
+        "precision": "approximate"
+      }
+    },
+    {
+      "id": "region-fars",
+      "type": "Region",
+      "kinds": [
+        "land"
+      ],
+      "label": "Fars",
+      "summary": "The land in the south-west of Iran, with Shiraz as its city, over which the Inju and then the Mozaffarids ruled in Hafez’s lifetime.",
+      "sourceIds": [
+        "src-iranica-hafez-life",
+        "src-iranica-mozaffarids",
+        "src-geonames-115019"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "Fārs",
+          "language": "en",
+          "kind": "alternative"
+        },
+        {
+          "name": "فارس",
+          "language": "fa",
+          "kind": "original_script"
+        }
+      ]
+    },
+    {
+      "id": "place-hafezieh",
+      "type": "Place",
+      "kinds": [
+        "monument"
+      ],
+      "label": "Hafezieh",
+      "summary": "The tomb of Hafez and its garden on the northern edge of Shiraz, on the site of the Mosalla grounds his poems name. A dome was first raised over the grave in 1452; the present building with its copper dome on eight columns was designed by André Godard in 1935.",
+      "sourceIds": [
+        "src-iranica-hafez-tomb",
+        "src-ganjoor-hafez",
+        "src-geonames-6680584"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "Ḥāfeẓiya",
+          "language": "en",
+          "kind": "alternative"
+        },
+        {
+          "name": "Tomb of Hafez",
+          "language": "en",
+          "kind": "alternative"
+        },
+        {
+          "name": "Takiya-ye Ḥāfeẓ",
+          "language": "en",
+          "kind": "former",
+          "sourceIds": [
+            "src-iranica-hafez-tomb"
+          ]
+        },
+        {
+          "name": "حافظیه",
+          "language": "fa",
+          "kind": "original_script"
+        }
+      ],
+      "identifiers": [
+        {
+          "issuer": "GeoNames",
+          "value": "6680584",
+          "url": "https://www.geonames.org/6680584/aramgah-e-hafez.html",
+          "match": "exact"
+        }
+      ],
+      "facts": [
+        {
+          "fact": "partOf",
+          "entityId": "place-shiraz"
+        }
+      ],
+      "position": {
+        "latitude": 29.62584,
+        "longitude": 52.55871,
+        "precision": "approximate"
+      },
+      "dated": [
+        {
+          "key": "place-hafezieh-first-dome",
+          "label": "A dome over the grave",
+          "summary": "Some sixty years after the poet’s death the Timurid governor of Fars, Babor, had a dome-like structure raised over the grave in the Mosalla garden.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1452
+            }
+          },
+          "sourceIds": [
+            "src-iranica-hafez-tomb"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "reviewed",
+          "review": {
+            "by": "Shahram Vafadar",
+            "on": "2026-12-03",
+            "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+          }
+        },
+        {
+          "key": "place-hafezieh-karim-khan",
+          "label": "Enlarged by Karim Khan Zand",
+          "summary": "Karim Khan Zand enlarged and enclosed the site, built a four-columned hall and laid the marble slab that still covers the grave.",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1772
+            },
+            "latest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1773
+            }
+          },
+          "sourceIds": [
+            "src-iranica-hafez-tomb"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "reviewed",
+          "review": {
+            "by": "Shahram Vafadar",
+            "on": "2026-12-03",
+            "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+          }
+        },
+        {
+          "key": "place-hafezieh-present-building",
+          "label": "The present building planned",
+          "summary": "The education department of Fars had a new building made, to a design by the French archaeologist André Godard.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1935
+            }
+          },
+          "sourceIds": [
+            "src-iranica-hafez-tomb"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "reviewed",
+          "review": {
+            "by": "Shahram Vafadar",
+            "on": "2026-12-03",
+            "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+          }
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "id": "relation-hafez-author-of-divan-of-hafez",
+      "from": "person-hafez",
+      "to": "work-divan-of-hafez",
+      "type": "authorOf",
+      "directionality": "directed",
+      "label": "Poet",
+      "sourceIds": [
+        "src-iranica-hafez-overview",
+        "src-britannica-hafez"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-hafez-works-in-ghazal",
+      "from": "person-hafez",
+      "to": "concept-ghazal",
+      "type": "worksIn",
+      "directionality": "directed",
+      "label": "Master of the form",
+      "sourceIds": [
+        "src-britannica-hafez",
+        "src-iranica-hafez-overview"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-hafez-author-of-ghazal-1",
+      "from": "person-hafez",
+      "to": "work-hafez-ghazal-1",
+      "type": "authorOf",
+      "directionality": "directed",
+      "label": "Poet",
+      "sourceIds": [
+        "src-ganjoor-hafez-ghazal-1"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-hafez-author-of-ghazal-3",
+      "from": "person-hafez",
+      "to": "work-hafez-ghazal-3",
+      "type": "authorOf",
+      "directionality": "directed",
+      "label": "Poet",
+      "sourceIds": [
+        "src-ganjoor-hafez-ghazal-3"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-hafez-author-of-ghazal-207",
+      "from": "person-hafez",
+      "to": "work-hafez-ghazal-207",
+      "type": "authorOf",
+      "directionality": "directed",
+      "label": "Poet",
+      "sourceIds": [
+        "src-ganjoor-hafez-ghazal-207"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-hafez-author-of-ghazal-255",
+      "from": "person-hafez",
+      "to": "work-hafez-ghazal-255",
+      "type": "authorOf",
+      "directionality": "directed",
+      "label": "Poet",
+      "sourceIds": [
+        "src-ganjoor-hafez-ghazal-255"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-hafez-author-of-ghazal-279",
+      "from": "person-hafez",
+      "to": "work-hafez-ghazal-279",
+      "type": "authorOf",
+      "directionality": "directed",
+      "label": "Poet",
+      "sourceIds": [
+        "src-ganjoor-hafez-ghazal-279"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-hafez-author-of-ghazal-283",
+      "from": "person-hafez",
+      "to": "work-hafez-ghazal-283",
+      "type": "authorOf",
+      "directionality": "directed",
+      "label": "Poet",
+      "sourceIds": [
+        "src-ganjoor-hafez-ghazal-283"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-ghazal-3-about-shiraz",
+      "from": "work-hafez-ghazal-3",
+      "to": "place-shiraz",
+      "type": "about",
+      "directionality": "directed",
+      "label": "About",
+      "sourceIds": [
+        "src-iranica-hafez-life",
+        "src-ganjoor-hafez-ghazal-3"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-ghazal-279-about-shiraz",
+      "from": "work-hafez-ghazal-279",
+      "to": "place-shiraz",
+      "type": "about",
+      "directionality": "directed",
+      "label": "About",
+      "sourceIds": [
+        "src-iranica-hafez-life",
+        "src-ganjoor-hafez-ghazal-279"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-ghazal-207-about-abu-eshaq-inju",
+      "from": "work-hafez-ghazal-207",
+      "to": "person-abu-eshaq-inju",
+      "type": "about",
+      "directionality": "directed",
+      "label": "Laments",
+      "sourceIds": [
+        "src-iranica-hafez-life",
+        "src-ganjoor-hafez-ghazal-207"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "note": "The ghazal is usually read as a lament for the passing of Abu Eshaq’s rule; one line speaks of his turquoise seal that shone but did not last.",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-ghazal-283-about-shah-shoja",
+      "from": "work-hafez-ghazal-283",
+      "to": "person-shah-shoja",
+      "type": "about",
+      "directionality": "directed",
+      "label": "Greets the reign of",
+      "sourceIds": [
+        "src-iranica-hafez-life",
+        "src-ganjoor-hafez-ghazal-283"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-abu-eshaq-inju-patron-of-hafez",
+      "from": "person-abu-eshaq-inju",
+      "to": "person-hafez",
+      "type": "patronOf",
+      "directionality": "directed",
+      "label": "Patron of",
+      "sourceIds": [
+        "src-iranica-abu-eshaq-inju",
+        "src-iranica-hafez-life"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "note": "Ghani, cited by Iranica, counts more poems for Abu Eshaq than for any ruler but Shah Shoja, while cautioning that many are linked to him only by their mood.",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-shah-shoja-patron-of-hafez",
+      "from": "person-shah-shoja",
+      "to": "person-hafez",
+      "type": "patronOf",
+      "directionality": "directed",
+      "label": "Patron of",
+      "sourceIds": [
+        "src-iranica-hafez-life"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "note": "By Ghani’s count, cited by Iranica, thirty-nine of seventy allusions to rulers in the Divan concern Shah Shoja.",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-abu-eshaq-inju-member-of-inju",
+      "from": "person-abu-eshaq-inju",
+      "to": "dynasty-inju",
+      "type": "memberOf",
+      "directionality": "directed",
+      "label": "Member of",
+      "sourceIds": [
+        "src-iranica-abu-eshaq-inju",
+        "src-iranica-hafez-life"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-mobarez-al-din-mohammad-member-of-mozaffarids",
+      "from": "person-mobarez-al-din-mohammad",
+      "to": "dynasty-mozaffarids",
+      "type": "memberOf",
+      "directionality": "directed",
+      "label": "Member of",
+      "sourceIds": [
+        "src-iranica-mozaffarids",
+        "src-iranica-hafez-life"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-shah-shoja-member-of-mozaffarids",
+      "from": "person-shah-shoja",
+      "to": "dynasty-mozaffarids",
+      "type": "memberOf",
+      "directionality": "directed",
+      "label": "Member of",
+      "sourceIds": [
+        "src-iranica-mozaffarids",
+        "src-iranica-hafez-life"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-mobarez-al-din-mohammad-parent-of-shah-shoja",
+      "from": "person-mobarez-al-din-mohammad",
+      "to": "person-shah-shoja",
+      "type": "parentOf",
+      "directionality": "directed",
+      "label": "Father of",
+      "sourceIds": [
+        "src-iranica-mozaffarids",
+        "src-iranica-hafez-life"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-shah-shoja-successor-of-mobarez-al-din-mohammad",
+      "from": "person-shah-shoja",
+      "to": "person-mobarez-al-din-mohammad",
+      "type": "successorOf",
+      "directionality": "directed",
+      "label": "Successor of",
+      "sourceIds": [
+        "src-iranica-hafez-life"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-abu-eshaq-inju-leader-of-fars",
+      "from": "person-abu-eshaq-inju",
+      "to": "region-fars",
+      "type": "leaderOf",
+      "directionality": "directed",
+      "label": "Ruled",
+      "sourceIds": [
+        "src-iranica-abu-eshaq-inju"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "time": {
+        "kind": "period",
+        "start": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 1343
+          }
+        },
+        "end": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 1354
+          }
+        },
+        "continuity": "notAsserted"
+      },
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-shah-shoja-leader-of-mozaffarids",
+      "from": "person-shah-shoja",
+      "to": "dynasty-mozaffarids",
+      "type": "leaderOf",
+      "directionality": "directed",
+      "label": "Ruled",
+      "sourceIds": [
+        "src-iranica-hafez-life"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "time": {
+        "kind": "period",
+        "start": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 1359
+          }
+        },
+        "end": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 1384
+          }
+        },
+        "continuity": "notAsserted"
+      },
+      "note": "Iranica gives the years 760–86 of the Hijra; his brother Shah Mahmud held Shiraz against him for a time in the 1360s.",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-inju-governs-fars",
+      "from": "dynasty-inju",
+      "to": "region-fars",
+      "type": "governs",
+      "directionality": "directed",
+      "label": "Ruled",
+      "sourceIds": [
+        "src-iranica-hafez-life"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "time": {
+        "kind": "period",
+        "start": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 1304
+          }
+        },
+        "end": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 1357
+          }
+        },
+        "continuity": "notAsserted"
+      },
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-mozaffarids-governs-fars",
+      "from": "dynasty-mozaffarids",
+      "to": "region-fars",
+      "type": "governs",
+      "directionality": "directed",
+      "label": "Ruled",
+      "sourceIds": [
+        "src-iranica-mozaffarids",
+        "src-iranica-hafez-life"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "note": "Mobarez al-Din took Shiraz from Abu Eshaq in 1353; Timur destroyed the dynasty in 1393.",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-shiraz-capital-of-inju",
+      "from": "place-shiraz",
+      "to": "dynasty-inju",
+      "type": "capitalOf",
+      "directionality": "directed",
+      "label": "Capital of",
+      "sourceIds": [
+        "src-iranica-abu-eshaq-inju"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-iranica-hafez-overview",
+      "title": "Hafez i. An overview – Encyclopaedia Iranica",
+      "url": "https://www.iranicaonline.org/articles/hafez-i/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0,
+      "authors": [
+        "Ehsan Yarshater"
+      ]
+    },
+    {
+      "id": "src-iranica-hafez-life",
+      "title": "Hafez ii. Hafez’s life and times – Encyclopaedia Iranica",
+      "url": "https://www.iranicaonline.org/articles/hafez-ii/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0,
+      "authors": [
+        "Bahaʾ-al-Din Khorramshahi"
+      ]
+    },
+    {
+      "id": "src-iranica-hafez-poetic-art",
+      "title": "Hafez iii. Hafez’s poetic art – Encyclopaedia Iranica",
+      "url": "https://www.iranicaonline.org/articles/hafez-iii/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-iranica-hafez-tomb",
+      "title": "Hafez xiv. Hafez’s tomb (Ḥāfeẓiya) – Encyclopaedia Iranica",
+      "url": "https://www.iranicaonline.org/articles/hafez-xiii/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0,
+      "authors": [
+        "Kuros Kamali Sarvestani"
+      ]
+    },
+    {
+      "id": "src-britannica-hafez",
+      "title": "Ḥāfeẓ – Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/biography/Hafez",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-iranica-abu-eshaq-inju",
+      "title": "Abū Esḥāq Īnjū – Encyclopaedia Iranica",
+      "url": "https://www.iranicaonline.org/articles/abu-eshaq-inju-jamal-al-din-shah-shaikh-abu-eshaq-b/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0,
+      "authors": [
+        "John W. Limbert"
+      ]
+    },
+    {
+      "id": "src-iranica-mozaffarids",
+      "title": "Mozaffarids – Encyclopaedia Iranica",
+      "url": "https://www.iranicaonline.org/articles/mozaffarids/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0,
+      "authors": [
+        "Patrick Wing"
+      ]
+    },
+    {
+      "id": "src-ganjoor-hafez",
+      "title": "Ganjoor: حافظ",
+      "url": "https://ganjoor.net/hafez",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-ganjoor-hafez-ghazal-1",
+      "title": "Ganjoor: حافظ، غزل 1",
+      "url": "https://ganjoor.net/hafez/ghazal/sh1",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0,
+      "passageLocator": "غزل 1"
+    },
+    {
+      "id": "src-ganjoor-hafez-ghazal-3",
+      "title": "Ganjoor: حافظ، غزل 3",
+      "url": "https://ganjoor.net/hafez/ghazal/sh3",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0,
+      "passageLocator": "غزل 3"
+    },
+    {
+      "id": "src-ganjoor-hafez-ghazal-207",
+      "title": "Ganjoor: حافظ، غزل 207",
+      "url": "https://ganjoor.net/hafez/ghazal/sh207",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0,
+      "passageLocator": "غزل 207"
+    },
+    {
+      "id": "src-ganjoor-hafez-ghazal-255",
+      "title": "Ganjoor: حافظ، غزل 255",
+      "url": "https://ganjoor.net/hafez/ghazal/sh255",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0,
+      "passageLocator": "غزل 255"
+    },
+    {
+      "id": "src-ganjoor-hafez-ghazal-279",
+      "title": "Ganjoor: حافظ، غزل 279",
+      "url": "https://ganjoor.net/hafez/ghazal/sh279",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0,
+      "passageLocator": "غزل 279"
+    },
+    {
+      "id": "src-ganjoor-hafez-ghazal-283",
+      "title": "Ganjoor: حافظ، غزل 283",
+      "url": "https://ganjoor.net/hafez/ghazal/sh283",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0,
+      "passageLocator": "غزل 283"
+    },
+    {
+      "id": "src-geonames-115019",
+      "title": "GeoNames: Shiraz",
+      "url": "https://www.geonames.org/115019/shiraz.html",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-geonames-6680584",
+      "title": "GeoNames: Ārāmgāh-e Ḩāfez̧",
+      "url": "https://www.geonames.org/6680584/aramgah-e-hafez.html",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    }
+  ],
+  "events": [],
+  "media": []
+}
