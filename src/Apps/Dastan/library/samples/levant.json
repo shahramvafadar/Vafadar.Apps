@@ -172,7 +172,8 @@
       "summary": "A Phoenician city with a Chalcolithic village of about 4000 BCE; it revolted against the Persians in 350–346 BCE.",
       "sourceIds": [
         "src-livius-place-sidon",
-        "src-livius-people-phoenicians"
+        "src-livius-people-phoenicians",
+        "src-pleiades-678393"
       ],
       "spoilerLevel": 0,
       "facts": [
@@ -180,7 +181,12 @@
           "fact": "partOf",
           "entityId": "subject-levant"
         }
-      ]
+      ],
+      "position": {
+        "latitude": 33.5619,
+        "longitude": 35.3728,
+        "precision": "approximate"
+      }
     },
     {
       "id": "place-byblos",
@@ -1528,6 +1534,31 @@
           "fact": "knownFor",
           "text": "The wars of Damascus with Israel and Judah."
         }
+      ],
+      "dated": [
+        {
+          "key": "person-hazael-active",
+          "label": "Active",
+          "summary": "Britannica says he flourished in the ninth century BCE.",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 900
+            },
+            "latest": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 801
+            }
+          },
+          "sourceIds": [
+            "src-britannica-hazael"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "proposed"
+        }
       ]
     },
     {
@@ -1561,6 +1592,38 @@
           "fact": "knownFor",
           "text": "The wars with the Aramaean states and Israel."
         }
+      ],
+      "dated": [
+        {
+          "key": "person-shalmaneser-iii-reign",
+          "label": "King of Assyria",
+          "summary": "His reign as Livius dates it.",
+          "time": {
+            "kind": "period",
+            "start": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "beforeCommonEra",
+                "year": 859
+              }
+            },
+            "end": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "beforeCommonEra",
+                "year": 824
+              }
+            },
+            "continuity": "notAsserted"
+          },
+          "sourceIds": [
+            "src-livius-people-aramaeans"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "proposed"
+        }
       ]
     },
     {
@@ -1574,7 +1637,8 @@
       "summary": "King of Assyria who took Arpad in 740 BCE and Damascus in 732; his conquest of 732 left destruction layers at Dan, Hazor, Megiddo and other cities of Israel.",
       "sourceIds": [
         "src-britannica-aramaean",
-        "src-britannica-israel-biblical-kingdom"
+        "src-britannica-israel-biblical-kingdom",
+        "src-britannica-tiglath-pileser-iii"
       ],
       "facts": [
         {
@@ -1593,6 +1657,38 @@
           "fact": "knownFor",
           "text": "The conquest of Damascus."
         }
+      ],
+      "dated": [
+        {
+          "key": "person-tiglath-pileser-iii-reign",
+          "label": "King of Assyria",
+          "summary": "His reign as Britannica dates it.",
+          "time": {
+            "kind": "period",
+            "start": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "beforeCommonEra",
+                "year": 745
+              }
+            },
+            "end": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "beforeCommonEra",
+                "year": 727
+              }
+            },
+            "continuity": "notAsserted"
+          },
+          "sourceIds": [
+            "src-britannica-tiglath-pileser-iii"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "proposed"
+        }
       ]
     },
     {
@@ -1605,7 +1701,8 @@
       "label": "Šalmaneser V",
       "summary": "King of Assyria after Tiglath-pileser III, against whom Hoshea of Israel revolted; he took Hoshea prisoner and besieged Samaria.",
       "sourceIds": [
-        "src-britannica-hoshea"
+        "src-britannica-hoshea",
+        "src-britannica-shalmaneser-v"
       ],
       "facts": [
         {
@@ -1624,6 +1721,38 @@
           "fact": "knownFor",
           "text": "The siege of Samaria."
         }
+      ],
+      "dated": [
+        {
+          "key": "person-shalmaneser-v-reign",
+          "label": "King of Assyria",
+          "summary": "His reign as Britannica dates it.",
+          "time": {
+            "kind": "period",
+            "start": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "beforeCommonEra",
+                "year": 726
+              }
+            },
+            "end": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "beforeCommonEra",
+                "year": 721
+              }
+            },
+            "continuity": "notAsserted"
+          },
+          "sourceIds": [
+            "src-britannica-shalmaneser-v"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "proposed"
+        }
       ]
     },
     {
@@ -1636,7 +1765,8 @@
       "label": "Sennacherib",
       "summary": "King of Assyria from 705 to 681 BCE, who put down the revolt in Palestine in 701, took 46 walled cities of Judah, besieged Lachish and received a heavy tribute from Hezekiah.",
       "sourceIds": [
-        "src-britannica-hezekiah"
+        "src-britannica-hezekiah",
+        "src-britannica-sennacherib"
       ],
       "facts": [
         {
@@ -1648,8 +1778,16 @@
         {
           "fact": "died",
           "time": {
-            "kind": "unknown"
-          }
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 681
+            }
+          },
+          "sourceIds": [
+            "src-britannica-sennacherib"
+          ]
         },
         {
           "fact": "knownFor",
@@ -1668,7 +1806,8 @@
       "summary": "King of Babylon who besieged and captured Jerusalem in 597 BCE, made Zedekiah king of Judah, and took the city again after his revolt, when its walls were destroyed and its temple burned.",
       "sourceIds": [
         "src-britannica-zedekiah",
-        "src-livius-place-jerusalem"
+        "src-livius-place-jerusalem",
+        "src-livius-person-nebuchadnezzar-ii"
       ],
       "facts": [
         {
@@ -1687,6 +1826,38 @@
           "fact": "knownFor",
           "text": "The destruction of Jerusalem."
         }
+      ],
+      "dated": [
+        {
+          "key": "person-nebuchadnezzar-ii-reign",
+          "label": "King of Babylonia",
+          "summary": "His reign as Livius dates it.",
+          "time": {
+            "kind": "period",
+            "start": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "beforeCommonEra",
+                "year": 605
+              }
+            },
+            "end": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "beforeCommonEra",
+                "year": 562
+              }
+            },
+            "continuity": "notAsserted"
+          },
+          "sourceIds": [
+            "src-livius-person-nebuchadnezzar-ii"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "proposed"
+        }
       ]
     },
     {
@@ -1700,7 +1871,8 @@
       "summary": "Pharaoh of Egypt who set out to aid the Assyrians after the fall of Nineveh and killed Josiah of Judah at Megiddo in 610/609 BCE.",
       "sourceIds": [
         "src-britannica-josiah",
-        "src-livius-place-megiddo"
+        "src-livius-place-megiddo",
+        "src-livius-person-necho-ii"
       ],
       "facts": [
         {
@@ -1719,6 +1891,38 @@
           "fact": "knownFor",
           "text": "The death of Josiah at Megiddo."
         }
+      ],
+      "dated": [
+        {
+          "key": "person-necho-ii-reign",
+          "label": "Pharaoh of Egypt",
+          "summary": "His rule over Egypt.",
+          "time": {
+            "kind": "period",
+            "start": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "beforeCommonEra",
+                "year": 610
+              }
+            },
+            "end": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "beforeCommonEra",
+                "year": 595
+              }
+            },
+            "continuity": "notAsserted"
+          },
+          "sourceIds": [
+            "src-livius-person-necho-ii"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "proposed"
+        }
       ]
     },
     {
@@ -1732,7 +1936,8 @@
       "summary": "King of Egypt, reigning 1479–1425 BCE, who conquered Canaan in 1457; after his conquests Megiddo was an Egyptian town for four centuries and Byblos a vassal kingdom.",
       "sourceIds": [
         "src-livius-place-megiddo",
-        "src-livius-place-byblos"
+        "src-livius-place-byblos",
+        "src-britannica-thutmose-iii"
       ],
       "facts": [
         {
@@ -1744,8 +1949,17 @@
         {
           "fact": "died",
           "time": {
-            "kind": "unknown"
-          }
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 1425,
+              "approximate": true
+            }
+          },
+          "sourceIds": [
+            "src-britannica-thutmose-iii"
+          ]
         },
         {
           "fact": "knownFor",
@@ -3815,6 +4029,62 @@
       "url": "https://pleiades.stoa.org/places/26356565",
       "kind": "scholarly_reference",
       "accessedAt": "2026-12-02",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-britannica-tiglath-pileser-iii",
+      "title": "Tiglath-pileser III – Britannica",
+      "url": "https://www.britannica.com/biography/Tiglath-pileser-III",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-britannica-shalmaneser-v",
+      "title": "Shalmaneser V – Britannica",
+      "url": "https://www.britannica.com/biography/Shalmaneser-V",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-britannica-sennacherib",
+      "title": "Sennacherib – Britannica",
+      "url": "https://www.britannica.com/biography/Sennacherib",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-livius-person-nebuchadnezzar-ii",
+      "title": "Nebuchadnezzar II – Livius",
+      "url": "https://www.livius.org/articles/person/nebuchadnezzar-ii/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-livius-person-necho-ii",
+      "title": "Necho II – Livius",
+      "url": "https://www.livius.org/articles/person/necho-ii/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-britannica-thutmose-iii",
+      "title": "Thutmose III – Britannica",
+      "url": "https://www.britannica.com/biography/Thutmose-III",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-pleiades-678393",
+      "title": "Pleiades: Sidon/Col. Aurelia Pia",
+      "url": "https://pleiades.stoa.org/places/678393",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
       "spoilerLevel": 0
     }
   ],

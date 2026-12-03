@@ -944,6 +944,30 @@
       "kind": "primary_literary_text_transcription",
       "accessedAt": "2026-12-02",
       "spoilerLevel": 0
+    },
+    {
+      "id": "src-britannica-zhougong",
+      "title": "Zhougong – Britannica",
+      "url": "https://www.britannica.com/biography/Zhougong",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-britannica-yang-guifei",
+      "title": "Yang Guifei – Britannica",
+      "url": "https://www.britannica.com/biography/Yang-Guifei",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-geonames-7394297",
+      "title": "GeoNames: Qinshihuang Ling",
+      "url": "https://www.geonames.org/7394297/qinshihuang-ling.html",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
     }
   ],
   "entities": [
@@ -1272,7 +1296,8 @@
       "sourceIds": [
         "src-major-cook-9",
         "src-uw-xian",
-        "src-afe-1000bce"
+        "src-afe-1000bce",
+        "src-geonames-7394297"
       ],
       "spoilerLevel": 0,
       "facts": [
@@ -1280,7 +1305,12 @@
           "fact": "partOf",
           "entityId": "subject-ancient-china"
         }
-      ]
+      ],
+      "position": {
+        "latitude": 34.3813,
+        "longitude": 109.254,
+        "precision": "approximate"
+      }
     },
     {
       "id": "period-xia",
@@ -2025,6 +2055,27 @@
           "fact": "knownFor",
           "text": "Consort of Wu Ding and general."
         }
+      ],
+      "dated": [
+        {
+          "key": "person-fu-hao-tomb",
+          "label": "Her tomb",
+          "summary": "Her tomb at Anyang, the only unlooted royal Shang tomb, is dated about 1250 BCE.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 1250,
+              "approximate": true
+            }
+          },
+          "sourceIds": [
+            "src-uw-fu-hao"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "proposed"
+        }
       ]
     },
     {
@@ -2074,7 +2125,8 @@
       "label": "The Duke of Zhou",
       "summary": "Dan, younger brother of King Wu, who according to the Shiji was regent for King Cheng for seven years; Lu was his estate.",
       "sourceIds": [
-        "src-eno-western-zhou"
+        "src-eno-western-zhou",
+        "src-britannica-zhougong"
       ],
       "spoilerLevel": 0,
       "names": [
@@ -2100,6 +2152,31 @@
         {
           "fact": "knownFor",
           "text": "Regent for King Cheng."
+        }
+      ],
+      "dated": [
+        {
+          "key": "person-duke-of-zhou-active",
+          "label": "Active",
+          "summary": "Britannica says he flourished in the eleventh century BCE.",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 1100
+            },
+            "latest": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 1001
+            }
+          },
+          "sourceIds": [
+            "src-britannica-zhougong"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "proposed"
         }
       ]
     },
@@ -2325,7 +2402,8 @@
       "summary": "A sage whom tradition dates about 500 BCE – the same page also gives 606–530 BCE; historians think he may be fictional.",
       "sourceIds": [
         "src-afe-keypoints",
-        "src-hawaii-early-china"
+        "src-hawaii-early-china",
+        "src-britannica-laozi"
       ],
       "spoilerLevel": 0,
       "facts": [
@@ -2344,6 +2422,31 @@
         {
           "fact": "knownFor",
           "text": "Traditionally dated about 500 BCE."
+        }
+      ],
+      "dated": [
+        {
+          "key": "person-laozi-active",
+          "label": "Active, by Britannica",
+          "summary": "Britannica places him in the sixth century BCE; whether he lived at all is debated.",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 600
+            },
+            "latest": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 501
+            }
+          },
+          "sourceIds": [
+            "src-britannica-laozi"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "proposed"
         }
       ]
     },
@@ -2537,6 +2640,33 @@
         {
           "fact": "knownFor",
           "text": "Military strategist."
+        }
+      ],
+      "dated": [
+        {
+          "key": "person-sunzi-active",
+          "label": "Active",
+          "summary": "He served the lords of Wu just before the Warring States period, about the fifth century BCE.",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 500,
+              "approximate": true
+            },
+            "latest": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 401,
+              "approximate": true
+            }
+          },
+          "sourceIds": [
+            "src-hawaii-early-china"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "proposed"
         }
       ]
     },
@@ -3832,6 +3962,26 @@
         {
           "fact": "knownFor",
           "text": "His journey toward Da Qin in 97 CE."
+        }
+      ],
+      "dated": [
+        {
+          "key": "person-gan-ying-mission",
+          "label": "Sent west by Ban Chao",
+          "summary": "Ban Chao sent him toward the Western Sea, from which he returned.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 97
+            }
+          },
+          "sourceIds": [
+            "src-hill-hou-hanshu"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "proposed"
         }
       ]
     },
@@ -8114,7 +8264,8 @@
       "label": "Yang Guifei",
       "summary": "The imperial concubine under whose influence Xuanzong fell from 745; her relative Yang Guozhong rose through her to dominate the court.",
       "sourceIds": [
-        "src-britannica-history-of-china-tang"
+        "src-britannica-history-of-china-tang",
+        "src-britannica-yang-guifei"
       ],
       "spoilerLevel": 0,
       "facts": [
@@ -8127,8 +8278,16 @@
         {
           "fact": "died",
           "time": {
-            "kind": "unknown"
-          }
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 756
+            }
+          },
+          "sourceIds": [
+            "src-britannica-yang-guifei"
+          ]
         },
         {
           "fact": "knownFor",
@@ -9373,6 +9532,26 @@
           "fact": "knownFor",
           "text": "First of the kings at Yinxu in tradition."
         }
+      ],
+      "dated": [
+        {
+          "key": "person-pangeng-yinxu",
+          "label": "At Yinxu, by the traditional long chronology",
+          "summary": "One version of the traditional long chronology places the last twelve Shang kings, from Pangeng on, at Yinxu from 1398 BCE; it is tradition, not a confirmed date.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 1398
+            }
+          },
+          "sourceIds": [
+            "src-britannica-history-of-china-shang"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "proposed"
+        }
       ]
     },
     {
@@ -9793,7 +9972,8 @@
       "label": "Gaozu of the Later Jin",
       "summary": "Shi Jingtang, a general of the Later Tang who overthrew his master with the help of the Khitan and founded the Later Jin.",
       "sourceIds": [
-        "src-britannica-five-dynasties"
+        "src-britannica-five-dynasties",
+        "src-britannica-history-of-china-five-dynasties"
       ],
       "spoilerLevel": 0,
       "names": [
@@ -9820,6 +10000,26 @@
           "fact": "knownFor",
           "text": "Founder of the Later Jin."
         }
+      ],
+      "dated": [
+        {
+          "key": "person-later-jin-gaozu-founding",
+          "label": "Founded the Later Jin",
+          "summary": "The Later Jin he founded superseded the Later Tang in 936.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 936
+            }
+          },
+          "sourceIds": [
+            "src-britannica-history-of-china-five-dynasties"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "proposed"
+        }
       ]
     },
     {
@@ -9832,7 +10032,8 @@
       "label": "Gaozu of the Later Han",
       "summary": "Liu Zhiyuan, a former general of the Later Jin who founded the Later Han and pushed the Khitan back into Inner Asia.",
       "sourceIds": [
-        "src-britannica-five-dynasties"
+        "src-britannica-five-dynasties",
+        "src-britannica-history-of-china-five-dynasties"
       ],
       "spoilerLevel": 0,
       "names": [
@@ -9858,6 +10059,26 @@
         {
           "fact": "knownFor",
           "text": "Founder of the Later Han."
+        }
+      ],
+      "dated": [
+        {
+          "key": "person-later-han-gaozu-founding",
+          "label": "Founded the Later Han",
+          "summary": "The Later Han he founded superseded the Later Jin in 947.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 947
+            }
+          },
+          "sourceIds": [
+            "src-britannica-history-of-china-five-dynasties"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "proposed"
         }
       ]
     },
@@ -9986,10 +10207,16 @@
       "label": "The tomb of the first Qin emperor",
       "summary": "The tomb complex of Qin Shi Huang near Xi’an in Shaanxi, a UNESCO World Heritage site since 1987.",
       "sourceIds": [
-        "src-britannica-terra-cotta-army"
+        "src-britannica-terra-cotta-army",
+        "src-geonames-7394297"
       ],
       "spoilerLevel": 0,
-      "facts": []
+      "facts": [],
+      "position": {
+        "latitude": 34.3813,
+        "longitude": 109.254,
+        "precision": "approximate"
+      }
     },
     {
       "id": "object-terracotta-army",

@@ -126,7 +126,8 @@
       "label": "The Oxus",
       "summary": "The great river of Central Asia, the Amudar’ya, between Bactria and Sogdia.",
       "sourceIds": [
-        "src-livius-place-bactria"
+        "src-livius-place-bactria",
+        "src-pleiades-59969"
       ],
       "spoilerLevel": 0,
       "facts": [
@@ -134,7 +135,12 @@
           "fact": "partOf",
           "entityId": "subject-central-asia"
         }
-      ]
+      ],
+      "position": {
+        "latitude": 40.033,
+        "longitude": 62.932,
+        "precision": "centre_of_area"
+      }
     },
     {
       "id": "place-maracanda",
@@ -305,7 +311,44 @@
       "summary": "A Bactrian nobleman who handed Bessus to Alexander, then led the Sogdians and Bactrians in a guerrilla war against the Macedonians in 329/328 BCE.",
       "sourceIds": [
         "src-livius-place-margiana",
-        "src-livius-place-bactria"
+        "src-livius-place-bactria",
+        "src-livius-person-spitamenes"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 328
+            }
+          },
+          "sourceIds": [
+            "src-livius-person-spitamenes"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "person-diodotus-i",
+      "type": "Person",
+      "kinds": [
+        "ruler"
+      ],
+      "label": "Diodotus I",
+      "summary": "Leader of the Greeks of Bactria when they became an independent kingdom.",
+      "sourceIds": [
+        "src-livius-place-bactria",
+        "src-britannica-diodotus-i"
       ],
       "spoilerLevel": 0,
       "facts": [
@@ -321,32 +364,30 @@
             "kind": "unknown"
           }
         }
-      ]
-    },
-    {
-      "id": "person-diodotus-i",
-      "type": "Person",
-      "kinds": [
-        "ruler"
       ],
-      "label": "Diodotus I",
-      "summary": "Leader of the Greeks of Bactria when they became an independent kingdom.",
-      "sourceIds": [
-        "src-livius-place-bactria"
-      ],
-      "spoilerLevel": 0,
-      "facts": [
+      "dated": [
         {
-          "fact": "born",
+          "key": "person-diodotus-i-active",
+          "label": "Active",
+          "summary": "Britannica says he flourished in the third century BCE.",
           "time": {
-            "kind": "unknown"
-          }
-        },
-        {
-          "fact": "died",
-          "time": {
-            "kind": "unknown"
-          }
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 300
+            },
+            "latest": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 201
+            }
+          },
+          "sourceIds": [
+            "src-britannica-diodotus-i"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "proposed"
         }
       ]
     },
@@ -375,6 +416,26 @@
             "kind": "unknown"
           }
         }
+      ],
+      "dated": [
+        {
+          "key": "person-euthydemus-i-antiochus",
+          "label": "Kept Bactria independent",
+          "summary": "Bactria kept its independence when Antiochus III invaded.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 206
+            }
+          },
+          "sourceIds": [
+            "src-livius-place-bactria"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "proposed"
+        }
       ]
     },
     {
@@ -401,6 +462,40 @@
           "time": {
             "kind": "unknown"
           }
+        }
+      ],
+      "dated": [
+        {
+          "key": "person-demetrius-i-of-bactria-rule",
+          "label": "Rule in Gandara",
+          "summary": "His rule over the kingdom he created south of the Hindu Kush.",
+          "time": {
+            "kind": "period",
+            "start": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "beforeCommonEra",
+                "year": 184,
+                "approximate": true
+              }
+            },
+            "end": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "beforeCommonEra",
+                "year": 170,
+                "approximate": true
+              }
+            },
+            "continuity": "notAsserted"
+          },
+          "sourceIds": [
+            "src-livius-place-gandara"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "proposed"
         }
       ]
     },
@@ -429,6 +524,40 @@
             "kind": "unknown"
           }
         }
+      ],
+      "dated": [
+        {
+          "key": "person-eucratides-i-reign",
+          "label": "Bactrian king",
+          "summary": "His reign as Livius dates it.",
+          "time": {
+            "kind": "period",
+            "start": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "beforeCommonEra",
+                "year": 170,
+                "approximate": true
+              }
+            },
+            "end": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "beforeCommonEra",
+                "year": 145,
+                "approximate": true
+              }
+            },
+            "continuity": "notAsserted"
+          },
+          "sourceIds": [
+            "src-livius-place-ai-khanum"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "proposed"
+        }
       ]
     },
     {
@@ -455,6 +584,31 @@
           "time": {
             "kind": "unknown"
           }
+        }
+      ],
+      "dated": [
+        {
+          "key": "person-pharasmanes-of-chorasmia-treaty",
+          "label": "Peace with Alexander",
+          "summary": "He concluded a peace treaty with Alexander in the winter of 328/327 BCE.",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 328
+            },
+            "latest": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 327
+            }
+          },
+          "sourceIds": [
+            "src-livius-people-chorasmia"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "proposed"
         }
       ]
     },
@@ -1286,6 +1440,26 @@
           "fact": "knownFor",
           "text": "Named in inscriptions from Mathura to the Indus."
         }
+      ],
+      "dated": [
+        {
+          "key": "person-vasishka-mathura",
+          "label": "Inscription at Mathura",
+          "summary": "A Brahmi inscription from Isapur, now at Mathura, names him in the year 24 of the new Kushan era, 250 CE.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 250
+            }
+          },
+          "sourceIds": [
+            "src-iranica-kushan-dynasty-i"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "proposed"
+        }
       ]
     },
     {
@@ -1316,6 +1490,26 @@
         {
           "fact": "knownFor",
           "text": "Named with the title kaisara in the Ara inscription."
+        }
+      ],
+      "dated": [
+        {
+          "key": "person-kanishka-iii-ara",
+          "label": "Ara inscription",
+          "summary": "The Ara inscription of the year 41 of the new Kushan era, 267 CE, names him as son of Vasishka.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 267
+            }
+          },
+          "sourceIds": [
+            "src-iranica-kushan-dynasty-i"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "proposed"
         }
       ]
     },
@@ -1441,6 +1635,26 @@
           "fact": "knownFor",
           "text": "Chanyu of the Xiongnu when Qin drove them from the Ordos."
         }
+      ],
+      "dated": [
+        {
+          "key": "person-touman-ordos",
+          "label": "Driven from the Ordos",
+          "summary": "The Qin general Meng Tian drove the Xiongnu and their chanyu north from the Ordos.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 215
+            }
+          },
+          "sourceIds": [
+            "src-iranica-xiongnu"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "proposed"
+        }
       ]
     },
     {
@@ -1523,6 +1737,26 @@
         {
           "fact": "knownFor",
           "text": "Drove the Yuezhi towards Bactria."
+        }
+      ],
+      "dated": [
+        {
+          "key": "person-laoshang-yuezhi",
+          "label": "Crushed the Yuezhi in the Ili valley",
+          "summary": "He crushed the Yuezhi refugees in the Ili valley and forced them southwest into Sogdiana and Bactria.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 162
+            }
+          },
+          "sourceIds": [
+            "src-iranica-xiongnu"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "proposed"
         }
       ]
     },
@@ -3174,6 +3408,30 @@
       "url": "https://www.geonames.org/1168197/peshawar.html",
       "kind": "scholarly_reference",
       "accessedAt": "2026-12-02",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-livius-person-spitamenes",
+      "title": "Spitamenes – Livius",
+      "url": "https://www.livius.org/articles/person/spitamenes/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-britannica-diodotus-i",
+      "title": "Diodotus I – Britannica",
+      "url": "https://www.britannica.com/biography/Diodotus-I",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-pleiades-59969",
+      "title": "Pleiades: Oxus (river)",
+      "url": "https://pleiades.stoa.org/places/59969",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
       "spoilerLevel": 0
     }
   ],

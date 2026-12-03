@@ -414,6 +414,26 @@
             "kind": "unknown"
           }
         }
+      ],
+      "dated": [
+        {
+          "key": "person-porus-hydaspes",
+          "label": "Defeated by Alexander",
+          "summary": "King in the eastern Punjab, defeated by Alexander the Great.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 326
+            }
+          },
+          "sourceIds": [
+            "src-livius-person-porus"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "proposed"
+        }
       ]
     },
     {
@@ -440,6 +460,40 @@
           "time": {
             "kind": "unknown"
           }
+        }
+      ],
+      "dated": [
+        {
+          "key": "person-demetrius-i-of-bactria-rule",
+          "label": "Rule in Gandara",
+          "summary": "His rule over the kingdom he created south of the Hindu Kush.",
+          "time": {
+            "kind": "period",
+            "start": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "beforeCommonEra",
+                "year": 184,
+                "approximate": true
+              }
+            },
+            "end": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "beforeCommonEra",
+                "year": 170,
+                "approximate": true
+              }
+            },
+            "continuity": "notAsserted"
+          },
+          "sourceIds": [
+            "src-livius-place-gandara"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "proposed"
         }
       ]
     },
@@ -474,6 +528,27 @@
           "time": {
             "kind": "unknown"
           }
+        }
+      ],
+      "dated": [
+        {
+          "key": "person-menander-active",
+          "label": "Reunited the Indo-Greek kingdom",
+          "summary": "He reunited the Indo-Greek kingdom and invaded the Mauryan heartland.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 125,
+              "approximate": true
+            }
+          },
+          "sourceIds": [
+            "src-livius-place-gandara"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "proposed"
         }
       ]
     },
@@ -662,14 +737,32 @@
         {
           "fact": "born",
           "time": {
-            "kind": "unknown"
-          }
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 590,
+              "approximate": true
+            }
+          },
+          "sourceIds": [
+            "src-britannica-harsha"
+          ]
         },
         {
           "fact": "died",
           "time": {
-            "kind": "unknown"
-          }
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 647,
+              "approximate": true
+            }
+          },
+          "sourceIds": [
+            "src-britannica-harsha"
+          ]
         }
       ]
     },
@@ -682,21 +775,38 @@
       "label": "Alexander III of Macedon",
       "summary": "The Macedonian king who invaded the Kabul valley in 327 BCE, took Taxila, defeated Porus at the Hydaspes and turned back at the eastern border of the Punjab.",
       "sourceIds": [
-        "src-livius-dynasty-maurya"
+        "src-livius-dynasty-maurya",
+        "src-livius-person-alexander-the-great"
       ],
       "spoilerLevel": 0,
       "facts": [
         {
           "fact": "born",
           "time": {
-            "kind": "unknown"
-          }
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 356
+            }
+          },
+          "sourceIds": [
+            "src-livius-person-alexander-the-great"
+          ]
         },
         {
           "fact": "died",
           "time": {
-            "kind": "unknown"
-          }
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 323
+            }
+          },
+          "sourceIds": [
+            "src-livius-person-alexander-the-great"
+          ]
         }
       ]
     },
@@ -709,21 +819,42 @@
       "label": "Seleucus I Nicator",
       "summary": "The successor of Alexander who tried to recover the eastern provinces and made peace with Chandragupta, giving up Gandara and Arachosia for 500 elephants.",
       "sourceIds": [
-        "src-livius-dynasty-maurya"
+        "src-livius-dynasty-maurya",
+        "src-livius-seleucids-seleucid-kings",
+        "src-livius-person-seleucus-i-nicator"
       ],
       "spoilerLevel": 0,
       "facts": [
         {
           "fact": "born",
           "time": {
-            "kind": "unknown"
-          }
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 358,
+              "approximate": true
+            }
+          },
+          "sourceIds": [
+            "src-livius-seleucids-seleucid-kings",
+            "src-livius-person-seleucus-i-nicator"
+          ]
         },
         {
           "fact": "died",
           "time": {
-            "kind": "unknown"
-          }
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 281
+            }
+          },
+          "sourceIds": [
+            "src-livius-seleucids-seleucid-kings",
+            "src-livius-person-seleucus-i-nicator"
+          ]
         }
       ]
     },
@@ -736,21 +867,42 @@
       "label": "Darius I the Great",
       "summary": "The Persian king under whom Taxila and the western Punjab, Hinduš, were added to the Achaemenid empire.",
       "sourceIds": [
-        "src-livius-place-taxila"
+        "src-livius-place-taxila",
+        "src-livius-darius-the-great-3-youth",
+        "src-livius-darius-the-great-9-death"
       ],
       "spoilerLevel": 0,
       "facts": [
         {
           "fact": "born",
           "time": {
-            "kind": "unknown"
-          }
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 550,
+              "approximate": true
+            }
+          },
+          "sourceIds": [
+            "src-livius-darius-the-great-3-youth",
+            "src-livius-darius-the-great-9-death"
+          ]
         },
         {
           "fact": "died",
           "time": {
-            "kind": "unknown"
-          }
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 486
+            }
+          },
+          "sourceIds": [
+            "src-livius-darius-the-great-3-youth",
+            "src-livius-darius-the-great-9-death"
+          ]
         }
       ]
     },
@@ -1325,6 +1477,26 @@
           "fact": "knownFor",
           "text": "Named in inscriptions from Mathura to the Indus."
         }
+      ],
+      "dated": [
+        {
+          "key": "person-vasishka-mathura",
+          "label": "Inscription at Mathura",
+          "summary": "A Brahmi inscription from Isapur, now at Mathura, names him in the year 24 of the new Kushan era, 250 CE.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 250
+            }
+          },
+          "sourceIds": [
+            "src-iranica-kushan-dynasty-i"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "proposed"
+        }
       ]
     },
     {
@@ -1355,6 +1527,26 @@
         {
           "fact": "knownFor",
           "text": "Named with the title kaisara in the Ara inscription."
+        }
+      ],
+      "dated": [
+        {
+          "key": "person-kanishka-iii-ara",
+          "label": "Ara inscription",
+          "summary": "The Ara inscription of the year 41 of the new Kushan era, 267 CE, names him as son of Vasishka.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 267
+            }
+          },
+          "sourceIds": [
+            "src-iranica-kushan-dynasty-i"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "proposed"
         }
       ]
     },
@@ -1929,6 +2121,27 @@
           "fact": "knownFor",
           "text": "Founder of the Pala dynasty."
         }
+      ],
+      "dated": [
+        {
+          "key": "person-gopala-rise",
+          "label": "Rose to power",
+          "summary": "A local chieftain who rose to power in the mid-eighth century in a time of anarchy.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 750,
+              "approximate": true
+            }
+          },
+          "sourceIds": [
+            "src-britannica-pala-dynasty"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "proposed"
+        }
       ]
     },
     {
@@ -2136,6 +2349,31 @@
         {
           "fact": "knownFor",
           "text": "Founder of the Pratihara line of Kannauj."
+        }
+      ],
+      "dated": [
+        {
+          "key": "person-nagabhata-i-active",
+          "label": "Active",
+          "summary": "Founder of the later Pratihara line in the eighth century.",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 701
+            },
+            "latest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 800
+            }
+          },
+          "sourceIds": [
+            "src-britannica-gurjara-pratihara-dynasty"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "proposed"
         }
       ]
     },
@@ -2866,6 +3104,26 @@
           "fact": "knownFor",
           "text": "Fought Mahmud of Ghazni in 1001."
         }
+      ],
+      "dated": [
+        {
+          "key": "person-jaipal-defeat",
+          "label": "Met Mahmud in battle",
+          "summary": "He met Mahmud of Ghazni, who had marched on India, and was defeated.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1001
+            }
+          },
+          "sourceIds": [
+            "src-britannica-mahmud"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "proposed"
+        }
       ]
     },
     {
@@ -2896,6 +3154,26 @@
         {
           "fact": "knownFor",
           "text": "Led the Indian allies against Mahmud in 1008."
+        }
+      ],
+      "dated": [
+        {
+          "key": "person-anandpal-defeat",
+          "label": "Defeated by Mahmud",
+          "summary": "He led the alliance of Indian rajas that Mahmud of Ghazni met and defeated.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1008
+            }
+          },
+          "sourceIds": [
+            "src-britannica-mahmud"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "proposed"
         }
       ]
     },
@@ -6892,6 +7170,46 @@
       "url": "https://www.britannica.com/biography/Mahmud-king-of-Ghazna",
       "kind": "scholarly_reference",
       "accessedAt": "2026-12-02",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-livius-person-alexander-the-great",
+      "title": "Alexander the Great – Livius",
+      "url": "https://www.livius.org/articles/person/alexander-the-great/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-livius-seleucids-seleucid-kings",
+      "title": "Seleucid Kings (Livius) – Livius",
+      "url": "https://www.livius.org/articles/dynasty/seleucids/seleucid-kings/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-23",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-livius-person-seleucus-i-nicator",
+      "title": "Seleucus I Nicator (Livius) – Livius",
+      "url": "https://www.livius.org/articles/person/seleucus-i-nicator/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-23",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-livius-darius-the-great-3-youth",
+      "title": "Darius the Great: Youth (Livius) – Livius",
+      "url": "https://www.livius.org/articles/person/darius-the-great/3-youth/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-23",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-livius-darius-the-great-9-death",
+      "title": "Darius the Great: Death (Livius) – Livius",
+      "url": "https://www.livius.org/articles/person/darius-the-great/9-death/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-23",
       "spoilerLevel": 0
     }
   ],

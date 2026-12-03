@@ -757,7 +757,8 @@
       "label": "Ramses II",
       "summary": "King of Egypt of the 19th dynasty, who set out to reconquer northern Syria and fought Muwatalli II on the Orontes in 1274 BCE; a treaty with the Hittites followed in 1259.",
       "sourceIds": [
-        "src-livius-people-hittites"
+        "src-livius-people-hittites",
+        "src-britannica-ramses-ii"
       ],
       "spoilerLevel": 0,
       "names": [
@@ -780,6 +781,38 @@
             "kind": "unknown"
           }
         }
+      ],
+      "dated": [
+        {
+          "key": "person-ramses-ii-reign",
+          "label": "King of Egypt",
+          "summary": "His reign, the second longest in Egyptian history.",
+          "time": {
+            "kind": "period",
+            "start": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "beforeCommonEra",
+                "year": 1279
+              }
+            },
+            "end": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "beforeCommonEra",
+                "year": 1213
+              }
+            },
+            "continuity": "notAsserted"
+          },
+          "sourceIds": [
+            "src-britannica-ramses-ii"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "proposed"
+        }
       ]
     },
     {
@@ -791,7 +824,8 @@
       "label": "Cyaxares",
       "summary": "The Median leader who invaded Cappadocia and fought Alyattes of Lydia at the Halys in 585 BCE.",
       "sourceIds": [
-        "src-livius-place-lydia"
+        "src-livius-place-lydia",
+        "src-livius-person-cyaxares"
       ],
       "spoilerLevel": 0,
       "facts": [
@@ -807,6 +841,40 @@
             "kind": "unknown"
           }
         }
+      ],
+      "dated": [
+        {
+          "key": "person-cyaxares-reign",
+          "label": "King of the Medes",
+          "summary": "Livius gives his reign as perhaps from about 625 to about 585 BCE; the account rests on Herodotus.",
+          "time": {
+            "kind": "period",
+            "start": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "beforeCommonEra",
+                "year": 625,
+                "approximate": true
+              }
+            },
+            "end": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "beforeCommonEra",
+                "year": 585,
+                "approximate": true
+              }
+            },
+            "continuity": "notAsserted"
+          },
+          "sourceIds": [
+            "src-livius-person-cyaxares"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "proposed"
+        }
       ]
     },
     {
@@ -818,21 +886,42 @@
       "label": "Cyrus II the Great",
       "summary": "The Persian king who defeated Croesus, besieged him in Sardis and took the city.",
       "sourceIds": [
-        "src-livius-place-lydia"
+        "src-livius-place-lydia",
+        "src-livius-person-cyrus-the-great",
+        "src-livius-person-cambyses-i"
       ],
       "spoilerLevel": 0,
       "facts": [
         {
           "fact": "born",
           "time": {
-            "kind": "unknown"
-          }
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 576,
+              "approximate": true
+            }
+          },
+          "sourceIds": [
+            "src-livius-person-cyrus-the-great",
+            "src-livius-person-cambyses-i"
+          ]
         },
         {
           "fact": "died",
           "time": {
-            "kind": "unknown"
-          }
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 530
+            }
+          },
+          "sourceIds": [
+            "src-livius-person-cyrus-the-great",
+            "src-livius-person-cambyses-i"
+          ]
         }
       ]
     },
@@ -846,7 +935,8 @@
       "summary": "The Assyrian king whom Midas asked for help against the Cimmerians in 710/709 BCE, and who defeated Rusa of Urartu in 714.",
       "sourceIds": [
         "src-livius-people-phrygians",
-        "src-livius-place-urartu"
+        "src-livius-place-urartu",
+        "src-britannica-sargon-ii"
       ],
       "spoilerLevel": 0,
       "facts": [
@@ -859,8 +949,16 @@
         {
           "fact": "died",
           "time": {
-            "kind": "unknown"
-          }
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 705
+            }
+          },
+          "sourceIds": [
+            "src-britannica-sargon-ii"
+          ]
         }
       ]
     },
@@ -1885,7 +1983,8 @@
       "label": "Šalmaneser III",
       "summary": "King of Assyria (858–824 BCE), who met a coalition that included Luwian states of Anatolia at Qarqar in 853 BCE and led expeditions against Que, Tabal and Milid.",
       "sourceIds": [
-        "src-britannica-neo-hittite-states"
+        "src-britannica-neo-hittite-states",
+        "src-britannica-shalmaneser-iii"
       ],
       "spoilerLevel": 0,
       "facts": [
@@ -1900,6 +1999,38 @@
           "time": {
             "kind": "unknown"
           }
+        }
+      ],
+      "dated": [
+        {
+          "key": "person-shalmaneser-iii-reign",
+          "label": "King of Assyria",
+          "summary": "His reign as Britannica dates it.",
+          "time": {
+            "kind": "period",
+            "start": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "beforeCommonEra",
+                "year": 858
+              }
+            },
+            "end": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "beforeCommonEra",
+                "year": 824
+              }
+            },
+            "continuity": "notAsserted"
+          },
+          "sourceIds": [
+            "src-britannica-shalmaneser-iii"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "proposed"
         }
       ]
     },
@@ -4297,6 +4428,54 @@
       "url": "https://pleiades.stoa.org/places/58129442",
       "kind": "scholarly_reference",
       "accessedAt": "2026-12-02",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-livius-person-cyrus-the-great",
+      "title": "Cyrus the Great – Livius",
+      "url": "https://www.livius.org/articles/person/cyrus-the-great/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-23",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-livius-person-cambyses-i",
+      "title": "Cambyses I (Livius) – Livius",
+      "url": "https://www.livius.org/articles/person/cambyses-i/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-23",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-livius-person-cyaxares",
+      "title": "Cyaxares – Livius",
+      "url": "https://www.livius.org/articles/person/cyaxares/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-britannica-ramses-ii",
+      "title": "Ramses II – Britannica",
+      "url": "https://www.britannica.com/biography/Ramses-II-king-of-Egypt",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-britannica-sargon-ii",
+      "title": "Sargon II – Britannica",
+      "url": "https://www.britannica.com/biography/Sargon-II",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-britannica-shalmaneser-iii",
+      "title": "Shalmaneser III – Britannica",
+      "url": "https://www.britannica.com/biography/Shalmaneser-III",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
       "spoilerLevel": 0
     }
   ],

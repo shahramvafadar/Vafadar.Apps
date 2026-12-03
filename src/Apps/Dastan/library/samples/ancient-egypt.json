@@ -7239,21 +7239,38 @@
       "label": "Vespasian",
       "summary": "Roman emperor, first proclaimed at Alexandria on 1 July 69 CE in a move contrived by the prefect of Egypt.",
       "sourceIds": [
-        "src-britannica-roman-byzantine-egypt"
+        "src-britannica-roman-byzantine-egypt",
+        "src-livius-person-vespasian"
       ],
       "spoilerLevel": 0,
       "facts": [
         {
           "fact": "born",
           "time": {
-            "kind": "unknown"
-          }
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 9
+            }
+          },
+          "sourceIds": [
+            "src-livius-person-vespasian"
+          ]
         },
         {
           "fact": "died",
           "time": {
-            "kind": "unknown"
-          }
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 79
+            }
+          },
+          "sourceIds": [
+            "src-livius-person-vespasian"
+          ]
         }
       ]
     },
@@ -7266,21 +7283,38 @@
       "label": "Caracalla",
       "summary": "Roman emperor whose edict of 212 CE gave Roman citizenship to practically all subjects of the empire, Egyptians among them.",
       "sourceIds": [
-        "src-britannica-roman-byzantine-egypt"
+        "src-britannica-roman-byzantine-egypt",
+        "src-livius-person-caracalla"
       ],
       "spoilerLevel": 0,
       "facts": [
         {
           "fact": "born",
           "time": {
-            "kind": "unknown"
-          }
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 186
+            }
+          },
+          "sourceIds": [
+            "src-livius-person-caracalla"
+          ]
         },
         {
           "fact": "died",
           "time": {
-            "kind": "unknown"
-          }
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 217
+            }
+          },
+          "sourceIds": [
+            "src-livius-person-caracalla"
+          ]
         }
       ]
     },
@@ -7293,21 +7327,38 @@
       "label": "Diocletian",
       "summary": "Roman emperor, the last reigning emperor to visit Egypt, in 302 CE.",
       "sourceIds": [
-        "src-britannica-roman-byzantine-egypt"
+        "src-britannica-roman-byzantine-egypt",
+        "src-livius-person-diocletian"
       ],
       "spoilerLevel": 0,
       "facts": [
         {
           "fact": "born",
           "time": {
-            "kind": "unknown"
-          }
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 245
+            }
+          },
+          "sourceIds": [
+            "src-livius-person-diocletian"
+          ]
         },
         {
           "fact": "died",
           "time": {
-            "kind": "unknown"
-          }
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 313
+            }
+          },
+          "sourceIds": [
+            "src-livius-person-diocletian"
+          ]
         }
       ]
     },
@@ -7321,7 +7372,8 @@
       "summary": "The Arab general who conquered Egypt and marched into Alexandria by September 642.",
       "sourceIds": [
         "src-britannica-byzantine-egypt",
-        "src-britannica-alexandria"
+        "src-britannica-alexandria",
+        "src-britannica-amr-ibn-al-as"
       ],
       "spoilerLevel": 0,
       "facts": [
@@ -7334,8 +7386,16 @@
         {
           "fact": "died",
           "time": {
-            "kind": "unknown"
-          }
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 663
+            }
+          },
+          "sourceIds": [
+            "src-britannica-amr-ibn-al-as"
+          ]
         }
       ]
     },
@@ -21583,6 +21643,38 @@
       "url": "https://www.worldhistory.org/pharaoh/",
       "kind": "scholarly_reference",
       "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-livius-person-vespasian",
+      "title": "Vespasian – Livius",
+      "url": "https://www.livius.org/articles/person/vespasian/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-23",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-livius-person-caracalla",
+      "title": "Caracalla – Livius",
+      "url": "https://www.livius.org/articles/person/caracalla/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-27",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-livius-person-diocletian",
+      "title": "Diocletian – Livius",
+      "url": "https://www.livius.org/articles/person/diocletian/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-27",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-britannica-amr-ibn-al-as",
+      "title": "ʿAmr ibn al-ʿĀṣ – Britannica",
+      "url": "https://www.britannica.com/biography/Amr-ibn-al-As",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
       "spoilerLevel": 0
     }
   ],

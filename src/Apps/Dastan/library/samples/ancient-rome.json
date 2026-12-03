@@ -2016,6 +2016,38 @@
       "kind": "scholarly_reference",
       "accessedAt": "2026-12-02",
       "spoilerLevel": 0
+    },
+    {
+      "id": "src-britannica-numa-pompilius",
+      "title": "Numa Pompilius – Britannica",
+      "url": "https://www.britannica.com/biography/Numa-Pompilius",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-britannica-tullus-hostilius",
+      "title": "Tullus Hostilius – Britannica",
+      "url": "https://www.britannica.com/biography/Tullus-Hostilius",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-britannica-ancus-marcius",
+      "title": "Ancus Marcius – Britannica",
+      "url": "https://www.britannica.com/biography/Ancus-Marcius",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-britannica-servius-tullius",
+      "title": "Servius Tullius – Britannica",
+      "url": "https://www.britannica.com/biography/Servius-Tullius",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
     }
   ],
   "entities": [
@@ -3085,7 +3117,8 @@
       "summary": "A Sabine, the second king of Rome according to tradition, who gave the Romans laws, customs and religious rites; tradition gives him 43 years.",
       "sourceIds": [
         "src-livius-eutropius-short-history-eutropius-short-history-1",
-        "src-livius-people-sabines"
+        "src-livius-people-sabines",
+        "src-britannica-numa-pompilius"
       ],
       "spoilerLevel": 0,
       "facts": [
@@ -3105,6 +3138,27 @@
           "fact": "knownFor",
           "text": "Laws and religious rites of Rome."
         }
+      ],
+      "dated": [
+        {
+          "key": "person-numa-pompilius-active",
+          "label": "Traditionally active",
+          "summary": "Britannica places the second king of Roman tradition about 700 BCE.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 700,
+              "approximate": true
+            }
+          },
+          "sourceIds": [
+            "src-britannica-numa-pompilius"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "proposed"
+        }
       ]
     },
     {
@@ -3116,7 +3170,8 @@
       "label": "Tullus Hostilius",
       "summary": "The third king of Rome according to tradition, who conquered the Albans; tradition gives him 32 years.",
       "sourceIds": [
-        "src-livius-eutropius-short-history-eutropius-short-history-1"
+        "src-livius-eutropius-short-history-eutropius-short-history-1",
+        "src-britannica-tullus-hostilius"
       ],
       "spoilerLevel": 0,
       "facts": [
@@ -3136,6 +3191,38 @@
           "fact": "knownFor",
           "text": "Conquest of the Albans."
         }
+      ],
+      "dated": [
+        {
+          "key": "person-tullus-hostilius-reign",
+          "label": "Reign by tradition",
+          "summary": "The years tradition gives to the third king; he is a legendary figure.",
+          "time": {
+            "kind": "period",
+            "start": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "beforeCommonEra",
+                "year": 672
+              }
+            },
+            "end": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "beforeCommonEra",
+                "year": 641
+              }
+            },
+            "continuity": "notAsserted"
+          },
+          "sourceIds": [
+            "src-britannica-tullus-hostilius"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "proposed"
+        }
       ]
     },
     {
@@ -3148,7 +3235,8 @@
       "summary": "The fourth king of Rome according to tradition, a grandson of Numa through a daughter, who founded Ostia; tradition gives him 24 years.",
       "sourceIds": [
         "src-livius-eutropius-short-history-eutropius-short-history-1",
-        "src-livius-place-ostia"
+        "src-livius-place-ostia",
+        "src-britannica-ancus-marcius"
       ],
       "spoilerLevel": 0,
       "facts": [
@@ -3167,6 +3255,38 @@
         {
           "fact": "knownFor",
           "text": "Founded Ostia."
+        }
+      ],
+      "dated": [
+        {
+          "key": "person-ancus-marcius-reign",
+          "label": "Reign by tradition",
+          "summary": "The years tradition gives to the fourth king; the details of his reign are largely legendary.",
+          "time": {
+            "kind": "period",
+            "start": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "beforeCommonEra",
+                "year": 642
+              }
+            },
+            "end": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "beforeCommonEra",
+                "year": 617
+              }
+            },
+            "continuity": "notAsserted"
+          },
+          "sourceIds": [
+            "src-britannica-ancus-marcius"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "proposed"
         }
       ]
     },
@@ -3211,7 +3331,8 @@
       "label": "Servius Tullius",
       "summary": "The sixth king of Rome according to tradition, who held the first census; tradition gives him 45 years.",
       "sourceIds": [
-        "src-livius-eutropius-short-history-eutropius-short-history-1"
+        "src-livius-eutropius-short-history-eutropius-short-history-1",
+        "src-britannica-servius-tullius"
       ],
       "spoilerLevel": 0,
       "facts": [
@@ -3230,6 +3351,38 @@
         {
           "fact": "knownFor",
           "text": "The first census."
+        }
+      ],
+      "dated": [
+        {
+          "key": "person-servius-tullius-active",
+          "label": "Traditionally active",
+          "summary": "The years Britannica gives to the sixth king of Roman tradition.",
+          "time": {
+            "kind": "period",
+            "start": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "beforeCommonEra",
+                "year": 578
+              }
+            },
+            "end": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "beforeCommonEra",
+                "year": 535
+              }
+            },
+            "continuity": "notAsserted"
+          },
+          "sourceIds": [
+            "src-britannica-servius-tullius"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "proposed"
         }
       ]
     },
@@ -9177,6 +9330,38 @@
         {
           "fact": "knownFor",
           "text": "Queen of Palmyra."
+        }
+      ],
+      "dated": [
+        {
+          "key": "person-zenobia-reign",
+          "label": "Ruler of Palmyra",
+          "summary": "Her rule over the Palmyrene empire, which ended with her capture by Aurelian.",
+          "time": {
+            "kind": "period",
+            "start": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "commonEra",
+                "year": 267
+              }
+            },
+            "end": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "commonEra",
+                "year": 272
+              }
+            },
+            "continuity": "notAsserted"
+          },
+          "sourceIds": [
+            "src-livius-person-zenobia"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "proposed"
         }
       ]
     },

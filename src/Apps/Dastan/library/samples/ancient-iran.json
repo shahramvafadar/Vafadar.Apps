@@ -2248,6 +2248,86 @@
       "kind": "scholarly_reference",
       "accessedAt": "2026-12-02",
       "spoilerLevel": 0
+    },
+    {
+      "id": "src-iranica-atossa",
+      "title": "ATOSSA – Encyclopaedia Iranica",
+      "url": "https://www.iranicaonline.org/articles/atossa/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-livius-person-amestris",
+      "title": "Amestris – Livius",
+      "url": "https://www.livius.org/articles/person/amestris/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-iranica-cyrus-i",
+      "title": "CYRUS ii. Cyrus I – Encyclopaedia Iranica",
+      "url": "https://www.iranicaonline.org/articles/cyrus-ii/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-iranica-kartir",
+      "title": "KARTIR – Encyclopaedia Iranica",
+      "url": "https://www.iranicaonline.org/articles/kartir/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-britannica-al-mamun",
+      "title": "al-Maʾmūn – Britannica",
+      "url": "https://www.britannica.com/biography/al-Mamun",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-iranica-emad-al-dawla",
+      "title": "ʿEMĀD-AL-DAWLA – Encyclopaedia Iranica",
+      "url": "https://www.iranicaonline.org/articles/emad-al-dawla/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-iranica-moezz-al-dawla",
+      "title": "MOʿEZZ-AL-DAWLA – Encyclopaedia Iranica",
+      "url": "https://www.iranicaonline.org/articles/moezz-al-dawla/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-iranica-abarsam",
+      "title": "ABARSĀM – Encyclopaedia Iranica",
+      "url": "https://www.iranicaonline.org/articles/abarsam/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-iranica-mehr-narseh",
+      "title": "MEHR-NARSEH – Encyclopaedia Iranica",
+      "url": "https://www.iranicaonline.org/articles/mehr-narse/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-geonames-116725",
+      "title": "GeoNames: Sarvestān",
+      "url": "https://www.geonames.org/116725/sarvestan.html",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
     }
   ],
   "entities": [
@@ -3782,7 +3862,8 @@
       "summary": "The legendary founder of the Achaemenid house, named by Darius I as the father of Teispes.",
       "sourceIds": [
         "src-livius-person-ariaramnes",
-        "src-livius-achaemenids-achaemenid-kings"
+        "src-livius-achaemenids-achaemenid-kings",
+        "src-iranica-cyrus-i"
       ],
       "spoilerLevel": 0,
       "names": [
@@ -3809,6 +3890,27 @@
           "fact": "knownFor",
           "text": "Legendary founder of the Achaemenid house."
         }
+      ],
+      "dated": [
+        {
+          "key": "person-achaemenes-born-reckoned",
+          "label": "Born, by a tentative reckoning",
+          "summary": "Iranica fixes his birth tentatively by counting thirty years to a generation back from Cyrus the Great; it is not a recorded date, and the founder of the house is legendary to other sources.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 720,
+              "approximate": true
+            }
+          },
+          "sourceIds": [
+            "src-iranica-cyrus-i"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "proposed"
+        }
       ]
     },
     {
@@ -3821,7 +3923,8 @@
       "summary": "A king of Anšan, named as an ancestor both by Cyrus the Great in his Cylinder and by Darius I at Behistun.",
       "sourceIds": [
         "src-livius-person-ariaramnes",
-        "src-livius-cyrus-cylinder-cyrus-cylinder-translation"
+        "src-livius-cyrus-cylinder-cyrus-cylinder-translation",
+        "src-iranica-cyrus-i"
       ],
       "spoilerLevel": 0,
       "facts": [
@@ -3841,6 +3944,27 @@
           "fact": "knownFor",
           "text": "Ancestor of both Cyrus the Great and Darius I."
         }
+      ],
+      "dated": [
+        {
+          "key": "person-teispes-born-reckoned",
+          "label": "Born, by a tentative reckoning",
+          "summary": "Iranica fixes his birth tentatively by counting thirty years to a generation back from Cyrus the Great; it is not a recorded date.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 690,
+              "approximate": true
+            }
+          },
+          "sourceIds": [
+            "src-iranica-cyrus-i"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "proposed"
+        }
       ]
     },
     {
@@ -3853,7 +3977,8 @@
       "summary": "King of Anšan, grandfather of Cyrus the Great, as the Cyrus Cylinder names him.",
       "sourceIds": [
         "src-livius-cyrus-cylinder-cyrus-cylinder-translation",
-        "src-livius-person-cambyses-i"
+        "src-livius-person-cambyses-i",
+        "src-iranica-cyrus-i"
       ],
       "spoilerLevel": 0,
       "facts": [
@@ -3872,6 +3997,27 @@
         {
           "fact": "knownFor",
           "text": "Grandfather of Cyrus the Great."
+        }
+      ],
+      "dated": [
+        {
+          "key": "person-cyrus-i-born-reckoned",
+          "label": "Born, by a tentative reckoning",
+          "summary": "Iranica fixes his birth tentatively by counting thirty years to a generation back from Cyrus the Great; it is not a recorded date.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 660,
+              "approximate": true
+            }
+          },
+          "sourceIds": [
+            "src-iranica-cyrus-i"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "proposed"
         }
       ]
     },
@@ -3946,6 +4092,33 @@
           "fact": "knownFor",
           "text": "Great-grandfather of Darius I."
         }
+      ],
+      "dated": [
+        {
+          "key": "person-ariaramnes-active",
+          "label": "Ruled, by Livius’s reckoning",
+          "summary": "Livius concludes that he must have ruled in the first quarter of the sixth century BCE.",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 600,
+              "approximate": true
+            },
+            "latest": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 575,
+              "approximate": true
+            }
+          },
+          "sourceIds": [
+            "src-livius-person-ariaramnes"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "proposed"
+        }
       ]
     },
     {
@@ -3976,6 +4149,26 @@
         {
           "fact": "knownFor",
           "text": "Grandfather of Darius I."
+        }
+      ],
+      "dated": [
+        {
+          "key": "person-arsames-alive",
+          "label": "Still alive",
+          "summary": "Darius I names him as still living in an inscription from Susa.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 520
+            }
+          },
+          "sourceIds": [
+            "src-livius-person-arsames"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "proposed"
         }
       ]
     },
@@ -4008,6 +4201,26 @@
         {
           "fact": "knownFor",
           "text": "Father of Darius I, satrap of Parthia."
+        }
+      ],
+      "dated": [
+        {
+          "key": "person-hystaspes-active",
+          "label": "Satrap of Parthia in the civil war",
+          "summary": "As satrap of Parthia he played an important part in the civil war that broke out in 522 BCE.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 522
+            }
+          },
+          "sourceIds": [
+            "src-livius-darius-the-great-3-youth"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "proposed"
         }
       ]
     },
@@ -4161,15 +4374,25 @@
       "summary": "Daughter of Cyrus the Great and the first wife of Darius I, mother of Xerxes; she was born before 545 BCE and probably died before 515 BCE.",
       "sourceIds": [
         "src-livius-person-atossa",
-        "src-livius-darius-the-great-4-dynastic-marriages"
+        "src-livius-darius-the-great-4-dynastic-marriages",
+        "src-iranica-atossa"
       ],
       "spoilerLevel": 0,
       "facts": [
         {
           "fact": "born",
           "time": {
-            "kind": "unknown"
-          }
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 550,
+              "approximate": true
+            }
+          },
+          "sourceIds": [
+            "src-iranica-atossa"
+          ]
         },
         {
           "fact": "died",
@@ -4289,7 +4512,8 @@
       "summary": "Wife of Xerxes I and mother of Artaxerxes I.",
       "sourceIds": [
         "src-livius-person-xerxes-i",
-        "src-livius-person-artaxerxes-i-makrocheir"
+        "src-livius-person-artaxerxes-i-makrocheir",
+        "src-livius-person-amestris"
       ],
       "spoilerLevel": 0,
       "facts": [
@@ -4308,6 +4532,26 @@
         {
           "fact": "knownFor",
           "text": "Wife of Xerxes I."
+        }
+      ],
+      "dated": [
+        {
+          "key": "person-amestris-active",
+          "label": "Wife of the crown prince Xerxes",
+          "summary": "When Darius I died in 486 BCE she was in her thirties and married to the crown prince Xerxes.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 486
+            }
+          },
+          "sourceIds": [
+            "src-livius-person-amestris"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "proposed"
         }
       ]
     },
@@ -5638,6 +5882,26 @@
         {
           "fact": "knownFor",
           "text": "Wife of Seleucus I."
+        }
+      ],
+      "dated": [
+        {
+          "key": "person-apame-married",
+          "label": "Married Seleucus at Susa",
+          "summary": "She married Seleucus in the mass weddings at Susa.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 324
+            }
+          },
+          "sourceIds": [
+            "src-livius-person-seleucus-i-nicator"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "proposed"
         }
       ]
     },
@@ -7700,7 +7964,8 @@
       "label": "Sarvestan",
       "summary": "A town in eastern Fars with a small palace built by Bahram V, whose use – palace, hunting lodge or sanctuary – is not known.",
       "sourceIds": [
-        "src-livius-place-sarvestan"
+        "src-livius-place-sarvestan",
+        "src-geonames-116725"
       ],
       "spoilerLevel": 0,
       "facts": [
@@ -7708,7 +7973,12 @@
           "fact": "partOf",
           "entityId": "region-persis"
         }
-      ]
+      ],
+      "position": {
+        "latitude": 29.2735,
+        "longitude": 53.2203,
+        "precision": "approximate"
+      }
     },
     {
       "id": "place-taq-e-bostan",
@@ -9204,7 +9474,8 @@
       "summary": "A Zoroastrian high priest to whom Bahram II in the end lost power; he added his own image to a relief at Naqš-e Rajab.",
       "sourceIds": [
         "src-livius-person-bahram-ii",
-        "src-livius-place-naqs-e-rajab"
+        "src-livius-place-naqs-e-rajab",
+        "src-iranica-kartir"
       ],
       "spoilerLevel": 0,
       "facts": [
@@ -9223,6 +9494,31 @@
         {
           "fact": "knownFor",
           "text": "High priest under Bahram II."
+        }
+      ],
+      "dated": [
+        {
+          "key": "person-kartir-active",
+          "label": "Active",
+          "summary": "A prominent Zoroastrian priest of the second half of the third century CE.",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 251
+            },
+            "latest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 300
+            }
+          },
+          "sourceIds": [
+            "src-iranica-kartir"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "proposed"
         }
       ]
     },
@@ -10729,6 +11025,31 @@
           "fact": "knownFor",
           "text": "Made Hira the Lakhmid capital."
         }
+      ],
+      "dated": [
+        {
+          "key": "person-amr-ibn-adi-active",
+          "label": "Made Hira his capital",
+          "summary": "The Lakhmid family came to prominence at the end of the third century, when he made Hira his capital.",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 271
+            },
+            "latest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 300
+            }
+          },
+          "sourceIds": [
+            "src-iranica-lakhmids"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "proposed"
+        }
       ]
     },
     {
@@ -10760,6 +11081,26 @@
         {
           "fact": "knownFor",
           "text": "Called king of all the Arabs in 328."
+        }
+      ],
+      "dated": [
+        {
+          "key": "person-imru-al-qays-ibn-amr-namara",
+          "label": "Named in the Namara inscription",
+          "summary": "The proto-Arabic inscription of Namara in southern Syria, of 328 CE, calls him king of all the Arabs.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 328
+            }
+          },
+          "sourceIds": [
+            "src-iranica-lakhmids"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "proposed"
         }
       ]
     },
@@ -11395,7 +11736,8 @@
       "summary": "Abbasid caliph who from his governorate in Marv commanded the resources of Persia and defeated his brother Amin in 813; the Samanid brothers were rewarded with provinces for their service to him.",
       "sourceIds": [
         "src-iranica-abbasid-caliphate",
-        "src-britannica-samanid-dynasty"
+        "src-britannica-samanid-dynasty",
+        "src-britannica-al-mamun"
       ],
       "spoilerLevel": 0,
       "names": [
@@ -11409,14 +11751,30 @@
         {
           "fact": "born",
           "time": {
-            "kind": "unknown"
-          }
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 786
+            }
+          },
+          "sourceIds": [
+            "src-britannica-al-mamun"
+          ]
         },
         {
           "fact": "died",
           "time": {
-            "kind": "unknown"
-          }
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 833
+            }
+          },
+          "sourceIds": [
+            "src-britannica-al-mamun"
+          ]
         },
         {
           "fact": "knownFor",
@@ -12292,21 +12650,45 @@
       "label": "ʿAli b. Buya ʿImad al-Dawla",
       "summary": "The eldest of the Buyid brothers, who served Mardavij, took Fars and Shiraz and exerted some supremacy over his brothers.",
       "sourceIds": [
-        "src-iranica-buyids"
+        "src-iranica-buyids",
+        "src-iranica-emad-al-dawla"
       ],
       "spoilerLevel": 0,
       "facts": [
         {
           "fact": "born",
           "time": {
-            "kind": "unknown"
-          }
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 894,
+              "approximate": true
+            },
+            "latest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 895,
+              "approximate": true
+            }
+          },
+          "sourceIds": [
+            "src-iranica-emad-al-dawla"
+          ]
         },
         {
           "fact": "died",
           "time": {
-            "kind": "unknown"
-          }
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 949
+            }
+          },
+          "sourceIds": [
+            "src-iranica-emad-al-dawla"
+          ]
         },
         {
           "fact": "knownFor",
@@ -12355,7 +12737,8 @@
       "label": "Ahmad b. Buya Muʿizz al-Dawla",
       "summary": "The youngest Buyid brother, who gained Kerman and Khuzestan and entered Baghdad without a fight on 19 December 945.",
       "sourceIds": [
-        "src-iranica-buyids"
+        "src-iranica-buyids",
+        "src-iranica-moezz-al-dawla"
       ],
       "spoilerLevel": 0,
       "facts": [
@@ -12368,8 +12751,16 @@
         {
           "fact": "died",
           "time": {
-            "kind": "unknown"
-          }
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 967
+            }
+          },
+          "sourceIds": [
+            "src-iranica-moezz-al-dawla"
+          ]
         },
         {
           "fact": "knownFor",
@@ -12658,6 +13049,26 @@
         {
           "fact": "knownFor",
           "text": "Succeeded Mahmud in 1030."
+        }
+      ],
+      "dated": [
+        {
+          "key": "person-masud-i-accession",
+          "label": "Took over the Ghaznavid empire",
+          "summary": "After setting aside his brother Muhammad he took over his father’s empire and army.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1030
+            }
+          },
+          "sourceIds": [
+            "src-iranica-ghaznavids"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "proposed"
         }
       ]
     },
@@ -13045,6 +13456,31 @@
         {
           "fact": "knownFor",
           "text": "Sought Tang help against the Arabs."
+        }
+      ],
+      "dated": [
+        {
+          "key": "person-peroz-iii-tang-court",
+          "label": "Refuge at the Tang court",
+          "summary": "Unable to hold out against the Arabs, he took refuge at the Tang court between 670 and 673.",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 670
+            },
+            "latest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 673
+            }
+          },
+          "sourceIds": [
+            "src-iranica-chinese-iranian-i"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "proposed"
         }
       ]
     },
@@ -13620,6 +14056,26 @@
         {
           "fact": "knownFor",
           "text": "Conquered Ur."
+        }
+      ],
+      "dated": [
+        {
+          "key": "person-kindattu-ur",
+          "label": "Conquered Ur",
+          "summary": "At the head of the Elamites and the Susianans he conquered Ur and led its king Ibbi-Sin away as a prisoner.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 2004
+            }
+          },
+          "sourceIds": [
+            "src-iranica-elam-i"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "proposed"
         }
       ]
     },
@@ -14731,7 +15187,8 @@
       "label": "Abarsam",
       "summary": "The man whom Ardashir I made his wuzurg framadar and gave great power, according to Tabari as Nöldeke translated him.",
       "sourceIds": [
-        "src-archive-noldeke-tabari"
+        "src-archive-noldeke-tabari",
+        "src-iranica-abarsam"
       ],
       "spoilerLevel": 0,
       "facts": [
@@ -14751,6 +15208,31 @@
           "fact": "knownFor",
           "text": "Wuzurg framadar of Ardashir I."
         }
+      ],
+      "dated": [
+        {
+          "key": "person-abarsam-active",
+          "label": "At the court of Ardashir I",
+          "summary": "A dignitary and high officeholder at the court of Ardashir I, whose reign Iranica dates 226–242.",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 226
+            },
+            "latest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 242
+            }
+          },
+          "sourceIds": [
+            "src-iranica-abarsam"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "proposed"
+        }
       ]
     },
     {
@@ -14762,7 +15244,8 @@
       "label": "Mihr-Narseh",
       "summary": "Son of Buraza, whom Bahram V made his vizier, his confidant and wuzurg framadar, according to Tabari as Nöldeke translated him; he was said to come from the village of Abruwan in the district of Ardashir-Khurra, where he built a fire temple, and his sons held high offices too.",
       "sourceIds": [
-        "src-archive-noldeke-tabari"
+        "src-archive-noldeke-tabari",
+        "src-iranica-mehr-narseh"
       ],
       "spoilerLevel": 0,
       "names": [
@@ -14776,8 +15259,21 @@
         {
           "fact": "born",
           "time": {
-            "kind": "unknown"
-          }
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 301
+            },
+            "latest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 400
+            }
+          },
+          "sourceIds": [
+            "src-iranica-mehr-narseh"
+          ]
         },
         {
           "fact": "died",

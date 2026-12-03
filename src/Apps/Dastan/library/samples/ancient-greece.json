@@ -291,7 +291,8 @@
       "label": "Pisistratus",
       "summary": "Tyrant of Athens from about 545 to 528/527 BCE, whose sons Hipparchus and Hippias followed him.",
       "sourceIds": [
-        "src-livius-place-athens"
+        "src-livius-place-athens",
+        "src-livius-person-pisistratus"
       ],
       "spoilerLevel": 0,
       "facts": [
@@ -304,8 +305,21 @@
         {
           "fact": "died",
           "time": {
-            "kind": "unknown"
-          }
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 528
+            },
+            "latest": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 527
+            }
+          },
+          "sourceIds": [
+            "src-livius-person-pisistratus"
+          ]
         }
       ]
     },
@@ -318,7 +332,8 @@
       "label": "Hippias",
       "summary": "Son of Pisistratus, tyrant of Athens, expelled in 510 BCE; the Persians tried to bring him back in 490.",
       "sourceIds": [
-        "src-livius-place-athens"
+        "src-livius-place-athens",
+        "src-livius-person-hippias"
       ],
       "spoilerLevel": 0,
       "facts": [
@@ -334,6 +349,43 @@
             "kind": "unknown"
           }
         }
+      ],
+      "dated": [
+        {
+          "key": "person-hippias-tyranny",
+          "label": "Tyrant of Athens",
+          "summary": "He followed his father in 528 or 527 BCE and was expelled in 510.",
+          "time": {
+            "kind": "period",
+            "start": {
+              "state": "between",
+              "earliest": {
+                "frame": "calendar",
+                "era": "beforeCommonEra",
+                "year": 528
+              },
+              "latest": {
+                "frame": "calendar",
+                "era": "beforeCommonEra",
+                "year": 527
+              }
+            },
+            "end": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "beforeCommonEra",
+                "year": 510
+              }
+            },
+            "continuity": "notAsserted"
+          },
+          "sourceIds": [
+            "src-livius-person-hippias"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "proposed"
+        }
       ]
     },
     {
@@ -345,21 +397,39 @@
       "label": "Miltiades",
       "summary": "The Athenian commander who led the Athenians to victory over the Persians at Marathon in 490 BCE.",
       "sourceIds": [
-        "src-livius-place-athens"
+        "src-livius-place-athens",
+        "src-livius-person-miltiades"
       ],
       "spoilerLevel": 0,
       "facts": [
         {
           "fact": "born",
           "time": {
-            "kind": "unknown"
-          }
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 555,
+              "approximate": true
+            }
+          },
+          "sourceIds": [
+            "src-livius-person-miltiades"
+          ]
         },
         {
           "fact": "died",
           "time": {
-            "kind": "unknown"
-          }
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 489
+            }
+          },
+          "sourceIds": [
+            "src-livius-person-miltiades"
+          ]
         }
       ]
     },
@@ -865,21 +935,42 @@
       "label": "Xerxes I",
       "summary": "The Persian king who invaded Greece in 480 BCE, sacked Athens and lost his fleet at Salamis.",
       "sourceIds": [
-        "src-livius-place-athens"
+        "src-livius-place-athens",
+        "src-livius-person-atossa",
+        "src-livius-person-xerxes-i"
       ],
       "spoilerLevel": 0,
       "facts": [
         {
           "fact": "born",
           "time": {
-            "kind": "unknown"
-          }
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 520,
+              "approximate": true
+            }
+          },
+          "sourceIds": [
+            "src-livius-person-atossa",
+            "src-livius-person-xerxes-i"
+          ]
         },
         {
           "fact": "died",
           "time": {
-            "kind": "unknown"
-          }
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 465
+            }
+          },
+          "sourceIds": [
+            "src-livius-person-atossa",
+            "src-livius-person-xerxes-i"
+          ]
         }
       ]
     },
@@ -892,7 +983,8 @@
       "label": "Darius III",
       "summary": "The Persian king defeated by Alexander at Issus and Gaugamela.",
       "sourceIds": [
-        "src-livius-person-alexander-the-great"
+        "src-livius-person-alexander-the-great",
+        "src-livius-person-darius-iii-codomannus"
       ],
       "spoilerLevel": 0,
       "names": [
@@ -912,8 +1004,16 @@
         {
           "fact": "died",
           "time": {
-            "kind": "unknown"
-          }
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 330
+            }
+          },
+          "sourceIds": [
+            "src-livius-person-darius-iii-codomannus"
+          ]
         }
       ]
     },
@@ -926,7 +1026,8 @@
       "label": "Mardonius",
       "summary": "The Persian commander in Europe who took Athens again in 479 BCE and was defeated at Plataea.",
       "sourceIds": [
-        "src-livius-place-athens"
+        "src-livius-place-athens",
+        "src-livius-person-mardonius"
       ],
       "spoilerLevel": 0,
       "facts": [
@@ -939,8 +1040,16 @@
         {
           "fact": "died",
           "time": {
-            "kind": "unknown"
-          }
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 479
+            }
+          },
+          "sourceIds": [
+            "src-livius-person-mardonius"
+          ]
         }
       ]
     },
@@ -4840,6 +4949,62 @@
       "url": "https://pleiades.stoa.org/places/501625",
       "kind": "scholarly_reference",
       "accessedAt": "2026-12-02",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-livius-person-pisistratus",
+      "title": "Pisistratus – Livius",
+      "url": "https://www.livius.org/articles/person/pisistratus/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-livius-person-hippias",
+      "title": "Hippias – Livius",
+      "url": "https://www.livius.org/articles/person/hippias/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-livius-person-miltiades",
+      "title": "Miltiades – Livius",
+      "url": "https://www.livius.org/articles/person/miltiades/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-livius-person-atossa",
+      "title": "Atossa (Livius) – Livius",
+      "url": "https://www.livius.org/articles/person/atossa/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-23",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-livius-person-xerxes-i",
+      "title": "Xerxes I (Livius) – Livius",
+      "url": "https://www.livius.org/articles/person/xerxes-i/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-23",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-livius-person-darius-iii-codomannus",
+      "title": "Darius III Codomannus – Livius",
+      "url": "https://www.livius.org/articles/person/darius-iii-codomannus/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-23",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-livius-person-mardonius",
+      "title": "Mardonius – Livius",
+      "url": "https://www.livius.org/articles/person/mardonius/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
       "spoilerLevel": 0
     }
   ],

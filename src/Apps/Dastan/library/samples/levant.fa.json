@@ -509,6 +509,30 @@
     },
     "object-mesha-stele-appears": {
       "label": "پیدا شدن"
+    },
+    "person-hazael-active": {
+      "label": "دوران فعالیت",
+      "summary": "بریتانیکا می‌گوید او در سدهٔ نهم پیش از میلاد می‌زیست."
+    },
+    "person-shalmaneser-iii-reign": {
+      "label": "شاه آشور",
+      "summary": "پادشاهی او چنان‌که لیویوس تاریخ می‌گذارد."
+    },
+    "person-tiglath-pileser-iii-reign": {
+      "label": "شاه آشور",
+      "summary": "پادشاهی او چنان‌که بریتانیکا تاریخ می‌گذارد."
+    },
+    "person-shalmaneser-v-reign": {
+      "label": "شاه آشور",
+      "summary": "پادشاهی او چنان‌که بریتانیکا تاریخ می‌گذارد."
+    },
+    "person-nebuchadnezzar-ii-reign": {
+      "label": "شاه بابل",
+      "summary": "پادشاهی او چنان‌که لیویوس تاریخ می‌گذارد."
+    },
+    "person-necho-ii-reign": {
+      "label": "فرعون مصر",
+      "summary": "فرمانروایی او بر مصر."
     }
   }
 }

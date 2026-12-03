@@ -1396,21 +1396,42 @@
       "label": "Cyrus II the Great",
       "summary": "The Persian king who captured Babylon in 539 BCE and made his son Cambyses king of Babylon.",
       "sourceIds": [
-        "src-livius-place-babylon"
+        "src-livius-place-babylon",
+        "src-livius-person-cyrus-the-great",
+        "src-livius-person-cambyses-i"
       ],
       "spoilerLevel": 0,
       "facts": [
         {
           "fact": "born",
           "time": {
-            "kind": "unknown"
-          }
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 576,
+              "approximate": true
+            }
+          },
+          "sourceIds": [
+            "src-livius-person-cyrus-the-great",
+            "src-livius-person-cambyses-i"
+          ]
         },
         {
           "fact": "died",
           "time": {
-            "kind": "unknown"
-          }
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 530
+            }
+          },
+          "sourceIds": [
+            "src-livius-person-cyrus-the-great",
+            "src-livius-person-cambyses-i"
+          ]
         }
       ]
     },
@@ -1424,7 +1445,8 @@
       "summary": "The Median leader who took Aššur in 614 BCE, allied himself with the Babylonians and with them besieged and took Nineveh in 612.",
       "sourceIds": [
         "src-livius-place-assyria",
-        "src-livius-place-babylonian-empire"
+        "src-livius-place-babylonian-empire",
+        "src-livius-person-cyaxares"
       ],
       "spoilerLevel": 0,
       "facts": [
@@ -1439,6 +1461,40 @@
           "time": {
             "kind": "unknown"
           }
+        }
+      ],
+      "dated": [
+        {
+          "key": "person-cyaxares-reign",
+          "label": "King of the Medes",
+          "summary": "Livius gives his reign as perhaps from about 625 to about 585 BCE; the account rests on Herodotus.",
+          "time": {
+            "kind": "period",
+            "start": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "beforeCommonEra",
+                "year": 625,
+                "approximate": true
+              }
+            },
+            "end": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "beforeCommonEra",
+                "year": 585,
+                "approximate": true
+              }
+            },
+            "continuity": "notAsserted"
+          },
+          "sourceIds": [
+            "src-livius-person-cyaxares"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "proposed"
         }
       ]
     },
@@ -1451,21 +1507,38 @@
       "label": "Alexander III of Macedon",
       "summary": "The Macedonian king who captured Babylon in 331 BCE and intended to make it his residence.",
       "sourceIds": [
-        "src-livius-place-babylon"
+        "src-livius-place-babylon",
+        "src-livius-person-alexander-the-great"
       ],
       "spoilerLevel": 0,
       "facts": [
         {
           "fact": "born",
           "time": {
-            "kind": "unknown"
-          }
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 356
+            }
+          },
+          "sourceIds": [
+            "src-livius-person-alexander-the-great"
+          ]
         },
         {
           "fact": "died",
           "time": {
-            "kind": "unknown"
-          }
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 323
+            }
+          },
+          "sourceIds": [
+            "src-livius-person-alexander-the-great"
+          ]
         }
       ]
     },
@@ -1478,7 +1551,8 @@
       "label": "Mursilis I",
       "summary": "The Hittite king who advanced along the Euphrates, sacked Babylon about 1595 BCE and carried off the statue of Marduk.",
       "sourceIds": [
-        "src-livius-place-babylonian-empire"
+        "src-livius-place-babylonian-empire",
+        "src-britannica-mursilis-i"
       ],
       "spoilerLevel": 0,
       "facts": [
@@ -1494,6 +1568,40 @@
             "kind": "unknown"
           }
         }
+      ],
+      "dated": [
+        {
+          "key": "person-mursili-i-reign",
+          "label": "Hittite king",
+          "summary": "His reign in the Hittite Old Kingdom, as Britannica dates it.",
+          "time": {
+            "kind": "period",
+            "start": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "beforeCommonEra",
+                "year": 1620,
+                "approximate": true
+              }
+            },
+            "end": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "beforeCommonEra",
+                "year": 1590,
+                "approximate": true
+              }
+            },
+            "continuity": "notAsserted"
+          },
+          "sourceIds": [
+            "src-britannica-mursilis-i"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "proposed"
+        }
       ]
     },
     {
@@ -1505,7 +1613,8 @@
       "label": "Necho II",
       "summary": "Pharaoh of Egypt from 610 to 595 BCE, who came to the aid of the last Assyrian king and was defeated by Nebuchadnezzar at Carchemish in 605.",
       "sourceIds": [
-        "src-livius-place-babylonian-empire"
+        "src-livius-place-babylonian-empire",
+        "src-livius-person-necho-ii"
       ],
       "spoilerLevel": 0,
       "facts": [
@@ -1520,6 +1629,38 @@
           "time": {
             "kind": "unknown"
           }
+        }
+      ],
+      "dated": [
+        {
+          "key": "person-necho-ii-reign",
+          "label": "Pharaoh of Egypt",
+          "summary": "His rule over Egypt.",
+          "time": {
+            "kind": "period",
+            "start": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "beforeCommonEra",
+                "year": 610
+              }
+            },
+            "end": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "beforeCommonEra",
+                "year": 595
+              }
+            },
+            "continuity": "notAsserted"
+          },
+          "sourceIds": [
+            "src-livius-person-necho-ii"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "proposed"
         }
       ]
     },
@@ -3082,6 +3223,27 @@
           "time": {
             "kind": "unknown"
           }
+        }
+      ],
+      "dated": [
+        {
+          "key": "person-gandash-reign",
+          "label": "Began to reign",
+          "summary": "Britannica says he possibly began his reign about the middle of the eighteenth century BCE, not at Babylon; the Kassite king lists are imprecise.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "beforeCommonEra",
+              "year": 1750,
+              "approximate": true
+            }
+          },
+          "sourceIds": [
+            "src-britannica-kassite"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "proposed"
         }
       ]
     },
@@ -10046,6 +10208,54 @@
       "url": "https://pleiades.stoa.org/places/893988",
       "kind": "scholarly_reference",
       "accessedAt": "2026-12-02",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-livius-person-cyrus-the-great",
+      "title": "Cyrus the Great – Livius",
+      "url": "https://www.livius.org/articles/person/cyrus-the-great/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-23",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-livius-person-cambyses-i",
+      "title": "Cambyses I (Livius) – Livius",
+      "url": "https://www.livius.org/articles/person/cambyses-i/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-23",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-livius-person-alexander-the-great",
+      "title": "Alexander the Great – Livius",
+      "url": "https://www.livius.org/articles/person/alexander-the-great/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-livius-person-cyaxares",
+      "title": "Cyaxares – Livius",
+      "url": "https://www.livius.org/articles/person/cyaxares/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-britannica-mursilis-i",
+      "title": "Mursilis I – Britannica",
+      "url": "https://www.britannica.com/biography/Mursilis-I",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-livius-person-necho-ii",
+      "title": "Necho II – Livius",
+      "url": "https://www.livius.org/articles/person/necho-ii/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
       "spoilerLevel": 0
     }
   ],
