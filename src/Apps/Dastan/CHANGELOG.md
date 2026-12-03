@@ -4,6 +4,8 @@ Changes a visitor or the owner can notice, newest first. Technical decisions are
 
 ## Unreleased
 
+- Three more stories of the Shahnameh: Nowzar and Afrasiab, Kay Qobad with the choice of Rakhsh, and Yazdegerd the
+  Sinner with the young Bahram among the Arabs.
 - A new story of the Shahnameh, the first kings: Kayumars, Hushang who found fire, and Tahmuras who bound the demons,
   in 22 steps, each told in full.
 - Every full telling of a step was read against the verse or text it is told from; 160 steps were corrected where they
