@@ -1587,6 +1587,40 @@
       "spoilerLevel": 0
     },
     {
+      "id": "src-cleveland-1943-658",
+      "title": "Bahram Gur Arrives at the House of a Merchant; Bahram Gur Slays a Dragon, from the Great Mongol Shahnama, 1943.658 – Cleveland Museum of Art",
+      "url": "https://www.clevelandart.org/art/1943.658",
+      "kind": "museum_object_record",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-geonames-5150529",
+      "title": "GeoNames: Cleveland",
+      "url": "https://www.geonames.org/5150529/cleveland.html",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-archive-atkinson-1832",
+      "title": "The Sháh námeh, translated and abridged in prose and verse by James Atkinson (London 1832) – Internet Archive",
+      "url": "https://archive.org/details/shhnmehtrans00firduoft",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0,
+      "passageLocator": "Title page and preface"
+    },
+    {
+      "id": "src-archive-champion-1785",
+      "title": "The poems of Ferdosi, translated by Joseph Champion, vol. I (1785) – Internet Archive",
+      "url": "https://archive.org/details/bim_eighteenth-century_the-poems-of-ferdosi-tr_firdawsi_1785",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0,
+      "passageLocator": "Catalogue record"
+    },
+    {
       "id": "src-iranica-daqiqi",
       "title": "Daqiqi, Abu Mansur Ahmad – Encyclopaedia Iranica",
       "url": "https://www.iranicaonline.org/articles/daqiqi/",
@@ -1977,6 +2011,57 @@
             "by": "Shahram Vafadar",
             "on": "2026-11-29",
             "note": "Released on the owner's decision D-104 of 2026-11-29; not read against its sources statement by statement."
+          }
+        },
+        {
+          "key": "dated-shahnameh-first-version",
+          "label": "First version completed",
+          "summary": "Ferdowsi finished a first version of the poem, to which he later added further stories.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 994
+            }
+          },
+          "sourceIds": [
+            "src-golha-ferdowsi"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "reviewed",
+          "review": {
+            "by": "Shahram Vafadar",
+            "on": "2026-12-03",
+            "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+          }
+        },
+        {
+          "key": "dated-shahnameh-second-version",
+          "label": "Second version dedicated to Mahmud",
+          "summary": "Ferdowsi dedicated the second, enlarged version of the poem to Mahmud of Ghazni, in 1009 or 1010 by the date of the Golha project.",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1009
+            },
+            "latest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1010
+            }
+          },
+          "sourceIds": [
+            "src-golha-ferdowsi"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "reviewed",
+          "review": {
+            "by": "Shahram Vafadar",
+            "on": "2026-12-03",
+            "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
           }
         }
       ]
@@ -5351,6 +5436,24 @@
       }
     },
     {
+      "id": "place-cleveland",
+      "type": "Place",
+      "kinds": [
+        "city"
+      ],
+      "label": "Cleveland",
+      "summary": "The city of the Cleveland Museum of Art, in Ohio.",
+      "sourceIds": [
+        "src-geonames-5150529"
+      ],
+      "spoilerLevel": 0,
+      "position": {
+        "latitude": 41.4995,
+        "longitude": -81.69541,
+        "precision": "centre_of_area"
+      }
+    },
+    {
       "id": "place-herat",
       "type": "Place",
       "kinds": [
@@ -5453,6 +5556,31 @@
       "summary": "The museum in New York to which 77 illustrated folios of the Shah Tahmasp Shahnameh were given in 1970.",
       "sourceIds": [
         "src-agakhan-tahmasp-death"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "founded",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "field",
+          "text": "A museum of art"
+        }
+      ]
+    },
+    {
+      "id": "organisation-cleveland-museum-of-art",
+      "type": "Organisation",
+      "kinds": [
+        "museum"
+      ],
+      "label": "The Cleveland Museum of Art",
+      "summary": "The museum in Cleveland, Ohio, that keeps a leaf of the Great Mongol Shahnameh, bought in 1943.",
+      "sourceIds": [
+        "src-cleveland-1943-658"
       ],
       "spoilerLevel": 0,
       "facts": [
@@ -5581,6 +5709,65 @@
       ]
     },
     {
+      "id": "object-great-mongol-shahnameh",
+      "type": "Object",
+      "kinds": [
+        "manuscript"
+      ],
+      "label": "The Great Mongol Shahnameh",
+      "summary": "A large illustrated manuscript of the Shahnameh made in Tabriz in the Ilkhanid period, dated by the Cleveland Museum of Art to 1330–35. One of its leaves passed through the hands of the dealer Georges Demotte about 1910 and has been in Cleveland since 1943.",
+      "sourceIds": [
+        "src-cleveland-1943-658"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "Great Mongol Shahnama",
+          "language": "en",
+          "kind": "alternative",
+          "sourceIds": [
+            "src-cleveland-1943-658"
+          ]
+        },
+        {
+          "name": "Demotte Shah Namah",
+          "language": "en",
+          "kind": "alternative",
+          "sourceIds": [
+            "src-cleveland-1943-658"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "fact": "created",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1330
+            },
+            "latest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1335
+            }
+          },
+          "sourceIds": [
+            "src-cleveland-1943-658"
+          ]
+        },
+        {
+          "fact": "keptAt",
+          "entityId": "place-cleveland",
+          "sourceIds": [
+            "src-cleveland-1943-658"
+          ]
+        }
+      ]
+    },
+    {
       "id": "person-bertels",
       "type": "Person",
       "kinds": [
@@ -5665,9 +5852,10 @@
         "edition"
       ],
       "label": "The Moscow edition",
-      "summary": "The edition of the Shahnameh in nine volumes published in Moscow by the Publishing House of Oriental Literature, the first volume in 1960, under the chief editorship of E. E. Bertels.",
+      "summary": "The edition of the Shahnameh in nine volumes published in Moscow by the Publishing House of Oriental Literature, the first volume in 1960 and the last in 1971, under the chief editorship of E. E. Bertels.",
       "sourceIds": [
         "src-moscow-edition-vol1",
+        "src-penn-moscow-edition",
         "src-penn-moscow-edition"
       ],
       "spoilerLevel": 0,
@@ -5679,13 +5867,29 @@
         {
           "fact": "created",
           "time": {
-            "kind": "occurrence",
-            "at": {
-              "frame": "calendar",
-              "era": "commonEra",
-              "year": 1960
-            }
-          }
+            "kind": "period",
+            "start": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "commonEra",
+                "year": 1960
+              }
+            },
+            "end": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "commonEra",
+                "year": 1971
+              }
+            },
+            "continuity": "notAsserted"
+          },
+          "sourceIds": [
+            "src-moscow-edition-vol1",
+            "src-penn-moscow-edition"
+          ]
         }
       ]
     },
@@ -5739,6 +5943,145 @@
             },
             "continuity": "notAsserted"
           }
+        }
+      ]
+    },
+    {
+      "id": "work-champion-poems-of-ferdosi",
+      "type": "Work",
+      "kinds": [
+        "poem"
+      ],
+      "label": "The Poems of Ferdosi",
+      "summary": "Joseph Champion’s English translation from the Shahnameh, of which one volume, dated 1785, was published.",
+      "sourceIds": [
+        "src-archive-champion-1785"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "creator",
+          "entityId": "person-joseph-champion"
+        },
+        {
+          "fact": "created",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1785
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "person-joseph-champion",
+      "type": "Person",
+      "kinds": [
+        "literary"
+      ],
+      "label": "Joseph Champion",
+      "summary": "The translator of The Poems of Ferdosi, an English translation from the Shahnameh of 1785.",
+      "sourceIds": [
+        "src-archive-champion-1785"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "knownFor",
+          "text": "An English translation from the Shahnameh, 1785."
+        }
+      ]
+    },
+    {
+      "id": "work-atkinson-shahnameh",
+      "type": "Work",
+      "kinds": [
+        "poem"
+      ],
+      "label": "Atkinson’s Shah Nameh",
+      "summary": "James Atkinson’s English abridgment of the Shahnameh in prose and verse, printed in London in 1832 for the Oriental Translation Fund; its preface calls it the first abridgment of the poem in English.",
+      "sourceIds": [
+        "src-archive-atkinson-1832"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "The Sháh Námeh",
+          "language": "en",
+          "kind": "alternative"
+        }
+      ],
+      "facts": [
+        {
+          "fact": "creator",
+          "entityId": "person-james-atkinson"
+        },
+        {
+          "fact": "created",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1832
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "person-james-atkinson",
+      "type": "Person",
+      "kinds": [
+        "literary"
+      ],
+      "label": "James Atkinson",
+      "summary": "A surgeon of the East India Company’s Bengal medical service who made an abridged English translation of the Shahnameh, published in 1832.",
+      "sourceIds": [
+        "src-archive-atkinson-1832"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1780
+            }
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1852
+            }
+          }
+        },
+        {
+          "fact": "knownFor",
+          "text": "An abridged English translation of the Shahnameh, 1832."
         }
       ]
     },
@@ -13836,6 +14179,160 @@
       "scope": {
         "kind": "outside_the_story",
         "eventIds": []
+      }
+    },
+    {
+      "id": "relation-great-mongol-shahnameh-edition-of-shahnameh",
+      "from": "object-great-mongol-shahnameh",
+      "to": "work-shahnameh",
+      "type": "editionOf",
+      "directionality": "directed",
+      "label": "A manuscript of",
+      "sourceIds": [
+        "src-cleveland-1943-658"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-great-mongol-shahnameh-kept-at-cleveland-museum-of-art",
+      "from": "object-great-mongol-shahnameh",
+      "to": "organisation-cleveland-museum-of-art",
+      "type": "keptAt",
+      "directionality": "directed",
+      "label": "One of its leaves is kept at",
+      "sourceIds": [
+        "src-cleveland-1943-658"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-cleveland-museum-of-art-located-in-cleveland",
+      "from": "organisation-cleveland-museum-of-art",
+      "to": "place-cleveland",
+      "type": "locatedIn",
+      "directionality": "directed",
+      "label": "In",
+      "sourceIds": [
+        "src-cleveland-1943-658"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-champion-poems-of-ferdosi-translation-of-shahnameh",
+      "from": "work-champion-poems-of-ferdosi",
+      "to": "work-shahnameh",
+      "type": "translationOf",
+      "directionality": "directed",
+      "label": "A translation from",
+      "sourceIds": [
+        "src-archive-champion-1785"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-joseph-champion-translator-of-champion-poems-of-ferdosi",
+      "from": "person-joseph-champion",
+      "to": "work-champion-poems-of-ferdosi",
+      "type": "translatorOf",
+      "directionality": "directed",
+      "label": "Translator",
+      "sourceIds": [
+        "src-archive-champion-1785"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-atkinson-shahnameh-translation-of-shahnameh",
+      "from": "work-atkinson-shahnameh",
+      "to": "work-shahnameh",
+      "type": "translationOf",
+      "directionality": "directed",
+      "label": "An abridged translation of",
+      "sourceIds": [
+        "src-archive-atkinson-1832"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-james-atkinson-translator-of-atkinson-shahnameh",
+      "from": "person-james-atkinson",
+      "to": "work-atkinson-shahnameh",
+      "type": "translatorOf",
+      "directionality": "directed",
+      "label": "Translator",
+      "sourceIds": [
+        "src-archive-atkinson-1832"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
       }
     },
     {

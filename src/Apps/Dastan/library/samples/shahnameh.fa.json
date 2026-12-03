@@ -970,7 +970,7 @@
     },
     "work-moscow-edition": {
       "label": "ویراست مسکو",
-      "summary": "ویراست شاهنامه در نُه جلد که انتشارات ادبیات شرقی در مسکو منتشر کرد، نخستین جلد در ۱۹۶۰، به سرویراستاری ای. ای. برتلس."
+      "summary": "ویراست شاهنامه در نُه جلد که انتشارات ادبیات شرقی در مسکو منتشر کرد، نخستین جلد در ۱۹۶۰ و واپسین جلد در ۱۹۷۱، به سرویراستاری ای. ای. برتلس."
     },
     "work-khaleghi-motlagh-edition": {
       "label": "ویراست خالقی مطلق",
@@ -1027,6 +1027,43 @@
     "person-azarmedukht": {
       "label": "آزرمیدخت",
       "summary": "خواهر پوران و شهبانوی ایران در ۶۳۱."
+    },
+    "object-great-mongol-shahnameh": {
+      "label": "شاهنامهٔ بزرگ مغولی",
+      "summary": "دست‌نویس نگارین بزرگی از شاهنامه که در دورهٔ ایلخانی در تبریز ساخته شد و موزهٔ هنر کلیولند آن را به ۱۳۳۰ تا ۱۳۳۵ می‌رساند. یکی از برگ‌هایش حدود ۱۹۱۰ از دست ژرژ دموت، دلال آثار هنری، گذشت و از ۱۹۴۳ در کلیولند است."
+    },
+    "organisation-cleveland-museum-of-art": {
+      "label": "موزهٔ هنر کلیولند",
+      "summary": "موزه‌ای در کلیولند، در ایالت اوهایو، که برگی از شاهنامهٔ بزرگ مغولی را نگه می‌دارد که در ۱۹۴۳ خریده شد.",
+      "facts": {
+        "field": "موزهٔ هنر"
+      }
+    },
+    "place-cleveland": {
+      "label": "کلیولند",
+      "summary": "شهر موزهٔ هنر کلیولند، در ایالت اوهایو."
+    },
+    "work-champion-poems-of-ferdosi": {
+      "label": "شعرهای فردوسی",
+      "summary": "ترجمهٔ انگلیسی جوزف چمپیون از بخشی از شاهنامه، که تنها یک جلد آن، با تاریخ ۱۷۸۵، منتشر شد."
+    },
+    "person-joseph-champion": {
+      "label": "جوزف چمپیون",
+      "summary": "مترجم «شعرهای فردوسی»، ترجمه‌ای انگلیسی از شاهنامه به سال ۱۷۸۵.",
+      "facts": {
+        "knownFor": "ترجمه‌ای انگلیسی از شاهنامه، ۱۷۸۵."
+      }
+    },
+    "work-atkinson-shahnameh": {
+      "label": "شاهنامهٔ اتکینسون",
+      "summary": "گزیدهٔ انگلیسی جیمز اتکینسون از شاهنامه به نثر و نظم، که در ۱۸۳۲ در لندن برای صندوق ترجمهٔ شرقی چاپ شد؛ دیباچه‌اش آن را نخستین گزیدهٔ این شعر به انگلیسی می‌خواند."
+    },
+    "person-james-atkinson": {
+      "label": "جیمز اتکینسون",
+      "summary": "پزشک خدمت پزشکی بنگال در کمپانی هند شرقی، که ترجمهٔ انگلیسی کوتاه‌شده‌ای از شاهنامه فراهم کرد که در ۱۸۳۲ منتشر شد.",
+      "facts": {
+        "knownFor": "ترجمهٔ انگلیسی کوتاه‌شدهٔ شاهنامه، ۱۸۳۲."
+      }
     }
   },
   "relations": {
@@ -2029,6 +2066,27 @@
     },
     "relation-character-azarmdokht-portrayal-of-azarmedukht": {
       "label": "نمایانگر شاه تاریخی"
+    },
+    "relation-great-mongol-shahnameh-edition-of-shahnameh": {
+      "label": "دست‌نویسی از"
+    },
+    "relation-great-mongol-shahnameh-kept-at-cleveland-museum-of-art": {
+      "label": "یکی از برگ‌هایش نگه داشته می‌شود در"
+    },
+    "relation-cleveland-museum-of-art-located-in-cleveland": {
+      "label": "در"
+    },
+    "relation-champion-poems-of-ferdosi-translation-of-shahnameh": {
+      "label": "ترجمه‌ای از"
+    },
+    "relation-joseph-champion-translator-of-champion-poems-of-ferdosi": {
+      "label": "مترجم"
+    },
+    "relation-atkinson-shahnameh-translation-of-shahnameh": {
+      "label": "ترجمهٔ کوتاه‌شده‌ای از"
+    },
+    "relation-james-atkinson-translator-of-atkinson-shahnameh": {
+      "label": "مترجم"
     }
   },
   "dated": {
@@ -2043,6 +2101,14 @@
     "placement-rostam-birth": {
       "label": "تولد فرضی",
       "explanation": "حدود ۱۳۰۰ پیش از میلاد، در گسترهٔ ۱۵۰۰ تا ۱۱۰۰ پیش از میلاد. فرضی ویراستارانهٔ داستان بر پایهٔ گاه‌شماری اسطوره‌ای ایران، نه برآوردی پژوهشی."
+    },
+    "dated-shahnameh-first-version": {
+      "label": "پایان نخستین ویرایش",
+      "summary": "فردوسی نخستین ویرایش شعر را به پایان برد و بعدها داستان‌های دیگری بر آن افزود."
+    },
+    "dated-shahnameh-second-version": {
+      "label": "پیشکش ویرایش دوم به محمود",
+      "summary": "فردوسی ویرایش دوم و افزوده‌شدهٔ شعر را به محمود غزنوی پیشکش کرد، به تاریخ پروژهٔ گل‌ها در ۱۰۰۹ یا ۱۰۱۰."
     }
   },
   "media": {
