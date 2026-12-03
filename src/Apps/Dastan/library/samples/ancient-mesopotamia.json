@@ -6572,7 +6572,8 @@
       "directionality": "directed",
       "label": "Took place in",
       "sourceIds": [
-        "src-livius-place-babylonian-empire"
+        "src-livius-place-babylonian-empire",
+        "src-livius-abc-2-early-years-of-nabopolassar"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -6689,7 +6690,8 @@
       "label": "Took part in",
       "sourceIds": [
         "src-livius-place-assyria",
-        "src-livius-place-babylonian-empire"
+        "src-livius-place-babylonian-empire",
+        "src-livius-abc-3-fall-of-nineveh-chronicle"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -6870,7 +6872,8 @@
       "directionality": "directed",
       "label": "Took part in",
       "sourceIds": [
-        "src-livius-place-babylonian-empire"
+        "src-livius-place-babylonian-empire",
+        "src-web-nebuchadnezzar-ii"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -9859,6 +9862,22 @@
     }
   ],
   "sources": [
+    {
+      "id": "src-livius-abc-2-early-years-of-nabopolassar",
+      "title": "ABC 2 (Early Years of Nabopolassar Chronicle) – Livius",
+      "url": "https://www.livius.org/sources/content/mesopotamian-chronicles-content/abc-2-early-years-of-nabopolassar/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-livius-abc-3-fall-of-nineveh-chronicle",
+      "title": "ABC 3 (Fall of Nineveh Chronicle) – Livius",
+      "url": "https://www.livius.org/sources/content/mesopotamian-chronicles-content/abc-3-fall-of-nineveh-chronicle/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
     {
       "id": "src-livius-place-assyria",
       "title": "Assyria – Livius",

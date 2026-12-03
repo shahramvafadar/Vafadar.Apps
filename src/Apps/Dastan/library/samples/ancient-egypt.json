@@ -17640,7 +17640,8 @@
       "directionality": "directed",
       "label": "Member of the house",
       "sourceIds": [
-        "src-britannica-list-of-pharaohs"
+        "src-britannica-list-of-pharaohs",
+        "src-livius-nepherites-i"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -17704,7 +17705,8 @@
       "directionality": "directed",
       "label": "Member of the house",
       "sourceIds": [
-        "src-britannica-list-of-pharaohs"
+        "src-britannica-list-of-pharaohs",
+        "src-livius-psammuthis"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -17833,7 +17835,8 @@
       "directionality": "directed",
       "label": "Member of the house",
       "sourceIds": [
-        "src-britannica-list-of-pharaohs"
+        "src-britannica-list-of-pharaohs",
+        "src-livius-nepherites-ii"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -20781,6 +20784,30 @@
     }
   ],
   "sources": [
+    {
+      "id": "src-livius-nepherites-ii",
+      "title": "Nepherites II – Livius",
+      "url": "https://www.livius.org/articles/person/nepherites-ii/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-livius-psammuthis",
+      "title": "Psammuthis – Livius",
+      "url": "https://www.livius.org/articles/person/psammuthis/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-livius-nepherites-i",
+      "title": "Nepherites I – Livius",
+      "url": "https://www.livius.org/articles/person/nepherites-i/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
     {
       "id": "src-britannica-list-of-pharaohs",
       "title": "List of pharaohs of ancient Egypt – Britannica",

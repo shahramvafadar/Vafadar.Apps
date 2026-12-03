@@ -2899,7 +2899,8 @@
       "directionality": "directed",
       "label": "Member of the house",
       "sourceIds": [
-        "src-livius-dynasty-antigonids"
+        "src-livius-dynasty-antigonids",
+        "src-britannica-antigonus-i-monophthalmus"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -2963,7 +2964,8 @@
       "directionality": "directed",
       "label": "Member of the house",
       "sourceIds": [
-        "src-livius-dynasty-antigonids"
+        "src-livius-dynasty-antigonids",
+        "src-web-antigonus-i"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -3027,7 +3029,8 @@
       "directionality": "directed",
       "label": "Member of the house",
       "sourceIds": [
-        "src-livius-dynasty-antigonids"
+        "src-livius-dynasty-antigonids",
+        "src-web-antigonus-i"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -3305,7 +3308,8 @@
       "directionality": "directed",
       "label": "Founder of",
       "sourceIds": [
-        "src-livius-dynasty-antigonids"
+        "src-livius-dynasty-antigonids",
+        "src-britannica-antigonus-i-monophthalmus"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -3415,7 +3419,8 @@
       "directionality": "directed",
       "label": "Took place in",
       "sourceIds": [
-        "src-livius-place-athens"
+        "src-livius-place-athens",
+        "src-livius-person-hippias"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -3846,7 +3851,8 @@
       "directionality": "directed",
       "label": "Took place in",
       "sourceIds": [
-        "src-livius-place-athens"
+        "src-livius-place-athens",
+        "src-web-socrates"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -4158,7 +4164,8 @@
       "label": "Took place in",
       "sourceIds": [
         "src-livius-battle-pydna-168-bce",
-        "src-livius-dynasty-antigonids"
+        "src-livius-dynasty-antigonids",
+        "src-web-battle-of-pydna"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -4293,7 +4300,8 @@
       "directionality": "directed",
       "label": "Took part in",
       "sourceIds": [
-        "src-livius-person-themistocles"
+        "src-livius-person-themistocles",
+        "src-web-themistocles"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -4535,6 +4543,58 @@
     }
   ],
   "sources": [
+    {
+      "id": "src-britannica-antigonus-i-monophthalmus",
+      "title": "Antigonus I Monophthalmus – Britannica",
+      "url": "https://www.britannica.com/biography/Antigonus-I-Monophthalmus",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-web-antigonus-i",
+      "title": "Antigonus I – World History Encyclopedia",
+      "url": "https://www.worldhistory.org/Antigonus_I/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0,
+      "authors": [
+        "Donald L. Wasson"
+      ]
+    },
+    {
+      "id": "src-web-themistocles",
+      "title": "Themistocles – World History Encyclopedia",
+      "url": "https://www.worldhistory.org/Themistocles/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0,
+      "authors": [
+        "Mark Cartwright"
+      ]
+    },
+    {
+      "id": "src-web-socrates",
+      "title": "Socrates – World History Encyclopedia",
+      "url": "https://www.worldhistory.org/socrates/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0,
+      "authors": [
+        "Joshua J. Mark"
+      ]
+    },
+    {
+      "id": "src-web-battle-of-pydna",
+      "title": "Battle of Pydna – World History Encyclopedia",
+      "url": "https://www.worldhistory.org/Battle_of_Pydna/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0,
+      "authors": [
+        "Donald L. Wasson"
+      ]
+    },
     {
       "id": "src-livius-place-athens",
       "title": "Athens – Livius",

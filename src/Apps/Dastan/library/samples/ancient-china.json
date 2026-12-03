@@ -26,6 +26,78 @@
   },
   "sources": [
     {
+      "id": "src-wikisource-hanshu-99a",
+      "title": "漢書 卷九十九上 王莽傳 – Wikisource",
+      "url": "https://zh.wikisource.org/wiki/漢書/卷099上",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-wikisource-shiji-6",
+      "title": "史記 卷六 秦始皇本紀 – Wikisource",
+      "url": "https://zh.wikisource.org/wiki/史記_(維基文庫點校本)/卷006",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-wikisource-shiji-4",
+      "title": "史記 卷四 周本紀 – Wikisource",
+      "url": "https://zh.wikisource.org/wiki/史記_(維基文庫點校本)/卷004",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-wikisource-xin-tangshu-2",
+      "title": "新唐書 卷二 本紀第二 太宗 – Wikisource",
+      "url": "https://zh.wikisource.org/wiki/新唐書/卷002",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-wikisource-xin-tangshu-7",
+      "title": "新唐書 卷七 本紀第七 德宗 順宗 憲宗 – Wikisource",
+      "url": "https://zh.wikisource.org/wiki/新唐書/卷007",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-wikisource-hanshu-10",
+      "title": "漢書 卷十 成帝紀 – Wikisource",
+      "url": "https://zh.wikisource.org/wiki/漢書/卷010",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-wikisource-hanshu-8",
+      "title": "漢書 卷八 宣帝紀 – Wikisource",
+      "url": "https://zh.wikisource.org/wiki/漢書/卷008",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-wikisource-hanshu-3",
+      "title": "漢書 卷三 高后紀 – Wikisource",
+      "url": "https://zh.wikisource.org/wiki/漢書/卷003",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-wikisource-hanshu-2",
+      "title": "漢書 卷二 惠帝紀 – Wikisource",
+      "url": "https://zh.wikisource.org/wiki/漢書/卷002",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
       "id": "src-afe-timeline",
       "title": "Timelines: China – Asia for Educators, Columbia University",
       "url": "https://afe.easia.columbia.edu/timelines/china_timeline.htm",
@@ -12099,7 +12171,8 @@
       "directionality": "directed",
       "label": "Held the office of",
       "sourceIds": [
-        "src-eno-western-zhou"
+        "src-eno-western-zhou",
+        "src-wikisource-shiji-4"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -12525,7 +12598,8 @@
       "directionality": "directed",
       "label": "Took part in",
       "sourceIds": [
-        "src-afe-timeline"
+        "src-afe-timeline",
+        "src-wikisource-shiji-4"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -13036,7 +13110,8 @@
       "label": "Took part in",
       "sourceIds": [
         "src-major-cook-9",
-        "src-afe-timeline"
+        "src-afe-timeline",
+        "src-wikisource-shiji-6"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -13082,7 +13157,8 @@
       "label": "Took part in",
       "sourceIds": [
         "src-major-cook-9",
-        "src-eno-early-han"
+        "src-eno-early-han",
+        "src-wikisource-shiji-6"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -13105,7 +13181,8 @@
       "label": "Took place in",
       "sourceIds": [
         "src-major-cook-9",
-        "src-eno-early-han"
+        "src-eno-early-han",
+        "src-wikisource-shiji-6"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -13196,7 +13273,8 @@
       "directionality": "directed",
       "label": "Emperor",
       "sourceIds": [
-        "src-major-cook-10"
+        "src-major-cook-10",
+        "src-wikisource-hanshu-2"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -13554,7 +13632,8 @@
       "directionality": "directed",
       "label": "Emperor",
       "sourceIds": [
-        "src-eno-wudi"
+        "src-eno-wudi",
+        "src-wikisource-hanshu-7"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -13729,7 +13808,8 @@
       "directionality": "directed",
       "label": "Emperor",
       "sourceIds": [
-        "src-major-cook-11"
+        "src-major-cook-11",
+        "src-wikisource-hanshu-9"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -13816,7 +13896,8 @@
       "directionality": "directed",
       "label": "Emperor",
       "sourceIds": [
-        "src-major-cook-11"
+        "src-major-cook-11",
+        "src-wikisource-hanshu-10"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -13903,7 +13984,8 @@
       "directionality": "directed",
       "label": "Emperor",
       "sourceIds": [
-        "src-major-cook-11"
+        "src-major-cook-11",
+        "src-wikisource-hanshu-11"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -14078,7 +14160,8 @@
       "directionality": "directed",
       "label": "Regent as empress dowager",
       "sourceIds": [
-        "src-major-cook-10"
+        "src-major-cook-10",
+        "src-wikisource-hanshu-3"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -14120,7 +14203,8 @@
       "directionality": "symmetric",
       "label": "Married",
       "sourceIds": [
-        "src-major-cook-10"
+        "src-major-cook-10",
+        "src-wikisource-hanshu-3"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -14142,7 +14226,8 @@
       "directionality": "directed",
       "label": "Named emperor and deposed within four weeks",
       "sourceIds": [
-        "src-major-cook-11"
+        "src-major-cook-11",
+        "src-wikisource-hanshu-8"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -14463,7 +14548,8 @@
       "directionality": "directed",
       "label": "Emperor",
       "sourceIds": [
-        "src-major-cook-11"
+        "src-major-cook-11",
+        "src-wikisource-hanshu-99a"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -18216,7 +18302,8 @@
       "label": "Took part in",
       "sourceIds": [
         "src-britannica-taizong-emperor-of-tang-dynasty",
-        "src-britannica-tang-dynasty"
+        "src-britannica-tang-dynasty",
+        "src-wikisource-xin-tangshu-2"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -19578,7 +19665,8 @@
       "directionality": "directed",
       "label": "Successor of",
       "sourceIds": [
-        "src-britannica-history-of-china-tang"
+        "src-britannica-history-of-china-tang",
+        "src-wikisource-xin-tangshu-7"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",

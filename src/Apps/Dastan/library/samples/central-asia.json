@@ -2241,7 +2241,8 @@
       "directionality": "directed",
       "label": "Took part in",
       "sourceIds": [
-        "src-livius-place-bactria"
+        "src-livius-place-bactria",
+        "src-iranica-euthydemus"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -2307,7 +2308,8 @@
       "directionality": "directed",
       "label": "Took place in",
       "sourceIds": [
-        "src-livius-people-sogdians"
+        "src-livius-people-sogdians",
+        "src-iranica-sogdiana-iii"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -3238,6 +3240,22 @@
     }
   ],
   "sources": [
+    {
+      "id": "src-iranica-sogdiana-iii",
+      "title": "SOGDIANA iii. HISTORY AND ARCHAEOLOGY – Encyclopaedia Iranica",
+      "url": "https://www.iranicaonline.org/articles/sogdiana-iii-history-and-archaeology/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-iranica-euthydemus",
+      "title": "EUTHYDEMUS – Encyclopaedia Iranica",
+      "url": "https://www.iranicaonline.org/articles/euthydemus/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
     {
       "id": "src-livius-place-bactria",
       "title": "Bactria – Livius",

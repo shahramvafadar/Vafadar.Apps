@@ -3475,7 +3475,8 @@
       "directionality": "directed",
       "label": "Capital of",
       "sourceIds": [
-        "src-livius-place-lydia"
+        "src-livius-place-lydia",
+        "src-web-lydia"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -4272,6 +4273,17 @@
     }
   ],
   "sources": [
+    {
+      "id": "src-web-lydia",
+      "title": "Lydia – World History Encyclopedia",
+      "url": "https://www.worldhistory.org/lydia/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0,
+      "authors": [
+        "Mark Cartwright"
+      ]
+    },
     {
       "id": "src-livius-people-hittites",
       "title": "Hittites – Livius",

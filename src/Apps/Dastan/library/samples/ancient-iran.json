@@ -26,6 +26,142 @@
   },
   "sources": [
     {
+      "id": "src-iranica-sasanian-i",
+      "title": "SASANIAN i. History – Encyclopaedia Iranica",
+      "url": "https://www.iranicaonline.org/articles/sasanian/i-history/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-iranica-kawad-ii",
+      "title": "KAWĀD II – Encyclopaedia Iranica",
+      "url": "https://www.iranicaonline.org/articles/kawad-ii/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-iranica-mamun",
+      "title": "MAʾMUN – Encyclopaedia Iranica",
+      "url": "https://www.iranicaonline.org/articles/mamun-abul-abbas-abd-allah/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-iranica-shapur-i",
+      "title": "ŠĀPUR I: History – Encyclopaedia Iranica",
+      "url": "https://www.iranicaonline.org/articles/shapur-i/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-iranica-sebuktegin",
+      "title": "SEBÜKTEGIN – Encyclopaedia Iranica",
+      "url": "https://www.iranicaonline.org/articles/sebuktegin/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-iranica-antiochus",
+      "title": "ANTIOCHUS – Encyclopaedia Iranica",
+      "url": "https://www.iranicaonline.org/articles/antiochus-1-thirteen-kings-of-the-seleucid-dynasty/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-iranica-apama",
+      "title": "APAMA – Encyclopaedia Iranica",
+      "url": "https://www.iranicaonline.org/articles/apama-women-achaemenid-and-hellenisiic/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-iranica-darius-ii",
+      "title": "DARIUS iv. Darius II – Encyclopaedia Iranica",
+      "url": "https://www.iranicaonline.org/articles/darius-iv/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-iranica-firuzabad",
+      "title": "FĪRŪZĀBĀD – Encyclopaedia Iranica",
+      "url": "https://www.iranicaonline.org/articles/firuzabad/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-iranica-hormozd-v",
+      "title": "HORMOZD V – Encyclopaedia Iranica",
+      "url": "https://www.iranicaonline.org/articles/hormozd-v/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-iranica-hormozd-i",
+      "title": "HORMOZD I – Encyclopaedia Iranica",
+      "url": "https://www.iranicaonline.org/articles/hormozd-i/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-iranica-yazdegerd-i",
+      "title": "YAZDEGERD I – Encyclopaedia Iranica",
+      "url": "https://www.iranicaonline.org/articles/yazdegerd-i/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-iranica-narseh",
+      "title": "NARSEH – Encyclopaedia Iranica",
+      "url": "https://www.iranicaonline.org/articles/narseh-sasanian-king/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-iranica-nasr-b-ahmad-b-esmail",
+      "title": "NAṢR B. AḤMAD B. ESMĀʿIL – Encyclopaedia Iranica",
+      "url": "https://www.iranicaonline.org/articles/nasr-i-b-ahmad-i-b-esmail/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-iranica-esmail-b-ahmad",
+      "title": "ESMĀʿĪL B. AḤMAD B. ASAD SĀMĀNĪ – Encyclopaedia Iranica",
+      "url": "https://www.iranicaonline.org/articles/esmail-b-ahmad-b-asad-samani/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-iranica-taher-b-hosayn",
+      "title": "ABU’L-ṬAYYEB ṬĀHER – Encyclopaedia Iranica",
+      "url": "https://www.iranicaonline.org/articles/abul-ayyeb-tiher-b/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-iranica-abdallah-b-taher",
+      "title": "ʿABDALLĀH B. ṬĀHER – Encyclopaedia Iranica",
+      "url": "https://www.iranicaonline.org/articles/abdallah-b-taher-governor/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
       "id": "src-livius-place-elam",
       "title": "Elam – Livius",
       "url": "https://www.livius.org/articles/place/elam/",
@@ -17315,7 +17451,8 @@
       "directionality": "directed",
       "label": "Mother of",
       "sourceIds": [
-        "src-livius-person-atossa"
+        "src-livius-person-atossa",
+        "src-iranica-atossa"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -17800,7 +17937,8 @@
       "directionality": "directed",
       "label": "Successor of",
       "sourceIds": [
-        "src-livius-person-xerxes-ii-and-sogdianus"
+        "src-livius-person-xerxes-ii-and-sogdianus",
+        "src-iranica-darius-ii"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -18025,7 +18163,8 @@
       "directionality": "directed",
       "label": "Member of the house",
       "sourceIds": [
-        "src-livius-achaemenids-achaemenid-kings"
+        "src-livius-achaemenids-achaemenid-kings",
+        "src-iranica-darius-ii"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -19563,7 +19702,8 @@
       "label": "Took part in",
       "sourceIds": [
         "src-livius-alexander-the-great-alexander-2-15",
-        "src-livius-person-seleucus-i-nicator"
+        "src-livius-person-seleucus-i-nicator",
+        "src-iranica-apama"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -20217,7 +20357,8 @@
       "directionality": "symmetric",
       "label": "Married",
       "sourceIds": [
-        "src-livius-person-seleucus-i-nicator"
+        "src-livius-person-seleucus-i-nicator",
+        "src-iranica-apama"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -20349,7 +20490,8 @@
       "directionality": "directed",
       "label": "Father of",
       "sourceIds": [
-        "src-livius-person-antiochus-iv-epiphanes"
+        "src-livius-person-antiochus-iv-epiphanes",
+        "src-iranica-antiochus"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -22620,7 +22762,8 @@
       "directionality": "directed",
       "label": "Father of",
       "sourceIds": [
-        "src-livius-person-phraates-iv"
+        "src-livius-person-phraates-iv",
+        "src-iranica-arsacids-ii"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -23084,7 +23227,8 @@
       "directionality": "directed",
       "label": "Ruled",
       "sourceIds": [
-        "src-livius-person-arsaces-vi-mithradates-i-the-great"
+        "src-livius-person-arsaces-vi-mithradates-i-the-great",
+        "src-iranica-arsacids-ii"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -24180,7 +24324,8 @@
       "label": "Brother of",
       "sourceIds": [
         "src-livius-person-vologases-vi",
-        "src-livius-person-artabanus-iv"
+        "src-livius-person-artabanus-iv",
+        "src-iranica-arsacids-ii"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -24891,7 +25036,8 @@
       "directionality": "directed",
       "label": "Member of the house",
       "sourceIds": [
-        "src-livius-sasanians-sasanian-kings"
+        "src-livius-sasanians-sasanian-kings",
+        "src-iranica-narseh"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -25285,7 +25431,8 @@
       "directionality": "directed",
       "label": "Member of the house",
       "sourceIds": [
-        "src-livius-sasanians-sasanian-kings"
+        "src-livius-sasanians-sasanian-kings",
+        "src-iranica-yazdegerd-i"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -26106,7 +26253,8 @@
       "directionality": "directed",
       "label": "Held the office of",
       "sourceIds": [
-        "src-livius-sasanians-sasanian-kings"
+        "src-livius-sasanians-sasanian-kings",
+        "src-iranica-hormozd-v"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -26838,7 +26986,8 @@
       "directionality": "symmetric",
       "label": "Brother of",
       "sourceIds": [
-        "src-livius-person-bahram-i"
+        "src-livius-person-bahram-i",
+        "src-iranica-hormozd-i"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -28389,7 +28538,8 @@
       "sourceIds": [
         "src-livius-dynasty-sasanians",
         "src-livius-person-shapur-i",
-        "src-livius-person-gordian-iii"
+        "src-livius-person-gordian-iii",
+        "src-iranica-shapur-i"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -28558,7 +28708,8 @@
       "label": "Took place in",
       "sourceIds": [
         "src-livius-place-ctesiphon",
-        "src-livius-person-bahram-ii"
+        "src-livius-person-bahram-ii",
+        "src-iranica-ctesiphon"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -29519,7 +29670,8 @@
       "sourceIds": [
         "src-livius-dynasty-sasanians",
         "src-livius-person-kavad-ii",
-        "src-livius-person-heraclius"
+        "src-livius-person-heraclius",
+        "src-iranica-kawad-ii"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -29543,7 +29695,8 @@
       "sourceIds": [
         "src-livius-dynasty-sasanians",
         "src-livius-person-kavad-ii",
-        "src-livius-person-heraclius"
+        "src-livius-person-heraclius",
+        "src-iranica-kawad-ii"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -29864,7 +30017,8 @@
       "label": "Took part in",
       "sourceIds": [
         "src-livius-dynasty-sasanians",
-        "src-livius-person-yazdgard-iii"
+        "src-livius-person-yazdgard-iii",
+        "src-iranica-sasanian-i"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -29931,7 +30085,8 @@
       "directionality": "directed",
       "label": "Founded",
       "sourceIds": [
-        "src-livius-place-ardasir-khureh-firuzabad"
+        "src-livius-place-ardasir-khureh-firuzabad",
+        "src-iranica-firuzabad"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -30104,7 +30259,8 @@
       "directionality": "directed",
       "label": "Ally of",
       "sourceIds": [
-        "src-iranica-lakhmids"
+        "src-iranica-lakhmids",
+        "src-iranica-sasanian-i"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -30584,7 +30740,8 @@
       "directionality": "directed",
       "label": "Caliph",
       "sourceIds": [
-        "src-iranica-abbasid-caliphate"
+        "src-iranica-abbasid-caliphate",
+        "src-iranica-mamun"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -31699,7 +31856,8 @@
       "directionality": "symmetric",
       "label": "Brother of",
       "sourceIds": [
-        "src-iranica-buyids"
+        "src-iranica-buyids",
+        "src-iranica-emad-al-dawla"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -32026,7 +32184,8 @@
       "directionality": "directed",
       "label": "Nominal vassal of",
       "sourceIds": [
-        "src-iranica-ghaznavids"
+        "src-iranica-ghaznavids",
+        "src-iranica-sebuktegin"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -32071,7 +32230,8 @@
       "directionality": "directed",
       "label": "Father of",
       "sourceIds": [
-        "src-iranica-ghaznavids"
+        "src-iranica-ghaznavids",
+        "src-iranica-sebuktegin"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -33123,7 +33283,8 @@
       "directionality": "directed",
       "label": "Founder of",
       "sourceIds": [
-        "src-iranica-taherids"
+        "src-iranica-taherids",
+        "src-iranica-taher-b-hosayn"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -33231,7 +33392,8 @@
       "directionality": "directed",
       "label": "Father of",
       "sourceIds": [
-        "src-iranica-taherids"
+        "src-iranica-taherids",
+        "src-iranica-taher-b-hosayn"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -33317,7 +33479,8 @@
       "directionality": "directed",
       "label": "Member of the house",
       "sourceIds": [
-        "src-iranica-taherids"
+        "src-iranica-taherids",
+        "src-iranica-abdallah-b-taher"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -33361,7 +33524,8 @@
       "directionality": "directed",
       "label": "Successor of",
       "sourceIds": [
-        "src-iranica-taherids"
+        "src-iranica-taherids",
+        "src-iranica-abdallah-b-taher"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -33686,7 +33850,8 @@
       "directionality": "directed",
       "label": "Successor of",
       "sourceIds": [
-        "src-iranica-khorasan-vi"
+        "src-iranica-khorasan-vi",
+        "src-iranica-esmail-b-ahmad"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -33926,7 +34091,8 @@
       "directionality": "directed",
       "label": "Successor of",
       "sourceIds": [
-        "src-iranica-khorasan-vi"
+        "src-iranica-khorasan-vi",
+        "src-iranica-nasr-b-ahmad-b-esmail"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",

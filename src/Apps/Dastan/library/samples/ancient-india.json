@@ -3498,7 +3498,8 @@
       "directionality": "directed",
       "label": "Member of the house",
       "sourceIds": [
-        "src-livius-dynasty-maurya"
+        "src-livius-dynasty-maurya",
+        "src-britannica-bindusara"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",

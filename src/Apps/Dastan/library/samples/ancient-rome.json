@@ -26,6 +26,171 @@
   },
   "sources": [
     {
+      "id": "src-web-julius-caesar",
+      "title": "Julius Caesar – World History Encyclopedia",
+      "url": "https://www.worldhistory.org/Julius_Caesar/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0,
+      "authors": [
+        "Joshua J. Mark"
+      ]
+    },
+    {
+      "id": "src-web-battle-of-actium",
+      "title": "Battle of Actium – World History Encyclopedia",
+      "url": "https://www.worldhistory.org/Battle_of_Actium/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0,
+      "authors": [
+        "Joshua J. Mark"
+      ]
+    },
+    {
+      "id": "src-web-sulla",
+      "title": "Sulla – World History Encyclopedia",
+      "url": "https://www.worldhistory.org/sulla/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0,
+      "authors": [
+        "Donald L. Wasson"
+      ]
+    },
+    {
+      "id": "src-web-gaius-marius",
+      "title": "Gaius Marius – World History Encyclopedia",
+      "url": "https://www.worldhistory.org/Gaius_Marius/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0,
+      "authors": [
+        "Marc Hyden"
+      ]
+    },
+    {
+      "id": "src-web-michael-ii",
+      "title": "Michael II – World History Encyclopedia",
+      "url": "https://www.worldhistory.org/Michael_II/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0,
+      "authors": [
+        "Mark Cartwright"
+      ]
+    },
+    {
+      "id": "src-web-vespasian",
+      "title": "Vespasian – World History Encyclopedia",
+      "url": "https://www.worldhistory.org/Vespasian/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0,
+      "authors": [
+        "Harrison W. Mark"
+      ]
+    },
+    {
+      "id": "src-web-justinian-i",
+      "title": "Justinian I – World History Encyclopedia",
+      "url": "https://www.worldhistory.org/Justinian_I/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0,
+      "authors": [
+        "Will Wyeth"
+      ]
+    },
+    {
+      "id": "src-web-john-i-tzimiskes",
+      "title": "John I Tzimiskes – World History Encyclopedia",
+      "url": "https://www.worldhistory.org/John_I_Tzimiskes/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0,
+      "authors": [
+        "Michael Goodyear"
+      ]
+    },
+    {
+      "id": "src-web-basil-ii",
+      "title": "Basil II – World History Encyclopedia",
+      "url": "https://www.worldhistory.org/Basil_II/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0,
+      "authors": [
+        "Mark Cartwright"
+      ]
+    },
+    {
+      "id": "src-web-constantine-vii",
+      "title": "Constantine VII – World History Encyclopedia",
+      "url": "https://www.worldhistory.org/Constantine_VII/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0,
+      "authors": [
+        "Mark Cartwright"
+      ]
+    },
+    {
+      "id": "src-web-leo-vi",
+      "title": "Leo VI – World History Encyclopedia",
+      "url": "https://www.worldhistory.org/Leo_VI/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0,
+      "authors": [
+        "Mark Cartwright"
+      ]
+    },
+    {
+      "id": "src-web-michael-iii",
+      "title": "Michael III – World History Encyclopedia",
+      "url": "https://www.worldhistory.org/Michael_III/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0,
+      "authors": [
+        "Mark Cartwright"
+      ]
+    },
+    {
+      "id": "src-web-constantine-iv",
+      "title": "Constantine IV – World History Encyclopedia",
+      "url": "https://www.worldhistory.org/Constantine_IV/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0,
+      "authors": [
+        "Mark Cartwright"
+      ]
+    },
+    {
+      "id": "src-web-constantine-v",
+      "title": "Constantine V – World History Encyclopedia",
+      "url": "https://www.worldhistory.org/Constantine_V/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0,
+      "authors": [
+        "Mark Cartwright"
+      ]
+    },
+    {
+      "id": "src-web-leo-iii",
+      "title": "Leo III – World History Encyclopedia",
+      "url": "https://www.worldhistory.org/Leo_III/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0,
+      "authors": [
+        "Mark Cartwright"
+      ]
+    },
+    {
       "id": "src-livius-rome-rome-photos",
       "title": "Rome - photos – Livius",
       "url": "https://www.livius.org/articles/place/rome/rome-photos/",
@@ -16494,7 +16659,8 @@
       "directionality": "directed",
       "label": "Took part in",
       "sourceIds": [
-        "src-livius-caesar-caesar-01"
+        "src-livius-caesar-caesar-01",
+        "src-web-gaius-marius"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -16516,7 +16682,8 @@
       "directionality": "directed",
       "label": "Took part in",
       "sourceIds": [
-        "src-livius-caesar-caesar-01"
+        "src-livius-caesar-caesar-01",
+        "src-web-sulla"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -16672,7 +16839,8 @@
       "directionality": "directed",
       "label": "Father of",
       "sourceIds": [
-        "src-livius-caesar-caesar-01"
+        "src-livius-caesar-caesar-01",
+        "src-web-julius-caesar"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -17540,7 +17708,8 @@
       "label": "Took place in",
       "sourceIds": [
         "src-livius-battle-actium-31-bce",
-        "src-livius-caesar-caesar-09"
+        "src-livius-caesar-caesar-09",
+        "src-web-battle-of-actium"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -19003,7 +19172,8 @@
       "directionality": "directed",
       "label": "Founder of",
       "sourceIds": [
-        "src-livius-person-vespasian"
+        "src-livius-person-vespasian",
+        "src-web-vespasian"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -26706,7 +26876,8 @@
       "directionality": "directed",
       "label": "Took place in",
       "sourceIds": [
-        "src-livius-person-justinian"
+        "src-livius-person-justinian",
+        "src-web-justinian-i"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -27563,7 +27734,8 @@
       "directionality": "directed",
       "label": "Successor of",
       "sourceIds": [
-        "src-britannica-byzantine-emperors"
+        "src-britannica-byzantine-emperors",
+        "src-web-constans-ii"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -27659,7 +27831,8 @@
       "directionality": "directed",
       "label": "Successor of",
       "sourceIds": [
-        "src-britannica-byzantine-emperors"
+        "src-britannica-byzantine-emperors",
+        "src-web-constans-ii"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -27944,7 +28117,8 @@
       "directionality": "directed",
       "label": "Successor of",
       "sourceIds": [
-        "src-britannica-byzantine-emperors"
+        "src-britannica-byzantine-emperors",
+        "src-web-justinian-ii"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -28095,7 +28269,8 @@
       "directionality": "directed",
       "label": "Successor of",
       "sourceIds": [
-        "src-britannica-byzantine-emperors"
+        "src-britannica-byzantine-emperors",
+        "src-web-justinian-ii"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -28159,7 +28334,8 @@
       "directionality": "directed",
       "label": "Successor of",
       "sourceIds": [
-        "src-britannica-byzantine-emperors"
+        "src-britannica-byzantine-emperors",
+        "src-web-justinian-ii"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -28223,7 +28399,8 @@
       "directionality": "directed",
       "label": "Successor of",
       "sourceIds": [
-        "src-britannica-byzantine-emperors"
+        "src-britannica-byzantine-emperors",
+        "src-web-justinian-ii"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -28351,7 +28528,8 @@
       "directionality": "directed",
       "label": "Successor of",
       "sourceIds": [
-        "src-britannica-byzantine-emperors"
+        "src-britannica-byzantine-emperors",
+        "src-web-leo-iii"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -28438,7 +28616,8 @@
       "directionality": "directed",
       "label": "Successor of",
       "sourceIds": [
-        "src-britannica-byzantine-emperors"
+        "src-britannica-byzantine-emperors",
+        "src-web-leo-iii"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -28657,7 +28836,8 @@
       "directionality": "directed",
       "label": "Successor of",
       "sourceIds": [
-        "src-britannica-byzantine-emperors"
+        "src-britannica-byzantine-emperors",
+        "src-web-constantine-v"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -28744,7 +28924,8 @@
       "label": "Member of the house",
       "sourceIds": [
         "src-britannica-byzantine-empire-iconoclasm",
-        "src-britannica-byzantine-emperors"
+        "src-britannica-byzantine-emperors",
+        "src-britannica-constantine-vi"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -28963,7 +29144,8 @@
       "directionality": "directed",
       "label": "Successor of",
       "sourceIds": [
-        "src-britannica-byzantine-emperors"
+        "src-britannica-byzantine-emperors",
+        "src-web-nikephoros-i"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -29015,7 +29197,8 @@
       "directionality": "directed",
       "label": "Successor of",
       "sourceIds": [
-        "src-britannica-byzantine-emperors"
+        "src-britannica-byzantine-emperors",
+        "src-web-nikephoros-i"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -29341,7 +29524,8 @@
       "directionality": "directed",
       "label": "Successor of",
       "sourceIds": [
-        "src-britannica-byzantine-emperors"
+        "src-britannica-byzantine-emperors",
+        "src-web-michael-ii"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -29561,7 +29745,8 @@
       "directionality": "directed",
       "label": "Successor of",
       "sourceIds": [
-        "src-britannica-byzantine-emperors"
+        "src-britannica-byzantine-emperors",
+        "src-web-michael-iii"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -29648,7 +29833,8 @@
       "label": "Member of the house",
       "sourceIds": [
         "src-britannica-byzantine-empire-macedonian-era",
-        "src-britannica-byzantine-emperors"
+        "src-britannica-byzantine-emperors",
+        "src-web-leo-vi"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -29822,7 +30008,8 @@
       "label": "Member of the house",
       "sourceIds": [
         "src-britannica-byzantine-empire-macedonian-era",
-        "src-britannica-byzantine-emperors"
+        "src-britannica-byzantine-emperors",
+        "src-web-constantine-vii"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -29952,7 +30139,8 @@
       "label": "Member of the house",
       "sourceIds": [
         "src-britannica-byzantine-empire-macedonian-era",
-        "src-britannica-byzantine-emperors"
+        "src-britannica-byzantine-emperors",
+        "src-web-basil-ii"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -29974,7 +30162,8 @@
       "directionality": "directed",
       "label": "Successor of",
       "sourceIds": [
-        "src-britannica-byzantine-emperors"
+        "src-britannica-byzantine-emperors",
+        "src-web-constantine-vii"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -30124,7 +30313,8 @@
       "directionality": "directed",
       "label": "Successor of",
       "sourceIds": [
-        "src-britannica-byzantine-emperors"
+        "src-britannica-byzantine-emperors",
+        "src-web-john-i-tzimiskes"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -30211,7 +30401,8 @@
       "directionality": "directed",
       "label": "Successor of",
       "sourceIds": [
-        "src-britannica-byzantine-emperors"
+        "src-britannica-byzantine-emperors",
+        "src-web-basil-ii"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -30347,7 +30538,8 @@
       "label": "Took part in",
       "sourceIds": [
         "src-britannica-byzantine-empire-heraclians",
-        "src-britannica-constantine-iv"
+        "src-britannica-constantine-iv",
+        "src-web-constantine-iv"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
