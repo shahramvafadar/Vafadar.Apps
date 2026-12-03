@@ -1,0 +1,2265 @@
+{
+  "schemaVersion": "dastan-pilot-0.2",
+  "datasetId": "early-earth",
+  "worldId": "world-early-earth",
+  "documentVersion": "0.1",
+  "preparedAt": "2026-12-03",
+  "status": "draft",
+  "subjectId": "subject-early-earth",
+  "topic": "life",
+  "language": "en",
+  "spoilerPolicy": {
+    "kind": "minimum_reader_progress_level",
+    "levels": [
+      {
+        "level": 0,
+        "label": "Everything"
+      }
+    ],
+    "defaultLevel": 0
+  },
+  "publication": {
+    "state": "published_revision",
+    "localDemoAllowed": true,
+    "publicReleaseApproved": true,
+    "revision": {
+      "number": 1,
+      "publishedAt": "2026-12-03"
+    },
+    "history": [
+      {
+        "number": 1,
+        "publishedAt": "2026-12-03",
+        "note": "The first publication, on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement.",
+        "changes": []
+      }
+    ]
+  },
+  "inputContract": {
+    "rawDatasetPubliclyServable": false,
+    "reviewerFilesPubliclyServable": false
+  },
+  "sources": [
+    {
+      "id": "src-ics-chart-2026-06",
+      "title": "International Chronostratigraphic Chart, v 2026/06 – International Commission on Stratigraphy",
+      "url": "https://stratigraphy.org/ICSchart/ChronostratChart2026-06.pdf",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0,
+      "passageLocator": "Precambrian column: the numerical ages (Ma) of the bases of the Hadean (4567), the Archean (4031 ± 3), its eras (3600, 3200, 2800), the Proterozoic (2500), the Mesoproterozoic (1600), the Tonian (1000), the Cryogenian (~720) and of the Cambrian (538.8 ± 0.6).",
+      "authors": [
+        "K.M. Cohen",
+        "N. Car"
+      ]
+    },
+    {
+      "id": "src-nasa-jack-hills",
+      "title": "Western Australia’s Jack Hills – NASA Earth Observatory, Image of the Day, 2 March 2006",
+      "url": "https://science.nasa.gov/earth/earth-observatory/western-australias-jack-hills-6331/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0,
+      "publishedAt": "2006-03-02"
+    },
+    {
+      "id": "src-nasa-ancient-crystals-earlier-ocean",
+      "title": "Ancient Crystals Suggest Earlier Ocean – NASA Earth Observatory",
+      "url": "https://science.nasa.gov/earth/earth-observatory/ancient-crystals-suggest-earlier-ocean/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0,
+      "authors": [
+        "Rebecca Lindsey",
+        "David Morrison"
+      ]
+    },
+    {
+      "id": "src-uwmadison-oldest-crust-2014",
+      "title": "Oldest bit of crust firms up idea of a cool early Earth – UW–Madison News, University of Wisconsin–Madison",
+      "url": "https://news.wisc.edu/oldest-bit-of-crust-firms-up-idea-of-a-cool-early-earth/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0,
+      "publishedAt": "2014-02-23",
+      "authors": [
+        "Terry Devitt"
+      ]
+    },
+    {
+      "id": "src-weblex-acasta-gneiss-complex",
+      "title": "Acasta Gneiss Complex – Lexicon of Canadian Geologic Units (WEBLEX), Geological Survey of Canada",
+      "url": "https://weblex.canada.ca/html/017000/GSCC00053017221.html",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0,
+      "passageLocator": "Age justification, location and the list of references."
+    },
+    {
+      "id": "src-nhm-origin-of-life",
+      "title": "Origin of life on Earth – Natural History Museum, London",
+      "url": "https://www.nhm.ac.uk/discover/origin-of-life-on-earth.html",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-nasa-astrobiology-greenland",
+      "title": "On the Ground in Greenland – NASA Astrobiology (Many Worlds), 10 September 2019",
+      "url": "https://astrobiology.nasa.gov/news/on-the-ground-in-greenland/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0,
+      "publishedAt": "2019-09-10",
+      "authors": [
+        "Marc Kaufman"
+      ]
+    },
+    {
+      "id": "src-bnl-isua-structures-2018",
+      "title": "3.7-billion-year-old Structures Formed by Tectonics, not Life – NSLS-II science highlight, Brookhaven National Laboratory",
+      "url": "https://www.bnl.gov/nsls2/news/highlights/news.php?a=217482",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-nasa-early-life-rare-metal",
+      "title": "NASA Research Shows Early Life Relied on Rare Metal – NASA Science",
+      "url": "https://science.nasa.gov/science-research/planetary-science/astrobiology/nasa-research-shows-early-life-relied-on-rare-metal/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-poulton-2021-oxygenation-delay",
+      "title": "Poulton et al., A 200-million-year delay in permanent atmospheric oxygenation, Nature (2021) – abstract, White Rose Research Online",
+      "url": "https://eprints.whiterose.ac.uk/id/eprint/171586/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0,
+      "authors": [
+        "S.W. Poulton",
+        "A. Bekker",
+        "V.M. Cumming"
+      ],
+      "passageLocator": "The abstract of the author-produced version; the full paper was not read."
+    },
+    {
+      "id": "src-anu-lost-world-earliest-ancestors",
+      "title": "Scientists discover ‘lost world’ of our earliest ancestors – Australian National University",
+      "url": "https://www.anu.edu.au/news/all-news/scientists-discover-lost-world-of-our-earliest-ancestors",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-brocks-2023-lost-world",
+      "title": "Brocks, Nettersheim et al., Lost world of complex life and the late rise of the eukaryotic crown, Nature 618 (2023) – abstract, PubMed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37286610/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0,
+      "authors": [
+        "Jochen J. Brocks",
+        "Benjamin J. Nettersheim"
+      ],
+      "publishedAt": "2023-06-07",
+      "passageLocator": "The abstract; the full paper was not read."
+    }
+  ],
+  "entities": [
+    {
+      "spoilerLevel": 0,
+      "id": "subject-early-earth",
+      "type": "Concept",
+      "kinds": [
+        "topic"
+      ],
+      "label": "Early Earth",
+      "summary": "The first two billion years and more of the Earth as rocks and crystals record them: the Hadean, of which no rock is known, the Archean with the oldest rocks and the earliest traces of life, and the Proterozoic, in which oxygen rose in the air and cells with a nucleus left their first chemical traces.",
+      "sourceIds": [
+        "src-ics-chart-2026-06",
+        "src-nasa-ancient-crystals-earlier-ocean",
+        "src-nhm-origin-of-life"
+      ],
+      "facts": [
+        {
+          "fact": "field",
+          "text": "Earth history and the history of early life"
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "period-hadean",
+      "type": "Period",
+      "kinds": [
+        "geologicPeriod"
+      ],
+      "label": "The Hadean Eon",
+      "summary": "The first eon of the Earth’s history on the chart of the stratigraphic commission, from 4567 to 4031 ± 3 million years ago. No rock is known to have survived from it; what is known of it comes from single mineral grains such as the zircons of the Jack Hills and from other indirect evidence.",
+      "sourceIds": [
+        "src-ics-chart-2026-06",
+        "src-nasa-ancient-crystals-earlier-ocean"
+      ],
+      "facts": [
+        {
+          "fact": "began",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "age",
+              "value": 4567,
+              "unit": "millionYears"
+            },
+            "sourceText": "4567"
+          },
+          "sourceIds": [
+            "src-ics-chart-2026-06"
+          ]
+        },
+        {
+          "fact": "ended",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "age",
+              "value": 4034,
+              "unit": "millionYears"
+            },
+            "latest": {
+              "frame": "age",
+              "value": 4028,
+              "unit": "millionYears"
+            },
+            "sourceText": "4031 ± 3"
+          },
+          "sourceIds": [
+            "src-ics-chart-2026-06"
+          ]
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "period-archean",
+      "type": "Period",
+      "kinds": [
+        "geologicPeriod"
+      ],
+      "label": "The Archean Eon",
+      "summary": "The second eon on the chart, from 4031 ± 3 to 2500 million years ago, divided into four eras. Its rocks hold the oldest known crust and the earliest fossils that are not disputed.",
+      "sourceIds": [
+        "src-ics-chart-2026-06"
+      ],
+      "facts": [
+        {
+          "fact": "began",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "age",
+              "value": 4034,
+              "unit": "millionYears"
+            },
+            "latest": {
+              "frame": "age",
+              "value": 4028,
+              "unit": "millionYears"
+            },
+            "sourceText": "4031 ± 3"
+          },
+          "sourceIds": [
+            "src-ics-chart-2026-06"
+          ]
+        },
+        {
+          "fact": "ended",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "age",
+              "value": 2500,
+              "unit": "millionYears"
+            },
+            "sourceText": "2500"
+          },
+          "sourceIds": [
+            "src-ics-chart-2026-06"
+          ]
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "period-eoarchean",
+      "type": "Period",
+      "kinds": [
+        "geologicPeriod"
+      ],
+      "label": "The Eoarchean Era",
+      "summary": "The first era of the Archean, from 4031 ± 3 to 3600 million years ago; the rocks of Isua in Greenland and the oldest gneisses of Acasta fall in it.",
+      "sourceIds": [
+        "src-ics-chart-2026-06"
+      ],
+      "facts": [
+        {
+          "fact": "began",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "age",
+              "value": 4034,
+              "unit": "millionYears"
+            },
+            "latest": {
+              "frame": "age",
+              "value": 4028,
+              "unit": "millionYears"
+            },
+            "sourceText": "4031 ± 3"
+          },
+          "sourceIds": [
+            "src-ics-chart-2026-06"
+          ]
+        },
+        {
+          "fact": "ended",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "age",
+              "value": 3600,
+              "unit": "millionYears"
+            },
+            "sourceText": "3600"
+          },
+          "sourceIds": [
+            "src-ics-chart-2026-06"
+          ]
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "period-paleoarchean",
+      "type": "Period",
+      "kinds": [
+        "geologicPeriod"
+      ],
+      "label": "The Paleoarchean Era",
+      "summary": "The second era of the Archean, from 3600 to 3200 million years ago; the stromatolites of Strelley Pool are of its age.",
+      "sourceIds": [
+        "src-ics-chart-2026-06"
+      ],
+      "facts": [
+        {
+          "fact": "began",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "age",
+              "value": 3600,
+              "unit": "millionYears"
+            },
+            "sourceText": "3600"
+          },
+          "sourceIds": [
+            "src-ics-chart-2026-06"
+          ]
+        },
+        {
+          "fact": "ended",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "age",
+              "value": 3200,
+              "unit": "millionYears"
+            },
+            "sourceText": "3200"
+          },
+          "sourceIds": [
+            "src-ics-chart-2026-06"
+          ]
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "period-mesoarchean",
+      "type": "Period",
+      "kinds": [
+        "geologicPeriod"
+      ],
+      "label": "The Mesoarchean Era",
+      "summary": "The third era of the Archean, from 3200 to 2800 million years ago.",
+      "sourceIds": [
+        "src-ics-chart-2026-06"
+      ],
+      "facts": [
+        {
+          "fact": "began",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "age",
+              "value": 3200,
+              "unit": "millionYears"
+            },
+            "sourceText": "3200"
+          },
+          "sourceIds": [
+            "src-ics-chart-2026-06"
+          ]
+        },
+        {
+          "fact": "ended",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "age",
+              "value": 2800,
+              "unit": "millionYears"
+            },
+            "sourceText": "2800"
+          },
+          "sourceIds": [
+            "src-ics-chart-2026-06"
+          ]
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "period-neoarchean",
+      "type": "Period",
+      "kinds": [
+        "geologicPeriod"
+      ],
+      "label": "The Neoarchean Era",
+      "summary": "The last era of the Archean, from 2800 to 2500 million years ago.",
+      "sourceIds": [
+        "src-ics-chart-2026-06"
+      ],
+      "facts": [
+        {
+          "fact": "began",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "age",
+              "value": 2800,
+              "unit": "millionYears"
+            },
+            "sourceText": "2800"
+          },
+          "sourceIds": [
+            "src-ics-chart-2026-06"
+          ]
+        },
+        {
+          "fact": "ended",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "age",
+              "value": 2500,
+              "unit": "millionYears"
+            },
+            "sourceText": "2500"
+          },
+          "sourceIds": [
+            "src-ics-chart-2026-06"
+          ]
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "period-proterozoic",
+      "type": "Period",
+      "kinds": [
+        "geologicPeriod"
+      ],
+      "label": "The Proterozoic Eon",
+      "summary": "The third eon on the chart, from 2500 million years ago to the beginning of the Cambrian at 538.8 ± 0.6 million years ago. Oxygen rose in the air early in it, and the first chemical traces of cells with a nucleus fall in its middle part.",
+      "sourceIds": [
+        "src-ics-chart-2026-06"
+      ],
+      "facts": [
+        {
+          "fact": "began",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "age",
+              "value": 2500,
+              "unit": "millionYears"
+            },
+            "sourceText": "2500"
+          },
+          "sourceIds": [
+            "src-ics-chart-2026-06"
+          ]
+        },
+        {
+          "fact": "ended",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "age",
+              "value": 539.4,
+              "unit": "millionYears"
+            },
+            "latest": {
+              "frame": "age",
+              "value": 538.2,
+              "unit": "millionYears"
+            },
+            "sourceText": "538.8 ±0.6"
+          },
+          "sourceIds": [
+            "src-ics-chart-2026-06"
+          ]
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "period-paleoproterozoic",
+      "type": "Period",
+      "kinds": [
+        "geologicPeriod"
+      ],
+      "label": "The Paleoproterozoic Era",
+      "summary": "The first era of the Proterozoic, from 2500 to 1600 million years ago; the rise of oxygen in the air falls in its early part.",
+      "sourceIds": [
+        "src-ics-chart-2026-06"
+      ],
+      "facts": [
+        {
+          "fact": "began",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "age",
+              "value": 2500,
+              "unit": "millionYears"
+            },
+            "sourceText": "2500"
+          },
+          "sourceIds": [
+            "src-ics-chart-2026-06"
+          ]
+        },
+        {
+          "fact": "ended",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "age",
+              "value": 1600,
+              "unit": "millionYears"
+            },
+            "sourceText": "1600"
+          },
+          "sourceIds": [
+            "src-ics-chart-2026-06"
+          ]
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "period-tonian",
+      "type": "Period",
+      "kinds": [
+        "geologicPeriod"
+      ],
+      "label": "The Tonian Period",
+      "summary": "The first period of the Neoproterozoic, from 1000 to about 720 million years ago on the chart, where the base of the Cryogenian is given only as an approximate number.",
+      "sourceIds": [
+        "src-ics-chart-2026-06",
+        "src-brocks-2023-lost-world"
+      ],
+      "facts": [
+        {
+          "fact": "began",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "age",
+              "value": 1000,
+              "unit": "millionYears"
+            },
+            "sourceText": "1000"
+          },
+          "sourceIds": [
+            "src-ics-chart-2026-06"
+          ]
+        },
+        {
+          "fact": "ended",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "age",
+              "value": 720,
+              "unit": "millionYears",
+              "approximate": true
+            },
+            "sourceText": "~ 720"
+          },
+          "sourceIds": [
+            "src-ics-chart-2026-06"
+          ]
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "region-western-australia",
+      "type": "Region",
+      "kinds": [
+        "land"
+      ],
+      "label": "Western Australia",
+      "summary": "The state of Australia in whose arid west the Jack Hills and Strelley Pool lie.",
+      "sourceIds": [
+        "src-nasa-jack-hills",
+        "src-nasa-astrobiology-greenland"
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "place-jack-hills",
+      "type": "Place",
+      "kinds": [
+        "mountain"
+      ],
+      "label": "The Jack Hills",
+      "summary": "A low, eroded ridge some 80 km long in Western Australia, of old sedimentary and metamorphic rocks such as chert, sandstone and quartzite. Its rocks are more than three billion years old; the zircon grains in them are older still.",
+      "sourceIds": [
+        "src-nasa-jack-hills",
+        "src-nasa-ancient-crystals-earlier-ocean"
+      ],
+      "facts": [
+        {
+          "fact": "partOf",
+          "entityId": "region-western-australia",
+          "sourceIds": [
+            "src-nasa-jack-hills"
+          ]
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "place-strelley-pool",
+      "type": "Place",
+      "kinds": [
+        "landscape"
+      ],
+      "label": "Strelley Pool",
+      "summary": "A place in Western Australia whose rocks hold fossil stromatolites of about 3.45 billion years.",
+      "sourceIds": [
+        "src-nasa-astrobiology-greenland"
+      ],
+      "facts": [
+        {
+          "fact": "partOf",
+          "entityId": "region-western-australia",
+          "sourceIds": [
+            "src-nasa-astrobiology-greenland"
+          ]
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "region-greenland",
+      "type": "Region",
+      "kinds": [
+        "land"
+      ],
+      "label": "Greenland",
+      "summary": "The great island of the North Atlantic at whose ice sheet the rocks of the Isua belt lie.",
+      "sourceIds": [
+        "src-nasa-astrobiology-greenland"
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "region-isua-supracrustal-belt",
+      "type": "Region",
+      "kinds": [
+        "geologicFeature"
+      ],
+      "label": "The Isua supracrustal belt",
+      "summary": "A strongly folded and heated belt of very old rocks in Greenland, some 1,200 square miles in extent and next to the Greenland Ice Sheet; its rocks are taken to be between 3.7 and 3.8 billion years old.",
+      "sourceIds": [
+        "src-nasa-astrobiology-greenland"
+      ],
+      "facts": [
+        {
+          "fact": "partOf",
+          "entityId": "region-greenland",
+          "sourceIds": [
+            "src-nasa-astrobiology-greenland"
+          ]
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "region-northwest-territories",
+      "type": "Region",
+      "kinds": [
+        "land"
+      ],
+      "label": "The Northwest Territories",
+      "summary": "The territory of northern Canada in which the Slave Province and the Acasta gneisses lie.",
+      "sourceIds": [
+        "src-weblex-acasta-gneiss-complex"
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "region-slave-province",
+      "type": "Region",
+      "kinds": [
+        "geologicFeature"
+      ],
+      "label": "The Slave Province",
+      "summary": "An old block of the Canadian crust, of Archean rocks; the Acasta gneisses lie at its western margin, about 300 km north of Yellowknife.",
+      "sourceIds": [
+        "src-weblex-acasta-gneiss-complex"
+      ],
+      "facts": [
+        {
+          "fact": "partOf",
+          "entityId": "region-northwest-territories",
+          "sourceIds": [
+            "src-weblex-acasta-gneiss-complex"
+          ]
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "region-northern-territory",
+      "type": "Region",
+      "kinds": [
+        "land"
+      ],
+      "label": "The Northern Territory",
+      "summary": "The territory of northern Australia near which the 1.6-billion-year-old rock with protosteroids was laid down on an ancient sea floor.",
+      "sourceIds": [
+        "src-anu-lost-world-earliest-ancestors"
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "subject-jack-hills-zircons",
+      "type": "NaturalSubject",
+      "kinds": [
+        "rock"
+      ],
+      "label": "The Jack Hills zircons",
+      "summary": "Tiny, very durable crystals of zircon that have weathered out of the rocks of the Jack Hills. The oldest of them crystallized about 4.4 billion years ago – earlier than the rocks that hold them – and are the oldest known material formed on Earth. Their chemistry is read as a sign that they formed where liquid water was present.",
+      "sourceIds": [
+        "src-nasa-jack-hills",
+        "src-nasa-ancient-crystals-earlier-ocean",
+        "src-uwmadison-oldest-crust-2014"
+      ],
+      "facts": [
+        {
+          "fact": "field",
+          "text": "Mineralogy and geochronology"
+        },
+        {
+          "fact": "where",
+          "entityId": "place-jack-hills",
+          "sourceIds": [
+            "src-nasa-jack-hills"
+          ]
+        }
+      ],
+      "dated": [
+        {
+          "key": "dated-jack-hills-zircons-crystallized",
+          "label": "Crystallization of the oldest grains",
+          "summary": "The age is given as about 4.4 billion years; it is the age of the crystals, not of the rocks of the Jack Hills, which are younger.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "age",
+              "value": 4.4,
+              "unit": "billionYears",
+              "approximate": true
+            },
+            "sourceText": "At about 4.4 billion years old"
+          },
+          "sourceIds": [
+            "src-nasa-jack-hills"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "reviewed",
+          "review": {
+            "by": "Shahram Vafadar",
+            "on": "2026-12-03",
+            "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+          }
+        },
+        {
+          "key": "dated-jack-hills-zircon-lead-clusters",
+          "label": "Lead gathered into clusters in one grain",
+          "summary": "In the grain studied with atom-probe tomography, lead gathered into small clusters when the crystal was heated again, about a billion years after it formed.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "age",
+              "value": 3.4,
+              "unit": "billionYears"
+            },
+            "sourceText": "at 3.4 billion years"
+          },
+          "sourceIds": [
+            "src-uwmadison-oldest-crust-2014"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "reviewed",
+          "review": {
+            "by": "Shahram Vafadar",
+            "on": "2026-12-03",
+            "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+          }
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "subject-acasta-gneiss",
+      "type": "NaturalSubject",
+      "kinds": [
+        "rock"
+      ],
+      "label": "The Acasta Gneiss Complex",
+      "summary": "Foliated and banded plutonic rocks – tonalites, granodiorites and granites – at the western margin of the Slave Province in Canada. Zircons from its tonalite gneisses give ages of up to 4.03 billion years, which makes them the oldest known rocks of the Earth; younger intrusions cut them.",
+      "sourceIds": [
+        "src-weblex-acasta-gneiss-complex"
+      ],
+      "facts": [
+        {
+          "fact": "field",
+          "text": "Geology"
+        },
+        {
+          "fact": "where",
+          "entityId": "region-slave-province",
+          "sourceIds": [
+            "src-weblex-acasta-gneiss-complex"
+          ]
+        }
+      ],
+      "names": [
+        {
+          "name": "Acasta gneisses",
+          "language": "en",
+          "kind": "former",
+          "sourceIds": [
+            "src-weblex-acasta-gneiss-complex"
+          ]
+        }
+      ],
+      "dated": [
+        {
+          "key": "dated-acasta-gneiss-oldest-ages",
+          "label": "Oldest zircon ages of the gneisses",
+          "summary": "The highest of the ages measured on its zircons; the complex holds younger rocks as well.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "age",
+              "value": 4.03,
+              "unit": "billionYears"
+            },
+            "sourceText": "yield ages up to 4.03 Ga"
+          },
+          "sourceIds": [
+            "src-weblex-acasta-gneiss-complex"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "reviewed",
+          "review": {
+            "by": "Shahram Vafadar",
+            "on": "2026-12-03",
+            "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+          }
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "subject-stromatolites",
+      "type": "NaturalSubject",
+      "kinds": [
+        "rock"
+      ],
+      "label": "Stromatolites",
+      "summary": "Layered rock structures that grow where sticky films of microbes trap sediment, layer upon layer. Fossil stromatolites are the oldest fossils that are not disputed, of about 3.5 billion years; living ones still form today, at Shark Bay in Western Australia among other places. Because the microbes themselves are not preserved, telling a fossil stromatolite from a structure made without life is hard.",
+      "sourceIds": [
+        "src-nhm-origin-of-life",
+        "src-nasa-astrobiology-greenland"
+      ],
+      "facts": [
+        {
+          "fact": "field",
+          "text": "Palaeontology and sedimentology"
+        }
+      ],
+      "dated": [
+        {
+          "key": "dated-stromatolites-oldest-uncontested",
+          "label": "Age of the oldest uncontested fossils",
+          "summary": "The Natural History Museum gives about 3.5 billion years for the stromatolites as the first fossils nobody disputes; older proposed traces are debated, and the oldest surviving evidence is not the date at which life began.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "age",
+              "value": 3.5,
+              "unit": "billionYears",
+              "approximate": true
+            },
+            "sourceText": "about 3.5 billion years old"
+          },
+          "sourceIds": [
+            "src-nhm-origin-of-life"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "reviewed",
+          "review": {
+            "by": "Shahram Vafadar",
+            "on": "2026-12-03",
+            "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+          }
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "object-strelley-pool-stromatolites",
+      "type": "Object",
+      "kinds": [
+        "rock"
+      ],
+      "label": "The Strelley Pool stromatolites",
+      "summary": "Fossil stromatolites with clear layers in the rocks of Strelley Pool in Western Australia. A study of 2009 led by Abigail Allwood showed them convincingly to be a work of life; they are dated to 3.45 billion years.",
+      "sourceIds": [
+        "src-nasa-astrobiology-greenland"
+      ],
+      "facts": [
+        {
+          "fact": "created",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "age",
+              "value": 3.45,
+              "unit": "billionYears"
+            },
+            "sourceText": "3.45 billion years old"
+          },
+          "sourceIds": [
+            "src-nasa-astrobiology-greenland"
+          ]
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "object-isua-structures",
+      "type": "Object",
+      "kinds": [
+        "rock"
+      ],
+      "label": "The Isua structures",
+      "summary": "Small mounds and triangles, one to four centimetres high, in an outcrop at Site A of the Isua belt in Greenland, in rocks of 3.7 to 3.8 billion years. They were reported in 2016 as the oldest stromatolites; a study of 2018 found them to be shapes made by deformation of the rock, not by life, and a meeting at the outcrop in 2019 reached no agreement between the two teams. They are a claimed, disputed sign of life, not an accepted one.",
+      "sourceIds": [
+        "src-nasa-astrobiology-greenland",
+        "src-bnl-isua-structures-2018"
+      ],
+      "facts": [
+        {
+          "fact": "created",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "age",
+              "value": 3.8,
+              "unit": "billionYears"
+            },
+            "latest": {
+              "frame": "age",
+              "value": 3.7,
+              "unit": "billionYears"
+            },
+            "sourceText": "in the range of 3.7 to 3.8 billion years old"
+          },
+          "sourceIds": [
+            "src-nasa-astrobiology-greenland"
+          ]
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "subject-banded-iron-formations",
+      "type": "NaturalSubject",
+      "kinds": [
+        "rock"
+      ],
+      "label": "Banded iron formations",
+      "summary": "Striped rocks of fine sediment and iron oxide, found across the world. They record a long time in which oxygen made by cyanobacteria bound at once to iron dissolved in the sea; only when that iron was used up could oxygen gather in the air. The oldest may be up to 3.8 billion years old.",
+      "sourceIds": [
+        "src-nhm-origin-of-life"
+      ],
+      "facts": [
+        {
+          "fact": "field",
+          "text": "Sedimentology"
+        }
+      ],
+      "dated": [
+        {
+          "key": "dated-banded-iron-oxygenation-examples",
+          "label": "Examples that record the rise of oxygen",
+          "summary": "The banded iron formations of about 2.5 to 2.1 billion years ago are among the oldest evidence of the Great Oxidation Event.",
+          "time": {
+            "kind": "period",
+            "start": {
+              "state": "known",
+              "at": {
+                "frame": "age",
+                "value": 2.5,
+                "unit": "billionYears",
+                "approximate": true
+              }
+            },
+            "end": {
+              "state": "known",
+              "at": {
+                "frame": "age",
+                "value": 2.1,
+                "unit": "billionYears",
+                "approximate": true
+              }
+            },
+            "continuity": "notAsserted",
+            "sourceText": "from around 2.5 billion to 2.1 billion years ago"
+          },
+          "sourceIds": [
+            "src-nhm-origin-of-life"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "reviewed",
+          "review": {
+            "by": "Shahram Vafadar",
+            "on": "2026-12-03",
+            "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+          }
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "subject-protosteroid-rocks",
+      "type": "NaturalSubject",
+      "kinds": [
+        "rock"
+      ],
+      "label": "Protosteroid rocks",
+      "summary": "Sedimentary rocks of the middle Proterozoic that hold protosteroids, fossil fat molecules of an early form of the sterol pathway. The oldest studied, about 1.6 billion years old, formed on the sea floor near what is now the Northern Territory of Australia; dozens of other rocks of about a billion years hold similar molecules.",
+      "sourceIds": [
+        "src-anu-lost-world-earliest-ancestors",
+        "src-brocks-2023-lost-world"
+      ],
+      "facts": [
+        {
+          "fact": "field",
+          "text": "Organic geochemistry"
+        },
+        {
+          "fact": "where",
+          "entityId": "region-northern-territory",
+          "sourceIds": [
+            "src-anu-lost-world-earliest-ancestors"
+          ]
+        }
+      ],
+      "dated": [
+        {
+          "key": "dated-protosteroid-rock-age",
+          "label": "Age of the rock from the Northern Territory",
+          "summary": "The age of the rock in which the molecules were found.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "age",
+              "value": 1.6,
+              "unit": "billionYears"
+            },
+            "sourceText": "a 1.6-billion-year-old rock"
+          },
+          "sourceIds": [
+            "src-anu-lost-world-earliest-ancestors"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "reviewed",
+          "review": {
+            "by": "Shahram Vafadar",
+            "on": "2026-12-03",
+            "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+          }
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "event-first-oceans",
+      "type": "Event",
+      "kinds": [
+        "naturalEvent"
+      ],
+      "label": "The first oceans",
+      "summary": "When liquid water first covered much of the Earth is not known. The chemistry of the Jack Hills zircons is read as a sign that they formed in the presence of liquid water, perhaps an ocean, and one study holds that the Earth had a hydrosphere before 4.3 billion years ago. Large impacts may have boiled oceans away several times in the Hadean, so the first water need not have lasted. This is a lower bound from indirect evidence, not a date of the first ocean.",
+      "sourceIds": [
+        "src-nasa-ancient-crystals-earlier-ocean",
+        "src-uwmadison-oldest-crust-2014",
+        "src-nasa-jack-hills"
+      ],
+      "facts": [
+        {
+          "fact": "happened",
+          "time": {
+            "kind": "unknown"
+          },
+          "sourceIds": [
+            "src-nasa-ancient-crystals-earlier-ocean"
+          ]
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "event-beginning-of-life",
+      "type": "Event",
+      "kinds": [
+        "naturalEvent"
+      ],
+      "label": "The beginning of life",
+      "summary": "When and where life began is not known; deep-sea hydrothermal vents are one favoured setting among several. The oldest fossils nobody disputes are stromatolites of about 3.5 billion years. Older traces are proposed – carbon signatures in Australian and Greenland rocks of nearly four billion years, and a possible influence of life as early as 4.1 billion years – and each is debated.",
+      "sourceIds": [
+        "src-nhm-origin-of-life"
+      ],
+      "facts": [
+        {
+          "fact": "happened",
+          "time": {
+            "kind": "unknown"
+          },
+          "sourceIds": [
+            "src-nhm-origin-of-life"
+          ]
+        }
+      ],
+      "dated": [
+        {
+          "key": "dated-earliest-proposed-trace-of-life",
+          "label": "Earliest proposed trace of life’s influence",
+          "summary": "A proposal that is debated; it is neither an accepted trace of life nor the date at which life began.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "age",
+              "value": 4.1,
+              "unit": "billionYears"
+            },
+            "sourceText": "potentially as early as 4.1 billion years ago"
+          },
+          "sourceIds": [
+            "src-nhm-origin-of-life"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "reviewed",
+          "review": {
+            "by": "Shahram Vafadar",
+            "on": "2026-12-03",
+            "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+          }
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "event-great-oxidation-event",
+      "type": "Event",
+      "kinds": [
+        "naturalEvent"
+      ],
+      "label": "The Great Oxidation Event",
+      "summary": "The rise of free oxygen in the air, made by photosynthesising microbes – a transition over some two hundred million years, not one moment. Oxygen first rose above a trace level about 2.43 billion years ago (NASA gives roughly 2.45), then rose and fell across that threshold, with ice ages between; one study puts the lasting oxygenation of the air at about 2.22 billion years ago, about a hundred million years later than the earlier estimate of 2.32. It is not the first moment of photosynthesis.",
+      "sourceIds": [
+        "src-poulton-2021-oxygenation-delay",
+        "src-nasa-early-life-rare-metal",
+        "src-nhm-origin-of-life"
+      ],
+      "names": [
+        {
+          "name": "Great Oxygenation Event",
+          "language": "en",
+          "kind": "alternative",
+          "sourceIds": [
+            "src-nhm-origin-of-life"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "fact": "happened",
+          "time": {
+            "kind": "period",
+            "start": {
+              "state": "between",
+              "earliest": {
+                "frame": "age",
+                "value": 2.45,
+                "unit": "billionYears",
+                "approximate": true
+              },
+              "latest": {
+                "frame": "age",
+                "value": 2.43,
+                "unit": "billionYears",
+                "approximate": true
+              }
+            },
+            "end": {
+              "state": "between",
+              "earliest": {
+                "frame": "age",
+                "value": 2.32,
+                "unit": "billionYears",
+                "approximate": true
+              },
+              "latest": {
+                "frame": "age",
+                "value": 2.22,
+                "unit": "billionYears",
+                "approximate": true
+              }
+            },
+            "continuity": "notAsserted",
+            "sourceText": "initial rise … about 2.43 billion years ago (NASA: roughly 2.45 billion years ago); irreversible oxygenation estimated at about 2.32, or with the Lomagundi excursion at about 2.22 billion years ago"
+          },
+          "sourceIds": [
+            "src-poulton-2021-oxygenation-delay",
+            "src-nasa-early-life-rare-metal"
+          ]
+        }
+      ],
+      "dated": [
+        {
+          "key": "dated-goe-initial-rise",
+          "label": "First rise of oxygen above a trace level",
+          "summary": "Oxygen above one hundred-thousandth of its present level in the air.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "age",
+              "value": 2.43,
+              "unit": "billionYears",
+              "approximate": true
+            },
+            "sourceText": "about 2.43 billion years ago"
+          },
+          "sourceIds": [
+            "src-poulton-2021-oxygenation-delay"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "reviewed",
+          "review": {
+            "by": "Shahram Vafadar",
+            "on": "2026-12-03",
+            "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+          }
+        },
+        {
+          "key": "dated-goe-earlier-permanent-estimate",
+          "label": "Earlier estimate of lasting oxygenation",
+          "summary": "The time until which oxygen was reported to fluctuate, taken before as the moment the air was oxygenated for good.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "age",
+              "value": 2.32,
+              "unit": "billionYears",
+              "approximate": true
+            },
+            "sourceText": "about 2.32 billion years ago"
+          },
+          "sourceIds": [
+            "src-poulton-2021-oxygenation-delay"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "reviewed",
+          "review": {
+            "by": "Shahram Vafadar",
+            "on": "2026-12-03",
+            "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+          }
+        },
+        {
+          "key": "dated-goe-permanent-oxygenation",
+          "label": "Lasting oxygenation of the air",
+          "summary": "Placed by one study at the Lomagundi carbon isotope excursion, after some two hundred million years in which oxygen rose and fell.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "age",
+              "value": 2.22,
+              "unit": "billionYears",
+              "approximate": true
+            },
+            "sourceText": "at about 2.22 billion years ago"
+          },
+          "sourceIds": [
+            "src-poulton-2021-oxygenation-delay"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "reviewed",
+          "review": {
+            "by": "Shahram Vafadar",
+            "on": "2026-12-03",
+            "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+          }
+        },
+        {
+          "key": "dated-goe-fluctuation-length",
+          "label": "Length of the fluctuations",
+          "summary": "How long oxygen moved back and forth across the threshold before it stayed.",
+          "quantity": {
+            "value": 200000000,
+            "unit": "years",
+            "approximate": true
+          },
+          "sourceIds": [
+            "src-poulton-2021-oxygenation-delay"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "reviewed",
+          "review": {
+            "by": "Shahram Vafadar",
+            "on": "2026-12-03",
+            "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+          }
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "event-protosterol-biota",
+      "type": "Event",
+      "kinds": [
+        "naturalEvent"
+      ],
+      "label": "The time of the protosterol biota",
+      "summary": "Microbial life known only from its fossil molecules, the protosteroids, which was widespread in seas and lakes of the middle Proterozoic. It probably comprised both bacteria that made protosterols and early, deep-branching relatives of the eukaryotes – cells with a nucleus. The oldest rocks with these molecules are at least 1.64 billion years old, so when the biota began is not known; it thrived until about 800 million years ago, and when it died out is unknown.",
+      "sourceIds": [
+        "src-brocks-2023-lost-world",
+        "src-anu-lost-world-earliest-ancestors"
+      ],
+      "names": [
+        {
+          "name": "Protosterol Biota",
+          "language": "en",
+          "kind": "alternative",
+          "sourceIds": [
+            "src-anu-lost-world-earliest-ancestors"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "fact": "happened",
+          "time": {
+            "kind": "period",
+            "start": {
+              "state": "unknown"
+            },
+            "end": {
+              "state": "known",
+              "at": {
+                "frame": "age",
+                "value": 800,
+                "unit": "millionYears",
+                "approximate": true
+              }
+            },
+            "continuity": "notAsserted",
+            "sourceText": "from at least 1,640 to around 800 million years ago"
+          },
+          "sourceIds": [
+            "src-brocks-2023-lost-world"
+          ]
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "event-last-eukaryotic-common-ancestor",
+      "type": "Event",
+      "kinds": [
+        "naturalEvent"
+      ],
+      "label": "The last eukaryotic common ancestor",
+      "summary": "The last common ancestor of all living eukaryotes – the fungi, plants, animals and single-celled organisms such as amoebae. No fossil of it is known; molecular clocks place its emergence between about 1.2 and more than 1.8 billion years ago, and stem-group relatives of the eukaryotes must have come several hundred million years before it. The time is an inference from clocks, not an observed date.",
+      "sourceIds": [
+        "src-brocks-2023-lost-world",
+        "src-anu-lost-world-earliest-ancestors"
+      ],
+      "names": [
+        {
+          "name": "LECA",
+          "language": "en",
+          "kind": "abbreviation",
+          "sourceIds": [
+            "src-brocks-2023-lost-world"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "fact": "happened",
+          "time": {
+            "kind": "unknown"
+          },
+          "sourceIds": [
+            "src-brocks-2023-lost-world"
+          ]
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "event-tonian-transformation",
+      "type": "Event",
+      "kinds": [
+        "naturalEvent"
+      ],
+      "label": "The Tonian transformation",
+      "summary": "The turn in which modern eukaryotes – red algae first, then fungi and other algae – spread and replaced the older protosterol world. It falls in the Tonian Period and is spread over time; the red algae had proliferated by around 800 million years ago. Its authors call it one of the most profound ecological turning points of the Earth’s history.",
+      "sourceIds": [
+        "src-brocks-2023-lost-world",
+        "src-anu-lost-world-earliest-ancestors"
+      ],
+      "facts": [
+        {
+          "fact": "happened",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "age",
+              "value": 1000,
+              "unit": "millionYears"
+            },
+            "latest": {
+              "frame": "age",
+              "value": 720,
+              "unit": "millionYears"
+            },
+            "sourceText": "Modern eukaryotes started to appear in the Tonian period (1,000 to 720 million years ago)"
+          },
+          "sourceIds": [
+            "src-brocks-2023-lost-world"
+          ]
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "event-jack-hills-zircons-found",
+      "type": "Event",
+      "kinds": [
+        "discovery"
+      ],
+      "label": "The old zircons of Western Australia are found",
+      "summary": "Research, not deep time: single, very old grains of zircon were found in Western Australia in the early 1980s, weathered out of their rocks into river sediment. The first dated were of maybe 4.1 billion years; later finds approached 4.4.",
+      "sourceIds": [
+        "src-nasa-ancient-crystals-earlier-ocean"
+      ],
+      "facts": [
+        {
+          "fact": "happened",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1980
+            },
+            "latest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1984
+            },
+            "sourceText": "in the early 1980s"
+          },
+          "sourceIds": [
+            "src-nasa-ancient-crystals-earlier-ocean"
+          ]
+        },
+        {
+          "fact": "where",
+          "entityId": "region-western-australia",
+          "sourceIds": [
+            "src-nasa-ancient-crystals-earlier-ocean"
+          ]
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "event-zircon-oxygen-isotopes-2001",
+      "type": "Event",
+      "kinds": [
+        "discovery"
+      ],
+      "label": "Heavy oxygen found in the zircons",
+      "summary": "Research, not deep time: an analysis published in 2001 found the oxygen of the Jack Hills zircons skewed toward the heavy isotope oxygen-18, a sign usually read as rocks formed in cool, wet conditions at the surface.",
+      "sourceIds": [
+        "src-nasa-ancient-crystals-earlier-ocean"
+      ],
+      "facts": [
+        {
+          "fact": "happened",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 2001
+            },
+            "sourceText": "2001"
+          },
+          "sourceIds": [
+            "src-nasa-ancient-crystals-earlier-ocean"
+          ]
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "event-zircon-atom-probe-2014",
+      "type": "Event",
+      "kinds": [
+        "discovery"
+      ],
+      "label": "A Jack Hills zircon confirmed at 4.4 billion years",
+      "summary": "Research, not deep time: a team led by John Valley of the University of Wisconsin–Madison used atom-probe tomography on one grain and confirmed that it crystallized 4.4 billion years ago, so that crust had formed at least that early.",
+      "sourceIds": [
+        "src-uwmadison-oldest-crust-2014"
+      ],
+      "facts": [
+        {
+          "fact": "happened",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 2014
+            },
+            "sourceText": "Writing today (Feb. 23, 2014)"
+          },
+          "sourceIds": [
+            "src-uwmadison-oldest-crust-2014"
+          ]
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "event-acasta-gneiss-dated-1989",
+      "type": "Event",
+      "kinds": [
+        "discovery"
+      ],
+      "label": "The Acasta gneisses dated",
+      "summary": "Research, not deep time: Bowring, Williams and Compston published ages of 3.96 billion years for gneisses of the Slave Province; later work refined the oldest ages to 4.03 billion years.",
+      "sourceIds": [
+        "src-weblex-acasta-gneiss-complex"
+      ],
+      "facts": [
+        {
+          "fact": "happened",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1989
+            },
+            "sourceText": "1989"
+          },
+          "sourceIds": [
+            "src-weblex-acasta-gneiss-complex"
+          ]
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "event-strelley-pool-report-2009",
+      "type": "Event",
+      "kinds": [
+        "discovery"
+      ],
+      "label": "The Strelley Pool stromatolites shown to be biological",
+      "summary": "Research, not deep time: a paper led by Abigail Allwood reported stromatolites at Strelley Pool as the oldest convincingly shown to be a product of life.",
+      "sourceIds": [
+        "src-nasa-astrobiology-greenland"
+      ],
+      "facts": [
+        {
+          "fact": "happened",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 2009
+            },
+            "sourceText": "2009"
+          },
+          "sourceIds": [
+            "src-nasa-astrobiology-greenland"
+          ]
+        },
+        {
+          "fact": "where",
+          "entityId": "place-strelley-pool",
+          "sourceIds": [
+            "src-nasa-astrobiology-greenland"
+          ]
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "event-isua-stromatolite-claim-2016",
+      "type": "Event",
+      "kinds": [
+        "discovery"
+      ],
+      "label": "Stromatolites reported at Isua",
+      "summary": "Research, not deep time: a team led by Allen Nutman reported in Nature small mounds in an outcrop of the Isua belt as stromatolites of 3.7 billion years, which would make them the oldest trace of life; the claim was soon disputed.",
+      "sourceIds": [
+        "src-nasa-astrobiology-greenland"
+      ],
+      "facts": [
+        {
+          "fact": "happened",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 2016
+            },
+            "sourceText": "Nature in 2016"
+          },
+          "sourceIds": [
+            "src-nasa-astrobiology-greenland"
+          ]
+        },
+        {
+          "fact": "where",
+          "entityId": "region-isua-supracrustal-belt",
+          "sourceIds": [
+            "src-nasa-astrobiology-greenland"
+          ]
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "event-isua-reassessment-2018",
+      "type": "Event",
+      "kinds": [
+        "discovery"
+      ],
+      "label": "The Isua structures reassessed",
+      "summary": "Research, not deep time: a team led by Abigail Allwood mapped the chemistry of the Isua structures at a fine scale and concluded that they were formed by geology – the deformation of the rock – not by life.",
+      "sourceIds": [
+        "src-bnl-isua-structures-2018"
+      ],
+      "facts": [
+        {
+          "fact": "happened",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 2018
+            },
+            "sourceText": "Nature 563 , 241 (2018)"
+          },
+          "sourceIds": [
+            "src-bnl-isua-structures-2018"
+          ]
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "event-isua-field-meeting-2019",
+      "type": "Event",
+      "kinds": [
+        "discovery"
+      ],
+      "label": "Both teams meet at the Isua outcrop",
+      "summary": "Research, not deep time: in late August 2019 a dozen scientists, the rivals among them, examined the contested outcrop together; the two teams kept their views, and the others agreed that the evidence did not clear the high bar of a claim to the oldest sign of life.",
+      "sourceIds": [
+        "src-nasa-astrobiology-greenland"
+      ],
+      "facts": [
+        {
+          "fact": "happened",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 2019
+            },
+            "sourceText": "in late August"
+          },
+          "sourceIds": [
+            "src-nasa-astrobiology-greenland"
+          ]
+        },
+        {
+          "fact": "where",
+          "entityId": "region-isua-supracrustal-belt",
+          "sourceIds": [
+            "src-nasa-astrobiology-greenland"
+          ]
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "event-protosteroid-report-2023",
+      "type": "Event",
+      "kinds": [
+        "discovery"
+      ],
+      "label": "The protosterol biota reported",
+      "summary": "Research, not deep time: Jochen Brocks, Benjamin Nettersheim and colleagues reported abundant protosteroids in rocks of the middle Proterozoic, molecules that had been overlooked for four decades.",
+      "sourceIds": [
+        "src-brocks-2023-lost-world",
+        "src-anu-lost-world-earliest-ancestors"
+      ],
+      "facts": [
+        {
+          "fact": "happened",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 2023
+            },
+            "sourceText": "Nature. 2023 Jun"
+          },
+          "sourceIds": [
+            "src-brocks-2023-lost-world"
+          ]
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "id": "relation-eoarchean-part-of-archean",
+      "from": "period-eoarchean",
+      "to": "period-archean",
+      "type": "partOf",
+      "directionality": "directed",
+      "label": "Part of",
+      "sourceIds": [
+        "src-ics-chart-2026-06"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-paleoarchean-part-of-archean",
+      "from": "period-paleoarchean",
+      "to": "period-archean",
+      "type": "partOf",
+      "directionality": "directed",
+      "label": "Part of",
+      "sourceIds": [
+        "src-ics-chart-2026-06"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-mesoarchean-part-of-archean",
+      "from": "period-mesoarchean",
+      "to": "period-archean",
+      "type": "partOf",
+      "directionality": "directed",
+      "label": "Part of",
+      "sourceIds": [
+        "src-ics-chart-2026-06"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-neoarchean-part-of-archean",
+      "from": "period-neoarchean",
+      "to": "period-archean",
+      "type": "partOf",
+      "directionality": "directed",
+      "label": "Part of",
+      "sourceIds": [
+        "src-ics-chart-2026-06"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-paleoproterozoic-part-of-proterozoic",
+      "from": "period-paleoproterozoic",
+      "to": "period-proterozoic",
+      "type": "partOf",
+      "directionality": "directed",
+      "label": "Part of",
+      "sourceIds": [
+        "src-ics-chart-2026-06"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-tonian-part-of-proterozoic",
+      "from": "period-tonian",
+      "to": "period-proterozoic",
+      "type": "partOf",
+      "directionality": "directed",
+      "label": "Part of",
+      "note": "The Tonian is the first period of the Neoproterozoic era, which is part of the Proterozoic.",
+      "sourceIds": [
+        "src-ics-chart-2026-06"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-jack-hills-zircons-found-in-jack-hills",
+      "from": "subject-jack-hills-zircons",
+      "to": "place-jack-hills",
+      "type": "foundIn",
+      "directionality": "directed",
+      "label": "Found in",
+      "sourceIds": [
+        "src-nasa-jack-hills"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-acasta-gneiss-found-in-slave-province",
+      "from": "subject-acasta-gneiss",
+      "to": "region-slave-province",
+      "type": "foundIn",
+      "directionality": "directed",
+      "label": "At the western margin of",
+      "sourceIds": [
+        "src-weblex-acasta-gneiss-complex"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-protosteroid-rocks-found-in-northern-territory",
+      "from": "subject-protosteroid-rocks",
+      "to": "region-northern-territory",
+      "type": "foundIn",
+      "directionality": "directed",
+      "label": "Found near",
+      "note": "Only the oldest rock studied comes from there; similar molecules were found in dozens of rocks elsewhere.",
+      "sourceIds": [
+        "src-anu-lost-world-earliest-ancestors"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-jack-hills-located-in-western-australia",
+      "from": "place-jack-hills",
+      "to": "region-western-australia",
+      "type": "locatedIn",
+      "directionality": "directed",
+      "label": "In",
+      "sourceIds": [
+        "src-nasa-jack-hills"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-strelley-pool-located-in-western-australia",
+      "from": "place-strelley-pool",
+      "to": "region-western-australia",
+      "type": "locatedIn",
+      "directionality": "directed",
+      "label": "In",
+      "sourceIds": [
+        "src-nasa-astrobiology-greenland"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-isua-located-in-greenland",
+      "from": "region-isua-supracrustal-belt",
+      "to": "region-greenland",
+      "type": "locatedIn",
+      "directionality": "directed",
+      "label": "In",
+      "sourceIds": [
+        "src-nasa-astrobiology-greenland"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-slave-province-located-in-northwest-territories",
+      "from": "region-slave-province",
+      "to": "region-northwest-territories",
+      "type": "locatedIn",
+      "directionality": "directed",
+      "label": "In",
+      "sourceIds": [
+        "src-weblex-acasta-gneiss-complex"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-great-oxidation-event-during-paleoproterozoic",
+      "from": "event-great-oxidation-event",
+      "to": "period-paleoproterozoic",
+      "type": "during",
+      "directionality": "directed",
+      "label": "Early in",
+      "sourceIds": [
+        "src-poulton-2021-oxygenation-delay"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-protosterol-biota-during-proterozoic",
+      "from": "event-protosterol-biota",
+      "to": "period-proterozoic",
+      "type": "during",
+      "directionality": "directed",
+      "label": "In the middle of",
+      "sourceIds": [
+        "src-brocks-2023-lost-world"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-tonian-transformation-during-tonian",
+      "from": "event-tonian-transformation",
+      "to": "period-tonian",
+      "type": "during",
+      "directionality": "directed",
+      "label": "In",
+      "sourceIds": [
+        "src-brocks-2023-lost-world"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-first-oceans-during-hadean",
+      "from": "event-first-oceans",
+      "to": "period-hadean",
+      "type": "during",
+      "directionality": "directed",
+      "label": "Already in",
+      "note": "Inferred from the chemistry of zircon grains; how long such oceans lasted is not known.",
+      "sourceIds": [
+        "src-uwmadison-oldest-crust-2014"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-jack-hills-zircons-found-took-place-in-western-australia",
+      "from": "event-jack-hills-zircons-found",
+      "to": "region-western-australia",
+      "type": "tookPlaceIn",
+      "directionality": "directed",
+      "label": "In",
+      "sourceIds": [
+        "src-nasa-ancient-crystals-earlier-ocean"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-strelley-pool-report-took-place-in-strelley-pool",
+      "from": "event-strelley-pool-report-2009",
+      "to": "place-strelley-pool",
+      "type": "tookPlaceIn",
+      "directionality": "directed",
+      "label": "About finds at",
+      "sourceIds": [
+        "src-nasa-astrobiology-greenland"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-isua-claim-took-place-in-isua",
+      "from": "event-isua-stromatolite-claim-2016",
+      "to": "region-isua-supracrustal-belt",
+      "type": "tookPlaceIn",
+      "directionality": "directed",
+      "label": "About an outcrop of",
+      "sourceIds": [
+        "src-nasa-astrobiology-greenland"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-isua-field-meeting-took-place-in-isua",
+      "from": "event-isua-field-meeting-2019",
+      "to": "region-isua-supracrustal-belt",
+      "type": "tookPlaceIn",
+      "directionality": "directed",
+      "label": "At",
+      "sourceIds": [
+        "src-nasa-astrobiology-greenland"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    }
+  ],
+  "events": [],
+  "media": []
+}
