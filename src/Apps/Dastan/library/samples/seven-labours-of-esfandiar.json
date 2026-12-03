@@ -581,7 +581,7 @@
       ]
     },
     {
-      "id": "character-homay",
+      "id": "character-homay-sister-of-esfandiar",
       "type": "Character",
       "kinds": [
         "royal"
@@ -794,7 +794,7 @@
     {
       "id": "relation-03",
       "from": "character-esfandiar",
-      "to": "character-homay",
+      "to": "character-homay-sister-of-esfandiar",
       "type": "siblingOf",
       "label": "Brother and sister",
       "sourceIds": [
@@ -1320,7 +1320,7 @@
       },
       "entityAssociations": [
         {
-          "entityId": "character-homay",
+          "entityId": "character-homay-sister-of-esfandiar",
           "role": "sister who knows him",
           "presence": "acts_in_selected_scenes"
         },
@@ -1425,7 +1425,7 @@
           "presence": "acts_in_selected_scenes"
         },
         {
-          "entityId": "character-homay",
+          "entityId": "character-homay-sister-of-esfandiar",
           "role": "freed sister",
           "presence": "acts_in_selected_scenes"
         },
@@ -1511,7 +1511,7 @@
           "presence": "acts_in_selected_scenes"
         },
         {
-          "entityId": "character-homay",
+          "entityId": "character-homay-sister-of-esfandiar",
           "role": "sister brought home",
           "presence": "acts_in_selected_scenes"
         },

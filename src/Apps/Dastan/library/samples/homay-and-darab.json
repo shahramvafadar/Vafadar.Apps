@@ -409,10 +409,10 @@
         "king"
       ],
       "label": "Bahman",
-      "summary": "The son of Esfandiar, who takes his grandfather’s throne and sets out to avenge his father on the house of Rostam; the poem also calls him Ardashir.",
+      "summary": "The son of Esfandiar, who takes his grandfather’s throne and sets out to avenge his father on the house of Rostam.",
       "sourceIds": [
         "src-ganjoor-bahman-s01",
-        "src-ganjoor-bahman-s03"
+        "src-ganjoor-bahman-s02"
       ],
       "spoilerLevel": 0,
       "names": [
@@ -422,7 +422,8 @@
           "kind": "alternative",
           "sourceIds": [
             "src-ganjoor-bahman-s03"
-          ]
+          ],
+          "spoilerLevel": 1
         }
       ],
       "facts": [
