@@ -1,0 +1,1826 @@
+{
+  "schemaVersion": "dastan-pilot-0.2",
+  "datasetId": "frozen-earth",
+  "worldId": "world-frozen-earth",
+  "documentVersion": "0.1",
+  "preparedAt": "2026-12-03",
+  "status": "draft",
+  "subjectId": "subject-frozen-earth",
+  "topic": "life",
+  "language": "en",
+  "spoilerPolicy": {
+    "kind": "minimum_reader_progress_level",
+    "levels": [
+      {
+        "level": 0,
+        "label": "Everything"
+      }
+    ],
+    "defaultLevel": 0
+  },
+  "publication": {
+    "state": "published_revision",
+    "localDemoAllowed": true,
+    "publicReleaseApproved": true,
+    "revision": {
+      "number": 1,
+      "publishedAt": "2026-12-03"
+    },
+    "history": [
+      {
+        "number": 1,
+        "publishedAt": "2026-12-03",
+        "note": "The first publication, on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement.",
+        "changes": []
+      }
+    ]
+  },
+  "inputContract": {
+    "rawDatasetPubliclyServable": false,
+    "reviewerFilesPubliclyServable": false
+  },
+  "sources": [
+    {
+      "id": "src-ics-chart-2026-06",
+      "title": "International Chronostratigraphic Chart, v 2026/06 – International Commission on Stratigraphy",
+      "url": "https://stratigraphy.org/ICSchart/ChronostratChart2026-06.pdf",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0,
+      "passageLocator": "The numerical ages (Ma) of the bases of the Paleoproterozoic (2500), the Cryogenian (~720), the Ediacaran (~635), the Hirnantian (445.2 ±0.9), the Silurian (443.1 ±0.9) and the Quaternary (2.58).",
+      "authors": [
+        "K.M. Cohen",
+        "N. Car"
+      ]
+    },
+    {
+      "id": "src-britannica-cryogenian-period",
+      "title": "Cryogenian Period – Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/science/Cryogenian-Period",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0,
+      "authors": [
+        "John P. Rafferty"
+      ],
+      "updatedAt": "2026-10-21"
+    },
+    {
+      "id": "src-britannica-snowball-earth-hypothesis",
+      "title": "Snowball Earth hypothesis – Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/science/Snowball-Earth-hypothesis",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0,
+      "authors": [
+        "Britannica Editors"
+      ],
+      "updatedAt": "2026-10-15"
+    },
+    {
+      "id": "src-springer-huronian-glaciation",
+      "title": "Huronian Glaciation – Encyclopedia of Astrobiology, Springer",
+      "url": "https://link.springer.com/referenceworkentry/10.1007/978-3-642-27833-4_742-4",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0,
+      "passageLocator": "The openly shown definition, the opening of its history and its references; the rest of the entry is subscription content and was not read.",
+      "authors": [
+        "Andrey Bekker"
+      ]
+    },
+    {
+      "id": "src-pu-2022-franklin-sturtian",
+      "title": "Emplacement of the Franklin large igneous province and initiation of the Sturtian Snowball Earth – Science Advances 8(47), 2022 (open access copy at the University of Victoria)",
+      "url": "https://dspace.library.uvic.ca/server/api/core/bitstreams/d943da18-5290-4db1-bcc7-fea06442eef4/content",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0,
+      "passageLocator": "Abstract and introduction.",
+      "authors": [
+        "Judy P. Pu",
+        "Francis A. Macdonald",
+        "Mark D. Schmitz",
+        "Robert H. Rainbird",
+        "Wouter Bleeker",
+        "Barra A. Peak",
+        "Rebecca M. Flowers",
+        "Paul F. Hoffman",
+        "Matthew Rioux",
+        "Michael A. Hamilton"
+      ],
+      "publishedAt": "2022-11-23"
+    },
+    {
+      "id": "src-uw-cap-carbonates-2024",
+      "title": "Explaining dramatic planetwide changes after world’s last ‘Snowball Earth’ event – UW News, University of Washington",
+      "url": "https://www.washington.edu/news/2024/09/18/explaining-dramatic-planetwide-changes-after-worlds-last-snowball-earth-event/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0,
+      "publishedAt": "2024-09-18"
+    },
+    {
+      "id": "src-le-heron-2016-hirnantian-sahara",
+      "title": "The Hirnantian glacial landsystem of the Sahara: a meltwater-dominated system – Atlas of Submarine Glacial Landforms, Geological Society Memoir 46 (copy at the University of Chicago)",
+      "url": "https://sseh.uchicago.edu/doc/Le_Heron_Atlas_of_Submarine_Glacial_Landforms_2016.pdf",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0,
+      "authors": [
+        "D. P. Le Heron"
+      ]
+    },
+    {
+      "id": "src-rosa-isbell-late-paleozoic-glaciation",
+      "title": "Late Paleozoic Glaciation – Encyclopedia of Geology, 2nd edition (NSF Public Access Repository)",
+      "url": "https://par.nsf.gov/servlets/purl/10227558",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0,
+      "passageLocator": "Introduction and the section on Africa.",
+      "authors": [
+        "Eduardo L. M. Rosa",
+        "John L. Isbell"
+      ]
+    },
+    {
+      "id": "src-britannica-pleistocene-epoch",
+      "title": "Pleistocene Epoch – Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/science/Pleistocene-Epoch",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0,
+      "passageLocator": "The introduction and the sections on the marine oxygen isotope record, loess-paleosol records and glacial records.",
+      "authors": [
+        "W. Hilton Johnson"
+      ],
+      "updatedAt": "2026-11-22"
+    },
+    {
+      "id": "src-usgs-last-glacial-maximum",
+      "title": "The last glacial maximum – U.S. Geological Survey (record of Clark et al., Science, 2009)",
+      "url": "https://www.usgs.gov/publications/last-glacial-maximum",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0,
+      "authors": [
+        "P.U. Clark",
+        "A.S. Dyke",
+        "J.D. Shakun",
+        "A.E. Carlson",
+        "J. Clark",
+        "B. Wohlfarth",
+        "J.X. Mitrovica",
+        "S.W. Hostetler",
+        "A.M. McCabe"
+      ],
+      "publishedAt": "2009-01-01"
+    }
+  ],
+  "entities": [
+    {
+      "spoilerLevel": 0,
+      "id": "subject-frozen-earth",
+      "type": "Concept",
+      "kinds": [
+        "topic"
+      ],
+      "label": "Frozen Earth",
+      "summary": "The great glaciations of the Earth’s history as the sources date and name them: the Huronian of the Paleoproterozoic, the Sturtian and Marinoan of the Cryogenian, the glaciation at the end of the Ordovician, the long ice age of the late Paleozoic and the glacial cycles of the Pleistocene down to the Last Glacial Maximum. They were not all one kind of event: some reached the Equator, others covered polar continents or came and went in cycles.",
+      "sourceIds": [
+        "src-springer-huronian-glaciation",
+        "src-pu-2022-franklin-sturtian",
+        "src-le-heron-2016-hirnantian-sahara",
+        "src-rosa-isbell-late-paleozoic-glaciation",
+        "src-britannica-pleistocene-epoch"
+      ],
+      "facts": [
+        {
+          "fact": "field",
+          "text": "Earth history and the history of its climate"
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "period-proterozoic",
+      "type": "Period",
+      "kinds": [
+        "geologicPeriod"
+      ],
+      "label": "The Proterozoic Eon",
+      "summary": "The third eon on the chart, from 2500 million years ago to the beginning of the Cambrian at 538.8 ± 0.6 million years ago. Oxygen rose in the air early in it, and the first chemical traces of cells with a nucleus fall in its middle part.",
+      "sourceIds": [
+        "src-ics-chart-2026-06"
+      ],
+      "facts": [
+        {
+          "fact": "began",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "age",
+              "value": 2500,
+              "unit": "millionYears"
+            },
+            "sourceText": "2500"
+          },
+          "sourceIds": [
+            "src-ics-chart-2026-06"
+          ]
+        },
+        {
+          "fact": "ended",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "age",
+              "value": 539.4,
+              "unit": "millionYears"
+            },
+            "latest": {
+              "frame": "age",
+              "value": 538.2,
+              "unit": "millionYears"
+            },
+            "sourceText": "538.8 ±0.6"
+          },
+          "sourceIds": [
+            "src-ics-chart-2026-06"
+          ]
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "period-paleoproterozoic",
+      "type": "Period",
+      "kinds": [
+        "geologicPeriod"
+      ],
+      "label": "The Paleoproterozoic Era",
+      "summary": "The first era of the Proterozoic, from 2500 to 1600 million years ago; the rise of oxygen in the air falls in its early part.",
+      "sourceIds": [
+        "src-ics-chart-2026-06"
+      ],
+      "facts": [
+        {
+          "fact": "began",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "age",
+              "value": 2500,
+              "unit": "millionYears"
+            },
+            "sourceText": "2500"
+          },
+          "sourceIds": [
+            "src-ics-chart-2026-06"
+          ]
+        },
+        {
+          "fact": "ended",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "age",
+              "value": 1600,
+              "unit": "millionYears"
+            },
+            "sourceText": "1600"
+          },
+          "sourceIds": [
+            "src-ics-chart-2026-06"
+          ]
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "period-cryogenian",
+      "type": "Period",
+      "kinds": [
+        "geologicPeriod"
+      ],
+      "label": "The Cryogenian Period",
+      "summary": "The second period of the Neoproterozoic, from about 720 to about 635 million years ago on the chart; both of its boundaries are given only as approximate numbers. Its name refers to ice: two long glaciations, the Sturtian and the Marinoan, fill most of it. Its beginning was set at the onset of the first glaciation after 750 million years ago.",
+      "sourceIds": [
+        "src-ics-chart-2026-06",
+        "src-britannica-cryogenian-period"
+      ],
+      "facts": [
+        {
+          "fact": "began",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "age",
+              "value": 720,
+              "unit": "millionYears",
+              "approximate": true
+            },
+            "sourceText": "~ 720"
+          },
+          "sourceIds": [
+            "src-ics-chart-2026-06"
+          ]
+        },
+        {
+          "fact": "ended",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "age",
+              "value": 635,
+              "unit": "millionYears",
+              "approximate": true
+            },
+            "sourceText": "~ 635"
+          },
+          "sourceIds": [
+            "src-ics-chart-2026-06"
+          ]
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "period-hirnantian",
+      "type": "Period",
+      "kinds": [
+        "geologicPeriod"
+      ],
+      "label": "The Hirnantian Age",
+      "summary": "The last age of the Ordovician on the chart, from 445.2 ± 0.9 to 443.1 ± 0.9 million years ago, when the Silurian begins.",
+      "sourceIds": [
+        "src-ics-chart-2026-06"
+      ],
+      "facts": [
+        {
+          "fact": "began",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "age",
+              "value": 446.1,
+              "unit": "millionYears"
+            },
+            "latest": {
+              "frame": "age",
+              "value": 444.3,
+              "unit": "millionYears"
+            },
+            "sourceText": "445.2 ±0.9"
+          },
+          "sourceIds": [
+            "src-ics-chart-2026-06"
+          ]
+        },
+        {
+          "fact": "ended",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "age",
+              "value": 444,
+              "unit": "millionYears"
+            },
+            "latest": {
+              "frame": "age",
+              "value": 442.2,
+              "unit": "millionYears"
+            },
+            "sourceText": "443.1 ±0.9"
+          },
+          "sourceIds": [
+            "src-ics-chart-2026-06"
+          ]
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "period-quaternary",
+      "type": "Period",
+      "kinds": [
+        "geologicPeriod"
+      ],
+      "label": "The Quaternary Period",
+      "summary": "The present period of the Earth’s history, which began 2.58 million years ago on the chart and is made of two epochs, the Pleistocene and the Holocene.",
+      "sourceIds": [
+        "src-ics-chart-2026-06",
+        "src-britannica-pleistocene-epoch"
+      ],
+      "facts": [
+        {
+          "fact": "began",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "age",
+              "value": 2.58,
+              "unit": "millionYears"
+            },
+            "sourceText": "2.58"
+          },
+          "sourceIds": [
+            "src-ics-chart-2026-06"
+          ]
+        },
+        {
+          "fact": "ended",
+          "time": {
+            "kind": "inapplicable"
+          }
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "period-pleistocene",
+      "type": "Period",
+      "kinds": [
+        "geologicPeriod"
+      ],
+      "label": "The Pleistocene Epoch",
+      "summary": "The first and longer epoch of the Quaternary, from 2.58 million years ago on the chart to 11,700 years ago. Its base, at the base of the Gelasian Stage, was moved to this earlier point in 2009 after glaciers were found to have formed before the earlier boundary of about 1.8 million years.",
+      "sourceIds": [
+        "src-ics-chart-2026-06",
+        "src-britannica-pleistocene-epoch"
+      ],
+      "facts": [
+        {
+          "fact": "began",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "age",
+              "value": 2.58,
+              "unit": "millionYears"
+            },
+            "sourceText": "2.58"
+          },
+          "sourceIds": [
+            "src-ics-chart-2026-06"
+          ]
+        },
+        {
+          "fact": "ended",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "age",
+              "value": 11700,
+              "unit": "years"
+            },
+            "sourceText": "11,700 years ago"
+          },
+          "sourceIds": [
+            "src-britannica-pleistocene-epoch"
+          ]
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "period-huronian-glaciation",
+      "type": "Period",
+      "kinds": [
+        "glaciation"
+      ],
+      "label": "The Huronian glaciation",
+      "summary": "The oldest known series of long glaciations that reached far across the Earth, between 2.45 and 2.22 billion years ago, at the time oxygen rose in the air. Three ice ages, the classical Huronian, fall between about 2.45 and 2.32 billion years ago; a fourth, so far known only in South Africa, is about 2.22 billion years old. Glaciers then covered continents and reached the sea at low latitudes. It is a series of events, not one freeze.",
+      "sourceIds": [
+        "src-springer-huronian-glaciation"
+      ],
+      "facts": [
+        {
+          "fact": "began",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "age",
+              "value": 2.45,
+              "unit": "billionYears"
+            },
+            "sourceText": "between 2.45 and 2.22 Ga"
+          },
+          "sourceIds": [
+            "src-springer-huronian-glaciation"
+          ]
+        },
+        {
+          "fact": "ended",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "age",
+              "value": 2.22,
+              "unit": "billionYears"
+            },
+            "sourceText": "between 2.45 and 2.22 Ga"
+          },
+          "sourceIds": [
+            "src-springer-huronian-glaciation"
+          ]
+        }
+      ],
+      "dated": [
+        {
+          "key": "dated-huronian-classical-ice-ages",
+          "label": "The three classical Huronian ice ages",
+          "summary": "The span within which the three ice ages of the Huronian Supergroup are bracketed.",
+          "time": {
+            "kind": "period",
+            "start": {
+              "state": "known",
+              "at": {
+                "frame": "age",
+                "value": 2.45,
+                "unit": "billionYears",
+                "approximate": true
+              }
+            },
+            "end": {
+              "state": "known",
+              "at": {
+                "frame": "age",
+                "value": 2.32,
+                "unit": "billionYears"
+              }
+            },
+            "continuity": "notAsserted",
+            "sourceText": "bracketed in time between ~2.45 and 2.32 Ga"
+          },
+          "sourceIds": [
+            "src-springer-huronian-glaciation"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "reviewed",
+          "review": {
+            "by": "Shahram Vafadar",
+            "on": "2026-12-03",
+            "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+          }
+        },
+        {
+          "key": "dated-huronian-fourth-event",
+          "label": "The fourth event, in South Africa",
+          "summary": "A later glaciation of the series, recognized so far only in South Africa.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "age",
+              "value": 2.22,
+              "unit": "billionYears",
+              "approximate": true
+            },
+            "sourceText": "~2.22 Ga in age"
+          },
+          "sourceIds": [
+            "src-springer-huronian-glaciation"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "reviewed",
+          "review": {
+            "by": "Shahram Vafadar",
+            "on": "2026-12-03",
+            "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+          }
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "period-sturtian-glaciation",
+      "type": "Period",
+      "kinds": [
+        "glaciation"
+      ],
+      "label": "The Sturtian glaciation",
+      "summary": "The first and longer of the two global glaciations of the Cryogenian, from about 717 to about 659 million years ago, when ice reached sea level near the Equator. Its onset is dated between 717.4 ± 0.2 and 716.9 ± 0.4 million years ago, about a million years after the Franklin sills were emplaced; what set it off is still debated.",
+      "sourceIds": [
+        "src-pu-2022-franklin-sturtian",
+        "src-britannica-cryogenian-period"
+      ],
+      "facts": [
+        {
+          "fact": "began",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "age",
+              "value": 717,
+              "unit": "millionYears",
+              "approximate": true
+            },
+            "sourceText": "~717"
+          },
+          "sourceIds": [
+            "src-pu-2022-franklin-sturtian"
+          ]
+        },
+        {
+          "fact": "ended",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "age",
+              "value": 659,
+              "unit": "millionYears",
+              "approximate": true
+            },
+            "sourceText": "659 Ma ago"
+          },
+          "sourceIds": [
+            "src-pu-2022-franklin-sturtian"
+          ]
+        }
+      ],
+      "dated": [
+        {
+          "key": "dated-sturtian-onset",
+          "label": "Onset of widespread glaciation",
+          "summary": "The tightest constraint the study cites on when steady ice margins were established.",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "age",
+              "value": 717.6,
+              "unit": "millionYears"
+            },
+            "latest": {
+              "frame": "age",
+              "value": 716.5,
+              "unit": "millionYears"
+            },
+            "sourceText": "between 717.4 ± 0.2 and 716.9 ± 0.4 Ma"
+          },
+          "sourceIds": [
+            "src-pu-2022-franklin-sturtian"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "reviewed",
+          "review": {
+            "by": "Shahram Vafadar",
+            "on": "2026-12-03",
+            "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+          }
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "period-marinoan-glaciation",
+      "type": "Period",
+      "kinds": [
+        "glaciation"
+      ],
+      "label": "The Marinoan glaciation",
+      "summary": "The second global glaciation of the Cryogenian, after a short interglacial. Its beginning is only bounded – more than 639 million years ago – and it ended about 635 million years ago, at the end of the period. Cap carbonates lie on its glacial deposits.",
+      "sourceIds": [
+        "src-pu-2022-franklin-sturtian",
+        "src-britannica-cryogenian-period",
+        "src-uw-cap-carbonates-2024"
+      ],
+      "facts": [
+        {
+          "fact": "began",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "ended",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "age",
+              "value": 635,
+              "unit": "millionYears"
+            },
+            "sourceText": "635 Ma ago"
+          },
+          "sourceIds": [
+            "src-pu-2022-franklin-sturtian"
+          ]
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "period-hirnantian-glaciation",
+      "type": "Period",
+      "kinds": [
+        "glaciation"
+      ],
+      "label": "The Hirnantian glaciation",
+      "summary": "The glaciation at the end of the Ordovician, when the western part of Gondwana lay over the South Pole and ice sheets spread across North Africa and Arabia. It was no single advance: the landforms of the Sahara record several advances and retreats of the ice.",
+      "sourceIds": [
+        "src-le-heron-2016-hirnantian-sahara"
+      ],
+      "dated": [
+        {
+          "key": "dated-hirnantian-ice-expansion",
+          "label": "Ice sheets over North Africa",
+          "summary": "The age the study gives for the Hirnantian, in which the ice sheets expanded; a rounded figure for an age that lasted about two million years.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "age",
+              "value": 443,
+              "unit": "millionYears"
+            },
+            "sourceText": "During the Hirnantian (443 Ma)"
+          },
+          "sourceIds": [
+            "src-le-heron-2016-hirnantian-sahara"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "reviewed",
+          "review": {
+            "by": "Shahram Vafadar",
+            "on": "2026-12-03",
+            "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+          }
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "period-late-paleozoic-ice-age",
+      "type": "Period",
+      "kinds": [
+        "glaciation"
+      ],
+      "label": "The Late Paleozoic Ice Age",
+      "summary": "The longest, most severe and most widespread icehouse of the Phanerozoic, from the latest Devonian, 362 million years ago, through the Carboniferous to the early late Permian, 256 million years ago, while Gondwana drifted across the South Pole. It was not one lasting ice sheet but many glacial episodes of millions of years, alternating with times of little or no ice; the peak came in the early Permian.",
+      "sourceIds": [
+        "src-rosa-isbell-late-paleozoic-glaciation"
+      ],
+      "names": [
+        {
+          "name": "Gondwana Glaciation",
+          "language": "en",
+          "kind": "alternative",
+          "sourceIds": [
+            "src-rosa-isbell-late-paleozoic-glaciation"
+          ]
+        },
+        {
+          "name": "LPIA",
+          "language": "en",
+          "kind": "abbreviation",
+          "sourceIds": [
+            "src-rosa-isbell-late-paleozoic-glaciation"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "fact": "began",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "age",
+              "value": 362,
+              "unit": "millionYears"
+            },
+            "sourceText": "started in the latest Devonian (362 Ma)"
+          },
+          "sourceIds": [
+            "src-rosa-isbell-late-paleozoic-glaciation"
+          ]
+        },
+        {
+          "fact": "ended",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "age",
+              "value": 256,
+              "unit": "millionYears"
+            },
+            "sourceText": "ended in the early late Permian (256 Ma)"
+          },
+          "sourceIds": [
+            "src-rosa-isbell-late-paleozoic-glaciation"
+          ]
+        }
+      ],
+      "dated": [
+        {
+          "key": "dated-late-paleozoic-ice-age-length",
+          "label": "Length of the icehouse",
+          "summary": "The time from the first to the last icehouse conditions the encyclopedia gives.",
+          "quantity": {
+            "value": 106000000,
+            "unit": "years"
+          },
+          "sourceIds": [
+            "src-rosa-isbell-late-paleozoic-glaciation"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "reviewed",
+          "review": {
+            "by": "Shahram Vafadar",
+            "on": "2026-12-03",
+            "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+          }
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "period-pleistocene-glaciations",
+      "type": "Period",
+      "kinds": [
+        "glaciation"
+      ],
+      "label": "The Pleistocene glaciations",
+      "summary": "The ice sheets that formed again and again on the continents in the Pleistocene, the “Great Ice Age”: about 17 glacial episodes alternated with 17 interglacials, and in the last 730,000 years the cycles lasted about 100,000 years each. They began at different times in different regions – the first major glaciation of the North Atlantic about 2.4 million years ago, the first to cover wide areas of North America and Eurasia about 850,000 years ago.",
+      "sourceIds": [
+        "src-britannica-pleistocene-epoch"
+      ],
+      "dated": [
+        {
+          "key": "dated-first-north-atlantic-glaciation",
+          "label": "First major glaciation of the North Atlantic",
+          "summary": "As an isotopic record from that region suggests; it is not the start of glaciation everywhere.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "age",
+              "value": 2.4,
+              "unit": "millionYears",
+              "approximate": true
+            },
+            "sourceText": "about 2,400,000 years ago"
+          },
+          "sourceIds": [
+            "src-britannica-pleistocene-epoch"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "reviewed",
+          "review": {
+            "by": "Shahram Vafadar",
+            "on": "2026-12-03",
+            "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+          }
+        },
+        {
+          "key": "dated-first-extensive-northern-glaciation",
+          "label": "First glaciation over wide areas of North America and Eurasia",
+          "summary": "During oxygen isotope stage 22, as the same record suggests.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "age",
+              "value": 850000,
+              "unit": "years",
+              "approximate": true
+            },
+            "sourceText": "about 850,000 years ago"
+          },
+          "sourceIds": [
+            "src-britannica-pleistocene-epoch"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "reviewed",
+          "review": {
+            "by": "Shahram Vafadar",
+            "on": "2026-12-03",
+            "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+          }
+        },
+        {
+          "key": "dated-pleistocene-glacial-episodes",
+          "label": "Number of glacial episodes",
+          "summary": "Glacial episodes of the whole Pleistocene, each followed by an interglacial.",
+          "quantity": {
+            "value": 17,
+            "unit": "count",
+            "approximate": true
+          },
+          "sourceIds": [
+            "src-britannica-pleistocene-epoch"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "reviewed",
+          "review": {
+            "by": "Shahram Vafadar",
+            "on": "2026-12-03",
+            "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+          }
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "period-last-glacial-maximum",
+      "type": "Period",
+      "kinds": [
+        "glaciation"
+      ],
+      "label": "The Last Glacial Maximum",
+      "summary": "The time when nearly all ice sheets and mountain glaciers stood at their greatest extent of the last glacial cycle, from 26.5 thousand years ago to 19 or 20 thousand years ago. It is a span drawn from thousands of dated samples, not one moment for the whole world: the ice grew to it over thousands of years, and it ended at different times in different places – in the Northern Hemisphere 19 to 20 thousand years ago, in West Antarctica 14 to 15 thousand years ago.",
+      "sourceIds": [
+        "src-usgs-last-glacial-maximum",
+        "src-britannica-pleistocene-epoch"
+      ],
+      "names": [
+        {
+          "name": "LGM",
+          "language": "en",
+          "kind": "abbreviation",
+          "sourceIds": [
+            "src-usgs-last-glacial-maximum"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "fact": "began",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "age",
+              "value": 26.5,
+              "unit": "thousandYears"
+            },
+            "sourceText": "from 26.5 ka"
+          },
+          "sourceIds": [
+            "src-usgs-last-glacial-maximum"
+          ]
+        },
+        {
+          "fact": "ended",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "age",
+              "value": 20,
+              "unit": "thousandYears"
+            },
+            "latest": {
+              "frame": "age",
+              "value": 19,
+              "unit": "thousandYears"
+            },
+            "sourceText": "to 19 to 20 ka"
+          },
+          "sourceIds": [
+            "src-usgs-last-glacial-maximum"
+          ]
+        }
+      ],
+      "dated": [
+        {
+          "key": "dated-lgm-ice-growth",
+          "label": "Growth of the ice sheets to their maximum",
+          "summary": "The time over which the ice sheets grew to their greatest extent, as the study dates it.",
+          "time": {
+            "kind": "period",
+            "start": {
+              "state": "known",
+              "at": {
+                "frame": "age",
+                "value": 33,
+                "unit": "thousandYears"
+              }
+            },
+            "end": {
+              "state": "known",
+              "at": {
+                "frame": "age",
+                "value": 26.5,
+                "unit": "thousandYears"
+              }
+            },
+            "continuity": "notAsserted",
+            "sourceText": "between 33.0 and 26.5 ka"
+          },
+          "sourceIds": [
+            "src-usgs-last-glacial-maximum"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "reviewed",
+          "review": {
+            "by": "Shahram Vafadar",
+            "on": "2026-12-03",
+            "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+          }
+        },
+        {
+          "key": "dated-northern-deglaciation-onset",
+          "label": "Onset of deglaciation in the Northern Hemisphere",
+          "summary": "Brought on, the study finds, by rising northern summer sunlight.",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "age",
+              "value": 20,
+              "unit": "thousandYears"
+            },
+            "latest": {
+              "frame": "age",
+              "value": 19,
+              "unit": "thousandYears"
+            },
+            "sourceText": "19 to 20 ka"
+          },
+          "sourceIds": [
+            "src-usgs-last-glacial-maximum"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "reviewed",
+          "review": {
+            "by": "Shahram Vafadar",
+            "on": "2026-12-03",
+            "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+          }
+        },
+        {
+          "key": "dated-west-antarctic-deglaciation-onset",
+          "label": "Onset of deglaciation of the West Antarctic Ice Sheet",
+          "summary": "Some five thousand years later than in the north.",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "age",
+              "value": 15,
+              "unit": "thousandYears"
+            },
+            "latest": {
+              "frame": "age",
+              "value": 14,
+              "unit": "thousandYears"
+            },
+            "sourceText": "between 14 and 15 ka"
+          },
+          "sourceIds": [
+            "src-usgs-last-glacial-maximum"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "reviewed",
+          "review": {
+            "by": "Shahram Vafadar",
+            "on": "2026-12-03",
+            "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+          }
+        },
+        {
+          "key": "dated-laurentide-southern-margin-maximum",
+          "label": "Southern margin of the North American ice sheet at its maximum",
+          "summary": "A regional maximum in the United States and Canada, later than the beginning of the global span.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "age",
+              "value": 18000,
+              "unit": "years",
+              "approximate": true
+            },
+            "sourceText": "about 18,000 years ago"
+          },
+          "sourceIds": [
+            "src-britannica-pleistocene-epoch"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "reviewed",
+          "review": {
+            "by": "Shahram Vafadar",
+            "on": "2026-12-03",
+            "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+          }
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "concept-snowball-earth-hypothesis",
+      "type": "Concept",
+      "kinds": [
+        "idea"
+      ],
+      "label": "The Snowball Earth hypothesis",
+      "summary": "A hypothesis, first proposed by the geobiologist J. L. Kirschvink, that the Earth’s oceans and lands were covered by ice from the poles to the Equator during at least two extreme cold events between 2.4 billion and 580 million years ago. It rests on rocks formed with ice near the ancient Equator, as their magnetism shows; how the Earth thawed and how life survived are open questions, and a competing “Slushball Earth” hypothesis allows thin ice or open water in places.",
+      "sourceIds": [
+        "src-britannica-snowball-earth-hypothesis",
+        "src-britannica-cryogenian-period"
+      ],
+      "facts": [
+        {
+          "fact": "field",
+          "text": "Geology and climatology"
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "concept-marine-oxygen-isotope-record",
+      "type": "Concept",
+      "kinds": [
+        "observation"
+      ],
+      "label": "The marine oxygen isotope record",
+      "summary": "The ratio of oxygen-18 to oxygen-16 in the shells of microfossils from long cores of the sea floor. Ice sheets store water poor in oxygen-18, so shells formed in a glaciation are richer in it: the record is mainly a record of ice on the continents, continuous where the land’s record has gaps, and the standard to which other records of the Pleistocene are matched. Glacials have even stage numbers, interglacials odd ones; the Holocene is stage 1.",
+      "sourceIds": [
+        "src-britannica-pleistocene-epoch"
+      ],
+      "facts": [
+        {
+          "fact": "field",
+          "text": "Paleoclimatology"
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "event-franklin-lip-emplacement",
+      "type": "Event",
+      "kinds": [
+        "eruption"
+      ],
+      "label": "The Franklin large igneous province",
+      "summary": "One of the largest outpourings of magma in the geological record, emplaced near the ancient Equator in what is now Arctic Canada. Its sills were emplaced quickly, between 719.86 ± 0.21 and 718.61 ± 0.30 million years ago, 0.9 to 1.6 million years before the onset of the Sturtian glaciation; weathering of its rock drawing carbon dioxide from the air is one proposed cause of that glaciation, not an established one.",
+      "sourceIds": [
+        "src-pu-2022-franklin-sturtian",
+        "src-britannica-cryogenian-period"
+      ],
+      "facts": [
+        {
+          "fact": "happened",
+          "time": {
+            "kind": "period",
+            "start": {
+              "state": "between",
+              "earliest": {
+                "frame": "age",
+                "value": 720.07,
+                "unit": "millionYears"
+              },
+              "latest": {
+                "frame": "age",
+                "value": 719.65,
+                "unit": "millionYears"
+              }
+            },
+            "end": {
+              "state": "between",
+              "earliest": {
+                "frame": "age",
+                "value": 718.91,
+                "unit": "millionYears"
+              },
+              "latest": {
+                "frame": "age",
+                "value": 718.31,
+                "unit": "millionYears"
+              }
+            },
+            "continuity": "notAsserted",
+            "sourceText": "between 719.86 ± 0.21 and 718.61 ± 0.30 Ma ago"
+          },
+          "sourceIds": [
+            "src-pu-2022-franklin-sturtian"
+          ]
+        },
+        {
+          "fact": "where",
+          "entityId": "region-arctic-canada",
+          "sourceIds": [
+            "src-pu-2022-franklin-sturtian"
+          ]
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "event-huronian-deposits-recognized",
+      "type": "Event",
+      "kinds": [
+        "discovery"
+      ],
+      "label": "Coleman recognizes the Huronian glacial deposits",
+      "summary": "Research, not deep time: the geologist Coleman first recognized glacial deposits in the Huronian Basin of Ontario, the rocks from which the Huronian glaciation takes its name.",
+      "sourceIds": [
+        "src-springer-huronian-glaciation"
+      ],
+      "facts": [
+        {
+          "fact": "happened",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1907
+            },
+            "sourceText": "Coleman ( 1907 )"
+          },
+          "sourceIds": [
+            "src-springer-huronian-glaciation"
+          ]
+        },
+        {
+          "fact": "where",
+          "entityId": "region-ontario",
+          "sourceIds": [
+            "src-springer-huronian-glaciation"
+          ]
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "event-franklin-sills-dated-2022",
+      "type": "Event",
+      "kinds": [
+        "discovery"
+      ],
+      "label": "The Franklin sills dated",
+      "summary": "Research, not deep time: Pu and colleagues dated zircon and baddeleyite from the Franklin sills with high precision and placed their emplacement shortly before the onset of the Sturtian glaciation.",
+      "sourceIds": [
+        "src-pu-2022-franklin-sturtian"
+      ],
+      "facts": [
+        {
+          "fact": "happened",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 2022
+            },
+            "sourceText": "2022"
+          },
+          "sourceIds": [
+            "src-pu-2022-franklin-sturtian"
+          ]
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "subject-huronian-supergroup",
+      "type": "NaturalSubject",
+      "kinds": [
+        "rock"
+      ],
+      "label": "The Huronian Supergroup",
+      "summary": "The succession of rocks on the north shore of Lake Huron in Ontario, between Sault Ste. Marie, Sudbury and Cobalt, that holds the deposits of the classical Huronian ice ages and gives the glaciation its name.",
+      "sourceIds": [
+        "src-springer-huronian-glaciation"
+      ],
+      "facts": [
+        {
+          "fact": "field",
+          "text": "Stratigraphy"
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "subject-low-latitude-glacial-deposits",
+      "type": "NaturalSubject",
+      "kinds": [
+        "rock"
+      ],
+      "label": "Low-latitude glacial deposits",
+      "summary": "Glacial deposits and other rocks of the Cryogenian that formed in the presence of ice near the Equator of that time, as their sediments and their magnetism show. They are the chief evidence that the Sturtian and Marinoan ice reached sea level in the tropics, the core of the Snowball Earth hypothesis.",
+      "sourceIds": [
+        "src-pu-2022-franklin-sturtian",
+        "src-britannica-cryogenian-period",
+        "src-britannica-snowball-earth-hypothesis"
+      ],
+      "facts": [
+        {
+          "fact": "field",
+          "text": "Sedimentology and paleomagnetism"
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "subject-cap-carbonates",
+      "type": "NaturalSubject",
+      "kinds": [
+        "rock"
+      ],
+      "label": "Cap carbonates",
+      "summary": "Layered limestones and dolomites of a distinct chemistry that lie as a “cap” directly on the glacial deposits of the last Snowball Earth. They are thought to have formed as the ice melted and the chemistry of air and sea changed sharply, and they are found in over 50 places, among them Death Valley, Namibia, Siberia, Ireland and Australia.",
+      "sourceIds": [
+        "src-uw-cap-carbonates-2024"
+      ],
+      "facts": [
+        {
+          "fact": "field",
+          "text": "Sedimentology and geochemistry"
+        }
+      ],
+      "dated": [
+        {
+          "key": "dated-cap-carbonates-record",
+          "label": "The time the rocks record",
+          "summary": "Cap carbonates keep clues to the air and the oceans of about this time, far beyond the reach of ice cores or tree rings.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "age",
+              "value": 640,
+              "unit": "millionYears",
+              "approximate": true
+            },
+            "sourceText": "about 640 million years ago"
+          },
+          "sourceIds": [
+            "src-uw-cap-carbonates-2024"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "reviewed",
+          "review": {
+            "by": "Shahram Vafadar",
+            "on": "2026-12-03",
+            "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+          }
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "subject-kalahari-manganese",
+      "type": "NaturalSubject",
+      "kinds": [
+        "rock"
+      ],
+      "label": "The Kalahari manganese ore",
+      "summary": "A 45-metre layer of manganese ore in the Kalahari Desert whose age matches the end of the Snowball Earth of 2.4 billion years ago; its deposition is thought to reflect the rapid change of climate as the ice melted.",
+      "sourceIds": [
+        "src-britannica-snowball-earth-hypothesis"
+      ],
+      "facts": [
+        {
+          "fact": "field",
+          "text": "Economic geology"
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "subject-saharan-hirnantian-deposits",
+      "type": "NaturalSubject",
+      "kinds": [
+        "rock"
+      ],
+      "label": "The Hirnantian glacial deposits of the Sahara",
+      "summary": "Glacial rocks and landforms of the end of the Ordovician around the Murzuq and Al Kufrah basins of Libya and elsewhere in the Sahara: striated pavements, glacial lineations, tunnel valleys and push moraines. The dry desert has kept them so well exposed that they are a classic record of an ancient ice sheet at the scale of a continent.",
+      "sourceIds": [
+        "src-le-heron-2016-hirnantian-sahara"
+      ],
+      "facts": [
+        {
+          "fact": "field",
+          "text": "Glacial sedimentology"
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "subject-dwyka-group",
+      "type": "NaturalSubject",
+      "kinds": [
+        "rock"
+      ],
+      "label": "The Dwyka Group",
+      "summary": "The glacial rocks of the main Karoo Basin of South Africa, the best known in Africa from the Late Paleozoic Ice Age, with equivalents in smaller basins of southern Africa such as in Namibia. When glaciation began there is poorly defined and disputed.",
+      "sourceIds": [
+        "src-rosa-isbell-late-paleozoic-glaciation"
+      ],
+      "facts": [
+        {
+          "fact": "field",
+          "text": "Stratigraphy"
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "region-ontario",
+      "type": "Region",
+      "kinds": [
+        "land"
+      ],
+      "label": "Ontario",
+      "summary": "The province of Canada on whose north shore of Lake Huron the Huronian Supergroup is exposed.",
+      "sourceIds": [
+        "src-springer-huronian-glaciation"
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "region-arctic-canada",
+      "type": "Region",
+      "kinds": [
+        "land"
+      ],
+      "label": "Arctic Canada",
+      "summary": "The northern lands of Canada, where the sills of the Franklin large igneous province are found.",
+      "sourceIds": [
+        "src-pu-2022-franklin-sturtian"
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "region-libya",
+      "type": "Region",
+      "kinds": [
+        "land"
+      ],
+      "label": "Libya",
+      "summary": "The country of the Sahara in whose Murzuq and Al Kufrah basins the Hirnantian glacial landforms are mapped.",
+      "sourceIds": [
+        "src-le-heron-2016-hirnantian-sahara"
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "region-south-africa",
+      "type": "Region",
+      "kinds": [
+        "land"
+      ],
+      "label": "South Africa",
+      "summary": "The country of the main Karoo Basin and its Dwyka Group.",
+      "sourceIds": [
+        "src-rosa-isbell-late-paleozoic-glaciation"
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "region-kalahari",
+      "type": "Region",
+      "kinds": [
+        "landscape"
+      ],
+      "label": "The Kalahari Desert",
+      "summary": "The desert of southern Africa where a thick layer of manganese ore of the age of the earliest Snowball Earth lies.",
+      "sourceIds": [
+        "src-britannica-snowball-earth-hypothesis"
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "region-namibia",
+      "type": "Region",
+      "kinds": [
+        "land"
+      ],
+      "label": "Namibia",
+      "summary": "A country of southern Africa, one of the places where cap carbonates are found.",
+      "sourceIds": [
+        "src-uw-cap-carbonates-2024"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "id": "relation-paleoproterozoic-part-of-proterozoic",
+      "from": "period-paleoproterozoic",
+      "to": "period-proterozoic",
+      "type": "partOf",
+      "directionality": "directed",
+      "label": "Part of",
+      "sourceIds": [
+        "src-ics-chart-2026-06"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-cryogenian-part-of-proterozoic",
+      "from": "period-cryogenian",
+      "to": "period-proterozoic",
+      "type": "partOf",
+      "directionality": "directed",
+      "label": "Part of",
+      "sourceIds": [
+        "src-ics-chart-2026-06"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-pleistocene-part-of-quaternary",
+      "from": "period-pleistocene",
+      "to": "period-quaternary",
+      "type": "partOf",
+      "directionality": "directed",
+      "label": "Part of",
+      "sourceIds": [
+        "src-britannica-pleistocene-epoch"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-huronian-glaciation-during-paleoproterozoic",
+      "from": "period-huronian-glaciation",
+      "to": "period-paleoproterozoic",
+      "type": "during",
+      "directionality": "directed",
+      "label": "In",
+      "note": "The entry places the series between 2.45 and 2.22 billion years ago, within the era of the chart; the era is named in its references.",
+      "sourceIds": [
+        "src-springer-huronian-glaciation"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-sturtian-glaciation-during-cryogenian",
+      "from": "period-sturtian-glaciation",
+      "to": "period-cryogenian",
+      "type": "during",
+      "directionality": "directed",
+      "label": "In",
+      "sourceIds": [
+        "src-pu-2022-franklin-sturtian"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-marinoan-glaciation-during-cryogenian",
+      "from": "period-marinoan-glaciation",
+      "to": "period-cryogenian",
+      "type": "during",
+      "directionality": "directed",
+      "label": "In",
+      "sourceIds": [
+        "src-pu-2022-franklin-sturtian"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-hirnantian-glaciation-during-hirnantian",
+      "from": "period-hirnantian-glaciation",
+      "to": "period-hirnantian",
+      "type": "during",
+      "directionality": "directed",
+      "label": "In",
+      "sourceIds": [
+        "src-le-heron-2016-hirnantian-sahara"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-pleistocene-glaciations-during-pleistocene",
+      "from": "period-pleistocene-glaciations",
+      "to": "period-pleistocene",
+      "type": "during",
+      "directionality": "directed",
+      "label": "In",
+      "sourceIds": [
+        "src-britannica-pleistocene-epoch"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-huronian-supergroup-found-in-ontario",
+      "from": "subject-huronian-supergroup",
+      "to": "region-ontario",
+      "type": "foundIn",
+      "directionality": "directed",
+      "label": "Found in",
+      "sourceIds": [
+        "src-springer-huronian-glaciation"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-huronian-deposits-recognized-took-place-in-ontario",
+      "from": "event-huronian-deposits-recognized",
+      "to": "region-ontario",
+      "type": "tookPlaceIn",
+      "directionality": "directed",
+      "label": "In",
+      "sourceIds": [
+        "src-springer-huronian-glaciation"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-franklin-lip-emplacement-took-place-in-arctic-canada",
+      "from": "event-franklin-lip-emplacement",
+      "to": "region-arctic-canada",
+      "type": "tookPlaceIn",
+      "directionality": "directed",
+      "label": "In",
+      "sourceIds": [
+        "src-pu-2022-franklin-sturtian"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-saharan-hirnantian-deposits-found-in-libya",
+      "from": "subject-saharan-hirnantian-deposits",
+      "to": "region-libya",
+      "type": "foundIn",
+      "directionality": "directed",
+      "label": "Found in",
+      "sourceIds": [
+        "src-le-heron-2016-hirnantian-sahara"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-dwyka-group-found-in-south-africa",
+      "from": "subject-dwyka-group",
+      "to": "region-south-africa",
+      "type": "foundIn",
+      "directionality": "directed",
+      "label": "Found in",
+      "sourceIds": [
+        "src-rosa-isbell-late-paleozoic-glaciation"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-kalahari-manganese-found-in-kalahari",
+      "from": "subject-kalahari-manganese",
+      "to": "region-kalahari",
+      "type": "foundIn",
+      "directionality": "directed",
+      "label": "Found in",
+      "sourceIds": [
+        "src-britannica-snowball-earth-hypothesis"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-cap-carbonates-found-in-namibia",
+      "from": "subject-cap-carbonates",
+      "to": "region-namibia",
+      "type": "foundIn",
+      "directionality": "directed",
+      "label": "Found in",
+      "note": "Namibia is one of more than fifty places the source names.",
+      "sourceIds": [
+        "src-uw-cap-carbonates-2024"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    }
+  ],
+  "events": [],
+  "media": []
+}
