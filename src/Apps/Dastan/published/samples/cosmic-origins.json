@@ -1,0 +1,2272 @@
+{
+  "schemaVersion": "dastan-pilot-0.2",
+  "datasetId": "cosmic-origins",
+  "worldId": "world-cosmic-origins",
+  "documentVersion": "0.1",
+  "preparedAt": "2026-12-03",
+  "status": "draft",
+  "subjectId": "concept-cosmic-origins",
+  "topic": "cosmos",
+  "language": "en",
+  "spoilerPolicy": {
+    "kind": "minimum_reader_progress_level",
+    "levels": [
+      {
+        "level": 0,
+        "label": "Everything"
+      }
+    ],
+    "defaultLevel": 0
+  },
+  "publication": {
+    "state": "published_revision",
+    "localDemoAllowed": true,
+    "publicReleaseApproved": true,
+    "revision": {
+      "number": 1,
+      "publishedAt": "2026-12-03"
+    },
+    "history": [
+      {
+        "number": 1,
+        "publishedAt": "2026-12-03",
+        "note": "The first publication, on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement.",
+        "changes": []
+      }
+    ]
+  },
+  "inputContract": {
+    "rawDatasetPubliclyServable": false,
+    "reviewerFilesPubliclyServable": false
+  },
+  "sources": [
+    {
+      "id": "src-nasa-universe-overview",
+      "title": "The Universe: Overview – NASA Science",
+      "url": "https://science.nasa.gov/universe/overview/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-nasa-big-bang-evolution",
+      "title": "Big Bang and the Evolution of the Universe – NASA Physics of the Cosmos",
+      "url": "https://science.nasa.gov/astrophysics/programs/physics-of-the-cosmos/big-bang-and-the-evolution-of-the-universe/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-nasa-webb-first-stars-timeline",
+      "title": "First Stars: Timeline of the Universe – NASA Webb",
+      "url": "https://science.nasa.gov/asset/webb/first-stars-timeline-of-the-universe/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-nasa-wmap-overview",
+      "title": "WMAP overview – NASA Science",
+      "url": "https://science.nasa.gov/mission/wmap/wmap-overview/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-nasa-lambda-cobe",
+      "title": "Cosmic Background Explorer – NASA LAMBDA",
+      "url": "https://lambda.gsfc.nasa.gov/product/cobe/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-nobel-physics-1978-press",
+      "title": "The Nobel Prize in Physics 1978: press release – NobelPrize.org",
+      "url": "https://www.nobelprize.org/prizes/physics/1978/press-release/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-nobel-physics-2006-press",
+      "title": "The Nobel Prize in Physics 2006: press release – NobelPrize.org",
+      "url": "https://www.nobelprize.org/prizes/physics/2006/press-release/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-nobel-penzias-facts",
+      "title": "Arno Penzias – Facts – NobelPrize.org",
+      "url": "https://www.nobelprize.org/prizes/physics/1978/penzias/facts/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-nobel-wilson-facts",
+      "title": "Robert Woodrow Wilson – Facts – NobelPrize.org",
+      "url": "https://www.nobelprize.org/prizes/physics/1978/wilson/facts/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-nobel-mather-facts",
+      "title": "John C. Mather – Facts – NobelPrize.org",
+      "url": "https://www.nobelprize.org/prizes/physics/2006/mather/facts/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-nobel-smoot-facts",
+      "title": "George F. Smoot – Facts – NobelPrize.org",
+      "url": "https://www.nobelprize.org/prizes/physics/2006/smoot/facts/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-aps-cmb-discovery-history",
+      "title": "Discovery of the Cosmic Microwave Background – APS News, This Month in Physics History",
+      "url": "https://www.aps.org/apsnews/2002/07/discovery-cosmic-microwave-background",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0,
+      "publishedAt": "2002-07-01"
+    },
+    {
+      "id": "src-nasa-cosmic-times-1965-murmur",
+      "title": "Murmur of a Bang – Cosmic Times, 1965 edition (NASA Goddard, HEASARC)",
+      "url": "https://imagine.gsfc.nasa.gov/educators/programs/cosmictimes/online_edition/1965/murmur.html",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0,
+      "reuseNote": "A teaching newspaper of NASA written as if in 1965; cited only for the month the letters appeared."
+    },
+    {
+      "id": "src-esa-planck-and-the-cmb",
+      "title": "Planck and the cosmic microwave background – ESA",
+      "url": "https://www.esa.int/articles/about-us/directorates/science/planck/planck-and-the-cosmic-microwave-background",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-esa-planck-almost-perfect-universe",
+      "title": "Planck reveals an almost perfect Universe – ESA",
+      "url": "https://www.esa.int/articles/about-us/directorates/science/planck/planck-reveals-an-almost-perfect-universe",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0,
+      "publishedAt": "2013-03-21"
+    },
+    {
+      "id": "src-esa-planck-best-of-both-worlds",
+      "title": "From an almost perfect Universe to the best of both worlds – ESA",
+      "url": "https://www.esa.int/articles/about-us/directorates/science/planck/from-an-almost-perfect-universe-to-the-best-of-both-worlds",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0,
+      "publishedAt": "2018-07-17"
+    },
+    {
+      "id": "src-esa-planck-mission-history",
+      "title": "Planck mission history – ESA Cosmos",
+      "url": "https://www.cosmos.esa.int/web/planck/mission-history",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-planck-2018-vi",
+      "title": "Planck 2018 results. VI. Cosmological parameters – Planck Collaboration (arXiv:1807.06209, HTML rendering of ar5iv)",
+      "url": "https://ar5iv.labs.arxiv.org/html/1807.06209",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0,
+      "passageLocator": "Table 2, the row Age [Gyr], last column (TT,TE,EE+lowE+lensing+BAO).",
+      "authors": [
+        "Planck Collaboration",
+        "N. Aghanim",
+        "Y. Akrami"
+      ]
+    },
+    {
+      "id": "src-nasa-webb-mission",
+      "title": "James Webb Space Telescope – NASA Science",
+      "url": "https://science.nasa.gov/mission/webb/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-nasa-webb-jades-gs-z14-0",
+      "title": "NASA’s James Webb Space Telescope Finds Most Distant Known Galaxy – NASA Webb blog",
+      "url": "https://science.nasa.gov/blogs/webb/2024/05/30/nasas-james-webb-space-telescope-finds-most-distant-known-galaxy/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0,
+      "publishedAt": "2024-05-30",
+      "authors": [
+        "Stefano Carniani",
+        "Kevin Hainline"
+      ]
+    },
+    {
+      "id": "src-nasa-webb-mom-z14",
+      "title": "NASA Webb Pushes Boundaries of Observable Universe Closer to Big Bang – NASA Science",
+      "url": "https://science.nasa.gov/missions/webb/nasa-webb-pushes-boundaries-of-observable-universe-closer-to-big-bang/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0,
+      "publishedAt": "2026-01-28"
+    },
+    {
+      "id": "src-nasa-stars",
+      "title": "Stars – NASA Science",
+      "url": "https://science.nasa.gov/universe/stars/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-nasa-galaxies",
+      "title": "Galaxies – NASA Science",
+      "url": "https://science.nasa.gov/universe/galaxies/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-nasa-sun-facts",
+      "title": "Sun: Facts – NASA Science",
+      "url": "https://science.nasa.gov/sun/facts/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-esa-gaia-milky-way-older",
+      "title": "Gaia finds parts of the Milky Way much older than expected – ESA",
+      "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-finds-parts-of-the-milky-way-much-older-than-expected",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0,
+      "publishedAt": "2022-03-23"
+    },
+    {
+      "id": "src-ligo-gw170817-press",
+      "title": "LIGO and Virgo make first detection of gravitational waves produced by colliding neutron stars – LIGO Caltech",
+      "url": "https://www.ligo.caltech.edu/page/press-release-gw170817",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-nasa-svs-gw170817",
+      "title": "NASA Missions Catch First Light from a Gravitational-Wave Event – NASA Scientific Visualization Studio",
+      "url": "https://svs.gsfc.nasa.gov/12740/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-esa-facts",
+      "title": "ESA facts – European Space Agency",
+      "url": "https://www.esa.int/articles/news-media/news/esa-facts",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-nasa-about",
+      "title": "About NASA",
+      "url": "https://www.nasa.gov/about/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    }
+  ],
+  "entities": [
+    {
+      "id": "concept-cosmic-origins",
+      "type": "Concept",
+      "kinds": [
+        "topic"
+      ],
+      "label": "Cosmic origins",
+      "summary": "How the universe is thought to have gone from a hot, dense beginning about 13.8 billion years ago to the first atoms, the oldest light, the first stars and galaxies, the elements made in stars and at last the Milky Way and the Sun. Each step says what is observed, when it was observed, and what is inferred from it under the standard model of cosmology.",
+      "sourceIds": [
+        "src-nasa-universe-overview",
+        "src-esa-planck-and-the-cmb"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "field",
+          "text": "Cosmology and astronomy"
+        }
+      ]
+    },
+    {
+      "id": "concept-standard-model-of-cosmology",
+      "type": "Concept",
+      "kinds": [
+        "idea"
+      ],
+      "label": "The standard model of cosmology",
+      "summary": "The model, also called Lambda-CDM, within which the age of the universe and the times of its early eras are worked out. It assumes that on the largest scales the universe is the same everywhere and in every direction, and it adds cold dark matter and dark energy, two components that have not been confirmed by experiment.",
+      "sourceIds": [
+        "src-esa-planck-and-the-cmb",
+        "src-planck-2018-vi",
+        "src-esa-planck-best-of-both-worlds"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "ΛCDM",
+          "language": "en",
+          "kind": "abbreviation"
+        },
+        {
+          "name": "Lambda-CDM",
+          "language": "en",
+          "kind": "alternative"
+        }
+      ],
+      "facts": [
+        {
+          "fact": "field",
+          "text": "Cosmology"
+        }
+      ]
+    },
+    {
+      "id": "concept-cosmic-inflation",
+      "type": "Concept",
+      "kinds": [
+        "idea"
+      ],
+      "label": "Cosmic inflation",
+      "summary": "The hypothesis of a very brief burst of expansion, lasting a fraction of a second, before the hot Big Bang. Maps of the oldest light agree with what it predicts, but the physical process behind it is unknown, and what came before it is not known either.",
+      "sourceIds": [
+        "src-nasa-universe-overview",
+        "src-nasa-big-bang-evolution"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "field",
+          "text": "Cosmology"
+        }
+      ]
+    },
+    {
+      "id": "event-big-bang",
+      "type": "Event",
+      "kinds": [
+        "naturalEvent"
+      ],
+      "label": "The Big Bang",
+      "summary": "The hot, dense beginning of the expanding universe, about 13.8 billion years ago by the reckoning of the standard model of cosmology. The age is an estimate from the oldest light and depends on that model; it is not a span of time, and the science says nothing established about what came before.",
+      "sourceIds": [
+        "src-nasa-universe-overview",
+        "src-nasa-galaxies",
+        "src-esa-planck-and-the-cmb"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "happened",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "age",
+              "value": 13.8,
+              "unit": "billionYears",
+              "approximate": true
+            },
+            "sourceText": "around 13.8 billion years ago"
+          },
+          "sourceIds": [
+            "src-nasa-universe-overview",
+            "src-nasa-galaxies"
+          ]
+        }
+      ],
+      "dated": [
+        {
+          "key": "event-big-bang-age-wmap",
+          "label": "Age of the universe from the final WMAP analysis",
+          "summary": "WMAP gave 13.77 billion years and stated it to within half a percent.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "age",
+              "value": 13.77,
+              "unit": "billionYears",
+              "approximate": true
+            },
+            "sourceText": "13.77 billion years old to within a half percent"
+          },
+          "sourceIds": [
+            "src-nasa-wmap-overview"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "reviewed",
+          "review": {
+            "by": "Shahram Vafadar",
+            "on": "2026-12-03",
+            "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+          }
+        },
+        {
+          "key": "event-big-bang-age-planck-2013",
+          "label": "Age of the universe from the first Planck results",
+          "summary": "The value of the first Planck release, in 2013.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "age",
+              "value": 13.82,
+              "unit": "billionYears"
+            },
+            "sourceText": "13.82 billion years"
+          },
+          "sourceIds": [
+            "src-esa-planck-almost-perfect-universe"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "reviewed",
+          "review": {
+            "by": "Shahram Vafadar",
+            "on": "2026-12-03",
+            "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+          }
+        },
+        {
+          "key": "event-big-bang-age-planck-2018",
+          "label": "Age of the universe from the Planck legacy data",
+          "summary": "The value of the final Planck analysis, assuming the base Lambda-CDM model and combining the oldest light with measurements of galaxy clustering; the window is one standard deviation either side.",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "age",
+              "value": 13.807,
+              "unit": "billionYears"
+            },
+            "latest": {
+              "frame": "age",
+              "value": 13.767,
+              "unit": "billionYears"
+            },
+            "sourceText": "13.787 ± 0.020 Gyr"
+          },
+          "sourceIds": [
+            "src-planck-2018-vi"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "reviewed",
+          "review": {
+            "by": "Shahram Vafadar",
+            "on": "2026-12-03",
+            "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+          }
+        }
+      ]
+    },
+    {
+      "id": "event-first-nuclei",
+      "type": "Event",
+      "kinds": [
+        "naturalEvent"
+      ],
+      "label": "The first atomic nuclei",
+      "summary": "In the first minutes after the Big Bang protons and neutrons joined into the nuclei of hydrogen, helium and traces of lithium and beryllium; after about five minutes most of today’s helium had formed and the making of elements stopped. The heavier elements came much later, in stars. Its time as an age is that of the Big Bang, since minutes are lost in the uncertainty.",
+      "sourceIds": [
+        "src-nasa-universe-overview"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "Big Bang nucleosynthesis",
+          "language": "en",
+          "kind": "alternative"
+        }
+      ],
+      "facts": [
+        {
+          "fact": "happened",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "age",
+              "value": 13.8,
+              "unit": "billionYears",
+              "approximate": true
+            },
+            "sourceText": "around 13.8 billion years ago … in the following minutes"
+          },
+          "sourceIds": [
+            "src-nasa-universe-overview"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "event-recombination",
+      "type": "Event",
+      "kinds": [
+        "naturalEvent"
+      ],
+      "label": "Recombination",
+      "summary": "The time, some 380,000 years after the Big Bang, when the universe had cooled enough for nuclei to capture electrons; light could then travel freely, and that light is the cosmic microwave background. The sources round the time differently: NASA and ESA say about 380,000 years, the WMAP pages about 375,000. Seen from today the light is about 13.8 billion years old.",
+      "sourceIds": [
+        "src-nasa-universe-overview",
+        "src-esa-planck-and-the-cmb",
+        "src-nasa-wmap-overview"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "epoch of recombination",
+          "language": "en",
+          "kind": "alternative"
+        }
+      ],
+      "facts": [
+        {
+          "fact": "happened",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "age",
+              "value": 13.8,
+              "unit": "billionYears",
+              "approximate": true
+            },
+            "sourceText": "13.8-billion-year-old temperature fluctuations"
+          },
+          "sourceIds": [
+            "src-nasa-universe-overview"
+          ]
+        }
+      ],
+      "dated": [
+        {
+          "key": "event-recombination-time-after-nasa",
+          "label": "Time after the Big Bang",
+          "summary": "Time since the Big Bang as NASA and ESA give it – not an age counted back from today.",
+          "quantity": {
+            "value": 380000,
+            "unit": "years",
+            "approximate": true
+          },
+          "sourceIds": [
+            "src-nasa-universe-overview",
+            "src-esa-planck-and-the-cmb"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "reviewed",
+          "review": {
+            "by": "Shahram Vafadar",
+            "on": "2026-12-03",
+            "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+          }
+        },
+        {
+          "key": "event-recombination-time-after-wmap",
+          "label": "Time after the Big Bang",
+          "summary": "The rounding of the WMAP pages for the release of the microwave radiation.",
+          "quantity": {
+            "value": 375000,
+            "unit": "years",
+            "approximate": true
+          },
+          "sourceIds": [
+            "src-nasa-wmap-overview"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "reviewed",
+          "review": {
+            "by": "Shahram Vafadar",
+            "on": "2026-12-03",
+            "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+          }
+        }
+      ]
+    },
+    {
+      "id": "concept-cosmic-microwave-background",
+      "type": "Concept",
+      "kinds": [
+        "observation"
+      ],
+      "label": "The cosmic microwave background",
+      "summary": "The oldest light that can be observed: the glow set free at recombination, stretched by the expansion of space to microwaves with a temperature of about 2.7 kelvin. It comes from every direction, and its tiny differences in temperature, a part in 100,000, show the seeds of later galaxies. It was predicted in the late 1940s and first detected in 1964.",
+      "sourceIds": [
+        "src-nasa-universe-overview",
+        "src-nasa-big-bang-evolution",
+        "src-esa-planck-and-the-cmb",
+        "src-nasa-lambda-cobe"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "CMB",
+          "language": "en",
+          "kind": "abbreviation"
+        }
+      ],
+      "facts": [
+        {
+          "fact": "field",
+          "text": "Cosmology"
+        }
+      ]
+    },
+    {
+      "id": "period-cosmic-dark-ages",
+      "type": "Period",
+      "kinds": [
+        "cosmicEra"
+      ],
+      "label": "The cosmic dark ages",
+      "summary": "The time after recombination when there were no stars yet and the universe was filled with neutral hydrogen and helium. NASA’s overview says it lasted for the next 200 million years; when exactly the first stars ended it is not known. It began with recombination, about 13.8 billion years ago.",
+      "sourceIds": [
+        "src-nasa-universe-overview",
+        "src-nasa-webb-first-stars-timeline"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "began",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "age",
+              "value": 13.8,
+              "unit": "billionYears",
+              "approximate": true
+            },
+            "sourceText": "13.8-billion-year-old [light of recombination]"
+          },
+          "sourceIds": [
+            "src-nasa-universe-overview"
+          ]
+        }
+      ],
+      "dated": [
+        {
+          "key": "period-cosmic-dark-ages-length",
+          "label": "Length of the dark ages",
+          "summary": "As NASA’s overview words it, a rounded figure.",
+          "quantity": {
+            "value": 200000000,
+            "unit": "years",
+            "approximate": true
+          },
+          "sourceIds": [
+            "src-nasa-universe-overview"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "reviewed",
+          "review": {
+            "by": "Shahram Vafadar",
+            "on": "2026-12-03",
+            "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+          }
+        }
+      ]
+    },
+    {
+      "id": "star-first-stars",
+      "type": "NaturalSubject",
+      "kinds": [
+        "star"
+      ],
+      "label": "The first stars",
+      "summary": "The first generation of stars, which formed where clumps of gas grew dense enough for fusion; they are thought to have been 30 to 300 times as massive as the Sun. None has been observed: they are inferred. NASA’s Webb timeline says only that they formed some time after recombination (380,000 years after the Big Bang) and before the oldest-known galaxies (400 million years after).",
+      "sourceIds": [
+        "src-nasa-universe-overview",
+        "src-nasa-webb-first-stars-timeline"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "field",
+          "text": "Astrophysics of stars"
+        }
+      ]
+    },
+    {
+      "id": "galaxy-first-galaxies",
+      "type": "NaturalSubject",
+      "kinds": [
+        "galaxy"
+      ],
+      "label": "The first galaxies",
+      "summary": "The earliest galaxies, into which the first stars gathered over several hundred million years. Telescopes now see galaxies from a few hundred million years after the Big Bang; whether any of them is among the very first is not known.",
+      "sourceIds": [
+        "src-nasa-universe-overview",
+        "src-nasa-webb-jades-gs-z14-0"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "field",
+          "text": "Astrophysics of galaxies"
+        }
+      ]
+    },
+    {
+      "id": "period-reionization",
+      "type": "Period",
+      "kinds": [
+        "cosmicEra"
+      ],
+      "label": "Reionization",
+      "summary": "The era in which the ultraviolet light of the first stars and galaxies broke the neutral hydrogen gas apart again, ending the dark ages and letting starlight travel far. NASA’s overview says that by the time the universe was a billion years old nearly all the gas had been transformed; when it began is not known.",
+      "sourceIds": [
+        "src-nasa-universe-overview",
+        "src-nasa-webb-first-stars-timeline",
+        "src-nasa-webb-mom-z14"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "epoch of reionization",
+          "language": "en",
+          "kind": "alternative"
+        }
+      ],
+      "facts": [
+        {
+          "fact": "began",
+          "time": {
+            "kind": "unknown"
+          },
+          "sourceIds": [
+            "src-nasa-webb-first-stars-timeline"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "galaxy-jades-gs-z14-0",
+      "type": "NaturalSubject",
+      "kinds": [
+        "galaxy"
+      ],
+      "label": "JADES-GS-z14-0",
+      "summary": "A bright galaxy seen as it was some 290 million years after the Big Bang, at a redshift of 14.32. In 2024 it was the most distant galaxy known; its light already shows dust and oxygen, a sign that earlier generations of massive stars had lived and died.",
+      "sourceIds": [
+        "src-nasa-webb-jades-gs-z14-0"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "field",
+          "text": "Astrophysics of galaxies"
+        }
+      ],
+      "dated": [
+        {
+          "key": "galaxy-jades-gs-z14-0-seen-at",
+          "label": "Time after the Big Bang",
+          "summary": "Time since the Big Bang at which the galaxy is seen; the source gives no age counted back from today.",
+          "quantity": {
+            "value": 290000000,
+            "unit": "years"
+          },
+          "sourceIds": [
+            "src-nasa-webb-jades-gs-z14-0"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "reviewed",
+          "review": {
+            "by": "Shahram Vafadar",
+            "on": "2026-12-03",
+            "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+          }
+        }
+      ]
+    },
+    {
+      "id": "galaxy-mom-z14",
+      "type": "NaturalSubject",
+      "kinds": [
+        "galaxy"
+      ],
+      "label": "MoM-z14",
+      "summary": "A bright, compact galaxy seen as it was about 280 million years after the Big Bang, at a redshift of 14.44; its light has travelled for about 13.5 billion years. Its high nitrogen is hard to explain in so little time. NASA called it in January 2026 the most distant galaxy Webb had confirmed.",
+      "sourceIds": [
+        "src-nasa-webb-mom-z14"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "field",
+          "text": "Astrophysics of galaxies"
+        }
+      ],
+      "dated": [
+        {
+          "key": "galaxy-mom-z14-seen-at",
+          "label": "Time after the Big Bang",
+          "summary": "Time since the Big Bang at which the galaxy is seen.",
+          "quantity": {
+            "value": 280000000,
+            "unit": "years"
+          },
+          "sourceIds": [
+            "src-nasa-webb-mom-z14"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "reviewed",
+          "review": {
+            "by": "Shahram Vafadar",
+            "on": "2026-12-03",
+            "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+          }
+        },
+        {
+          "key": "galaxy-mom-z14-light-left",
+          "label": "The light now seen leaves the galaxy",
+          "summary": "Lookback time: the light has travelled for about 13.5 of the universe’s estimated 13.8 billion years.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "age",
+              "value": 13.5,
+              "unit": "billionYears",
+              "approximate": true
+            },
+            "sourceText": "for about 13.5 of the universe’s estimated 13.8 billion years"
+          },
+          "sourceIds": [
+            "src-nasa-webb-mom-z14"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "reviewed",
+          "review": {
+            "by": "Shahram Vafadar",
+            "on": "2026-12-03",
+            "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+          }
+        }
+      ]
+    },
+    {
+      "id": "concept-stellar-nucleosynthesis",
+      "type": "Concept",
+      "kinds": [
+        "idea"
+      ],
+      "label": "Elements made in stars",
+      "summary": "How the elements beyond hydrogen and helium came to be: stars fuse hydrogen into helium, the most massive go on to carbon, oxygen and up to iron, and what supernovae and other stellar events throw out enriches the next stars. Elements heavier than iron have other origins; colliding neutron stars make about half of them. Not every element has the same origin, and the light elements go back to the first minutes.",
+      "sourceIds": [
+        "src-nasa-stars",
+        "src-ligo-gw170817-press",
+        "src-nasa-universe-overview"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "stellar nucleosynthesis",
+          "language": "en",
+          "kind": "alternative"
+        }
+      ],
+      "facts": [
+        {
+          "fact": "field",
+          "text": "Nuclear astrophysics"
+        }
+      ]
+    },
+    {
+      "id": "event-gw170817",
+      "type": "Event",
+      "kinds": [
+        "observation",
+        "discovery"
+      ],
+      "label": "GW170817",
+      "summary": "The first collision of two neutron stars seen both in gravitational waves and in light, detected on 17 August 2017 in the galaxy NGC 4993, about 130 million light-years away. Telescopes found signs of freshly made heavy elements, among them gold and platinum; how much was made is still discussed.",
+      "sourceIds": [
+        "src-ligo-gw170817-press",
+        "src-nasa-svs-gw170817"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "happened",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 2017
+            }
+          },
+          "sourceIds": [
+            "src-nasa-svs-gw170817"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "galaxy-milky-way",
+      "type": "NaturalSubject",
+      "kinds": [
+        "galaxy"
+      ],
+      "label": "The Milky Way",
+      "summary": "Our galaxy: a spiral with a disc of stars more than 100,000 light-years across and more than 100 billion stars. It has no single birthday; the ages of a quarter of a million stars measured with Gaia show that its thick disc began to form stars about 13 billion years ago, some 0.8 billion years after the Big Bang, and that the thin disc that holds the Sun formed later.",
+      "sourceIds": [
+        "src-nasa-galaxies",
+        "src-nasa-stars",
+        "src-esa-gaia-milky-way-older"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "field",
+          "text": "Astrophysics of galaxies"
+        }
+      ],
+      "dated": [
+        {
+          "key": "galaxy-milky-way-thick-disc-began",
+          "label": "The thick disc begins to form stars",
+          "summary": "From the ages of subgiant stars measured with Gaia and LAMOST (Xiang and Rix, 2022); an estimate, not a birthday of the whole galaxy.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "age",
+              "value": 13,
+              "unit": "billionYears",
+              "approximate": true
+            },
+            "sourceText": "began forming 13 billion years ago"
+          },
+          "sourceIds": [
+            "src-esa-gaia-milky-way-older"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "reviewed",
+          "review": {
+            "by": "Shahram Vafadar",
+            "on": "2026-12-03",
+            "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+          }
+        },
+        {
+          "key": "galaxy-milky-way-thick-disc-time-after",
+          "label": "Time after the Big Bang",
+          "summary": "The same beginning counted from the Big Bang, as the source gives it.",
+          "quantity": {
+            "value": 800000000,
+            "unit": "years",
+            "approximate": true
+          },
+          "sourceIds": [
+            "src-esa-gaia-milky-way-older"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "reviewed",
+          "review": {
+            "by": "Shahram Vafadar",
+            "on": "2026-12-03",
+            "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+          }
+        }
+      ]
+    },
+    {
+      "id": "star-the-sun",
+      "type": "NaturalSubject",
+      "kinds": [
+        "star"
+      ],
+      "label": "The Sun",
+      "summary": "Our star, a main-sequence star roughly midway through that stage. It formed about 4.6 billion years ago in a spinning cloud of gas and dust, the solar nebula, from which the planets formed too; it is the bridge from the history of the universe to that of the solar system.",
+      "sourceIds": [
+        "src-nasa-sun-facts",
+        "src-nasa-stars"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "field",
+          "text": "Astrophysics of stars"
+        }
+      ],
+      "dated": [
+        {
+          "key": "star-the-sun-formed",
+          "label": "The Sun forms",
+          "summary": "A rounded estimate of NASA; the formation of a star is a process, not an instant.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "age",
+              "value": 4.6,
+              "unit": "billionYears",
+              "approximate": true
+            },
+            "sourceText": "about 4.6 billion years ago"
+          },
+          "sourceIds": [
+            "src-nasa-sun-facts"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "reviewed",
+          "review": {
+            "by": "Shahram Vafadar",
+            "on": "2026-12-03",
+            "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+          }
+        }
+      ]
+    },
+    {
+      "id": "place-holmdel",
+      "type": "Place",
+      "kinds": [
+        "city"
+      ],
+      "label": "Holmdel",
+      "summary": "A township in New Jersey where Bell Telephone Laboratories had the horn antenna with which Penzias and Wilson found the background radiation.",
+      "sourceIds": [
+        "src-aps-cmb-discovery-history",
+        "src-nobel-physics-1978-press"
+      ],
+      "spoilerLevel": 0
+    },
+    {
+      "id": "object-holmdel-horn-antenna",
+      "type": "Object",
+      "kinds": [
+        "instrument",
+        "monument"
+      ],
+      "label": "The Holmdel Horn Antenna",
+      "summary": "The 20-foot horn-shaped radio antenna that Bell Labs built in Holmdel for the early Echo satellite system and that Penzias and Wilson then used as a radio telescope. It was made a National Historic Landmark in 1990.",
+      "sourceIds": [
+        "src-aps-cmb-discovery-history",
+        "src-nasa-cosmic-times-1965-murmur"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "created",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1960
+            }
+          },
+          "sourceIds": [
+            "src-aps-cmb-discovery-history"
+          ]
+        },
+        {
+          "fact": "keptAt",
+          "entityId": "place-holmdel",
+          "sourceIds": [
+            "src-aps-cmb-discovery-history"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "event-cmb-discovery",
+      "type": "Event",
+      "kinds": [
+        "discovery",
+        "observation"
+      ],
+      "label": "The discovery of the background radiation",
+      "summary": "Arno Penzias and Robert Wilson found in 1964 a faint microwave signal of about 7 centimetres that came from every direction and could not be removed; a Princeton group around Robert Dicke recognised it as the predicted leftover of a hot Big Bang. The two groups published side by side in the July 1965 issue of the Astrophysical Journal.",
+      "sourceIds": [
+        "src-nobel-penzias-facts",
+        "src-esa-planck-and-the-cmb",
+        "src-aps-cmb-discovery-history",
+        "src-nasa-cosmic-times-1965-murmur"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "happened",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1964
+            }
+          },
+          "sourceIds": [
+            "src-esa-planck-and-the-cmb",
+            "src-nobel-penzias-facts"
+          ]
+        },
+        {
+          "fact": "where",
+          "entityId": "place-holmdel",
+          "sourceIds": [
+            "src-aps-cmb-discovery-history"
+          ]
+        }
+      ],
+      "dated": [
+        {
+          "key": "event-cmb-discovery-letters-published",
+          "label": "The two letters are published",
+          "summary": "In the Astrophysical Journal; the 1965 edition of NASA’s Cosmic Times says the July issue.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1965
+            }
+          },
+          "sourceIds": [
+            "src-nasa-cosmic-times-1965-murmur",
+            "src-aps-cmb-discovery-history"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "reviewed",
+          "review": {
+            "by": "Shahram Vafadar",
+            "on": "2026-12-03",
+            "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+          }
+        }
+      ]
+    },
+    {
+      "id": "object-cobe",
+      "type": "Object",
+      "kinds": [
+        "spacecraft"
+      ],
+      "label": "COBE",
+      "summary": "The Cosmic Background Explorer, the first space mission built to study the background radiation, developed at NASA’s Goddard Space Flight Center and launched on 18 November 1989. Its instruments measured the spectrum of the radiation and mapped its tiny differences.",
+      "sourceIds": [
+        "src-nasa-lambda-cobe",
+        "src-nobel-physics-2006-press",
+        "src-esa-planck-and-the-cmb"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "Cosmic Background Explorer",
+          "language": "en",
+          "kind": "alternative"
+        }
+      ],
+      "dated": [
+        {
+          "key": "object-cobe-launched",
+          "label": "Launched",
+          "summary": "On 18 November 1989, on its own rocket.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1989
+            }
+          },
+          "sourceIds": [
+            "src-nasa-lambda-cobe",
+            "src-nobel-physics-2006-press"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "reviewed",
+          "review": {
+            "by": "Shahram Vafadar",
+            "on": "2026-12-03",
+            "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+          }
+        }
+      ]
+    },
+    {
+      "id": "event-cobe-blackbody-spectrum",
+      "type": "Event",
+      "kinds": [
+        "observation"
+      ],
+      "label": "COBE measures the spectrum",
+      "summary": "COBE’s FIRAS instrument found that the background radiation has the spectrum of a nearly perfect blackbody at 2.725 kelvin, as the hot Big Bang theory predicts; the first result came after nine minutes of observation. The Nobel Prize page of John Mather dates the result to 1989, the year of the launch.",
+      "sourceIds": [
+        "src-nasa-lambda-cobe",
+        "src-nobel-physics-2006-press",
+        "src-nobel-mather-facts"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "happened",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1989
+            }
+          },
+          "sourceIds": [
+            "src-nobel-mather-facts"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "event-cobe-anisotropy",
+      "type": "Event",
+      "kinds": [
+        "observation",
+        "discovery"
+      ],
+      "label": "COBE finds the ripples",
+      "summary": "COBE’s DMR instrument found for the first time that the background radiation differs very slightly from one direction to another, by about a part in 100,000 – the seeds of later structure.",
+      "sourceIds": [
+        "src-nasa-wmap-overview",
+        "src-nasa-lambda-cobe",
+        "src-nobel-physics-2006-press"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "happened",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1992
+            }
+          },
+          "sourceIds": [
+            "src-nasa-wmap-overview"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "object-wmap",
+      "type": "Object",
+      "kinds": [
+        "spacecraft"
+      ],
+      "label": "WMAP",
+      "summary": "The Wilkinson Microwave Anisotropy Probe of NASA, launched on 30 June 2001 as MAP and renamed after David Wilkinson; from the L2 point it mapped the background radiation far more finely than COBE until 19 August 2010.",
+      "sourceIds": [
+        "src-nasa-wmap-overview"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "Wilkinson Microwave Anisotropy Probe",
+          "language": "en",
+          "kind": "alternative"
+        },
+        {
+          "name": "MAP",
+          "language": "en",
+          "kind": "former"
+        }
+      ],
+      "dated": [
+        {
+          "key": "object-wmap-observing",
+          "label": "Launch to the end of science data",
+          "summary": "From the launch on 30 June 2001 to 19 August 2010.",
+          "time": {
+            "kind": "period",
+            "start": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "commonEra",
+                "year": 2001
+              }
+            },
+            "end": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "commonEra",
+                "year": 2010
+              }
+            },
+            "continuity": "notAsserted"
+          },
+          "sourceIds": [
+            "src-nasa-wmap-overview"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "reviewed",
+          "review": {
+            "by": "Shahram Vafadar",
+            "on": "2026-12-03",
+            "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+          }
+        }
+      ]
+    },
+    {
+      "id": "event-wmap-final-analysis",
+      "type": "Event",
+      "kinds": [
+        "observation"
+      ],
+      "label": "The final WMAP analysis",
+      "summary": "With the analysis of nine years of data, completed in 2013, WMAP gave the age of the universe as 13.77 billion years to within half a percent and found ordinary atoms to be about 5 percent of it.",
+      "sourceIds": [
+        "src-nasa-wmap-overview"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "happened",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 2013
+            }
+          },
+          "sourceIds": [
+            "src-nasa-wmap-overview"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "object-planck",
+      "type": "Object",
+      "kinds": [
+        "spacecraft"
+      ],
+      "label": "Planck",
+      "summary": "ESA’s space observatory for the background radiation, launched on 14 May 2009 on an Ariane 5 from French Guiana; it collected data until 2013 and received its last command on 23 October 2013.",
+      "sourceIds": [
+        "src-esa-planck-mission-history",
+        "src-esa-planck-best-of-both-worlds",
+        "src-esa-planck-and-the-cmb"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "COBRAS/SAMBA",
+          "language": "en",
+          "kind": "former"
+        }
+      ],
+      "dated": [
+        {
+          "key": "object-planck-operating",
+          "label": "Launch to the end of operations",
+          "summary": "From the launch on 14 May 2009 to the final command on 23 October 2013.",
+          "time": {
+            "kind": "period",
+            "start": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "commonEra",
+                "year": 2009
+              }
+            },
+            "end": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "commonEra",
+                "year": 2013
+              }
+            },
+            "continuity": "notAsserted"
+          },
+          "sourceIds": [
+            "src-esa-planck-mission-history",
+            "src-esa-planck-best-of-both-worlds"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "reviewed",
+          "review": {
+            "by": "Shahram Vafadar",
+            "on": "2026-12-03",
+            "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+          }
+        }
+      ]
+    },
+    {
+      "id": "event-planck-first-map",
+      "type": "Event",
+      "kinds": [
+        "observation"
+      ],
+      "label": "Planck’s first map of the oldest light",
+      "summary": "On 21 March 2013 ESA released Planck’s all-sky map of the background radiation from its first 15.5 months of data. It fitted the standard model of cosmology very well, gave the age as 13.82 billion years, and confirmed some unexplained anomalies.",
+      "sourceIds": [
+        "src-esa-planck-almost-perfect-universe",
+        "src-esa-planck-best-of-both-worlds"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "happened",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 2013
+            }
+          },
+          "sourceIds": [
+            "src-esa-planck-best-of-both-worlds"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "event-planck-legacy-release",
+      "type": "Event",
+      "kinds": [
+        "observation"
+      ],
+      "label": "The Planck legacy release",
+      "summary": "The final official release of Planck’s data, on 17 July 2018, with temperature and polarisation reprocessed; the standard model of cosmology passed every test, and the age of the universe came out at 13.787 ± 0.020 billion years under that model.",
+      "sourceIds": [
+        "src-esa-planck-mission-history",
+        "src-esa-planck-best-of-both-worlds",
+        "src-planck-2018-vi"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "happened",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 2018
+            }
+          },
+          "sourceIds": [
+            "src-esa-planck-mission-history"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "object-jwst",
+      "type": "Object",
+      "kinds": [
+        "spacecraft"
+      ],
+      "label": "The James Webb Space Telescope",
+      "summary": "The largest observatory sent to space, launched on 25 December 2021; it orbits the Sun at the L2 point and looks back more than 13.5 billion years to the first galaxies.",
+      "sourceIds": [
+        "src-nasa-webb-mission"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "JWST",
+          "language": "en",
+          "kind": "abbreviation"
+        },
+        {
+          "name": "Webb",
+          "language": "en",
+          "kind": "alternative"
+        }
+      ],
+      "dated": [
+        {
+          "key": "object-jwst-launched",
+          "label": "Launched",
+          "summary": "On 25 December 2021.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 2021
+            }
+          },
+          "sourceIds": [
+            "src-nasa-webb-mission"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "reviewed",
+          "review": {
+            "by": "Shahram Vafadar",
+            "on": "2026-12-03",
+            "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+          }
+        }
+      ]
+    },
+    {
+      "id": "event-jades-gs-z14-0-spectrum",
+      "type": "Event",
+      "kinds": [
+        "observation",
+        "discovery"
+      ],
+      "label": "The spectrum of JADES-GS-z14-0",
+      "summary": "In January 2024 Webb’s NIRSpec observed the galaxy for almost ten hours; its spectrum fixed the redshift at 14.32 and broke the earlier record of 13.2. The result was reported on 30 May 2024, before peer review.",
+      "sourceIds": [
+        "src-nasa-webb-jades-gs-z14-0"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "happened",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 2024
+            }
+          },
+          "sourceIds": [
+            "src-nasa-webb-jades-gs-z14-0"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "event-mom-z14-announced",
+      "type": "Event",
+      "kinds": [
+        "observation"
+      ],
+      "label": "MoM-z14 confirmed",
+      "summary": "NASA announced on 28 January 2026 that Webb’s NIRSpec had confirmed MoM-z14 at a redshift of 14.44, a galaxy seen 280 million years after the Big Bang. The record is as of that announcement.",
+      "sourceIds": [
+        "src-nasa-webb-mom-z14"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "happened",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 2026
+            }
+          },
+          "sourceIds": [
+            "src-nasa-webb-mom-z14"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "event-gaia-milky-way-ages",
+      "type": "Event",
+      "kinds": [
+        "observation"
+      ],
+      "label": "Gaia dates the Milky Way’s discs",
+      "summary": "Maosheng Xiang and Hans-Walter Rix derived the ages of about 250,000 subgiant stars from Gaia and LAMOST data and found that the Milky Way formed in two phases, the thick disc beginning early. ESA reported the result, published in Nature, on 23 March 2022.",
+      "sourceIds": [
+        "src-esa-gaia-milky-way-older"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "happened",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 2022
+            }
+          },
+          "sourceIds": [
+            "src-esa-gaia-milky-way-older"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "person-arno-penzias",
+      "type": "Person",
+      "kinds": [
+        "scientific"
+      ],
+      "label": "Arno Penzias",
+      "summary": "A radio astronomer at Bell Laboratories, born in Munich, who with Robert Wilson found the cosmic microwave background and shared the Nobel Prize in Physics of 1978 for it.",
+      "sourceIds": [
+        "src-nobel-penzias-facts",
+        "src-nobel-physics-1978-press"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1933
+            }
+          },
+          "sourceIds": [
+            "src-nobel-penzias-facts"
+          ]
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 2024
+            }
+          },
+          "sourceIds": [
+            "src-nobel-penzias-facts"
+          ]
+        },
+        {
+          "fact": "knownFor",
+          "text": "The discovery of the cosmic microwave background",
+          "sourceIds": [
+            "src-nobel-penzias-facts"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "person-robert-wilson",
+      "type": "Person",
+      "kinds": [
+        "scientific"
+      ],
+      "label": "Robert Woodrow Wilson",
+      "summary": "A radio astronomer at Bell Laboratories, born in Houston, who with Arno Penzias found the cosmic microwave background and shared the Nobel Prize in Physics of 1978 for it. The Nobel Prize page, read in December 2026, records no death.",
+      "sourceIds": [
+        "src-nobel-wilson-facts",
+        "src-nobel-physics-1978-press"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1936
+            }
+          },
+          "sourceIds": [
+            "src-nobel-wilson-facts"
+          ]
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "inapplicable"
+          },
+          "sourceIds": [
+            "src-nobel-wilson-facts"
+          ]
+        },
+        {
+          "fact": "knownFor",
+          "text": "The discovery of the cosmic microwave background",
+          "sourceIds": [
+            "src-nobel-wilson-facts"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "person-john-mather",
+      "type": "Person",
+      "kinds": [
+        "scientific"
+      ],
+      "label": "John C. Mather",
+      "summary": "An astrophysicist at NASA’s Goddard Space Flight Center who coordinated COBE and led its measurement of the blackbody spectrum; Nobel Prize in Physics 2006. The Nobel Prize page, read in December 2026, records no death.",
+      "sourceIds": [
+        "src-nobel-mather-facts",
+        "src-nobel-physics-2006-press"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1946
+            }
+          },
+          "sourceIds": [
+            "src-nobel-mather-facts"
+          ]
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "inapplicable"
+          },
+          "sourceIds": [
+            "src-nobel-mather-facts"
+          ]
+        },
+        {
+          "fact": "knownFor",
+          "text": "The blackbody form of the cosmic microwave background",
+          "sourceIds": [
+            "src-nobel-mather-facts"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "person-george-smoot",
+      "type": "Person",
+      "kinds": [
+        "scientific"
+      ],
+      "label": "George F. Smoot",
+      "summary": "A physicist of the University of California, Berkeley, who led COBE’s measurement of the small differences in the radiation; Nobel Prize in Physics 2006.",
+      "sourceIds": [
+        "src-nobel-smoot-facts",
+        "src-nobel-physics-2006-press"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1945
+            }
+          },
+          "sourceIds": [
+            "src-nobel-smoot-facts"
+          ]
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 2025
+            }
+          },
+          "sourceIds": [
+            "src-nobel-smoot-facts"
+          ]
+        },
+        {
+          "fact": "knownFor",
+          "text": "The anisotropy of the cosmic microwave background",
+          "sourceIds": [
+            "src-nobel-smoot-facts"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "organisation-nasa",
+      "type": "Organisation",
+      "kinds": [
+        "research"
+      ],
+      "label": "NASA",
+      "summary": "The space agency of the United States, which opened on 1 October 1958; it built COBE, WMAP and, with partners, the James Webb Space Telescope.",
+      "sourceIds": [
+        "src-nasa-about"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "National Aeronautics and Space Administration",
+          "language": "en",
+          "kind": "alternative"
+        }
+      ],
+      "facts": [
+        {
+          "fact": "founded",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1958
+            }
+          },
+          "sourceIds": [
+            "src-nasa-about"
+          ]
+        },
+        {
+          "fact": "field",
+          "text": "Aeronautics and space research"
+        }
+      ]
+    },
+    {
+      "id": "organisation-esa",
+      "type": "Organisation",
+      "kinds": [
+        "research"
+      ],
+      "label": "ESA",
+      "summary": "The European Space Agency, an intergovernmental organisation created in 1975, which flew Planck and Gaia.",
+      "sourceIds": [
+        "src-esa-facts"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "European Space Agency",
+          "language": "en",
+          "kind": "alternative"
+        }
+      ],
+      "facts": [
+        {
+          "fact": "founded",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1975
+            }
+          },
+          "sourceIds": [
+            "src-esa-facts"
+          ]
+        },
+        {
+          "fact": "field",
+          "text": "Space research and exploration"
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "id": "relation-the-sun-part-of-milky-way",
+      "from": "star-the-sun",
+      "to": "galaxy-milky-way",
+      "type": "partOf",
+      "directionality": "directed",
+      "label": "Star of",
+      "sourceIds": [
+        "src-nasa-stars"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-first-stars-part-of-first-galaxies",
+      "from": "star-first-stars",
+      "to": "galaxy-first-galaxies",
+      "type": "partOf",
+      "directionality": "directed",
+      "label": "Gathered into",
+      "note": "NASA’s account of how the first galaxies formed; it is inferred, not observed.",
+      "sourceIds": [
+        "src-nasa-universe-overview"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-cmb-discovery-took-place-in-holmdel",
+      "from": "event-cmb-discovery",
+      "to": "place-holmdel",
+      "type": "tookPlaceIn",
+      "directionality": "directed",
+      "label": "Made at",
+      "sourceIds": [
+        "src-aps-cmb-discovery-history"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-horn-antenna-kept-at-holmdel",
+      "from": "object-holmdel-horn-antenna",
+      "to": "place-holmdel",
+      "type": "keptAt",
+      "directionality": "directed",
+      "label": "Stands at",
+      "sourceIds": [
+        "src-aps-cmb-discovery-history"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-penzias-participant-in-cmb-discovery",
+      "from": "person-arno-penzias",
+      "to": "event-cmb-discovery",
+      "type": "participantIn",
+      "directionality": "directed",
+      "label": "Made",
+      "sourceIds": [
+        "src-nobel-penzias-facts"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-wilson-participant-in-cmb-discovery",
+      "from": "person-robert-wilson",
+      "to": "event-cmb-discovery",
+      "type": "participantIn",
+      "directionality": "directed",
+      "label": "Made",
+      "sourceIds": [
+        "src-nobel-wilson-facts"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-mather-participant-in-cobe-spectrum",
+      "from": "person-john-mather",
+      "to": "event-cobe-blackbody-spectrum",
+      "type": "participantIn",
+      "directionality": "directed",
+      "label": "Led",
+      "sourceIds": [
+        "src-nobel-physics-2006-press"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-smoot-participant-in-cobe-anisotropy",
+      "from": "person-george-smoot",
+      "to": "event-cobe-anisotropy",
+      "type": "participantIn",
+      "directionality": "directed",
+      "label": "Led",
+      "sourceIds": [
+        "src-nobel-physics-2006-press"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-cobe-product-of-nasa",
+      "from": "object-cobe",
+      "to": "organisation-nasa",
+      "type": "productOf",
+      "directionality": "directed",
+      "label": "Built by",
+      "sourceIds": [
+        "src-nasa-lambda-cobe"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-wmap-product-of-nasa",
+      "from": "object-wmap",
+      "to": "organisation-nasa",
+      "type": "productOf",
+      "directionality": "directed",
+      "label": "Mission of",
+      "sourceIds": [
+        "src-nasa-wmap-overview"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-planck-product-of-esa",
+      "from": "object-planck",
+      "to": "organisation-esa",
+      "type": "productOf",
+      "directionality": "directed",
+      "label": "Mission of",
+      "sourceIds": [
+        "src-esa-planck-and-the-cmb"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-jwst-product-of-nasa",
+      "from": "object-jwst",
+      "to": "organisation-nasa",
+      "type": "productOf",
+      "directionality": "directed",
+      "label": "Mission of",
+      "note": "NASA leads the telescope with ESA and the Canadian Space Agency, as the credits of its images say.",
+      "sourceIds": [
+        "src-nasa-webb-jades-gs-z14-0"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-nasa-participant-in-cobe-anisotropy",
+      "from": "organisation-nasa",
+      "to": "event-cobe-anisotropy",
+      "type": "participantIn",
+      "directionality": "directed",
+      "label": "Made",
+      "sourceIds": [
+        "src-nasa-wmap-overview"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-esa-participant-in-planck-first-map",
+      "from": "organisation-esa",
+      "to": "event-planck-first-map",
+      "type": "participantIn",
+      "directionality": "directed",
+      "label": "Released",
+      "sourceIds": [
+        "src-esa-planck-almost-perfect-universe"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-esa-participant-in-planck-legacy-release",
+      "from": "organisation-esa",
+      "to": "event-planck-legacy-release",
+      "type": "participantIn",
+      "directionality": "directed",
+      "label": "Released",
+      "sourceIds": [
+        "src-esa-planck-mission-history"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-esa-participant-in-gaia-milky-way-ages",
+      "from": "organisation-esa",
+      "to": "event-gaia-milky-way-ages",
+      "type": "participantIn",
+      "directionality": "directed",
+      "label": "Provided the data for",
+      "sourceIds": [
+        "src-esa-gaia-milky-way-older"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-nasa-participant-in-jades-spectrum",
+      "from": "organisation-nasa",
+      "to": "event-jades-gs-z14-0-spectrum",
+      "type": "participantIn",
+      "directionality": "directed",
+      "label": "Took part in",
+      "sourceIds": [
+        "src-nasa-webb-jades-gs-z14-0"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    }
+  ],
+  "events": [],
+  "media": []
+}
