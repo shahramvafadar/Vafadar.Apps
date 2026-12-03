@@ -1018,7 +1018,7 @@
       ]
     },
     {
-      "id": "place-nishapur",
+      "id": "place-nishapur-of-the-poem",
       "type": "NarrativePlace",
       "kinds": [
         "city"
@@ -1733,7 +1733,7 @@
     {
       "id": "relation-15",
       "from": "character-king-of-nishapur",
-      "to": "place-nishapur",
+      "to": "place-nishapur-of-the-poem",
       "type": "leaderOf",
       "directionality": "directed",
       "label": "King of",
@@ -2845,7 +2845,7 @@
           "presence": "mentioned_only"
         },
         {
-          "entityId": "place-nishapur",
+          "entityId": "place-nishapur-of-the-poem",
           "role": "city of exile",
           "presence": "setting"
         },
