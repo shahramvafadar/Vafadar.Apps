@@ -963,6 +963,518 @@
       "spoilerLevel": 0
     },
     {
+      "id": "src-ganjoor-nozar-sh1",
+      "title": "Ganjoor, Ferdowsi’s Shahnameh: nozar/sh1",
+      "url": "https://ganjoor.net/ferdousi/shahname/nozar/sh1",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-ganjoor-kkavoos-sh1",
+      "title": "Ganjoor, Ferdowsi’s Shahnameh: kkavoos/sh1",
+      "url": "https://ganjoor.net/ferdousi/shahname/kkavoos/sh1",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-ganjoor-mahmood-sh28",
+      "title": "Ganjoor, Ferdowsi’s Shahnameh: mahmood/sh28",
+      "url": "https://ganjoor.net/ferdousi/shahname/mahmood/sh28",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-ganjoor-lohrasp-sh1",
+      "title": "Ganjoor, Ferdowsi’s Shahnameh: lohrasp/sh1",
+      "url": "https://ganjoor.net/ferdousi/shahname/lohrasp/sh1",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-ganjoor-shqad-sh8",
+      "title": "Ganjoor, Ferdowsi’s Shahnameh: shqad/sh8",
+      "url": "https://ganjoor.net/ferdousi/shahname/shqad/sh8",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-ganjoor-bahman-sh1",
+      "title": "Ganjoor, Ferdowsi’s Shahnameh: bahman/sh1",
+      "url": "https://ganjoor.net/ferdousi/shahname/bahman/sh1",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-ganjoor-eskandar-sh38",
+      "title": "Ganjoor, Ferdowsi’s Shahnameh: eskandar/sh38",
+      "url": "https://ganjoor.net/ferdousi/shahname/eskandar/sh38",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-ganjoor-oormazd-sh1",
+      "title": "Ganjoor, Ferdowsi’s Shahnameh: oormazd/sh1",
+      "url": "https://ganjoor.net/ferdousi/shahname/oormazd/sh1",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-ganjoor-zolaktaf-sh1",
+      "title": "Ganjoor, Ferdowsi’s Shahnameh: zolaktaf/sh1",
+      "url": "https://ganjoor.net/ferdousi/shahname/zolaktaf/sh1",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-ganjoor-bezehgar-sh1",
+      "title": "Ganjoor, Ferdowsi’s Shahnameh: bezehgar/sh1",
+      "url": "https://ganjoor.net/ferdousi/shahname/bezehgar/sh1",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-ganjoor-anooshirvan-sh1",
+      "title": "Ganjoor, Ferdowsi’s Shahnameh: anooshirvan/sh1",
+      "url": "https://ganjoor.net/ferdousi/shahname/anooshirvan/sh1",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-ganjoor-hormozd-sh2",
+      "title": "Ganjoor, Ferdowsi’s Shahnameh: hormozd/sh2",
+      "url": "https://ganjoor.net/ferdousi/shahname/hormozd/sh2",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-ganjoor-shirooye-sh6",
+      "title": "Ganjoor, Ferdowsi’s Shahnameh: shirooye/sh6",
+      "url": "https://ganjoor.net/ferdousi/shahname/shirooye/sh6",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-ganjoor-ardeshiroo-sh1",
+      "title": "Ganjoor, Ferdowsi’s Shahnameh: ardeshiroo/sh1",
+      "url": "https://ganjoor.net/ferdousi/shahname/ardeshiroo/sh1",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-ganjoor-farayeen-sh1",
+      "title": "Ganjoor, Ferdowsi’s Shahnameh: farayeen/sh1",
+      "url": "https://ganjoor.net/ferdousi/shahname/farayeen/sh1",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-ganjoor-jamshid-sh4",
+      "title": "Ganjoor, Ferdowsi’s Shahnameh: jamshid/sh4",
+      "url": "https://ganjoor.net/ferdousi/shahname/jamshid/sh4",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-ganjoor-zahak-sh10",
+      "title": "Ganjoor, Ferdowsi’s Shahnameh: zahak/sh10",
+      "url": "https://ganjoor.net/ferdousi/shahname/zahak/sh10",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-ganjoor-fereydoon-sh20",
+      "title": "Ganjoor, Ferdowsi’s Shahnameh: fereydoon/sh20",
+      "url": "https://ganjoor.net/ferdousi/shahname/fereydoon/sh20",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-ganjoor-siavosh-sh22",
+      "title": "Ganjoor, Ferdowsi’s Shahnameh: siavosh/sh22",
+      "url": "https://ganjoor.net/ferdousi/shahname/siavosh/sh22",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-ganjoor-mahmood-sh43",
+      "title": "Ganjoor, Ferdowsi’s Shahnameh: mahmood/sh43",
+      "url": "https://ganjoor.net/ferdousi/shahname/mahmood/sh43",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-ganjoor-homa-sh7",
+      "title": "Ganjoor, Ferdowsi’s Shahnameh: homa/sh7",
+      "url": "https://ganjoor.net/ferdousi/shahname/homa/sh7",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-ganjoor-shapoor-sh2",
+      "title": "Ganjoor, Ferdowsi’s Shahnameh: shapoor/sh2",
+      "url": "https://ganjoor.net/ferdousi/shahname/shapoor/sh2",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-ganjoor-bahram-sh1",
+      "title": "Ganjoor, Ferdowsi’s Shahnameh: bahram/sh1",
+      "url": "https://ganjoor.net/ferdousi/shahname/bahram/sh1",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-ganjoor-bahram19-sh1",
+      "title": "Ganjoor, Ferdowsi’s Shahnameh: bahram19/sh1",
+      "url": "https://ganjoor.net/ferdousi/shahname/bahram19/sh1",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-ganjoor-bahramian-sh1",
+      "title": "Ganjoor, Ferdowsi’s Shahnameh: bahramian/sh1",
+      "url": "https://ganjoor.net/ferdousi/shahname/bahramian/sh1",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-ganjoor-nrsi-sh1",
+      "title": "Ganjoor, Ferdowsi’s Shahnameh: nrsi/sh1",
+      "url": "https://ganjoor.net/ferdousi/shahname/nrsi/sh1",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-ganjoor-oorner-sh1",
+      "title": "Ganjoor, Ferdowsi’s Shahnameh: oorner/sh1",
+      "url": "https://ganjoor.net/ferdousi/shahname/oorner/sh1",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-ganjoor-shapoor3-sh1",
+      "title": "Ganjoor, Ferdowsi’s Shahnameh: shapoor3/sh1",
+      "url": "https://ganjoor.net/ferdousi/shahname/shapoor3/sh1",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-ganjoor-bahgoor-sh46",
+      "title": "Ganjoor, Ferdowsi’s Shahnameh: bahgoor/sh46",
+      "url": "https://ganjoor.net/ferdousi/shahname/bahgoor/sh46",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-ganjoor-anooshirvan-sh92",
+      "title": "Ganjoor, Ferdowsi’s Shahnameh: anooshirvan/sh92",
+      "url": "https://ganjoor.net/ferdousi/shahname/anooshirvan/sh92",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-ganjoor-parviz-sh37",
+      "title": "Ganjoor, Ferdowsi’s Shahnameh: parviz/sh37",
+      "url": "https://ganjoor.net/ferdousi/shahname/parviz/sh37",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-ganjoor-parviz-sh76",
+      "title": "Ganjoor, Ferdowsi’s Shahnameh: parviz/sh76",
+      "url": "https://ganjoor.net/ferdousi/shahname/parviz/sh76",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-ganjoor-yazdgerd3-sh1",
+      "title": "Ganjoor, Ferdowsi’s Shahnameh: yazdgerd3/sh1",
+      "url": "https://ganjoor.net/ferdousi/shahname/yazdgerd3/sh1",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-ganjoor-fereydoon-sh6",
+      "title": "Ganjoor, Ferdowsi’s Shahnameh: fereydoon/sh6",
+      "url": "https://ganjoor.net/ferdousi/shahname/fereydoon/sh6",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-ganjoor-oormazd-sh2",
+      "title": "Ganjoor, Ferdowsi’s Shahnameh: oormazd/sh2",
+      "url": "https://ganjoor.net/ferdousi/shahname/oormazd/sh2",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-ganjoor-bahpoor-sh1",
+      "title": "Ganjoor, Ferdowsi’s Shahnameh: bahpoor/sh1",
+      "url": "https://ganjoor.net/ferdousi/shahname/bahpoor/sh1",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-ganjoor-ashkanian-sh19",
+      "title": "Ganjoor, Ferdowsi’s Shahnameh: ashkanian/sh19",
+      "url": "https://ganjoor.net/ferdousi/shahname/ashkanian/sh19",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-ganjoor-shirooye-sh4",
+      "title": "Ganjoor, Ferdowsi’s Shahnameh: shirooye/sh4",
+      "url": "https://ganjoor.net/ferdousi/shahname/shirooye/sh4",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-ganjoor-yazdgerd3-sh11",
+      "title": "Ganjoor, Ferdowsi’s Shahnameh: yazdgerd3/sh11",
+      "url": "https://ganjoor.net/ferdousi/shahname/yazdgerd3/sh11",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-ganjoor-12rokh-sh8",
+      "title": "Ganjoor, Ferdowsi’s Shahnameh: 12rokh/sh8",
+      "url": "https://ganjoor.net/ferdousi/shahname/12rokh/sh8",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-ganjoor-zolaktaf-sh16",
+      "title": "Ganjoor, Ferdowsi’s Shahnameh: zolaktaf/sh16",
+      "url": "https://ganjoor.net/ferdousi/shahname/zolaktaf/sh16",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-ganjoor-kkavoos-sh17",
+      "title": "Ganjoor, Ferdowsi’s Shahnameh: kkavoos/sh17",
+      "url": "https://ganjoor.net/ferdousi/shahname/kkavoos/sh17",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-ganjoor-sohrab-sh1",
+      "title": "Ganjoor, Ferdowsi’s Shahnameh: sohrab/sh1",
+      "url": "https://ganjoor.net/ferdousi/shahname/sohrab/sh1",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-ganjoor-sohrab-sh21",
+      "title": "Ganjoor, Ferdowsi’s Shahnameh: sohrab/sh21",
+      "url": "https://ganjoor.net/ferdousi/shahname/sohrab/sh21",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-ganjoor-forood-sh25",
+      "title": "Ganjoor, Ferdowsi’s Shahnameh: forood/sh25",
+      "url": "https://ganjoor.net/ferdousi/shahname/forood/sh25",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-ganjoor-kamoos-sh1",
+      "title": "Ganjoor, Ferdowsi’s Shahnameh: kamoos/sh1",
+      "url": "https://ganjoor.net/ferdousi/shahname/kamoos/sh1",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-ganjoor-bizhan-sh14",
+      "title": "Ganjoor, Ferdowsi’s Shahnameh: bizhan/sh14",
+      "url": "https://ganjoor.net/ferdousi/shahname/bizhan/sh14",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-ganjoor-12rokh-sh38",
+      "title": "Ganjoor, Ferdowsi’s Shahnameh: 12rokh/sh38",
+      "url": "https://ganjoor.net/ferdousi/shahname/12rokh/sh38",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-ganjoor-7esfandyar-sh1",
+      "title": "Ganjoor, Ferdowsi’s Shahnameh: 7esfandyar/sh1",
+      "url": "https://ganjoor.net/ferdousi/shahname/7esfandyar/sh1",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-ganjoor-anooshirvan-sh62",
+      "title": "Ganjoor, Ferdowsi’s Shahnameh: anooshirvan/sh62",
+      "url": "https://ganjoor.net/ferdousi/shahname/anooshirvan/sh62",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-ganjoor-parviz-sh64",
+      "title": "Ganjoor, Ferdowsi’s Shahnameh: parviz/sh64",
+      "url": "https://ganjoor.net/ferdousi/shahname/parviz/sh64",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-ganjoor-kkhosro-sh1",
+      "title": "Ganjoor, Ferdowsi’s Shahnameh: kkhosro/sh1",
+      "url": "https://ganjoor.net/ferdousi/shahname/kkhosro/sh1",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-ganjoor-ardeshir-sh14",
+      "title": "Ganjoor, Ferdowsi’s Shahnameh: ardeshir/sh14",
+      "url": "https://ganjoor.net/ferdousi/shahname/ardeshir/sh14",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-ganjoor-parviz-sh1",
+      "title": "Ganjoor, Ferdowsi’s Shahnameh: parviz/sh1",
+      "url": "https://ganjoor.net/ferdousi/shahname/parviz/sh1",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-ganjoor-kkavoos-sh10",
+      "title": "Ganjoor, Ferdowsi’s Shahnameh: kkavoos/sh10",
+      "url": "https://ganjoor.net/ferdousi/shahname/kkavoos/sh10",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-ganjoor-hamavaran-sh1",
+      "title": "Ganjoor, Ferdowsi’s Shahnameh: hamavaran/sh1",
+      "url": "https://ganjoor.net/ferdousi/shahname/hamavaran/sh1",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-ganjoor-sohrab-sh5",
+      "title": "Ganjoor, Ferdowsi’s Shahnameh: sohrab/sh5",
+      "url": "https://ganjoor.net/ferdousi/shahname/sohrab/sh5",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-ganjoor-siavosh-sh3",
+      "title": "Ganjoor, Ferdowsi’s Shahnameh: siavosh/sh3",
+      "url": "https://ganjoor.net/ferdousi/shahname/siavosh/sh3",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-ganjoor-kamoos-sh10",
+      "title": "Ganjoor, Ferdowsi’s Shahnameh: kamoos/sh10",
+      "url": "https://ganjoor.net/ferdousi/shahname/kamoos/sh10",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-ganjoor-khaghan-sh8",
+      "title": "Ganjoor, Ferdowsi’s Shahnameh: khaghan/sh8",
+      "url": "https://ganjoor.net/ferdousi/shahname/khaghan/sh8",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-ganjoor-bizhan-sh5",
+      "title": "Ganjoor, Ferdowsi’s Shahnameh: bizhan/sh5",
+      "url": "https://ganjoor.net/ferdousi/shahname/bizhan/sh5",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-ganjoor-12rokh-sh25",
+      "title": "Ganjoor, Ferdowsi’s Shahnameh: 12rokh/sh25",
+      "url": "https://ganjoor.net/ferdousi/shahname/12rokh/sh25",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-ganjoor-7esfandyar-sh13",
+      "title": "Ganjoor, Ferdowsi’s Shahnameh: 7esfandyar/sh13",
+      "url": "https://ganjoor.net/ferdousi/shahname/7esfandyar/sh13",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-ganjoor-anooshirvan-sh30",
+      "title": "Ganjoor, Ferdowsi’s Shahnameh: anooshirvan/sh30",
+      "url": "https://ganjoor.net/ferdousi/shahname/anooshirvan/sh30",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
       "id": "src-geonames-3176959",
       "title": "GeoNames: Florence",
       "url": "https://www.geonames.org/3176959/florence.html",
@@ -5994,7 +6506,8 @@
       "directionality": "directed",
       "label": "Held the office of",
       "sourceIds": [
-        "src-ganjoor-tahmoores"
+        "src-ganjoor-tahmoores",
+        "src-ganjoor-tahmoores-sh1"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -6007,7 +6520,12 @@
         "kind": "background_lineage",
         "storyId": "story-reign-tahmuras",
         "eventIds": []
-      }
+      },
+      "length": {
+        "value": 30,
+        "unit": "years"
+      },
+      "note": "The poem joins the thirty years to the arts the king brought forth."
     },
     {
       "id": "relation-tahmuras-successor-of-hushang",
@@ -6018,7 +6536,8 @@
       "label": "King after",
       "sourceIds": [
         "src-ganjoor-tahmoores",
-        "src-ganjoor-index"
+        "src-ganjoor-index",
+        "src-ganjoor-tahmoores-sh1"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -6212,7 +6731,8 @@
       "label": "King after",
       "sourceIds": [
         "src-ganjoor-zahak-sh1",
-        "src-ganjoor-index"
+        "src-ganjoor-index",
+        "src-ganjoor-jamshid-sh4"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -6287,7 +6807,8 @@
       "label": "King after",
       "sourceIds": [
         "src-ganjoor-fereydoon-sh1",
-        "src-ganjoor-index"
+        "src-ganjoor-index",
+        "src-ganjoor-zahak-sh10"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -6387,7 +6908,8 @@
       "label": "King after",
       "sourceIds": [
         "src-ganjoor-manoochehr",
-        "src-ganjoor-index"
+        "src-ganjoor-index",
+        "src-ganjoor-fereydoon-sh20"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -6458,7 +6980,8 @@
       "directionality": "directed",
       "label": "Held the office of",
       "sourceIds": [
-        "src-ganjoor-nozar"
+        "src-ganjoor-nozar",
+        "src-ganjoor-nozar-sh1"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -6482,7 +7005,8 @@
       "label": "King after",
       "sourceIds": [
         "src-ganjoor-nozar",
-        "src-ganjoor-index"
+        "src-ganjoor-index",
+        "src-ganjoor-nozar-sh1"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -6652,7 +7176,8 @@
       "directionality": "directed",
       "label": "Held the office of",
       "sourceIds": [
-        "src-ganjoor-garshasp"
+        "src-ganjoor-garshasp",
+        "src-ganjoor-garshasp-sh1"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -6676,7 +7201,8 @@
       "label": "King after",
       "sourceIds": [
         "src-ganjoor-garshasp",
-        "src-ganjoor-index"
+        "src-ganjoor-index",
+        "src-ganjoor-garshasp-sh1"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -6724,7 +7250,8 @@
       "label": "Section of",
       "sourceIds": [
         "src-ganjoor-kqobad",
-        "src-ganjoor-index"
+        "src-ganjoor-index",
+        "src-ganjoor-kqobad-sh5"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -6823,7 +7350,8 @@
       "label": "Section of",
       "sourceIds": [
         "src-ganjoor-kkavoos",
-        "src-ganjoor-index"
+        "src-ganjoor-index",
+        "src-ganjoor-kqobad-sh5"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -6846,7 +7374,8 @@
       "directionality": "directed",
       "label": "Held the office of",
       "sourceIds": [
-        "src-ganjoor-kkavoos"
+        "src-ganjoor-kkavoos",
+        "src-ganjoor-kkavoos-sh1"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -6870,7 +7399,8 @@
       "label": "King after",
       "sourceIds": [
         "src-ganjoor-kkavoos",
-        "src-ganjoor-index"
+        "src-ganjoor-index",
+        "src-ganjoor-kkavoos-sh1"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -6918,7 +7448,8 @@
       "label": "Section of",
       "sourceIds": [
         "src-ganjoor-kkhosro",
-        "src-ganjoor-index"
+        "src-ganjoor-index",
+        "src-ganjoor-kkhosro-sh1"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -6941,7 +7472,8 @@
       "directionality": "directed",
       "label": "Held the office of",
       "sourceIds": [
-        "src-ganjoor-kkhosro"
+        "src-ganjoor-kkhosro",
+        "src-ganjoor-mahmood-sh28"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -6954,7 +7486,12 @@
         "kind": "background_lineage",
         "storyId": "story-reign-kay-khosrow",
         "eventIds": []
-      }
+      },
+      "length": {
+        "value": 60,
+        "unit": "years"
+      },
+      "note": "Sixty years, after which the king turns from the world."
     },
     {
       "id": "relation-kay-khosrow-successor-of-kay-kavus",
@@ -6965,7 +7502,8 @@
       "label": "King after",
       "sourceIds": [
         "src-ganjoor-kkhosro",
-        "src-ganjoor-index"
+        "src-ganjoor-index",
+        "src-ganjoor-siavosh-sh22"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -6989,7 +7527,8 @@
       "label": "Of the house",
       "sourceIds": [
         "src-ganjoor-kkhosro",
-        "src-iranica-kayanian-ii"
+        "src-iranica-kayanian-ii",
+        "src-ganjoor-mahmood-sh35"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -7036,7 +7575,8 @@
       "directionality": "directed",
       "label": "Held the office of",
       "sourceIds": [
-        "src-ganjoor-lohrasp"
+        "src-ganjoor-lohrasp",
+        "src-ganjoor-lohrasp-sh1"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -7060,7 +7600,8 @@
       "label": "King after",
       "sourceIds": [
         "src-ganjoor-lohrasp",
-        "src-ganjoor-index"
+        "src-ganjoor-index",
+        "src-ganjoor-mahmood-sh43"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -7108,7 +7649,8 @@
       "label": "Section of",
       "sourceIds": [
         "src-ganjoor-goshtasp",
-        "src-ganjoor-index"
+        "src-ganjoor-index",
+        "src-ganjoor-goshtasp-sh1"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -7131,7 +7673,8 @@
       "directionality": "directed",
       "label": "Held the office of",
       "sourceIds": [
-        "src-ganjoor-goshtasp"
+        "src-ganjoor-goshtasp",
+        "src-ganjoor-shqad-sh8"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -7144,7 +7687,12 @@
         "kind": "background_lineage",
         "storyId": "story-reign-goshtasp",
         "eventIds": []
-      }
+      },
+      "length": {
+        "value": 120,
+        "unit": "years"
+      },
+      "note": "One hundred and twenty years, in the king’s own words."
     },
     {
       "id": "relation-goshtasp-successor-of-lohrasp",
@@ -7155,7 +7703,8 @@
       "label": "King after",
       "sourceIds": [
         "src-ganjoor-goshtasp",
-        "src-ganjoor-index"
+        "src-ganjoor-index",
+        "src-ganjoor-lohrasp-sh17"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -7203,7 +7752,8 @@
       "label": "Section of",
       "sourceIds": [
         "src-ganjoor-bahman",
-        "src-ganjoor-index"
+        "src-ganjoor-index",
+        "src-ganjoor-shqad-sh8"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -7226,7 +7776,8 @@
       "directionality": "directed",
       "label": "Held the office of",
       "sourceIds": [
-        "src-ganjoor-bahman"
+        "src-ganjoor-bahman",
+        "src-ganjoor-bahman-sh1"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -7250,7 +7801,8 @@
       "label": "King after",
       "sourceIds": [
         "src-ganjoor-bahman",
-        "src-ganjoor-index"
+        "src-ganjoor-index",
+        "src-ganjoor-bahman-sh1"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -7298,7 +7850,8 @@
       "label": "Section of",
       "sourceIds": [
         "src-ganjoor-homa",
-        "src-ganjoor-index"
+        "src-ganjoor-index",
+        "src-ganjoor-bahman-sh5"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -7349,7 +7902,8 @@
       "label": "King after",
       "sourceIds": [
         "src-ganjoor-homa",
-        "src-ganjoor-index"
+        "src-ganjoor-index",
+        "src-ganjoor-bahman-sh5"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -7448,7 +8002,8 @@
       "label": "King after",
       "sourceIds": [
         "src-ganjoor-darab",
-        "src-ganjoor-index"
+        "src-ganjoor-index",
+        "src-ganjoor-homa-sh7"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -7519,7 +8074,8 @@
       "directionality": "directed",
       "label": "Held the office of",
       "sourceIds": [
-        "src-ganjoor-dara"
+        "src-ganjoor-dara",
+        "src-ganjoor-dara-sh1"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -7543,7 +8099,8 @@
       "label": "King after",
       "sourceIds": [
         "src-ganjoor-dara",
-        "src-ganjoor-index"
+        "src-ganjoor-index",
+        "src-ganjoor-dara-sh1"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -7614,7 +8171,8 @@
       "directionality": "directed",
       "label": "Held the office of",
       "sourceIds": [
-        "src-ganjoor-eskandar"
+        "src-ganjoor-eskandar",
+        "src-ganjoor-eskandar-sh38"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -7627,7 +8185,12 @@
         "kind": "background_lineage",
         "storyId": "story-reign-eskandar",
         "eventIds": []
-      }
+      },
+      "length": {
+        "value": 14,
+        "unit": "years"
+      },
+      "note": "A speaking tree foretells it; the poem says twice seven years."
     },
     {
       "id": "relation-eskandar-successor-of-dara",
@@ -7662,7 +8225,8 @@
       "label": "Section of",
       "sourceIds": [
         "src-ganjoor-ashkanian",
-        "src-ganjoor-index"
+        "src-ganjoor-index",
+        "src-ganjoor-ashkanian-sh2"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -7762,7 +8326,8 @@
       "label": "Of the house",
       "sourceIds": [
         "src-ganjoor-ardeshir",
-        "src-ganjoor-ashkanian-sh1"
+        "src-ganjoor-ashkanian-sh1",
+        "src-ganjoor-ashkanian-sh19"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -7786,7 +8351,8 @@
       "label": "Section of",
       "sourceIds": [
         "src-ganjoor-shapoor",
-        "src-ganjoor-index"
+        "src-ganjoor-index",
+        "src-ganjoor-ardeshir-sh14"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -7838,7 +8404,8 @@
       "label": "King after",
       "sourceIds": [
         "src-ganjoor-shapoor",
-        "src-ganjoor-index"
+        "src-ganjoor-index",
+        "src-ganjoor-shapoor-sh2"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -7886,7 +8453,8 @@
       "label": "Section of",
       "sourceIds": [
         "src-ganjoor-oormazd",
-        "src-ganjoor-index"
+        "src-ganjoor-index",
+        "src-ganjoor-oormazd-sh1"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -7909,7 +8477,8 @@
       "directionality": "directed",
       "label": "Held the office of",
       "sourceIds": [
-        "src-ganjoor-oormazd"
+        "src-ganjoor-oormazd",
+        "src-ganjoor-oormazd-sh1"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -7981,7 +8550,8 @@
       "label": "Section of",
       "sourceIds": [
         "src-ganjoor-bahram",
-        "src-ganjoor-index"
+        "src-ganjoor-index",
+        "src-ganjoor-oormazd-sh2"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -8033,7 +8603,8 @@
       "label": "King after",
       "sourceIds": [
         "src-ganjoor-bahram",
-        "src-ganjoor-index"
+        "src-ganjoor-index",
+        "src-ganjoor-bahram-sh1"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -8133,7 +8704,8 @@
       "label": "King after",
       "sourceIds": [
         "src-ganjoor-bahram19",
-        "src-ganjoor-index"
+        "src-ganjoor-index",
+        "src-ganjoor-bahram19-sh1"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -8181,7 +8753,8 @@
       "label": "Section of",
       "sourceIds": [
         "src-ganjoor-bahramian",
-        "src-ganjoor-index"
+        "src-ganjoor-index",
+        "src-ganjoor-bahram19-sh1"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -8232,7 +8805,8 @@
       "label": "King after",
       "sourceIds": [
         "src-ganjoor-bahramian",
-        "src-ganjoor-index"
+        "src-ganjoor-index",
+        "src-ganjoor-bahram19-sh1"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -8280,7 +8854,8 @@
       "label": "Section of",
       "sourceIds": [
         "src-ganjoor-nrsi",
-        "src-ganjoor-index"
+        "src-ganjoor-index",
+        "src-ganjoor-bahramian-sh1"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -8331,7 +8906,8 @@
       "label": "King after",
       "sourceIds": [
         "src-ganjoor-nrsi",
-        "src-ganjoor-index"
+        "src-ganjoor-index",
+        "src-ganjoor-bahramian-sh1"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -8430,7 +9006,8 @@
       "label": "King after",
       "sourceIds": [
         "src-ganjoor-oorner",
-        "src-ganjoor-index"
+        "src-ganjoor-index",
+        "src-ganjoor-nrsi-sh1"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -8501,7 +9078,8 @@
       "directionality": "directed",
       "label": "Held the office of",
       "sourceIds": [
-        "src-ganjoor-zolaktaf"
+        "src-ganjoor-zolaktaf",
+        "src-ganjoor-zolaktaf-sh1"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -8525,7 +9103,8 @@
       "label": "King after",
       "sourceIds": [
         "src-ganjoor-zolaktaf",
-        "src-ganjoor-index"
+        "src-ganjoor-index",
+        "src-ganjoor-oorner-sh1"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -8573,7 +9152,8 @@
       "label": "Section of",
       "sourceIds": [
         "src-ganjoor-nekookar",
-        "src-ganjoor-index"
+        "src-ganjoor-index",
+        "src-ganjoor-zolaktaf-sh16"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -8624,7 +9204,8 @@
       "label": "King after",
       "sourceIds": [
         "src-ganjoor-nekookar",
-        "src-ganjoor-index"
+        "src-ganjoor-index",
+        "src-ganjoor-nekookar-sh1"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -8724,7 +9305,8 @@
       "label": "King after",
       "sourceIds": [
         "src-ganjoor-shapoor3",
-        "src-ganjoor-index"
+        "src-ganjoor-index",
+        "src-ganjoor-shapoor3-sh1"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -8895,7 +9477,8 @@
       "directionality": "directed",
       "label": "Held the office of",
       "sourceIds": [
-        "src-ganjoor-bezehgar"
+        "src-ganjoor-bezehgar",
+        "src-ganjoor-bezehgar-sh1"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -8919,7 +9502,8 @@
       "label": "King after",
       "sourceIds": [
         "src-ganjoor-bezehgar",
-        "src-ganjoor-index"
+        "src-ganjoor-index",
+        "src-ganjoor-bezehgar-sh1"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -9066,7 +9650,8 @@
       "label": "Section of",
       "sourceIds": [
         "src-ganjoor-yazdgerd-sh1",
-        "src-ganjoor-index"
+        "src-ganjoor-index",
+        "src-ganjoor-bahgoor-sh46"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -9117,7 +9702,8 @@
       "label": "King after",
       "sourceIds": [
         "src-ganjoor-yazdgerd-sh1",
-        "src-ganjoor-index"
+        "src-ganjoor-index",
+        "src-ganjoor-bahgoor-sh46"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -9212,7 +9798,8 @@
       "label": "King after",
       "sourceIds": [
         "src-ganjoor-yazdgerd-sh2",
-        "src-ganjoor-index"
+        "src-ganjoor-index",
+        "src-ganjoor-yazdgerd-sh1"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -9378,7 +9965,8 @@
       "directionality": "directed",
       "label": "Held the office of",
       "sourceIds": [
-        "src-ganjoor-yazdgerd-sh4"
+        "src-ganjoor-yazdgerd-sh4",
+        "src-ganjoor-yazdgerd-sh3"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -9450,7 +10038,8 @@
       "label": "Section of",
       "sourceIds": [
         "src-ganjoor-qobad",
-        "src-ganjoor-index"
+        "src-ganjoor-index",
+        "src-ganjoor-qobad-sh2"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -9473,7 +10062,8 @@
       "directionality": "directed",
       "label": "Held the office of",
       "sourceIds": [
-        "src-ganjoor-qobad"
+        "src-ganjoor-qobad",
+        "src-ganjoor-qobad-sh2"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -9486,7 +10076,12 @@
         "kind": "background_lineage",
         "storyId": "story-reign-qobad",
         "eventIds": []
-      }
+      },
+      "length": {
+        "value": 40,
+        "unit": "years"
+      },
+      "note": "The poem gives the forty years where the king writes his testament."
     },
     {
       "id": "relation-qobad-successor-of-balash",
@@ -9545,7 +10140,8 @@
       "label": "Section of",
       "sourceIds": [
         "src-ganjoor-anooshirvan",
-        "src-ganjoor-index"
+        "src-ganjoor-index",
+        "src-ganjoor-qobad-sh2"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -9568,7 +10164,8 @@
       "directionality": "directed",
       "label": "Held the office of",
       "sourceIds": [
-        "src-ganjoor-anooshirvan"
+        "src-ganjoor-anooshirvan",
+        "src-ganjoor-anooshirvan-sh1"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -9592,7 +10189,8 @@
       "label": "King after",
       "sourceIds": [
         "src-ganjoor-anooshirvan",
-        "src-ganjoor-index"
+        "src-ganjoor-index",
+        "src-ganjoor-qobad-sh2"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -9640,7 +10238,8 @@
       "label": "Section of",
       "sourceIds": [
         "src-ganjoor-hormozd",
-        "src-ganjoor-index"
+        "src-ganjoor-index",
+        "src-ganjoor-anooshirvan-sh92"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -9663,7 +10262,8 @@
       "directionality": "directed",
       "label": "Held the office of",
       "sourceIds": [
-        "src-ganjoor-hormozd"
+        "src-ganjoor-hormozd",
+        "src-ganjoor-hormozd-sh2"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -9687,7 +10287,8 @@
       "label": "King after",
       "sourceIds": [
         "src-ganjoor-hormozd",
-        "src-ganjoor-index"
+        "src-ganjoor-index",
+        "src-ganjoor-anooshirvan-sh92"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -9735,7 +10336,8 @@
       "label": "Section of",
       "sourceIds": [
         "src-ganjoor-parviz",
-        "src-ganjoor-index"
+        "src-ganjoor-index",
+        "src-ganjoor-parviz-sh1"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -9786,7 +10388,8 @@
       "label": "King after",
       "sourceIds": [
         "src-ganjoor-parviz",
-        "src-ganjoor-index"
+        "src-ganjoor-index",
+        "src-ganjoor-parviz-sh37"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -9810,7 +10413,8 @@
       "label": "Of the house",
       "sourceIds": [
         "src-ganjoor-parviz",
-        "src-ganjoor-ashkanian-sh1"
+        "src-ganjoor-ashkanian-sh1",
+        "src-ganjoor-shirooye-sh4"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -9857,7 +10461,8 @@
       "directionality": "directed",
       "label": "Held the office of",
       "sourceIds": [
-        "src-ganjoor-shirooye"
+        "src-ganjoor-shirooye",
+        "src-ganjoor-shirooye-sh6"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -9870,6 +10475,10 @@
         "kind": "background_lineage",
         "storyId": "story-reign-shiruy",
         "eventIds": []
+      },
+      "length": {
+        "value": 7,
+        "unit": "months"
       }
     },
     {
@@ -9881,7 +10490,8 @@
       "label": "King after",
       "sourceIds": [
         "src-ganjoor-shirooye",
-        "src-ganjoor-index"
+        "src-ganjoor-index",
+        "src-ganjoor-parviz-sh76"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -9929,7 +10539,8 @@
       "label": "Section of",
       "sourceIds": [
         "src-ganjoor-ardeshiroo",
-        "src-ganjoor-index"
+        "src-ganjoor-index",
+        "src-ganjoor-shirooye-sh6"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -9952,7 +10563,8 @@
       "directionality": "directed",
       "label": "Held the office of",
       "sourceIds": [
-        "src-ganjoor-ardeshiroo"
+        "src-ganjoor-ardeshiroo",
+        "src-ganjoor-ardeshiroo-sh1"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -9976,7 +10588,8 @@
       "label": "King after",
       "sourceIds": [
         "src-ganjoor-ardeshiroo",
-        "src-ganjoor-index"
+        "src-ganjoor-index",
+        "src-ganjoor-shirooye-sh6"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -10047,7 +10660,8 @@
       "directionality": "directed",
       "label": "Held the office of",
       "sourceIds": [
-        "src-ganjoor-farayeen"
+        "src-ganjoor-farayeen",
+        "src-ganjoor-farayeen-sh1"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -10468,7 +11082,8 @@
       "label": "King after",
       "sourceIds": [
         "src-ganjoor-yazdgerd3",
-        "src-ganjoor-index"
+        "src-ganjoor-index",
+        "src-ganjoor-yazdgerd3-sh1"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -10492,7 +11107,8 @@
       "label": "Of the house",
       "sourceIds": [
         "src-ganjoor-yazdgerd3",
-        "src-ganjoor-ashkanian-sh1"
+        "src-ganjoor-ashkanian-sh1",
+        "src-ganjoor-yazdgerd3-sh11"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -10538,7 +11154,8 @@
       "directionality": "directed",
       "label": "Told in this reign",
       "sourceIds": [
-        "src-ganjoor-kkavoos-sh5"
+        "src-ganjoor-kkavoos-sh5",
+        "src-ganjoor-kkavoos-sh10"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -10561,7 +11178,8 @@
       "directionality": "directed",
       "label": "Story of",
       "sourceIds": [
-        "src-ganjoor-hamavaran"
+        "src-ganjoor-hamavaran",
+        "src-ganjoor-kkavoos-sh17"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -10584,7 +11202,8 @@
       "directionality": "directed",
       "label": "Told in this reign",
       "sourceIds": [
-        "src-ganjoor-hamavaran"
+        "src-ganjoor-hamavaran",
+        "src-ganjoor-hamavaran-sh1"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -10607,7 +11226,8 @@
       "directionality": "directed",
       "label": "Story of",
       "sourceIds": [
-        "src-ganjoor-sohrab"
+        "src-ganjoor-sohrab",
+        "src-ganjoor-sohrab-sh1"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -10630,7 +11250,8 @@
       "directionality": "directed",
       "label": "Told in this reign",
       "sourceIds": [
-        "src-ganjoor-sohrab"
+        "src-ganjoor-sohrab",
+        "src-ganjoor-sohrab-sh5"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -10653,7 +11274,8 @@
       "directionality": "directed",
       "label": "Story of",
       "sourceIds": [
-        "src-ganjoor-siavosh"
+        "src-ganjoor-siavosh",
+        "src-ganjoor-sohrab-sh21"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -10676,7 +11298,8 @@
       "directionality": "directed",
       "label": "Told in this reign",
       "sourceIds": [
-        "src-ganjoor-siavosh"
+        "src-ganjoor-siavosh",
+        "src-ganjoor-siavosh-sh3"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -10699,7 +11322,8 @@
       "directionality": "directed",
       "label": "Story of",
       "sourceIds": [
-        "src-ganjoor-forood"
+        "src-ganjoor-forood",
+        "src-ganjoor-forood-sh25"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -10722,7 +11346,8 @@
       "directionality": "directed",
       "label": "Told in this reign",
       "sourceIds": [
-        "src-ganjoor-forood"
+        "src-ganjoor-forood",
+        "src-ganjoor-forood-sh7"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -10745,7 +11370,8 @@
       "directionality": "directed",
       "label": "Story of",
       "sourceIds": [
-        "src-ganjoor-kamoos"
+        "src-ganjoor-kamoos",
+        "src-ganjoor-kamoos-sh1"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -10768,7 +11394,8 @@
       "directionality": "directed",
       "label": "Told in this reign",
       "sourceIds": [
-        "src-ganjoor-kamoos"
+        "src-ganjoor-kamoos",
+        "src-ganjoor-kamoos-sh10"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -10814,7 +11441,8 @@
       "directionality": "directed",
       "label": "Told in this reign",
       "sourceIds": [
-        "src-ganjoor-khaghan"
+        "src-ganjoor-khaghan",
+        "src-ganjoor-khaghan-sh8"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -10837,7 +11465,8 @@
       "directionality": "directed",
       "label": "Story of",
       "sourceIds": [
-        "src-ganjoor-akvan"
+        "src-ganjoor-akvan",
+        "src-ganjoor-akvan-sh1"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -10860,7 +11489,8 @@
       "directionality": "directed",
       "label": "Told in this reign",
       "sourceIds": [
-        "src-ganjoor-akvan"
+        "src-ganjoor-akvan",
+        "src-ganjoor-akvan-sh1"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -10883,7 +11513,8 @@
       "directionality": "directed",
       "label": "Story of",
       "sourceIds": [
-        "src-ganjoor-bizhan"
+        "src-ganjoor-bizhan",
+        "src-ganjoor-bizhan-sh14"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -10906,7 +11537,8 @@
       "directionality": "directed",
       "label": "Told in this reign",
       "sourceIds": [
-        "src-ganjoor-bizhan"
+        "src-ganjoor-bizhan",
+        "src-ganjoor-bizhan-sh5"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -10929,7 +11561,8 @@
       "directionality": "directed",
       "label": "Story of",
       "sourceIds": [
-        "src-ganjoor-12rokh"
+        "src-ganjoor-12rokh",
+        "src-ganjoor-bizhan-sh14"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -10952,7 +11585,8 @@
       "directionality": "directed",
       "label": "Told in this reign",
       "sourceIds": [
-        "src-ganjoor-12rokh"
+        "src-ganjoor-12rokh",
+        "src-ganjoor-12rokh-sh25"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -10975,7 +11609,8 @@
       "directionality": "directed",
       "label": "Story of",
       "sourceIds": [
-        "src-ganjoor-mahmood"
+        "src-ganjoor-mahmood",
+        "src-ganjoor-12rokh-sh38"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -10998,7 +11633,8 @@
       "directionality": "directed",
       "label": "Told in this reign",
       "sourceIds": [
-        "src-ganjoor-mahmood"
+        "src-ganjoor-mahmood",
+        "src-ganjoor-12rokh-sh38"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -11021,7 +11657,8 @@
       "directionality": "directed",
       "label": "Story of",
       "sourceIds": [
-        "src-ganjoor-7esfandyar"
+        "src-ganjoor-7esfandyar",
+        "src-ganjoor-7esfandyar-sh1"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -11044,7 +11681,8 @@
       "directionality": "directed",
       "label": "Told in this reign",
       "sourceIds": [
-        "src-ganjoor-7esfandyar"
+        "src-ganjoor-7esfandyar",
+        "src-ganjoor-7esfandyar-sh13"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -11090,7 +11728,8 @@
       "directionality": "directed",
       "label": "Told in this reign",
       "sourceIds": [
-        "src-ganjoor-esfandyar"
+        "src-ganjoor-esfandyar",
+        "src-ganjoor-esfandyar-sh17"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -11136,7 +11775,8 @@
       "directionality": "directed",
       "label": "Told in this reign",
       "sourceIds": [
-        "src-ganjoor-shqad"
+        "src-ganjoor-shqad",
+        "src-ganjoor-shqad-sh8"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -11274,7 +11914,8 @@
       "directionality": "directed",
       "label": "Told in this reign",
       "sourceIds": [
-        "src-ganjoor-anooshirvan-sh29"
+        "src-ganjoor-anooshirvan-sh29",
+        "src-ganjoor-anooshirvan-sh30"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -11297,7 +11938,8 @@
       "directionality": "directed",
       "label": "Story of",
       "sourceIds": [
-        "src-ganjoor-anooshirvan-sh63"
+        "src-ganjoor-anooshirvan-sh63",
+        "src-ganjoor-anooshirvan-sh62"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -11389,7 +12031,8 @@
       "directionality": "directed",
       "label": "Story of",
       "sourceIds": [
-        "src-ganjoor-parviz-sh65"
+        "src-ganjoor-parviz-sh65",
+        "src-ganjoor-parviz-sh64"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -11573,7 +12216,8 @@
       "directionality": "directed",
       "label": "Father of, in the poem",
       "sourceIds": [
-        "src-ganjoor-fereydoon-sh2"
+        "src-ganjoor-fereydoon-sh2",
+        "src-ganjoor-fereydoon-sh6"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -11987,7 +12631,8 @@
       "directionality": "directed",
       "label": "Father of, in the poem",
       "sourceIds": [
-        "src-ganjoor-bahram"
+        "src-ganjoor-bahram",
+        "src-ganjoor-oormazd-sh2"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -12033,7 +12678,8 @@
       "directionality": "directed",
       "label": "Father of, in the poem",
       "sourceIds": [
-        "src-ganjoor-oorner"
+        "src-ganjoor-oorner",
+        "src-ganjoor-nrsi-sh1"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -12079,7 +12725,8 @@
       "directionality": "directed",
       "label": "Father of, in the poem",
       "sourceIds": [
-        "src-ganjoor-bahpoor"
+        "src-ganjoor-bahpoor",
+        "src-ganjoor-bahpoor-sh1"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -12148,7 +12795,8 @@
       "directionality": "directed",
       "label": "Father of, in the poem",
       "sourceIds": [
-        "src-ganjoor-yazdgerd-sh4"
+        "src-ganjoor-yazdgerd-sh4",
+        "src-ganjoor-yazdgerd-sh3"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -12171,7 +12819,8 @@
       "directionality": "directed",
       "label": "Father of, in the poem",
       "sourceIds": [
-        "src-ganjoor-parviz-sh3"
+        "src-ganjoor-parviz-sh3",
+        "src-ganjoor-parviz-sh63"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -12217,7 +12866,8 @@
       "directionality": "directed",
       "label": "Father of, in the poem",
       "sourceIds": [
-        "src-ganjoor-ardeshiroo"
+        "src-ganjoor-ardeshiroo",
+        "src-ganjoor-shirooye-sh6"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",
@@ -12839,7 +13489,8 @@
       "directionality": "directed",
       "label": "Of the house, in the poem",
       "sourceIds": [
-        "src-ganjoor-12rokh-sh16"
+        "src-ganjoor-12rokh-sh16",
+        "src-ganjoor-12rokh-sh8"
       ],
       "spoilerLevel": 0,
       "reviewStatus": "reviewed",

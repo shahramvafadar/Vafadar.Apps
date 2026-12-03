@@ -1070,7 +1070,8 @@
       "label": "بخشی از"
     },
     "relation-tahmuras-holder-of-king-of-iran": {
-      "label": "دارندهٔ سمتِ"
+      "label": "دارندهٔ سمتِ",
+      "note": "شعر سی سال را به هنرهایی که شاه پدید آورد پیوند می‌دهد."
     },
     "relation-tahmuras-successor-of-hushang": {
       "label": "شاه پس از"
@@ -1188,7 +1189,8 @@
       "label": "بخشی از"
     },
     "relation-kay-khosrow-holder-of-king-of-iran": {
-      "label": "دارندهٔ سمتِ"
+      "label": "دارندهٔ سمتِ",
+      "note": "شصت سال، که پس از آن شاه از جهان روی برمی‌گرداند."
     },
     "relation-kay-khosrow-successor-of-kay-kavus": {
       "label": "شاه پس از"
@@ -1212,7 +1214,8 @@
       "label": "بخشی از"
     },
     "relation-goshtasp-holder-of-king-of-iran": {
-      "label": "دارندهٔ سمتِ"
+      "label": "دارندهٔ سمتِ",
+      "note": "صد و بیست سال، به گفتهٔ خود شاه."
     },
     "relation-goshtasp-successor-of-lohrasp": {
       "label": "شاه پس از"
@@ -1272,7 +1275,8 @@
       "label": "بخشی از"
     },
     "relation-eskandar-holder-of-king-of-iran": {
-      "label": "دارندهٔ سمتِ"
+      "label": "دارندهٔ سمتِ",
+      "note": "درختی گویا آن را پیش‌گویی می‌کند؛ شعر می‌گوید دو هفت سال."
     },
     "relation-eskandar-successor-of-dara": {
       "label": "شاه پس از"
@@ -1506,7 +1510,8 @@
       "label": "بخشی از"
     },
     "relation-qobad-holder-of-king-of-iran": {
-      "label": "دارندهٔ سمتِ"
+      "label": "دارندهٔ سمتِ",
+      "note": "شعر چهل سال را در جایی می‌گوید که شاه وصیت‌نامه‌اش را می‌نویسد."
     },
     "relation-qobad-successor-of-balash": {
       "label": "شاه پس از"
