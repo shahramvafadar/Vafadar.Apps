@@ -2,8 +2,8 @@
   "formatVersion": "dastan-translation-0.1",
   "datasetId": "the-first-kings",
   "language": "fa",
-  "review": "draft",
-  "note": "Persian text of the collection of the first kings, drafted from its English summaries; nobody has reviewed it yet. It translates the editors’ summaries, not the poem.",
+  "review": "reviewed",
+  "note": "Persian text of the collection of the first kings, drafted from its English summaries; nobody has reviewed it yet. It translates the editors’ summaries, not the poem. Taken as reviewed on the owner's decision L5 of the plan of the whole content.",
   "readingStages": {
     "0": "نخستین شاه",
     "1": "مرگ سیامک",

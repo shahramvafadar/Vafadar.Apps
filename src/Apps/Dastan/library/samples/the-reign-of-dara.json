@@ -853,12 +853,17 @@
         "src-ganjoor-dara-index"
       ],
       "spoilerLevel": 0,
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
       "scope": {
         "kind": "work_structure",
         "storyId": "story-reign-dara",
         "eventIds": [],
         "calendarPeriod": null
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
       }
     },
     {
@@ -872,10 +877,15 @@
         "src-iranica-ferdowsi-i"
       ],
       "spoilerLevel": 0,
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
       "scope": {
         "kind": "outside_the_story",
         "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
       }
     },
     {
@@ -889,7 +899,7 @@
         "src-ganjoor-dara-s01"
       ],
       "spoilerLevel": 0,
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
       "scope": {
         "kind": "relationship_revealed_in_beat",
         "storyId": "story-reign-dara",
@@ -898,6 +908,11 @@
         ],
         "calendarPeriod": null,
         "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
       }
     },
     {
@@ -911,7 +926,7 @@
         "src-ganjoor-dara-s01"
       ],
       "spoilerLevel": 0,
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
       "scope": {
         "kind": "relationship_revealed_in_beat",
         "storyId": "story-reign-dara",
@@ -920,6 +935,11 @@
         ],
         "calendarPeriod": null,
         "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
       }
     },
     {
@@ -933,7 +953,7 @@
         "src-ganjoor-dara-s01"
       ],
       "spoilerLevel": 0,
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
       "scope": {
         "kind": "relationship_revealed_in_beat",
         "storyId": "story-reign-dara",
@@ -942,6 +962,11 @@
         ],
         "calendarPeriod": null,
         "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
       }
     },
     {
@@ -955,7 +980,7 @@
         "src-ganjoor-dara-s01"
       ],
       "spoilerLevel": 0,
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
       "scope": {
         "kind": "relationship_revealed_in_beat",
         "storyId": "story-reign-dara",
@@ -964,6 +989,11 @@
         ],
         "calendarPeriod": null,
         "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
       }
     },
     {
@@ -977,7 +1007,7 @@
         "src-ganjoor-dara-s02"
       ],
       "spoilerLevel": 1,
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
       "scope": {
         "kind": "relationship_revealed_in_beat",
         "storyId": "story-reign-dara",
@@ -986,6 +1016,11 @@
         ],
         "calendarPeriod": null,
         "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
       }
     },
     {
@@ -999,7 +1034,7 @@
         "src-ganjoor-dara-s02"
       ],
       "spoilerLevel": 1,
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
       "scope": {
         "kind": "relationship_revealed_in_beat",
         "storyId": "story-reign-dara",
@@ -1008,6 +1043,11 @@
         ],
         "calendarPeriod": null,
         "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
       }
     },
     {
@@ -1021,7 +1061,7 @@
         "src-ganjoor-dara-s02"
       ],
       "spoilerLevel": 1,
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
       "scope": {
         "kind": "relationship_revealed_in_beat",
         "storyId": "story-reign-dara",
@@ -1030,6 +1070,11 @@
         ],
         "calendarPeriod": null,
         "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
       }
     },
     {
@@ -1043,7 +1088,7 @@
         "src-ganjoor-dara-s03"
       ],
       "spoilerLevel": 2,
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
       "scope": {
         "kind": "relationship_revealed_in_beat",
         "storyId": "story-reign-dara",
@@ -1052,6 +1097,11 @@
         ],
         "calendarPeriod": null,
         "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
       }
     },
     {
@@ -1065,7 +1115,7 @@
         "src-ganjoor-dara-s03"
       ],
       "spoilerLevel": 2,
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
       "scope": {
         "kind": "relationship_revealed_in_beat",
         "storyId": "story-reign-dara",
@@ -1074,6 +1124,11 @@
         ],
         "calendarPeriod": null,
         "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
       }
     },
     {
@@ -1087,7 +1142,7 @@
         "src-ganjoor-dara-s08"
       ],
       "spoilerLevel": 5,
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
       "scope": {
         "kind": "relationship_revealed_in_beat",
         "storyId": "story-reign-dara",
@@ -1096,6 +1151,11 @@
         ],
         "calendarPeriod": null,
         "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
       }
     },
     {
@@ -1109,7 +1169,7 @@
         "src-ganjoor-dara-s08"
       ],
       "spoilerLevel": 5,
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
       "scope": {
         "kind": "relationship_revealed_in_beat",
         "storyId": "story-reign-dara",
@@ -1118,6 +1178,11 @@
         ],
         "calendarPeriod": null,
         "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
       }
     },
     {
@@ -1131,7 +1196,7 @@
         "src-ganjoor-dara-s08"
       ],
       "spoilerLevel": 5,
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
       "scope": {
         "kind": "relationship_revealed_in_beat",
         "storyId": "story-reign-dara",
@@ -1140,6 +1205,11 @@
         ],
         "calendarPeriod": null,
         "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
       }
     },
     {
@@ -1154,7 +1224,7 @@
         "src-ganjoor-dara-s09"
       ],
       "spoilerLevel": 6,
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
       "scope": {
         "kind": "relationship_revealed_in_beat",
         "storyId": "story-reign-dara",
@@ -1163,6 +1233,11 @@
         ],
         "calendarPeriod": null,
         "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
       }
     },
     {
@@ -1176,7 +1251,7 @@
         "src-ganjoor-dara-s09"
       ],
       "spoilerLevel": 6,
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
       "scope": {
         "kind": "relationship_revealed_in_beat",
         "storyId": "story-reign-dara",
@@ -1185,6 +1260,11 @@
         ],
         "calendarPeriod": null,
         "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
       }
     },
     {
@@ -1198,7 +1278,7 @@
         "src-ganjoor-dara-s09"
       ],
       "spoilerLevel": 6,
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
       "scope": {
         "kind": "relationship_revealed_in_beat",
         "storyId": "story-reign-dara",
@@ -1207,6 +1287,11 @@
         ],
         "calendarPeriod": null,
         "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
       }
     },
     {
@@ -1220,7 +1305,7 @@
         "src-ganjoor-dara-s09"
       ],
       "spoilerLevel": 6,
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
       "scope": {
         "kind": "relationship_revealed_in_beat",
         "storyId": "story-reign-dara",
@@ -1229,6 +1314,11 @@
         ],
         "calendarPeriod": null,
         "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
       }
     },
     {
@@ -1242,7 +1332,7 @@
         "src-ganjoor-dara-s09"
       ],
       "spoilerLevel": 6,
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
       "scope": {
         "kind": "relationship_revealed_in_beat",
         "storyId": "story-reign-dara",
@@ -1251,6 +1341,11 @@
         ],
         "calendarPeriod": null,
         "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
       }
     },
     {
@@ -1264,7 +1359,7 @@
         "src-ganjoor-dara-s10"
       ],
       "spoilerLevel": 7,
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
       "scope": {
         "kind": "relationship_revealed_in_beat",
         "storyId": "story-reign-dara",
@@ -1273,6 +1368,11 @@
         ],
         "calendarPeriod": null,
         "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
       }
     },
     {
@@ -1286,7 +1386,7 @@
         "src-ganjoor-dara-s10"
       ],
       "spoilerLevel": 7,
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
       "scope": {
         "kind": "relationship_revealed_in_beat",
         "storyId": "story-reign-dara",
@@ -1295,6 +1395,11 @@
         ],
         "calendarPeriod": null,
         "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
       }
     }
   ],
@@ -1314,7 +1419,7 @@
         "calendarMapping": null,
         "duration": null
       },
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
       "entityAssociations": [
         {
           "entityId": "character-dara",
@@ -1332,7 +1437,12 @@
           "presence": "setting"
         }
       ],
-      "telling": "While Dara still carried the grief of Darab in his heart, he raised the crown of greatness towards the sun. He was a sharp man, young and hot-tempered, whose tongue cut like a blade. Seated on the throne, he told his chiefs and warriors that he wished no one to fall into the pit, nor would he raise anyone from the pit to the throne; but whoever turned from his command would find his head no longer counted part of his body, and whoever let defiance into his heart he would cut off with the sword.\n\nHe wanted no one but himself to hold treasure while he bore the toil, he said, and he wanted no guide: he alone was the guide and the one who gladdened hearts; the world’s eating, giving and covenants were his, and so were greatness, kingship and command. Then he called a wise scribe and spoke at length, and the scribe wrote in Dara’s name, to every king and self-willed lord on every side, letters like daggers: whoever twisted away from his will would see his head struck off, and all were to lend their ears to his command, whether he took their lives or spared them."
+      "telling": "While Dara still carried the grief of Darab in his heart, he raised the crown of greatness towards the sun. He was a sharp man, young and hot-tempered, whose tongue cut like a blade. Seated on the throne, he told his chiefs and warriors that he wished no one to fall into the pit, nor would he raise anyone from the pit to the throne; but whoever turned from his command would find his head no longer counted part of his body, and whoever let defiance into his heart he would cut off with the sword.\n\nHe wanted no one but himself to hold treasure while he bore the toil, he said, and he wanted no guide: he alone was the guide and the one who gladdened hearts; the world’s eating, giving and covenants were his, and so were greatness, kingship and command. Then he called a wise scribe and spoke at length, and the scribe wrote in Dara’s name, to every king and self-willed lord on every side, letters like daggers: whoever twisted away from his will would see his head struck off, and all were to lend their ears to his command, whether he took their lives or spared them.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
     },
     {
       "id": "event-02",
@@ -1349,7 +1459,7 @@
         "calendarMapping": null,
         "duration": null
       },
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
       "entityAssociations": [
         {
           "entityId": "character-dara",
@@ -1382,7 +1492,12 @@
           "presence": "setting"
         }
       ],
-      "telling": "He opened the doors of his father’s treasuries, called the whole army and gave out its pay, silver measured out to one man by the cup and to another by the basin. He gave dirhams and dinars and horse armour, coats of mail, swords and heavy maces, and to every chief who had proved himself he gave a land to rule; to some of the proud he gave a border march, and to the army everything of worth.\n\nEnvoys came from every land and from every famous lord and great man: from India, from the Khaqan and the Faghfur of Chin, from Rum and every other country, all bringing gifts, tribute and dues, for no one had the strength or footing to stand against him. He built a city called Nushad, in which the people of Ahvaz rejoiced; he gave justice to whoever was poor, and treasure and a livelihood to those who asked."
+      "telling": "He opened the doors of his father’s treasuries, called the whole army and gave out its pay, silver measured out to one man by the cup and to another by the basin. He gave dirhams and dinars and horse armour, coats of mail, swords and heavy maces, and to every chief who had proved himself he gave a land to rule; to some of the proud he gave a border march, and to the army everything of worth.\n\nEnvoys came from every land and from every famous lord and great man: from India, from the Khaqan and the Faghfur of Chin, from Rum and every other country, all bringing gifts, tribute and dues, for no one had the strength or footing to stand against him. He built a city called Nushad, in which the people of Ahvaz rejoiced; he gave justice to whoever was poor, and treasure and a livelihood to those who asked.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
     },
     {
       "id": "event-03",
@@ -1399,7 +1514,7 @@
         "calendarMapping": null,
         "duration": null
       },
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
       "entityAssociations": [
         {
           "entityId": "character-eskandar",
@@ -1422,7 +1537,12 @@
           "presence": "setting"
         }
       ],
-      "telling": "In those days Filqus died, and there was mourning in Rum for a while. Eskandar sat on the throne of his grandfather, seeking good and binding the hand of evil. There was then a famous man in Rum, in whom the whole land rejoiced: a sage named Aristotle, wise and wakeful and of wide reach. He came before Eskandar, took his place and began to speak.\n\nYou lose your name in this, lord, he said, for the royal throne has seen many like you and will rest with no one. Whenever you say that you have arrived and need no guide in the world, know that you are the most ignorant of men if you will not hear the counsel of those who know. We are of dust and born of dust; if you are good, your name will remain and you will be glad on the throne; if you do evil, you will reap nothing but evil and never sleep a night in gladness. A king has the power to do good, and no one has ever sought out an evil day.\n\nEskandar liked these words and thought the speaker worthy of honour. Whatever he did after that, in feast and in fight, he did at Aristotle’s bidding; he honoured him afresh at every turn and, whenever he came, seated him on the throne."
+      "telling": "In those days Filqus died, and there was mourning in Rum for a while. Eskandar sat on the throne of his grandfather, seeking good and binding the hand of evil. There was then a famous man in Rum, in whom the whole land rejoiced: a sage named Aristotle, wise and wakeful and of wide reach. He came before Eskandar, took his place and began to speak.\n\nYou lose your name in this, lord, he said, for the royal throne has seen many like you and will rest with no one. Whenever you say that you have arrived and need no guide in the world, know that you are the most ignorant of men if you will not hear the counsel of those who know. We are of dust and born of dust; if you are good, your name will remain and you will be glad on the throne; if you do evil, you will reap nothing but evil and never sleep a night in gladness. A king has the power to do good, and no one has ever sought out an evil day.\n\nEskandar liked these words and thought the speaker worthy of honour. Whatever he did after that, in feast and in fight, he did at Aristotle’s bidding; he honoured him afresh at every turn and, whenever he came, seated him on the throne.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
     },
     {
       "id": "event-04",
@@ -1439,7 +1559,7 @@
         "calendarMapping": null,
         "duration": null
       },
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
       "entityAssociations": [
         {
           "entityId": "character-envoy-of-dara",
@@ -1462,7 +1582,12 @@
           "presence": "setting"
         }
       ],
-      "telling": "One day an envoy, a well-spoken, clear-minded and free-born man, came from Dara to Rum to demand tribute from that flourishing land. He spoke his message before Eskandar, and Eskandar was troubled by the old tribute.\n\nGo to Dara, he told him, and say that our tribute has lost its colour and scent: the bird that laid the golden egg has died, and with it the tribute has come to nothing. The envoy heard this answer, took fright and vanished from Rum."
+      "telling": "One day an envoy, a well-spoken, clear-minded and free-born man, came from Dara to Rum to demand tribute from that flourishing land. He spoke his message before Eskandar, and Eskandar was troubled by the old tribute.\n\nGo to Dara, he told him, and say that our tribute has lost its colour and scent: the bird that laid the golden egg has died, and with it the tribute has come to nothing. The envoy heard this answer, took fright and vanished from Rum.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
     },
     {
       "id": "event-05",
@@ -1479,7 +1604,7 @@
         "calendarMapping": null,
         "duration": null
       },
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
       "entityAssociations": [
         {
           "entityId": "character-eskandar",
@@ -1507,7 +1632,12 @@
           "presence": "setting"
         }
       ],
-      "telling": "Eskandar called his whole army and told them what had passed. No good man escapes the turning of the heavens, he said; I must take the face of the world in hand and reckon up its good and bad for a while, and you must now make ready and empty your hearts of home and rest. He opened his grandfather’s treasuries and had the army equipped, and at dawn a roar rose from Rum, from the city and from the court of the new lord.\n\nBehind the leader of Rum went a banner on a red and turquoise ground, with a homa bird above it, its staff of cane, and written on it, lover of the cross. So great an army came from Rum into Egypt that it closed the road to ant and gnat. The two hosts stood face to face for a week, eager for battle; on the eighth day defeat came upon Egypt, and Eskandar barred the road before them.\n\nSo many were taken on a single road that the captors’ hands grew tired. He found so much in maces, horses and horse armour, coats of mail, Indian daggers, golden belts and harness, Indian swords in golden sheaths, brocade and dinars, that the mounts could not carry it, and many great and famous warriors came riding to ask for quarter. From there he made ready for Iran, with the heart of a lion and the grip of the brave."
+      "telling": "Eskandar called his whole army and told them what had passed. No good man escapes the turning of the heavens, he said; I must take the face of the world in hand and reckon up its good and bad for a while, and you must now make ready and empty your hearts of home and rest. He opened his grandfather’s treasuries and had the army equipped, and at dawn a roar rose from Rum, from the city and from the court of the new lord.\n\nBehind the leader of Rum went a banner on a red and turquoise ground, with a homa bird above it, its staff of cane, and written on it, lover of the cross. So great an army came from Rum into Egypt that it closed the road to ant and gnat. The two hosts stood face to face for a week, eager for battle; on the eighth day defeat came upon Egypt, and Eskandar barred the road before them.\n\nSo many were taken on a single road that the captors’ hands grew tired. He found so much in maces, horses and horse armour, coats of mail, Indian daggers, golden belts and harness, Indian swords in golden sheaths, brocade and dinars, that the mounts could not carry it, and many great and famous warriors came riding to ask for quarter. From there he made ready for Iran, with the heart of a lion and the grip of the brave.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
     },
     {
       "id": "event-06",
@@ -1524,7 +1654,7 @@
         "calendarMapping": null,
         "duration": null
       },
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
       "entityAssociations": [
         {
           "entityId": "character-dara",
@@ -1557,7 +1687,12 @@
           "presence": "mentioned_only"
         }
       ],
-      "telling": "When Dara heard that an army had moved out of Rum and was coming against his land, so great a host marched out of Estakhr that its spears barred the way of the wind. He meant to go from Pars against Rum, passing out of Iran into that flourishing land.\n\nWhen he brought his army before the Euphrates, its numbers were greater than the plants of the field. He drew it up around the bank of the water, and for the armour no one could see the river."
+      "telling": "When Dara heard that an army had moved out of Rum and was coming against his land, so great a host marched out of Estakhr that its spears barred the way of the wind. He meant to go from Pars against Rum, passing out of Iran into that flourishing land.\n\nWhen he brought his army before the Euphrates, its numbers were greater than the plants of the field. He drew it up around the bank of the water, and for the armour no one could see the river.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
     },
     {
       "id": "event-07",
@@ -1574,7 +1709,7 @@
         "calendarMapping": null,
         "duration": null
       },
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
       "entityAssociations": [
         {
           "entityId": "character-eskandar",
@@ -1592,7 +1727,12 @@
           "presence": "setting"
         }
       ],
-      "telling": "When Eskandar heard that Dara’s army had come, he marched to meet it, and when two leagues remained between the hosts he called his great men. Having heard his counsellor out, he said there was no other course: he would go to Dara himself, as an envoy, and weigh up all that he had. He asked for a belt set with royal gems and a royal robe worked with gold; a tall horse was led out with golden harness and a sword in a golden sheath at its saddle. He chose ten horsemen of Rum skilled in every kind of speech, and at dawn he left the army with his nobles and an interpreter.\n\nComing near Dara, he dismounted and bowed. Dara called him, asked after him and seated him below his throne, and the nobles were all left astonished, secretly praising his glory and his manner, his height and his bearing. He rose and set out his message straight: he blessed the king, and said in Eskandar’s name that he had no wish to fight the king or to linger in Iran, but only to go round the earth a little and see the world, seeking truth and goodness. Yet if the king begrudged him the dust of the road, he could not leave the air to the cloud; since Dara had come against him with an army, he would fight if Dara fought and would not pass through without battle. Let the king choose a day of combat and not turn from it.\n\nSeeing his heart and his judgement, his speech, his glory and his height, Dara felt as if another Dara sat on the ivory throne. What is your name and lineage? he asked. You stand above the measure of servants; I think you are Eskandar himself. No one has ever done such a thing, in peace or in war, he answered: his court has no lack of speakers who are crowns on the heads of the wise, and such a king would not carry his own message. Eskandar has too much wisdom to pass beyond the ways of those before him; my commander gave me this message, and I have told the king what he said."
+      "telling": "When Eskandar heard that Dara’s army had come, he marched to meet it, and when two leagues remained between the hosts he called his great men. Having heard his counsellor out, he said there was no other course: he would go to Dara himself, as an envoy, and weigh up all that he had. He asked for a belt set with royal gems and a royal robe worked with gold; a tall horse was led out with golden harness and a sword in a golden sheath at its saddle. He chose ten horsemen of Rum skilled in every kind of speech, and at dawn he left the army with his nobles and an interpreter.\n\nComing near Dara, he dismounted and bowed. Dara called him, asked after him and seated him below his throne, and the nobles were all left astonished, secretly praising his glory and his manner, his height and his bearing. He rose and set out his message straight: he blessed the king, and said in Eskandar’s name that he had no wish to fight the king or to linger in Iran, but only to go round the earth a little and see the world, seeking truth and goodness. Yet if the king begrudged him the dust of the road, he could not leave the air to the cloud; since Dara had come against him with an army, he would fight if Dara fought and would not pass through without battle. Let the king choose a day of combat and not turn from it.\n\nSeeing his heart and his judgement, his speech, his glory and his height, Dara felt as if another Dara sat on the ivory throne. What is your name and lineage? he asked. You stand above the measure of servants; I think you are Eskandar himself. No one has ever done such a thing, in peace or in war, he answered: his court has no lack of speakers who are crowns on the heads of the wise, and such a king would not carry his own message. Eskandar has too much wisdom to pass beyond the ways of those before him; my commander gave me this message, and I have told the king what he said.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
     },
     {
       "id": "event-08",
@@ -1609,7 +1749,7 @@
         "calendarMapping": null,
         "duration": null
       },
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
       "entityAssociations": [
         {
           "entityId": "character-eskandar",
@@ -1627,7 +1767,12 @@
           "presence": "object_in_selected_scenes"
         }
       ],
-      "telling": "A place worthy of his rank was made ready for him, and when the lord of Iran laid the table he had him called. After the meal the gathering was set out with wine, music and minstrels. Whenever Eskandar drank the pleasant wine, he quietly set the cup down at his side, until several rounds of wine and cups had passed and the keeping went beyond measure.\n\nThe cupbearer went and told Dara that the man of Rum had made the cup his companion today, and Dara had him asked why he kept the wine cups. Lion-like one, said the cupbearer, why do you hold the golden cups in your robe? The cup belongs to the envoy, Eskandar answered; if the custom of Iran is otherwise, take the golden cups back to the king’s treasury.\n\nThe king laughed at his custom and ordered a royal cup full of jewels to be put into his hand, with a red ruby set on top."
+      "telling": "A place worthy of his rank was made ready for him, and when the lord of Iran laid the table he had him called. After the meal the gathering was set out with wine, music and minstrels. Whenever Eskandar drank the pleasant wine, he quietly set the cup down at his side, until several rounds of wine and cups had passed and the keeping went beyond measure.\n\nThe cupbearer went and told Dara that the man of Rum had made the cup his companion today, and Dara had him asked why he kept the wine cups. Lion-like one, said the cupbearer, why do you hold the golden cups in your robe? The cup belongs to the envoy, Eskandar answered; if the custom of Iran is otherwise, take the golden cups back to the king’s treasury.\n\nThe king laughed at his custom and ordered a royal cup full of jewels to be put into his hand, with a red ruby set on top.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
     },
     {
       "id": "event-09",
@@ -1644,7 +1789,7 @@
         "calendarMapping": null,
         "duration": null
       },
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
       "entityAssociations": [
         {
           "entityId": "character-envoy-of-dara",
@@ -1667,7 +1812,12 @@
           "presence": "object_in_selected_scenes"
         }
       ],
-      "telling": "At that very moment the tribute-seekers who had gone to Rum came from their quarters into the feast. The envoy saw Eskandar’s face, went to the king with praise and said: this great man is Eskandar, who sits on the throne with mace and crown. When the king sent us to ask for tribute he flew into a rage, held us in contempt and quarrelled with the king in his words, and we fled his kingdom, spurring our horses through the dark night. We have seen no one like him in Rum; he has come boldly into this land to weigh up your army, your treasure, your throne and your crown.\n\nHearing the envoy, Dara looked all the harder at Eskandar, and Eskandar understood what had been said in secret to the king of the world. He waited until the day grew dark and the sun turned westward, then went to the entrance of the pavilion and set his foot in the stirrup. Our lives are now in our horses, he told his riders; if they slacken, we are left with nothing but wind. They spurred their swift horses and fled from the king. When Dara no longer saw his head and crown, he sent watchmen at once to the tent, but the wakeful guest had gone; then he sent a thousand bold riders after him, who rode like the wind but lost the way in the dark night, and when they saw the outposts they turned back with nothing but toil.\n\nWhen Eskandar reached his pavilion, the warriors of Rum rose to meet him and saw their king glad, with four jewelled cups before him. Be glad of this omen, he told them; these cups are the victory of our souls, and the heads of the stars are under our command. I have counted his army too, and it is far smaller than we heard. Draw your swords for war; the Creator of the world is my helper. His great men blessed him and pledged their lives to him for ever, saying that no king could match him in courage, stature and looks."
+      "telling": "At that very moment the tribute-seekers who had gone to Rum came from their quarters into the feast. The envoy saw Eskandar’s face, went to the king with praise and said: this great man is Eskandar, who sits on the throne with mace and crown. When the king sent us to ask for tribute he flew into a rage, held us in contempt and quarrelled with the king in his words, and we fled his kingdom, spurring our horses through the dark night. We have seen no one like him in Rum; he has come boldly into this land to weigh up your army, your treasure, your throne and your crown.\n\nHearing the envoy, Dara looked all the harder at Eskandar, and Eskandar understood what had been said in secret to the king of the world. He waited until the day grew dark and the sun turned westward, then went to the entrance of the pavilion and set his foot in the stirrup. Our lives are now in our horses, he told his riders; if they slacken, we are left with nothing but wind. They spurred their swift horses and fled from the king. When Dara no longer saw his head and crown, he sent watchmen at once to the tent, but the wakeful guest had gone; then he sent a thousand bold riders after him, who rode like the wind but lost the way in the dark night, and when they saw the outposts they turned back with nothing but toil.\n\nWhen Eskandar reached his pavilion, the warriors of Rum rose to meet him and saw their king glad, with four jewelled cups before him. Be glad of this omen, he told them; these cups are the victory of our souls, and the heads of the stars are under our command. I have counted his army too, and it is far smaller than we heard. Draw your swords for war; the Creator of the world is my helper. His great men blessed him and pledged their lives to him for ever, saying that no king could match him in courage, stature and looks.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
     },
     {
       "id": "event-10",
@@ -1684,7 +1834,7 @@
         "calendarMapping": null,
         "duration": null
       },
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
       "entityAssociations": [
         {
           "entityId": "character-dara",
@@ -1702,7 +1852,12 @@
           "presence": "setting"
         }
       ],
-      "telling": "When the sun rose over mountain and meadow, Dara took up his army and brought it from the Euphrates onto the plain, more numerous than the plants; and Eskandar, hearing that the army had come, beat the drums and set his own host on the road. The two armies had no end; with their gear and warriors the earth was like a sea and the dust like a mountain. Both sides drew up their ranks, elephants in front and horsemen behind, all careless of their lives, until the sun itself felt the heat of the daggers.\n\nThe air seemed to roar with blood and the earth to boil with the din of trumpets and Indian bells, the neighing of horses, the shouts of chiefs and the clang of heavy maces, until the mountains’ hearts leapt from their place. For a week the fighters stood face to face. On the eighth day a dark dust rose that turned the sun the colour of lapis; it veiled the sight of the army of Iran, and they fled from the field.\n\nEskandar’s army came close behind, one side grieving and the other rejoicing. Eskandar went as far as the bank of the river, and countless Iranians were killed; then he had the army turn from the bank and cross the river, and came in victory to the field where the chosen army had stood before."
+      "telling": "When the sun rose over mountain and meadow, Dara took up his army and brought it from the Euphrates onto the plain, more numerous than the plants; and Eskandar, hearing that the army had come, beat the drums and set his own host on the road. The two armies had no end; with their gear and warriors the earth was like a sea and the dust like a mountain. Both sides drew up their ranks, elephants in front and horsemen behind, all careless of their lives, until the sun itself felt the heat of the daggers.\n\nThe air seemed to roar with blood and the earth to boil with the din of trumpets and Indian bells, the neighing of horses, the shouts of chiefs and the clang of heavy maces, until the mountains’ hearts leapt from their place. For a week the fighters stood face to face. On the eighth day a dark dust rose that turned the sun the colour of lapis; it veiled the sight of the army of Iran, and they fled from the field.\n\nEskandar’s army came close behind, one side grieving and the other rejoicing. Eskandar went as far as the bank of the river, and countless Iranians were killed; then he had the army turn from the bank and cross the river, and came in victory to the field where the chosen army had stood before.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
     },
     {
       "id": "event-11",
@@ -1719,7 +1874,7 @@
         "calendarMapping": null,
         "duration": null
       },
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
       "entityAssociations": [
         {
           "entityId": "character-dara",
@@ -1732,7 +1887,12 @@
           "presence": "acts_in_selected_scenes"
         }
       ],
-      "telling": "When Dara had gone from Eskandar’s presence he sent riders hurrying in every direction, called the chiefs and great men of Iran and gave pay to the army, and by the turn of the month the host was rebuilt and its famous men were full of pride. Once more he crossed the water and drew up his army on the broad plain. Eskandar heard of it, marched to meet him and left his baggage behind.\n\nWhen the armies met face to face, the whole world turned to war. The fighting went on for three days, until the ground was cramped with the slain; many Iranians were killed, and the day turned against the seizer of the world. When the lord of the moon gave him no help, he turned back from the field full of pain.\n\nEskandar came after him like dust, calling much on the Creator of the world, and a cry went up before the army: you subjects who have lost your way, you have nothing to fear from me, and my army has no quarrel with you; stay safe in your halls and commit your souls to God, for you are delivered from the men of Rum, though your hands are washed in blood. When the Iranians found themselves safe, they all turned their faces towards the men of Rum. Eskandar came to the field of battle, gathered all the spoil and shared it out among his army, and stayed in that land four months, until king and army were rested."
+      "telling": "When Dara had gone from Eskandar’s presence he sent riders hurrying in every direction, called the chiefs and great men of Iran and gave pay to the army, and by the turn of the month the host was rebuilt and its famous men were full of pride. Once more he crossed the water and drew up his army on the broad plain. Eskandar heard of it, marched to meet him and left his baggage behind.\n\nWhen the armies met face to face, the whole world turned to war. The fighting went on for three days, until the ground was cramped with the slain; many Iranians were killed, and the day turned against the seizer of the world. When the lord of the moon gave him no help, he turned back from the field full of pain.\n\nEskandar came after him like dust, calling much on the Creator of the world, and a cry went up before the army: you subjects who have lost your way, you have nothing to fear from me, and my army has no quarrel with you; stay safe in your halls and commit your souls to God, for you are delivered from the men of Rum, though your hands are washed in blood. When the Iranians found themselves safe, they all turned their faces towards the men of Rum. Eskandar came to the field of battle, gathered all the spoil and shared it out among his army, and stayed in that land four months, until king and army were rested.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
     },
     {
       "id": "event-12",
@@ -1749,7 +1909,7 @@
         "calendarMapping": null,
         "duration": null
       },
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
       "entityAssociations": [
         {
           "entityId": "character-dara",
@@ -1787,7 +1947,12 @@
           "presence": "mentioned_only"
         }
       ],
-      "telling": "Dara, the lord of the world, came to Jahrom, which held the keys of his treasures. All the great men came out to meet him full of pain and burning; sons wept who did not see their fathers, and fathers who did not see their sons, and the whole land of Iran was full of lament, with tears like hail in every eye. From Jahrom he came to the city of Estakhr, the pride of the free, sent a messenger to every famous man and champion, and the army gathered at the king’s hall, where a golden seat was set for him.\n\nSeated on it, he spoke to the Iranians and wept: wise chiefs, lions and warriors, see what the counsel of war is now. To die today with a name is better than to live and see the enemy glad. Our forefathers and kings took tribute every year, and Rum was weak before us in every matter; now the fortune of the free has turned dark. Eskandar has taken all the kingship, made himself master of the world and seized throne and crown; nor will it stop there: he will come now, all Pars will become a sea of blood, women, children and men will be taken captive, and neither young nor old will remain in this land.\n\nIf you stand with me, he said, I will turn this pain and harm aside. These men were once the prey of our great ones and weary of the land of Iran; now we are the prey and they the leopards. If you stand back to back, you will hold their land in your fist; and whoever is slack in this war and cares only for his life, let him hope for nothing more in the world, for Rum has become Zahhak and we Jamshid. He spoke weeping, his heart full of pain, his cheeks yellow and his lips blue. The wise great men rose and answered him, and a cry went up from Iran that they did not want the world without a king; they would all turn to war, bind their skirts one to another and make the world narrow for the ill-wisher, whether they won dust or land and fruit. He gave arms and silver to his army and to the famous men of his land."
+      "telling": "Dara, the lord of the world, came to Jahrom, which held the keys of his treasures. All the great men came out to meet him full of pain and burning; sons wept who did not see their fathers, and fathers who did not see their sons, and the whole land of Iran was full of lament, with tears like hail in every eye. From Jahrom he came to the city of Estakhr, the pride of the free, sent a messenger to every famous man and champion, and the army gathered at the king’s hall, where a golden seat was set for him.\n\nSeated on it, he spoke to the Iranians and wept: wise chiefs, lions and warriors, see what the counsel of war is now. To die today with a name is better than to live and see the enemy glad. Our forefathers and kings took tribute every year, and Rum was weak before us in every matter; now the fortune of the free has turned dark. Eskandar has taken all the kingship, made himself master of the world and seized throne and crown; nor will it stop there: he will come now, all Pars will become a sea of blood, women, children and men will be taken captive, and neither young nor old will remain in this land.\n\nIf you stand with me, he said, I will turn this pain and harm aside. These men were once the prey of our great ones and weary of the land of Iran; now we are the prey and they the leopards. If you stand back to back, you will hold their land in your fist; and whoever is slack in this war and cares only for his life, let him hope for nothing more in the world, for Rum has become Zahhak and we Jamshid. He spoke weeping, his heart full of pain, his cheeks yellow and his lips blue. The wise great men rose and answered him, and a cry went up from Iran that they did not want the world without a king; they would all turn to war, bind their skirts one to another and make the world narrow for the ill-wisher, whether they won dust or land and fruit. He gave arms and silver to his army and to the famous men of his land.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
     },
     {
       "id": "event-13",
@@ -1804,7 +1969,7 @@
         "calendarMapping": null,
         "duration": null
       },
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
       "entityAssociations": [
         {
           "entityId": "character-eskandar",
@@ -1832,7 +1997,12 @@
           "presence": "setting"
         }
       ],
-      "telling": "When Eskandar learned that Dara had taken up the crown again, he led his army out of Iraq, calling on the name of God in the tongue of Rum; his army had no middle or edge, and Dara’s fortune was no longer young. The king made ready to meet him and brought from Estakhr an army so great that the stars could not shine and the sky found no way to turn. The armies of two lands drew up their ranks, with spears, maces and daggers in hand, and such a roar rose from both that the ear of heaven was torn.\n\nThe earth became a sea of warriors’ blood, and the field of vengeance was all headless bodies; no father had room to care for his son, and the turning sky spared none of them. For the third time defeat came upon Dara, and Eskandar girded himself for the chase. The king led his army to Kerman, saving his life from the evil of his enemies.\n\nEskandar came to Estakhr of Pars, the diadem of kings and the pride of Pars, and a loud cry went out from his court: you great men who show the way, whoever asks for quarter and turns to God from what he has done is under my protection. We will give to all the wounded and shed no more blood of enemies; we will keep our hands from other men’s goods and lead wisdom towards the light, for the Victorious has given us glory, greatness and the diadem of the king of kings; but whoever passes beyond our command will be breaking the neck of a dragon. All that he found on that field he gave to his army."
+      "telling": "When Eskandar learned that Dara had taken up the crown again, he led his army out of Iraq, calling on the name of God in the tongue of Rum; his army had no middle or edge, and Dara’s fortune was no longer young. The king made ready to meet him and brought from Estakhr an army so great that the stars could not shine and the sky found no way to turn. The armies of two lands drew up their ranks, with spears, maces and daggers in hand, and such a roar rose from both that the ear of heaven was torn.\n\nThe earth became a sea of warriors’ blood, and the field of vengeance was all headless bodies; no father had room to care for his son, and the turning sky spared none of them. For the third time defeat came upon Dara, and Eskandar girded himself for the chase. The king led his army to Kerman, saving his life from the evil of his enemies.\n\nEskandar came to Estakhr of Pars, the diadem of kings and the pride of Pars, and a loud cry went out from his court: you great men who show the way, whoever asks for quarter and turns to God from what he has done is under my protection. We will give to all the wounded and shed no more blood of enemies; we will keep our hands from other men’s goods and lead wisdom towards the light, for the Victorious has given us glory, greatness and the diadem of the king of kings; but whoever passes beyond our command will be breaking the neck of a dragon. All that he found on that field he gave to his army.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
     },
     {
       "id": "event-14",
@@ -1849,7 +2019,7 @@
         "calendarMapping": null,
         "duration": null
       },
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
       "entityAssociations": [
         {
           "entityId": "character-dara",
@@ -1867,7 +2037,12 @@
           "presence": "subject_of_report"
         }
       ],
-      "telling": "When Dara came from Iran to Kerman he did not see two thirds of the great men of his army; there was lament among the troops, and no one wore a helmet on his head. He gathered the wise great men who had been with him in the fighting, and they wept and burned for their ill fortune. Beyond doubt, Dara said, this evil of the sky came upon us from ourselves; no one has seen such a rout, nor heard of one from the wise of old. The wives and children of kings are captive, or killed and wounded by javelin and arrow. What do you see, and what remedy will you find to make the enemy regret this? I have no land, no army, no throne or crown, no kingship, children, treasure or troops; unless the Maker shows mercy, our time is ruined.\n\nThose of the great men who were left alive wept before the king and answered: king, we are all wounded by ill fortune; the army is past striving, and the water has risen over our heads. Fathers are without sons and sons without fathers. Whoever had a mother, sister or daughter, all are in Eskandar’s hands, and so are your veiled women, who trembled for your life, and the treasure of your high-minded forefathers, which came to you without reproach: the stock of great men and the treasure of the Kayanians are now in the grip of the men of Rum.\n\nYour only course with him is mildness, they said, for the crown of greatness stays with no one; who has ever said that fire did not burn his tongue? Evil must be thrust away by cunning. Show yourself his subject in person, and add some sweetness to your words; let us see how it ends, for the turning of the world is beyond our thinking. Write him a letter to give his dark soul something to ponder; this turning wheel will pass over him too, as every man of wisdom knows. Dara heard them and accepted their counsel, as befits the heart of kings."
+      "telling": "When Dara came from Iran to Kerman he did not see two thirds of the great men of his army; there was lament among the troops, and no one wore a helmet on his head. He gathered the wise great men who had been with him in the fighting, and they wept and burned for their ill fortune. Beyond doubt, Dara said, this evil of the sky came upon us from ourselves; no one has seen such a rout, nor heard of one from the wise of old. The wives and children of kings are captive, or killed and wounded by javelin and arrow. What do you see, and what remedy will you find to make the enemy regret this? I have no land, no army, no throne or crown, no kingship, children, treasure or troops; unless the Maker shows mercy, our time is ruined.\n\nThose of the great men who were left alive wept before the king and answered: king, we are all wounded by ill fortune; the army is past striving, and the water has risen over our heads. Fathers are without sons and sons without fathers. Whoever had a mother, sister or daughter, all are in Eskandar’s hands, and so are your veiled women, who trembled for your life, and the treasure of your high-minded forefathers, which came to you without reproach: the stock of great men and the treasure of the Kayanians are now in the grip of the men of Rum.\n\nYour only course with him is mildness, they said, for the crown of greatness stays with no one; who has ever said that fire did not burn his tongue? Evil must be thrust away by cunning. Show yourself his subject in person, and add some sweetness to your words; let us see how it ends, for the turning of the world is beyond our thinking. Write him a letter to give his dark soul something to ponder; this turning wheel will pass over him too, as every man of wisdom knows. Dara heard them and accepted their counsel, as befits the heart of kings.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
     },
     {
       "id": "event-15",
@@ -1884,7 +2059,7 @@
         "calendarMapping": null,
         "duration": null
       },
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
       "entityAssociations": [
         {
           "entityId": "character-dara",
@@ -1922,7 +2097,12 @@
           "presence": "setting"
         }
       ],
-      "telling": "Dara called his seasoned scribe, seated him near his throne and wrote a letter full of grief and pain, his eyes full of blood and his face livid, from Dara son of Darab to Caesar Eskandar, the taker of cities. First he praised the Maker, from whom the good and evil of the world are seen; then he wrote that no wise man passes beyond the turning of the sky, which makes us glad and leaves us without rest, now high and now low. Our battle, he wrote, was no matter of manhood or of armies, but of fortune and the turning of sun and moon; what was to be has been, and our hearts are in pain.\n\nNow if you make peace and a covenant and turn your heart from war on Iran, I will send from my treasury to yours all the treasure of Goshtasp and Esfandiar, the bracelets and the crown set with jewels, and the fruit of my own toil besides, and I will be your ally in war by day and by night. It would be no wonder if you sent back to me those of my kin you hold, my veiled women and my children; a seeker of the world should not take vengeance, and high-minded kings have nothing from veiled women but reproach. A racing camel ran with the letter from Kerman to Eskandar.\n\nReading it, Eskandar said: may wisdom be joined to Dara’s soul. Whoever reaches for his kin, his veiled women and his children, will see no throne but the plank of a grave, or his head hanging from the branch of a tree. They are all in Isfahan, free of pain and toil, and far be it from us to want treasure for them. If you will come to Iran, it is right, for the whole kingdom is yours; we will not pass beyond your command for a moment, nor draw breath except in your way. The camel came back like a ship, and the heart and eyes of the crowned king were full of blood."
+      "telling": "Dara called his seasoned scribe, seated him near his throne and wrote a letter full of grief and pain, his eyes full of blood and his face livid, from Dara son of Darab to Caesar Eskandar, the taker of cities. First he praised the Maker, from whom the good and evil of the world are seen; then he wrote that no wise man passes beyond the turning of the sky, which makes us glad and leaves us without rest, now high and now low. Our battle, he wrote, was no matter of manhood or of armies, but of fortune and the turning of sun and moon; what was to be has been, and our hearts are in pain.\n\nNow if you make peace and a covenant and turn your heart from war on Iran, I will send from my treasury to yours all the treasure of Goshtasp and Esfandiar, the bracelets and the crown set with jewels, and the fruit of my own toil besides, and I will be your ally in war by day and by night. It would be no wonder if you sent back to me those of my kin you hold, my veiled women and my children; a seeker of the world should not take vengeance, and high-minded kings have nothing from veiled women but reproach. A racing camel ran with the letter from Kerman to Eskandar.\n\nReading it, Eskandar said: may wisdom be joined to Dara’s soul. Whoever reaches for his kin, his veiled women and his children, will see no throne but the plank of a grave, or his head hanging from the branch of a tree. They are all in Isfahan, free of pain and toil, and far be it from us to want treasure for them. If you will come to Iran, it is right, for the whole kingdom is yours; we will not pass beyond your command for a moment, nor draw breath except in your way. The camel came back like a ship, and the heart and eyes of the crowned king were full of blood.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
     },
     {
       "id": "event-16",
@@ -1939,7 +2119,7 @@
         "calendarMapping": null,
         "duration": null
       },
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
       "entityAssociations": [
         {
           "entityId": "character-dara",
@@ -1962,7 +2142,12 @@
           "presence": "setting"
         }
       ],
-      "telling": "When Dara read the answer to his letter, he was left wondering at the work of the world. In the end he said: this is worse than being killed, that I should gird myself in service before a man of Rum; a tomb would be better for me than such shame. A man of stone once made a saying of this: if the water of the sea is coming, no drop of rain will show in it. I was always ready to be anyone’s ally in war; now that my affairs have come to such a pass, I see no ally for me in the world, and no one to cry out to but God.\n\nHaving no helper near or far, he wrote a letter to Fur full of entreaty, humility and pain. First he praised the Lord of the world; then he wrote: lord of the Indians, wise, learned and clear of soul, surely the news has reached you of what the stars have brought upon our heads. Eskandar brought an army from Rum and has left us neither land nor kin nor children, neither throne nor crown, royal diadem, treasure nor army. If you will stand by me so that I can ward off harm, I will send you so many jewels from my treasury that you will never know want of treasure again, and you will become famous in the world and honoured among the great. He sent off a racing camel like the wind, and it came to Fur of the line of Fur."
+      "telling": "When Dara read the answer to his letter, he was left wondering at the work of the world. In the end he said: this is worse than being killed, that I should gird myself in service before a man of Rum; a tomb would be better for me than such shame. A man of stone once made a saying of this: if the water of the sea is coming, no drop of rain will show in it. I was always ready to be anyone’s ally in war; now that my affairs have come to such a pass, I see no ally for me in the world, and no one to cry out to but God.\n\nHaving no helper near or far, he wrote a letter to Fur full of entreaty, humility and pain. First he praised the Lord of the world; then he wrote: lord of the Indians, wise, learned and clear of soul, surely the news has reached you of what the stars have brought upon our heads. Eskandar brought an army from Rum and has left us neither land nor kin nor children, neither throne nor crown, royal diadem, treasure nor army. If you will stand by me so that I can ward off harm, I will send you so many jewels from my treasury that you will never know want of treasure again, and you will become famous in the world and honoured among the great. He sent off a racing camel like the wind, and it came to Fur of the line of Fur.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
     },
     {
       "id": "event-17",
@@ -1979,7 +2164,7 @@
         "calendarMapping": null,
         "duration": null
       },
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
       "entityAssociations": [
         {
           "entityId": "character-eskandar",
@@ -1997,7 +2182,12 @@
           "presence": "setting"
         }
       ],
-      "telling": "When Eskandar learned of what Dara had begun, he had the pipes sounded, and the drums and Indian bells rose up, and so great an army came out of Estakhr that the sun lost its way in the sky. The roar of the hosts rose on both sides and the fighting men grew restless, and Eskandar drew up his ranks in order until the air turned dark blue and the earth vanished.\n\nDara brought his army onto the road, but it was not an army that longed for battle: broken-hearted and sick of war, the fortune of the Iranians laid low, they did not close with the men of Rum at all, and the raging lion of that plain became a fox. The noble men asked for quarter and fell from the height of greatness into abasement. Seeing this, Dara turned and fled amid cries, and three hundred riders went with the king, every famous man left of Iran."
+      "telling": "When Eskandar learned of what Dara had begun, he had the pipes sounded, and the drums and Indian bells rose up, and so great an army came out of Estakhr that the sun lost its way in the sky. The roar of the hosts rose on both sides and the fighting men grew restless, and Eskandar drew up his ranks in order until the air turned dark blue and the earth vanished.\n\nDara brought his army onto the road, but it was not an army that longed for battle: broken-hearted and sick of war, the fortune of the Iranians laid low, they did not close with the men of Rum at all, and the raging lion of that plain became a fox. The noble men asked for quarter and fell from the height of greatness into abasement. Seeing this, Dara turned and fled amid cries, and three hundred riders went with the king, every famous man left of Iran.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
     },
     {
       "id": "event-18",
@@ -2014,7 +2204,7 @@
         "calendarMapping": null,
         "duration": null
       },
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
       "entityAssociations": [
         {
           "entityId": "character-mahyar",
@@ -2037,7 +2227,12 @@
           "presence": "mentioned_only"
         }
       ],
-      "telling": "Dara had two ministers dear to him, two men who were with him on the field of battle: one a mobad named Mahyar, the other a man named Janushyar. When they saw that the struggle had come to nothing and that Dara’s high star and name had passed, one said to the other: crown, diadem and throne have gone from this ill-fated man. We should strike a dagger into his breast, or an Indian sword upon his head; Eskandar will give us a land, and we will become lords in this kingdom.\n\nSo his two ministers, who were his counsellors and the keepers of his treasure, rode on with him, the elder on his left and Mahyar on his right. When the night grew dark and a wind rose from the air, Janushyar took a dagger and struck the king in the breast. The famous king’s head fell forward, and his army turned away from him to a man."
+      "telling": "Dara had two ministers dear to him, two men who were with him on the field of battle: one a mobad named Mahyar, the other a man named Janushyar. When they saw that the struggle had come to nothing and that Dara’s high star and name had passed, one said to the other: crown, diadem and throne have gone from this ill-fated man. We should strike a dagger into his breast, or an Indian sword upon his head; Eskandar will give us a land, and we will become lords in this kingdom.\n\nSo his two ministers, who were his counsellors and the keepers of his treasure, rode on with him, the elder on his left and Mahyar on his right. When the night grew dark and a wind rose from the air, Janushyar took a dagger and struck the king in the breast. The famous king’s head fell forward, and his army turned away from him to a man.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
     },
     {
       "id": "event-19",
@@ -2054,7 +2249,7 @@
         "calendarMapping": null,
         "duration": null
       },
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
       "entityAssociations": [
         {
           "entityId": "character-eskandar",
@@ -2087,7 +2282,12 @@
           "presence": "setting"
         }
       ],
-      "telling": "The minister came to Eskandar and said: victorious king, quick to learn, we have suddenly killed your enemy; his crown and the throne of the great are finished. Hearing Janushyar, Eskandar said to Mahyar: where is the enemy you have struck down? You must show me the right way. Both went on ahead, and the heart and soul of the man of Rum were full of anger and blood.\n\nComing near, he saw Dara’s face, his breast covered in blood and his face pale as fenugreek. He ordered that no one be let through and had the two ministers held. He sprang from his horse like the wind and laid the wounded man’s head upon his thigh, looked to see whether he could still speak, and passed both hands over his face. He took the royal crown from his head and opened his breast and the armour on it, and shed tears, seeing the wounded body far from any physician.\n\nThis will be eased for you, he said, and the heart of your ill-wisher will tremble. Rise and sit in a golden litter, or in the saddle if you have the strength. I will bring you physicians from India and Rum and weep tears of blood for your pain; I will hand you back the kingdom and the throne, and when you are better we will pack our gear and go. I will hang those who betrayed you head down from the gallows this very hour. From what I heard from the elders last night, my heart filled with blood and my soul with turmoil: we are of one branch and one root and one cloth; why should we tear up our own stock for the sake of more?"
+      "telling": "The minister came to Eskandar and said: victorious king, quick to learn, we have suddenly killed your enemy; his crown and the throne of the great are finished. Hearing Janushyar, Eskandar said to Mahyar: where is the enemy you have struck down? You must show me the right way. Both went on ahead, and the heart and soul of the man of Rum were full of anger and blood.\n\nComing near, he saw Dara’s face, his breast covered in blood and his face pale as fenugreek. He ordered that no one be let through and had the two ministers held. He sprang from his horse like the wind and laid the wounded man’s head upon his thigh, looked to see whether he could still speak, and passed both hands over his face. He took the royal crown from his head and opened his breast and the armour on it, and shed tears, seeing the wounded body far from any physician.\n\nThis will be eased for you, he said, and the heart of your ill-wisher will tremble. Rise and sit in a golden litter, or in the saddle if you have the strength. I will bring you physicians from India and Rum and weep tears of blood for your pain; I will hand you back the kingdom and the throne, and when you are better we will pack our gear and go. I will hang those who betrayed you head down from the gallows this very hour. From what I heard from the elders last night, my heart filled with blood and my soul with turmoil: we are of one branch and one root and one cloth; why should we tear up our own stock for the sake of more?",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
     },
     {
       "id": "event-20",
@@ -2104,7 +2304,7 @@
         "calendarMapping": null,
         "duration": null
       },
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
       "entityAssociations": [
         {
           "entityId": "character-dara",
@@ -2147,7 +2347,12 @@
           "presence": "setting"
         }
       ],
-      "telling": "Dara answered aloud: may wisdom always be your companion; I trust that you will have from the pure Maker the reward of your words. You say that Iran is mine, with its crown and the throne of the brave, but death is nearer to me than the throne: the throne is empty and fortune overturned. This is the end the high wheel brings; its course is towards pain and its gain is harm. Look at me, and never say that you are greater than this famous company: know both good and evil to come from God, and be thankful to Him as long as you live.\n\nI am the proof of my own words, he said, reproached now by everyone; with all my greatness, kingship and treasure no one in the world suffered from me, and I had so many arms and troops, such horses, throne and crown, children and kin, and time and earth were my servants, until my ill fortune came. Now I am cut off from all good in the hands of murderers, without hope of children or kin, my world black and my eyes white; none of my kin is here to help me, and my hope is in the Nourisher alone. Wounded like this I lie in the dust, in the snare of death; such is the way of the turning wheel, for king and champion alike, and in the end greatness passes too, for death hunts it down.\n\nEskandar wept blood over the wounded king in the dust. Seeing his grief, Dara said: do not weep, for there is no gain in it; my share of the fire is only smoke. Listen to my testament and keep it in your heart. Command is yours, Eskandar said; say what you wish, for the pledge is yours. Dara began: fear the Judge of the world, who made the sky, the earth and time, the strong and the weak. Look to my children and kin and to my wise veiled women; ask me for my pure-hearted daughter, whom her mother named Roshanak, and keep her in peace and honour at your side; let no one reproach her, for she was raised by kings. Perhaps from her you will see a famous son who will renew the name of Esfandiar, tend the fire of Zardosht and keep the Zand and the Avesta, the feast of Sadeh, the glory of Nowruz and the fire temples, renew the way of Lohrasp and keep the faith of Goshtasp, honour the great as great and the small as small, so that the faith may shine and fortune be good.\n\nEskandar answered: good-hearted, truthful king, I accept your counsel and testament and will do no more than this in your land; I will do every good and take wisdom as my guide. The ruler of the world took Eskandar’s hand and began to weep aloud; he laid his palm on Eskandar’s mouth and said: may God be your refuge; I have given you my place and gone to the dust, and given my soul to pure God. He said this, and his soul left his body, and all who were gathered there wept bitterly over him."
+      "telling": "Dara answered aloud: may wisdom always be your companion; I trust that you will have from the pure Maker the reward of your words. You say that Iran is mine, with its crown and the throne of the brave, but death is nearer to me than the throne: the throne is empty and fortune overturned. This is the end the high wheel brings; its course is towards pain and its gain is harm. Look at me, and never say that you are greater than this famous company: know both good and evil to come from God, and be thankful to Him as long as you live.\n\nI am the proof of my own words, he said, reproached now by everyone; with all my greatness, kingship and treasure no one in the world suffered from me, and I had so many arms and troops, such horses, throne and crown, children and kin, and time and earth were my servants, until my ill fortune came. Now I am cut off from all good in the hands of murderers, without hope of children or kin, my world black and my eyes white; none of my kin is here to help me, and my hope is in the Nourisher alone. Wounded like this I lie in the dust, in the snare of death; such is the way of the turning wheel, for king and champion alike, and in the end greatness passes too, for death hunts it down.\n\nEskandar wept blood over the wounded king in the dust. Seeing his grief, Dara said: do not weep, for there is no gain in it; my share of the fire is only smoke. Listen to my testament and keep it in your heart. Command is yours, Eskandar said; say what you wish, for the pledge is yours. Dara began: fear the Judge of the world, who made the sky, the earth and time, the strong and the weak. Look to my children and kin and to my wise veiled women; ask me for my pure-hearted daughter, whom her mother named Roshanak, and keep her in peace and honour at your side; let no one reproach her, for she was raised by kings. Perhaps from her you will see a famous son who will renew the name of Esfandiar, tend the fire of Zardosht and keep the Zand and the Avesta, the feast of Sadeh, the glory of Nowruz and the fire temples, renew the way of Lohrasp and keep the faith of Goshtasp, honour the great as great and the small as small, so that the faith may shine and fortune be good.\n\nEskandar answered: good-hearted, truthful king, I accept your counsel and testament and will do no more than this in your land; I will do every good and take wisdom as my guide. The ruler of the world took Eskandar’s hand and began to weep aloud; he laid his palm on Eskandar’s mouth and said: may God be your refuge; I have given you my place and gone to the dust, and given my soul to pure God. He said this, and his soul left his body, and all who were gathered there wept bitterly over him.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
     },
     {
       "id": "event-21",
@@ -2164,7 +2369,7 @@
         "calendarMapping": null,
         "duration": null
       },
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
       "entityAssociations": [
         {
           "entityId": "character-eskandar",
@@ -2192,7 +2397,12 @@
           "presence": "setting"
         }
       ],
-      "telling": "Eskandar tore all his clothes and scattered dust on the crown of the Kayanians. He made Dara a tomb by his own rite, as befitted his glory and faith. When the time of his eternal sleep had come, they washed the blood from him with clear rose-water and dressed him in brocade of Rum, all worked with jewels and gold; his body vanished under camphor, and after that no one saw Dara’s face. Inside the tomb Eskandar set a golden throne and put a crown scented with musk at its head; he laid him in a golden coffin and wept blood from his lashes over him.\n\nWhen the coffin was lifted, all laid hand upon hand to bear it, Eskandar walking on foot before it and all the great men with eyes full of blood, until it came to Dara’s resting-place. He set the king’s coffin on the throne and did all in the custom of kings.\n\nWhen he had finished with the honoured tomb, he raised tall gallows outside it, one in Janushyar’s name and another for Mahyar, and hanged the two ill-wishers alive. Warriors of the army went out each with a stone in his hand and stoned them on the gallows: may no one live who kills a king. When the Iranians saw what he had done, and how he wept for that noble king, they all praised him as lord and king of the earth."
+      "telling": "Eskandar tore all his clothes and scattered dust on the crown of the Kayanians. He made Dara a tomb by his own rite, as befitted his glory and faith. When the time of his eternal sleep had come, they washed the blood from him with clear rose-water and dressed him in brocade of Rum, all worked with jewels and gold; his body vanished under camphor, and after that no one saw Dara’s face. Inside the tomb Eskandar set a golden throne and put a crown scented with musk at its head; he laid him in a golden coffin and wept blood from his lashes over him.\n\nWhen the coffin was lifted, all laid hand upon hand to bear it, Eskandar walking on foot before it and all the great men with eyes full of blood, until it came to Dara’s resting-place. He set the king’s coffin on the throne and did all in the custom of kings.\n\nWhen he had finished with the honoured tomb, he raised tall gallows outside it, one in Janushyar’s name and another for Mahyar, and hanged the two ill-wishers alive. Warriors of the army went out each with a stone in his hand and stoned them on the gallows: may no one live who kills a king. When the Iranians saw what he had done, and how he wept for that noble king, they all praised him as lord and king of the earth.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
     },
     {
       "id": "event-22",
@@ -2209,7 +2419,7 @@
         "calendarMapping": null,
         "duration": null
       },
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
       "entityAssociations": [
         {
           "entityId": "character-eskandar",
@@ -2237,7 +2447,12 @@
           "presence": "setting"
         }
       ],
-      "telling": "Someone came from Kerman to Isfahan, where the great men of Iran were; to the veiled women of the king came a man of standing, who brought them Eskandar’s greeting and told them all that had befallen Dara.\n\nAt the death of just kings, Eskandar said, neither enemy nor friend is glad. Know that today I am Dara; if he is hidden, I am here in the open, and the good things are more than they were, so you should not tear your cheeks in grief. King and army, we are all bound for death, whether we stay long or only a while. Bring your baggage to the city of Estakhr and take pride in joining our house; Iran is as it was at the start, so be glad of heart and sound of body."
+      "telling": "Someone came from Kerman to Isfahan, where the great men of Iran were; to the veiled women of the king came a man of standing, who brought them Eskandar’s greeting and told them all that had befallen Dara.\n\nAt the death of just kings, Eskandar said, neither enemy nor friend is glad. Know that today I am Dara; if he is hidden, I am here in the open, and the good things are more than they were, so you should not tear your cheeks in grief. King and army, we are all bound for death, whether we stay long or only a while. Bring your baggage to the city of Estakhr and take pride in joining our house; Iran is as it was at the start, so be glad of heart and sound of body.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
     },
     {
       "id": "event-23",
@@ -2254,7 +2469,7 @@
         "calendarMapping": null,
         "duration": null
       },
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
       "entityAssociations": [
         {
           "entityId": "character-eskandar",
@@ -2287,7 +2502,12 @@
           "presence": "setting"
         }
       ],
-      "telling": "Letters were written to every land and to every famous man and great lord, from Eskandar son of Filqus, the great seizer of the world: make your hearts rich with justice and giving and set freedom as a crown upon your heads, for in the end our days too will pass. Another letter went to the mobads, full of radiance, apology and blessing, from the king of the Kayanians to the able men of Iran; its head was praise of the just one who made the world and, after the seen, the hidden, who brought both worlds forth with a word, who alone can do and know all, whose will is done, while all are servants and He is king.\n\nIn victory grief came to me, he wrote, and mourning in the midst of feasting; by the keeper of the high sun, I sought no harm to Dara’s life. That king’s enemy came from his own house, a slave of his and no stranger, and now he has met the punishment of God. Seek justice and keep your pledges; if you want good fortune from the sky, you shall have from me purses, slaves, crown and throne. My clear heart is full of pain for Dara, and I will strive never to break with his testament. Whoever comes to this court shall find silver, honour, a throne and a crown, and whoever wishes to stay in his own hall without fleeing his pledge shall have what he wants from the treasury.\n\nStrike the silver in Eskandar’s name, he bade them, and do not break our covenant; build the seats of your kings again in the old manner; keep no market without a watchman and no march without a marzban, so that no harm comes from thieves. Send from each fair city a modest, wakeful servant fit to serve in our golden harem, and let no wrong be done to the slaves; write first in your register the names of poor strangers who pass through the towns; break the heart and back of every oppressor and tear him up root and branch, for whoever has done evil I will hang alive. When the letters had gone out, the world came to rest in his embrace; he came from Kerman to the city of Estakhr and set the Kayanian crown of pride on his head."
+      "telling": "Letters were written to every land and to every famous man and great lord, from Eskandar son of Filqus, the great seizer of the world: make your hearts rich with justice and giving and set freedom as a crown upon your heads, for in the end our days too will pass. Another letter went to the mobads, full of radiance, apology and blessing, from the king of the Kayanians to the able men of Iran; its head was praise of the just one who made the world and, after the seen, the hidden, who brought both worlds forth with a word, who alone can do and know all, whose will is done, while all are servants and He is king.\n\nIn victory grief came to me, he wrote, and mourning in the midst of feasting; by the keeper of the high sun, I sought no harm to Dara’s life. That king’s enemy came from his own house, a slave of his and no stranger, and now he has met the punishment of God. Seek justice and keep your pledges; if you want good fortune from the sky, you shall have from me purses, slaves, crown and throne. My clear heart is full of pain for Dara, and I will strive never to break with his testament. Whoever comes to this court shall find silver, honour, a throne and a crown, and whoever wishes to stay in his own hall without fleeing his pledge shall have what he wants from the treasury.\n\nStrike the silver in Eskandar’s name, he bade them, and do not break our covenant; build the seats of your kings again in the old manner; keep no market without a watchman and no march without a marzban, so that no harm comes from thieves. Send from each fair city a modest, wakeful servant fit to serve in our golden harem, and let no wrong be done to the slaves; write first in your register the names of poor strangers who pass through the towns; break the heart and back of every oppressor and tear him up root and branch, for whoever has done evil I will hang alive. When the letters had gone out, the world came to rest in his embrace; he came from Kerman to the city of Estakhr and set the Kayanian crown of pride on his head.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
     }
   ],
   "media": []

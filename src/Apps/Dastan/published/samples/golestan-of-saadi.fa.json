@@ -1,0 +1,136 @@
+{
+  "formatVersion": "dastan-translation-0.1",
+  "datasetId": "golestan-of-saadi",
+  "language": "fa",
+  "review": "reviewed",
+  "note": "Persian text of the collection of Saadi’s Golestan, drafted from its English summaries; nobody has reviewed it yet. Taken as reviewed on the owner's decision L5 of the plan of the whole content.",
+  "readingStages": {
+    "0": "همه"
+  },
+  "entities": {
+    "work-golestan": {
+      "label": "گلستان",
+      "summary": "کتاب حکایت‌ها و پندهای اخلاقی سعدی به نثر آمیخته با شعر، که در ۱۲۵۸ پایان یافت و پس از دیباچه در هشت باب سامان یافته است؛ احتمالاً اثرگذارترین اثر نثر فارسی."
+    },
+    "work-bustan": {
+      "label": "بوستان",
+      "summary": "منظومهٔ اندرزی و حکایت‌آمیز سعدی در حدود ۴۱۰۰ بیت و ده باب، که در ۱۲۵۷، چند ماه پیش از گلستان، پایان یافت."
+    },
+    "work-golestan-chapter-1": {
+      "label": "سیرت پادشاهان",
+      "summary": "نخستین باب گلستان، با ۴۱ حکایت به شمارش منبع."
+    },
+    "work-golestan-chapter-2": {
+      "label": "اخلاق درویشان",
+      "summary": "دومین باب گلستان، با ۴۸ حکایت به شمارش منبع."
+    },
+    "work-golestan-chapter-3": {
+      "label": "فضیلت قناعت",
+      "summary": "سومین باب گلستان، با ۲۹ حکایت به شمارش منبع."
+    },
+    "work-golestan-chapter-4": {
+      "label": "فواید خاموشی",
+      "summary": "چهارمین باب گلستان، با ۱۴ حکایت به شمارش منبع."
+    },
+    "work-golestan-chapter-5": {
+      "label": "عشق و جوانی",
+      "summary": "پنجمین باب گلستان، با ۲۱ حکایت به شمارش منبع."
+    },
+    "work-golestan-chapter-6": {
+      "label": "ضعف و پیری",
+      "summary": "ششمین باب گلستان، با ۹ حکایت به شمارش منبع."
+    },
+    "work-golestan-chapter-7": {
+      "label": "تأثیر تربیت",
+      "summary": "هفتمین باب گلستان، با ۲۰ حکایت به شمارش منبع."
+    },
+    "work-golestan-chapter-8": {
+      "label": "آداب صحبت",
+      "summary": "هشتمین و واپسین باب گلستان، نه از حکایت که از سخنان کوتاه و پندها."
+    },
+    "person-saadi": {
+      "label": "سعدی",
+      "summary": "شاعر و نویسندهٔ شیرازی، از بزرگ‌ترین استادان ادب کلاسیک فارسی و سرایندهٔ بوستان و نویسندهٔ گلستان. به گفتهٔ ایرانیکا حدود ۱۲۱۰ و به گفتهٔ بریتانیکا حدود ۱۲۱۳ زاده شد و در ۱۲۹۱ یا ۱۲۹۲ درگذشت؛ از زندگی او اندکی قطعی است.",
+      "facts": {
+        "knownFor": "سراینده و نویسندهٔ بوستان و گلستان."
+      }
+    },
+    "person-abu-bakr-ibn-sad": {
+      "label": "ابوبکر بن سعد",
+      "summary": "مظفرالدین ابوبکر بن سعد بن زنگی، اتابک سلغری فارس از ۱۲۲۶ تا ۱۲۶۰ و حامی سعدی، که بوستان و گلستان به او پیشکش شده است؛ در ۱۲۶۰ درگذشت.",
+      "facts": {
+        "knownFor": "اتابک سلغری فارس و حامی سعدی."
+      }
+    },
+    "person-sad-ibn-abi-bakr": {
+      "label": "سعد بن ابی‌بکر",
+      "summary": "پسر بزرگ ابوبکر بن سعد، که گلستان به او نیز پیشکش شده است؛ در ۱۲۶۰، تنها دوازده روز پس از پدر، درگذشت.",
+      "facts": {
+        "knownFor": "پسر اتابک ابوبکر و یکی از کسانی که گلستان به آنان پیشکش شده است."
+      }
+    },
+    "office-atabeg-of-fars": {
+      "label": "اتابک فارس",
+      "summary": "فرمانروایی اتابکان سلغری، که در بیشتر عمر سعدی بر فارس و شیراز فرمان راندند."
+    },
+    "place-shiraz": {
+      "label": "شیراز",
+      "summary": "شهری در فارس که سعدی در آن زاده شد، نزدیک ۱۲۵۷ به آن بازگشت و در آن درگذشت؛ جای آن جای شهر امروزی است."
+    },
+    "region-fars": {
+      "label": "فارس",
+      "summary": "سرزمینی در جنوب غربی ایران که اتابکان سلغری‌اش حامیان سعدی بودند."
+    }
+  },
+  "relations": {
+    "relation-saadi-author-of-golestan": {
+      "label": "نویسنده"
+    },
+    "relation-saadi-author-of-bustan": {
+      "label": "سراینده"
+    },
+    "relation-golestan-dedicated-to-abu-bakr-ibn-sad": {
+      "label": "پیشکش به",
+      "note": "دیباچه اتابک را به نام می‌ستاید؛ ایرانیکا وزیر او فخرالدین ابوبکر بن ابی‌نصر را نیز در شمار کسانی می‌آورد که کتاب به آنان پیشکش شده است."
+    },
+    "relation-golestan-dedicated-to-sad-ibn-abi-bakr": {
+      "label": "پیشکش به"
+    },
+    "relation-bustan-dedicated-to-abu-bakr-ibn-sad": {
+      "label": "پیشکش به"
+    },
+    "relation-abu-bakr-ibn-sad-patron-of-saadi": {
+      "label": "حامی"
+    },
+    "relation-abu-bakr-ibn-sad-parent-of-sad-ibn-abi-bakr": {
+      "label": "پدر"
+    },
+    "relation-abu-bakr-ibn-sad-holder-of-atabeg-of-fars": {
+      "label": "دارندهٔ مقام"
+    },
+    "relation-saadi-born-in-shiraz": {
+      "label": "زادگاه"
+    },
+    "relation-saadi-died-in-shiraz": {
+      "label": "جای درگذشت"
+    }
+  },
+  "dated": {
+    "work-golestan-completed": {
+      "label": "پایان نگارش گلستان",
+      "summary": "سالی که منابع برای پایان کتاب می‌دهند؛ دیباچه سال ۶۵۶ هجری را می‌آورد."
+    },
+    "work-bustan-completed": {
+      "label": "پایان سرایش بوستان",
+      "summary": "سعدی خود سال را در دیباچه می‌آورد."
+    },
+    "person-saadi-studies-in-baghdad": {
+      "label": "رفتن از شیراز برای تحصیل در بغداد",
+      "summary": "هنوز نوجوان بود که احتمالاً حدود ۱۲۲۳–۱۲۲۴ راهی بغداد شد."
+    },
+    "person-saadi-returns-to-shiraz": {
+      "label": "بازگشت به شیراز",
+      "summary": "پس از حدود سی سال سفر، نزدیک ۱۲۵۷ بازگشت، در حالی که شاعری نامدار بود."
+    }
+  }
+}

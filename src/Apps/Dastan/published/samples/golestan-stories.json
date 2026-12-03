@@ -1,0 +1,1702 @@
+{
+  "schemaVersion": "dastan-pilot-0.2",
+  "datasetId": "golestan-stories",
+  "worldId": "world-golestan",
+  "subjectId": "story-golestan-tales",
+  "topic": "culture",
+  "documentVersion": "0.1",
+  "preparedAt": "2026-12-03",
+  "status": "source_backed_editorial_sample_selection",
+  "editionContext": {
+    "id": "edition-ganjoor-saadi-golestan-2026-12-03",
+    "workId": "work-golestan",
+    "baseText": "Ganjoor online transcription of Saadi’s Golestan: the preface and twelve tales of chapters 1 to 7.",
+    "baseUrl": "https://ganjoor.net/saadi/golestan",
+    "criticalPrintEdition": "Not independently established for this online transcription.",
+    "scope": "A selection from the Golestan: the preface (why the book was written) and twelve tales – five of chapter 1 and one each of chapters 2 to 7, as numbered on Ganjoor; the other tales, the eighth chapter of maxims and the epilogue are left out.",
+    "evidencePolicy": "Use the actual text for narrative assertions. Site-generated summaries are not the selected base text.",
+    "calendarMapping": null,
+    "summaryLanguage": "English",
+    "translationPolicy": "Original English paraphrases prepared for this collection; not a quoted modern translation.",
+    "editorialReview": "A specialist edition and passage-locator check remains pending before release."
+  },
+  "spoilerPolicy": {
+    "kind": "minimum_reader_progress_level",
+    "levels": [
+      {
+        "level": 0,
+        "label": "The preface"
+      },
+      {
+        "level": 1,
+        "label": "The conduct of kings"
+      },
+      {
+        "level": 2,
+        "label": "The morals of dervishes"
+      },
+      {
+        "level": 3,
+        "label": "Contentment"
+      },
+      {
+        "level": 4,
+        "label": "Silence"
+      },
+      {
+        "level": 5,
+        "label": "Love and youth"
+      },
+      {
+        "level": 6,
+        "label": "Old age"
+      },
+      {
+        "level": 7,
+        "label": "Education"
+      }
+    ],
+    "defaultLevel": 0,
+    "rule": "Show a record only when spoilerLevel is at or below the selected boundary and all other publication/access checks pass. Recompute graph layout, labels, counts, media and recommendations after filtering."
+  },
+  "publication": {
+    "state": "published_revision",
+    "localDemoAllowed": true,
+    "publicReleaseApproved": true,
+    "revision": {
+      "number": 1,
+      "publishedAt": "2026-12-03"
+    },
+    "history": [
+      {
+        "number": 1,
+        "publishedAt": "2026-12-03",
+        "note": "The first publication, on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement.",
+        "changes": []
+      }
+    ]
+  },
+  "inputContract": {
+    "rawDatasetPubliclyServable": false,
+    "reviewerFilesPubliclyServable": false
+  },
+  "sources": [
+    {
+      "id": "src-ganjoor-golestan",
+      "title": "Ganjoor: Saadi, the Golestan, its sections",
+      "url": "https://ganjoor.net/saadi/golestan",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-iranica-golestan",
+      "title": "Golestān-e Saʿdi – Encyclopaedia Iranica",
+      "url": "https://www.iranicaonline.org/articles/golestan-e-sadi/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0,
+      "authors": [
+        "Franklin Lewis"
+      ]
+    },
+    {
+      "id": "src-iranica-sadi",
+      "title": "Saʿdi – Encyclopaedia Iranica",
+      "url": "https://www.iranicaonline.org/articles/sadi-sirazi/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0,
+      "authors": [
+        "Paul E. Losensky"
+      ]
+    },
+    {
+      "id": "src-ganjoor-golestan-preface",
+      "title": "Ganjoor: گلستان، دیباچه",
+      "url": "https://ganjoor.net/saadi/golestan/dibache",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0,
+      "passageLocator": "دیباچه"
+    },
+    {
+      "id": "src-ganjoor-golestan-1-1",
+      "title": "Ganjoor: گلستان، باب اول در سیرت پادشاهان، حکایت شمارهٔ ۱",
+      "url": "https://ganjoor.net/saadi/golestan/gbab1/sh1",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 1,
+      "passageLocator": "باب اول در سیرت پادشاهان، حکایت شمارهٔ ۱"
+    },
+    {
+      "id": "src-ganjoor-golestan-1-4",
+      "title": "Ganjoor: گلستان، باب اول در سیرت پادشاهان، حکایت شمارهٔ ۴",
+      "url": "https://ganjoor.net/saadi/golestan/gbab1/sh4",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 1,
+      "passageLocator": "باب اول در سیرت پادشاهان، حکایت شمارهٔ ۴"
+    },
+    {
+      "id": "src-ganjoor-golestan-1-7",
+      "title": "Ganjoor: گلستان، باب اول در سیرت پادشاهان، حکایت شمارهٔ ۷",
+      "url": "https://ganjoor.net/saadi/golestan/gbab1/sh7",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 1,
+      "passageLocator": "باب اول در سیرت پادشاهان، حکایت شمارهٔ ۷"
+    },
+    {
+      "id": "src-ganjoor-golestan-1-19",
+      "title": "Ganjoor: گلستان، باب اول در سیرت پادشاهان، حکایت شمارهٔ ۱۹",
+      "url": "https://ganjoor.net/saadi/golestan/gbab1/sh19",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 1,
+      "passageLocator": "باب اول در سیرت پادشاهان، حکایت شمارهٔ ۱۹"
+    },
+    {
+      "id": "src-ganjoor-golestan-1-27",
+      "title": "Ganjoor: گلستان، باب اول در سیرت پادشاهان، حکایت شمارهٔ ۲۷",
+      "url": "https://ganjoor.net/saadi/golestan/gbab1/sh27",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 1,
+      "passageLocator": "باب اول در سیرت پادشاهان، حکایت شمارهٔ ۲۷"
+    },
+    {
+      "id": "src-ganjoor-golestan-2-6",
+      "title": "Ganjoor: گلستان، باب دوم در اخلاق درویشان، حکایت شمارهٔ ۶",
+      "url": "https://ganjoor.net/saadi/golestan/gbab2/sh6",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 2,
+      "passageLocator": "باب دوم در اخلاق درویشان، حکایت شمارهٔ ۶"
+    },
+    {
+      "id": "src-ganjoor-golestan-3-2",
+      "title": "Ganjoor: گلستان، باب سوم در فضیلت قناعت، حکایت شمارهٔ ۲",
+      "url": "https://ganjoor.net/saadi/golestan/gbab3/sh2",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 3,
+      "passageLocator": "باب سوم در فضیلت قناعت، حکایت شمارهٔ ۲"
+    },
+    {
+      "id": "src-ganjoor-golestan-4-2",
+      "title": "Ganjoor: گلستان، باب چهارم در فواید خاموشی، حکایت شمارهٔ ۲",
+      "url": "https://ganjoor.net/saadi/golestan/gbab4/sh2",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 4,
+      "passageLocator": "باب چهارم در فواید خاموشی، حکایت شمارهٔ ۲"
+    },
+    {
+      "id": "src-ganjoor-golestan-5-13",
+      "title": "Ganjoor: گلستان، باب پنجم در عشق و جوانی، حکایت شمارهٔ ۱۳",
+      "url": "https://ganjoor.net/saadi/golestan/gbab5/sh13",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 5,
+      "passageLocator": "باب پنجم در عشق و جوانی، حکایت شمارهٔ ۱۳"
+    },
+    {
+      "id": "src-ganjoor-golestan-6-6",
+      "title": "Ganjoor: گلستان، باب ششم در ضعف و پیری، حکایت شمارهٔ ۶",
+      "url": "https://ganjoor.net/saadi/golestan/gbab6/sh6",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 6,
+      "passageLocator": "باب ششم در ضعف و پیری، حکایت شمارهٔ ۶"
+    },
+    {
+      "id": "src-ganjoor-golestan-7-1",
+      "title": "Ganjoor: گلستان، باب هفتم در تأثیر تربیت، حکایت شمارهٔ ۱",
+      "url": "https://ganjoor.net/saadi/golestan/gbab7/sh1",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 7,
+      "passageLocator": "باب هفتم در تأثیر تربیت، حکایت شمارهٔ ۱"
+    },
+    {
+      "id": "src-ganjoor-golestan-7-3",
+      "title": "Ganjoor: گلستان، باب هفتم در تأثیر تربیت، حکایت شمارهٔ ۳",
+      "url": "https://ganjoor.net/saadi/golestan/gbab7/sh3",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 7,
+      "passageLocator": "باب هفتم در تأثیر تربیت، حکایت شمارهٔ ۳"
+    }
+  ],
+  "entities": [
+    {
+      "id": "work-golestan",
+      "type": "Work",
+      "kinds": [
+        "philosophy"
+      ],
+      "label": "The Golestan",
+      "summary": "Saadi’s book of moral tales and maxims in prose interspersed with verse, completed in 1258 and arranged after a preface in eight chapters.",
+      "sourceIds": [
+        "src-iranica-golestan",
+        "src-ganjoor-golestan"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "Gulistan",
+          "language": "en",
+          "kind": "alternative"
+        },
+        {
+          "name": "The Rose Garden",
+          "language": "en",
+          "kind": "alternative"
+        },
+        {
+          "name": "گلستان",
+          "language": "fa",
+          "kind": "original_script"
+        }
+      ],
+      "facts": [
+        {
+          "fact": "creator",
+          "entityId": "person-saadi"
+        },
+        {
+          "fact": "created",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1258
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "person-saadi",
+      "type": "Person",
+      "kinds": [
+        "poet",
+        "literary"
+      ],
+      "label": "Saadi",
+      "summary": "Persian poet and prose writer of Shiraz, the author of the Golestan; the “Saadi” who speaks in its tales is above all a literary persona, not a record of his life.",
+      "sourceIds": [
+        "src-iranica-sadi",
+        "src-iranica-golestan"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1210
+            },
+            "latest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1213
+            }
+          },
+          "sourceIds": [
+            "src-iranica-sadi"
+          ]
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1291
+            },
+            "latest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1292
+            }
+          },
+          "sourceIds": [
+            "src-iranica-sadi"
+          ]
+        },
+        {
+          "fact": "knownFor",
+          "text": "The writer of the Golestan."
+        }
+      ]
+    },
+    {
+      "id": "story-golestan-tales",
+      "type": "NarrativeArc",
+      "kinds": [
+        "courtTale"
+      ],
+      "label": "Tales of the Golestan",
+      "summary": "A small selection from the Golestan: the preface, in which Saadi tells why he wrote the book, and twelve short tales from its first seven chapters, each read on its own.",
+      "sourceIds": [
+        "src-ganjoor-golestan",
+        "src-iranica-golestan"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "partOf",
+          "entityId": "work-golestan"
+        }
+      ]
+    },
+    {
+      "id": "character-old-friend",
+      "type": "Character",
+      "kinds": [
+        "commoner"
+      ],
+      "label": "The old friend",
+      "summary": "Saadi’s companion of old, his fellow traveller and roommate, who comes to see him in the preface.",
+      "sourceIds": [
+        "src-ganjoor-golestan-preface"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "A friend of Saadi"
+        }
+      ]
+    },
+    {
+      "id": "character-friend-in-the-garden",
+      "type": "Character",
+      "kinds": [
+        "commoner"
+      ],
+      "label": "The friend in the garden",
+      "summary": "A friend with whom Saadi spends a spring night in a garden and who gathers roses to take back to town.",
+      "sourceIds": [
+        "src-ganjoor-golestan-preface"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "A friend of Saadi"
+        }
+      ]
+    },
+    {
+      "id": "character-king-of-the-captive",
+      "type": "Character",
+      "kinds": [
+        "king"
+      ],
+      "label": "The king and the captive",
+      "summary": "A king who orders a captive to be put to death.",
+      "sourceIds": [
+        "src-ganjoor-golestan-1-1"
+      ],
+      "spoilerLevel": 1,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "A king"
+        }
+      ]
+    },
+    {
+      "id": "character-captive",
+      "type": "Character",
+      "kinds": [
+        "commoner"
+      ],
+      "label": "The captive",
+      "summary": "A prisoner condemned to death, who curses the king in his own tongue.",
+      "sourceIds": [
+        "src-ganjoor-golestan-1-1"
+      ],
+      "spoilerLevel": 1,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "A prisoner"
+        }
+      ]
+    },
+    {
+      "id": "character-kind-vizier",
+      "type": "Character",
+      "kinds": [
+        "noble"
+      ],
+      "label": "The kind vizier",
+      "summary": "A vizier of good heart at the court of the king.",
+      "sourceIds": [
+        "src-ganjoor-golestan-1-1"
+      ],
+      "spoilerLevel": 1,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "A vizier"
+        }
+      ]
+    },
+    {
+      "id": "character-rival-vizier",
+      "type": "Character",
+      "kinds": [
+        "noble"
+      ],
+      "label": "The rival vizier",
+      "summary": "Another vizier of the same court, opposed to the first.",
+      "sourceIds": [
+        "src-ganjoor-golestan-1-1"
+      ],
+      "spoilerLevel": 1,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "A vizier"
+        }
+      ]
+    },
+    {
+      "id": "character-king-of-the-thieves-tale",
+      "type": "Character",
+      "kinds": [
+        "king"
+      ],
+      "label": "The king and the young thief",
+      "summary": "A king whose men capture a band of Arab robbers.",
+      "sourceIds": [
+        "src-ganjoor-golestan-1-4"
+      ],
+      "spoilerLevel": 1,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "A king"
+        }
+      ]
+    },
+    {
+      "id": "character-young-thief",
+      "type": "Character",
+      "kinds": [
+        "rebel"
+      ],
+      "label": "The young thief",
+      "summary": "A youth taken with a band of robbers from a mountain hideout.",
+      "sourceIds": [
+        "src-ganjoor-golestan-1-4"
+      ],
+      "spoilerLevel": 1,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "A captured youth"
+        }
+      ]
+    },
+    {
+      "id": "character-vizier-who-pleads",
+      "type": "Character",
+      "kinds": [
+        "noble"
+      ],
+      "label": "The vizier who pleads",
+      "summary": "A vizier who begs the king to spare the young thief and later speaks for his progress.",
+      "sourceIds": [
+        "src-ganjoor-golestan-1-4"
+      ],
+      "spoilerLevel": 1,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "A vizier"
+        }
+      ]
+    },
+    {
+      "id": "character-king-in-the-boat",
+      "type": "Character",
+      "kinds": [
+        "king"
+      ],
+      "label": "The king in the boat",
+      "summary": "A king who takes ship with a Persian slave.",
+      "sourceIds": [
+        "src-ganjoor-golestan-1-7"
+      ],
+      "spoilerLevel": 1,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "A king"
+        }
+      ]
+    },
+    {
+      "id": "character-slave-in-the-boat",
+      "type": "Character",
+      "kinds": [
+        "commoner"
+      ],
+      "label": "The frightened slave",
+      "summary": "A Persian slave who had never seen the sea.",
+      "sourceIds": [
+        "src-ganjoor-golestan-1-7"
+      ],
+      "spoilerLevel": 1,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "A slave"
+        }
+      ]
+    },
+    {
+      "id": "character-sage-in-the-boat",
+      "type": "Character",
+      "kinds": [
+        "sage"
+      ],
+      "label": "The sage in the boat",
+      "summary": "A wise man travelling in the same ship.",
+      "sourceIds": [
+        "src-ganjoor-golestan-1-7"
+      ],
+      "spoilerLevel": 1,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "A sage"
+        }
+      ]
+    },
+    {
+      "id": "character-anushirvan",
+      "type": "Character",
+      "kinds": [
+        "king"
+      ],
+      "label": "Anushirvan",
+      "summary": "The king called the Just, on a hunt.",
+      "sourceIds": [
+        "src-ganjoor-golestan-1-19"
+      ],
+      "spoilerLevel": 1,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "A king"
+        }
+      ]
+    },
+    {
+      "id": "character-salt-servant",
+      "type": "Character",
+      "kinds": [
+        "commoner"
+      ],
+      "label": "The servant sent for salt",
+      "summary": "A servant sent from the hunt to a village to fetch salt.",
+      "sourceIds": [
+        "src-ganjoor-golestan-1-19"
+      ],
+      "spoilerLevel": 1,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "A servant"
+        }
+      ]
+    },
+    {
+      "id": "character-wrestling-master",
+      "type": "Character",
+      "kinds": [
+        "commoner"
+      ],
+      "label": "The wrestling master",
+      "summary": "A master of wrestling who knew three hundred and sixty fine holds.",
+      "sourceIds": [
+        "src-ganjoor-golestan-1-27"
+      ],
+      "spoilerLevel": 1,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "A master wrestler"
+        }
+      ]
+    },
+    {
+      "id": "character-wrestling-pupil",
+      "type": "Character",
+      "kinds": [
+        "commoner"
+      ],
+      "label": "The proud pupil",
+      "summary": "A young pupil of the wrestling master, grown strong under his teaching.",
+      "sourceIds": [
+        "src-ganjoor-golestan-1-27"
+      ],
+      "spoilerLevel": 1,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "A pupil"
+        }
+      ]
+    },
+    {
+      "id": "character-king-of-the-wrestlers",
+      "type": "Character",
+      "kinds": [
+        "king"
+      ],
+      "label": "The king of the wrestling match",
+      "summary": "The king before whom master and pupil wrestle.",
+      "sourceIds": [
+        "src-ganjoor-golestan-1-27"
+      ],
+      "spoilerLevel": 1,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "A king"
+        }
+      ]
+    },
+    {
+      "id": "character-ascetic-guest",
+      "type": "Character",
+      "kinds": [
+        "sage"
+      ],
+      "label": "The ascetic guest",
+      "summary": "An ascetic invited to dine with a king.",
+      "sourceIds": [
+        "src-ganjoor-golestan-2-6"
+      ],
+      "spoilerLevel": 2,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "An ascetic"
+        }
+      ]
+    },
+    {
+      "id": "character-ascetic-son",
+      "type": "Character",
+      "kinds": [
+        "commoner"
+      ],
+      "label": "The ascetic’s son",
+      "summary": "The ascetic’s shrewd son, who sees through his father.",
+      "sourceIds": [
+        "src-ganjoor-golestan-2-6"
+      ],
+      "spoilerLevel": 2,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "A son"
+        }
+      ]
+    },
+    {
+      "id": "character-host-king",
+      "type": "Character",
+      "kinds": [
+        "king"
+      ],
+      "label": "The king who hosted the ascetic",
+      "summary": "A king at whose table the ascetic eats.",
+      "sourceIds": [
+        "src-ganjoor-golestan-2-6"
+      ],
+      "spoilerLevel": 2,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "A king"
+        }
+      ]
+    },
+    {
+      "id": "character-learned-prince",
+      "type": "Character",
+      "kinds": [
+        "royal",
+        "sage"
+      ],
+      "label": "The prince who chose learning",
+      "summary": "One of two princes in Egypt, who became the most learned man of his age.",
+      "sourceIds": [
+        "src-ganjoor-golestan-3-2"
+      ],
+      "spoilerLevel": 3,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "A scholar"
+        }
+      ]
+    },
+    {
+      "id": "character-wealthy-prince",
+      "type": "Character",
+      "kinds": [
+        "royal"
+      ],
+      "label": "The prince who chose wealth",
+      "summary": "The other prince, who gathered riches and came to rule Egypt.",
+      "sourceIds": [
+        "src-ganjoor-golestan-3-2"
+      ],
+      "spoilerLevel": 3,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "A ruler"
+        }
+      ]
+    },
+    {
+      "id": "character-merchant",
+      "type": "Character",
+      "kinds": [
+        "commoner"
+      ],
+      "label": "The merchant",
+      "summary": "A merchant who has lost a thousand dinars.",
+      "sourceIds": [
+        "src-ganjoor-golestan-4-2"
+      ],
+      "spoilerLevel": 4,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "A merchant"
+        }
+      ]
+    },
+    {
+      "id": "character-merchant-son",
+      "type": "Character",
+      "kinds": [
+        "commoner"
+      ],
+      "label": "The merchant’s son",
+      "summary": "The son whom the merchant asks to keep the loss secret.",
+      "sourceIds": [
+        "src-ganjoor-golestan-4-2"
+      ],
+      "spoilerLevel": 4,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "A son"
+        }
+      ]
+    },
+    {
+      "id": "character-parrot",
+      "type": "AnimalCharacter",
+      "kinds": [
+        "creature"
+      ],
+      "label": "The parrot",
+      "summary": "A parrot shut in a cage with a crow.",
+      "sourceIds": [
+        "src-ganjoor-golestan-5-13"
+      ],
+      "spoilerLevel": 5,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "A caged bird"
+        }
+      ]
+    },
+    {
+      "id": "character-crow",
+      "type": "AnimalCharacter",
+      "kinds": [
+        "creature"
+      ],
+      "label": "The crow",
+      "summary": "A crow shut in the same cage as the parrot.",
+      "sourceIds": [
+        "src-ganjoor-golestan-5-13"
+      ],
+      "spoilerLevel": 5,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "A caged bird"
+        }
+      ]
+    },
+    {
+      "id": "character-saadis-mother",
+      "type": "Character",
+      "kinds": [
+        "commoner"
+      ],
+      "label": "The mother",
+      "summary": "The mother of the narrator, who weeps at his harsh words.",
+      "sourceIds": [
+        "src-ganjoor-golestan-6-6"
+      ],
+      "spoilerLevel": 6,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "A mother"
+        }
+      ]
+    },
+    {
+      "id": "character-vizier-of-the-dull-son",
+      "type": "Character",
+      "kinds": [
+        "noble"
+      ],
+      "label": "The vizier and his dull son",
+      "summary": "A vizier who sends his slow-witted son to a scholar to be taught.",
+      "sourceIds": [
+        "src-ganjoor-golestan-7-1"
+      ],
+      "spoilerLevel": 7,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "A vizier"
+        }
+      ]
+    },
+    {
+      "id": "character-dull-son",
+      "type": "Character",
+      "kinds": [
+        "commoner"
+      ],
+      "label": "The dull son",
+      "summary": "The vizier’s slow-witted son.",
+      "sourceIds": [
+        "src-ganjoor-golestan-7-1"
+      ],
+      "spoilerLevel": 7,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "A pupil"
+        }
+      ]
+    },
+    {
+      "id": "character-scholar-of-the-dull-son",
+      "type": "Character",
+      "kinds": [
+        "sage"
+      ],
+      "label": "The scholar who taught him",
+      "summary": "A learned man asked to educate the vizier’s son.",
+      "sourceIds": [
+        "src-ganjoor-golestan-7-1"
+      ],
+      "spoilerLevel": 7,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "A teacher"
+        }
+      ]
+    },
+    {
+      "id": "character-tutor-of-the-prince",
+      "type": "Character",
+      "kinds": [
+        "sage"
+      ],
+      "label": "The strict tutor",
+      "summary": "A learned man who teaches a prince and punishes him harshly.",
+      "sourceIds": [
+        "src-ganjoor-golestan-7-3"
+      ],
+      "spoilerLevel": 7,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "A teacher"
+        }
+      ]
+    },
+    {
+      "id": "character-prince-pupil",
+      "type": "Character",
+      "kinds": [
+        "royal"
+      ],
+      "label": "The prince who complained",
+      "summary": "A young prince who complains to his father of his tutor’s blows.",
+      "sourceIds": [
+        "src-ganjoor-golestan-7-3"
+      ],
+      "spoilerLevel": 7,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "A pupil"
+        }
+      ]
+    },
+    {
+      "id": "character-king-father-of-the-pupil",
+      "type": "Character",
+      "kinds": [
+        "king"
+      ],
+      "label": "The king and the tutor",
+      "summary": "The king, father of the prince, who questions the tutor.",
+      "sourceIds": [
+        "src-ganjoor-golestan-7-3"
+      ],
+      "spoilerLevel": 7,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "A king"
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "id": "relation-wrestling-master-teacher-of-pupil",
+      "from": "character-wrestling-master",
+      "to": "character-wrestling-pupil",
+      "type": "teacherOf",
+      "directionality": "directed",
+      "label": "Teacher of",
+      "sourceIds": [
+        "src-ganjoor-golestan-1-27"
+      ],
+      "spoilerLevel": 1,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-golestan-tales",
+        "eventIds": [
+          "event-06"
+        ],
+        "calendarPeriod": null
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-ascetic-parent-of-son",
+      "from": "character-ascetic-guest",
+      "to": "character-ascetic-son",
+      "type": "parentOf",
+      "directionality": "directed",
+      "label": "Father of",
+      "sourceIds": [
+        "src-ganjoor-golestan-2-6"
+      ],
+      "spoilerLevel": 2,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-golestan-tales",
+        "eventIds": [
+          "event-07"
+        ],
+        "calendarPeriod": null
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-learned-prince-sibling-of-wealthy-prince",
+      "from": "character-learned-prince",
+      "to": "character-wealthy-prince",
+      "type": "siblingOf",
+      "directionality": "symmetric",
+      "label": "Brother of",
+      "sourceIds": [
+        "src-ganjoor-golestan-3-2"
+      ],
+      "spoilerLevel": 3,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-golestan-tales",
+        "eventIds": [
+          "event-08"
+        ],
+        "calendarPeriod": null
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-merchant-parent-of-son",
+      "from": "character-merchant",
+      "to": "character-merchant-son",
+      "type": "parentOf",
+      "directionality": "directed",
+      "label": "Father of",
+      "sourceIds": [
+        "src-ganjoor-golestan-4-2"
+      ],
+      "spoilerLevel": 4,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-golestan-tales",
+        "eventIds": [
+          "event-09"
+        ],
+        "calendarPeriod": null
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-vizier-parent-of-dull-son",
+      "from": "character-vizier-of-the-dull-son",
+      "to": "character-dull-son",
+      "type": "parentOf",
+      "directionality": "directed",
+      "label": "Father of",
+      "sourceIds": [
+        "src-ganjoor-golestan-7-1"
+      ],
+      "spoilerLevel": 7,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-golestan-tales",
+        "eventIds": [
+          "event-12"
+        ],
+        "calendarPeriod": null
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-scholar-teacher-of-dull-son",
+      "from": "character-scholar-of-the-dull-son",
+      "to": "character-dull-son",
+      "type": "teacherOf",
+      "directionality": "directed",
+      "label": "Teacher of",
+      "sourceIds": [
+        "src-ganjoor-golestan-7-1"
+      ],
+      "spoilerLevel": 7,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-golestan-tales",
+        "eventIds": [
+          "event-12"
+        ],
+        "calendarPeriod": null
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-king-parent-of-prince-pupil",
+      "from": "character-king-father-of-the-pupil",
+      "to": "character-prince-pupil",
+      "type": "parentOf",
+      "directionality": "directed",
+      "label": "Father of",
+      "sourceIds": [
+        "src-ganjoor-golestan-7-3"
+      ],
+      "spoilerLevel": 7,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-golestan-tales",
+        "eventIds": [
+          "event-13"
+        ],
+        "calendarPeriod": null
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-tutor-teacher-of-prince",
+      "from": "character-tutor-of-the-prince",
+      "to": "character-prince-pupil",
+      "type": "teacherOf",
+      "directionality": "directed",
+      "label": "Teacher of",
+      "sourceIds": [
+        "src-ganjoor-golestan-7-3"
+      ],
+      "spoilerLevel": 7,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-golestan-tales",
+        "eventIds": [
+          "event-13"
+        ],
+        "calendarPeriod": null
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    }
+  ],
+  "events": [
+    {
+      "id": "event-01",
+      "label": "Why the book was written",
+      "summary": "Regretting his wasted years, Saadi vows to fall silent, but an old friend draws him out; in a spring garden he promises a friend a “rose garden” of words whose leaves no autumn can scatter, and so the Golestan is begun.",
+      "order": 1,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-golestan-preface"
+      ],
+      "spoilerLevel": 0,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "person-saadi",
+          "role": "narrator who resolves to fall silent",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-old-friend",
+          "role": "friend who will not let him be silent",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-friend-in-the-garden",
+          "role": "companion gathering roses",
+          "presence": "acts_in_selected_scenes"
+        }
+      ],
+      "telling": "One night Saadi sat counting the days of his life and grieving over the years he had let slip away. Fifty years had passed, he told himself, and still he slept; little time was left. He decided to withdraw into a corner, to wash his notebook clean of idle words and from then on to say nothing at all.\n\nThen an old friend, once his companion on journeys and in the same lodging, came in as he always had, joking and wanting to talk. Saadi did not answer and kept his head on his knees. Someone told the friend of the vow; the friend swore that he would not move or stir until Saadi spoke again as he used to, for a tongue kept in the mouth, he said, is like a sword left in its scabbard. Saadi could not bring himself to wound so true a friend, and he spoke.\n\nIt was spring, and the two went out together. They spent the night in a lovely garden full of flowers and fruit. In the morning, as they made ready to return, the friend gathered his skirt full of roses and fragrant herbs to carry to town. Saadi reminded him that the roses of a garden do not last, and that what does not last is not worth the heart’s attachment.\n\nWhen the friend asked what else he could take, Saadi promised to write a book, a “rose garden” whose leaves no autumn wind could tear and whose spring no turn of time could spoil. The friend let the roses fall and held him to his word. That same day Saadi wrote a first section of it, and before the roses of the garden had all faded, the book was finished.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "event-02",
+      "label": "The lie that saved a life",
+      "summary": "A condemned captive curses the king in a language the king does not know; a kind vizier renders it as a plea for mercy, and when a rival tells the truth the king prefers the merciful lie.",
+      "order": 2,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-golestan-1-1"
+      ],
+      "spoilerLevel": 1,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-king-of-the-captive",
+          "role": "king who orders the execution",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-captive",
+          "role": "condemned man who curses the king",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-kind-vizier",
+          "role": "vizier who softens the words",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-rival-vizier",
+          "role": "vizier who tells the truth",
+          "presence": "acts_in_selected_scenes"
+        }
+      ],
+      "telling": "A king once gave the sign that a captive should be put to death. The poor man, with no hope left, began to curse the king in his own language and to say every bitter thing in his heart, as a man does who has given up his life.\n\nThe king asked what he was saying. A good-hearted vizier answered that the man was reciting the words about those who swallow their anger and forgive people. The king was moved to pity and spared his life.\n\nAnother vizier, who was the first one’s rival, objected that men of their rank should speak nothing but the truth before kings: the captive had in fact insulted the king. The king frowned and said that he liked the first man’s lie better than this truth, for the lie had been told for a good end and the truth from malice. A lie that brings about good, the wise say, is better than a truth that stirs up strife.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "event-03",
+      "label": "The wolf’s cub",
+      "summary": "A vizier persuades the king to spare a young robber, who is then carefully educated, but the youth returns to his kind, kills his benefactor and takes his father’s place among the thieves.",
+      "order": 3,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-golestan-1-4"
+      ],
+      "spoilerLevel": 1,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-king-of-the-thieves-tale",
+          "role": "king who doubts that the youth can change",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-young-thief",
+          "role": "captured youth who is raised at court",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-vizier-who-pleads",
+          "role": "vizier who pleads for him",
+          "presence": "acts_in_selected_scenes"
+        }
+      ],
+      "telling": "A band of Arab robbers held a mountain top and closed the caravan road; the people of the towns feared them and the sultan’s soldiers could not beat them. The king’s counsellors resolved to act before the band grew too strong, as a young tree can be pulled up by one man but not once it has taken root. Seasoned fighters hid in the gorge, waited until the robbers came back from a raid and fell asleep, then bound them one by one and brought them before the king in the morning.\n\nThe king ordered them all killed. Among them was a youth on whose cheeks the first down had barely grown. A vizier kissed the foot of the throne and begged for his life, saying that the boy had not yet tasted life. The king frowned: a man of bad stock, he said, does not take on the light of the good, and to put out a fire but leave the embers is not the way of the wise. The vizier answered that the boy was still a child and could learn the ways of good men in their company; other courtiers joined their pleas, and the king pardoned him, though he said he did not see the wisdom of it.\n\nThe youth was raised in comfort and given teachers, who taught him fine speech and the manners of the court, and everyone came to like him. When the vizier praised his progress, the king only smiled and said that a wolf’s cub becomes a wolf in the end, even if it grows up among men.\n\nTwo years later the youth fell in with the ruffians of the quarter. When the moment came he killed the vizier and both his sons, took great wealth and went back to the robbers’ cave to sit in his father’s place. The king bit his hand in wonder and said that no one can forge a good sword from bad iron.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "event-04",
+      "label": "The slave in the boat",
+      "summary": "A slave who has never seen the sea wails in the king’s ship until a sage has him thrown overboard and pulled back; afterwards he sits quietly, having learnt what safety is worth.",
+      "order": 4,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-golestan-1-7"
+      ],
+      "spoilerLevel": 1,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-king-in-the-boat",
+          "role": "king whose voyage is spoilt",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-slave-in-the-boat",
+          "role": "slave terrified of the sea",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-sage-in-the-boat",
+          "role": "sage who quiets him",
+          "presence": "acts_in_selected_scenes"
+        }
+      ],
+      "telling": "A king took ship with a Persian slave who had never seen the sea nor known the hardship of a boat. The slave began to weep and wail and tremble all over, and however kindly they spoke to him he would not be calmed, so that the king’s pleasure was spoilt.\n\nA sage on board told the king that, with his leave, he could silence the man. At his word the slave was thrown into the sea. He went under a few times before they caught him by the hair and drew him back to the ship, where he clung to the rudder with both hands. Once out of the water he sat down in a corner and was quiet.\n\nThe king, amazed, asked what wisdom lay in this. The sage replied that the slave had never tasted the terror of drowning and so did not know the worth of the ship’s safety: only someone struck by misfortune knows the value of being well.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "event-05",
+      "label": "A pinch of salt",
+      "summary": "At a hunt Anushirvan the Just insists that a little salt taken from a village be paid for, since all the great injustice in the world began with such small things.",
+      "order": 5,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-golestan-1-19"
+      ],
+      "spoilerLevel": 1,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-anushirvan",
+          "role": "king at the hunt",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-salt-servant",
+          "role": "servant sent to the village",
+          "presence": "acts_in_selected_scenes"
+        }
+      ],
+      "telling": "Anushirvan, called the Just, was at a hunt when his men roasted some game and found they had no salt. A servant set off for a village to fetch some.\n\nAnushirvan told him to pay its price, lest taking it for nothing become a custom and the village be ruined. His companions asked what harm such a trifle could do.\n\nHe answered that injustice in the world had been small at its beginning; each who came after added a little more, until it grew to what it is now. If a king takes one apple from his subjects’ orchard, his servants will pull the tree out by the roots.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "event-06",
+      "label": "The last hold",
+      "summary": "A wrestling master teaches his favourite pupil every hold but one; when the boastful pupil challenges him before the king, the master throws him with the hold he kept back.",
+      "order": 6,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-golestan-1-27"
+      ],
+      "spoilerLevel": 1,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-wrestling-master",
+          "role": "master who keeps one hold back",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-wrestling-pupil",
+          "role": "pupil who challenges his teacher",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-king-of-the-wrestlers",
+          "role": "king who orders the match",
+          "presence": "acts_in_selected_scenes"
+        }
+      ],
+      "telling": "A man had become the chief of his art in wrestling; he knew three hundred and sixty fine holds and wrestled each day with another. He had a fondness for one of his pupils and taught him three hundred and fifty-nine of them, holding back only one.\n\nThe pupil grew so strong and skilled that no one of his time could stand against him, and he boasted before the king that his master was above him only by age and the right of teaching; in strength he was no less and in skill his equal. The king did not like these words and ordered a match.\n\nThe great men of the state and the strongmen of the land gathered. The young man charged in like a raging elephant, but the master, knowing the youth was the stronger, seized him with the strange hold he had kept back. The pupil had no defence against it; the master lifted him over his head and threw him down, and the crowd roared.\n\nThe king rewarded the master and rebuked the pupil for challenging the man who had raised him. The pupil protested that he had been beaten not by strength but by the one subtlety his master had kept from him all his life. The master said he had kept it for just such a day, for the wise say not to give a friend so much strength that he can become your enemy.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "event-07",
+      "label": "The ascetic at the king’s table",
+      "summary": "An ascetic eats little and prays long at a king’s court to be thought holy, then asks for food at home; his son tells him to repeat his prayers as well, since neither counted.",
+      "order": 7,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-golestan-2-6"
+      ],
+      "spoilerLevel": 2,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-ascetic-guest",
+          "role": "ascetic who performs his piety",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-ascetic-son",
+          "role": "son who mocks him",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-host-king",
+          "role": "royal host",
+          "presence": "involved_in_selected_scenes"
+        }
+      ],
+      "telling": "An ascetic was the guest of a king. When they sat down to eat he ate less than he wanted, and when they rose to pray he prayed longer than was his habit, so that they would think the more of his piety.\n\nBack at his own lodging he asked for the cloth to be spread so that he could eat. His son, a perceptive boy, asked whether he had not eaten at the sultan’s table. The ascetic said he had eaten nothing there that would do him any good.\n\nThen, said the son, make up your prayers as well, for you did nothing there that would do you any good either.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "event-08",
+      "label": "Two princes of Egypt",
+      "summary": "Of two princes in Egypt one gathers learning and the other wealth and power; when the ruler looks down on the scholar, the scholar answers that he inherited the legacy of the prophets and his brother that of Pharaoh.",
+      "order": 8,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-golestan-3-2"
+      ],
+      "spoilerLevel": 3,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-learned-prince",
+          "role": "scholar content with learning",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-wealthy-prince",
+          "role": "ruler proud of his wealth",
+          "presence": "acts_in_selected_scenes"
+        }
+      ],
+      "telling": "There were two princes in Egypt. One learned knowledge, the other gathered wealth. In the end the first became the most learned man of his time and the second became the ruler of Egypt.\n\nThe rich one looked down on the scholar and said that he himself had risen to rule, while his brother had stayed in poverty.\n\nThe scholar answered that he owed God the greater thanks, for he had received the inheritance of the prophets, which is knowledge, while his brother had inherited what Pharaoh and Haman left behind, the kingdom of Egypt. He was, he said, the ant that people tread underfoot, not the wasp whose sting makes them cry out.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "event-09",
+      "label": "The merchant’s loss",
+      "summary": "A merchant who has lost a thousand dinars tells his son to keep it to himself, so that the misfortune does not become two: the loss itself and the neighbours’ gloating.",
+      "order": 9,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-golestan-4-2"
+      ],
+      "spoilerLevel": 4,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-merchant",
+          "role": "father who has lost money",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-merchant-son",
+          "role": "son asked to keep silent",
+          "presence": "acts_in_selected_scenes"
+        }
+      ],
+      "telling": "A merchant suffered a loss of a thousand dinars. He told his son not to speak of it to anyone.\n\nThe son promised to obey, but asked his father to explain what good there was in keeping it hidden.\n\nSo that the misfortune does not become two, the merchant answered: one the loss of capital, the other the gloating of the neighbours. Do not tell your sorrows to your enemies, for they will only pretend to pity you while they rejoice.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "event-10",
+      "label": "The parrot and the crow",
+      "summary": "A parrot caged with a crow complains bitterly of its ugly companion, while the crow just as bitterly bewails being shut up with so foolish a bird; as much as the wise shun the ignorant, the ignorant shun the wise.",
+      "order": 10,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-golestan-5-13"
+      ],
+      "spoilerLevel": 5,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-parrot",
+          "role": "bird disgusted by its cage-mate",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-crow",
+          "role": "bird equally weary of the parrot",
+          "presence": "acts_in_selected_scenes"
+        }
+      ],
+      "telling": "A parrot was put into a cage together with a crow. The parrot suffered from the very sight of it and cried out at its hateful face and graceless shape, wishing that the distance between them were as wide as that between the east and the west.\n\nStrangely, the crow was just as sick of the parrot’s company. It sighed at the turning of the world and wrung its hands at its ill fortune: a bird of its standing, it complained, ought to be strolling along a garden wall with another crow, not locked up as a punishment with a conceited, chattering fool of another kind.\n\nSaadi says he tells this parable so that one may know: however much the wise despise the ignorant, the ignorant are a hundred times more ill at ease with the wise.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "event-11",
+      "label": "A harsh word to a mother",
+      "summary": "The narrator recalls shouting at his mother in the ignorance of youth; she sat in a corner weeping and asked whether he had forgotten the days when he was small.",
+      "order": 11,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-golestan-6-6"
+      ],
+      "spoilerLevel": 6,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "person-saadi",
+          "role": "narrator remembering his youth",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-saadis-mother",
+          "role": "mother hurt by her son",
+          "presence": "acts_in_selected_scenes"
+        }
+      ],
+      "telling": "Once, in the ignorance of youth, the narrator raised his voice against his mother. Hurt, she went and sat in a corner and wept, asking whether he had forgotten his childhood, that he now treated her so harshly.\n\nSaadi sets beside it the words of an old woman to her son, who had grown into a man able to fell a leopard and as strong as an elephant: if you remembered the time when you lay helpless in my arms, you would not wrong me today, when you are a lion of a man and I am an old woman.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "event-12",
+      "label": "The vizier’s dull son",
+      "summary": "A vizier sends his dull son to a scholar to be made wise; after a long time the scholar sends word that the boy has not become wise but has nearly driven his teacher mad.",
+      "order": 12,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-golestan-7-1"
+      ],
+      "spoilerLevel": 7,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-vizier-of-the-dull-son",
+          "role": "father hoping for a wise son",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-dull-son",
+          "role": "pupil who cannot learn",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-scholar-of-the-dull-son",
+          "role": "teacher who gives up",
+          "presence": "acts_in_selected_scenes"
+        }
+      ],
+      "telling": "One of the viziers had a dull-witted son. He sent him to a scholar, asking him to educate the boy in the hope that he might grow wise.\n\nThe scholar taught him for a long time, but it had no effect. At last he sent a message to the father: the boy is not becoming wise, and he has made me mad.\n\nThe verses that close the tale draw the moral: where the stuff of a person is receptive, education leaves its mark; but no polishing can make good iron of a bad ore, and Jesus’ donkey, even if taken to Mecca, comes back a donkey still.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "event-13",
+      "label": "The prince’s tutor",
+      "summary": "A prince complains to the king of his tutor’s harshness; the tutor explains that a king’s every word and deed is repeated far and wide, so a prince must be trained more strictly than other children, and the king rewards him.",
+      "order": 13,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-golestan-7-3"
+      ],
+      "spoilerLevel": 7,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-tutor-of-the-prince",
+          "role": "strict teacher",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-prince-pupil",
+          "role": "pupil who complains",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-king-father-of-the-pupil",
+          "role": "father who questions the teacher",
+          "presence": "acts_in_selected_scenes"
+        }
+      ],
+      "telling": "A learned man was teaching a prince, and he beat him without mercy and scolded him beyond measure. One day the boy, unable to bear it, took his complaint to his father and bared his aching body. The father’s heart was troubled.\n\nHe asked the tutor why he allowed himself such harshness with his son when he was not so severe with the children of ordinary subjects. The tutor answered that everyone must think before speaking and act well, but kings above all: whatever passes their hands and tongues is told everywhere, while the words and deeds of common people count for little. A dervish may do a hundred unseemly things and his friends will not hear of one; a king who makes one careless jest has it carried from land to land.\n\nTherefore, he said, the teacher of a prince must strive harder for his character than for that of the common people. Whoever is not trained in childhood will not prosper when grown; a green branch bends as you wish, but once it is dry only fire will straighten it. The king liked the scholar’s good sense and answer, gave him a robe of honour and gifts, and raised him in rank.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    }
+  ],
+  "media": []
+}

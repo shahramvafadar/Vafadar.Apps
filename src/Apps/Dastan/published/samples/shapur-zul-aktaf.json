@@ -1,0 +1,3201 @@
+{
+  "schemaVersion": "dastan-pilot-0.2",
+  "datasetId": "shapur-zul-aktaf",
+  "worldId": "world-shahnameh",
+  "subjectId": "story-reign-shapur-ii",
+  "topic": "culture",
+  "documentVersion": "0.1",
+  "preparedAt": "2026-12-03",
+  "status": "source_backed_editorial_sample_complete_arc",
+  "editionContext": {
+    "id": "edition-ganjoor-zolaktaf-2026-12-03",
+    "workId": "work-shahnameh",
+    "baseText": "Ganjoor online transcription of Ferdowsi’s Shahnameh: the end of the reign of Ormazd son of Narsi, its one section, and the reign of Shapur Zu’l-Aktaf, sections 1 to 16.",
+    "baseUrl": "https://ganjoor.net/ferdousi/shahname/zolaktaf",
+    "criticalPrintEdition": "Not independently established for this online transcription.",
+    "scope": "The reign of Shapur Zu’l-Aktaf as the poem tells it, from the death of Ormazd son of Narsi and the crowning of the unborn Shapur, which Ganjoor places in the reign of Ormazd son of Narsi, through Ta’ir, the captivity in Rum, the escape and the revenge, to Mani, the handing on of the crown to Ardashir and Shapur’s death. The poet’s closing verses on his own age at the end of section 16 are outside the story; the reign of Ardashir the Good that follows is not part of it.",
+    "evidencePolicy": "Use actual verse for narrative assertions. Site-generated summaries are not the selected base text.",
+    "calendarMapping": null,
+    "summaryLanguage": "English",
+    "translationPolicy": "Original English paraphrases prepared for this collection; not a quoted modern translation.",
+    "editorialReview": "A specialist edition and verse-locator check remains pending before release."
+  },
+  "spoilerPolicy": {
+    "kind": "minimum_reader_progress_level",
+    "levels": [
+      {
+        "level": 0,
+        "label": "The crowned child"
+      },
+      {
+        "level": 1,
+        "label": "Ta’ir"
+      },
+      {
+        "level": 2,
+        "label": "In the ass’s skin"
+      },
+      {
+        "level": 3,
+        "label": "The escape"
+      },
+      {
+        "level": 4,
+        "label": "The revenge"
+      },
+      {
+        "level": 5,
+        "label": "The last years"
+      }
+    ],
+    "defaultLevel": 0,
+    "rule": "Show a record only when spoilerLevel is at or below the selected boundary and all other publication/access checks pass. Recompute graph layout, labels, counts, media and recommendations after filtering."
+  },
+  "publication": {
+    "state": "published_revision",
+    "localDemoAllowed": true,
+    "publicReleaseApproved": true,
+    "revision": {
+      "number": 1,
+      "publishedAt": "2026-12-03"
+    },
+    "history": [
+      {
+        "number": 1,
+        "publishedAt": "2026-12-03",
+        "note": "The first publication, on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement.",
+        "changes": []
+      }
+    ]
+  },
+  "inputContract": {
+    "rawDatasetPubliclyServable": false,
+    "reviewerFilesPubliclyServable": false
+  },
+  "sources": [
+    {
+      "id": "src-ganjoor-zolaktaf-index",
+      "title": "Ganjoor: the reign of Shapur Zu’l-Aktaf, its sections",
+      "url": "https://ganjoor.net/ferdousi/shahname/zolaktaf",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-ganjoor-oorner-s01",
+      "title": "Ganjoor: پادشاهی اورمزد نرسی",
+      "url": "https://ganjoor.net/ferdousi/shahname/oorner/sh1",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0,
+      "passageLocator": "پادشاهی اورمزد نرسی"
+    },
+    {
+      "id": "src-ganjoor-zolaktaf-s01",
+      "title": "Ganjoor: بخش ۱ - شهریاری پنج‌سالهٔ شهرو، فرمان پلی دیگر بر دجله و آیین تخت شاپور خردسال",
+      "url": "https://ganjoor.net/ferdousi/shahname/zolaktaf/sh1",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۱ - شهریاری پنج‌سالهٔ شهرو، فرمان پلی دیگر بر دجله و آیین تخت شاپور خردسال"
+    },
+    {
+      "id": "src-ganjoor-zolaktaf-s02",
+      "title": "Ganjoor: بخش ۲ - تاخت طایر غسانی بر طیسفون و اسارت نوشه، زادن ملکه و محاصرهٔ شاپور در دژ یمن",
+      "url": "https://ganjoor.net/ferdousi/shahname/zolaktaf/sh2",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 1,
+      "passageLocator": "بخش ۲ - تاخت طایر غسانی بر طیسفون و اسارت نوشه، زادن ملکه و محاصرهٔ شاپور در دژ یمن"
+    },
+    {
+      "id": "src-ganjoor-zolaktaf-s03",
+      "title": "Ganjoor: بخش ۳ - نگرستن ملکه از باروی دژ به شاپور، پیام شبانهٔ دایه و پیمان مهر و وصلت",
+      "url": "https://ganjoor.net/ferdousi/shahname/zolaktaf/sh3",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 1,
+      "passageLocator": "بخش ۳ - نگرستن ملکه از باروی دژ به شاپور، پیام شبانهٔ دایه و پیمان مهر و وصلت"
+    },
+    {
+      "id": "src-ganjoor-zolaktaf-s04",
+      "title": "Ganjoor: بخش ۴ - مست کردن طایر و سپاهش به نبید، شبیخون شاپور به دژ، برکندن کتف و سوختن گل نوبهار",
+      "url": "https://ganjoor.net/ferdousi/shahname/zolaktaf/sh4",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 1,
+      "passageLocator": "بخش ۴ - مست کردن طایر و سپاهش به نبید، شبیخون شاپور به دژ، برکندن کتف و سوختن گل نوبهار"
+    },
+    {
+      "id": "src-ganjoor-zolaktaf-s05",
+      "title": "Ganjoor: بخش ۵ - سفر نهانی شاپور به روم در کسوت بازرگان، دوختن در پوست خر و تاختن قیصر بر ایران",
+      "url": "https://ganjoor.net/ferdousi/shahname/zolaktaf/sh5",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 2,
+      "passageLocator": "بخش ۵ - سفر نهانی شاپور به روم در کسوت بازرگان، دوختن در پوست خر و تاختن قیصر بر ایران"
+    },
+    {
+      "id": "src-ganjoor-zolaktaf-s06",
+      "title": "Ganjoor: بخش ۶ - رازگشایی شاپور بر کنیزک، سوگند رازداری، رهایی از چرم خر با شیر و تدارک گریز از روم",
+      "url": "https://ganjoor.net/ferdousi/shahname/zolaktaf/sh6",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 3,
+      "passageLocator": "بخش ۶ - رازگشایی شاپور بر کنیزک، سوگند رازداری، رهایی از چرم خر با شیر و تدارک گریز از روم"
+    },
+    {
+      "id": "src-ganjoor-zolaktaf-s07",
+      "title": "Ganjoor: بخش ۷ - گریز نهانی شاپور و دختر قیصر، فرود به خان باغبان و خبر ویرانی ایران",
+      "url": "https://ganjoor.net/ferdousi/shahname/zolaktaf/sh7",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 3,
+      "passageLocator": "بخش ۷ - گریز نهانی شاپور و دختر قیصر، فرود به خان باغبان و خبر ویرانی ایران"
+    },
+    {
+      "id": "src-ganjoor-zolaktaf-s08",
+      "title": "Ganjoor: بخش ۸ - شاپور مهمان باغبان: سپردن مهر به موبدان‌موبد، شادی و گریستن او و وصف سوار و یار",
+      "url": "https://ganjoor.net/ferdousi/shahname/zolaktaf/sh8",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 3,
+      "passageLocator": "بخش ۸ - شاپور مهمان باغبان: سپردن مهر به موبدان‌موبد، شادی و گریستن او و وصف سوار و یار"
+    },
+    {
+      "id": "src-ganjoor-zolaktaf-s09",
+      "title": "Ganjoor: بخش ۹ - یافتن فر شاپور، گرد آمدن سپاه در سورستان و فرمان بستن راه طیسفون از قیصر",
+      "url": "https://ganjoor.net/ferdousi/shahname/zolaktaf/sh9",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 3,
+      "passageLocator": "بخش ۹ - یافتن فر شاپور، گرد آمدن سپاه در سورستان و فرمان بستن راه طیسفون از قیصر"
+    },
+    {
+      "id": "src-ganjoor-zolaktaf-s10",
+      "title": "Ganjoor: بخش ۱۰ - غفلت قیصر در طیسفون، شبیخون شبانهٔ شاپور و گرفتار کردن قیصر و نامدارانش",
+      "url": "https://ganjoor.net/ferdousi/shahname/zolaktaf/sh10",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 4,
+      "passageLocator": "بخش ۱۰ - غفلت قیصر در طیسفون، شبیخون شبانهٔ شاپور و گرفتار کردن قیصر و نامدارانش"
+    },
+    {
+      "id": "src-ganjoor-zolaktaf-s11",
+      "title": "Ganjoor: بخش ۱۱ - نامهٔ پیروزی شاپور به مهتران، تاج‌گذاری در طیسفون و مکافات قیصر با مهار خر",
+      "url": "https://ganjoor.net/ferdousi/shahname/zolaktaf/sh11",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 4,
+      "passageLocator": "بخش ۱۱ - نامهٔ پیروزی شاپور به مهتران، تاج‌گذاری در طیسفون و مکافات قیصر با مهار خر"
+    },
+    {
+      "id": "src-ganjoor-zolaktaf-s12",
+      "title": "Ganjoor: بخش ۱۲ - تاختن شاپور به مرز روم، گرفتاری قیصر، کین‌خواهی یانس و گریز او، کشتار رومیان و سوختن صلیب",
+      "url": "https://ganjoor.net/ferdousi/shahname/zolaktaf/sh12",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 4,
+      "passageLocator": "بخش ۱۲ - تاختن شاپور به مرز روم، گرفتاری قیصر، کین‌خواهی یانس و گریز او، کشتار رومیان و سوختن صلیب"
+    },
+    {
+      "id": "src-ganjoor-zolaktaf-s13",
+      "title": "Ganjoor: بخش ۱۳ - تاج‌گذاری برانوش، نامهٔ زنهارخواهی به شاپور و پاسخ گشاده‌روی شاه",
+      "url": "https://ganjoor.net/ferdousi/shahname/zolaktaf/sh13",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 4,
+      "passageLocator": "بخش ۱۳ - تاج‌گذاری برانوش، نامهٔ زنهارخواهی به شاپور و پاسخ گشاده‌روی شاه"
+    },
+    {
+      "id": "src-ganjoor-zolaktaf-s14",
+      "title": "Ganjoor: بخش ۱۴ - پذیرش باژ روم و واگذاری نصیبین، گشودن شهر نافرمان، مرگ قیصر و بنیاد شهرهای اسیران",
+      "url": "https://ganjoor.net/ferdousi/shahname/zolaktaf/sh14",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 4,
+      "passageLocator": "بخش ۱۴ - پذیرش باژ روم و واگذاری نصیبین، گشودن شهر نافرمان، مرگ قیصر و بنیاد شهرهای اسیران"
+    },
+    {
+      "id": "src-ganjoor-zolaktaf-s15",
+      "title": "Ganjoor: بخش ۱۵ - دعوی پیغمبری مانی نزد شاپور، شکست در مناظره با موبد و پوست‌کندن او",
+      "url": "https://ganjoor.net/ferdousi/shahname/zolaktaf/sh15",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 5,
+      "passageLocator": "بخش ۱۵ - دعوی پیغمبری مانی نزد شاپور، شکست در مناظره با موبد و پوست‌کندن او"
+    },
+    {
+      "id": "src-ganjoor-zolaktaf-s16",
+      "title": "Ganjoor: بخش ۱۶ - سپردن تاج شاپور به اردشیر جوان، پیمان پسر خردسال، اندرز داد و مرگ شاه",
+      "url": "https://ganjoor.net/ferdousi/shahname/zolaktaf/sh16",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 5,
+      "passageLocator": "بخش ۱۶ - سپردن تاج شاپور به اردشیر جوان، پیمان پسر خردسال، اندرز داد و مرگ شاه"
+    },
+    {
+      "id": "src-ganjoor-ashkanian-s01",
+      "title": "Ganjoor: بخش ۱ - ستایش محمود و نصر و بوالظفر، مژدهٔ بخشش خراج و اندرز داد و جاودانگی سخن",
+      "url": "https://ganjoor.net/ferdousi/shahname/ashkanian/sh1",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۱ - ستایش محمود و نصر و بوالظفر، مژدهٔ بخشش خراج و اندرز داد و جاودانگی سخن"
+    },
+    {
+      "id": "src-iranica-shapur-ii",
+      "title": "Šāpur II – Encyclopaedia Iranica",
+      "url": "https://www.iranicaonline.org/articles/shapur-ii/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 2
+    },
+    {
+      "id": "src-iranica-ferdowsi-i",
+      "title": "Ferdowsi, Abu’l-Qasem i. Life – Encyclopaedia Iranica",
+      "url": "https://www.iranicaonline.org/articles/ferdowsi-i/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-23",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-golha-ferdowsi",
+      "title": "Firdawsi – Golha project, people/587",
+      "url": "https://www.golha.co.uk/en/people/587",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-23",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-agakhan-firdausi-court-poets",
+      "title": "Firdausi and the Three Poets of Ghazna, AKM156 – Aga Khan Museum",
+      "url": "https://collections.agakhanmuseum.org/collection/artifact/firdausi-and-the-three-poets-of-ghazna-akm156",
+      "kind": "museum_object_record",
+      "accessedAt": "2026-11-23",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-ganjoor-index",
+      "title": "Ganjoor, Ferdowsi’s Shahnameh: the table of contents",
+      "url": "https://ganjoor.net/ferdousi/shahname",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-23",
+      "spoilerLevel": 0
+    }
+  ],
+  "entities": [
+    {
+      "id": "work-shahnameh",
+      "type": "Work",
+      "kinds": [
+        "poem"
+      ],
+      "label": "The Shahnameh",
+      "summary": "The literary work in which the reign of Shapur Zu’l-Aktaf is told.",
+      "sourceIds": [
+        "src-ganjoor-zolaktaf-index",
+        "src-iranica-ferdowsi-i",
+        "src-agakhan-firdausi-court-poets",
+        "src-golha-ferdowsi",
+        "src-ganjoor-index"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "creator",
+          "entityId": "person-ferdowsi"
+        },
+        {
+          "fact": "created",
+          "time": {
+            "kind": "period",
+            "start": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "commonEra",
+                "year": 977,
+                "approximate": true
+              }
+            },
+            "end": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "commonEra",
+                "year": 1010
+              }
+            },
+            "continuity": "notAsserted"
+          }
+        }
+      ]
+    },
+    {
+      "id": "person-ferdowsi",
+      "type": "Person",
+      "kinds": [
+        "poet"
+      ],
+      "label": "Ferdowsi",
+      "summary": "The poet of the Shahnameh.",
+      "sourceIds": [
+        "src-ganjoor-index",
+        "src-iranica-ferdowsi-i",
+        "src-golha-ferdowsi",
+        "src-agakhan-firdausi-court-poets"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 939
+            },
+            "latest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 940
+            }
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1020
+            },
+            "latest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1025
+            }
+          }
+        },
+        {
+          "fact": "knownFor",
+          "text": "The poet of the Shahnameh."
+        }
+      ]
+    },
+    {
+      "id": "story-reign-shapur-ii",
+      "type": "NarrativeArc",
+      "kinds": [
+        "reignStory"
+      ],
+      "label": "The reign of Shapur Zu’l-Aktaf",
+      "summary": "How a king crowned before his birth grows up to defend Iran, and what his boldness costs him when he goes unknown among the enemies of his land.",
+      "sourceIds": [
+        "src-ganjoor-zolaktaf-index",
+        "src-ganjoor-oorner-s01",
+        "src-ganjoor-zolaktaf-s01"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "partOf",
+          "entityId": "work-shahnameh"
+        }
+      ]
+    },
+    {
+      "id": "dynasty-sasaniyan",
+      "type": "Dynasty",
+      "kinds": [
+        "rulingHouse"
+      ],
+      "label": "The Sasanians",
+      "summary": "The house of the Sasanian kings, whose great men the poem recalls.",
+      "sourceIds": [
+        "src-ganjoor-ashkanian-s01"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "founded",
+          "time": {
+            "kind": "inapplicable"
+          }
+        }
+      ]
+    },
+    {
+      "id": "character-narsi",
+      "type": "Character",
+      "kinds": [
+        "king"
+      ],
+      "label": "Narsi",
+      "summary": "A king of old, after whom Ormazd son of Narsi is named.",
+      "sourceIds": [
+        "src-ganjoor-oorner-s01"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "King of old"
+        }
+      ]
+    },
+    {
+      "id": "character-ormazd-ii",
+      "type": "Character",
+      "kinds": [
+        "king"
+      ],
+      "label": "Ormazd son of Narsi",
+      "summary": "A king of Iran who keeps the world safe and rules justly for nine years, and dies young without a son to follow him.",
+      "sourceIds": [
+        "src-ganjoor-oorner-s01"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "King of Iran"
+        }
+      ]
+    },
+    {
+      "id": "character-shapur-ii",
+      "type": "Character",
+      "kinds": [
+        "king"
+      ],
+      "label": "Shapur Zu’l-Aktaf",
+      "summary": "The son of Ormazd son of Narsi, crowned while still in his mother’s womb and set on his father’s throne at forty days old.",
+      "sourceIds": [
+        "src-ganjoor-oorner-s01",
+        "src-ganjoor-zolaktaf-s01"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "King of Iran"
+        }
+      ],
+      "names": [
+        {
+          "name": "Shapur",
+          "language": "en",
+          "kind": "alternative"
+        },
+        {
+          "name": "شاپور",
+          "language": "fa",
+          "kind": "alternative"
+        }
+      ]
+    },
+    {
+      "id": "character-mother-of-shapur-ii",
+      "type": "Character",
+      "kinds": [
+        "royal"
+      ],
+      "label": "The mother of Shapur",
+      "summary": "A moon-faced woman of the king’s women’s quarters, found to be with child after the death of Ormazd son of Narsi.",
+      "sourceIds": [
+        "src-ganjoor-oorner-s01",
+        "src-ganjoor-zolaktaf-s01"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Mother of the young king"
+        }
+      ]
+    },
+    {
+      "id": "character-shahru",
+      "type": "Character",
+      "kinds": [
+        "sage"
+      ],
+      "label": "Shahru",
+      "summary": "A wise and worthy mobad who governs the realm with justice for the child king during his first five years.",
+      "sourceIds": [
+        "src-ganjoor-zolaktaf-s01"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Mobad who governs for the young king"
+        }
+      ]
+    },
+    {
+      "id": "place-iran",
+      "type": "NarrativeRegion",
+      "kinds": [
+        "land",
+        "state"
+      ],
+      "label": "Iran",
+      "summary": "The kingdom over which the infant Shapur is crowned.",
+      "sourceIds": [
+        "src-ganjoor-oorner-s01",
+        "src-ganjoor-zolaktaf-s01"
+      ],
+      "spoilerLevel": 0
+    },
+    {
+      "id": "place-ctesiphon-of-the-poem",
+      "type": "NarrativePlace",
+      "kinds": [
+        "capital"
+      ],
+      "label": "Ctesiphon",
+      "summary": "The royal city on the Arvand Rud where the young king holds court.",
+      "sourceIds": [
+        "src-ganjoor-zolaktaf-s01"
+      ],
+      "spoilerLevel": 0
+    },
+    {
+      "id": "place-arvand-rud",
+      "type": "NarrativePlace",
+      "kinds": [
+        "river"
+      ],
+      "label": "The Arvand Rud",
+      "summary": "The river at Ctesiphon, in this section also called the Tigris, over which there is a single narrow bridge.",
+      "sourceIds": [
+        "src-ganjoor-zolaktaf-s01"
+      ],
+      "spoilerLevel": 0
+    },
+    {
+      "id": "place-estakhr",
+      "type": "NarrativePlace",
+      "kinds": [
+        "capital"
+      ],
+      "label": "Estakhr",
+      "summary": "The city where Shapur, at eight years old, makes his seat, as his forefathers did.",
+      "sourceIds": [
+        "src-ganjoor-zolaktaf-s01"
+      ],
+      "spoilerLevel": 0
+    },
+    {
+      "id": "character-tair",
+      "type": "Character",
+      "kinds": [
+        "king"
+      ],
+      "label": "Ta’ir",
+      "summary": "The lion-hearted lord of the Ghassanians, who leads an army of many peoples against the land around Ctesiphon.",
+      "sourceIds": [
+        "src-ganjoor-zolaktaf-s02"
+      ],
+      "spoilerLevel": 1,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Lord of the Ghassanians"
+        }
+      ]
+    },
+    {
+      "id": "character-nushe",
+      "type": "Character",
+      "kinds": [
+        "royal"
+      ],
+      "label": "Nushe",
+      "summary": "A young woman of the family of Narsi, carried off from her palace by Ta’ir.",
+      "sourceIds": [
+        "src-ganjoor-zolaktaf-s02"
+      ],
+      "spoilerLevel": 1,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Woman of the royal family"
+        }
+      ]
+    },
+    {
+      "id": "character-malekeh",
+      "type": "Character",
+      "kinds": [
+        "royal"
+      ],
+      "label": "Malekeh",
+      "summary": "The daughter of Ta’ir and Nushe, named Malekeh because she seemed worthy of a kingdom.",
+      "sourceIds": [
+        "src-ganjoor-zolaktaf-s02",
+        "src-ganjoor-zolaktaf-s03"
+      ],
+      "spoilerLevel": 1,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Daughter of Ta’ir"
+        }
+      ]
+    },
+    {
+      "id": "character-nurse-of-malekeh",
+      "type": "Character",
+      "kinds": [
+        "commoner"
+      ],
+      "label": "The nurse",
+      "summary": "Malekeh’s nurse, who carries her message through the night.",
+      "sourceIds": [
+        "src-ganjoor-zolaktaf-s03"
+      ],
+      "spoilerLevel": 1,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Nurse of Malekeh"
+        }
+      ]
+    },
+    {
+      "id": "place-yemen",
+      "type": "NarrativeRegion",
+      "kinds": [
+        "land",
+        "state"
+      ],
+      "label": "Yemen",
+      "summary": "The land where Ta’ir’s army shuts itself up in a fortress.",
+      "sourceIds": [
+        "src-ganjoor-zolaktaf-s02"
+      ],
+      "spoilerLevel": 1
+    },
+    {
+      "id": "place-fortress-in-yemen",
+      "type": "NarrativePlace",
+      "kinds": [
+        "fortress"
+      ],
+      "label": "The fortress in Yemen",
+      "summary": "The stronghold in Yemen where Ta’ir and his army are besieged.",
+      "sourceIds": [
+        "src-ganjoor-zolaktaf-s02",
+        "src-ganjoor-zolaktaf-s03"
+      ],
+      "spoilerLevel": 1
+    },
+    {
+      "id": "place-pars",
+      "type": "NarrativeRegion",
+      "kinds": [
+        "land"
+      ],
+      "label": "Pars",
+      "summary": "The land to which Shapur returns from the war in Yemen.",
+      "sourceIds": [
+        "src-ganjoor-zolaktaf-s04"
+      ],
+      "spoilerLevel": 1
+    },
+    {
+      "id": "place-rum-of-the-poem",
+      "type": "NarrativeRegion",
+      "kinds": [
+        "land",
+        "state"
+      ],
+      "label": "Rum",
+      "summary": "A land beyond Iran’s western border, from which some of Ta’ir’s soldiers come.",
+      "sourceIds": [
+        "src-ganjoor-zolaktaf-s02"
+      ],
+      "spoilerLevel": 1
+    },
+    {
+      "id": "character-star-reader",
+      "type": "Character",
+      "kinds": [
+        "sage"
+      ],
+      "label": "The star-reader",
+      "summary": "An astrologer whom Shapur calls in the night, and who reads pain and hardship ahead for the king.",
+      "sourceIds": [
+        "src-ganjoor-zolaktaf-s05"
+      ],
+      "spoilerLevel": 2,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Astrologer"
+        }
+      ]
+    },
+    {
+      "id": "character-steward",
+      "type": "Character",
+      "kinds": [
+        "noble"
+      ],
+      "label": "The steward",
+      "summary": "A champion of justice and judgement to whom Shapur secretly entrusts the kingdom.",
+      "sourceIds": [
+        "src-ganjoor-zolaktaf-s05"
+      ],
+      "spoilerLevel": 2,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Keeper of the kingdom"
+        }
+      ]
+    },
+    {
+      "id": "character-caesar-of-shapur-ii",
+      "type": "Character",
+      "kinds": [
+        "king"
+      ],
+      "label": "The Caesar",
+      "summary": "The ruler of Rum, at whose court Shapur appears as a Persian merchant.",
+      "sourceIds": [
+        "src-ganjoor-zolaktaf-s05"
+      ],
+      "spoilerLevel": 2,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Ruler of Rum"
+        }
+      ]
+    },
+    {
+      "id": "character-informer",
+      "type": "Character",
+      "kinds": [
+        "commoner"
+      ],
+      "label": "The informer",
+      "summary": "An embittered Iranian living in Rum, who knows Shapur by his speech and bearing.",
+      "sourceIds": [
+        "src-ganjoor-zolaktaf-s05"
+      ],
+      "spoilerLevel": 2,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Iranian in Rum"
+        }
+      ]
+    },
+    {
+      "id": "character-caesars-wife",
+      "type": "Character",
+      "kinds": [
+        "royal"
+      ],
+      "label": "The Caesar’s wife",
+      "summary": "The wife of the ruler of Rum, to whom he gives the key of a dark, locked room.",
+      "sourceIds": [
+        "src-ganjoor-zolaktaf-s05"
+      ],
+      "spoilerLevel": 2,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Wife of the ruler of Rum"
+        }
+      ]
+    },
+    {
+      "id": "character-handmaiden",
+      "type": "Character",
+      "kinds": [
+        "commoner"
+      ],
+      "label": "The handmaiden",
+      "summary": "The moon-faced treasurer of the Caesar’s wife, a young woman of Iranian descent who keeps the key of the dark room.",
+      "sourceIds": [
+        "src-ganjoor-zolaktaf-s05"
+      ],
+      "spoilerLevel": 2,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Treasurer of the Caesar’s wife"
+        }
+      ],
+      "names": [
+        {
+          "name": "Delafruz-e Farrokh-pey",
+          "language": "en",
+          "kind": "alternative",
+          "spoilerLevel": 4
+        },
+        {
+          "name": "دلفروز فرخ‌پی",
+          "language": "fa",
+          "kind": "alternative",
+          "spoilerLevel": 4
+        }
+      ]
+    },
+    {
+      "id": "object-ass-skin",
+      "type": "NarrativeObject",
+      "kinds": [
+        "prison"
+      ],
+      "label": "The ass’s skin",
+      "summary": "The raw hide of an ass, in which Shapur is sewn and shut in a dark room.",
+      "sourceIds": [
+        "src-ganjoor-zolaktaf-s05"
+      ],
+      "spoilerLevel": 2
+    },
+    {
+      "id": "person-shapur-ii",
+      "type": "Person",
+      "kinds": [
+        "ruler"
+      ],
+      "label": "Shapur II",
+      "summary": "The Sasanian king of history. Encyclopaedia Iranica writes that the Shahnameh’s account of him is partly confused with the career of Shapur I and deals mostly with his campaigns.",
+      "sourceIds": [
+        "src-iranica-shapur-ii"
+      ],
+      "spoilerLevel": 2,
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "knownFor",
+          "text": "A king of the Sasanians, whose story the Shahnameh tells."
+        }
+      ]
+    },
+    {
+      "id": "place-surestan",
+      "type": "NarrativeRegion",
+      "kinds": [
+        "land"
+      ],
+      "label": "Surestan",
+      "summary": "A land of Iran with a pleasant village of gardens and fields, where two weary fugitives stop.",
+      "sourceIds": [
+        "src-ganjoor-zolaktaf-s07",
+        "src-ganjoor-zolaktaf-s09"
+      ],
+      "spoilerLevel": 3
+    },
+    {
+      "id": "character-gardener",
+      "type": "Character",
+      "kinds": [
+        "commoner"
+      ],
+      "label": "The gardener",
+      "summary": "A kind-hearted gardener of a village in Surestan, who takes in two weary riders for the night.",
+      "sourceIds": [
+        "src-ganjoor-zolaktaf-s07",
+        "src-ganjoor-zolaktaf-s08"
+      ],
+      "spoilerLevel": 3,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Host of the fugitives"
+        }
+      ]
+    },
+    {
+      "id": "character-chief-priest-of-shapur-ii",
+      "type": "Character",
+      "kinds": [
+        "sage"
+      ],
+      "label": "The chief priest",
+      "summary": "The chief mobad of Iran, whose house can be seen from the gardener’s door.",
+      "sourceIds": [
+        "src-ganjoor-zolaktaf-s08",
+        "src-ganjoor-zolaktaf-s09"
+      ],
+      "spoilerLevel": 3,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Chief of the mobads"
+        }
+      ]
+    },
+    {
+      "id": "object-seal-of-shapur-ii",
+      "type": "NarrativeObject",
+      "kinds": [
+        "emblem"
+      ],
+      "label": "The seal",
+      "summary": "Shapur’s seal ring, which he presses into clay and sends with the gardener.",
+      "sourceIds": [
+        "src-ganjoor-zolaktaf-s08"
+      ],
+      "spoilerLevel": 3
+    },
+    {
+      "id": "object-kaviani-banner",
+      "type": "NarrativeObject",
+      "kinds": [
+        "emblem"
+      ],
+      "label": "The Kaviani banner",
+      "summary": "The banner of Iran, which flashes in the dark night of the attack.",
+      "sourceIds": [
+        "src-ganjoor-zolaktaf-s10"
+      ],
+      "spoilerLevel": 4
+    },
+    {
+      "id": "character-yanus",
+      "type": "Character",
+      "kinds": [
+        "royal"
+      ],
+      "label": "Yanus",
+      "summary": "The young brother of the Caesar, generous and world-seeking, whom his mother urges to take revenge.",
+      "sourceIds": [
+        "src-ganjoor-zolaktaf-s12"
+      ],
+      "spoilerLevel": 4,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Brother of the Caesar"
+        }
+      ]
+    },
+    {
+      "id": "character-baranush",
+      "type": "Character",
+      "kinds": [
+        "king"
+      ],
+      "label": "Baranush",
+      "summary": "A wise and guarded man of the line of the Caesars, whom the army of Rum sets on the throne.",
+      "sourceIds": [
+        "src-ganjoor-zolaktaf-s13"
+      ],
+      "spoilerLevel": 4,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "New ruler of Rum"
+        }
+      ]
+    },
+    {
+      "id": "place-nasibin-of-the-poem",
+      "type": "NarrativePlace",
+      "kinds": [
+        "city"
+      ],
+      "label": "Nasibin",
+      "summary": "A city that Shapur claims from Rum, whose people will not open their gates to him.",
+      "sourceIds": [
+        "src-ganjoor-zolaktaf-s14"
+      ],
+      "spoilerLevel": 4
+    },
+    {
+      "id": "place-khuzistan-of-the-poem",
+      "type": "NarrativeRegion",
+      "kinds": [
+        "land"
+      ],
+      "label": "The land of the Khuzis",
+      "summary": "The land where Shapur builds a city for the captives.",
+      "sourceIds": [
+        "src-ganjoor-zolaktaf-s14"
+      ],
+      "spoilerLevel": 4
+    },
+    {
+      "id": "place-khorram-abad",
+      "type": "NarrativePlace",
+      "kinds": [
+        "city"
+      ],
+      "label": "Khorram-abad",
+      "summary": "The city Shapur builds in the land of the Khuzis for the captives whose hands he cut off.",
+      "sourceIds": [
+        "src-ganjoor-zolaktaf-s14"
+      ],
+      "spoilerLevel": 4
+    },
+    {
+      "id": "place-sham-of-the-poem",
+      "type": "NarrativeRegion",
+      "kinds": [
+        "land"
+      ],
+      "label": "Sham",
+      "summary": "A land where Shapur founds a city named Piruz Shapur.",
+      "sourceIds": [
+        "src-ganjoor-zolaktaf-s14"
+      ],
+      "spoilerLevel": 4
+    },
+    {
+      "id": "place-ahvaz",
+      "type": "NarrativePlace",
+      "kinds": [
+        "city"
+      ],
+      "label": "Ahvaz",
+      "summary": "The place of the third city of the captives, with a palace and a hospital.",
+      "sourceIds": [
+        "src-ganjoor-zolaktaf-s14"
+      ],
+      "spoilerLevel": 4
+    },
+    {
+      "id": "character-mani",
+      "type": "Character",
+      "kinds": [
+        "sage"
+      ],
+      "label": "Mani",
+      "summary": "An eloquent and proud painter from Chin, who claims that his painting makes him a prophet.",
+      "sourceIds": [
+        "src-ganjoor-zolaktaf-s15"
+      ],
+      "spoilerLevel": 5,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Painter who claims to be a prophet"
+        }
+      ]
+    },
+    {
+      "id": "place-chin",
+      "type": "NarrativeRegion",
+      "kinds": [
+        "land",
+        "state"
+      ],
+      "label": "Chin",
+      "summary": "The land from which Mani comes.",
+      "sourceIds": [
+        "src-ganjoor-zolaktaf-s15"
+      ],
+      "spoilerLevel": 5
+    },
+    {
+      "id": "character-ardashir-ii",
+      "type": "Character",
+      "kinds": [
+        "king"
+      ],
+      "label": "Ardashir the Good",
+      "summary": "Shapur’s younger brother, a young man crowned with justice and wisdom, to whom Shapur entrusts the throne.",
+      "sourceIds": [
+        "src-ganjoor-zolaktaf-s16"
+      ],
+      "spoilerLevel": 5,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Brother of the king"
+        }
+      ]
+    },
+    {
+      "id": "character-shapur-iii",
+      "type": "Character",
+      "kinds": [
+        "royal"
+      ],
+      "label": "Shapur the Third",
+      "summary": "Shapur’s small son, still a child, for whom the kingdom is to be kept until he is grown.",
+      "sourceIds": [
+        "src-ganjoor-zolaktaf-s16"
+      ],
+      "spoilerLevel": 5,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Son of the king"
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "id": "relation-01",
+      "from": "story-reign-shapur-ii",
+      "to": "work-shahnameh",
+      "type": "partOf",
+      "directionality": "directed",
+      "label": "Part of",
+      "sourceIds": [
+        "src-ganjoor-zolaktaf-index",
+        "src-ganjoor-index"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "work_structure",
+        "storyId": "story-reign-shapur-ii",
+        "eventIds": [],
+        "calendarPeriod": null
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-02",
+      "from": "person-ferdowsi",
+      "to": "work-shahnameh",
+      "type": "authorOf",
+      "directionality": "directed",
+      "label": "Poet",
+      "sourceIds": [
+        "src-iranica-ferdowsi-i",
+        "src-golha-ferdowsi"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-03",
+      "from": "character-ormazd-ii",
+      "to": "character-shapur-ii",
+      "type": "parentOf",
+      "directionality": "directed",
+      "label": "Father of",
+      "sourceIds": [
+        "src-ganjoor-oorner-s01"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-shapur-ii",
+        "eventIds": [
+          "event-02"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-04",
+      "from": "character-mother-of-shapur-ii",
+      "to": "character-shapur-ii",
+      "type": "parentOf",
+      "directionality": "directed",
+      "label": "Mother of",
+      "sourceIds": [
+        "src-ganjoor-oorner-s01",
+        "src-ganjoor-zolaktaf-s01"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-shapur-ii",
+        "eventIds": [
+          "event-02"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-05",
+      "from": "character-shapur-ii",
+      "to": "character-ormazd-ii",
+      "type": "successorOf",
+      "directionality": "directed",
+      "label": "King after",
+      "sourceIds": [
+        "src-ganjoor-oorner-s01"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-shapur-ii",
+        "eventIds": [
+          "event-02"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-06",
+      "from": "character-shapur-ii",
+      "to": "place-iran",
+      "type": "leaderOf",
+      "directionality": "directed",
+      "label": "King of",
+      "sourceIds": [
+        "src-ganjoor-oorner-s01"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-shapur-ii",
+        "eventIds": [
+          "event-02"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-07",
+      "from": "character-ormazd-ii",
+      "to": "dynasty-sasaniyan",
+      "type": "memberOf",
+      "directionality": "directed",
+      "label": "Of the house",
+      "sourceIds": [
+        "src-ganjoor-oorner-s01",
+        "src-ganjoor-ashkanian-s01"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "background_lineage",
+        "storyId": "story-reign-shapur-ii",
+        "eventIds": [],
+        "calendarPeriod": null
+      },
+      "note": "The poem names the Sasanians as a house; that these kings belong to it follows the order of reigns in which the poem places them.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-08",
+      "from": "character-shapur-ii",
+      "to": "dynasty-sasaniyan",
+      "type": "memberOf",
+      "directionality": "directed",
+      "label": "Of the house",
+      "sourceIds": [
+        "src-ganjoor-oorner-s01",
+        "src-ganjoor-ashkanian-s01"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "background_lineage",
+        "storyId": "story-reign-shapur-ii",
+        "eventIds": [],
+        "calendarPeriod": null
+      },
+      "note": "The poem names the Sasanians as a house; that these kings belong to it follows the order of reigns in which the poem places them.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-09",
+      "from": "character-shapur-ii",
+      "to": "place-estakhr",
+      "type": "livedIn",
+      "directionality": "directed",
+      "label": "Made his seat in",
+      "sourceIds": [
+        "src-ganjoor-zolaktaf-s01"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-shapur-ii",
+        "eventIds": [
+          "event-04"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-10",
+      "from": "character-tair",
+      "to": "character-malekeh",
+      "type": "parentOf",
+      "directionality": "directed",
+      "label": "Father of",
+      "sourceIds": [
+        "src-ganjoor-zolaktaf-s02"
+      ],
+      "spoilerLevel": 1,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-shapur-ii",
+        "eventIds": [
+          "event-05"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-11",
+      "from": "character-nushe",
+      "to": "character-malekeh",
+      "type": "parentOf",
+      "directionality": "directed",
+      "label": "Mother of",
+      "sourceIds": [
+        "src-ganjoor-zolaktaf-s02"
+      ],
+      "spoilerLevel": 1,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-shapur-ii",
+        "eventIds": [
+          "event-05"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-12",
+      "from": "character-shapur-ii",
+      "to": "character-tair",
+      "type": "opponentOf",
+      "directionality": "symmetric",
+      "label": "Enemies",
+      "sourceIds": [
+        "src-ganjoor-zolaktaf-s02"
+      ],
+      "spoilerLevel": 1,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-shapur-ii",
+        "eventIds": [
+          "event-06"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-13",
+      "from": "character-caesar-of-shapur-ii",
+      "to": "place-rum-of-the-poem",
+      "type": "leaderOf",
+      "directionality": "directed",
+      "label": "Ruler of",
+      "sourceIds": [
+        "src-ganjoor-zolaktaf-s05"
+      ],
+      "spoilerLevel": 2,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-shapur-ii",
+        "eventIds": [
+          "event-10"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-14",
+      "from": "character-caesar-of-shapur-ii",
+      "to": "character-caesars-wife",
+      "type": "spouseOf",
+      "directionality": "symmetric",
+      "label": "Married",
+      "sourceIds": [
+        "src-ganjoor-zolaktaf-s05"
+      ],
+      "spoilerLevel": 2,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-shapur-ii",
+        "eventIds": [
+          "event-11"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-15",
+      "from": "character-caesar-of-shapur-ii",
+      "to": "character-shapur-ii",
+      "type": "opponentOf",
+      "directionality": "symmetric",
+      "label": "Enemies",
+      "sourceIds": [
+        "src-ganjoor-zolaktaf-s05"
+      ],
+      "spoilerLevel": 2,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-shapur-ii",
+        "eventIds": [
+          "event-11"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-16",
+      "from": "character-shapur-ii",
+      "to": "person-shapur-ii",
+      "type": "portrayalOf",
+      "directionality": "directed",
+      "label": "Portrays the king of history",
+      "sourceIds": [
+        "src-iranica-shapur-ii"
+      ],
+      "spoilerLevel": 2,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-17",
+      "from": "character-yanus",
+      "to": "character-caesar-of-shapur-ii",
+      "type": "siblingOf",
+      "directionality": "symmetric",
+      "label": "Brothers",
+      "sourceIds": [
+        "src-ganjoor-zolaktaf-s12"
+      ],
+      "spoilerLevel": 4,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-shapur-ii",
+        "eventIds": [
+          "event-21"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-18",
+      "from": "character-yanus",
+      "to": "character-shapur-ii",
+      "type": "opponentOf",
+      "directionality": "symmetric",
+      "label": "Enemies",
+      "sourceIds": [
+        "src-ganjoor-zolaktaf-s12"
+      ],
+      "spoilerLevel": 4,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-shapur-ii",
+        "eventIds": [
+          "event-21"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-19",
+      "from": "character-baranush",
+      "to": "character-caesar-of-shapur-ii",
+      "type": "successorOf",
+      "directionality": "directed",
+      "label": "Successor of",
+      "sourceIds": [
+        "src-ganjoor-zolaktaf-s13"
+      ],
+      "spoilerLevel": 4,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-shapur-ii",
+        "eventIds": [
+          "event-22"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-20",
+      "from": "character-baranush",
+      "to": "place-rum-of-the-poem",
+      "type": "leaderOf",
+      "directionality": "directed",
+      "label": "Ruler of",
+      "sourceIds": [
+        "src-ganjoor-zolaktaf-s13"
+      ],
+      "spoilerLevel": 4,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-shapur-ii",
+        "eventIds": [
+          "event-22"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-21",
+      "from": "character-mani",
+      "to": "place-chin",
+      "type": "nativeOf",
+      "directionality": "directed",
+      "label": "Comes from",
+      "sourceIds": [
+        "src-ganjoor-zolaktaf-s15"
+      ],
+      "spoilerLevel": 5,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-shapur-ii",
+        "eventIds": [
+          "event-27"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-22",
+      "from": "character-mani",
+      "to": "character-chief-priest-of-shapur-ii",
+      "type": "opponentOf",
+      "directionality": "symmetric",
+      "label": "Opponents in debate",
+      "sourceIds": [
+        "src-ganjoor-zolaktaf-s15"
+      ],
+      "spoilerLevel": 5,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-shapur-ii",
+        "eventIds": [
+          "event-28"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-23",
+      "from": "character-ardashir-ii",
+      "to": "character-shapur-ii",
+      "type": "siblingOf",
+      "directionality": "symmetric",
+      "label": "Brothers",
+      "sourceIds": [
+        "src-ganjoor-zolaktaf-s16"
+      ],
+      "spoilerLevel": 5,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-shapur-ii",
+        "eventIds": [
+          "event-29"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-24",
+      "from": "character-shapur-ii",
+      "to": "character-shapur-iii",
+      "type": "parentOf",
+      "directionality": "directed",
+      "label": "Father of",
+      "sourceIds": [
+        "src-ganjoor-zolaktaf-s16"
+      ],
+      "spoilerLevel": 5,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-shapur-ii",
+        "eventIds": [
+          "event-29"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-25",
+      "from": "character-ardashir-ii",
+      "to": "character-shapur-ii",
+      "type": "successorOf",
+      "directionality": "directed",
+      "label": "King after",
+      "sourceIds": [
+        "src-ganjoor-zolaktaf-s16"
+      ],
+      "spoilerLevel": 5,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-shapur-ii",
+        "eventIds": [
+          "event-29"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    }
+  ],
+  "events": [
+    {
+      "id": "event-01",
+      "label": "The death of Ormazd son of Narsi",
+      "summary": "Ormazd comes to the throne, praises the Creator and counsels the nobles on generosity, diligence and humility. After nine years he dies young, without a son, and the throne stands empty while the great men mourn.",
+      "order": 1,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-oorner-s01"
+      ],
+      "spoilerLevel": 0,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-ormazd-ii",
+          "role": "king who dies without a son",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "place-iran",
+          "role": "the kingdom left without a king",
+          "presence": "setting"
+        }
+      ],
+      "telling": "When Ormazd came to the throne, the wolf’s claw was drawn back from its prey: he kept the world safe, and the works of Ahriman went into hiding. He first gave praise to the Creator, mighty and wise, who made night and day, the turning sky and the planets, and from whom come victory, glory, justice and the crown of kings. May our hearts be full of justice, he said, and may those under us be glad of us.\n\nThen he counselled the nobles. The base man earns no praise, so keep away from the base, and turn even an ill-wisher toward good. Whoever gives in order to be thanked is not called a giver by the wise; the harsh man lives in fear because nobody loves him; the idle man is not counted a guide, and whoever takes the lazy as helpers will never win the world. Do not think yourself great, nor grow arrogant when you reach high rank. A poor man of bad temper is despised and blames his fortune, and one whose wealth is taken shrinks in body and mind; without wealth, knowledge, judgement or faith he lifts his neck without wisdom. He closed by wishing them blessed days, and the nobles praised him and put away their mourning for the kings before him.\n\nWhen nine years had passed over him, his face that had been like the pomegranate flower turned yellow. He died in sorrow, leaving no son to take the kingship, and the sweet-spoken king left the old house of the world while still young; such has been the way of the turning sky, mighty in every work, while we are weak. They mourned him for forty days and left his seat abandoned, and for a long while the throne stood idle and the hearts of the great men were full of care.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "event-02",
+      "label": "The crown over the unborn king",
+      "summary": "The mobad finds a woman of the king’s quarters with child. A crown is hung above her; forty days later she bears a son, who is named Shapur and, at forty days old, is set under the crown on his father’s throne.",
+      "order": 2,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-oorner-s01"
+      ],
+      "spoilerLevel": 0,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-mother-of-shapur-ii",
+          "role": "mother of the unborn king",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-shapur-ii",
+          "role": "infant crowned king",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-ormazd-ii",
+          "role": "the dead king, his father",
+          "presence": "deceased_subject"
+        },
+        {
+          "entityId": "place-iran",
+          "role": "the kingdom",
+          "presence": "setting"
+        }
+      ],
+      "telling": "Then the mobad looked into the king’s women’s quarters and saw a woman with a face like a tulip, shining like the moon, with lashes like daggers of Kabul and long locks braided ring into ring. This fairy-faced woman was carrying a child in secret, and at the news the world rejoiced.\n\nWhen forty days had passed, they called for music and wine and adorned a royal throne; they hung a crown above her head and poured gold and silver over it. Forty days after that the lovely woman bore a boy like the shining sun. The mobad named him Shapur and held a feast for joy; it seemed that the glory of God was upon him and the shadow of wisdom over him.\n\nThe warriors with golden belts came and hung the golden crown above him. When they had given the infant his fill of milk they wrapped him in silk, and so, forty days old, he was set under that crown of gold on the blessed throne of his father.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "event-03",
+      "label": "The regent and the second bridge",
+      "summary": "The mobad Shahru governs justly for five years. One evening in Ctesiphon the child king hears the crowds jostling on the single narrow bridge and orders a second bridge built at the treasury’s cost.",
+      "order": 3,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-zolaktaf-s01"
+      ],
+      "spoilerLevel": 0,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-shahru",
+          "role": "regent",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-shapur-ii",
+          "role": "child king who orders a bridge",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "place-ctesiphon-of-the-poem",
+          "role": "where the king sits",
+          "presence": "setting"
+        },
+        {
+          "entityId": "place-arvand-rud",
+          "role": "river with the narrow bridge",
+          "presence": "setting"
+        }
+      ],
+      "telling": "The nobles hailed him as king and scattered jewels over him. There was a mobad named Shahru, wise, worthy and glad of heart; he came and sat on a golden chair and girded himself to serve the child. He held the world with justice and judgement, guided the army in good and ill, spent the treasure and paid the troops, and kept the palace and the throne in order. So five years went by, and the little child began to grow.\n\nOne evening the king sat in Ctesiphon with the wise mobad before him, at the hour when the sun turned yellow and the blue veil of night appeared. A great clamour rose from the road by the Arvand Rud, and the king asked the mobad what it was. The mobad told the small king that the men of the bazaar and the toilers were going home from their shops; when they passed one another on the Tigris they had to cross that narrow bridge, and everyone shouted for fear of the press.\n\nShapur said to the mobads that another bridge must be built, so that there would be one way for going and one for coming back, and his subjects and soldiers would not suffer so; much money should be given from the treasury for it. All the mobads were very glad that the tree had put forth green before it was ripe, and a second bridge was ordered at the command of the crowned child.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "event-04",
+      "label": "The young king’s schooling",
+      "summary": "His mother brings him teachers, and he soon outgrows them. At seven he learns combat and polo, at eight the ways of the throne, and he makes Estakhr his seat as his forefathers did.",
+      "order": 4,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-zolaktaf-s01"
+      ],
+      "spoilerLevel": 0,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-shapur-ii",
+          "role": "young king at his studies",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-mother-of-shapur-ii",
+          "role": "mother who brings him teachers",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "place-estakhr",
+          "role": "his seat",
+          "presence": "setting"
+        }
+      ],
+      "telling": "His mother rejoiced in him and brought seekers of learning to him, and he soon reached such a point in his studies that he outgrew his teachers. At seven he took to the field and learned the ways of single combat and of polo; at eight he learned the customs of the throne and the crown, so that you would have said Bahram himself had girded on his belt.\n\nHe made himself worthy of pride and set his seat at Estakhr, following the custom of his blessed forefathers, the chosen, the proud and the pure.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "event-05",
+      "label": "The raid of Ta’ir",
+      "summary": "Ta’ir, lord of the Ghassanians, plunders the land around Ctesiphon with an army of many peoples and carries off Nushe, of the family of Narsi. A year later she bears him a daughter, whom he names Malekeh.",
+      "order": 5,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-zolaktaf-s02"
+      ],
+      "spoilerLevel": 1,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-tair",
+          "role": "raider",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-nushe",
+          "role": "captive",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-narsi",
+          "role": "king of old, of whose line Nushe is",
+          "presence": "mentioned_only"
+        },
+        {
+          "entityId": "character-malekeh",
+          "role": "newborn daughter",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "place-ctesiphon-of-the-poem",
+          "role": "the land plundered",
+          "presence": "setting"
+        }
+      ],
+      "telling": "Some time passed for the king, and his world-lighting crown shone. Then Ta’ir of the Ghassanians, lion-hearted, who lent the sky courage with his sword, came round Ctesiphon with an army beyond all measure, of men of Rum and of Qadesiya, of Bahrain, of Kurds and of Persians, and gave the whole land over to plunder: whoever had foot or feather was in his power.\n\nThere was a remnant of the family of Narsi, a young woman fresh as spring whose name was Nushe. Ta’ir came to her palace, and they took her from it and made her captive, and all Ctesiphon was full of the talk of it; those who did it were neither wise nor willing to learn.\n\nNushe stayed with Ta’ir for nearly a year, her heart sunk in blood with brooding. Then a daughter like the moon was born to Ta’ir; you would have said she was Narsi himself with crown and throne. When her father saw her, he named her Malekeh, for the girl seemed worthy of a kingdom.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "event-06",
+      "label": "The siege in Yemen",
+      "summary": "At twenty-six Shapur chooses twelve thousand riders on swift camels, routs Ta’ir’s army and pursues it to a fortress in Yemen, which he besieges for a month until fodder runs short inside.",
+      "order": 6,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-zolaktaf-s02"
+      ],
+      "spoilerLevel": 1,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-shapur-ii",
+          "role": "avenging king",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-tair",
+          "role": "besieged raider",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "place-yemen",
+          "role": "land of the fortress",
+          "presence": "setting"
+        },
+        {
+          "entityId": "place-fortress-in-yemen",
+          "role": "besieged stronghold",
+          "presence": "setting"
+        }
+      ],
+      "telling": "When Shapur was twenty-six years old, a royal youth with the face of the sun, he came out to the plain, reviewed his army and chose twelve thousand warriors. Each had a camel swift as the wind, and a hundred guides went ahead of them; the warriors rode the camels and led their horses by the hand. Then he mounted with his chosen men, girded himself for the attack and went after the lord of the Ghassanians.\n\nHe killed many of Ta’ir’s army, and when Ta’ir saw it he turned his back. The cry of battle rose, and they took more captives than anyone could count, and the rest fled. That army shut itself up in a fortress in Yemen, and the cries of children, men and women rose from it.\n\nShapur brought up so great an army that it closed the way to ant and gnat. He found Ta’ir and his host inside the fortress, with no way to fight and no way to flee. For a month they fought day and night, and in the fortress fodder grew scarce.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "event-07",
+      "label": "Malekeh’s message",
+      "summary": "From the wall Malekeh sees Shapur and falls in love. She sends her nurse by night to tell him that she is his kinswoman, of the seed of Narsi, and that the fortress is his if he will take her; Shapur rewards the nurse and swears to take her as his own.",
+      "order": 7,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-zolaktaf-s03"
+      ],
+      "spoilerLevel": 1,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-malekeh",
+          "role": "daughter who offers the fortress",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-nurse-of-malekeh",
+          "role": "messenger by night",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-shapur-ii",
+          "role": "king who swears an oath",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-narsi",
+          "role": "ancestor they share",
+          "presence": "mentioned_only"
+        },
+        {
+          "entityId": "place-fortress-in-yemen",
+          "role": "the besieged fortress",
+          "presence": "setting"
+        }
+      ],
+      "telling": "At dawn Shapur rode out, bow in hand, in a royal coat of black mail with a black banner over his head. Malekeh looked down from the wall of the fortress and saw the banner and the heads of the nobles, and the king with his rose-coloured face and musky hair. Sleep and rest left her, and she went to her nurse with a heart full of love. This sun-faced king who has come here in such vengeance, she said, his greatness is my secret; I call him my world. Take a message from me to Shapur: he has come to fight, let him take a feast from me instead. Tell him we are of one stock, that I too am of the seed of the warrior Narsi, his kin and the daughter of Nushe, and no enemy of his; if he wants me, the fortress is his, and the palace and the beauty in it. Let him make a pact on this with you and pledge his word as a great man.\n\nThe nurse said she would do as she was told and bring back his answer. When night ruled the earth, the land turned dark, the mountain black as indigo and the stars hung like lamps over the fortress, the nurse set out trembling, her heart split in two for fear of Ta’ir. She reached the royal pavilion and said to the guard that if he took her to the king, she would give him a crown and a ring; the watchful chamberlain led her in. She swept the ground with her lashes and told the king all she had heard.\n\nThe king was glad, laughed, and gave her a thousand dinars, two bracelets, a torque, a ring and Chinese and Barbary silks. Tell the moon-faced one many kind words, he answered: tell her that I swear by the sun and the moon, by the sacred girdle, by Zardosht and the blessed crown, that whatever she asks of me she shall have, even at the cost of my kingdom; her ear shall hear nothing ill of me, and I will never seek to part from her embrace; I take her with throne and crown, by God’s command, with treasure and with army. The nurse ran back to the fortress at once and told the silver cypress that the sun had become the mate of Venus, and spoke of Shapur’s height and looks.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "event-08",
+      "label": "The night of wine",
+      "summary": "Malekeh takes the keys of the stores, has unmixed wine poured for Ta’ir and his men until they sleep drunk, and has the gate opened at night. Shapur’s men enter, kill many and take Ta’ir captive.",
+      "order": 8,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-zolaktaf-s04"
+      ],
+      "spoilerLevel": 1,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-malekeh",
+          "role": "daughter who opens the gate",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-tair",
+          "role": "lord who drinks and is taken",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-shapur-ii",
+          "role": "king who storms the fortress",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "place-fortress-in-yemen",
+          "role": "the fortress taken by night",
+          "presence": "setting"
+        }
+      ],
+      "telling": "When the sun showed its crown in the east, Malekeh took from the treasurer the keys of the kitchens and the wine-jars. She sent food and much wine, and narcissus and fenugreek for their scent, to every great man in the fortress and to the weary fighters. She called the cupbearer and spoke kindly to him: tonight you are the one who pours; give Ta’ir unmixed wine, and keep the cups in their hands until they sleep drunk. The cupbearer said he was her servant and lived by her command.\n\nWhen the sun turned yellow in the west, Ta’ir called for royal wine in his cup and drank first to the name of the Ghassanians. When one watch of the dark night had passed, the noise died down and all went to their beds. Then Malekeh told her attendants to speak to no one, and secretly they opened the gate of the fortress.\n\nShapur had been waiting for this, angry at the voices of the drunken men. When a candle was lit at the gate, he said that they were joined with wakeful fortune. He had a fair place made ready in his pavilion for the moon-faced girl, gathered his army, chose men of honour and battle and sent riders up over the wall. They entered the fortress and began to kill, and took all its old treasures. More than a thousand of Ta’ir’s men lay asleep and drunk; others leapt up dazed and fought where they stood, and none turned his back for fear, and the king of Iran killed many famous men. Ta’ir was taken captive and came running, bare, as he had to, and the fortress and its baggage fell into Shapur’s hands.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "event-09",
+      "label": "The lord of the shoulders",
+      "summary": "Ta’ir sees his daughter crowned beside the king and knows she has undone him. Shapur reproaches him for dishonouring a royal house and has him put to death; he has the shoulders of the Arabs he captures put out of joint, and the Arabs call him Zu’l-Aktaf. He returns to Pars.",
+      "order": 9,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-zolaktaf-s04"
+      ],
+      "spoilerLevel": 1,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-shapur-ii",
+          "role": "king who punishes",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-tair",
+          "role": "captive put to death",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-malekeh",
+          "role": "daughter in a crown",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "place-pars",
+          "role": "land he returns to",
+          "presence": "setting"
+        }
+      ],
+      "telling": "They passed the night there, and at dawn, when the sun showed its golden cap, a turquoise throne was set up in the fortress with due ceremony and the king held audience. When the audience was over, the spring flower came to him, a crown of red ruby on her head and Chinese gold brocade shining on her breast. Ta’ir knew then that this sorcery was her work, and that his ruin came of what she had done. Noble king, he said, look what my child has done to me. Shapur answered the man of ill fame: how could you bring a king’s daughter out from behind her curtain, disgrace a family and stir up a vengeance that had been at rest?\n\nHe ordered the executioner to strike off his neck and burn his body in the fire; Ta’ir’s head was drawn into blood in his shame, and his two shoulders were torn from his back. Of every Arab Shapur found, none was left able to open his lips to anyone: he had their shoulders put out of joint from their arms, and the world was amazed at what he did. Because he loosed the shoulders of the Arabs from their joints, the Arabs gave him the name Zu’l-Aktaf, the lord of the shoulders.\n\nFrom there he went back to Pars, and the whole world bowed down before him. So for a while more the sky turned, and then it showed him another face.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "event-10",
+      "label": "The journey to Rum",
+      "summary": "A star-reader warns of hardship ahead, but Shapur trusts in God. Wishing to see whether the Caesar is worthy of his place, he secretly entrusts the kingdom to a steward, sets out with caravans of gold and presents himself at the Caesar’s court as a Persian merchant.",
+      "order": 10,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-zolaktaf-s05"
+      ],
+      "spoilerLevel": 2,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-shapur-ii",
+          "role": "king travelling in disguise",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-star-reader",
+          "role": "astrologer who warns him",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-steward",
+          "role": "keeper of the kingdom",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-caesar-of-shapur-ii",
+          "role": "ruler who receives the merchant",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "place-rum-of-the-poem",
+          "role": "land he travels to",
+          "presence": "setting"
+        }
+      ],
+      "telling": "One day, amid his crown and treasure, Shapur’s heart was troubled about what was to come. When three watches of the dark night had passed, he sent for a star-reader and asked him about the royal throne, about hardship and better days. The astrologer brought his astrolabe, gave up rest and sleep, and looked carefully into the heart of Leo, which shows victory and fortune. Then they told him: king, a matter lies ahead full of pain and suffering, such that nobody can speak of it to you. Shapur asked what remedy there was, that it might pass him by. The star-reader said there was no way round this turning of the sky by courage or by learning; what is to be will surely be. The king answered that the Creator, who made the high turning heavens and made both strength and weakness, guards against every ill.\n\nHe spread justice through his kingdom and lived for a while untroubled and glad. When all his land was flourishing, a wish came to him to go to Rum and see whether the Caesar was worthy of his place, with his army, his treasure and his strength. He opened the secret to a steward, a warrior of justice and judgement, told him all his thought and hid it from everyone else, saying: keep this kingdom with justice, so that you may be glad of justice.\n\nHe called for ten rich caravans of camels, with a driver for each, loaded them with dinars and jewels, thirty camels with dinars alone, and went thoughtfully from his flourishing land toward the border of Rum. Near the city there was a village where he lodged with a householder, who blessed him as a guest such as he had never had; Shapur stayed the night, ate and gave gifts. At dawn he loaded his goods and came like the wind to the Caesar’s palace. The chamberlain asked him who he was, since he had both the bearing and the face of a king. He said he was a Persian, an honest man, come trading with a caravan of silk and fine cloth: of his goods, what befitted the Caesar, the jewels and the gear of war, he would give into the Caesar’s treasury, and the rest he would sell for gold and silver and buy in Rum what he needed. The old man told this to the Caesar, who had the curtain lifted; Shapur came before him and greeted him as was fitting, and the Caesar’s heart and eyes were won by his looks. He had a table and wine prepared and cleared the hall of strangers.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "event-11",
+      "label": "Sewn into the ass’s skin",
+      "summary": "An embittered Iranian in Rum tells the Caesar that the merchant is Shapur. When Shapur rises drunk he is seized, sewn into an ass’s hide and thrown into a dark room; the Caesar gives the key to his wife, who passes it to her treasurer, a young woman of Iranian descent.",
+      "order": 11,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-zolaktaf-s05"
+      ],
+      "spoilerLevel": 2,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-shapur-ii",
+          "role": "captive in the hide",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-informer",
+          "role": "man who betrays him",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-caesar-of-shapur-ii",
+          "role": "ruler who imprisons him",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-caesars-wife",
+          "role": "keeper of the key",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-handmaiden",
+          "role": "treasurer given the key",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-narsi",
+          "role": "his forefather",
+          "presence": "mentioned_only"
+        },
+        {
+          "entityId": "object-ass-skin",
+          "role": "the hide he is sewn into",
+          "presence": "object_in_selected_scenes"
+        },
+        {
+          "entityId": "place-rum-of-the-poem",
+          "role": "land of his captivity",
+          "presence": "setting"
+        }
+      ],
+      "telling": "There was in Rum an Iranian who had suffered wrong, a man unjust and ill-omened. He said to the Caesar: hear something new from me in secret; this famous merchant who sells brocade for dinars is the king of kings Shapur, I tell you, by his speech, his looks, his glory and his bearing. When the Caesar heard it his face darkened, and his eyes stared at Shapur. He set a guard over him and told no one, keeping the secret hidden.\n\nWhen Shapur rose drunk from the feast, the Caesar was watching him. The guard came and seized him, saying: you are Shapur of the line of Narsi, what a wonder! They took him to the women’s quarters and bound his hands; nobody escapes the snare of misfortune by courage, and when knowledge does not help, says the poet, what use is the reckoning of the star-reader? They burned a candle over the drunken man and wretchedly sewed him into an ass’s hide, and everyone said: this luckless man sought an ass’s skin and left his throne.\n\nThere was a dark, narrow room; they threw him into it at once and put a lock on the door. The Caesar gave the key to the lady of the house and told her to give him just enough bread and water that he would not die too soon: if he lived a while, he might learn the worth of throne and crown, and never again think of the Caesar’s throne, which belongs to none but those born of Caesars. The Caesar’s wife locked the room and lived in another part of the palace. She had a moon-faced treasurer, her chosen helper in all things, who was of Iranian descent and remembered her forefathers one by one; to her she gave the key of the room where Shapur lay bound in the hide.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "event-12",
+      "label": "The Caesar invades Iran",
+      "summary": "Leaving Shapur bound in the hide, the Caesar marches on Iran, kills and carries off its people and its wealth; with no word of their king, the Iranians flee, and many become Christians.",
+      "order": 12,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-zolaktaf-s05"
+      ],
+      "spoilerLevel": 2,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-caesar-of-shapur-ii",
+          "role": "invader",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-shapur-ii",
+          "role": "missing king",
+          "presence": "mentioned_only"
+        },
+        {
+          "entityId": "place-iran",
+          "role": "the land laid waste",
+          "presence": "setting"
+        }
+      ],
+      "telling": "That same day the Caesar led his army out of that land, leaving Shapur bound in the skin. When he reached Iran, his host drew the sword of vengeance man by man. He carried Iranians off to Rum as captives, and those warriors had no one to take their hand. In Iran no woman, man or child was left, nor any wealth, great or small.\n\nIn the army there was no news of King Shapur, dead or alive. All the cities of Iran fled before Rum, and the whole land was emptied of its people. Countless Iranians became Christians and went over to the bishops.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "event-13",
+      "label": "The handmaiden’s oath",
+      "summary": "The young woman who keeps the key pities the captive and asks who he is. After she swears to keep his secret he tells her everything; for two weeks she secretly brings warm milk to soften the hide, until he comes out of it, and she plans their flight for the day of a festival.",
+      "order": 13,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-zolaktaf-s06"
+      ],
+      "spoilerLevel": 3,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-handmaiden",
+          "role": "keeper who becomes his helper",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-shapur-ii",
+          "role": "captive who reveals his secret",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "object-ass-skin",
+          "role": "hide softened with milk",
+          "presence": "object_in_selected_scenes"
+        },
+        {
+          "entityId": "place-rum-of-the-poem",
+          "role": "land of his captivity",
+          "presence": "setting"
+        }
+      ],
+      "telling": "So some time passed, while the army of Iran was scattered. In Rum the girl who kept Shapur never left him alone by day or night. She was not glad of his plight, for she was of Iranian descent; day and night she wept over that hide and her heart burned for him. One day she said: tell me without fear what kind of man you are. In this hide your sleep and rest are torn from your delicate body; you were a cypress with a moon above it, and now your cypress form is bent into a hoop and your elephant body has grown thin as a reed. My heart burns for you and my eyes weep day and night; what are you seeking in such hardship, that you will not tell me your secret?\n\nShapur said: fair one, if you feel any love for me, I want an oath from you that you will never break, that you will not tell my secret to an enemy and will remember my pain; then I will tell you what you ask and show you the truth. The girl swore by the Creator, by the girdle of the deacons, by the soul of the Messiah and the grief of the cross, that she would never tell his secret to anyone, and Shapur told her all of it, and the matter stayed hidden.\n\nThen he said: if you do as I ask and pledge your heart to my secret, you will be raised above all ladies and the world will lie under your feet. At mealtimes bring warm milk, speaking softly, and I will soak this ass’s hide in it; this hide will become a tale in the world, and long years after me every man of wisdom will speak of it. So the girl asked secretly for warm milk, heated a cup quickly on the fire and took it to Shapur in secret, telling no one. Two weeks went by in this way, and at last the hide was soaked, and Shapur came out of it, his heart full of pain and his body covered in blood.\n\nHe said to her in secret: now we must find some way out of Rum. The girl said: early tomorrow the great men go out to a festival, a feast to which men, women and children come; when the lady of the house goes out to the plain for it, the place will be empty, and I will bring you two horses, two maces, a bow and arrows. She chose in her mind two fine horses from the stable, a sword, a mace and horse-armour, a coat of mail and an Indian helmet. When night drew its black veil over the sky, Shapur lay thinking of what the girl would do at dawn.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "event-14",
+      "label": "The flight from Rum",
+      "summary": "While the city is at the festival, the young woman takes two horses, arms and treasure, and that night the two ride for Iran without rest until, exhausted, they reach a village of gardens in Surestan and knock at a gardener’s gate.",
+      "order": 14,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-zolaktaf-s07"
+      ],
+      "spoilerLevel": 3,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-shapur-ii",
+          "role": "fugitive king",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-handmaiden",
+          "role": "companion in flight",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-gardener",
+          "role": "man at whose gate they knock",
+          "presence": "involved_in_selected_scenes"
+        },
+        {
+          "entityId": "place-rum-of-the-poem",
+          "role": "land they flee",
+          "presence": "setting"
+        },
+        {
+          "entityId": "place-surestan",
+          "role": "where they stop",
+          "presence": "setting"
+        }
+      ],
+      "telling": "When the sun lifted its head from the sign of Leo and day grew and sleep drained away, all who lived in the city came out to the festival, the great men seeking their share of the feast. The girl set about her plan, and finding the palace empty in her hands she had the heart of a lion and the claws of a leopard. She took two fine horses from the stable and chosen arms for warrior riders, and as many dinars as were needed, with pearls, rubies and goods of every kind. When all was ready for going and night had come, the two of them made up their minds and turned toward Iran, secretly glad and seeking rest.\n\nThey rode day and night without stopping for sleep or food, and so went on until they came to the land of Surestan. When horses and riders were worn out with riding, they looked for a place to dismount, and a pleasant village lay before them on the road, full of gardens, open grounds and places of feasting. Weary from toil and fleeing from harm, Shapur came and knocked at the gate of a gardener.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "event-15",
+      "label": "The gardener’s welcome",
+      "summary": "The gardener takes in the two riders without asking their names. Over wine he tells his unknown guest how the Caesar has ruined Iran and that nothing is known of King Shapur, and he weeps; he asks his guest to stay three days.",
+      "order": 15,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-zolaktaf-s07"
+      ],
+      "spoilerLevel": 3,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-gardener",
+          "role": "host",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-shapur-ii",
+          "role": "unknown guest",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-handmaiden",
+          "role": "his companion",
+          "presence": "involved_in_selected_scenes"
+        },
+        {
+          "entityId": "character-caesar-of-shapur-ii",
+          "role": "ravager of Iran",
+          "presence": "mentioned_only"
+        },
+        {
+          "entityId": "place-surestan",
+          "role": "the gardener’s village",
+          "presence": "setting"
+        }
+      ],
+      "telling": "The gardener came hurrying, a kind-hearted man and a good host. Seeing two riders with spears, mail and helmets, he greeted Shapur and asked where they had come from so late and why they rode so hard. Shapur said: friend, why ask so much of one who has lost his way? I am an Iranian seeking the road, fleeing to this land, full of pain from the Caesar and his army; may I never see his head and crown. If you will be my host tonight and act wisely, I think the tree you plant will one day bear you fruit. The gardener said: this house is yours, and I myself am your guest; whatever I can I will bring, and I will tell no one. Shapur dismounted, and the girl went with him, and the gardener’s wife made as much food as she could.\n\nWhen they had eaten they set out wine in a small room. The gardener handed the wine to Shapur, telling him to drink to whomever he remembered. Shapur said that he who brings the wine should drink first, being older and wiser; the gardener was a little older than he, and so should drink first. The gardener answered that the one who drinks first is the one of greater dignity: you should lead in this, for you are old in culture though young in years; the scent of a crown comes from your hair and the colour of ivory from your face. Shapur laughed, took the wine and drew a cold sigh, and asked him what news he had of the land of Iran.\n\nThe gardener said: may our enemies suffer as much harm as the Caesar has brought on the Iranians. Everyone in Iran is scattered, and no field is sown or reaped there; with so much plunder and killing of men and women the great assembly has broken up, and many have become Christians, putting on the girdle and going over to the bishops. Shapur asked: where is King Shapur son of Ormazd, who shone like the moon, that the Caesar has grown so strong and the fortune of the Iranians so dark? The gardener said that no sign of him, dead or alive, had come to Iran, and that all the people of the land were now captives in Rum, and he wept bitterly. He asked his guest to stay three days, for whoever does not honour his guest has no wisdom: rest, drink as you please, and when your heart is at ease, tell me your name. Shapur said: that is right; our host is now our king.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "event-16",
+      "label": "The seal sent to the chief priest",
+      "summary": "Shapur asks in murmured prayer where the chief priest lives, presses his seal ring into clay and sends it with the gardener. The chief priest knows the seal, rejoices and weeps, and asks what the rider looks like.",
+      "order": 16,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-zolaktaf-s08"
+      ],
+      "spoilerLevel": 3,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-shapur-ii",
+          "role": "hidden king who sends his seal",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-gardener",
+          "role": "bearer of the seal",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-chief-priest-of-shapur-ii",
+          "role": "chief priest who recognises the seal",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "object-seal-of-shapur-ii",
+          "role": "the king’s seal in clay",
+          "presence": "object_in_selected_scenes"
+        },
+        {
+          "entityId": "character-handmaiden",
+          "role": "his companion, described",
+          "presence": "mentioned_only"
+        },
+        {
+          "entityId": "place-surestan",
+          "role": "the village",
+          "presence": "setting"
+        }
+      ],
+      "telling": "They passed the night eating, talking and listening. When dawn lifted its head over the mountain like a golden banner, the master of the garden came to his guest and wished him a blessed day, saying that his house had no place worthy of him, no fit seat for rest, and that a poor man’s guest finds neither food, clothing nor comfort. Shapur said: fortunate man, I have chosen this house above crown and throne. Bring me the Zand and Avesta with your barsom, so that I may ask you something in murmured prayer. The gardener brought all he was told to, and his respect for his guest grew. In the murmur Shapur asked him to tell the truth: where is the chief priest now? The gardener answered that from where he sat his own eyes looked on the house of the chief priest.\n\nShapur told the gardener quietly to ask the headman of the village for sealing clay. The gardener went quickly and came back with clay, musk and wine. The lord of the world pressed his seal ring into the clay, gave it to the gardener with a blessing and said: take this clay to the mobad, and listen carefully to all he says. At dawn the man came with the king’s seal to the chief priest; at the gate he found the guards scattered and the door shut. He called for admittance, and when the door was opened he went straight in, showed the seal to the mobad and bowed.\n\nWhen the mobad looked at the seal, the counsellor’s heart leapt for joy, and then he wept over the name a long while and asked whose seal it was. The gardener said: famous man, it belongs to a rider who is staying in my house, with a moon beside him like a slender cypress, wise, lovely and full of grace. The mobad asked what marks he bore in stature and face. The gardener said: whoever has seen a cypress by a stream in spring; his arms are like the thighs of a camel, his chest like a lion’s and his face like blood; modesty shows in his look, and the beauty of a crown in his face.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "event-17",
+      "label": "The army gathers",
+      "summary": "The chief priest knows the guest is the king and sends word to gather an army. Troops come by night to the gardener’s gate in Surestan; Shapur tells the nobles of the ass’s hide and of the young woman who freed him, and orders the road to Ctesiphon closed so that the Caesar hears nothing.",
+      "order": 17,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-zolaktaf-s09"
+      ],
+      "spoilerLevel": 3,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-chief-priest-of-shapur-ii",
+          "role": "priest who summons the army",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-shapur-ii",
+          "role": "king who takes command again",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-gardener",
+          "role": "host of the gathering",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-handmaiden",
+          "role": "woman he praises",
+          "presence": "mentioned_only"
+        },
+        {
+          "entityId": "character-caesar-of-shapur-ii",
+          "role": "enemy to be kept unaware",
+          "presence": "mentioned_only"
+        },
+        {
+          "entityId": "object-ass-skin",
+          "role": "what he tells of",
+          "presence": "object_in_selected_scenes"
+        },
+        {
+          "entityId": "place-surestan",
+          "role": "where the army gathers",
+          "presence": "setting"
+        }
+      ],
+      "telling": "When the gardener had spoken and the mobad had heard, the wise man saw with a clear mind that this lion-hearted man could be none other than the king, for such a face belonged only at the court. He found a clear-minded messenger and sent him to the champion: the glory of King Shapur has appeared; gather an army from every side. The messenger ran to the champion’s door and said that in the garden of joy and fortune the royal tree had blossomed. The commander was glad at his words, his heart filled with vengeance, and he said to the Creator: righteous lord of the world, to worship any but you is unworthy; who would ever have known that King Shapur would see the army again, or the army him? When night drew up its black banner and the stars appeared around the moon, troops came from every side where there was a great man in the world, riding toward Surestan by ones and twos, and came gladly to the gardener’s gate.\n\nWhen the army had rested at the door, the good man went to the king and said: the moon is blessed on the gardener; the army has gathered at this door; see now what you wish. The king ordered the way opened, humble though the place was. The great men came to him and one by one laid their faces on the ground, and the king embraced them all and cried out at all that had befallen. He told them what he had seen in the ass’s hide and the words of the Caesar, and the freedom the lovely girl had won him out of love: from her and from the Creator I have my life; may her days be blessed. Though a man be a king, if there is a servant of such worth, I am the servant of this kind servant.\n\nNow, he said, send word to every side where my troops are, spread scouts on the roads, and above all close the road to Ctesiphon, so that no news gets out. If the Caesar hears that the glory of the king of kings has woken, he will come and tear up my army and break the heart and back of the Iranians; we are not yet a match for him, nor can we wrestle with his fresh fortune. When the mobad comes with the army, we will close the way even to a gnat, make ready a new array and, in secret, perhaps rid the garden of its weed; let there be a lookout in every corner and watchmen by day and night, and after that we will leave no Roman sleeping safe with his belt undone.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "event-18",
+      "label": "The night attack",
+      "summary": "Spies report that the Caesar in Ctesiphon thinks only of wine and the hunt, with no watch kept. Shapur leads three thousand riders by night, falls on the camp under the Kaviani banner, overturns the Caesar’s pavilion and takes him captive with many of his nobles.",
+      "order": 18,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-zolaktaf-s10"
+      ],
+      "spoilerLevel": 4,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-shapur-ii",
+          "role": "king who attacks by night",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-caesar-of-shapur-ii",
+          "role": "careless ruler taken captive",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "object-kaviani-banner",
+          "role": "banner flashing in the night",
+          "presence": "object_in_selected_scenes"
+        },
+        {
+          "entityId": "place-ctesiphon-of-the-poem",
+          "role": "the Caesar’s camp",
+          "presence": "setting"
+        }
+      ],
+      "telling": "Before long the army had grown to six thousand men. Shapur sent seasoned spies toward Ctesiphon to bring him news of the Caesar and of that lofty, glorious court. They searched out the state of things in secret, saw everything and came back to the proud king: the Caesar, they said, thinks of nothing but drinking wine and hunting and not at all of war; his army is scattered on every side plundering, with no scouts by day and no watch by night, like a flock without a shepherd; he sees no enemy anywhere, and a life of ease pleases him.\n\nShapur was glad to hear it and all his sufferings were as wind to him. He chose three thousand Iranians, riders in mail on barded horses, put on his armour in the dark night and led them toward Ctesiphon. By night he hurried on, and when it grew light he turned aside, riding through desert and mountain off the roads with his men, with a lookout more than two leagues ahead of the army. So they came near Ctesiphon, the scouts going before; when two watches of the night had passed he reached the camp, with no fear of the Caesar in his heart. From that place he heard the drums and the cries of the watchmen like the crowing of cocks; the plain was full of tents and pavilions, and the Caesar lay drunk in his pavilion.\n\nWhen the warrior Shapur saw how things stood, he gave his royal horse its head, led his men into the camp and raised his heavy mace. The blare of the trumpets rose into the clouds with the clang of maces and the Indian bells; the cry of attack rose on every side and the clash of arms everywhere, as though the sky had burst and blood dripped from the sun. The Kaviani banner flashed in the dark night among violet blades, as if the air rained swords; the mountain vanished in the dust of the army, and the stars drew in their skirts. Shapur turned the pavilion of the worthless Caesar upside down, and they set fire to every corner. In the end the Caesar was taken, and good fortune turned from him; many of his famous men and chosen riders were seized from the tents and bound. Such, says the poet, is the work of the high wheel, now raising, now lowering, now joy and now terror; harmlessness and humanity are better for him whose helper is the Maker of the world.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "event-19",
+      "label": "Letters of victory and the crowning",
+      "summary": "Shapur sends letters of victory to every land, enters Ctesiphon and sets his forefathers’ crown on his head. He has the captive Roman nobles counted, one thousand one hundred and ten, and the hands and feet cut off of those who led the way to evil.",
+      "order": 19,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-zolaktaf-s11"
+      ],
+      "spoilerLevel": 4,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-shapur-ii",
+          "role": "victorious king",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-caesar-of-shapur-ii",
+          "role": "captive named in the letters",
+          "presence": "mentioned_only"
+        },
+        {
+          "entityId": "place-ctesiphon-of-the-poem",
+          "role": "where he is crowned",
+          "presence": "setting"
+        }
+      ],
+      "telling": "When night drew the hem of day back and the banner of the sun appeared on high, Shapur called a scribe, who asked for pen, ink, musk and silk, and letters were written to every great man, every kingdom and every country. They began with praise of the Maker of the world, whose hand reaches every good and who needs no one’s strength, the creator of time and the teacher of good. Then: the Caesar, who abandoned God’s command and sowed nothing but evil seed in Iran, now wears out his chains in misery, for wisdom did not guide his soul; he has given the crown of Iran back and taken nothing from the world but an evil name, and his army and court are broken by the might of God who showed the way. Every Roman in the cities must have his share of the sword; all of you, seek justice, obey, and renew your pacts in good faith. Camels ran out on every side with the letters of the clear-minded king.\n\nFrom the camp he came to Ctesiphon and sat there in peace with his counsellors. When he had set the crown of his forefathers on his head, he gave thanks to the Creator, the giver of good. Then he ordered a scribe to go to the prison and write down the names of the captives on parchment: they numbered one thousand one hundred and ten, the famous great men of Rum, all of them kin and relations of the Caesar and chief men of Rum. The lord of the world cut off the hands and feet of every one of them who had led the way to evil.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "event-20",
+      "label": "The Caesar’s sentence",
+      "summary": "The Caesar is brought weeping from prison. Shapur reproaches him for sewing a guest into an ass’s hide and demands that he return the captives and the wealth, rebuild what he ruined, pay ten Romans for every Iranian killed and replant the felled trees; then he has his ears slit and a halter put through his nose, and sends him back in chains.",
+      "order": 20,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-zolaktaf-s11"
+      ],
+      "spoilerLevel": 4,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-shapur-ii",
+          "role": "king who passes sentence",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-caesar-of-shapur-ii",
+          "role": "captive ruler",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "object-ass-skin",
+          "role": "the hide he recalls",
+          "presence": "object_in_selected_scenes"
+        },
+        {
+          "entityId": "place-ctesiphon-of-the-poem",
+          "role": "the court",
+          "presence": "setting"
+        }
+      ],
+      "telling": "He ordered the Caesar of Rum, the lord of that land, to be brought, and the guard went and dragged him out of the prison like a man without his senses. When the wretched man saw Shapur’s face, tears ran down his cheeks; he rubbed his face on the ground, called down blessings on the crown and the throne, swept the earth with his lashes and joined his hair and face with the dust. The king said to him: you who are evil through and through, a Christian and an enemy of God, who call one who has no partner a son; you know nothing but lies. If you are a Caesar, where are your shame and your judgement? Why did you bind me in an ass’s skin and throw greatness into the dust? I came to your feast like a merchant, not to war with drums and army; you sew your guest into an ass’s skin and then turn on Iran with an army. Now you will see the war of real men, so that after this you will never seek battle with Iran.\n\nThe Caesar said: king, who can escape God’s command? Fortune took wisdom from me and made my soul the hireling of the demon. If you repay evil with good, you will become a tale in the world whose name never grows old, and all your wishes will come true by your manliness. If I am granted my life, treasure and dinars will be cheap in my eyes, and I will be a servant at your door, seeking nothing but the adornment of your court. The king said: worthless evil man, why did you turn this land upside down? Now I will have back from you every captive you took from Iran, and all the wealth you carried off to Rum you will bring back from your own house to this proud army. Every place in Iran that is ruined and has become a den of leopards and lions you will rebuild with your own dinars, and so meet the reward of your deeds. For every Iranian you killed you will pay ten from Rum, men of the Caesar’s race, giving your soul as pledge to the pact. Every tree you cut down in Iran you will plant again and pull down walls, that the anger in hearts may perhaps grow less. Now I will bind you with a chain, not, as you pleased, with the skins of asses; but if you do not do all I have said, your hide will be torn from you from head to foot.\n\nHe slit the Caesar’s two ears with a dagger into two points and pierced his nose through in one place, and put a halter through his nose, remembering that ass’s skin. He set two heavy fetters on his feet, and the guard took him back to his place.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "event-21",
+      "label": "Into Rum",
+      "summary": "Shapur marches to the border of Rum, killing and burning. Yanus, the Caesar’s young brother, urged by their mother, comes out with a great cross and an army, but flees before Shapur’s charge; Shapur slaughters the Romans and burns their crosses, and the Romans curse their Caesar.",
+      "order": 21,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-zolaktaf-s12"
+      ],
+      "spoilerLevel": 4,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-shapur-ii",
+          "role": "avenging king",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-yanus",
+          "role": "brother who seeks revenge and flees",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-caesar-of-shapur-ii",
+          "role": "captive brother, cursed by his people",
+          "presence": "mentioned_only"
+        },
+        {
+          "entityId": "place-rum-of-the-poem",
+          "role": "land invaded",
+          "presence": "setting"
+        }
+      ],
+      "telling": "The hall of review and the rolls of the army were set in order and the keys of the treasuries brought. When the pay was given the army gathered, its head full of vengeance and its heart full of pride, and Shapur marched from Iran to the border of Rum. Whoever was in that land they killed, and burned their houses, and set a world alight with fire. When news came from Iran to Rum that the flourishing land had been laid waste and the famous Caesar taken in the dark night in the line of battle, all Rum wept and burned at the name of Shapur, and everyone said that it was the Caesar, that unmanly man, who had brought this evil about.\n\nThe Caesar had a brother, a young man named Yanus, world-seeking, generous and glad, whose father was dead and whose mother was living. An army gathered at his door, and his warlike mother gave out money and told him to seek revenge for his brother: do you not see that an army has come from Iran? When Yanus heard this he boiled up and said that a brother’s blood should not be hidden. He beat the drums and brought out the cross, a great cross, and a fearsome army.\n\nWhen the two armies came face to face, the men of vengeance grew restless; lines were drawn up and a shout rose, and Yanus ran forward at their head. A cloud of black dust rose so that eyes lost the way; on one side of the army was a mountain, and on the other a great water. So it went until the sun grew yellow, the dust of battle rising on every side, and they killed so many that the face of the earth turned iron with the mail of the slain. Then Shapur drove his army from the centre and called up the chosen men of his left and right; when the king warmed his horse with his nobles, the earth shook and the army writhed. He charged the army of the Romans, and Yanus knew that he could not stand against the king and fled with his army.\n\nThe warrior Shapur galloped after him, and his dust took the light from the air. In every place he raised a heap of the dead and soaked the grass with brains; he killed so many of the army of Rum that a whole plain was heads without feet or backs. No army or cross was left on the plain, and no cross or bishop in the fortresses. He took so much plunder everywhere that the army marvelled, and he gave it all to the troops, keeping for himself only the Caesar’s treasure, since he had suffered pain at his hands. The army of Rum gathered and told tales of their Caesar: may we never again have such a lord, may there be no name of Caesar in Rum. No altar was left in Rum, no cross, no Messiah and no robe; the girdle of the priest was burned, and the crosses and the archbishops set on fire.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "event-22",
+      "label": "Baranush asks for mercy",
+      "summary": "The army of Rum makes Baranush, a wise man of the Caesars’ line, their ruler. He writes to Shapur, recalling the old feuds already avenged and asking him to spare Rum; Shapur, moved, answers that he grants quarter and bids Baranush come to him with his philosophers.",
+      "order": 22,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-zolaktaf-s13"
+      ],
+      "spoilerLevel": 4,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-baranush",
+          "role": "new ruler who asks for mercy",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-shapur-ii",
+          "role": "king who grants quarter",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-caesar-of-shapur-ii",
+          "role": "the ruler in chains",
+          "presence": "mentioned_only"
+        },
+        {
+          "entityId": "place-rum-of-the-poem",
+          "role": "the land that sues for peace",
+          "presence": "setting"
+        }
+      ],
+      "telling": "There was a man of the stock of chiefs, of the seed of the famous Caesars, named Baranush, a wise man with a guarded tongue and mind. The army said to him: you be Caesar, lord of this army and land; the troops will listen to your words; light up the crown and adorn the throne. They set up an ivory throne, Baranush sat on it with the crown on his head, and all the Romans praised him.\n\nBaranush sat and thought about Rum and the field of war, and knew that harm would come to him from the high king. He chose an envoy of judgement and modesty who spoke wisdom softly, a great and experienced scribe, sat him beside him and told him his subtle thoughts. He wrote a letter full of praise: may your crown endure for ever and all great men be your servants. You know that great men hold plunder and the shedding of innocent blood to be evil, in Iran and in Rum alike. If this is the vengeance of Iraj, Manuchehr took it long ago in manly fashion; Salm is now dust and the earth is clean of Tur. If it is the vengeance of Dara on Eskandar, his own two ministers killed him, and fortune turned from the other. If your anger is for the Caesar, he wears out your chains in your prison; Rum should not be ruined, for there has never been another land like it. If you wished to plunder and kill, all Rum is now without hand or foot, and its women and children are your captives, their hearts wounded by your swords and arrows. It is time to lessen your vengeance and anger and close your eyes on what is past; let all our wealth be your ransom, since this vengeance wears away lives. Be glad of heart and do not burn so many cities; the Maker of the world does not approve of a lord of the world who seeks vengeance through injustice.\n\nThe letter was sealed with the Caesar’s seal and the wise envoy brought it to Shapur. When the famous letter was read, the king forgave; his eyes filled with tears and his warrior brows knitted. He wrote an answer at once, recounting all that had passed, fair and foul: who was it that sewed a guest into an ass’s skin and lit the market of old vengeance? If you are wise, rise and come to me yourself, with your philosophers of pure judgement; since I have given you quarter I will make no war on you, and I will open this narrow road for you. The envoy went back with the answer and told him every word.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "event-23",
+      "label": "The peace with Rum",
+      "summary": "Baranush sends a hundred nobles with treasure, who come bareheaded before Shapur. Shapur demands a great tribute three times a year and the city of Nasibin; Baranush accepts, a pact is written, and Shapur returns gladly to Estakhr in Pars.",
+      "order": 23,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-zolaktaf-s14"
+      ],
+      "spoilerLevel": 4,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-baranush",
+          "role": "ruler who accepts the tribute",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-shapur-ii",
+          "role": "king who sets the terms",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "place-nasibin-of-the-poem",
+          "role": "city claimed by the king",
+          "presence": "setting"
+        },
+        {
+          "entityId": "place-estakhr",
+          "role": "where the king returns",
+          "presence": "setting"
+        },
+        {
+          "entityId": "place-pars",
+          "role": "land of Estakhr",
+          "presence": "setting"
+        }
+      ],
+      "telling": "When Baranush saw the answer to his letter, his pure heart leapt for joy. He ordered a hundred famous men of Rum to go from that land, and they loaded sixty ass-loads of silver, with jewels and robes for riding, and a treasure of thirty thousand dinars for scattering was brought from every side. All the great men came to the king bareheaded, without caps, and poured the dinars before him and spread out their old gold. Shapur forgave them, spoke kindly to them and seated them each by his rank.\n\nHe said to Baranush: many unjust and ill-omened men came from the land of Rum, and every city in the land of Iran is now a thicket of thorns; I want compensation for what was ruined and became a den of leopards and lions. Baranush said: tell me what is needed; since you have given quarter, do not turn your face away. The great king answered: if you want me to forgive every sin, you must pay Roman dinars three times a year, thousands upon thousands; and Nasibin must be mine, if my vengeance is to come to an end. Baranush said: Iran is yours, and Nasibin and the plain of the brave; I accept this rich tribute and toll, for we have no strength against your vengeance and anger.\n\nThey wrote a pact from King Shapur that he would not afterwards lead an army out of Iran against Rum except in a worthy and gracious cause from which Rum would suffer no loss. Then he sent them off with honour and raised the heads of the famous men. When they had gone, he led his army away, calling often on the Maker of the world, and went gladly to Estakhr in Pars, for Estakhr was the pride of Pars on earth.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "event-24",
+      "label": "The rising of Nasibin",
+      "summary": "The people of Nasibin, unwilling to come under a king of the faith of Zardosht, take up arms. Shapur, angered at the faith of the Messiah, sends an army that besieges the city for a week until it asks for quarter, and he pardons them.",
+      "order": 24,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-zolaktaf-s14"
+      ],
+      "spoilerLevel": 4,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-shapur-ii",
+          "role": "king whose rule is refused",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "place-nasibin-of-the-poem",
+          "role": "city that rises",
+          "presence": "setting"
+        }
+      ],
+      "telling": "When the people of Nasibin heard the news, they all hurried to make war, saying: we do not want King Shapur to take Nasibin and bring his army; he does not hold the faith of the Messiah as true, his creed is that of Zardosht, of the Zand and the Avesta; when he comes he will not heed our words, and we do not want the Avesta and the old faith. Those who had been under rose above, and every townsman mounted his saddle in anger.\n\nWhen word came to King Shapur that in Nasibin they had refused him entry, the king was enraged at the faith of the Messiah and sent a numberless army on the road, saying that the faith of a prophet whom the Jews killed is not worthy of praise. The army went like dust, riders and lions of the day of battle; for a week they fought there, and the city was hard pressed by the fighting. They killed many of its chiefs and put heavy chains on the living, until all of them asked for quarter and wrote a letter to the king. The famous king forgave them and ordered his army to return.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "event-25",
+      "label": "Rewards and the end of the Caesar",
+      "summary": "Called the victorious king, Shapur names the young woman who freed him Delafruz-e Farrokh-pey and makes her dearest of his beloved, and sends the gardener home rich. The Caesar hands over his treasure and dies in his chains; Shapur sends his body to Rum in a coffin and reflects on the end that awaits all.",
+      "order": 25,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-zolaktaf-s14"
+      ],
+      "spoilerLevel": 4,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-shapur-ii",
+          "role": "victorious king",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-handmaiden",
+          "role": "woman he honours",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-gardener",
+          "role": "host he rewards",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-caesar-of-shapur-ii",
+          "role": "captive who dies in chains",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "place-rum-of-the-poem",
+          "role": "where the coffin is sent",
+          "presence": "setting"
+        }
+      ],
+      "telling": "He took a famous man from every country and ruled the world as he wished; they called him Piruz Shah, the victorious king, and he lived for a while with his crown and throne. The girl who had freed him and brought him to that power he named Delafruz-e Farrokh-pey, and made her the dearest of his beautiful ones. To the gardener he gave much wealth, and sent him off well provided.\n\nThe Caesar remained in prison and in chains, in misery and shame and under the lash. All the treasure he had in Rum, gathered with toil from every side, he brought and gave entirely to Shapur, and lived for a while with sighing lips. In the end he died in his chains and his prison and left the royal cap to another. King Shapur sent him to Rum in a coffin, with musk and a cap upon his head, and said: this is the end of us all; I do not know where our rest will be. One man is all greed and folly, another wise and glorious; the days of this one and of that one both pass, and happy is he who does not give the world over to evil.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "event-26",
+      "label": "Cities for the captives",
+      "summary": "Shapur builds cities for his captives: Khorram-abad in the land of the Khuzis, where the men whose hands he cut off are given land and a robe each new year; Piruz Shapur in Sham; and in Ahvaz a city with a palace and a hospital called the Lair of the Captives.",
+      "order": 26,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-zolaktaf-s14"
+      ],
+      "spoilerLevel": 4,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-shapur-ii",
+          "role": "founder of the cities",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "place-khuzistan-of-the-poem",
+          "role": "land of the first city",
+          "presence": "setting"
+        },
+        {
+          "entityId": "place-khorram-abad",
+          "role": "first city",
+          "presence": "setting"
+        },
+        {
+          "entityId": "place-sham-of-the-poem",
+          "role": "land of the second city",
+          "presence": "setting"
+        },
+        {
+          "entityId": "place-ahvaz",
+          "role": "third city",
+          "presence": "setting"
+        }
+      ],
+      "telling": "He set his foot on the throne of the Kayanians and was lord of the world for a while. After that he sent much, of profit and of loss, to the land of the Khuzis and built a city there for the captives, enriching the world from that land; Khorram-abad was the city’s name. Whoever had lost his hand to him before was given his seat in that land; its fields and dwellings were all his own, and at every new year he received a robe of honour.\n\nHe built another city in Sham and named it Piruz Shapur, and the third city he built in Ahvaz, with a palace and a hospital inside it; they named it the Lair of the Captives, and there the captives found sleep and their desire.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "event-27",
+      "label": "Mani’s claim",
+      "summary": "Fifty years into Shapur’s reign, Mani, a proud and eloquent painter from Chin, comes to court claiming that his painting makes him a prophet above all others. Shapur grows suspicious and calls the mobads, who say Mani is no match for the chief priest.",
+      "order": 27,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-zolaktaf-s15"
+      ],
+      "spoilerLevel": 5,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-mani",
+          "role": "claimant to prophecy",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-shapur-ii",
+          "role": "doubting king",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-chief-priest-of-shapur-ii",
+          "role": "the priest the mobads name",
+          "presence": "mentioned_only"
+        },
+        {
+          "entityId": "place-chin",
+          "role": "land he comes from",
+          "presence": "setting"
+        }
+      ],
+      "telling": "Fifty years of his kingship passed, and in his time he had no equal. Then an eloquent man came from Chin, a painter such as the earth had never seen, who had won what he wanted by his skill of hand: a proud man named Mani. By my painting, he said, I am a prophet, higher than all the bringers of faith in the world. He came from Chin to Shapur, asked for audience and sought the king’s help for his prophethood.\n\nThe man of ready tongue spoke, and the lord of the world grew suspicious of his words. Quick-tempered, he called the mobads and spoke at length with them: this Chinese man with his skilled tongue has made me doubt his faith; speak with him and hear what he says, and perhaps you will believe his words. They said: this worshipper of images is not of the measure of the chief priest; hear him a while, then call the chief priest; when he sees him, how will he open his mouth?",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "event-28",
+      "label": "The debate and the death of Mani",
+      "summary": "The chief priest argues that God, maker of the heavens, of light and darkness, is one and beyond time and place, and that a painting proves nothing; Mani falls silent. Shapur, enraged, has him flayed and his skin stuffed with straw and hung at the city gate and by the hospital wall.",
+      "order": 28,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-zolaktaf-s15"
+      ],
+      "spoilerLevel": 5,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-chief-priest-of-shapur-ii",
+          "role": "priest who wins the debate",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-mani",
+          "role": "silenced claimant",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-shapur-ii",
+          "role": "king who orders his death",
+          "presence": "acts_in_selected_scenes"
+        }
+      ],
+      "telling": "The king ordered the mobad to come before him, and he spoke with Mani beyond all measure, until Mani faltered in the middle of his words before the speech of the mobad of the old faith. The mobad said: worshipper of images, why have you rashly raised your hand against God? He who made the high heaven and placed space and time in it, in whom light and darkness lie, whose substance is above every substance, made night and day and the turning sky, from which come your shelter and your harm; all of it is the work of the Maker alone, and none but he can make what he has made. Why do you believe in the proof of a picture and not heed the counsel of those who brought the faith? All things have mates and peers, but God is one, and your part is only to serve. If you could make this painted thing move, then you might argue from the thing that moves; do you not know that such proof is of no use, and nobody holds it firm?\n\nIf Ahriman were the mate of God, the dark night would be as bright as smiling day; night and day would be equal all the year, never growing nor shrinking. The Maker of the world does not fit into thought, for he is higher than time and place; these are the words of madmen and nothing more, and no one will stand with you in them. He said much else besides, joined with knowledge and humanity, and Mani was left speechless before his words; his flourishing market withered.\n\nThen the king was enraged with Mani, and the turning of his days grew narrow for him. He ordered him carried off and driven from the court in disgrace, saying: this worshipper of images has no place in the house; since the turmoil and peace of the world are with him, his skin must be stripped from head to foot and stuffed with straw, so that no one seeks this rank again. They hung it at the gate of the city and again before the wall of the hospital, and the whole world called down blessings on the king and scattered dust on the slain man.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "event-29",
+      "label": "The crown entrusted to Ardashir",
+      "summary": "With no enemy left and his years past seventy, Shapur calls his younger brother Ardashir. Because his own son Shapur is still a child, he makes Ardashir swear before the nobles to hand the kingdom to the boy when he is grown, and gives him the crown and the royal seal.",
+      "order": 29,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-zolaktaf-s16"
+      ],
+      "spoilerLevel": 5,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-shapur-ii",
+          "role": "old king who hands on his crown",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-ardashir-ii",
+          "role": "brother who takes the crown under oath",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-shapur-iii",
+          "role": "young son for whom the throne is kept",
+          "presence": "mentioned_only"
+        }
+      ],
+      "telling": "Such were Shapur’s days that nobody saw a thorn among the roses of the garden. By his justice, his judgement and his purpose, by his great striving, his wars and his stratagems, no enemy was left to him in any land, and evil had no seat in the world. When he had lost hope of the high sky and his years had passed seventy, he ordered a scribe to come before him, and with him Ardashir: a young man who was his younger brother, on whose head justice and wisdom were the crown, Ardashir the young, strong and wise in gain and loss. Shapur had a little son named Shapur, who had not yet come into his own in the world.\n\nThe king said to Ardashir: brave and nimble rider, if you will make a pact of justice with me and give your tongue as pledge to it, that when my son reaches manhood and the age of courage and valour you will hand over to him throne, treasure and army and be his well-wishing minister, then I will entrust this royal crown to you and leave you the treasure and the army. Ardashir accepted this before the great men and before the scribe: when his child reaches manhood and is worthy of the diadem and the royal crown, I will hand all the kingdom to him and do nothing but wish him well. When Shapur heard this before the nobles, he gave him the diadem and the seal of kings.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "event-30",
+      "label": "The last counsel",
+      "summary": "Shapur counsels Ardashir on just kingship: an unjust king ruins the world and is cursed after death, while a just and generous king who keeps his army and treasury in order is blessed. Ardashir weeps; after writing his counsel Shapur lives one more year and dies.",
+      "order": 30,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-zolaktaf-s16"
+      ],
+      "spoilerLevel": 5,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-shapur-ii",
+          "role": "dying king who gives counsel",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-ardashir-ii",
+          "role": "brother who hears and weeps",
+          "presence": "acts_in_selected_scenes"
+        }
+      ],
+      "telling": "Then the king said to Ardashir: do not take the work of the world lightly. Know, brother, that an unjust king does not guard the foundations of kingship; he rejoices in heaping up treasure, and his pride is in his greed. Happy is the just and God-fearing king of whom the subject is glad, who grows greater by justice and giving and leads the world in this way, who guards his country from enemies and raises his head and crown into the clouds, who fills his treasury by justice and peace and drives pain from hearts by his gifts, who lets the sinner’s sin pass and keeps to the way of humanity. Whoever seeks these virtues needs wisdom, prudence and sound judgement; a king cannot do without wisdom, nor without the teaching of young and old. Heart and mind are the two kings of the body and the rest of it is their army; when they are fouled and hopeless, the soul is confused, as an army cannot live when its king has no champion, and a body without a soul falls to the dust. So it is with an unjust king: the world is soon turned upside down by him, he is cursed after his death and his name is the faithless king.\n\nKnow too, brother, what the wise man asks of a king. First, that he be victorious and not turn his face from the enemy in time of war; then, that he keep his army with justice and know the worth of men of good birth; and that he not keep the door of his treasury shut tight against those under him and those who serve him, but let the tree drop its fruit from the branch. A kingdom needs an army, and the army keeps watch over the treasury; if you keep your treasury flourishing with justice, you will be glad of your treasure and your army glad of you. Keep your weapons in good order, for you may need them on a dark night; do not trust too much in those who guard you, and when you feel safe, set your affairs straight. In the end death will come to you without doubt, whether you are dark or the lamp of the world.\n\nWhen his brother heard this he wept a while. After writing his counsel Shapur lived one year, then went his way, and these words remained as a memorial. Do not sow the seed of greed in the world, says the poet, for your day too will pass in a moment, and the enemy will eat what you toiled so hard to gather.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    }
+  ],
+  "media": []
+}

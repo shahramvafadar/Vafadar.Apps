@@ -898,12 +898,17 @@
         "src-ganjoor-index"
       ],
       "spoilerLevel": 0,
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
       "scope": {
         "kind": "work_structure",
         "storyId": "story-reign-yazdegerd-i",
         "eventIds": [],
         "calendarPeriod": null
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
       }
     },
     {
@@ -918,10 +923,15 @@
         "src-golha-ferdowsi"
       ],
       "spoilerLevel": 0,
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
       "scope": {
         "kind": "outside_the_story",
         "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
       }
     },
     {
@@ -935,7 +945,7 @@
         "src-ganjoor-nekookar-s01"
       ],
       "spoilerLevel": 0,
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
       "scope": {
         "kind": "relationship_revealed_in_beat",
         "storyId": "story-reign-yazdegerd-i",
@@ -944,6 +954,11 @@
         ],
         "calendarPeriod": null,
         "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
       }
     },
     {
@@ -957,7 +972,7 @@
         "src-ganjoor-nekookar-s01"
       ],
       "spoilerLevel": 0,
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
       "scope": {
         "kind": "relationship_revealed_in_beat",
         "storyId": "story-reign-yazdegerd-i",
@@ -966,6 +981,11 @@
         ],
         "calendarPeriod": null,
         "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
       }
     },
     {
@@ -979,7 +999,7 @@
         "src-ganjoor-nekookar-s01"
       ],
       "spoilerLevel": 0,
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
       "scope": {
         "kind": "relationship_revealed_in_beat",
         "storyId": "story-reign-yazdegerd-i",
@@ -988,6 +1008,11 @@
         ],
         "calendarPeriod": null,
         "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
       }
     },
     {
@@ -1002,7 +1027,7 @@
         "src-ganjoor-shapoor3-s01"
       ],
       "spoilerLevel": 0,
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
       "scope": {
         "kind": "relationship_revealed_in_beat",
         "storyId": "story-reign-yazdegerd-i",
@@ -1011,6 +1036,11 @@
         ],
         "calendarPeriod": null,
         "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
       }
     },
     {
@@ -1024,7 +1054,7 @@
         "src-ganjoor-shapoor3-s01"
       ],
       "spoilerLevel": 0,
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
       "scope": {
         "kind": "relationship_revealed_in_beat",
         "storyId": "story-reign-yazdegerd-i",
@@ -1033,6 +1063,11 @@
         ],
         "calendarPeriod": null,
         "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
       }
     },
     {
@@ -1046,7 +1081,7 @@
         "src-ganjoor-bahpoor-s01"
       ],
       "spoilerLevel": 0,
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
       "scope": {
         "kind": "relationship_revealed_in_beat",
         "storyId": "story-reign-yazdegerd-i",
@@ -1055,6 +1090,11 @@
         ],
         "calendarPeriod": null,
         "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
       }
     },
     {
@@ -1068,7 +1108,7 @@
         "src-ganjoor-bahpoor-s01"
       ],
       "spoilerLevel": 0,
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
       "scope": {
         "kind": "relationship_revealed_in_beat",
         "storyId": "story-reign-yazdegerd-i",
@@ -1077,6 +1117,11 @@
         ],
         "calendarPeriod": null,
         "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
       }
     },
     {
@@ -1090,7 +1135,7 @@
         "src-ganjoor-bahpoor-s01"
       ],
       "spoilerLevel": 0,
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
       "scope": {
         "kind": "relationship_revealed_in_beat",
         "storyId": "story-reign-yazdegerd-i",
@@ -1099,6 +1144,11 @@
         ],
         "calendarPeriod": null,
         "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
       }
     },
     {
@@ -1113,7 +1163,7 @@
         "src-ganjoor-bezehgar-s01"
       ],
       "spoilerLevel": 1,
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
       "scope": {
         "kind": "relationship_revealed_in_beat",
         "storyId": "story-reign-yazdegerd-i",
@@ -1122,6 +1172,11 @@
         ],
         "calendarPeriod": null,
         "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
       }
     },
     {
@@ -1135,7 +1190,7 @@
         "src-ganjoor-bezehgar-s01"
       ],
       "spoilerLevel": 1,
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
       "scope": {
         "kind": "relationship_revealed_in_beat",
         "storyId": "story-reign-yazdegerd-i",
@@ -1144,6 +1199,11 @@
         ],
         "calendarPeriod": null,
         "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
       }
     },
     {
@@ -1157,7 +1217,7 @@
         "src-ganjoor-bezehgar-s02"
       ],
       "spoilerLevel": 1,
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
       "scope": {
         "kind": "relationship_revealed_in_beat",
         "storyId": "story-reign-yazdegerd-i",
@@ -1166,6 +1226,11 @@
         ],
         "calendarPeriod": null,
         "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
       }
     },
     {
@@ -1179,7 +1244,7 @@
         "src-ganjoor-bezehgar-s03"
       ],
       "spoilerLevel": 1,
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
       "scope": {
         "kind": "relationship_revealed_in_beat",
         "storyId": "story-reign-yazdegerd-i",
@@ -1188,6 +1253,11 @@
         ],
         "calendarPeriod": null,
         "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
       }
     },
     {
@@ -1201,7 +1271,7 @@
         "src-ganjoor-bezehgar-s03"
       ],
       "spoilerLevel": 1,
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
       "scope": {
         "kind": "relationship_revealed_in_beat",
         "storyId": "story-reign-yazdegerd-i",
@@ -1210,6 +1280,11 @@
         ],
         "calendarPeriod": null,
         "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
       }
     },
     {
@@ -1223,7 +1298,7 @@
         "src-ganjoor-bezehgar-s10"
       ],
       "spoilerLevel": 5,
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
       "scope": {
         "kind": "relationship_revealed_in_beat",
         "storyId": "story-reign-yazdegerd-i",
@@ -1232,6 +1307,11 @@
         ],
         "calendarPeriod": null,
         "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
       }
     },
     {
@@ -1245,7 +1325,7 @@
         "src-ganjoor-bezehgar-s15"
       ],
       "spoilerLevel": 7,
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
       "scope": {
         "kind": "relationship_revealed_in_beat",
         "storyId": "story-reign-yazdegerd-i",
@@ -1254,6 +1334,11 @@
         ],
         "calendarPeriod": null,
         "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
       }
     },
     {
@@ -1267,7 +1352,7 @@
         "src-ganjoor-bezehgar-s15"
       ],
       "spoilerLevel": 7,
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
       "scope": {
         "kind": "relationship_revealed_in_beat",
         "storyId": "story-reign-yazdegerd-i",
@@ -1276,6 +1361,11 @@
         ],
         "calendarPeriod": null,
         "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
       }
     },
     {
@@ -1289,7 +1379,7 @@
         "src-ganjoor-bezehgar-s17"
       ],
       "spoilerLevel": 7,
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
       "scope": {
         "kind": "relationship_revealed_in_beat",
         "storyId": "story-reign-yazdegerd-i",
@@ -1298,6 +1388,11 @@
         ],
         "calendarPeriod": null,
         "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
       }
     }
   ],
@@ -1317,7 +1412,7 @@
         "calendarMapping": null,
         "duration": null
       },
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
       "entityAssociations": [
         {
           "entityId": "character-ardashir-ii",
@@ -1340,7 +1435,12 @@
           "presence": "setting"
         }
       ],
-      "telling": "When Ardashir sat on the throne, he set the old seat of Shapur in order, girded himself and called the Iranians before the golden throne. He told them that he wished no one harm under the turning sky: if the world went his way, they would see both his sharpness and his calm, and if it did not, he would go the world’s way.\n\nHis brother, he said, had given the world into his keeping only because his own son was still a child. He blessed the soul of Shapur, who had washed the earth clean of evil-wishers, and promised that when the young Shapur son of Shapur grew tall, he would hand him the throne, the crown and the army, for that was the pact Shapur the king had made. Until then he was only the steward of this throne, a keepsake of the boy’s father. He asked the nobles to remember justice and to keep the old ways.\n\nFor ten years he kept the world in order, ate and gave as he wished, and asked no one for tribute, toll or tax; the throne and crown he held as if for nothing. They called him the Good because under him everyone lived at ease. And when young Shapur came of age for crown and throne, Ardashir gave him that blessed crown and did not turn from his word."
+      "telling": "When Ardashir sat on the throne, he set the old seat of Shapur in order, girded himself and called the Iranians before the golden throne. He told them that he wished no one harm under the turning sky: if the world went his way, they would see both his sharpness and his calm, and if it did not, he would go the world’s way.\n\nHis brother, he said, had given the world into his keeping only because his own son was still a child. He blessed the soul of Shapur, who had washed the earth clean of evil-wishers, and promised that when the young Shapur son of Shapur grew tall, he would hand him the throne, the crown and the army, for that was the pact Shapur the king had made. Until then he was only the steward of this throne, a keepsake of the boy’s father. He asked the nobles to remember justice and to keep the old ways.\n\nFor ten years he kept the world in order, ate and gave as he wished, and asked no one for tribute, toll or tax; the throne and crown he held as if for nothing. They called him the Good because under him everyone lived at ease. And when young Shapur came of age for crown and throne, Ardashir gave him that blessed crown and did not turn from his word.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
     },
     {
       "id": "event-02",
@@ -1357,7 +1457,7 @@
         "calendarMapping": null,
         "duration": null
       },
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
       "entityAssociations": [
         {
           "entityId": "character-shapur-iii",
@@ -1375,7 +1475,12 @@
           "presence": "setting"
         }
       ],
-      "telling": "When Shapur sat in his uncle’s place, some in Iran were glad and some downcast. He spoke to the wise and the mobads: whoever told lies would have no light from him, for greatness stands on good counsel, not on falsehood. He warned them against loving the base, against mocking others, against a loose tongue that loses a man his honour in company, and against greed, which fills the heart with pain; they should listen when a learned man speaks, for knowledge never grows old.\n\nHe told them that men are of four kinds: the generous who give with modesty, those who keep to the middle and are content with what God gives, the base, and the boasters who scatter their wealth for a name. The generous win both worlds, the boaster neither, and the one who keeps to the middle is praised. He wished them God’s help, and they rose and blessed him.\n\nWhen five years and four months had passed, the king went one day to the hunting ground, and the plain filled with cheetahs, hawks and hounds. They pitched his tent for sleep; he ate, drank three cups of royal wine and lay down, and the army scattered. While he slept, a wind rose from the plain such as no one remembers, tore out the tent-pole that had been driven in and struck it on the king’s head. So Shapur the warrior died, and the crown passed to another. The poet adds that it is not for us to search out the secret of the world: such is the turning sky, with young and old alike."
+      "telling": "When Shapur sat in his uncle’s place, some in Iran were glad and some downcast. He spoke to the wise and the mobads: whoever told lies would have no light from him, for greatness stands on good counsel, not on falsehood. He warned them against loving the base, against mocking others, against a loose tongue that loses a man his honour in company, and against greed, which fills the heart with pain; they should listen when a learned man speaks, for knowledge never grows old.\n\nHe told them that men are of four kinds: the generous who give with modesty, those who keep to the middle and are content with what God gives, the base, and the boasters who scatter their wealth for a name. The generous win both worlds, the boaster neither, and the one who keeps to the middle is praised. He wished them God’s help, and they rose and blessed him.\n\nWhen five years and four months had passed, the king went one day to the hunting ground, and the plain filled with cheetahs, hawks and hounds. They pitched his tent for sleep; he ate, drank three cups of royal wine and lay down, and the army scattered. While he slept, a wind rose from the plain such as no one remembers, tore out the tent-pole that had been driven in and struck it on the king’s head. So Shapur the warrior died, and the crown passed to another. The poet adds that it is not for us to search out the secret of the world: such is the turning sky, with young and old alike.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
     },
     {
       "id": "event-03",
@@ -1392,7 +1497,7 @@
         "calendarMapping": null,
         "duration": null
       },
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
       "entityAssociations": [
         {
           "entityId": "character-bahram-iv",
@@ -1415,7 +1520,12 @@
           "presence": "setting"
         }
       ],
-      "telling": "Bahram, wise and worthy, kept mourning for his father for a time. When he sat in the seat of greatness, he spoke from the throne of the kings of kings: a king who fills his treasury by justice will give from it. All knowledge is God’s and we are his servants; he who is able to give and wise should not lock his treasury tight, least of all the lord of crown and throne, and the treasure of words should be scattered too, for knowledge has no bottom.\n\nHe told them to turn to God in good and bad, for whoever knows good and evil as coming from him wins paradise, while whoever chooses desire is left helpless in its grip. His hope, he said, was in God, that he would keep him victorious, and it was better to spread justice in the world than to hoard treasure by injustice: all our labour stays behind, and our treasure goes without doubt to the enemy. Of us only good and bad remain as a keepsake; sow no seed of evil.\n\nWhen the king’s years came to twice seven, the cypress in that garden lay down. He was ill for a long while, and the hearts of his people were full of care. He had no son, only five daughters, and a brother younger than he. To him he suddenly gave the treasury and the army, the royal seal, the throne and the crown, and the young king passed from the world. The poet, at sixty-three, then turns to his own age and asks how long he will speak of wind, and praises the king of his own day."
+      "telling": "Bahram, wise and worthy, kept mourning for his father for a time. When he sat in the seat of greatness, he spoke from the throne of the kings of kings: a king who fills his treasury by justice will give from it. All knowledge is God’s and we are his servants; he who is able to give and wise should not lock his treasury tight, least of all the lord of crown and throne, and the treasure of words should be scattered too, for knowledge has no bottom.\n\nHe told them to turn to God in good and bad, for whoever knows good and evil as coming from him wins paradise, while whoever chooses desire is left helpless in its grip. His hope, he said, was in God, that he would keep him victorious, and it was better to spread justice in the world than to hoard treasure by injustice: all our labour stays behind, and our treasure goes without doubt to the enemy. Of us only good and bad remain as a keepsake; sow no seed of evil.\n\nWhen the king’s years came to twice seven, the cypress in that garden lay down. He was ill for a long while, and the hearts of his people were full of care. He had no son, only five daughters, and a brother younger than he. To him he suddenly gave the treasury and the army, the royal seal, the throne and the crown, and the young king passed from the world. The poet, at sixty-three, then turns to his own age and asks how long he will speak of wind, and praises the king of his own day.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
     },
     {
       "id": "event-04",
@@ -1432,7 +1542,7 @@
         "calendarMapping": null,
         "duration": null
       },
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
       "entityAssociations": [
         {
           "entityId": "character-yazdegerd-i",
@@ -1450,7 +1560,12 @@
           "presence": "setting"
         }
       ],
-      "telling": "When Yazdegerd became king of the world, he gathered the army in from the plain and set his brother’s crown on his head, glad and not glad at that death. He told the great men of the city that whoever wanted a share of his justice should first give praise to God. He would not leave the wicked their wits, he said; whoever sought truth from him would rest from crookedness and want, and his rank would grow; he would take counsel only with the wise, and whoever oppressed the helpless or grew proud on the goods of the poor he would break. Whoever kept clear of his anger would pass quickly from his sight, but the other would find his bed in the dust and an Indian dagger at his neck. Everyone trembled like a willow, for mace and sword were their only hope.\n\nWhen his kingship over the world was settled, his greatness grew and his kindness waned. The wise were worthless to him and all the customs of kingship idle; marchlords, champions, chiefs and learned mobads were as wind to him. His dark soul turned to cruelty, love and justice were wiped from it, and he answered no request. No one had a place with him, and he punished every fault to its depth.\n\nThose who served at his door, who had added to his fortune and his crown, made a pact among themselves never to speak of what went on in that land; all were sick with fear of the king of kings. When envoys came from the road, or people under his rule came crying for justice, the minister hurried to meet them with warm words and a soft voice, and sent them on their way politely: the king, he said, was not at his business and there was no way for them to see him, but he had told the king what they asked, and by his command the matter had been set right."
+      "telling": "When Yazdegerd became king of the world, he gathered the army in from the plain and set his brother’s crown on his head, glad and not glad at that death. He told the great men of the city that whoever wanted a share of his justice should first give praise to God. He would not leave the wicked their wits, he said; whoever sought truth from him would rest from crookedness and want, and his rank would grow; he would take counsel only with the wise, and whoever oppressed the helpless or grew proud on the goods of the poor he would break. Whoever kept clear of his anger would pass quickly from his sight, but the other would find his bed in the dust and an Indian dagger at his neck. Everyone trembled like a willow, for mace and sword were their only hope.\n\nWhen his kingship over the world was settled, his greatness grew and his kindness waned. The wise were worthless to him and all the customs of kingship idle; marchlords, champions, chiefs and learned mobads were as wind to him. His dark soul turned to cruelty, love and justice were wiped from it, and he answered no request. No one had a place with him, and he punished every fault to its depth.\n\nThose who served at his door, who had added to his fortune and his crown, made a pact among themselves never to speak of what went on in that land; all were sick with fear of the king of kings. When envoys came from the road, or people under his rule came crying for justice, the minister hurried to meet them with warm words and a soft voice, and sent them on their way politely: the king, he said, was not at his business and there was no way for them to see him, but he had told the king what they asked, and by his command the matter had been set right.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
     },
     {
       "id": "event-05",
@@ -1468,7 +1583,7 @@
         "calendarMapping": null,
         "duration": null
       },
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
       "entityAssociations": [
         {
           "entityId": "character-bahram-v",
@@ -1511,7 +1626,12 @@
           "presence": "setting"
         }
       ],
-      "telling": "Seven years of the reign had passed, and all the mobads were in pain and distress from the king. At the turn of the eighth year, in the month of Farvardin, on the day of Hormozd, a child was born to him under a fortunate star, and the father at once named him Bahram. There were star-readers at the door; one, rich in learning and grace, was the chief of the Indians, named Sorush, and another a Persian named Hushyar, who held the sky in check with his knowledge. They looked at the stars with the astrolabe and the Roman tables and found that the child would be a king in the world, ruler of the seven climes, glad of heart and pure. The king rejoiced and gave them royal jewels.\n\nWhen they had gone, the chiefs, the mobad and the king’s minister sat together and sought a way: if this child did not take his father’s nature, he would become a just king; if he did, he would turn the whole land upside down. They went to the king and told him that the child was high-minded and beyond reproach, that the world would be under his command, and that he should be sent where there was knowledge, to a worthy foster-parent whom the land would praise. Yazdegerd sent envoys to Rum, to India, to Chin and to every land, and one went to the Arabs, to find someone to raise Bahram. From every country came a learned, well-travelled mobad, and Noman and Monzer came by night with many great men of the Arabs.\n\nWhen they had gathered in Pars before the crowned king, each said he was his servant. Monzer said: we are riders and warriors who throw down horses, no one reads the stars as we do, and our hearts are full of love for the king; we are all servants of your son. Yazdegerd listened, weighed the end against the beginning and gave him the precious Bahram. He had a robe of honour made for him, called for the horse of the king of Yemen, and from the palace to the plain there passed camels, horses, litters and countless servants and nurses, with the market dressed for the road from the gate to the king’s door. When Monzer came to the city of Yemen, men and women went out to meet him."
+      "telling": "Seven years of the reign had passed, and all the mobads were in pain and distress from the king. At the turn of the eighth year, in the month of Farvardin, on the day of Hormozd, a child was born to him under a fortunate star, and the father at once named him Bahram. There were star-readers at the door; one, rich in learning and grace, was the chief of the Indians, named Sorush, and another a Persian named Hushyar, who held the sky in check with his knowledge. They looked at the stars with the astrolabe and the Roman tables and found that the child would be a king in the world, ruler of the seven climes, glad of heart and pure. The king rejoiced and gave them royal jewels.\n\nWhen they had gone, the chiefs, the mobad and the king’s minister sat together and sought a way: if this child did not take his father’s nature, he would become a just king; if he did, he would turn the whole land upside down. They went to the king and told him that the child was high-minded and beyond reproach, that the world would be under his command, and that he should be sent where there was knowledge, to a worthy foster-parent whom the land would praise. Yazdegerd sent envoys to Rum, to India, to Chin and to every land, and one went to the Arabs, to find someone to raise Bahram. From every country came a learned, well-travelled mobad, and Noman and Monzer came by night with many great men of the Arabs.\n\nWhen they had gathered in Pars before the crowned king, each said he was his servant. Monzer said: we are riders and warriors who throw down horses, no one reads the stars as we do, and our hearts are full of love for the king; we are all servants of your son. Yazdegerd listened, weighed the end against the beginning and gave him the precious Bahram. He had a robe of honour made for him, called for the horse of the king of Yemen, and from the palace to the plain there passed camels, horses, litters and countless servants and nurses, with the market dressed for the road from the gate to the king’s door. When Monzer came to the city of Yemen, men and women went out to meet him.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
     },
     {
       "id": "event-06",
@@ -1528,7 +1648,7 @@
         "calendarMapping": null,
         "duration": null
       },
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
       "entityAssociations": [
         {
           "entityId": "character-bahram-v",
@@ -1546,7 +1666,12 @@
           "presence": "setting"
         }
       ],
-      "telling": "When Monzer came to his dwelling, he looked first for women of good birth, landed and Arab, rich and of high standing, and chose four of them, two Arabs and two of Persian landed families of the seed of the Kayanians, to nurse the child. They kept him so for four years, until he had had his fill of milk and his shoulders filled out; with difficulty they weaned him, and they held him close and spoiled him.\n\nWhen he was seven, he said to Monzer: do not treat me as a babe at the breast; give me to learned teachers and do not leave me idle. Monzer answered that he did not yet need schooling; when the time came, he would turn to learning, and meanwhile he would not keep him in the palace from his games. Bahram replied: do not think me useless; I have knowledge if not years, though I have not a champion’s shoulders. You have years and less wisdom, and my nature is not as your thought. Whoever looks for the right time does first what must be done; all work done late bears no fruit. Teach me what befits a king, so that I may know what is fitting. Monzer stared at him in amazement and murmured the name of God.\n\nHe sent at once a guide on a camel to Shurestan and found three mobads seeking learning, men of honour there: one to teach him writing and light up his heart, another the keeping of hawks and cheetahs, and the third polo, bow and arrow, and how to wheel the horse left and right in the field against the enemy. Monzer gave the prince into their care, and the boy, who was learning himself, took every skill that reached his ear. When he was three times six, he had become a bold, sun-bright warrior who needed no mobad, no hawk-master and no riding-master, and he asked Monzer to send the teachers home; Monzer gave each of them many gifts, and they left his court glad."
+      "telling": "When Monzer came to his dwelling, he looked first for women of good birth, landed and Arab, rich and of high standing, and chose four of them, two Arabs and two of Persian landed families of the seed of the Kayanians, to nurse the child. They kept him so for four years, until he had had his fill of milk and his shoulders filled out; with difficulty they weaned him, and they held him close and spoiled him.\n\nWhen he was seven, he said to Monzer: do not treat me as a babe at the breast; give me to learned teachers and do not leave me idle. Monzer answered that he did not yet need schooling; when the time came, he would turn to learning, and meanwhile he would not keep him in the palace from his games. Bahram replied: do not think me useless; I have knowledge if not years, though I have not a champion’s shoulders. You have years and less wisdom, and my nature is not as your thought. Whoever looks for the right time does first what must be done; all work done late bears no fruit. Teach me what befits a king, so that I may know what is fitting. Monzer stared at him in amazement and murmured the name of God.\n\nHe sent at once a guide on a camel to Shurestan and found three mobads seeking learning, men of honour there: one to teach him writing and light up his heart, another the keeping of hawks and cheetahs, and the third polo, bow and arrow, and how to wheel the horse left and right in the field against the enemy. Monzer gave the prince into their care, and the boy, who was learning himself, took every skill that reached his ear. When he was three times six, he had become a bold, sun-bright warrior who needed no mobad, no hawk-master and no riding-master, and he asked Monzer to send the teachers home; Monzer gave each of them many gifts, and they left his court glad.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
     },
     {
       "id": "event-07",
@@ -1563,7 +1688,7 @@
         "calendarMapping": null,
         "duration": null
       },
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
       "entityAssociations": [
         {
           "entityId": "character-bahram-v",
@@ -1586,7 +1711,12 @@
           "presence": "setting"
         }
       ],
-      "telling": "Then the prince told Monzer to send for the horses of his spearmen, have them wheeled before him with lance-points flashing, and set a price on those he liked, for he would pay. Monzer answered that his herdsman was at his service and he himself was the master of the herds; why should he buy from the Arabs? Bahram said he wanted a horse he could gallop downhill without looking at the reins, one he could make steady at speed; a horse not yet proven could not be pushed hard.\n\nMonzer told Noman to go and pick from the herds. Noman searched the whole plain and brought a hundred war-horses. Bahram rode out, turned them left and right, and every horse that was the wind’s equal grew wingless under him, until he chose a sorrel, wind-footed and broad-chested, and a bay of another brand, as though a sea-monster had come out of the water, striking fire from its shoes. Monzer paid their price, for their pasture was in the thickets of Kufa, and Bahram cherished the two like a fresh apple sheltered from the wind.\n\nOne day the young man said to Monzer that he kept him without a care, but no heart in the world is without a secret, sorrow turns a man’s face yellow and joy makes him strong; a young man, crowned or champion, finds rest in a woman, through whom faith stands too. Let five or six slave-girls be brought, and perhaps he would choose one or two and one day see a son. Monzer praised him and sent Sa’d the speaker to the dealer’s house; he brought forty Roman girls, and Bahram chose two, tall as cypresses, one a harp-player and the other with cheeks like a tulip, bright as Canopus of Yemen. Monzer paid, and Bahram laughed and gave thanks."
+      "telling": "Then the prince told Monzer to send for the horses of his spearmen, have them wheeled before him with lance-points flashing, and set a price on those he liked, for he would pay. Monzer answered that his herdsman was at his service and he himself was the master of the herds; why should he buy from the Arabs? Bahram said he wanted a horse he could gallop downhill without looking at the reins, one he could make steady at speed; a horse not yet proven could not be pushed hard.\n\nMonzer told Noman to go and pick from the herds. Noman searched the whole plain and brought a hundred war-horses. Bahram rode out, turned them left and right, and every horse that was the wind’s equal grew wingless under him, until he chose a sorrel, wind-footed and broad-chested, and a bay of another brand, as though a sea-monster had come out of the water, striking fire from its shoes. Monzer paid their price, for their pasture was in the thickets of Kufa, and Bahram cherished the two like a fresh apple sheltered from the wind.\n\nOne day the young man said to Monzer that he kept him without a care, but no heart in the world is without a secret, sorrow turns a man’s face yellow and joy makes him strong; a young man, crowned or champion, finds rest in a woman, through whom faith stands too. Let five or six slave-girls be brought, and perhaps he would choose one or two and one day see a son. Monzer praised him and sent Sa’d the speaker to the dealer’s house; he brought forty Roman girls, and Bahram chose two, tall as cypresses, one a harp-player and the other with cheeks like a tulip, bright as Canopus of Yemen. Monzer paid, and Bahram laughed and gave thanks.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
     },
     {
       "id": "event-08",
@@ -1603,7 +1733,7 @@
         "calendarMapping": null,
         "duration": null
       },
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
       "entityAssociations": [
         {
           "entityId": "character-bahram-v",
@@ -1616,7 +1746,12 @@
           "presence": "acts_in_selected_scenes"
         }
       ],
-      "telling": "Polo and the field were all his business, now the blow of the stick, now the hunt. One day he went to the hunting ground alone, with his harp-player, a Roman whose name was Azadeh and whose cheeks were the colour of wine. She was his heart’s ease and his desire, and her name was always on his lips. On hunting days he rode a camel whose back was decked with brocade and from which hung four stirrups, two of gold and two of silver, set with jewels; under his quiver he carried a pellet-bow.\n\nTwo pairs of deer came before him, and the young man said, laughing, to Azadeh: my moon, when I string my bow, which deer would you have me bring down, the young doe or her old mate? She said that men of war do not fight deer: turn that doe into a buck with your arrow and the old buck into a doe; then drive the camel on, and when a deer runs from you, shoot a pellet at its ear so that it lifts its foot to scratch it, and pin head, foot and ear together with one arrowhead, if you would have me call you the light of the world.\n\nBahram strung his bow. With an arrow of two heads he shot off both horns of the running buck, so that it was bare-headed like a doe, and into the doe’s head where horns would grow he shot two arrows, so that she seemed to wear horns. Then he rode at the other pair, shot a pellet into a deer’s ear, and when it scratched with its foot he pinned head, ear and foot together with one arrow. Azadeh, pitying the deer, cried that this was the work of a demon, not of a man. Bahram struck her from the saddle head-first to the ground, drove the camel over her and stained her hands and harp with blood, saying: you brainless harp-player, why did you seek my shame? Had my shot failed, it would have dishonoured my birth. She was trampled under the camel, and after that he took no slave-girl to the hunt."
+      "telling": "Polo and the field were all his business, now the blow of the stick, now the hunt. One day he went to the hunting ground alone, with his harp-player, a Roman whose name was Azadeh and whose cheeks were the colour of wine. She was his heart’s ease and his desire, and her name was always on his lips. On hunting days he rode a camel whose back was decked with brocade and from which hung four stirrups, two of gold and two of silver, set with jewels; under his quiver he carried a pellet-bow.\n\nTwo pairs of deer came before him, and the young man said, laughing, to Azadeh: my moon, when I string my bow, which deer would you have me bring down, the young doe or her old mate? She said that men of war do not fight deer: turn that doe into a buck with your arrow and the old buck into a doe; then drive the camel on, and when a deer runs from you, shoot a pellet at its ear so that it lifts its foot to scratch it, and pin head, foot and ear together with one arrowhead, if you would have me call you the light of the world.\n\nBahram strung his bow. With an arrow of two heads he shot off both horns of the running buck, so that it was bare-headed like a doe, and into the doe’s head where horns would grow he shot two arrows, so that she seemed to wear horns. Then he rode at the other pair, shot a pellet into a deer’s ear, and when it scratched with its foot he pinned head, ear and foot together with one arrow. Azadeh, pitying the deer, cried that this was the work of a demon, not of a man. Bahram struck her from the saddle head-first to the ground, drove the camel over her and stained her hands and harp with blood, saying: you brainless harp-player, why did you seek my shame? Had my shot failed, it would have dishonoured my birth. She was trampled under the camel, and after that he took no slave-girl to the hunt.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
     },
     {
       "id": "event-09",
@@ -1633,7 +1768,7 @@
         "calendarMapping": null,
         "duration": null
       },
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
       "entityAssociations": [
         {
           "entityId": "character-bahram-v",
@@ -1661,7 +1796,12 @@
           "presence": "setting"
         }
       ],
-      "telling": "The next week he went to the hunting ground with a proud company, with cheetah and hawk, and saw before a mountain a lion tearing at the back of an onager. He strung his black bow, notched a three-feathered arrow and shot it through the lion’s back into the onager’s heart, so that the lion lay bleeding above and the onager below. Having killed both, he strode back to his hall with a sword in his fist.\n\nThe week after, Noman and Monzer rode with him to the hunt, and many Arab nobles with them, for Monzer wanted Bahram to show them his horsemanship and strength. They came on a flock of ostriches, each running like a loosed camel. Bahram flew at them like the wind, rubbed his bow laughing, stuck four poplar arrows in his belt and loosed them one by one, splitting the birds’ feathers; when they went to look, each wound was exactly where the others were, not a needle’s breadth apart. Monzer and the spearmen praised him, and Monzer said he rejoiced in him like a rose-bush in bloom.\n\nWhen Monzer reached his palace, he sought many painters in Yemen and had them paint the prince’s shot upon silk: a rider like Bahram, broad of shoulder, on a tall camel, with the pellet-bow, the lion, the deer and the onager, the ostriches on the plain and the arrows, drawn fresh in black pitch. He sent a rider with the picture to the king. When the envoy came to Yazdegerd, the whole army gathered round it; the nobles were astonished and praised Bahram, and from then on, whenever the prince showed his skill, riders hurried to bring the king word of it."
+      "telling": "The next week he went to the hunting ground with a proud company, with cheetah and hawk, and saw before a mountain a lion tearing at the back of an onager. He strung his black bow, notched a three-feathered arrow and shot it through the lion’s back into the onager’s heart, so that the lion lay bleeding above and the onager below. Having killed both, he strode back to his hall with a sword in his fist.\n\nThe week after, Noman and Monzer rode with him to the hunt, and many Arab nobles with them, for Monzer wanted Bahram to show them his horsemanship and strength. They came on a flock of ostriches, each running like a loosed camel. Bahram flew at them like the wind, rubbed his bow laughing, stuck four poplar arrows in his belt and loosed them one by one, splitting the birds’ feathers; when they went to look, each wound was exactly where the others were, not a needle’s breadth apart. Monzer and the spearmen praised him, and Monzer said he rejoiced in him like a rose-bush in bloom.\n\nWhen Monzer reached his palace, he sought many painters in Yemen and had them paint the prince’s shot upon silk: a rider like Bahram, broad of shoulder, on a tall camel, with the pellet-bow, the lion, the deer and the onager, the ostriches on the plain and the arrows, drawn fresh in black pitch. He sent a rider with the picture to the king. When the envoy came to Yazdegerd, the whole army gathered round it; the nobles were astonished and praised Bahram, and from then on, whenever the prince showed his skill, riders hurried to bring the king word of it.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
     },
     {
       "id": "event-10",
@@ -1678,7 +1818,7 @@
         "calendarMapping": null,
         "duration": null
       },
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
       "entityAssociations": [
         {
           "entityId": "character-bahram-v",
@@ -1711,7 +1851,12 @@
           "presence": "setting"
         }
       ],
-      "telling": "The father longed for Bahram, and Bahram told Monzer that however long he stayed with him, the wish to see his father rose in him. Monzer prepared gifts for the king from Yemen, Arab horses with golden harness, Yemeni cloaks and swords and jewels of Aden, and Bahram set out with Noman until they came to the city of Estakhr. When the king heard of his son’s coming, Bahram went to him and bowed before the throne; Yazdegerd marvelled at his grace, his stature and his learning, questioned him kindly and gave him a place near himself. He lodged Noman in the town and gave Bahram a palace fit for him, with servants to wait on him, and day and night Bahram stood in service before his father.\n\nAfter a month Noman wished to go home. The king called him by night and seated him by the throne, and said that Monzer had laboured much in raising the noble Bahram, that the reward was his to give, and that he liked the boy’s ways and the wisdom he saw in him. He gave Noman fifty thousand dinars, royal robes, ten horses with silver and golden bridles and many carpets and fine things, and wrote a fitting letter to Monzer, thanking him and saying he was proud of such a son.\n\nBahram too wrote a letter: things were bad and troubled for him here; this was not what he had hoped of the king; here he was neither a son, nor like a servant, nor like an underling glad at a door. He told Noman in secret all about the king’s crooked ways. Monzer read the king’s letter with joy, but when the scribe read him Bahram’s his face turned yellow, and he wrote back at once: do not turn from your father’s road; be content with him in good and ill, serve and be wise; the ills of the great pass with patience, and such is the will of the turning sky. He sent ten thousand dinars and the slave-girl who had been his heart’s comfort behind the curtain, with ten Arab riders, saying he could not part the king from that bad nature in secret; Bahram was glad, and from then on, by that counsel, served his father day and night."
+      "telling": "The father longed for Bahram, and Bahram told Monzer that however long he stayed with him, the wish to see his father rose in him. Monzer prepared gifts for the king from Yemen, Arab horses with golden harness, Yemeni cloaks and swords and jewels of Aden, and Bahram set out with Noman until they came to the city of Estakhr. When the king heard of his son’s coming, Bahram went to him and bowed before the throne; Yazdegerd marvelled at his grace, his stature and his learning, questioned him kindly and gave him a place near himself. He lodged Noman in the town and gave Bahram a palace fit for him, with servants to wait on him, and day and night Bahram stood in service before his father.\n\nAfter a month Noman wished to go home. The king called him by night and seated him by the throne, and said that Monzer had laboured much in raising the noble Bahram, that the reward was his to give, and that he liked the boy’s ways and the wisdom he saw in him. He gave Noman fifty thousand dinars, royal robes, ten horses with silver and golden bridles and many carpets and fine things, and wrote a fitting letter to Monzer, thanking him and saying he was proud of such a son.\n\nBahram too wrote a letter: things were bad and troubled for him here; this was not what he had hoped of the king; here he was neither a son, nor like a servant, nor like an underling glad at a door. He told Noman in secret all about the king’s crooked ways. Monzer read the king’s letter with joy, but when the scribe read him Bahram’s his face turned yellow, and he wrote back at once: do not turn from your father’s road; be content with him in good and ill, serve and be wise; the ills of the great pass with patience, and such is the will of the turning sky. He sent ten thousand dinars and the slave-girl who had been his heart’s comfort behind the curtain, with ten Arab riders, saying he could not part the king from that bad nature in secret; Bahram was glad, and from then on, by that counsel, served his father day and night.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
     },
     {
       "id": "event-11",
@@ -1728,7 +1873,7 @@
         "calendarMapping": null,
         "duration": null
       },
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
       "entityAssociations": [
         {
           "entityId": "character-bahram-v",
@@ -1766,7 +1911,12 @@
           "presence": "setting"
         }
       ],
-      "telling": "One night at a feast Bahram stood before the king, and as it grew dark sleep came over him on his feet, for he was weary of standing. When his father saw his eyes closed, he shouted in anger and told the executioner to take him away and shut him in his own house as a prison, saying that he should never again see belt or crown and was fit for neither throne nor battle. Bahram stayed in his palace with a wounded heart and did not see his father’s face that year, except at Mehregan, Nowruz and the feast of Sadeh, when he went forward among the ranks.\n\nThen Tinush the Roman came on the road as an envoy to the king with purses, slaves and the tribute of Rum that the Caesar had sent, and the king received him kindly and gave him a fitting place. Bahram sent him a message: the king has been offended by his servant over a small thing, and I am kept from him though guiltless; if you plead for me and he forgives me, perhaps my faded fortune will shine again, and he will send me back to my nurses, for Monzer is better to me than mother and father. Tinush heard and did what he asked; Bahram was freed from that worthless bond, gave much to the poor, called his followers together and rode off through the dark night like the wind, thanking God that they were gone and safe from fear.\n\nWhen he came near the city of Yemen, children, men and women went out to meet him, and Noman and Monzer came with their spearmen; they dismounted, and Bahram told them his sorrow. Monzer wept at his words and asked what the king’s star was. Bahram answered that he wished no one would ever remember that ill-starred man, for he feared that whoever does not walk the road of wisdom will be punished for his deeds. Monzer lodged him where he had been and added kindness to kindness, and Bahram had no work but feasting and the field, giving, and practice for war."
+      "telling": "One night at a feast Bahram stood before the king, and as it grew dark sleep came over him on his feet, for he was weary of standing. When his father saw his eyes closed, he shouted in anger and told the executioner to take him away and shut him in his own house as a prison, saying that he should never again see belt or crown and was fit for neither throne nor battle. Bahram stayed in his palace with a wounded heart and did not see his father’s face that year, except at Mehregan, Nowruz and the feast of Sadeh, when he went forward among the ranks.\n\nThen Tinush the Roman came on the road as an envoy to the king with purses, slaves and the tribute of Rum that the Caesar had sent, and the king received him kindly and gave him a fitting place. Bahram sent him a message: the king has been offended by his servant over a small thing, and I am kept from him though guiltless; if you plead for me and he forgives me, perhaps my faded fortune will shine again, and he will send me back to my nurses, for Monzer is better to me than mother and father. Tinush heard and did what he asked; Bahram was freed from that worthless bond, gave much to the poor, called his followers together and rode off through the dark night like the wind, thanking God that they were gone and safe from fear.\n\nWhen he came near the city of Yemen, children, men and women went out to meet him, and Noman and Monzer came with their spearmen; they dismounted, and Bahram told them his sorrow. Monzer wept at his words and asked what the king’s star was. Bahram answered that he wished no one would ever remember that ill-starred man, for he feared that whoever does not walk the road of wisdom will be punished for his deeds. Monzer lodged him where he had been and added kindness to kindness, and Bahram had no work but feasting and the field, giving, and practice for war.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
     },
     {
       "id": "event-12",
@@ -1783,7 +1933,7 @@
         "calendarMapping": null,
         "duration": null
       },
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
       "entityAssociations": [
         {
           "entityId": "character-yazdegerd-i",
@@ -1806,7 +1956,12 @@
           "presence": "mentioned_only"
         }
       ],
-      "telling": "After that, Yazdegerd’s grief and gladness passed over his son like a wind, and some time went by, the father in Iran and the son in the plain far away. Then Yazdegerd grew anxious about his kingship, gathered the mobads of every country and told the star-readers to look into the stars: when would his death come, where would his helmet grow dark, what would that time be like when the rose of the king withered?\n\nOne star-reader said: may it never be that the king of the world should think of death; but when his fortune is reaped, he will go from here to the spring of Su; he will bring out the army with trumpet and drum and go gladly, as if sightseeing, toward Tus, and there his life will end. If you seek to learn more of this knowledge, know that this secret is behind God’s veil.\n\nWhen the king heard it, he swore by Kharrad Barzin and the yellow sun that he would never see the spring of Su with his eyes, neither in a time of joy nor in a time of anger. Three months more the sky turned, and then the times began to boil with the king’s blood, for when the shepherd turns unjust to his flock, all evils come back on him. One day blood broke from his nose; physicians came from every side, and when one had stopped it with medicine for a week, the next week the blood came again like tears."
+      "telling": "After that, Yazdegerd’s grief and gladness passed over his son like a wind, and some time went by, the father in Iran and the son in the plain far away. Then Yazdegerd grew anxious about his kingship, gathered the mobads of every country and told the star-readers to look into the stars: when would his death come, where would his helmet grow dark, what would that time be like when the rose of the king withered?\n\nOne star-reader said: may it never be that the king of the world should think of death; but when his fortune is reaped, he will go from here to the spring of Su; he will bring out the army with trumpet and drum and go gladly, as if sightseeing, toward Tus, and there his life will end. If you seek to learn more of this knowledge, know that this secret is behind God’s veil.\n\nWhen the king heard it, he swore by Kharrad Barzin and the yellow sun that he would never see the spring of Su with his eyes, neither in a time of joy nor in a time of anger. Three months more the sky turned, and then the times began to boil with the king’s blood, for when the shepherd turns unjust to his flock, all evils come back on him. One day blood broke from his nose; physicians came from every side, and when one had stopped it with medicine for a week, the next week the blood came again like tears.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
     },
     {
       "id": "event-13",
@@ -1823,7 +1978,7 @@
         "calendarMapping": null,
         "duration": null
       },
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
       "entityAssociations": [
         {
           "entityId": "character-yazdegerd-i",
@@ -1851,7 +2006,12 @@
           "presence": "setting"
         }
       ],
-      "telling": "A mobad said to him: king, you have turned from the way of the Lord; you said you would flee the clutch of death, but it comes as the autumn wind comes for the leaf. Your remedy is to go in a litter by the road of Shahd to the spring of Su, pray before pure God and roll in lament on that warm earth, saying: I am a weak servant who set a snare of oaths before my soul; now I have come to you, just judge, to learn where my time is. The king liked this, for it seemed to help his pain. He brought three hundred litters and travelled toward the sea of Shahd, staying day and night in his litter while now and then his nose bled.\n\nWhen he came near the spring of Su, he stepped out of the litter and saw the water. He poured a little of it on his head and remembered God the giver of good; for a while no blood came from his nose, and he ate and rested. Then he grew proud and said: this is how it is; why did I have to sit so long in one place? And as soon as the shepherd of the flock grew arrogant, seeing all good as coming from himself, a grey horse rose out of the water, round-rumped like an onager and short-legged, running and full of rage like a fierce lion, tall, with a sweeping tail, black hooves and raven eyes, foaming at the mouth.\n\nYazdegerd told his nobles to have the army catch it. The herdsman went with ten colt-breakers, a saddle and a long coiled lasso, but they could do nothing, and the king grew angry. He took the saddle and bridle himself and went up to the horse, and it stood so tame that it did not move a foot; it took the bridle from his hand and let him lay the saddle on it. When he had saddled it and drew the girth tight, it did not stir; but when he went behind it to tie up its tail, the stone-hooved horse roared and kicked him with both hooves in the chest, and his head and crown fell into the dust. From earth he came and earth became Yazdegerd. When he was dead, the water-horse went back like dust to that azure spring, its body vanished into the water, and no one in the world had seen such a wonder. A cry went up from the army: king, your time has brought you to Tus. They tore their clothes and poured dust on their heads; the mobad opened his body and filled it with camphor and musk, wrapped it in brocade, and in a golden coffin on a litter of teak the lord of the crown went to Pars."
+      "telling": "A mobad said to him: king, you have turned from the way of the Lord; you said you would flee the clutch of death, but it comes as the autumn wind comes for the leaf. Your remedy is to go in a litter by the road of Shahd to the spring of Su, pray before pure God and roll in lament on that warm earth, saying: I am a weak servant who set a snare of oaths before my soul; now I have come to you, just judge, to learn where my time is. The king liked this, for it seemed to help his pain. He brought three hundred litters and travelled toward the sea of Shahd, staying day and night in his litter while now and then his nose bled.\n\nWhen he came near the spring of Su, he stepped out of the litter and saw the water. He poured a little of it on his head and remembered God the giver of good; for a while no blood came from his nose, and he ate and rested. Then he grew proud and said: this is how it is; why did I have to sit so long in one place? And as soon as the shepherd of the flock grew arrogant, seeing all good as coming from himself, a grey horse rose out of the water, round-rumped like an onager and short-legged, running and full of rage like a fierce lion, tall, with a sweeping tail, black hooves and raven eyes, foaming at the mouth.\n\nYazdegerd told his nobles to have the army catch it. The herdsman went with ten colt-breakers, a saddle and a long coiled lasso, but they could do nothing, and the king grew angry. He took the saddle and bridle himself and went up to the horse, and it stood so tame that it did not move a foot; it took the bridle from his hand and let him lay the saddle on it. When he had saddled it and drew the girth tight, it did not stir; but when he went behind it to tie up its tail, the stone-hooved horse roared and kicked him with both hooves in the chest, and his head and crown fell into the dust. From earth he came and earth became Yazdegerd. When he was dead, the water-horse went back like dust to that azure spring, its body vanished into the water, and no one in the world had seen such a wonder. A cry went up from the army: king, your time has brought you to Tus. They tore their clothes and poured dust on their heads; the mobad opened his body and filled it with camphor and musk, wrapped it in brocade, and in a golden coffin on a litter of teak the lord of the crown went to Pars.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
     },
     {
       "id": "event-14",
@@ -1868,7 +2028,7 @@
         "calendarMapping": null,
         "duration": null
       },
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
       "entityAssociations": [
         {
           "entityId": "character-gushasp-scribe",
@@ -1911,7 +2071,12 @@
           "presence": "setting"
         }
       ],
-      "telling": "When the king of the world went into his tomb, the great men of Iran came weeping, marchlords, mobads and champions and the clear-minded minister, all gathering in Pars at the tomb of Yazdegerd: Gostaham, who killed elephants from horseback, Qaren son of Gushasp, Milad, the marchlord of Pars, Piruz the horse-thrower, and every other great man whom Yazdegerd had held in contempt.\n\nGushasp the scribe spoke: you nobles young and old, since the world was made no one has seen a king like this, who knew nothing but killing, contempt, pain and filling his treasury from the goods of the poor; no one has seen or heard of a fouler king. We want no one of this seed on the throne; we take refuge in God from his dust. Proud Bahram is his son, of his marrow, heart and mind, and he speaks only of Monzer; we want no unjust man on the throne. All the Iranians swore heavy oaths that they would never have anyone of that seed as king of kings, and they rose seeking another king.\n\nWhen news of the king’s death spread among the great, the lords of Alan and Pars, of Biverd and Shegnan in their golden helmets, each said the kingship was his, from earth to the sign of Pisces; the whole world fell into turmoil once the crowned head was lost from the throne. The chiefs, mobads and champions of Iran met in Pars and said: find a generous and just man who will gird himself on this golden throne and calm the times, for the world is a meadow without a lord. There was an old man named Khosrow, generous, clear-hearted and glad, of the seed of the proud and in need of nothing; the warriors gave him the crown and the throne, and the army gathered to him from every side."
+      "telling": "When the king of the world went into his tomb, the great men of Iran came weeping, marchlords, mobads and champions and the clear-minded minister, all gathering in Pars at the tomb of Yazdegerd: Gostaham, who killed elephants from horseback, Qaren son of Gushasp, Milad, the marchlord of Pars, Piruz the horse-thrower, and every other great man whom Yazdegerd had held in contempt.\n\nGushasp the scribe spoke: you nobles young and old, since the world was made no one has seen a king like this, who knew nothing but killing, contempt, pain and filling his treasury from the goods of the poor; no one has seen or heard of a fouler king. We want no one of this seed on the throne; we take refuge in God from his dust. Proud Bahram is his son, of his marrow, heart and mind, and he speaks only of Monzer; we want no unjust man on the throne. All the Iranians swore heavy oaths that they would never have anyone of that seed as king of kings, and they rose seeking another king.\n\nWhen news of the king’s death spread among the great, the lords of Alan and Pars, of Biverd and Shegnan in their golden helmets, each said the kingship was his, from earth to the sign of Pisces; the whole world fell into turmoil once the crowned head was lost from the throne. The chiefs, mobads and champions of Iran met in Pars and said: find a generous and just man who will gird himself on this golden throne and calm the times, for the world is a meadow without a lord. There was an old man named Khosrow, generous, clear-hearted and glad, of the seed of the proud and in need of nothing; the warriors gave him the crown and the throne, and the army gathered to him from every side.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
     },
     {
       "id": "event-15",
@@ -1928,7 +2093,7 @@
         "calendarMapping": null,
         "duration": null
       },
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
       "entityAssociations": [
         {
           "entityId": "character-bahram-v",
@@ -1971,7 +2136,12 @@
           "presence": "setting"
         }
       ],
-      "telling": "Then word came to Bahram Gur that the sky had made the throne’s water bitter: your father, that proud king, is dead and has taken the name of kingship with him; they have set a man on the throne and call him Khosrow, and the army has sworn never to have a king of that seed, saying that Bahram his son is like him and took marrow and skin from his father. Bahram tore his cheeks in grief for his father, and for two weeks the city of Yemen rang with the cries of children, men and women.\n\nAfter a month of mourning he set his seat in order at the new moon. Noman and Monzer came with all the Arabs of Yemen, weeping with him, and said: we all came into the world for the dust; whoever is born of a mother must die. Bahram said to Monzer: now that our day has grown dark, if the name of king of kings is broken from this seed, its glory will be broken too, and the dust will rise from the plain of the riders and the Arabs will be in the pit; be thoughtful, help me, and mourn my father with me. Monzer answered boldly: this is my time, the day of my hunt on this plain. You sit on the throne and watch, with crown and armlet all year long.\n\nAll the great men agreed on what Noman and Monzer began, and rose to prepare a raid. Monzer told Noman to gather an army of young lions, ten thousand of the Shiban and the Qays, and said: I will show the Iranians who is king, with crown, treasure and army. Noman brought a heavy host of swordsmen and spearmen and sent them raiding across the land; from the road of Shurestan to the gate of Ctesiphon the earth was dazed under the horseshoes, women, children and men were carried off captive and the world was full of plunder and burning. Then word went to Rum, to Chin, to the Turks, to India and to the land of Makran that the throne of Iran was empty of a true king, and they too rose to raid; with no one left of the seed of the kings of kings, every man in Iran reached for power."
+      "telling": "Then word came to Bahram Gur that the sky had made the throne’s water bitter: your father, that proud king, is dead and has taken the name of kingship with him; they have set a man on the throne and call him Khosrow, and the army has sworn never to have a king of that seed, saying that Bahram his son is like him and took marrow and skin from his father. Bahram tore his cheeks in grief for his father, and for two weeks the city of Yemen rang with the cries of children, men and women.\n\nAfter a month of mourning he set his seat in order at the new moon. Noman and Monzer came with all the Arabs of Yemen, weeping with him, and said: we all came into the world for the dust; whoever is born of a mother must die. Bahram said to Monzer: now that our day has grown dark, if the name of king of kings is broken from this seed, its glory will be broken too, and the dust will rise from the plain of the riders and the Arabs will be in the pit; be thoughtful, help me, and mourn my father with me. Monzer answered boldly: this is my time, the day of my hunt on this plain. You sit on the throne and watch, with crown and armlet all year long.\n\nAll the great men agreed on what Noman and Monzer began, and rose to prepare a raid. Monzer told Noman to gather an army of young lions, ten thousand of the Shiban and the Qays, and said: I will show the Iranians who is king, with crown, treasure and army. Noman brought a heavy host of swordsmen and spearmen and sent them raiding across the land; from the road of Shurestan to the gate of Ctesiphon the earth was dazed under the horseshoes, women, children and men were carried off captive and the world was full of plunder and burning. Then word went to Rum, to Chin, to the Turks, to India and to the land of Makran that the throne of Iran was empty of a true king, and they too rose to raid; with no one left of the seed of the kings of kings, every man in Iran reached for power.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
     },
     {
       "id": "event-16",
@@ -1988,7 +2158,7 @@
         "calendarMapping": null,
         "duration": null
       },
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
       "entityAssociations": [
         {
           "entityId": "character-javanuy",
@@ -2011,7 +2181,12 @@
           "presence": "setting"
         }
       ],
-      "telling": "When the Iranians learned of this, they sought a remedy, and weary of the suffering they sat together: this has gone beyond all measure, from Rum and India and the riders of the plain; we must find a way. They chose an envoy, a free man, eloquent and clear-sighted, named Javanuy, a great scribe, to go to Monzer and say: proud lord, you were the keeper of Iran and the non-Iranian lands and the support of the brave everywhere; we thought you would guard this border, and now the plunder and bloodshed are yours. You were not wicked before, and you feared curses and reproach; look whether this pleases you, and whether it will profit you in your old age; there is a judge above you higher than all thought.\n\nJavanuy came to the plain of the spearmen, gave Monzer the letter and spoke the words of the Iranians. The king of the Arabs heard him and did not open his lips to reply, but said: wise man, say this to the king of kings, Bahram; when you seek an answer, he will show you the way. He sent a noble with him, and when Javanuy saw Bahram he praised the Creator; at that stature, those shoulders, a face as if wine dripped from it and hair that smelled of musk, the speaker lost his grace and wits and forgot his whole message. Bahram saw that he was dazzled, questioned him kindly, seated him on the throne, and when he was at ease asked why he had taken the trouble of the road from Iran; then he sent him back to Monzer with a wise man to hear his message and answer the letter.\n\nJavanuy said his words, and Monzer’s face brightened. He told him: whoever does evil is punished; tell them that the evil began with whoever first sought this senseless strife. The king of kings Bahram Gur is here, with glory, strength and an army; you drew him like a snake from his hole, and he is dragging his skirt through blood. Had I been counsellor, no ruin would have come on the Iranians. Javanuy, who had seen the king of kings and heard him speak, weighed him for the throne and answered: proud lord, if the Iranians have lost their wits, many free men have been killed; I am an old seeker of a good name, and my counsel is that you go with the king of kings Bahram Gur into Iran without war and tumult, with cheetah and hawk as befits a proud king, hear what the Iranians say and answer as wisdom bids. Monzer gave him gifts and sent him home glad."
+      "telling": "When the Iranians learned of this, they sought a remedy, and weary of the suffering they sat together: this has gone beyond all measure, from Rum and India and the riders of the plain; we must find a way. They chose an envoy, a free man, eloquent and clear-sighted, named Javanuy, a great scribe, to go to Monzer and say: proud lord, you were the keeper of Iran and the non-Iranian lands and the support of the brave everywhere; we thought you would guard this border, and now the plunder and bloodshed are yours. You were not wicked before, and you feared curses and reproach; look whether this pleases you, and whether it will profit you in your old age; there is a judge above you higher than all thought.\n\nJavanuy came to the plain of the spearmen, gave Monzer the letter and spoke the words of the Iranians. The king of the Arabs heard him and did not open his lips to reply, but said: wise man, say this to the king of kings, Bahram; when you seek an answer, he will show you the way. He sent a noble with him, and when Javanuy saw Bahram he praised the Creator; at that stature, those shoulders, a face as if wine dripped from it and hair that smelled of musk, the speaker lost his grace and wits and forgot his whole message. Bahram saw that he was dazzled, questioned him kindly, seated him on the throne, and when he was at ease asked why he had taken the trouble of the road from Iran; then he sent him back to Monzer with a wise man to hear his message and answer the letter.\n\nJavanuy said his words, and Monzer’s face brightened. He told him: whoever does evil is punished; tell them that the evil began with whoever first sought this senseless strife. The king of kings Bahram Gur is here, with glory, strength and an army; you drew him like a snake from his hole, and he is dragging his skirt through blood. Had I been counsellor, no ruin would have come on the Iranians. Javanuy, who had seen the king of kings and heard him speak, weighed him for the throne and answered: proud lord, if the Iranians have lost their wits, many free men have been killed; I am an old seeker of a good name, and my counsel is that you go with the king of kings Bahram Gur into Iran without war and tumult, with cheetah and hawk as befits a proud king, hear what the Iranians say and answer as wisdom bids. Monzer gave him gifts and sent him home glad.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
     },
     {
       "id": "event-17",
@@ -2028,7 +2203,7 @@
         "calendarMapping": null,
         "duration": null
       },
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
       "entityAssociations": [
         {
           "entityId": "character-bahram-v",
@@ -2061,7 +2236,12 @@
           "presence": "setting"
         }
       ],
-      "telling": "Monzer and King Bahram sat with their counsellors apart from the company and agreed to march from Yemen to Iran. Monzer chose thirty thousand Arabs, spearmen and dagger-wielders, filled their purses with dinars and their leaders’ heads with pride. When news of this reached Iran with Javanuy, the great men grew grieved and went to the pure fire of Barzin, praying to God that the war might turn back into gladness and feasting.\n\nWhen Monzer came near Jahrom, he led his army onto that waterless plain, and Bahram pitched his pavilion with the army around it. Bahram asked: now that you have come from Yemen to Jahrom, shall we make war or talk? Monzer said: call the great men and lay a table for them when they come; speak and hear them out, and if someone grows hot, do not grow hot yourself. Let us learn what they hold in secret and whom they mean to call king. If it can be done easily, we hide our grudge; if they bring war and take on a leopard’s nature, I will make this plain of Jahrom a sea and raise the Pleiades from the shining sun. I believe that when they see your face, your stature and kindness, your wisdom, patience and learning, they will want no one but you on the throne; and if they have lost the way, I and these riders with sharp swords will raise a resurrection in the world. This kingship is your inheritance from father to father, and the just God is on our side. The king laughed and his heart blossomed.\n\nWhen the sun rose over the mountain, the chiefs and great men of Iran prepared to go out and meet him, a learned assembly. They had set an ivory throne for Bahram, and he sat on it with a precious crown on his head, in the manner of the kings of kings, with Monzer on one side and Noman on the other, sword in hand, and the great Arabs standing round the pavilion. The pure-minded Iranians came to the entrance; the curtain was raised and they were let in with a call. They praised the king of the world with tears of blood on their lashes, came near Bahram, saw a fair crown and throne, and cried out: may you be immortal and evil far from you. The king of kings questioned them kindly and gave each his due place."
+      "telling": "Monzer and King Bahram sat with their counsellors apart from the company and agreed to march from Yemen to Iran. Monzer chose thirty thousand Arabs, spearmen and dagger-wielders, filled their purses with dinars and their leaders’ heads with pride. When news of this reached Iran with Javanuy, the great men grew grieved and went to the pure fire of Barzin, praying to God that the war might turn back into gladness and feasting.\n\nWhen Monzer came near Jahrom, he led his army onto that waterless plain, and Bahram pitched his pavilion with the army around it. Bahram asked: now that you have come from Yemen to Jahrom, shall we make war or talk? Monzer said: call the great men and lay a table for them when they come; speak and hear them out, and if someone grows hot, do not grow hot yourself. Let us learn what they hold in secret and whom they mean to call king. If it can be done easily, we hide our grudge; if they bring war and take on a leopard’s nature, I will make this plain of Jahrom a sea and raise the Pleiades from the shining sun. I believe that when they see your face, your stature and kindness, your wisdom, patience and learning, they will want no one but you on the throne; and if they have lost the way, I and these riders with sharp swords will raise a resurrection in the world. This kingship is your inheritance from father to father, and the just God is on our side. The king laughed and his heart blossomed.\n\nWhen the sun rose over the mountain, the chiefs and great men of Iran prepared to go out and meet him, a learned assembly. They had set an ivory throne for Bahram, and he sat on it with a precious crown on his head, in the manner of the kings of kings, with Monzer on one side and Noman on the other, sword in hand, and the great Arabs standing round the pavilion. The pure-minded Iranians came to the entrance; the curtain was raised and they were let in with a call. They praised the king of the world with tears of blood on their lashes, came near Bahram, saw a fair crown and throne, and cried out: may you be immortal and evil far from you. The king of kings questioned them kindly and gave each his due place.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
     },
     {
       "id": "event-18",
@@ -2078,7 +2258,7 @@
         "calendarMapping": null,
         "duration": null
       },
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
       "entityAssociations": [
         {
           "entityId": "character-bahram-v",
@@ -2101,7 +2281,12 @@
           "presence": "setting"
         }
       ],
-      "telling": "Bahram said: elders and chiefs who have seen the world, the kingship is mine father after father; why is it now yours to give? The Iranians answered aloud: do not make us bear this loss; we do not want you as king, nor your army over our land and home, for this seed has left us branded and smoking with pain, writhing night and day. Bahram said: what you say is lawful, every man’s wish rules his heart; but if you do not want me, why seat someone in my place without my word? A mobad answered that by the way of justice neither the noble nor the lowly flees; be one of us, and choose a king whom all will praise.\n\nFor three days they sought a king for Iran. They wrote the names of a hundred famous men, worthy of crown and throne and belt, and Bahram’s name was among them. From the hundred they came down to fifty, and of the fifty Bahram was the first, whether he followed his father’s steps or not; from fifty they came to thirty, Iranian, Roman and Persian, and of the thirty Bahram led, crowned and a young lion; of the thirty the wise mobad made four, and of the four Bahram was the king. But when it came close to the kingship, the old men of Iran said they did not want Bahram, bold, light-headed and self-willed, and a clamour rose among the chiefs.\n\nMonzer said to the Iranians: I want to know, for good or ill, why you are so pained and dark-souled at this young king who has not yet tasted the years. The great men answered by calling many wounded Persians; all whom Yazdegerd had injured were gathered on that plain: one with both hands and both feet cut off, still alive; one without hands, ears and tongue, like a body without a soul; one whose shoulders had been cut away; one whose eyes had been torn out with nails. Monzer was amazed and angered at the sight, and Bahram grieved deeply and said to his father’s dust: you ill-starred man, if you sewed shut the eye of your own joy, why did you burn your soul in fire? Monzer told Bahram that this evil should not be hidden from them; he had heard their words, and must answer, for harshness does not become a king."
+      "telling": "Bahram said: elders and chiefs who have seen the world, the kingship is mine father after father; why is it now yours to give? The Iranians answered aloud: do not make us bear this loss; we do not want you as king, nor your army over our land and home, for this seed has left us branded and smoking with pain, writhing night and day. Bahram said: what you say is lawful, every man’s wish rules his heart; but if you do not want me, why seat someone in my place without my word? A mobad answered that by the way of justice neither the noble nor the lowly flees; be one of us, and choose a king whom all will praise.\n\nFor three days they sought a king for Iran. They wrote the names of a hundred famous men, worthy of crown and throne and belt, and Bahram’s name was among them. From the hundred they came down to fifty, and of the fifty Bahram was the first, whether he followed his father’s steps or not; from fifty they came to thirty, Iranian, Roman and Persian, and of the thirty Bahram led, crowned and a young lion; of the thirty the wise mobad made four, and of the four Bahram was the king. But when it came close to the kingship, the old men of Iran said they did not want Bahram, bold, light-headed and self-willed, and a clamour rose among the chiefs.\n\nMonzer said to the Iranians: I want to know, for good or ill, why you are so pained and dark-souled at this young king who has not yet tasted the years. The great men answered by calling many wounded Persians; all whom Yazdegerd had injured were gathered on that plain: one with both hands and both feet cut off, still alive; one without hands, ears and tongue, like a body without a soul; one whose shoulders had been cut away; one whose eyes had been torn out with nails. Monzer was amazed and angered at the sight, and Bahram grieved deeply and said to his father’s dust: you ill-starred man, if you sewed shut the eye of your own joy, why did you burn your soul in fire? Monzer told Bahram that this evil should not be hidden from them; he had heard their words, and must answer, for harshness does not become a king.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
     },
     {
       "id": "event-19",
@@ -2118,7 +2303,7 @@
         "calendarMapping": null,
         "duration": null
       },
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
       "entityAssociations": [
         {
           "entityId": "character-bahram-v",
@@ -2151,7 +2336,12 @@
           "presence": "setting"
         }
       ],
-      "telling": "Bahram said: chiefs who have seen the world, all you said is true, and worse; it is right that I blame my father. I have had a taste of it myself, and it darkened my thoughts: his palace was my prison, until God had mercy and Tinush freed me from his hand. That is why I took refuge with Monzer, for I never saw kindness from the king; may no man have such a nature. I thank God that I have wisdom, and I have prayed that he would guide me to wash the soul clean of the sins the king did to men. I will be a shepherd and the people my flock; I seek ease and justice for all; an unjust king has no virtue, and baseness and crookedness come from helplessness.\n\nThe kingship is mine father after father, from Shapur and Bahram back to Ardashir, all kings young and old, my forefathers in faith and wisdom; on my mother’s side I am the grandson of Shemiran. I have skill, wisdom and greatness, horsemanship, courage and strength of hand; there is no man my equal in battle or feast. I have hidden treasure and nobles loyal to the throne. I will make the world prosperous with justice, and every land laid waste by the injustice of the king of Iran I will rebuild.\n\nThen he made them a pact, pledging his tongue to God: we will bring the ivory throne of the kings of kings, lay the crown on it, bring two fierce lions from the thicket and chain them on either side. Whoever wishes to be king shall go and take the crown from the ivory throne and set it on his head, sitting as king between the two lions; him alone we will have as king, if he is just and pure. And if you turn from what I say, choose some proud man as my rival: where I lead, the riders’ spear-points are thorns, and Monzer and I with mace and sword, with Arabs who know no flight, will raise the dust from your king and your land. He rose and went into his tent, and the world was bewildered. The chiefs and mobads said: this is divine glory, not crookedness or folly; if the lions tear him, God will not ask us for his blood, since he set the rule himself; and if he takes the crown, he passes Fereydun in glory, and we will call no one else king."
+      "telling": "Bahram said: chiefs who have seen the world, all you said is true, and worse; it is right that I blame my father. I have had a taste of it myself, and it darkened my thoughts: his palace was my prison, until God had mercy and Tinush freed me from his hand. That is why I took refuge with Monzer, for I never saw kindness from the king; may no man have such a nature. I thank God that I have wisdom, and I have prayed that he would guide me to wash the soul clean of the sins the king did to men. I will be a shepherd and the people my flock; I seek ease and justice for all; an unjust king has no virtue, and baseness and crookedness come from helplessness.\n\nThe kingship is mine father after father, from Shapur and Bahram back to Ardashir, all kings young and old, my forefathers in faith and wisdom; on my mother’s side I am the grandson of Shemiran. I have skill, wisdom and greatness, horsemanship, courage and strength of hand; there is no man my equal in battle or feast. I have hidden treasure and nobles loyal to the throne. I will make the world prosperous with justice, and every land laid waste by the injustice of the king of Iran I will rebuild.\n\nThen he made them a pact, pledging his tongue to God: we will bring the ivory throne of the kings of kings, lay the crown on it, bring two fierce lions from the thicket and chain them on either side. Whoever wishes to be king shall go and take the crown from the ivory throne and set it on his head, sitting as king between the two lions; him alone we will have as king, if he is just and pure. And if you turn from what I say, choose some proud man as my rival: where I lead, the riders’ spear-points are thorns, and Monzer and I with mace and sword, with Arabs who know no flight, will raise the dust from your king and your land. He rose and went into his tent, and the world was bewildered. The chiefs and mobads said: this is divine glory, not crookedness or folly; if the lions tear him, God will not ask us for his blood, since he set the rule himself; and if he takes the crown, he passes Fereydun in glory, and we will call no one else king.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
     },
     {
       "id": "event-20",
@@ -2168,7 +2358,7 @@
         "calendarMapping": null,
         "duration": null
       },
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
       "entityAssociations": [
         {
           "entityId": "character-bahram-v",
@@ -2196,7 +2386,12 @@
           "presence": "setting"
         }
       ],
-      "telling": "That night passed, and early in the morning Bahram sat on the royal seat, called the Iranians and spoke at length of the day before. The mobads asked aloud: you are wiser than the wise; what will you bring into the kingship, when you take height and power, what of justice and truth, so that crookedness and want may vanish? He answered: I will give more and lessen injustice; I will give the land rightly to those fit to rule it; I will keep the world with counsel and justice; I will give from the treasury to the poor; I will warn the guilty first and bind him only if he does it again; I will feed the army in good time; my heart and tongue shall be one; the wealth of a man who dies without kin I will give to the poor; I will take counsel with the able and ask the minister before beginning anything new; I will give justice to whoever seeks it and punish the wicked as kings should. God is my witness, and the mobad of mobads; if a year passes and I turn from my word, I renounce inheritance, crown and throne.\n\nWhen the wise heard this answer, they repented of what they had said and said to one another: no one is fitter for kingship, braver, better-spoken, wiser or nobler; God made him of justice. With the Arab army behind him and Monzer at his side, if he took the throne by force, who in the world could stand against him? They said to Bahram: you are the one our souls approve; but Khosrow, of the line of Pashin, has been hailed as king, and we are all under oath and bond to him. If Bahram became king of Iran after this, the whole border would be in the claws of lions; some would be glad of Bahram and some would remember Khosrow. Better the justice of your own pact: the lions are the only test, and after it no one will seek greatness. Bahram agreed, for it was his own proposal.\n\nThe custom of the just kings was that when a new king came, the mobad of mobads went to him with three clear-sighted wise men, set the king on the throne, praised the crown, laid it on his head in the name of the Kayanians and kissed his cheeks, and whatever was offered the king gave to those who asked. So they gave crown and throne to the mobad, and he went out from the city to the plain. Gostaham the warrior had two fierce lions on chains and handed them to the mobad; their keeper was half dead with fear as they dragged the fighting lions along. They tied them to the leg of the ivory throne and set the crown on its corner, and the world watched that crown and throne to see how it would go with the lucky man, ready to praise the king if he won."
+      "telling": "That night passed, and early in the morning Bahram sat on the royal seat, called the Iranians and spoke at length of the day before. The mobads asked aloud: you are wiser than the wise; what will you bring into the kingship, when you take height and power, what of justice and truth, so that crookedness and want may vanish? He answered: I will give more and lessen injustice; I will give the land rightly to those fit to rule it; I will keep the world with counsel and justice; I will give from the treasury to the poor; I will warn the guilty first and bind him only if he does it again; I will feed the army in good time; my heart and tongue shall be one; the wealth of a man who dies without kin I will give to the poor; I will take counsel with the able and ask the minister before beginning anything new; I will give justice to whoever seeks it and punish the wicked as kings should. God is my witness, and the mobad of mobads; if a year passes and I turn from my word, I renounce inheritance, crown and throne.\n\nWhen the wise heard this answer, they repented of what they had said and said to one another: no one is fitter for kingship, braver, better-spoken, wiser or nobler; God made him of justice. With the Arab army behind him and Monzer at his side, if he took the throne by force, who in the world could stand against him? They said to Bahram: you are the one our souls approve; but Khosrow, of the line of Pashin, has been hailed as king, and we are all under oath and bond to him. If Bahram became king of Iran after this, the whole border would be in the claws of lions; some would be glad of Bahram and some would remember Khosrow. Better the justice of your own pact: the lions are the only test, and after it no one will seek greatness. Bahram agreed, for it was his own proposal.\n\nThe custom of the just kings was that when a new king came, the mobad of mobads went to him with three clear-sighted wise men, set the king on the throne, praised the crown, laid it on his head in the name of the Kayanians and kissed his cheeks, and whatever was offered the king gave to those who asked. So they gave crown and throne to the mobad, and he went out from the city to the plain. Gostaham the warrior had two fierce lions on chains and handed them to the mobad; their keeper was half dead with fear as they dragged the fighting lions along. They tied them to the leg of the ivory throne and set the crown on its corner, and the world watched that crown and throne to see how it would go with the lucky man, ready to praise the king if he won.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
     },
     {
       "id": "event-21",
@@ -2213,7 +2408,7 @@
         "calendarMapping": null,
         "duration": null
       },
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
       "entityAssociations": [
         {
           "entityId": "character-bahram-v",
@@ -2231,7 +2426,12 @@
           "presence": "setting"
         }
       ],
-      "telling": "When Bahram and Khosrow came out onto the plain, they came before the lions with hearts full of blood. Khosrow saw the two fierce lions with the crown between them and said to the mobads: the crown belongs first to the one who sought the kingship; besides, I am old and he is young, and I am weak against a lion’s claws. He wanted Bahram to go first, in the strength of his youth. Bahram said: that is fair; we hide nothing; and he took up an ox-headed mace, while the world watched in wonder.\n\nThe mobad said to him: king, wise, learned and pure, who bids you fight lions? What will it add to you beyond the royal crown? Do not give your life for kingship, do not feed yourself to the fish for nothing; we are all guiltless, and this is your doing, and the world’s heart is set on you. Bahram answered: you are guiltless, priest, and so are the others; I am the match of these lions, I am the buyer of battle with the brave. The mobad said: take refuge in God, and since you are going, wash your heart of sin. Bahram did as he said; his heart grew pure and he repented of his sins.\n\nHe went forward with the ox-headed mace. When the fighting lions saw him, one quickly broke its chain and bond and sprang at the tall prince; Bahram the warrior struck it on the head with the mace and took the light from its eyes. He came to the other and struck it on the head, and blood poured from its eyes down its chest. Then the lord of the world sat on the ivory throne and set that heart-lighting crown on his head, taking refuge in God, who shows the way to those who have lost it. Khosrow came and bowed before him and said: proud king, may your seat on the throne be blessed and the champions of the world your servants; you are king and we your servants. The great men scattered jewels on him and praised the new crown, and a cry went up across the whole world. It was the month of Azar, on the day of Sorush. The poet then turns to his own winter, with snow on the ground, no salt meat, firewood or barley left, and the fear of the tax, and hopes for the help of Hossein son of Qotayb."
+      "telling": "When Bahram and Khosrow came out onto the plain, they came before the lions with hearts full of blood. Khosrow saw the two fierce lions with the crown between them and said to the mobads: the crown belongs first to the one who sought the kingship; besides, I am old and he is young, and I am weak against a lion’s claws. He wanted Bahram to go first, in the strength of his youth. Bahram said: that is fair; we hide nothing; and he took up an ox-headed mace, while the world watched in wonder.\n\nThe mobad said to him: king, wise, learned and pure, who bids you fight lions? What will it add to you beyond the royal crown? Do not give your life for kingship, do not feed yourself to the fish for nothing; we are all guiltless, and this is your doing, and the world’s heart is set on you. Bahram answered: you are guiltless, priest, and so are the others; I am the match of these lions, I am the buyer of battle with the brave. The mobad said: take refuge in God, and since you are going, wash your heart of sin. Bahram did as he said; his heart grew pure and he repented of his sins.\n\nHe went forward with the ox-headed mace. When the fighting lions saw him, one quickly broke its chain and bond and sprang at the tall prince; Bahram the warrior struck it on the head with the mace and took the light from its eyes. He came to the other and struck it on the head, and blood poured from its eyes down its chest. Then the lord of the world sat on the ivory throne and set that heart-lighting crown on his head, taking refuge in God, who shows the way to those who have lost it. Khosrow came and bowed before him and said: proud king, may your seat on the throne be blessed and the champions of the world your servants; you are king and we your servants. The great men scattered jewels on him and praised the new crown, and a cry went up across the whole world. It was the month of Azar, on the day of Sorush. The poet then turns to his own winter, with snow on the ground, no salt meat, firewood or barley left, and the fear of the tax, and hopes for the help of Hossein son of Qotayb.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
     }
   ],
   "media": []

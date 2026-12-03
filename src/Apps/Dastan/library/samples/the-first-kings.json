@@ -500,11 +500,16 @@
         "src-ganjoor-index"
       ],
       "spoilerLevel": 0,
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
       "scope": {
         "kind": "work_structure",
         "storyId": "story-reign-kayumars",
         "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
       }
     },
     {
@@ -518,10 +523,15 @@
         "src-iranica-ferdowsi-i"
       ],
       "spoilerLevel": 0,
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
       "scope": {
         "kind": "outside_the_story",
         "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
       }
     },
     {
@@ -535,13 +545,18 @@
         "src-ganjoor-qmars-s01"
       ],
       "spoilerLevel": 0,
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
       "scope": {
         "kind": "relationship_revealed_in_beat",
         "storyId": "story-reign-kayumars",
         "eventIds": [
           "event-02"
         ]
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
       }
     },
     {
@@ -555,13 +570,18 @@
         "src-ganjoor-qmars-s01"
       ],
       "spoilerLevel": 0,
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
       "scope": {
         "kind": "relationship_revealed_in_beat",
         "storyId": "story-reign-kayumars",
         "eventIds": [
           "event-03"
         ]
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
       }
     },
     {
@@ -575,13 +595,18 @@
         "src-ganjoor-qmars-s01"
       ],
       "spoilerLevel": 0,
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
       "scope": {
         "kind": "relationship_revealed_in_beat",
         "storyId": "story-reign-kayumars",
         "eventIds": [
           "event-03"
         ]
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
       }
     },
     {
@@ -595,13 +620,18 @@
         "src-ganjoor-qmars-s01"
       ],
       "spoilerLevel": 1,
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
       "scope": {
         "kind": "relationship_revealed_in_beat",
         "storyId": "story-reign-kayumars",
         "eventIds": [
           "event-05"
         ]
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
       }
     },
     {
@@ -615,13 +645,18 @@
         "src-ganjoor-qmars-s01"
       ],
       "spoilerLevel": 1,
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
       "scope": {
         "kind": "relationship_revealed_in_beat",
         "storyId": "story-reign-kayumars",
         "eventIds": [
           "event-06"
         ]
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
       }
     },
     {
@@ -635,13 +670,18 @@
         "src-ganjoor-qmars-s02"
       ],
       "spoilerLevel": 2,
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
       "scope": {
         "kind": "relationship_revealed_in_beat",
         "storyId": "story-reign-kayumars",
         "eventIds": [
           "event-07"
         ]
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
       }
     },
     {
@@ -655,13 +695,18 @@
         "src-ganjoor-qmars-s02"
       ],
       "spoilerLevel": 2,
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
       "scope": {
         "kind": "relationship_revealed_in_beat",
         "storyId": "story-reign-kayumars",
         "eventIds": [
           "event-07"
         ]
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
       }
     },
     {
@@ -675,13 +720,18 @@
         "src-ganjoor-qmars-s02"
       ],
       "spoilerLevel": 2,
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
       "scope": {
         "kind": "relationship_revealed_in_beat",
         "storyId": "story-reign-kayumars",
         "eventIds": [
           "event-09"
         ]
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
       }
     },
     {
@@ -695,13 +745,18 @@
         "src-ganjoor-hushang-s01"
       ],
       "spoilerLevel": 3,
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
       "scope": {
         "kind": "relationship_revealed_in_beat",
         "storyId": "story-reign-kayumars",
         "eventIds": [
           "event-11"
         ]
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
       }
     },
     {
@@ -715,13 +770,18 @@
         "src-ganjoor-hushang-s01"
       ],
       "spoilerLevel": 3,
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
       "scope": {
         "kind": "relationship_revealed_in_beat",
         "storyId": "story-reign-kayumars",
         "eventIds": [
           "event-11"
         ]
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
       }
     },
     {
@@ -735,13 +795,18 @@
         "src-ganjoor-tahmoores-s01"
       ],
       "spoilerLevel": 4,
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
       "scope": {
         "kind": "relationship_revealed_in_beat",
         "storyId": "story-reign-kayumars",
         "eventIds": [
           "event-17"
         ]
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
       }
     },
     {
@@ -755,13 +820,18 @@
         "src-ganjoor-tahmoores-s01"
       ],
       "spoilerLevel": 4,
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
       "scope": {
         "kind": "relationship_revealed_in_beat",
         "storyId": "story-reign-kayumars",
         "eventIds": [
           "event-17"
         ]
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
       }
     },
     {
@@ -775,13 +845,18 @@
         "src-ganjoor-tahmoores-s01"
       ],
       "spoilerLevel": 4,
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
       "scope": {
         "kind": "relationship_revealed_in_beat",
         "storyId": "story-reign-kayumars",
         "eventIds": [
           "event-20"
         ]
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
       }
     },
     {
@@ -795,13 +870,18 @@
         "src-ganjoor-tahmoores-s01"
       ],
       "spoilerLevel": 4,
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
       "scope": {
         "kind": "relationship_revealed_in_beat",
         "storyId": "story-reign-kayumars",
         "eventIds": [
           "event-21"
         ]
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
       }
     },
     {
@@ -815,13 +895,18 @@
         "src-ganjoor-tahmoores-s01"
       ],
       "spoilerLevel": 4,
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
       "scope": {
         "kind": "relationship_revealed_in_beat",
         "storyId": "story-reign-kayumars",
         "eventIds": [
           "event-22"
         ]
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
       }
     }
   ],
@@ -841,7 +926,7 @@
         "calendarMapping": null,
         "duration": null
       },
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
       "entityAssociations": [
         {
           "entityId": "character-kayumars",
@@ -854,7 +939,12 @@
           "presence": "setting"
         }
       ],
-      "telling": "The poet asks what the old teller of the land says first: who first sought greatness in the world and set a crown on his head? No one remembers those days, unless a son keeps them from his father and can tell them one by one. The searcher of the ancient book, who tells the stories of the champions, says that the custom of throne and crown was brought by Kayumars, and that he was the king.\n\nWhen the sun came into the sign of the Ram, the world took on glory, order and freshness, and shone so that the earth grew young again. Kayumars became master of the world. He made his first home in the mountains; his fortune and his throne rose up there, and he and his people dressed in leopard skins. From him came the first nurture of men, new clothing and new food.\n\nHe was king in the world for thirty years, shining on his seat like the sun, and the glory of kingship shone from him like the full moon over a tall cypress. Every wild beast and creature that saw him grew calm in his presence. They bowed down before his throne, came to him as if in prayer, and took their customs from him."
+      "telling": "The poet asks what the old teller of the land says first: who first sought greatness in the world and set a crown on his head? No one remembers those days, unless a son keeps them from his father and can tell them one by one. The searcher of the ancient book, who tells the stories of the champions, says that the custom of throne and crown was brought by Kayumars, and that he was the king.\n\nWhen the sun came into the sign of the Ram, the world took on glory, order and freshness, and shone so that the earth grew young again. Kayumars became master of the world. He made his first home in the mountains; his fortune and his throne rose up there, and he and his people dressed in leopard skins. From him came the first nurture of men, new clothing and new food.\n\nHe was king in the world for thirty years, shining on his seat like the sun, and the glory of kingship shone from him like the full moon over a tall cypress. Every wild beast and creature that saw him grew calm in his presence. They bowed down before his throne, came to him as if in prayer, and took their customs from him.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
     },
     {
       "id": "event-02",
@@ -871,7 +961,7 @@
         "calendarMapping": null,
         "duration": null
       },
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
       "entityAssociations": [
         {
           "entityId": "character-siamak",
@@ -884,7 +974,12 @@
           "presence": "acts_in_selected_scenes"
         }
       ],
-      "telling": "Kayumars had a son, handsome of face and rich in skills, eager for renown like his father. His name was Siamak, and he was blessed: the heart of Kayumars lived through him.\n\nThe king loved him so deeply that he wept over him out of tenderness and burned with fear of ever being parted from him. So a time passed in this way, and the fortune of the king grew bright."
+      "telling": "Kayumars had a son, handsome of face and rich in skills, eager for renown like his father. His name was Siamak, and he was blessed: the heart of Kayumars lived through him.\n\nThe king loved him so deeply that he wept over him out of tenderness and burned with fear of ever being parted from him. So a time passed in this way, and the fortune of the king grew bright.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
     },
     {
       "id": "event-03",
@@ -901,7 +996,7 @@
         "calendarMapping": null,
         "duration": null
       },
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
       "entityAssociations": [
         {
           "entityId": "character-ahriman",
@@ -924,7 +1019,12 @@
           "presence": "mentioned_only"
         }
       ],
-      "telling": "In all the world Kayumars had no enemy except the evil-doing, foul Ahriman. Envy gnawed at Ahriman, and he brooded and schemed until his wings had grown. He had a son like a great wolf, who had grown bold and led a large army.\n\nThe world turned black for that demon whelp at the sight of Siamak’s fortune and rank. He raised troops and looked for a road to the king, seeking the throne and crown of kings for himself; he told his plan to everyone, until the whole world rang with it. Kayumars knew nothing of this, nor that anyone besides him laid claim to the throne of greatness."
+      "telling": "In all the world Kayumars had no enemy except the evil-doing, foul Ahriman. Envy gnawed at Ahriman, and he brooded and schemed until his wings had grown. He had a son like a great wolf, who had grown bold and led a large army.\n\nThe world turned black for that demon whelp at the sight of Siamak’s fortune and rank. He raised troops and looked for a road to the king, seeking the throne and crown of kings for himself; he told his plan to everyone, until the whole world rang with it. Kayumars knew nothing of this, nor that anyone besides him laid claim to the throne of greatness.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
     },
     {
       "id": "event-04",
@@ -941,7 +1041,7 @@
         "calendarMapping": null,
         "duration": null
       },
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
       "entityAssociations": [
         {
           "entityId": "character-sorush",
@@ -964,7 +1064,12 @@
           "presence": "mentioned_only"
         }
       ],
-      "telling": "Suddenly the blessed Sorush came, in the likeness of a peri dressed in leopard skin, and told point by point what the enemy was preparing against the father.\n\nWhen the news reached Siamak’s ear, and he learned what the foul, ill-wishing demon was doing, the heart of the king’s son boiled over. He gathered an army and stood ready to hear more. He covered his body with a leopard’s hide, for there was no armour then and no custom of war, and went out eagerly to meet the demon."
+      "telling": "Suddenly the blessed Sorush came, in the likeness of a peri dressed in leopard skin, and told point by point what the enemy was preparing against the father.\n\nWhen the news reached Siamak’s ear, and he learned what the foul, ill-wishing demon was doing, the heart of the king’s son boiled over. He gathered an army and stood ready to hear more. He covered his body with a leopard’s hide, for there was no armour then and no custom of war, and went out eagerly to meet the demon.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
     },
     {
       "id": "event-05",
@@ -981,7 +1086,7 @@
         "calendarMapping": null,
         "duration": null
       },
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
       "entityAssociations": [
         {
           "entityId": "character-siamak",
@@ -994,7 +1099,12 @@
           "presence": "acts_in_selected_scenes"
         }
       ],
-      "telling": "When the two armies came face to face, Siamak went forward bare-bodied and grappled with the son of Ahriman. The black demon struck with his crooked claws, bent the prince double and threw his body to the ground, then tore open his waist with his talons.\n\nSo Siamak perished at the hand of the demon Kharuzan, and his company was left without a lord."
+      "telling": "When the two armies came face to face, Siamak went forward bare-bodied and grappled with the son of Ahriman. The black demon struck with his crooked claws, bent the prince double and threw his body to the ground, then tore open his waist with his talons.\n\nSo Siamak perished at the hand of the demon Kharuzan, and his company was left without a lord.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
     },
     {
       "id": "event-06",
@@ -1011,7 +1121,7 @@
         "calendarMapping": null,
         "duration": null
       },
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
       "entityAssociations": [
         {
           "entityId": "character-kayumars",
@@ -1034,7 +1144,12 @@
           "presence": "mentioned_only"
         }
       ],
-      "telling": "When the king learned of his son’s death, the world went dark for him. He came down from his throne wailing, beating his head and tearing his hair and face, his cheeks bloody and his heart in mourning, his eyes wet like a cloud in spring. A cry rose from the army, and they stood in ranks at the king’s door, all in garments dyed turquoise, their eyes clouds of blood.\n\nThe wild beasts, the birds and the game gathered and went wailing toward the mountain in sorrow and pain, and dust rose from the court of the king. So they sat in mourning for a whole year.\n\nThen a message came from the just Creator. The blessed Sorush brought his greeting and said: lament no more and come back to your senses; raise an army at my command, stir up the dust of that host, clear the face of the earth of that evil demon, and empty your heart of vengeance. The famous king lifted his head to the sky, called evil down on the ill-wisher, spoke the highest name of God and wiped his eyes, and then hurried to avenge Siamak, finding no rest by day or by night."
+      "telling": "When the king learned of his son’s death, the world went dark for him. He came down from his throne wailing, beating his head and tearing his hair and face, his cheeks bloody and his heart in mourning, his eyes wet like a cloud in spring. A cry rose from the army, and they stood in ranks at the king’s door, all in garments dyed turquoise, their eyes clouds of blood.\n\nThe wild beasts, the birds and the game gathered and went wailing toward the mountain in sorrow and pain, and dust rose from the court of the king. So they sat in mourning for a whole year.\n\nThen a message came from the just Creator. The blessed Sorush brought his greeting and said: lament no more and come back to your senses; raise an army at my command, stir up the dust of that host, clear the face of the earth of that evil demon, and empty your heart of vengeance. The famous king lifted his head to the sky, called evil down on the ill-wisher, spoke the highest name of God and wiped his eyes, and then hurried to avenge Siamak, finding no rest by day or by night.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
     },
     {
       "id": "event-07",
@@ -1051,7 +1166,7 @@
         "calendarMapping": null,
         "duration": null
       },
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
       "entityAssociations": [
         {
           "entityId": "character-hushang",
@@ -1069,7 +1184,12 @@
           "presence": "deceased_subject"
         }
       ],
-      "telling": "The blessed Siamak had left a son, who held the rank of a counsellor beside his grandfather. The noble youth was named Hushang, and he seemed all wisdom and learning. He was the keepsake of his father with his grandfather, who raised him at his side, kept him in place of a son and looked to no one else.\n\nWhen Kayumars set his heart on vengeance and war, he called the noble Hushang, told him all there was to tell and laid open every secret. He meant to raise an army and a great cry, he said, and Hushang must lead it, for he himself was going, and Hushang would be the new commander."
+      "telling": "The blessed Siamak had left a son, who held the rank of a counsellor beside his grandfather. The noble youth was named Hushang, and he seemed all wisdom and learning. He was the keepsake of his father with his grandfather, who raised him at his side, kept him in place of a son and looked to no one else.\n\nWhen Kayumars set his heart on vengeance and war, he called the noble Hushang, told him all there was to tell and laid open every secret. He meant to raise an army and a great cry, he said, and Hushang must lead it, for he himself was going, and Hushang would be the new commander.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
     },
     {
       "id": "event-08",
@@ -1086,7 +1206,7 @@
         "calendarMapping": null,
         "duration": null
       },
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
       "entityAssociations": [
         {
           "entityId": "character-kayumars",
@@ -1099,7 +1219,12 @@
           "presence": "acts_in_selected_scenes"
         }
       ],
-      "telling": "The king gathered peris and leopards and lions, and from among the beasts of prey the wolf and the bold tiger: an army of wild creatures, beasts, birds and peris, with a commander full of vengeance and daring.\n\nKing Kayumars came behind the army, and his grandson rode in front at the head of the troops."
+      "telling": "The king gathered peris and leopards and lions, and from among the beasts of prey the wolf and the bold tiger: an army of wild creatures, beasts, birds and peris, with a commander full of vengeance and daring.\n\nKing Kayumars came behind the army, and his grandson rode in front at the head of the troops.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
     },
     {
       "id": "event-09",
@@ -1116,7 +1241,7 @@
         "calendarMapping": null,
         "duration": null
       },
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
       "entityAssociations": [
         {
           "entityId": "character-hushang",
@@ -1134,7 +1259,12 @@
           "presence": "involved_in_selected_scenes"
         }
       ],
-      "telling": "The black demon came, fearful and anxious, flinging dust toward the sky. At the roaring of the beasts of prey the demon’s claws grew weak before the anger of the lord of the world. The two hosts crashed together, and the demons were worn down by the wild creatures.\n\nHushang reached out his hand like a lion and pressed the tireless demon hard. He stripped him from head to foot, strap by strap, and the commander cut off that peerless head, threw the body down under his feet and trampled it in contempt, its hide torn open and its days ended."
+      "telling": "The black demon came, fearful and anxious, flinging dust toward the sky. At the roaring of the beasts of prey the demon’s claws grew weak before the anger of the lord of the world. The two hosts crashed together, and the demons were worn down by the wild creatures.\n\nHushang reached out his hand like a lion and pressed the tireless demon hard. He stripped him from head to foot, strap by strap, and the commander cut off that peerless head, threw the body down under his feet and trampled it in contempt, its hide torn open and its days ended.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
     },
     {
       "id": "event-10",
@@ -1151,7 +1281,7 @@
         "calendarMapping": null,
         "duration": null
       },
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
       "entityAssociations": [
         {
           "entityId": "character-kayumars",
@@ -1159,7 +1289,12 @@
           "presence": "acts_in_selected_scenes"
         }
       ],
-      "telling": "When the vengeance had been sought and taken, the days of Kayumars came to an end. He went, and the world was left behind him as an inheritance; see, says the poet, whom it honours now.\n\nThe deceitful world gathered him in: it showed him the road to profit and then consumed the capital itself. The whole world is nothing but a tale, and neither good nor evil stays with anyone."
+      "telling": "When the vengeance had been sought and taken, the days of Kayumars came to an end. He went, and the world was left behind him as an inheritance; see, says the poet, whom it honours now.\n\nThe deceitful world gathered him in: it showed him the road to profit and then consumed the capital itself. The whole world is nothing but a tale, and neither good nor evil stays with anyone.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
     },
     {
       "id": "event-11",
@@ -1176,7 +1311,7 @@
         "calendarMapping": null,
         "duration": null
       },
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
       "entityAssociations": [
         {
           "entityId": "character-hushang",
@@ -1194,7 +1329,12 @@
           "presence": "setting"
         }
       ],
-      "telling": "Hushang, a ruler of judgement and justice, set the crown on his head in place of his grandfather, and the heavens turned over him for forty years, his mind full of wisdom and his heart full of counsel. When he sat in the seat of greatness, he declared from the royal throne that he was king over the seven climes, the victorious lord of the world and its ruler, and that by the command of God he had girded himself tightly for justice and giving.\n\nThen he made the whole world flourish and filled the face of the earth with justice. The first thing that came into his hands was a mineral: with fire he parted iron from stone, and he made the gleaming iron, drawn out of the hard rock, the beginning of his work."
+      "telling": "Hushang, a ruler of judgement and justice, set the crown on his head in place of his grandfather, and the heavens turned over him for forty years, his mind full of wisdom and his heart full of counsel. When he sat in the seat of greatness, he declared from the royal throne that he was king over the seven climes, the victorious lord of the world and its ruler, and that by the command of God he had girded himself tightly for justice and giving.\n\nThen he made the whole world flourish and filled the face of the earth with justice. The first thing that came into his hands was a mineral: with fire he parted iron from stone, and he made the gleaming iron, drawn out of the hard rock, the beginning of his work.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
     },
     {
       "id": "event-12",
@@ -1211,7 +1351,7 @@
         "calendarMapping": null,
         "duration": null
       },
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
       "entityAssociations": [
         {
           "entityId": "character-hushang",
@@ -1224,7 +1364,12 @@
           "presence": "acts_in_selected_scenes"
         }
       ],
-      "telling": "One day the king of the world passed toward the mountain with a few companions. From afar something long appeared, black in colour, dark of body and swift; its two eyes in its head were like two springs of blood, and the smoke from its mouth darkened the world.\n\nHushang looked at it with wisdom and steadiness, took up a stone and, quick of hand, let it fly with royal strength. The world-burning serpent leapt away from the world-seeking king. The small stone struck a great rock, and both of them shattered; a light sprang out of the two stones, and the heart of the stone turned bright as fire.\n\nThe serpent was not killed, but from this hidden nature of stone, fire came forth."
+      "telling": "One day the king of the world passed toward the mountain with a few companions. From afar something long appeared, black in colour, dark of body and swift; its two eyes in its head were like two springs of blood, and the smoke from its mouth darkened the world.\n\nHushang looked at it with wisdom and steadiness, took up a stone and, quick of hand, let it fly with royal strength. The world-burning serpent leapt away from the world-seeking king. The small stone struck a great rock, and both of them shattered; a light sprang out of the two stones, and the heart of the stone turned bright as fire.\n\nThe serpent was not killed, but from this hidden nature of stone, fire came forth.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
     },
     {
       "id": "event-13",
@@ -1241,7 +1386,7 @@
         "calendarMapping": null,
         "duration": null
       },
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
       "entityAssociations": [
         {
           "entityId": "character-hushang",
@@ -1249,7 +1394,12 @@
           "presence": "acts_in_selected_scenes"
         }
       ],
-      "telling": "The ruler of the world prayed before the Creator and blessed him for giving such a light as a gift, and he made that fire the direction of worship. This light is divine, he said; whoever is wise should honour it.\n\nWhen night came he kindled a fire as high as a mountain, and the king and his company gathered around it. That night he held a feast and drank wine, and he named that blessed feast Sadeh. Sadeh remains as a keepsake of Hushang; may there be many more kings like him, says the poet, who gladdened the world by making it flourish, and whom a whole world remembered for good."
+      "telling": "The ruler of the world prayed before the Creator and blessed him for giving such a light as a gift, and he made that fire the direction of worship. This light is divine, he said; whoever is wise should honour it.\n\nWhen night came he kindled a fire as high as a mountain, and the king and his company gathered around it. That night he held a feast and drank wine, and he named that blessed feast Sadeh. Sadeh remains as a keepsake of Hushang; may there be many more kings like him, says the poet, who gladdened the world by making it flourish, and whom a whole world remembered for good.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
     },
     {
       "id": "event-14",
@@ -1266,7 +1416,7 @@
         "calendarMapping": null,
         "duration": null
       },
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
       "entityAssociations": [
         {
           "entityId": "character-hushang",
@@ -1274,7 +1424,12 @@
           "presence": "acts_in_selected_scenes"
         }
       ],
-      "telling": "Once he knew iron he made smithing a trade, and from the smith’s craft he made the saw and the axe. When that was done he devised a way with water: he led rivers out from the seas, and with streams and channels he gave the waters their paths, and with good fortune he shortened men’s toil.\n\nThe pastures of the people grew by it. Then they scattered seed, sowed and reaped; each man laboured for his own bread, worked the land and came to know his own means."
+      "telling": "Once he knew iron he made smithing a trade, and from the smith’s craft he made the saw and the axe. When that was done he devised a way with water: he led rivers out from the seas, and with streams and channels he gave the waters their paths, and with good fortune he shortened men’s toil.\n\nThe pastures of the people grew by it. Then they scattered seed, sowed and reaped; each man laboured for his own bread, worked the land and came to know his own means.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
     },
     {
       "id": "event-15",
@@ -1291,7 +1446,7 @@
         "calendarMapping": null,
         "duration": null
       },
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
       "entityAssociations": [
         {
           "entityId": "character-hushang",
@@ -1299,7 +1454,12 @@
           "presence": "acts_in_selected_scenes"
         }
       ],
-      "telling": "With that divine rank and the glory of kings he set apart the ox, the ass and the sheep from the wild ass and the fierce stag, and put to use whatever was useful.\n\nOf the running beasts whose fur was fine he had them killed and stripped their pelts from their heads down: the fox and the ermine, the soft squirrel, and fourth the sable with its warm fur. So, from the hides of running beasts, he clothed the speaking ones."
+      "telling": "With that divine rank and the glory of kings he set apart the ox, the ass and the sheep from the wild ass and the fierce stag, and put to use whatever was useful.\n\nOf the running beasts whose fur was fine he had them killed and stripped their pelts from their heads down: the fox and the ermine, the soft squirrel, and fourth the sable with its warm fur. So, from the hides of running beasts, he clothed the speaking ones.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
     },
     {
       "id": "event-16",
@@ -1316,7 +1476,7 @@
         "calendarMapping": null,
         "duration": null
       },
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
       "entityAssociations": [
         {
           "entityId": "character-hushang",
@@ -1324,7 +1484,12 @@
           "presence": "acts_in_selected_scenes"
         }
       ],
-      "telling": "He laboured, spread his bounty, ate and gave, and when he went he took nothing with him but a good name. He bore much toil in that time, with spells and with countless thoughts, and when his better days had come, the throne of greatness was left behind him as an inheritance.\n\nTime gave him not a moment’s delay: Hushang, with his wisdom, his glory and his gravity, was gone. The world, warns the poet, will not bind itself to you in love, nor ever openly show you its face."
+      "telling": "He laboured, spread his bounty, ate and gave, and when he went he took nothing with him but a good name. He bore much toil in that time, with spells and with countless thoughts, and when his better days had come, the throne of greatness was left behind him as an inheritance.\n\nTime gave him not a moment’s delay: Hushang, with his wisdom, his glory and his gravity, was gone. The world, warns the poet, will not bind itself to you in love, nor ever openly show you its face.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
     },
     {
       "id": "event-17",
@@ -1341,7 +1506,7 @@
         "calendarMapping": null,
         "duration": null
       },
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
       "entityAssociations": [
         {
           "entityId": "character-tahmuras",
@@ -1354,7 +1519,12 @@
           "presence": "deceased_subject"
         }
       ],
-      "telling": "Hushang had a wise son, the noble Tahmuras, the binder of demons. He came and sat on his father’s throne and girded himself for kingship. He called all the priests of the army before him and spoke to them at length and with grace.\n\nToday, he said, the throne and crown, the treasure and the army become me. I shall wash the world of evils with good counsel, and then make my court the centre of the earth. I shall cut short the hand of the demons everywhere, for I mean to be lord of the world; and whatever in the world is useful, I shall bring to light and set free from its bonds."
+      "telling": "Hushang had a wise son, the noble Tahmuras, the binder of demons. He came and sat on his father’s throne and girded himself for kingship. He called all the priests of the army before him and spoke to them at length and with grace.\n\nToday, he said, the throne and crown, the treasure and the army become me. I shall wash the world of evils with good counsel, and then make my court the centre of the earth. I shall cut short the hand of the demons everywhere, for I mean to be lord of the world; and whatever in the world is useful, I shall bring to light and set free from its bonds.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
     },
     {
       "id": "event-18",
@@ -1371,7 +1541,7 @@
         "calendarMapping": null,
         "duration": null
       },
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
       "entityAssociations": [
         {
           "entityId": "character-tahmuras",
@@ -1379,7 +1549,12 @@
           "presence": "acts_in_selected_scenes"
         }
       ],
-      "telling": "He sheared wool and hair from the backs of the sheep and the lambs, and people turned to spinning; with effort he made clothing of it, and he was their guide to carpets as well. He fed the swift-running animals on grass, straw and barley.\n\nHe looked over the shy wild beasts and chose the lynx and the cheetah from among them; by craft he brought them in from plain and mountain, and those of that kind came into bonds. Of the birds he took the swift ones, the falcon and the proud-necked hawk, and began to train them, so that the world wondered at him. When this was done he brought hens and cocks, which crow at the beat of the drum, and gave them all to men, choosing what was useful in them.\n\nHe commanded that they be cared for warmly and called only with soft voices. Praise this, he said, and pray to the Creator of the world, who gave us power over the wild beasts; praise be to Him who showed the way."
+      "telling": "He sheared wool and hair from the backs of the sheep and the lambs, and people turned to spinning; with effort he made clothing of it, and he was their guide to carpets as well. He fed the swift-running animals on grass, straw and barley.\n\nHe looked over the shy wild beasts and chose the lynx and the cheetah from among them; by craft he brought them in from plain and mountain, and those of that kind came into bonds. Of the birds he took the swift ones, the falcon and the proud-necked hawk, and began to train them, so that the world wondered at him. When this was done he brought hens and cocks, which crow at the beat of the drum, and gave them all to men, choosing what was useful in them.\n\nHe commanded that they be cared for warmly and called only with soft voices. Praise this, he said, and pray to the Creator of the world, who gave us power over the wild beasts; praise be to Him who showed the way.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
     },
     {
       "id": "event-19",
@@ -1396,7 +1571,7 @@
         "calendarMapping": null,
         "duration": null
       },
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
       "entityAssociations": [
         {
           "entityId": "character-shahrasp",
@@ -1409,7 +1584,12 @@
           "presence": "acts_in_selected_scenes"
         }
       ],
-      "telling": "He had a pure minister whose mind was far from evil deeds, renowned everywhere under the name Shahrasp, who never took a step except toward good. All day his lips were closed to food, and all night he stood before the Lord of the world; he was dear to every heart, and prayer by night and fasting were his custom.\n\nHe was the mainstay of the king’s good star and the bolt on the soul of the ill-wisher. He showed the king every road of goodness and sought only uprightness as his rank, until the king was so cleansed of evil that the divine glory shone from him."
+      "telling": "He had a pure minister whose mind was far from evil deeds, renowned everywhere under the name Shahrasp, who never took a step except toward good. All day his lips were closed to food, and all night he stood before the Lord of the world; he was dear to every heart, and prayer by night and fasting were his custom.\n\nHe was the mainstay of the king’s good star and the bolt on the soul of the ill-wisher. He showed the king every road of goodness and sought only uprightness as his rank, until the king was so cleansed of evil that the divine glory shone from him.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
     },
     {
       "id": "event-20",
@@ -1426,7 +1606,7 @@
         "calendarMapping": null,
         "duration": null
       },
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
       "entityAssociations": [
         {
           "entityId": "character-tahmuras",
@@ -1444,7 +1624,12 @@
           "presence": "acts_in_selected_scenes"
         }
       ],
-      "telling": "Tahmuras went and bound Ahriman with spells, and mounted him as one mounts a swift steed. From time to time he saddled him and rode him all around the world.\n\nWhen the demons saw what he had done, they turned their necks away from his command. A great many of them gathered together, resolved that the crown and the glory should be emptied of him."
+      "telling": "Tahmuras went and bound Ahriman with spells, and mounted him as one mounts a swift steed. From time to time he saddled him and rode him all around the world.\n\nWhen the demons saw what he had done, they turned their necks away from his command. A great many of them gathered together, resolved that the crown and the glory should be emptied of him.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
     },
     {
       "id": "event-21",
@@ -1461,7 +1646,7 @@
         "calendarMapping": null,
         "duration": null
       },
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
       "entityAssociations": [
         {
           "entityId": "character-tahmuras",
@@ -1474,7 +1659,12 @@
           "presence": "acts_in_selected_scenes"
         }
       ],
-      "telling": "When Tahmuras learned of what they were doing, he was enraged and broke their market. By the glory of the Lord of the world he girded himself and raised a heavy mace to his shoulder. All the fierce demons and the sorcerers came against him, a great army of magic, a raging black demon at their head, and their roar rose to the sky.\n\nThe blessed ruler Tahmuras came girded for war and vengeance, and arrayed himself against the demons one by one; their battle did not last long. Two parts of them he bound by spells, and the rest he struck down with the heavy mace."
+      "telling": "When Tahmuras learned of what they were doing, he was enraged and broke their market. By the glory of the Lord of the world he girded himself and raised a heavy mace to his shoulder. All the fierce demons and the sorcerers came against him, a great army of magic, a raging black demon at their head, and their roar rose to the sky.\n\nThe blessed ruler Tahmuras came girded for war and vengeance, and arrayed himself against the demons one by one; their battle did not last long. Two parts of them he bound by spells, and the rest he struck down with the heavy mace.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
     },
     {
       "id": "event-22",
@@ -1491,7 +1681,7 @@
         "calendarMapping": null,
         "duration": null
       },
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
       "entityAssociations": [
         {
           "entityId": "character-rebel-demons",
@@ -1504,7 +1694,12 @@
           "presence": "acts_in_selected_scenes"
         }
       ],
-      "telling": "The demons were dragged off, wounded, bound and humbled, and begged for their lives: do not kill us, they said, and we will teach you a new art that will be of use to you. The famous king granted them quarter, so that they would bring to light what was hidden; and when they were freed from his bonds, they had no choice but to seek his favour.\n\nThey taught the king to write and lit his heart with knowledge – not one script but nearly thirty: Roman and Arabic and Persian, Sogdian and Chinese and Pahlavi, every kind one has ever heard of.\n\nFor thirty years the ruler of the world brought arts like these to light. Then he went, and his time came to its end, and all his labour remained as his memorial."
+      "telling": "The demons were dragged off, wounded, bound and humbled, and begged for their lives: do not kill us, they said, and we will teach you a new art that will be of use to you. The famous king granted them quarter, so that they would bring to light what was hidden; and when they were freed from his bonds, they had no choice but to seek his favour.\n\nThey taught the king to write and lit his heart with knowledge – not one script but nearly thirty: Roman and Arabic and Persian, Sogdian and Chinese and Pahlavi, every kind one has ever heard of.\n\nFor thirty years the ruler of the world brought arts like these to light. Then he went, and his time came to its end, and all his labour remained as his memorial.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
     }
   ],
   "media": []

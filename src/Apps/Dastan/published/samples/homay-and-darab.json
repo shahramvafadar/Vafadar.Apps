@@ -1,0 +1,4164 @@
+{
+  "schemaVersion": "dastan-pilot-0.2",
+  "datasetId": "homay-and-darab",
+  "worldId": "world-shahnameh",
+  "subjectId": "story-reign-homay",
+  "topic": "culture",
+  "documentVersion": "0.1",
+  "preparedAt": "2026-12-03",
+  "status": "source_backed_editorial_sample_complete_arc",
+  "editionContext": {
+    "id": "edition-ganjoor-homay-darab-2026-12-03",
+    "workId": "work-shahnameh",
+    "baseText": "Ganjoor online transcription of Ferdowsi’s Shahnameh: the reign of Bahman, sections 1 to 5, the reign of Homay, sections 1 to 7, and the reign of Darab, sections 1 to 4.",
+    "baseUrl": "https://ganjoor.net/ferdousi/shahname/homa",
+    "criticalPrintEdition": "Not independently established for this online transcription.",
+    "scope": "The reigns of Bahman, Homay and Darab as the poem tells them, from Bahman’s accession and his revenge on the house of Rostam, through Homay’s reign and the child she sets adrift on the Euphrates, to Darab’s reign, the birth of Sekandar and Darab’s death, when he names Dara king. The reign of Dara that follows, with his war against Eskandar, is not part of it; the poet’s praise of the reigning king at the opening of Darab’s first section is mentioned only in passing.",
+    "evidencePolicy": "Use actual verse for narrative assertions. Site-generated summaries are not the selected base text.",
+    "calendarMapping": null,
+    "summaryLanguage": "English",
+    "translationPolicy": "Original English paraphrases prepared for this collection; not a quoted modern translation.",
+    "editorialReview": "A specialist edition and verse-locator check remains pending before release."
+  },
+  "spoilerPolicy": {
+    "kind": "minimum_reader_progress_level",
+    "levels": [
+      {
+        "level": 0,
+        "label": "The council of revenge"
+      },
+      {
+        "level": 1,
+        "label": "The battle in Ghur"
+      },
+      {
+        "level": 2,
+        "label": "Peshotan’s counsel"
+      },
+      {
+        "level": 3,
+        "label": "The heir"
+      },
+      {
+        "level": 4,
+        "label": "The chest on the river"
+      },
+      {
+        "level": 5,
+        "label": "The washerman’s son"
+      },
+      {
+        "level": 6,
+        "label": "The ruined arch"
+      },
+      {
+        "level": 7,
+        "label": "Victory and the crown"
+      },
+      {
+        "level": 8,
+        "label": "Darab’s reign"
+      },
+      {
+        "level": 9,
+        "label": "The bride sent back"
+      }
+    ],
+    "defaultLevel": 0,
+    "rule": "Show a record only when spoilerLevel is at or below the selected boundary and all other publication/access checks pass. Recompute graph layout, labels, counts, media and recommendations after filtering."
+  },
+  "publication": {
+    "state": "published_revision",
+    "localDemoAllowed": true,
+    "publicReleaseApproved": true,
+    "revision": {
+      "number": 1,
+      "publishedAt": "2026-12-03"
+    },
+    "history": [
+      {
+        "number": 1,
+        "publishedAt": "2026-12-03",
+        "note": "The first publication, on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement.",
+        "changes": []
+      }
+    ]
+  },
+  "inputContract": {
+    "rawDatasetPubliclyServable": false,
+    "reviewerFilesPubliclyServable": false
+  },
+  "sources": [
+    {
+      "id": "src-ganjoor-bahman-index",
+      "title": "Ganjoor: the reign of Bahman, its sections",
+      "url": "https://ganjoor.net/ferdousi/shahname/bahman",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-ganjoor-bahman-s01",
+      "title": "Ganjoor: بخش ۱ - نشستن بهمن بر تخت نیا، انجمن کین اسفندیار و تاختن سپاه به سیستان",
+      "url": "https://ganjoor.net/ferdousi/shahname/bahman/sh1",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۱ - نشستن بهمن بر تخت نیا، انجمن کین اسفندیار و تاختن سپاه به سیستان"
+    },
+    {
+      "id": "src-ganjoor-bahman-s02",
+      "title": "Ganjoor: بخش ۲ - پیام کین‌خواهی بهمن به زال، رد پوزش و پیشکش، بستن دستان و تاراج زابلستان",
+      "url": "https://ganjoor.net/ferdousi/shahname/bahman/sh2",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۲ - پیام کین‌خواهی بهمن به زال، رد پوزش و پیشکش، بستن دستان و تاراج زابلستان"
+    },
+    {
+      "id": "src-ganjoor-bahman-s03",
+      "title": "Ganjoor: بخش ۳ - نبرد فرامرز با بهمن در غور، گرفتاری و زنده بر دار کردنش به باران تیر",
+      "url": "https://ganjoor.net/ferdousi/shahname/bahman/sh3",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 1,
+      "passageLocator": "بخش ۳ - نبرد فرامرز با بهمن در غور، گرفتاری و زنده بر دار کردنش به باران تیر"
+    },
+    {
+      "id": "src-ganjoor-bahman-s04",
+      "title": "Ganjoor: بخش ۴ - پند پشوتن به بهمن، پشیمانی از کین، رهایی زال و بازگشت سپاه به ایران",
+      "url": "https://ganjoor.net/ferdousi/shahname/bahman/sh4",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 2,
+      "passageLocator": "بخش ۴ - پند پشوتن به بهمن، پشیمانی از کین، رهایی زال و بازگشت سپاه به ایران"
+    },
+    {
+      "id": "src-ganjoor-bahman-s05",
+      "title": "Ganjoor: بخش ۵ - مرگ بهمن، ولیعهدی همای و فرزند نهان، و چوپان شدن نژاد ساسان در نشاپور",
+      "url": "https://ganjoor.net/ferdousi/shahname/bahman/sh5",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 3,
+      "passageLocator": "بخش ۵ - مرگ بهمن، ولیعهدی همای و فرزند نهان، و چوپان شدن نژاد ساسان در نشاپور"
+    },
+    {
+      "id": "src-ganjoor-homa-index",
+      "title": "Ganjoor: the reign of Homay, its sections",
+      "url": "https://ganjoor.net/ferdousi/shahname/homa",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-ganjoor-homa-s01",
+      "title": "Ganjoor: بخش ۱ - مرگ اردشیر و تاج‌گذاری همای، زادن نهانی پسر، افکندنش به فرات و یافتن گازر",
+      "url": "https://ganjoor.net/ferdousi/shahname/homa/sh1",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 4,
+      "passageLocator": "بخش ۱ - مرگ اردشیر و تاج‌گذاری همای، زادن نهانی پسر، افکندنش به فرات و یافتن گازر"
+    },
+    {
+      "id": "src-ganjoor-homa-s02",
+      "title": "Ganjoor: بخش ۲ - یافتن داراب در صندوق جوی، پرورش نزد گازر و روی آوردن به فرهنگ و سواری",
+      "url": "https://ganjoor.net/ferdousi/shahname/homa/sh2",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 5,
+      "passageLocator": "بخش ۲ - یافتن داراب در صندوق جوی، پرورش نزد گازر و روی آوردن به فرهنگ و سواری"
+    },
+    {
+      "id": "src-ganjoor-homa-s03",
+      "title": "Ganjoor: بخش ۳ - آگاهی داراب از گوهر خویش نزد زن گازر، پیوستن به سپاه رشنواد و جوشیدن شیر همای",
+      "url": "https://ganjoor.net/ferdousi/shahname/homa/sh3",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 6,
+      "passageLocator": "بخش ۳ - آگاهی داراب از گوهر خویش نزد زن گازر، پیوستن به سپاه رشنواد و جوشیدن شیر همای"
+    },
+    {
+      "id": "src-ganjoor-homa-s04",
+      "title": "Ganjoor: بخش ۴ - تندباد و پناه داراب در طاق ویران، خروش نهانی و شناختن رشنواد و خواندن گازر",
+      "url": "https://ganjoor.net/ferdousi/shahname/homa/sh4",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 6,
+      "passageLocator": "بخش ۴ - تندباد و پناه داراب در طاق ویران، خروش نهانی و شناختن رشنواد و خواندن گازر"
+    },
+    {
+      "id": "src-ganjoor-homa-s05",
+      "title": "Ganjoor: بخش ۵ - نبرد داراب با رومیان، آفرین و بخشش رشنواد و باژ فرستادن قیصر",
+      "url": "https://ganjoor.net/ferdousi/shahname/homa/sh5",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 7,
+      "passageLocator": "بخش ۵ - نبرد داراب با رومیان، آفرین و بخشش رشنواد و باژ فرستادن قیصر"
+    },
+    {
+      "id": "src-ganjoor-homa-s06",
+      "title": "Ganjoor: بخش ۶ - گفتگوی رشنواد با گازر، نامه و یاقوت به همای، شناختن داراب و بخشش گنج",
+      "url": "https://ganjoor.net/ferdousi/shahname/homa/sh6",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 7,
+      "passageLocator": "بخش ۶ - گفتگوی رشنواد با گازر، نامه و یاقوت به همای، شناختن داراب و بخشش گنج"
+    },
+    {
+      "id": "src-ganjoor-homa-s07",
+      "title": "Ganjoor: بخش ۷ - تاج‌گذاری داراب به دست همای، آشکار کردن نسب و پاداش گازران",
+      "url": "https://ganjoor.net/ferdousi/shahname/homa/sh7",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 7,
+      "passageLocator": "بخش ۷ - تاج‌گذاری داراب به دست همای، آشکار کردن نسب و پاداش گازران"
+    },
+    {
+      "id": "src-ganjoor-darab-index",
+      "title": "Ganjoor: the reign of Darab, its sections",
+      "url": "https://ganjoor.net/ferdousi/shahname/darab",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-ganjoor-darab-s01",
+      "title": "Ganjoor: بخش ۱ - نشستن داراب بر تخت داد، گشودن آب دریا، بنیاد دارابگرد و ایمن کردن گیتی",
+      "url": "https://ganjoor.net/ferdousi/shahname/darab/sh1",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 8,
+      "passageLocator": "بخش ۱ - نشستن داراب بر تخت داد، گشودن آب دریا، بنیاد دارابگرد و ایمن کردن گیتی"
+    },
+    {
+      "id": "src-ganjoor-darab-s02",
+      "title": "Ganjoor: بخش ۲ - نبرد سه روزهٔ داراب با شعیب تازی، گریختن عرب و خواستن باژ از دشت",
+      "url": "https://ganjoor.net/ferdousi/shahname/darab/sh2",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 8,
+      "passageLocator": "بخش ۲ - نبرد سه روزهٔ داراب با شعیب تازی، گریختن عرب و خواستن باژ از دشت"
+    },
+    {
+      "id": "src-ganjoor-darab-s03",
+      "title": "Ganjoor: بخش ۳ - جنگ دارا با فیلقوس در عموریه، گریز رومیان و آوردن ناهید با باژ به پارس",
+      "url": "https://ganjoor.net/ferdousi/shahname/darab/sh3",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 8,
+      "passageLocator": "بخش ۳ - جنگ دارا با فیلقوس در عموریه، گریز رومیان و آوردن ناهید با باژ به پارس"
+    },
+    {
+      "id": "src-ganjoor-darab-s04",
+      "title": "Ganjoor: بخش ۴ - ناخوشی بوی ناهید، بازگرداندنش به فیلقوس، زادن اسکندر و مرگ داراب",
+      "url": "https://ganjoor.net/ferdousi/shahname/darab/sh4",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 9,
+      "passageLocator": "بخش ۴ - ناخوشی بوی ناهید، بازگرداندنش به فیلقوس، زادن اسکندر و مرگ داراب"
+    },
+    {
+      "id": "src-iranica-ferdowsi-i",
+      "title": "Ferdowsi, Abu’l-Qasem i. Life – Encyclopaedia Iranica",
+      "url": "https://www.iranicaonline.org/articles/ferdowsi-i/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-23",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-golha-ferdowsi",
+      "title": "Firdawsi – Golha project, people/587",
+      "url": "https://www.golha.co.uk/en/people/587",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-23",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-agakhan-firdausi-court-poets",
+      "title": "Firdausi and the Three Poets of Ghazna, AKM156 – Aga Khan Museum",
+      "url": "https://collections.agakhanmuseum.org/collection/artifact/firdausi-and-the-three-poets-of-ghazna-akm156",
+      "kind": "museum_object_record",
+      "accessedAt": "2026-11-23",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-ganjoor-index",
+      "title": "Ganjoor, Ferdowsi’s Shahnameh: the table of contents",
+      "url": "https://ganjoor.net/ferdousi/shahname",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-23",
+      "spoilerLevel": 0
+    }
+  ],
+  "entities": [
+    {
+      "id": "work-shahnameh",
+      "type": "Work",
+      "kinds": [
+        "poem"
+      ],
+      "label": "The Shahnameh",
+      "summary": "The literary work in which the reigns of Bahman, Homay and Darab are told.",
+      "sourceIds": [
+        "src-ganjoor-homa-index",
+        "src-iranica-ferdowsi-i",
+        "src-golha-ferdowsi",
+        "src-agakhan-firdausi-court-poets",
+        "src-ganjoor-index"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "creator",
+          "entityId": "person-ferdowsi"
+        },
+        {
+          "fact": "created",
+          "time": {
+            "kind": "period",
+            "start": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "commonEra",
+                "year": 977,
+                "approximate": true
+              }
+            },
+            "end": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "commonEra",
+                "year": 1010
+              }
+            },
+            "continuity": "notAsserted"
+          }
+        }
+      ]
+    },
+    {
+      "id": "person-ferdowsi",
+      "type": "Person",
+      "kinds": [
+        "poet"
+      ],
+      "label": "Ferdowsi",
+      "summary": "The poet of the Shahnameh.",
+      "sourceIds": [
+        "src-ganjoor-index",
+        "src-iranica-ferdowsi-i",
+        "src-golha-ferdowsi",
+        "src-agakhan-firdausi-court-poets"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 939
+            },
+            "latest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 940
+            }
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1020
+            },
+            "latest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1025
+            }
+          }
+        },
+        {
+          "fact": "knownFor",
+          "text": "The poet of the Shahnameh."
+        }
+      ]
+    },
+    {
+      "id": "story-reign-homay",
+      "type": "NarrativeArc",
+      "kinds": [
+        "reignStory"
+      ],
+      "label": "Homay and Darab",
+      "summary": "How Bahman avenges his father Esfandiar on the house of Rostam, how his daughter Homay comes to the throne after him, and what becomes of the son she sets adrift on a river in a chest.",
+      "sourceIds": [
+        "src-ganjoor-bahman-index",
+        "src-ganjoor-homa-index",
+        "src-ganjoor-darab-index",
+        "src-ganjoor-bahman-s01"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "partOf",
+          "entityId": "work-shahnameh"
+        }
+      ]
+    },
+    {
+      "id": "character-bahman",
+      "type": "Character",
+      "kinds": [
+        "king"
+      ],
+      "label": "Bahman",
+      "summary": "The son of Esfandiar, who takes his grandfather’s throne and sets out to avenge his father on the house of Rostam.",
+      "sourceIds": [
+        "src-ganjoor-bahman-s01",
+        "src-ganjoor-bahman-s02"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "Ardashir",
+          "language": "en",
+          "kind": "alternative",
+          "sourceIds": [
+            "src-ganjoor-bahman-s03"
+          ],
+          "spoilerLevel": 1
+        }
+      ],
+      "facts": [
+        {
+          "fact": "role",
+          "text": "King of Iran"
+        }
+      ]
+    },
+    {
+      "id": "character-esfandiar",
+      "type": "Character",
+      "kinds": [
+        "royal",
+        "hero"
+      ],
+      "label": "Esfandiar",
+      "summary": "Bahman’s father, killed in Zabulistan, whose death Bahman sets out to avenge.",
+      "sourceIds": [
+        "src-ganjoor-bahman-s01",
+        "src-ganjoor-bahman-s02"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Father of Bahman"
+        }
+      ]
+    },
+    {
+      "id": "character-nush-azar",
+      "type": "Character",
+      "kinds": [
+        "royal"
+      ],
+      "label": "Nush-Azar",
+      "summary": "A fallen warrior of Bahman’s house, whose death Bahman counts among the wrongs he will avenge.",
+      "sourceIds": [
+        "src-ganjoor-bahman-s01"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Fallen warrior"
+        }
+      ]
+    },
+    {
+      "id": "character-mehrnush",
+      "type": "Character",
+      "kinds": [
+        "royal"
+      ],
+      "label": "Mehrnush",
+      "summary": "A fallen warrior of Bahman’s house, named with Nush-Azar among those Bahman will avenge.",
+      "sourceIds": [
+        "src-ganjoor-bahman-s01"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Fallen warrior"
+        }
+      ]
+    },
+    {
+      "id": "character-rostam",
+      "type": "Character",
+      "kinds": [
+        "hero"
+      ],
+      "label": "Rostam",
+      "summary": "The champion of Zabulistan, now dead, whose deeds Bahman holds against his house.",
+      "sourceIds": [
+        "src-ganjoor-bahman-s01",
+        "src-ganjoor-bahman-s02"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Champion of Zabulistan"
+        }
+      ]
+    },
+    {
+      "id": "character-zal",
+      "type": "Character",
+      "kinds": [
+        "hero"
+      ],
+      "label": "Zal",
+      "summary": "The aged son of Sam and father of Rostam, lord of Zabulistan, to whom Bahman sends his demand for revenge.",
+      "sourceIds": [
+        "src-ganjoor-bahman-s01",
+        "src-ganjoor-bahman-s02"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Father of Rostam"
+        }
+      ]
+    },
+    {
+      "id": "character-faramarz",
+      "type": "Character",
+      "kinds": [
+        "hero"
+      ],
+      "label": "Faramarz",
+      "summary": "The son of Rostam, who avenged his father in Kabul and whom Bahman counts among his enemies.",
+      "sourceIds": [
+        "src-ganjoor-bahman-s01"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Son of Rostam"
+        }
+      ]
+    },
+    {
+      "id": "character-sam",
+      "type": "Character",
+      "kinds": [
+        "hero"
+      ],
+      "label": "Sam",
+      "summary": "The father of Zal, a horseman of old whose deeds Zal recalls before Bahman.",
+      "sourceIds": [
+        "src-ganjoor-bahman-s02"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Father of Zal"
+        }
+      ]
+    },
+    {
+      "id": "character-fereydun",
+      "type": "Character",
+      "kinds": [
+        "king"
+      ],
+      "label": "Fereydun",
+      "summary": "A king of old who, as Bahman recalls, took vengeance on Zahhak for the blood of Jamshid.",
+      "sourceIds": [
+        "src-ganjoor-bahman-s01"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "King of old"
+        }
+      ]
+    },
+    {
+      "id": "character-zahhak",
+      "type": "Character",
+      "kinds": [
+        "king"
+      ],
+      "label": "Zahhak",
+      "summary": "The ruler of old on whom Fereydun took vengeance for the blood of Jamshid.",
+      "sourceIds": [
+        "src-ganjoor-bahman-s01"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Ruler of old"
+        }
+      ]
+    },
+    {
+      "id": "character-jamshid",
+      "type": "Character",
+      "kinds": [
+        "king"
+      ],
+      "label": "Jamshid",
+      "summary": "A king of old whose blood Fereydun avenged on Zahhak.",
+      "sourceIds": [
+        "src-ganjoor-bahman-s01"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "King of old"
+        }
+      ]
+    },
+    {
+      "id": "character-manuchehr",
+      "type": "Character",
+      "kinds": [
+        "king"
+      ],
+      "label": "Manuchehr",
+      "summary": "A king of old who, as Bahman recalls, led an army against Salm and Tur and avenged his grandfather.",
+      "sourceIds": [
+        "src-ganjoor-bahman-s01"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "King of old"
+        }
+      ]
+    },
+    {
+      "id": "character-salm",
+      "type": "Character",
+      "kinds": [
+        "royal"
+      ],
+      "label": "Salm",
+      "summary": "One of the two princes of old on whom Manuchehr took his grandfather’s revenge.",
+      "sourceIds": [
+        "src-ganjoor-bahman-s01"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Prince of old"
+        }
+      ]
+    },
+    {
+      "id": "character-tur",
+      "type": "Character",
+      "kinds": [
+        "royal"
+      ],
+      "label": "Tur",
+      "summary": "One of the two princes of old on whom Manuchehr took his grandfather’s revenge.",
+      "sourceIds": [
+        "src-ganjoor-bahman-s01"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Prince of old"
+        }
+      ]
+    },
+    {
+      "id": "character-kay-khosrow",
+      "type": "Character",
+      "kinds": [
+        "king"
+      ],
+      "label": "Kay Khosrow",
+      "summary": "A king of old who, as Bahman recalls, took vengeance on Afrasiab and filled the world with blood.",
+      "sourceIds": [
+        "src-ganjoor-bahman-s01"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "King of old"
+        }
+      ]
+    },
+    {
+      "id": "character-afrasiab",
+      "type": "Character",
+      "kinds": [
+        "king"
+      ],
+      "label": "Afrasiab",
+      "summary": "The king of old on whom Kay Khosrow took vengeance.",
+      "sourceIds": [
+        "src-ganjoor-bahman-s01"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "King of old"
+        }
+      ]
+    },
+    {
+      "id": "character-lohrasp",
+      "type": "Character",
+      "kinds": [
+        "king"
+      ],
+      "label": "Lohrasp",
+      "summary": "A king of old whose death, as Bahman recalls, his own father avenged.",
+      "sourceIds": [
+        "src-ganjoor-bahman-s01"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "King of old"
+        }
+      ]
+    },
+    {
+      "id": "place-iran",
+      "type": "NarrativeRegion",
+      "kinds": [
+        "land",
+        "state"
+      ],
+      "label": "Iran",
+      "summary": "The kingdom of Bahman, from which he leads his army towards Sistan.",
+      "sourceIds": [
+        "src-ganjoor-bahman-s01"
+      ],
+      "spoilerLevel": 0
+    },
+    {
+      "id": "place-sistan",
+      "type": "NarrativeRegion",
+      "kinds": [
+        "land"
+      ],
+      "label": "Sistan",
+      "summary": "The land of Zal and Rostam, which Bahman’s army sets out for.",
+      "sourceIds": [
+        "src-ganjoor-bahman-s01"
+      ],
+      "spoilerLevel": 0
+    },
+    {
+      "id": "place-zabulistan",
+      "type": "NarrativeRegion",
+      "kinds": [
+        "land"
+      ],
+      "label": "Zabulistan",
+      "summary": "The land of Zal and Rostam, where Esfandiar was killed.",
+      "sourceIds": [
+        "src-ganjoor-bahman-s01",
+        "src-ganjoor-bahman-s02"
+      ],
+      "spoilerLevel": 0
+    },
+    {
+      "id": "place-hirmand",
+      "type": "NarrativePlace",
+      "kinds": [
+        "river"
+      ],
+      "label": "The Hirmand",
+      "summary": "The river of Zabulistan, near which Bahman sends his envoy to Zal.",
+      "sourceIds": [
+        "src-ganjoor-bahman-s02"
+      ],
+      "spoilerLevel": 0
+    },
+    {
+      "id": "place-kabul",
+      "type": "NarrativeRegion",
+      "kinds": [
+        "land",
+        "state"
+      ],
+      "label": "Kabul",
+      "summary": "The land where, as Bahman recalls, Faramarz avenged Rostam.",
+      "sourceIds": [
+        "src-ganjoor-bahman-s01"
+      ],
+      "spoilerLevel": 0
+    },
+    {
+      "id": "character-zavareh",
+      "type": "Character",
+      "kinds": [
+        "hero"
+      ],
+      "label": "Zavareh",
+      "summary": "A man of Rostam’s house who, as Faramarz recalls, warned Rostam that Bahman would seek revenge for Esfandiar.",
+      "sourceIds": [
+        "src-ganjoor-bahman-s03"
+      ],
+      "spoilerLevel": 1,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Kinsman of Rostam"
+        }
+      ]
+    },
+    {
+      "id": "place-bost",
+      "type": "NarrativeRegion",
+      "kinds": [
+        "land"
+      ],
+      "label": "Bost",
+      "summary": "The land where Faramarz grieves for his grandfather and gathers his nobles.",
+      "sourceIds": [
+        "src-ganjoor-bahman-s03"
+      ],
+      "spoilerLevel": 1
+    },
+    {
+      "id": "place-ghur",
+      "type": "NarrativeRegion",
+      "kinds": [
+        "land"
+      ],
+      "label": "Ghur",
+      "summary": "The land where the armies of Bahman and Faramarz meet.",
+      "sourceIds": [
+        "src-ganjoor-bahman-s03"
+      ],
+      "spoilerLevel": 1
+    },
+    {
+      "id": "character-peshotan",
+      "type": "Character",
+      "kinds": [
+        "royal",
+        "sage"
+      ],
+      "label": "Peshotan",
+      "summary": "Bahman’s minister, who counsels him to end the killing and to free Zal.",
+      "sourceIds": [
+        "src-ganjoor-bahman-s04"
+      ],
+      "spoilerLevel": 2,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Minister of Bahman"
+        }
+      ]
+    },
+    {
+      "id": "character-rudabeh",
+      "type": "Character",
+      "kinds": [
+        "royal"
+      ],
+      "label": "Rudabeh",
+      "summary": "Zal’s wife, who mourns Rostam when Zal comes home from prison.",
+      "sourceIds": [
+        "src-ganjoor-bahman-s04"
+      ],
+      "spoilerLevel": 2,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Wife of Zal"
+        }
+      ]
+    },
+    {
+      "id": "character-goshtasp",
+      "type": "Character",
+      "kinds": [
+        "king"
+      ],
+      "label": "Goshtasp",
+      "summary": "A king before Bahman, whose crown, Peshotan says, Bahman owes to Rostam rather than to him.",
+      "sourceIds": [
+        "src-ganjoor-bahman-s04"
+      ],
+      "spoilerLevel": 2,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "King before Bahman"
+        }
+      ]
+    },
+    {
+      "id": "character-kay-qobad",
+      "type": "Character",
+      "kinds": [
+        "king"
+      ],
+      "label": "Kay Qobad",
+      "summary": "A king of old; from his time to that of Kay Khosrow, Peshotan says, the kings held their greatness by Rostam’s sword.",
+      "sourceIds": [
+        "src-ganjoor-bahman-s04"
+      ],
+      "spoilerLevel": 2,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "King of old"
+        }
+      ]
+    },
+    {
+      "id": "character-homay",
+      "type": "Character",
+      "kinds": [
+        "king"
+      ],
+      "label": "Homay",
+      "summary": "Bahman’s wise daughter, also called Chehrzad, whom he takes as his wife and names his heir.",
+      "sourceIds": [
+        "src-ganjoor-bahman-s05"
+      ],
+      "spoilerLevel": 3,
+      "names": [
+        {
+          "name": "Chehrzad",
+          "language": "en",
+          "kind": "alternative",
+          "sourceIds": [
+            "src-ganjoor-bahman-s05"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Daughter and heir of Bahman"
+        }
+      ]
+    },
+    {
+      "id": "character-sasan-son-of-bahman",
+      "type": "Character",
+      "kinds": [
+        "royal"
+      ],
+      "label": "Sasan",
+      "summary": "Bahman’s son, who leaves Iran for Nishapur in shame when his father names Homay his heir.",
+      "sourceIds": [
+        "src-ganjoor-bahman-s05"
+      ],
+      "spoilerLevel": 3,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Son of Bahman"
+        }
+      ]
+    },
+    {
+      "id": "character-sasan-son-of-sasan",
+      "type": "Character",
+      "kinds": [
+        "royal"
+      ],
+      "label": "Sasan son of Sasan",
+      "summary": "Sasan’s son, born in Nishapur, who grows up poor after his father’s early death and becomes a shepherd of the king’s herds.",
+      "sourceIds": [
+        "src-ganjoor-bahman-s05"
+      ],
+      "spoilerLevel": 3,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Shepherd"
+        }
+      ]
+    },
+    {
+      "id": "character-king-of-nishapur",
+      "type": "Character",
+      "kinds": [
+        "king"
+      ],
+      "label": "The king of Nishapur",
+      "summary": "The king whose herds the young Sasan tends.",
+      "sourceIds": [
+        "src-ganjoor-bahman-s05"
+      ],
+      "spoilerLevel": 3,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "King of Nishapur"
+        }
+      ]
+    },
+    {
+      "id": "place-nishapur-of-the-poem",
+      "type": "NarrativePlace",
+      "kinds": [
+        "city"
+      ],
+      "label": "Nishapur",
+      "summary": "The city to which Sasan goes, and where his son is born.",
+      "sourceIds": [
+        "src-ganjoor-bahman-s05"
+      ],
+      "spoilerLevel": 3
+    },
+    {
+      "id": "character-darab",
+      "type": "Character",
+      "kinds": [
+        "king"
+      ],
+      "label": "Darab",
+      "summary": "The son Homay bears in secret and sets adrift on the river in a chest.",
+      "sourceIds": [
+        "src-ganjoor-homa-s01"
+      ],
+      "spoilerLevel": 4,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Son of Homay"
+        }
+      ]
+    },
+    {
+      "id": "character-nurse-of-darab",
+      "type": "Character",
+      "kinds": [
+        "commoner"
+      ],
+      "label": "The nurse",
+      "summary": "The free-born nurse to whom Homay secretly gives her newborn son.",
+      "sourceIds": [
+        "src-ganjoor-homa-s01"
+      ],
+      "spoilerLevel": 4,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Nurse"
+        }
+      ]
+    },
+    {
+      "id": "character-washerman",
+      "type": "Character",
+      "kinds": [
+        "commoner"
+      ],
+      "label": "The washerman",
+      "summary": "A washerman who pulls a chest from the river at his washing place.",
+      "sourceIds": [
+        "src-ganjoor-homa-s01"
+      ],
+      "spoilerLevel": 4,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Washerman"
+        }
+      ]
+    },
+    {
+      "id": "object-chest",
+      "type": "NarrativeObject",
+      "kinds": [
+        "keepsake"
+      ],
+      "label": "The chest",
+      "summary": "A small chest of dry wood, sealed with pitch and musk and lined with silk, in which the child is set on the river.",
+      "sourceIds": [
+        "src-ganjoor-homa-s01"
+      ],
+      "spoilerLevel": 4
+    },
+    {
+      "id": "object-jewel",
+      "type": "NarrativeObject",
+      "kinds": [
+        "keepsake"
+      ],
+      "label": "The jewel",
+      "summary": "A royal jewel tied on the arm of Homay’s newborn son.",
+      "sourceIds": [
+        "src-ganjoor-homa-s01"
+      ],
+      "spoilerLevel": 4
+    },
+    {
+      "id": "place-euphrates",
+      "type": "NarrativePlace",
+      "kinds": [
+        "river"
+      ],
+      "label": "The Euphrates",
+      "summary": "The river on which the chest is set adrift.",
+      "sourceIds": [
+        "src-ganjoor-homa-s01"
+      ],
+      "spoilerLevel": 4
+    },
+    {
+      "id": "character-washerman-wife",
+      "type": "Character",
+      "kinds": [
+        "commoner"
+      ],
+      "label": "The washerman’s wife",
+      "summary": "The washerman’s wife, who has lost her own small son and nurses the child from the chest.",
+      "sourceIds": [
+        "src-ganjoor-homa-s02"
+      ],
+      "spoilerLevel": 5,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Foster mother"
+        }
+      ]
+    },
+    {
+      "id": "character-marzban",
+      "type": "Character",
+      "kinds": [
+        "noble"
+      ],
+      "label": "The marzban",
+      "summary": "A wise marzban whom Darab serves, until a raid from Rum kills him.",
+      "sourceIds": [
+        "src-ganjoor-homa-s03"
+      ],
+      "spoilerLevel": 6,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Lord of a border land"
+        }
+      ]
+    },
+    {
+      "id": "character-rashnavad",
+      "type": "Character",
+      "kinds": [
+        "hero"
+      ],
+      "label": "Rashnavad",
+      "summary": "Homay’s commander, of a commander’s line, sent against Rum.",
+      "sourceIds": [
+        "src-ganjoor-homa-s03",
+        "src-ganjoor-homa-s04"
+      ],
+      "spoilerLevel": 6,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Commander of Homay’s army"
+        }
+      ]
+    },
+    {
+      "id": "place-rum",
+      "type": "NarrativeRegion",
+      "kinds": [
+        "land",
+        "state"
+      ],
+      "label": "Rum",
+      "summary": "The land whose army raids Iran and against which Homay sends Rashnavad.",
+      "sourceIds": [
+        "src-ganjoor-homa-s03"
+      ],
+      "spoilerLevel": 6
+    },
+    {
+      "id": "place-ruined-arch",
+      "type": "NarrativePlace",
+      "kinds": [
+        "monument"
+      ],
+      "label": "The ruined arch",
+      "summary": "An old, damaged arch, once a royal place, under which Darab shelters from a storm.",
+      "sourceIds": [
+        "src-ganjoor-homa-s04"
+      ],
+      "spoilerLevel": 6
+    },
+    {
+      "id": "character-caesar-of-homay",
+      "type": "Character",
+      "kinds": [
+        "king"
+      ],
+      "label": "The Caesar",
+      "summary": "The ruler of Rum, who sues for peace when his army is beaten.",
+      "sourceIds": [
+        "src-ganjoor-homa-s05"
+      ],
+      "spoilerLevel": 7,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Ruler of Rum"
+        }
+      ]
+    },
+    {
+      "id": "place-hindustan",
+      "type": "NarrativeRegion",
+      "kinds": [
+        "land"
+      ],
+      "label": "Hindustan",
+      "summary": "A land that sends gifts to Darab when he comes to the throne, and from which he calls skilled men.",
+      "sourceIds": [
+        "src-ganjoor-darab-s01"
+      ],
+      "spoilerLevel": 8
+    },
+    {
+      "id": "place-darabgerd",
+      "type": "NarrativePlace",
+      "kinds": [
+        "city"
+      ],
+      "label": "Darabgerd",
+      "summary": "The city Darab builds where he has a great water drawn off into rivers.",
+      "sourceIds": [
+        "src-ganjoor-darab-s01"
+      ],
+      "spoilerLevel": 8
+    },
+    {
+      "id": "character-shoaib",
+      "type": "Character",
+      "kinds": [
+        "hero"
+      ],
+      "label": "Shoaib",
+      "summary": "The leader of a hundred thousand Arab horsemen, of the line of Qotayb, who invades Iran.",
+      "sourceIds": [
+        "src-ganjoor-darab-s02"
+      ],
+      "spoilerLevel": 8,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Leader of the Arabs"
+        }
+      ]
+    },
+    {
+      "id": "character-filqus",
+      "type": "Character",
+      "kinds": [
+        "king"
+      ],
+      "label": "Filqus",
+      "summary": "The king of Rum, also called the Caesar, whose seat is Amuriyeh.",
+      "sourceIds": [
+        "src-ganjoor-darab-s03"
+      ],
+      "spoilerLevel": 8,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "King of Rum"
+        }
+      ]
+    },
+    {
+      "id": "character-nahid",
+      "type": "Character",
+      "kinds": [
+        "royal"
+      ],
+      "label": "Nahid",
+      "summary": "The beautiful daughter of Filqus.",
+      "sourceIds": [
+        "src-ganjoor-darab-s03"
+      ],
+      "spoilerLevel": 8,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Daughter of Filqus"
+        }
+      ]
+    },
+    {
+      "id": "place-amuriyeh",
+      "type": "NarrativePlace",
+      "kinds": [
+        "city"
+      ],
+      "label": "Amuriyeh",
+      "summary": "The city of Rum where Filqus has his seat and his fortress.",
+      "sourceIds": [
+        "src-ganjoor-darab-s03"
+      ],
+      "spoilerLevel": 8
+    },
+    {
+      "id": "place-pars",
+      "type": "NarrativeRegion",
+      "kinds": [
+        "land"
+      ],
+      "label": "Pars",
+      "summary": "The land to which Darab returns from Rum with his bride.",
+      "sourceIds": [
+        "src-ganjoor-darab-s03"
+      ],
+      "spoilerLevel": 8
+    },
+    {
+      "id": "character-physician",
+      "type": "Character",
+      "kinds": [
+        "sage"
+      ],
+      "label": "The physician",
+      "summary": "A clear-sighted physician who cures Nahid with a herb called eskandar in Rum.",
+      "sourceIds": [
+        "src-ganjoor-darab-s04"
+      ],
+      "spoilerLevel": 9,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Physician"
+        }
+      ]
+    },
+    {
+      "id": "character-eskandar",
+      "type": "Character",
+      "kinds": [
+        "king"
+      ],
+      "label": "Eskandar",
+      "summary": "The son Nahid bears after she is sent back to her father; Filqus raises him as his own son and heir.",
+      "sourceIds": [
+        "src-ganjoor-darab-s04"
+      ],
+      "spoilerLevel": 9,
+      "names": [
+        {
+          "name": "Sekandar",
+          "language": "en",
+          "kind": "alternative",
+          "sourceIds": [
+            "src-ganjoor-darab-s04"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Son of Nahid"
+        }
+      ]
+    },
+    {
+      "id": "character-grey-colt",
+      "type": "AnimalCharacter",
+      "kinds": [
+        "steed"
+      ],
+      "label": "The grey colt",
+      "summary": "A colt foaled by a mare of Filqus on the night Nahid’s son is born, and raised as his match.",
+      "sourceIds": [
+        "src-ganjoor-darab-s04"
+      ],
+      "spoilerLevel": 9,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Horse"
+        }
+      ]
+    },
+    {
+      "id": "character-dara",
+      "type": "Character",
+      "kinds": [
+        "king"
+      ],
+      "label": "Dara",
+      "summary": "Darab’s son by another wife, younger than Nahid’s son, whom Darab names king before he dies.",
+      "sourceIds": [
+        "src-ganjoor-darab-s04"
+      ],
+      "spoilerLevel": 9,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Son of Darab"
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "id": "relation-01",
+      "from": "story-reign-homay",
+      "to": "work-shahnameh",
+      "type": "partOf",
+      "directionality": "directed",
+      "label": "Part of",
+      "sourceIds": [
+        "src-ganjoor-homa-index",
+        "src-ganjoor-index"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "work_structure",
+        "storyId": "story-reign-homay",
+        "eventIds": [],
+        "calendarPeriod": null
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-02",
+      "from": "person-ferdowsi",
+      "to": "work-shahnameh",
+      "type": "authorOf",
+      "directionality": "directed",
+      "label": "Poet",
+      "sourceIds": [
+        "src-iranica-ferdowsi-i",
+        "src-golha-ferdowsi"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-03",
+      "from": "character-esfandiar",
+      "to": "character-bahman",
+      "type": "parentOf",
+      "directionality": "directed",
+      "label": "Father of",
+      "sourceIds": [
+        "src-ganjoor-bahman-s02"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-homay",
+        "eventIds": [
+          "event-02"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-04",
+      "from": "character-sam",
+      "to": "character-zal",
+      "type": "parentOf",
+      "directionality": "directed",
+      "label": "Father of",
+      "sourceIds": [
+        "src-ganjoor-bahman-s02"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-homay",
+        "eventIds": [
+          "event-02"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-05",
+      "from": "character-zal",
+      "to": "character-rostam",
+      "type": "parentOf",
+      "directionality": "directed",
+      "label": "Father of",
+      "sourceIds": [
+        "src-ganjoor-bahman-s02"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-homay",
+        "eventIds": [
+          "event-02"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-06",
+      "from": "character-rostam",
+      "to": "character-faramarz",
+      "type": "parentOf",
+      "directionality": "directed",
+      "label": "Father of",
+      "sourceIds": [
+        "src-ganjoor-bahman-s01"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-homay",
+        "eventIds": [
+          "event-01"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-07",
+      "from": "character-bahman",
+      "to": "place-iran",
+      "type": "leaderOf",
+      "directionality": "directed",
+      "label": "King of",
+      "sourceIds": [
+        "src-ganjoor-bahman-s01"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-homay",
+        "eventIds": [
+          "event-01"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-08",
+      "from": "character-bahman",
+      "to": "character-faramarz",
+      "type": "opponentOf",
+      "directionality": "symmetric",
+      "label": "Opponents",
+      "sourceIds": [
+        "src-ganjoor-bahman-s03"
+      ],
+      "spoilerLevel": 1,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-homay",
+        "eventIds": [
+          "event-05"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-09",
+      "from": "character-zal",
+      "to": "character-rudabeh",
+      "type": "spouseOf",
+      "directionality": "symmetric",
+      "label": "Husband and wife",
+      "sourceIds": [
+        "src-ganjoor-bahman-s04"
+      ],
+      "spoilerLevel": 2,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-homay",
+        "eventIds": [
+          "event-07"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-10",
+      "from": "character-rudabeh",
+      "to": "character-rostam",
+      "type": "mourns",
+      "directionality": "directed",
+      "label": "Mourns",
+      "sourceIds": [
+        "src-ganjoor-bahman-s04"
+      ],
+      "spoilerLevel": 2,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-homay",
+        "eventIds": [
+          "event-07"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-11",
+      "from": "character-bahman",
+      "to": "character-homay",
+      "type": "parentOf",
+      "directionality": "directed",
+      "label": "Father of",
+      "sourceIds": [
+        "src-ganjoor-bahman-s05"
+      ],
+      "spoilerLevel": 3,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-homay",
+        "eventIds": [
+          "event-08"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-12",
+      "from": "character-bahman",
+      "to": "character-sasan-son-of-bahman",
+      "type": "parentOf",
+      "directionality": "directed",
+      "label": "Father of",
+      "sourceIds": [
+        "src-ganjoor-bahman-s05"
+      ],
+      "spoilerLevel": 3,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-homay",
+        "eventIds": [
+          "event-08"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-13",
+      "from": "character-bahman",
+      "to": "character-homay",
+      "type": "spouseOf",
+      "directionality": "symmetric",
+      "label": "Husband and wife",
+      "sourceIds": [
+        "src-ganjoor-bahman-s05"
+      ],
+      "spoilerLevel": 3,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-homay",
+        "eventIds": [
+          "event-08"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "note": "The poem says that her father took her to himself by the faith it calls Pahlavi, and that she conceived by the king.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-14",
+      "from": "character-sasan-son-of-bahman",
+      "to": "character-sasan-son-of-sasan",
+      "type": "parentOf",
+      "directionality": "directed",
+      "label": "Father of",
+      "sourceIds": [
+        "src-ganjoor-bahman-s05"
+      ],
+      "spoilerLevel": 3,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-homay",
+        "eventIds": [
+          "event-09"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-15",
+      "from": "character-king-of-nishapur",
+      "to": "place-nishapur-of-the-poem",
+      "type": "leaderOf",
+      "directionality": "directed",
+      "label": "King of",
+      "sourceIds": [
+        "src-ganjoor-bahman-s05"
+      ],
+      "spoilerLevel": 3,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-homay",
+        "eventIds": [
+          "event-09"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-16",
+      "from": "character-homay",
+      "to": "character-bahman",
+      "type": "successorOf",
+      "directionality": "directed",
+      "label": "Successor of",
+      "sourceIds": [
+        "src-ganjoor-homa-s01"
+      ],
+      "spoilerLevel": 4,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-homay",
+        "eventIds": [
+          "event-10"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-17",
+      "from": "character-homay",
+      "to": "place-iran",
+      "type": "leaderOf",
+      "directionality": "directed",
+      "label": "Ruler of",
+      "sourceIds": [
+        "src-ganjoor-homa-s01"
+      ],
+      "spoilerLevel": 4,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-homay",
+        "eventIds": [
+          "event-10"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-18",
+      "from": "character-homay",
+      "to": "character-darab",
+      "type": "parentOf",
+      "directionality": "directed",
+      "label": "Mother of",
+      "sourceIds": [
+        "src-ganjoor-homa-s01"
+      ],
+      "spoilerLevel": 4,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-homay",
+        "eventIds": [
+          "event-11"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-19",
+      "from": "character-bahman",
+      "to": "character-darab",
+      "type": "parentOf",
+      "directionality": "directed",
+      "label": "Father of",
+      "sourceIds": [
+        "src-ganjoor-bahman-s05",
+        "src-ganjoor-homa-s01"
+      ],
+      "spoilerLevel": 4,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-homay",
+        "eventIds": [
+          "event-11"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-20",
+      "from": "character-washerman",
+      "to": "character-darab",
+      "type": "adoptiveParentOf",
+      "directionality": "directed",
+      "label": "Raises",
+      "sourceIds": [
+        "src-ganjoor-homa-s02"
+      ],
+      "spoilerLevel": 5,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-homay",
+        "eventIds": [
+          "event-13"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-21",
+      "from": "character-washerman-wife",
+      "to": "character-darab",
+      "type": "adoptiveParentOf",
+      "directionality": "directed",
+      "label": "Raises",
+      "sourceIds": [
+        "src-ganjoor-homa-s02"
+      ],
+      "spoilerLevel": 5,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-homay",
+        "eventIds": [
+          "event-13"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-22",
+      "from": "character-washerman",
+      "to": "character-washerman-wife",
+      "type": "spouseOf",
+      "directionality": "symmetric",
+      "label": "Husband and wife",
+      "sourceIds": [
+        "src-ganjoor-homa-s02"
+      ],
+      "spoilerLevel": 5,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-homay",
+        "eventIds": [
+          "event-13"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-23",
+      "from": "character-marzban",
+      "to": "character-darab",
+      "type": "patronOf",
+      "directionality": "directed",
+      "label": "Patron of",
+      "sourceIds": [
+        "src-ganjoor-homa-s03"
+      ],
+      "spoilerLevel": 6,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-homay",
+        "eventIds": [
+          "event-16"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-24",
+      "from": "character-darab",
+      "to": "character-caesar-of-homay",
+      "type": "opponentOf",
+      "directionality": "symmetric",
+      "label": "Opponents",
+      "sourceIds": [
+        "src-ganjoor-homa-s05"
+      ],
+      "spoilerLevel": 7,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-homay",
+        "eventIds": [
+          "event-20"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-25",
+      "from": "character-homay",
+      "to": "character-darab",
+      "type": "givesKeepsake",
+      "directionality": "directed",
+      "label": "Gives the token",
+      "sourceIds": [
+        "src-ganjoor-homa-s06"
+      ],
+      "spoilerLevel": 7,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-homay",
+        "eventIds": [
+          "event-21"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-26",
+      "from": "character-darab",
+      "to": "character-homay",
+      "type": "successorOf",
+      "directionality": "directed",
+      "label": "Successor of",
+      "sourceIds": [
+        "src-ganjoor-homa-s07"
+      ],
+      "spoilerLevel": 7,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-homay",
+        "eventIds": [
+          "event-23"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-27",
+      "from": "character-darab",
+      "to": "place-iran",
+      "type": "leaderOf",
+      "directionality": "directed",
+      "label": "King of",
+      "sourceIds": [
+        "src-ganjoor-homa-s07"
+      ],
+      "spoilerLevel": 7,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-homay",
+        "eventIds": [
+          "event-23"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-28",
+      "from": "character-darab",
+      "to": "place-darabgerd",
+      "type": "founderOf",
+      "directionality": "directed",
+      "label": "Founder of",
+      "sourceIds": [
+        "src-ganjoor-darab-s01"
+      ],
+      "spoilerLevel": 8,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-homay",
+        "eventIds": [
+          "event-24"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-29",
+      "from": "character-darab",
+      "to": "character-shoaib",
+      "type": "opponentOf",
+      "directionality": "symmetric",
+      "label": "Opponents",
+      "sourceIds": [
+        "src-ganjoor-darab-s02"
+      ],
+      "spoilerLevel": 8,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-homay",
+        "eventIds": [
+          "event-25"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-30",
+      "from": "character-darab",
+      "to": "character-filqus",
+      "type": "opponentOf",
+      "directionality": "symmetric",
+      "label": "Opponents",
+      "sourceIds": [
+        "src-ganjoor-darab-s03"
+      ],
+      "spoilerLevel": 8,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-homay",
+        "eventIds": [
+          "event-26"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-31",
+      "from": "character-filqus",
+      "to": "place-rum",
+      "type": "leaderOf",
+      "directionality": "directed",
+      "label": "King of",
+      "sourceIds": [
+        "src-ganjoor-darab-s03"
+      ],
+      "spoilerLevel": 8,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-homay",
+        "eventIds": [
+          "event-26"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-32",
+      "from": "character-filqus",
+      "to": "character-nahid",
+      "type": "parentOf",
+      "directionality": "directed",
+      "label": "Father of",
+      "sourceIds": [
+        "src-ganjoor-darab-s03"
+      ],
+      "spoilerLevel": 8,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-homay",
+        "eventIds": [
+          "event-27"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-33",
+      "from": "character-darab",
+      "to": "character-nahid",
+      "type": "spouseOf",
+      "directionality": "symmetric",
+      "label": "Husband and wife",
+      "sourceIds": [
+        "src-ganjoor-darab-s03"
+      ],
+      "spoilerLevel": 8,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-homay",
+        "eventIds": [
+          "event-27"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-34",
+      "from": "character-darab",
+      "to": "character-eskandar",
+      "type": "parentOf",
+      "directionality": "directed",
+      "label": "Father of",
+      "sourceIds": [
+        "src-ganjoor-darab-s04"
+      ],
+      "spoilerLevel": 9,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-homay",
+        "eventIds": [
+          "event-29"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "note": "The poem says Nahid was already with child when Darab sent her back, and that Filqus called the boy his own son.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-35",
+      "from": "character-nahid",
+      "to": "character-eskandar",
+      "type": "parentOf",
+      "directionality": "directed",
+      "label": "Mother of",
+      "sourceIds": [
+        "src-ganjoor-darab-s04"
+      ],
+      "spoilerLevel": 9,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-homay",
+        "eventIds": [
+          "event-29"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-36",
+      "from": "character-filqus",
+      "to": "character-eskandar",
+      "type": "adoptiveParentOf",
+      "directionality": "directed",
+      "label": "Raises",
+      "sourceIds": [
+        "src-ganjoor-darab-s04"
+      ],
+      "spoilerLevel": 9,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-homay",
+        "eventIds": [
+          "event-29"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-37",
+      "from": "character-darab",
+      "to": "character-dara",
+      "type": "parentOf",
+      "directionality": "directed",
+      "label": "Father of",
+      "sourceIds": [
+        "src-ganjoor-darab-s04"
+      ],
+      "spoilerLevel": 9,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-homay",
+        "eventIds": [
+          "event-30"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-38",
+      "from": "character-dara",
+      "to": "character-darab",
+      "type": "successorOf",
+      "directionality": "directed",
+      "label": "Successor of",
+      "sourceIds": [
+        "src-ganjoor-darab-s04"
+      ],
+      "spoilerLevel": 9,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-homay",
+        "eventIds": [
+          "event-30"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    }
+  ],
+  "events": [
+    {
+      "id": "event-01",
+      "label": "The council of revenge",
+      "summary": "Bahman takes his grandfather’s throne, rewards the army and calls the wise to council. He recalls the deaths of Esfandiar, Nush-Azar and Mehrnush and the kings who avenged their fathers; the army pledges itself, and he marches on Sistan with a hundred thousand horsemen.",
+      "order": 1,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-bahman-s01"
+      ],
+      "spoilerLevel": 0,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-bahman",
+          "role": "king who calls for revenge",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-esfandiar",
+          "role": "father whose death is to be avenged",
+          "presence": "deceased_subject"
+        },
+        {
+          "entityId": "character-nush-azar",
+          "role": "fallen warrior remembered",
+          "presence": "deceased_subject"
+        },
+        {
+          "entityId": "character-mehrnush",
+          "role": "fallen warrior remembered",
+          "presence": "deceased_subject"
+        },
+        {
+          "entityId": "character-rostam",
+          "role": "champion whose deeds are held against his house",
+          "presence": "deceased_subject"
+        },
+        {
+          "entityId": "character-zal",
+          "role": "old man named as an enemy",
+          "presence": "mentioned_only"
+        },
+        {
+          "entityId": "character-faramarz",
+          "role": "son of Rostam named as an enemy",
+          "presence": "mentioned_only"
+        },
+        {
+          "entityId": "character-fereydun",
+          "role": "king of old who took revenge",
+          "presence": "mentioned_only"
+        },
+        {
+          "entityId": "character-zahhak",
+          "role": "ruler on whom revenge was taken",
+          "presence": "mentioned_only"
+        },
+        {
+          "entityId": "character-jamshid",
+          "role": "king whose blood was avenged",
+          "presence": "mentioned_only"
+        },
+        {
+          "entityId": "character-manuchehr",
+          "role": "king of old who took revenge",
+          "presence": "mentioned_only"
+        },
+        {
+          "entityId": "character-salm",
+          "role": "prince on whom revenge was taken",
+          "presence": "mentioned_only"
+        },
+        {
+          "entityId": "character-tur",
+          "role": "prince on whom revenge was taken",
+          "presence": "mentioned_only"
+        },
+        {
+          "entityId": "character-kay-khosrow",
+          "role": "king of old who took revenge",
+          "presence": "mentioned_only"
+        },
+        {
+          "entityId": "character-afrasiab",
+          "role": "king on whom revenge was taken",
+          "presence": "mentioned_only"
+        },
+        {
+          "entityId": "character-lohrasp",
+          "role": "king whose death was avenged",
+          "presence": "mentioned_only"
+        },
+        {
+          "entityId": "place-kabul",
+          "role": "land Faramarz laid waste",
+          "presence": "setting"
+        },
+        {
+          "entityId": "place-zabulistan",
+          "role": "land where Esfandiar was killed",
+          "presence": "setting"
+        },
+        {
+          "entityId": "place-iran",
+          "role": "kingdom of Bahman",
+          "presence": "setting"
+        },
+        {
+          "entityId": "place-sistan",
+          "role": "goal of the march",
+          "presence": "setting"
+        }
+      ],
+      "telling": "When Bahman sat on the throne of his grandfather, he girded himself and opened his hand: he gave the army silver and gold and granted lands and provinces. Then he gathered the wise, the nobles and the seasoned men of counsel, and spoke to them of Esfandiar and of the good and evil that the turning of time had brought.\n\nYou all remember, old and young, he said, what Rostam did while he lived, and Zal, that old man of spells; and Faramarz seeks nothing in the world but war against us, openly and in secret. My head is full of pain and my heart of blood, and there is nothing in my mind but revenge. Two warriors like Nush-Azar and Mehrnush fell, and their loss raised a cry of grief; and Esfandiar, who made the age of the great new again, was killed in Zabulistan, so that even the painted walls of the palace weep for him.\n\nWhoever is of pure blood, he went on, does not let his line sink into the dust. He recalled how Fereydun took vengeance on Zahhak for the blood of Jamshid, how Manuchehr led an army against Salm and Tur and avenged his grandfather, how Kay Khosrow took his vengeance on Afrasiab and made the world a sea of blood, how his own father avenged Lohrasp, and how Faramarz went to Kabul for the blood of Rostam and laid the land level with the dust. No one, he said, has a better right to revenge than I; and he asked them for their counsel.\n\nThe army answered with one voice that they were his servants: he knew the past better than anyone and was stronger than the fighting men, so let him do in the world whatever his heart desired, for no one would turn his head from his command. Hearing this, Bahman grew keener still for revenge. They made ready for Sistan, and at dawn the drums sounded; a hundred thousand horsemen with swords set out, and the dust of the army turned the sky dark as ebony.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "event-02",
+      "label": "The message to Zal",
+      "summary": "Near the Hirmand Bahman sends an envoy to Zal with his demand for revenge. Zal answers that Esfandiar’s death was fate, reminds him of what Sam and Rostam did for his forebears, mourns his son and offers Bahman all the treasure of his house.",
+      "order": 2,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-bahman-s02"
+      ],
+      "spoilerLevel": 0,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-bahman",
+          "role": "king who sends the envoy",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-zal",
+          "role": "father who answers and offers his treasure",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-esfandiar",
+          "role": "king whose death Zal calls fate",
+          "presence": "deceased_subject"
+        },
+        {
+          "entityId": "character-nush-azar",
+          "role": "prince named in the message",
+          "presence": "deceased_subject"
+        },
+        {
+          "entityId": "character-mehrnush",
+          "role": "prince named in the message",
+          "presence": "deceased_subject"
+        },
+        {
+          "entityId": "character-rostam",
+          "role": "son whom Zal mourns",
+          "presence": "deceased_subject"
+        },
+        {
+          "entityId": "character-sam",
+          "role": "horseman of old whose deeds Zal recalls",
+          "presence": "mentioned_only"
+        },
+        {
+          "entityId": "place-hirmand",
+          "role": "river where the army halts",
+          "presence": "setting"
+        },
+        {
+          "entityId": "place-zabulistan",
+          "role": "land threatened with blood",
+          "presence": "setting"
+        }
+      ],
+      "telling": "When Bahman came near the Hirmand, he chose a worthy envoy and sent him to Zal, the son of Sam, with his message: the revenge for Esfandiar and for Nush-Azar and Mehrnush, two dear princes, has made life bitter for me; we will draw the old hatred out of our hearts and fill the land of Zabul with blood. The envoy came to Zabul and spoke, and Zal’s heart was joined with pain and grief.\n\nZal answered: if the king thinks about what happened to Esfandiar, he will know that it was a thing that had to be, and that it grieved me too. You yourself were there in the midst of it, good and bad; you had profit from me and never harm. Rostam never turned from your father’s command, and his heart was bound to his covenant. Your father, that great king, met his appointed hour and so turned fierce; neither the lion in the thicket nor the dragon escapes the claw of time.\n\nYou have heard, Zal went on, what Sam the horseman did in his day, and so it was until the time of Rostam, who drew his sharp sword before your ancestors in times of shame and battle; he was a servant and a nurse to you. Now Rostam has died miserably, all Zabulistan is in turmoil, and night and day I grieve for my son, my eyes full of tears and dust on my head; a curse on the one who brought him down and on the one who showed him the way.\n\nIf you look on our deeds with kindness, he said, come and put revenge out of your heart; all the treasure of my son and the gold of Sam, golden belts and golden harness, I will bring before you when you come, for you are the king and the proud are your flock. He gave the envoy horses and gold and many other things, and sent him back.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "event-03",
+      "label": "Zal in chains",
+      "summary": "Bahman rejects the apology and enters the city. Zal comes out to meet him, dismounts, bows and asks for forgiveness, but Bahman has him put in chains and gives the treasure of Rostam and all Zabulistan to plunder.",
+      "order": 3,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-bahman-s02"
+      ],
+      "spoilerLevel": 0,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-bahman",
+          "role": "king who refuses pardon",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-zal",
+          "role": "old man who asks forgiveness and is chained",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-sam",
+          "role": "father named in Zal’s plea",
+          "presence": "mentioned_only"
+        },
+        {
+          "entityId": "character-rostam",
+          "role": "hero whose treasure is plundered",
+          "presence": "deceased_subject"
+        },
+        {
+          "entityId": "place-sistan",
+          "role": "land whose nobles come out",
+          "presence": "setting"
+        },
+        {
+          "entityId": "place-zabulistan",
+          "role": "land given to plunder",
+          "presence": "setting"
+        }
+      ],
+      "telling": "The envoy came back to Bahman and told him what he had seen and heard of Zal. Bahman would not accept the apology; he flared up and entered the city with his heart full of pain, his head full of hatred and cold sighs on his lips. Zal, the son of Sam, came out to meet him with the famous men of Sistan; when he came near Bahman he dismounted and bowed before him.\n\nThis is the hour of forgiveness, Zal said, the day to wash pain and hatred out of the heart. Think of the good we have done: we raised you in your youth. Forgive, do not speak of what is past, seek virtue and do not seek revenge for the slain; see how Zal, the son of Sam the horseman, has come before you, humbled.\n\nHis words only angered Bahman, and Zal’s hopes failed. At once Bahman had Zal’s feet put in chains, and he would not listen to the advice of his minister or his treasurer. From Zal’s palace they loaded camels with gold and unpierced gems, thrones and carpets, silver and golden crowns, earrings and belts, Arab horses with golden harness and Indian swords in golden sheaths, slaves, purses of silver, musk and camphor: all the treasure that Rostam had gathered with toil from kings and proud warriors. Bahman gave all Zabulistan to plunder and handed purses and crowns to his nobles.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "event-04",
+      "label": "Faramarz takes up arms",
+      "summary": "In Bost Faramarz grieves for his grandfather. He reminds his nobles of Zavareh’s warning to Rostam, which Rostam did not heed, and of the wrongs done to his house; they pledge themselves to him, and he marches against Bahman.",
+      "order": 4,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-bahman-s03"
+      ],
+      "spoilerLevel": 1,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-faramarz",
+          "role": "son who takes up arms",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-zavareh",
+          "role": "kinsman whose warning is recalled",
+          "presence": "mentioned_only"
+        },
+        {
+          "entityId": "character-rostam",
+          "role": "father who did not heed the warning",
+          "presence": "deceased_subject"
+        },
+        {
+          "entityId": "character-zal",
+          "role": "grandfather in chains",
+          "presence": "mentioned_only"
+        },
+        {
+          "entityId": "character-bahman",
+          "role": "king against whom Faramarz marches",
+          "presence": "mentioned_only"
+        },
+        {
+          "entityId": "character-esfandiar",
+          "role": "prince whose revenge Bahman seeks",
+          "presence": "deceased_subject"
+        },
+        {
+          "entityId": "character-nush-azar",
+          "role": "prince whose revenge Bahman seeks",
+          "presence": "deceased_subject"
+        },
+        {
+          "entityId": "character-mehrnush",
+          "role": "prince whose revenge Bahman seeks",
+          "presence": "deceased_subject"
+        },
+        {
+          "entityId": "place-bost",
+          "role": "land of Faramarz",
+          "presence": "setting"
+        },
+        {
+          "entityId": "place-iran",
+          "role": "land the army comes from",
+          "presence": "setting"
+        }
+      ],
+      "telling": "Faramarz was in the land of Bost, grieving for his grandfather, and he washed his hands of everything but revenge. All the famous men came to the champion, and he spoke to them, recalling the words of Zavareh. That man who had seen the world, he said, used to tell my father with cold sighs not to take it as a game: Bahman will seek from us the revenge of Esfandiar. But my father, that renowned man, turned his head from Zavareh’s words and did not heed his counsel, and so his land is ruined now.\n\nWhen Bahman’s grandfather passed away, Faramarz went on, Bahman came to the kingship and his crown rose to the moon. Now this famous king renews the revenge for Esfandiar and for Mehrnush and Nush-Azar, and seeks it from us; he has brought an army from Iran against us like a black cloud. He has seized my grandfather, that great man who was a shield before the Iranians, and put him in chains. My father killed, my grandfather in bonds, all our land given to plunder: what has come upon this famous house? And what do all of you say?\n\nThey answered that he was the champion, father after father; they were his servants, one and all, and lived by his command. Hearing this, Faramarz put on his coat of war, his heart full of hatred and his head full of shame; he gathered an army and turned towards Bahman, remembering the battles of Rostam.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "event-05",
+      "label": "The battle in Ghur",
+      "summary": "The armies meet in Ghur and fight for three days and nights. On the fourth day a wind turns against Faramarz; his army flees, and he is taken, wounded, and brought to Bahman, who has him hanged alive and killed with a rain of arrows.",
+      "order": 5,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-bahman-s03"
+      ],
+      "spoilerLevel": 1,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-bahman",
+          "role": "king who wins and orders the execution",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-faramarz",
+          "role": "champion taken and put to death",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "place-ghur",
+          "role": "battlefield",
+          "presence": "setting"
+        },
+        {
+          "entityId": "place-bost",
+          "role": "land of Faramarz’s horsemen",
+          "presence": "setting"
+        },
+        {
+          "entityId": "place-zabulistan",
+          "role": "land of the fleeing horsemen",
+          "presence": "setting"
+        },
+        {
+          "entityId": "place-kabul",
+          "role": "land of the fleeing swordsmen",
+          "presence": "setting"
+        }
+      ],
+      "telling": "When the news reached Bahman, he flared up on his royal throne, loaded the baggage, mounted the army and came into Ghur, where he stayed two weeks. Faramarz came against him with his army, and the world went dark with the dust of horsemen; on the other side Bahman drew up a line so long that the shining sun could not see the ground. With the noise of trumpets and Indian bells the heart of the mountain seemed to leave its place, arrows fell from the cloud like hail, and the earth shook more than the sky.\n\nFor three days and three nights the battle went on, in the bright day and under the shining moon, with maces and steel blades raining down. On the fourth day a wind rose, as if day had turned into night, and it blew against Faramarz; Bahman rejoiced at its breath and pressed on behind the dust with his sharp sword. Not a horseman of Bost or Zabul, nor of the swordsmen of Kabul, was left on the field; they all turned their backs and left Faramarz alone, and the field was heaped with the dead of both armies like mountains.\n\nFaramarz faced the enemy with a few fighters, his whole body covered with sword wounds, for he was the son of lions and a lion himself. In the end the bold man was taken at the hand of Bahman, whom the poem here calls Ardashir, and brought from the field. Bahman looked at him for a while with hatred and gave him no quarter: he had a gallows set up and hanged Faramarz alive upside down, and then commanded that he be killed with a rain of arrows.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "event-06",
+      "label": "Peshotan’s counsel",
+      "summary": "Peshotan rises before the king and tells him that his revenge is taken: he should fear God, end the killing and plunder and free Zal, for Rostam guarded the throne of the kings and Bahman owes his crown to him. Bahman repents, frees Zal and has the dead laid in a tomb.",
+      "order": 6,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-bahman-s04"
+      ],
+      "spoilerLevel": 2,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-peshotan",
+          "role": "minister who counsels mercy",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-bahman",
+          "role": "king who repents",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-zal",
+          "role": "captive set free",
+          "presence": "involved_in_selected_scenes"
+        },
+        {
+          "entityId": "character-esfandiar",
+          "role": "father who did not choose his death",
+          "presence": "deceased_subject"
+        },
+        {
+          "entityId": "character-rostam",
+          "role": "guardian of the throne remembered",
+          "presence": "deceased_subject"
+        },
+        {
+          "entityId": "character-sam",
+          "role": "forefather named in the counsel",
+          "presence": "mentioned_only"
+        },
+        {
+          "entityId": "character-goshtasp",
+          "role": "king named in the counsel",
+          "presence": "mentioned_only"
+        },
+        {
+          "entityId": "character-kay-qobad",
+          "role": "king of old named in the counsel",
+          "presence": "mentioned_only"
+        },
+        {
+          "entityId": "character-kay-khosrow",
+          "role": "king of old named in the counsel",
+          "presence": "mentioned_only"
+        },
+        {
+          "entityId": "character-faramarz",
+          "role": "the slain laid in a tomb",
+          "presence": "deceased_subject"
+        },
+        {
+          "entityId": "place-kabul",
+          "role": "where Rostam perished",
+          "presence": "setting"
+        },
+        {
+          "entityId": "place-zabulistan",
+          "role": "land of the camp",
+          "presence": "setting"
+        }
+      ],
+      "telling": "Dear Peshotan, the king’s minister, was deeply grieved by the killing. He stood up before the king and said: O just and true king, if there was revenge in your heart you have taken it, and right has come out of wrong. Now command and allow no more plunder, killing and uproar; fear God, be ashamed before us, and look at this turning of time, which raises one to the clouds and leaves another wretched and low. Your father, that world-conquering leader, did not go to Nimruz to come back in a coffin, nor did Rostam go to the hunting ground of Kabul to perish in a pit.\n\nAs long as you live, Peshotan said, do not hurt anyone of noble birth. If the son of Sam son of Nariman cries out from his chains to the Lord on high, you will suffer for it, however good your star, when he brings his case before the Maker. Rostam guarded the throne of the kings and girded himself for hardship at its gate; you have this crown from him as a legacy, not by way of Goshtasp and Esfandiar. From the time of Kay Qobad to that of pure Kay Khosrow the kings held their greatness by his sword. If you are wise, take off his chains and turn your heart from the path of evil.\n\nWhen the king heard these words of Peshotan, he repented of his pain and his old hatred. A cry went out from the royal tent: champions, prepare to go home, and let there be no more plunder or killing. He had Zal’s feet freed from the chains and gave him much good counsel, and by the word of the pure-minded minister the body of the slain was laid in a tomb.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "event-07",
+      "label": "Rudabeh’s lament",
+      "summary": "Zal goes from prison back to his palace, where Rudabeh weeps for Rostam and curses the seed of Esfandiar. Grieved by her lament, Peshotan advises the king to leave, and Bahman leads the army back to Iran and rules with justice.",
+      "order": 7,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-bahman-s04"
+      ],
+      "spoilerLevel": 2,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-rudabeh",
+          "role": "mother who mourns",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-zal",
+          "role": "husband freed from prison",
+          "presence": "involved_in_selected_scenes"
+        },
+        {
+          "entityId": "character-rostam",
+          "role": "son mourned",
+          "presence": "deceased_subject"
+        },
+        {
+          "entityId": "character-goshtasp",
+          "role": "king named in the lament",
+          "presence": "mentioned_only"
+        },
+        {
+          "entityId": "character-esfandiar",
+          "role": "prince whose seed is cursed",
+          "presence": "deceased_subject"
+        },
+        {
+          "entityId": "character-faramarz",
+          "role": "the son killed by arrows",
+          "presence": "deceased_subject"
+        },
+        {
+          "entityId": "character-peshotan",
+          "role": "minister who advises leaving",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-bahman",
+          "role": "king who leads the army home",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "place-zabulistan",
+          "role": "land the army leaves",
+          "presence": "setting"
+        },
+        {
+          "entityId": "place-iran",
+          "role": "land the army returns to",
+          "presence": "setting"
+        }
+      ],
+      "telling": "Zal passed from prison to his palace, and his worthy wife wept bitterly over him. Alas, brave hero Rostam, she cried, grandson of the famous Nariman: while you lived, who ever knew that Goshtasp was king in the world? Now the treasure is plundered, Dastan is a captive and the son is miserably killed by arrows. Let no one’s eyes see such a time; may the earth be without the seed of Esfandiar.\n\nThe news of her lament reached Bahman and came to fortunate Peshotan. Peshotan was pained by Rudabeh’s grief, and at her wailing his face turned pale. He said to Bahman: new king, like the new moon in the middle of the sky, lead the army away from this border at dawn, for this matter has grown hard and heavy; may the evil eye be far from your crown, and may all your days be a feast. It is not fitting that the king should stay long in the house of brave Zal, the son of Sam.\n\nWhen the mountain turned the colour of amber, drums sounded at the court, and Bahman, who had come seeking revenge, ordered the whole army to leave. By the word of his free-natured minister they turned their faces to Iran; Bahman led the army from Zabul back to the city of the brave, rested, and sat happily on the throne, ruling the world with custom and justice. He gave some coin to the poor, and some were glad of him and some were sad. And the poet asks the world what it wants of those it raises, when it brands the hearts of those it has raised.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "event-08",
+      "label": "The heir",
+      "summary": "Bahman has a son, Sasan, and a wise daughter, Homay, called Chehrzad, whom he takes as his wife by the custom the poem calls Pahlavi. When she is six months with child he falls ill, and before the nobles he names Homay and the child she bears his heirs.",
+      "order": 8,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-bahman-s05"
+      ],
+      "spoilerLevel": 3,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-bahman",
+          "role": "king who names his heir",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-homay",
+          "role": "daughter named heir",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-sasan-son-of-bahman",
+          "role": "son passed over",
+          "presence": "mentioned_only"
+        }
+      ],
+      "telling": "Bahman had a son like a lion, whom he called Sasan, and a daughter named Homay, skilled, wise and of good judgement, whom they called Chehrzad; the world rejoiced at the sight of her. Her father took her to himself, by the faith that is called Pahlavi, and the heart-delighting Homay, bright as the moon, came to be with child by the king.\n\nWhen she had been six months with child, Bahman saw it and fell ill. As the pain brought the king down, he called Homay before him, summoned the nobles and the men of good fortune, seated them on the thrones of the great, and said: this pure Chehrzad has not had much joy in the world. I give her the crown and the high throne, and the army and the treasure as well. She is my heir in the world, and so is the one who will be born of her in secret; be it a daughter or a son, the crown and throne of the father will be theirs.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "event-09",
+      "label": "Sasan the shepherd",
+      "summary": "Offended, Sasan leaves Iran for Nishapur, marries a woman of a noble family and keeps his lineage secret. His son, also named Sasan, grows up in poverty after his father’s early death and becomes a shepherd of the king of Nishapur’s herds.",
+      "order": 9,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-bahman-s05"
+      ],
+      "spoilerLevel": 3,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-sasan-son-of-bahman",
+          "role": "son who leaves in shame",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-sasan-son-of-sasan",
+          "role": "son who becomes a shepherd",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-king-of-nishapur",
+          "role": "king whose herds are tended",
+          "presence": "mentioned_only"
+        },
+        {
+          "entityId": "character-bahman",
+          "role": "father whose words offend",
+          "presence": "mentioned_only"
+        },
+        {
+          "entityId": "character-homay",
+          "role": "queen the poet turns back to",
+          "presence": "mentioned_only"
+        },
+        {
+          "entityId": "place-nishapur-of-the-poem",
+          "role": "city of exile",
+          "presence": "setting"
+        },
+        {
+          "entityId": "place-iran",
+          "role": "land Sasan leaves",
+          "presence": "setting"
+        }
+      ],
+      "telling": "When Sasan heard these words he was stunned, and his heart darkened at his father’s speech. In two days and two nights, like a leopard, he left Iran for another land out of shame, and hurried to the city of Nishapur, wounded at heart and far from his father. There he asked for a wife from the seed of the great, cherished her and was true to her with heart and soul; but he told no one in the world his lineage and kept that truth hidden.\n\nThe pure woman bore a fine child of the line of Bahman, and his father named him Sasan; but soon the father’s own time came to an end. When the child grew from boyhood to manhood, he saw nothing in that house but want. He took charge of the herds of the king of Nishapur that roamed free on the mountain and the plain, and for a time he was the king’s shepherd in the mountains and the deserts. Then the poet turns back to Homay, who took the throne after the death of Bahman.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "event-10",
+      "label": "Homay crowned",
+      "summary": "After Bahman dies of his illness, Homay sets the crown on her head, opens the treasury to the army and rules with more wisdom and justice than her father, promising to enrich the poor and to burden no one.",
+      "order": 10,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-homa-s01"
+      ],
+      "spoilerLevel": 4,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-homay",
+          "role": "new queen",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-bahman",
+          "role": "king who dies",
+          "presence": "deceased_subject"
+        },
+        {
+          "entityId": "place-iran",
+          "role": "kingdom she rules",
+          "presence": "setting"
+        }
+      ],
+      "telling": "Ardashir, that is Bahman, died in his illness, and for a while crown and throne stood idle. Then Homay came and set the crown on her head and laid down another path and custom. She gave the whole army audience, opened the doors of the treasury and gave out gold; in counsel and justice she surpassed her father, and the world grew prosperous through her justice.\n\nWhen she first put on the diadem she promised the world justice and gifts: may this crown and throne be blessed and the hearts of our ill-wishers be torn out; may all our deeds be good, and may no one see toil and grief from us. We will make rich the one who is poor, whose need comes from his own labour, and we will not trouble the great of the world who have treasure, for the good things they hold.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "event-11",
+      "label": "The hidden son",
+      "summary": "When her time comes, Homay gives birth to a son in secret, hands him to a nurse and tells anyone who asks that the child has died. Liking the throne and rule, she keeps her crown and rules justly for eight months while the boy grows.",
+      "order": 11,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-homa-s01"
+      ],
+      "spoilerLevel": 4,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-homay",
+          "role": "mother who hides her son",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-darab",
+          "role": "newborn son",
+          "presence": "involved_in_selected_scenes"
+        },
+        {
+          "entityId": "character-nurse-of-darab",
+          "role": "nurse who keeps the child",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-bahman",
+          "role": "king the child resembles",
+          "presence": "deceased_subject"
+        }
+      ],
+      "telling": "When the time came for her to give birth, she kept it secret from the city and the army, for the royal throne pleased her and holding the world seemed good to her. She bore a son in secret and told no one, and kept that blessing hidden. She brought a free-born nurse, pure, modest and worthy, and secretly gave her the child, that fruitful royal branch. To anyone who spoke of her child she said that the pure-born one had died.\n\nShe kept the royal crown on her head and sat on the throne victorious and glad. Against every enemy lord on every side she sent an army, and nothing good or bad that went on in the world was hidden from her. She sought nothing in the world but justice and goodness and kept the whole world straight; the world was safe through her justice, and in the land there was talk of nothing but her. So it went for eight months, and the boy grew to look like the king who had gone.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "event-12",
+      "label": "The chest on the Euphrates",
+      "summary": "Homay has a carpenter make a small chest sealed with pitch and musk, lined with silk and filled with gold and gems, and a royal jewel is tied on the child’s arm. At midnight the chest is set on the Euphrates; at dawn a washerman pulls it from the water, and Homay, told by a watcher, bids him keep it secret.",
+      "order": 12,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-homa-s01"
+      ],
+      "spoilerLevel": 4,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-homay",
+          "role": "mother who sets her son adrift",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-darab",
+          "role": "child in the chest",
+          "presence": "involved_in_selected_scenes"
+        },
+        {
+          "entityId": "character-nurse-of-darab",
+          "role": "nurse who lays the child in the chest",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-washerman",
+          "role": "finder of the chest",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "object-chest",
+          "role": "chest set on the river",
+          "presence": "object_in_selected_scenes"
+        },
+        {
+          "entityId": "object-jewel",
+          "role": "jewel tied on the child’s arm",
+          "presence": "object_in_selected_scenes"
+        },
+        {
+          "entityId": "place-euphrates",
+          "role": "river that carries the chest",
+          "presence": "setting"
+        }
+      ],
+      "telling": "She ordered a skilled carpenter to find a fine board and make a small chest of dry wood, coated with pitch and musk. Inside it was made soft with Rumi brocade, outside it was smeared with musk and wax; a bed for sleeping was laid in it and filled with lustrous pearls, much red gold was poured in, mixed with carnelian and chrysolite, and a royal jewel was tied on the arm of the nursing child.\n\nWhen the child was drunk with sleep, the nurse, weeping, laid him gently in the chest and covered him warmly with Chinese silk, and the narrow lid was sealed tight with birdlime and ambergris, pitch and musk. At midnight they carried the chest out from before Homay, no one opening his lips to another, and threw it into the water of the Euphrates. Two men ran along behind to see what the water would do with the infant, while the wooden box moved on the water like a ship.\n\nWhen the dawn rose over the mountains, the chest turned in the river at a washing place, where stones narrowed the head of the stream for the washers’ work. A washerman saw the small chest, ran and pulled it out, opened it and lifted the wrappings, and stood amazed; he covered it with his cloths and hurried off full of hope and joy. The watcher ran quickly to the child’s mother and told her what he had seen of the chest and the washerman, and the victorious queen told him that what he had seen must stay hidden.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "event-13",
+      "label": "The washerman’s wife",
+      "summary": "The washerman’s wife, mourning her own small son, scolds her husband for coming home with the washing still wet. He shows her the chest; she nurses the child, they resolve to raise him as their own and on the third day name him Darab, for they found him in the water.",
+      "order": 13,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-homa-s02"
+      ],
+      "spoilerLevel": 5,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-washerman-wife",
+          "role": "mother in mourning who nurses the child",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-washerman",
+          "role": "husband who shows the chest",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-darab",
+          "role": "foundling named Darab",
+          "presence": "involved_in_selected_scenes"
+        },
+        {
+          "entityId": "character-bahman",
+          "role": "king the child resembles",
+          "presence": "deceased_subject"
+        },
+        {
+          "entityId": "object-chest",
+          "role": "chest opened at home",
+          "presence": "object_in_selected_scenes"
+        }
+      ],
+      "telling": "Late in the day the washerman came back from the river, and his wife asked him what this was: he had come back with the cloths half-wet, and who would pay them for such work? The washerman’s heart was withered with grief, for a clever little son of theirs had died, and his wife was faint with sorrow, her cheeks torn and her spirit darkened. Come back to your senses, he told her; from now on it is unseemly for you to wail. If you keep it secret, I will tell you something before you, my worthy wife.\n\nBy the stone on which I beat the cloths, he said, I saw a chest in the stream with a child hidden in it, and when I opened its closed lid I longed for the sight of the little one. We had a little son who did not live long and died; now you have found a son, and with him a fortune adorned with gold and brocade. He set the cloths on the ground and opened the narrow lid of the chest, and his wife stood amazed and called on the Creator of the world. In the silk she saw a shining face that looked like Ardashir, his pillow full of lustrous pearls, carnelian and chrysolite at his feet, red gold at his left hand and a royal ruby at his right.\n\nShe quickly gave him her breast and rejoiced in the lovely child, and at his beauty and the treasure her heart was cleansed of grief. The washerman said they would cherish him with their lives for ever, for this child would be a man of renown, perhaps a king in the world. The woman raised him as her own kin and child, and on the third day they named him Darab, because they had found his lodging in running water.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "event-14",
+      "label": "A new city",
+      "summary": "The washerman and his wife leave their city for a place sixty farsangs away where no one knows them. They sell the jewels one by one to a great man of the city and grow rich, but the washerman keeps to his trade and bids his wife raise Darab well.",
+      "order": 14,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-homa-s02"
+      ],
+      "spoilerLevel": 5,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-washerman",
+          "role": "householder who moves and sells the gems",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-washerman-wife",
+          "role": "wife who asks about the gems",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-darab",
+          "role": "child carried to the new city",
+          "presence": "involved_in_selected_scenes"
+        }
+      ],
+      "telling": "One day the pure-minded woman spoke with her husband and asked what he meant to do with these gems now, and what knowledge would guide him. The washerman answered: my good wife, dust or jewels, it is all one to me, keep it hidden. It would be better for us to leave this city, its narrowness and hardship, for the open country and a city where no one knows us, for here we are lowly and unhappy even with means in hand.\n\nAt dawn the washerman loaded his baggage and left without a thought for his old home; they carried Darab in their arms and took nothing with them but gold and jewels. He travelled sixty farsangs from that land and made his dwelling in another city, among strangers, like a well-to-do householder. To a great man of that city he sent a jewel at a time and received clothes, silver and gold in return, until not much of the gems was left.\n\nHis wife, now guiding him in their wealth, told him one day that they had no need of his work: you have become rich, do not go about the trade. The householder answered: my pure and guiding wife, you call it a trade, but what is better than a trade? In every work the trade comes first. Keep Darab pure and well, and let us see what fruit time will bring. They held him so dear that no harsh wind ever harmed him.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "event-15",
+      "label": "The boy who would not wash",
+      "summary": "Darab grows strong, overpowers the other boys and runs from the washerman’s trade to bows and arrows. He asks to be taught, learns letters and the Zand and Avesta, and then, trained by a horseman, masters riding, the spear, the shield, polo and archery.",
+      "order": 15,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-homa-s02"
+      ],
+      "spoilerLevel": 5,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-darab",
+          "role": "boy who seeks learning and horsemanship",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-washerman",
+          "role": "foster father who gives in",
+          "presence": "acts_in_selected_scenes"
+        }
+      ],
+      "telling": "Some years passed over him and he became a boy of glory and stature. He would wrestle in the street with the older boys, and none had his strength; all the children banded together and grew weary of him. The washerman cried out at his doings, for his own work was suffering. Beat these clothes on the stone, he told him; there is no shame in seeking a trade. But Darab would run from that work, and the washerman would weep blood and spend two parts of his days looking for him in the plain and the city; he would find him somewhere with a bow in his hand, the string drawn in the proper way, take the bow away and speak coldly to him: why do you wander about with bow and arrow, you harmful, quarrelsome wolf?\n\nDarab said to the washerman: father, why do you muddy my water? First give me to the teachers; when I have learned the Zand and Avesta properly, then command me a trade and ask it of me, but do not ask this householding of me now. The washerman reckoned up a great deal and then handed him over to the teachers. Darab learned, grew proud, and rose above taunts and reproaches.\n\nThen he said to the one who had raised him: father, no washing will ever come of me; free your love of worry and give me horsemanship as my trade. The washerman found a perfect horseman, skilled with the rein, a thrower of horses and of good name, and gave him to him for a long time. He learned everything he needed: holding rein, spear and shield, turning his mount on the battlefield, the stroke of the polo stick, bow and arrow; and he became so skilled that no leopard would match its claws with him in combat.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "event-16",
+      "label": "The secret told",
+      "summary": "Darab tells the washerman he feels no kinship with him, and the washerman says the secret lies with the mother. Alone with the washerman’s wife, Darab draws his sword, and she tells him of the chest, the gold and the gems. With the gold he buys a horse and serves a marzban, until a raid from Rum kills his lord.",
+      "order": 16,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-homa-s03"
+      ],
+      "spoilerLevel": 6,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-darab",
+          "role": "young man who demands the truth",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-washerman",
+          "role": "foster father who sends him to the mother",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-washerman-wife",
+          "role": "foster mother who tells the secret",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-marzban",
+          "role": "lord Darab serves",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "object-chest",
+          "role": "chest she speaks of",
+          "presence": "object_in_selected_scenes"
+        },
+        {
+          "entityId": "object-jewel",
+          "role": "jewel kept untouched",
+          "presence": "object_in_selected_scenes"
+        },
+        {
+          "entityId": "place-rum",
+          "role": "land of the raiders",
+          "presence": "setting"
+        }
+      ],
+      "telling": "One day Darab said to the washerman: I keep this hidden from everyone, but no love for you stirs in me, and my face does not look like yours; I wonder why you call me son and seat me at your shop. The washerman said: what words are these! Alas for all my old labour. If your spirit is higher than mine, the one who seeks his father must ask his mother for the secret.\n\nOne day, when the washerman had gone to the river, Darab shut the door of the house tight and put his hand to his sword. He said to the woman: do not seek crooked or dark ways, and tell me truly what I ask. Who am I to you, who am I by birth, and why am I with the washerman? The woman asked for mercy in fear and called on the all-knowing Lord: do not seek my blood, I will tell you everything you ask. She told him all of it, point by point, the chest and the nursing child, the gold and the royal gems, and did not take the crooked way. We were craftsmen, she said, not of the seed of the mighty; what we have is yours, clothes and mount; we are your servants and the command is yours.\n\nDarab was astonished and sat sunk in thought. He asked whether any of that wealth was left, or whether the washerman had scattered it all, enough to pay for a horse in this day of slowness and helplessness. She said there was more than that, a fruitful tree, a garden and land, and gave him all the gold there was; the precious jewel remained untouched. With the gold he bought a horse he liked, a cheap saddle and a lasso, and went, his spirit full of dark thoughts, to a marzban, a weighty and wise man who held him dear, so that no harm came to him. Then an army came from Rum to plunder that prosperous land; the marzban was killed in the battle, and his army was scattered.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "event-17",
+      "label": "Homay reviews the army",
+      "summary": "Homay sends her commander Rashnavad against Rum, and Darab enlists. As the army passes before the queen, she sees Darab with his mace; milk flows from her breast, and she asks who this horseman is. The army sets out with spies sent ahead.",
+      "order": 17,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-homa-s03"
+      ],
+      "spoilerLevel": 6,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-homay",
+          "role": "queen who reviews the army",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-rashnavad",
+          "role": "commander sent against Rum",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-darab",
+          "role": "horseman who catches the queen’s eye",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "place-rum",
+          "role": "land to be attacked",
+          "presence": "setting"
+        }
+      ],
+      "telling": "When news reached Homay that the Rumis had set foot in this land, she ordered a man named Rashnavad, a commander of a commander’s line, to march on Rum and lay its land waste with the sword. Rashnavad gathered the army, set up the muster ground and gave the pay; when Darab heard it he was glad, went to him and wrote down his name. Troops came in great numbers from every side, and Homay came out from her blessed palace with her pure-minded marzbans, so that the army would pass before her and their persons, names and rolls be counted.\n\nShe stayed some time on that broad plain while the great army passed before her. When she saw Darab with his glory and stature and the steel mace raised on his neck, as if the whole plain were his breadth and the earth beneath him his height, milk dripped from the mother’s breast at the sight of that chest and pleasing face. She asked where this horseman came from, with such a frame and such an upright stature: he looks like a man of renown, wise and a warrior, bold, proud and brave, but his arms are not worthy of him.\n\nDarab pleased her, and the whole army was pleased with him. She chose from the stars a lucky time for the commander, and when the warriors were of one mind they led the army out from before Homay. Rashnavad sent watchful spies ahead so that nothing would stay hidden, and he knew all the good and bad of his army; the army went on from stage to stage, the earth full of troops and the sky full of moonlight.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "event-18",
+      "label": "The ruined arch",
+      "summary": "In a storm Darab, who has no tent, sleeps under a ruined arch. Rashnavad hears a voice from the ruin bid the arch guard the king of Iran, the son of King Ardashir; when Darab is woken and mounts, the arch falls. Rashnavad clothes him, hears his story and sends for the washerman and his wife.",
+      "order": 18,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-homa-s04"
+      ],
+      "spoilerLevel": 6,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-darab",
+          "role": "sleeper under the arch",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-rashnavad",
+          "role": "commander who hears the voice",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-bahman",
+          "role": "king named by the voice",
+          "presence": "deceased_subject"
+        },
+        {
+          "entityId": "character-washerman",
+          "role": "foster father sent for",
+          "presence": "mentioned_only"
+        },
+        {
+          "entityId": "character-washerman-wife",
+          "role": "foster mother sent for",
+          "presence": "mentioned_only"
+        },
+        {
+          "entityId": "object-jewel",
+          "role": "jewel to be brought",
+          "presence": "object_in_selected_scenes"
+        },
+        {
+          "entityId": "place-ruined-arch",
+          "role": "shelter that falls",
+          "presence": "setting"
+        }
+      ],
+      "telling": "One day a fierce wind rose and troubled Rashnavad, with thunder, rain, lightning and roaring; the earth was full of water and the sky of noise, and the men ran everywhere from the rain and pitched their tents on the plain. Darab too was troubled and looked for shelter from the rain. He saw a ruined place with an old arch still standing in it, high, old and damaged, once a royal place full of hangings; he had no tent, no pavilion, no companion and no mount, so, alone as he was, he had to sleep under that damaged arch.\n\nAs the commander went round the camp he passed by that arch and heard a cry from the ruin that made him afraid: damaged arch, be watchful, guard this king of Iran; he has no tent and no companion and has come to sleep beneath you. Rashnavad told himself it was thunder or the wind. Again the cry came from the ruined hall: arch, do not close the eye of wisdom; within you is the son of King Ardashir; do not fear the rain, remember this word. When the voice came a third time his heart grew tight with wonder, and he told his wise men to go to the arch and see who slept there.\n\nThey found a young man, wise and with a champion’s face, his clothes and horse wet and spoiled, lying on black earth, and they told the commander what they had seen. He ordered him called at once; they woke him, and as Darab set his foot in the stirrup the broken arch came crashing down. Rashnavad looked at him from head to foot and said that this was a wonder beyond wonders; he took him to his tent, praising the one just God, had clothes brought and a place prepared, lit a fire like a mountain and burned aloe, musk and ambergris.\n\nAt sunrise he gave Darab a set of clothes from head to foot, a horse with a golden saddle, a lasso and a sword in a golden sheath, and asked him who he was and where his homeland lay. Darab told him everything as the woman had told it, the chest, the ruby and his arm, the gold and the brocade beside him. Rashnavad at once sent a messenger swift as the wind to bring the washerman, his wife and the jewel.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "event-19",
+      "label": "Darab against Rum",
+      "summary": "Leading the vanguard, Darab breaks the Rumi army; the next day he routs them again, kills forty catholicos among the brave and seizes a cross. Rashnavad praises him and offers him the spoils, but Darab takes only a spear.",
+      "order": 19,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-homa-s05"
+      ],
+      "spoilerLevel": 7,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-darab",
+          "role": "leader of the vanguard",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-rashnavad",
+          "role": "commander who praises him",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-rostam",
+          "role": "master of Rakhsh to whom Darab is compared",
+          "presence": "mentioned_only"
+        },
+        {
+          "entityId": "place-rum",
+          "role": "land of the battle",
+          "presence": "setting"
+        }
+      ],
+      "telling": "Rashnavad led the army from that border to Rum and gave Darab the vanguard. Suddenly the vanguard of Rum came, the two armies clashed and the dust of battle rose; they mingled with one another and blood flowed like a river. Darab rode out in front like a hero and killed so many of the Rumi army that it seemed heaven held a sword in its fist; he went on like a lion, a crocodile in his grip and a dragon beneath him, up to the camp of the Rumis, and the ground became a sea of their blood.\n\nHe came back victorious to the commander, and Rashnavad praised him: may this army of the king never be without you; when we return from this war of Rum you will have horses, seals, swords and crowns from the king. At sunrise the two armies met again. Darab charged and gave the rein to his swift horse, and no one was left before the Rumi line; he went into the centre like a wolf and scattered that great army, then to the right wing, and took arms and baggage. The brave men of Iran followed him like lions, and so many Rumis were killed that the field turned to mud with blood. He killed forty catholicos among the brave and came back holding a cross in his fist, and Rashnavad’s heart leapt with joy and he praised him again and again.\n\nAt night the commander rested in the Rumi camp and gave away much wealth. He sent word to Darab: lion-hearted man, helper in need, look at what pleases you of this wealth; keep what your heart wants and give away the rest, for you are of greater renown than the master of Rakhsh. Darab was glad, took up a single spear for the sake of his name, and sent word back to Rashnavad: may you be victorious and glad.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "event-20",
+      "label": "The Caesar asks for peace",
+      "summary": "The Iranians pursue the Rumis and burn their cities. The Caesar sends an envoy to Rashnavad offering tribute and a new treaty, with gifts, slaves and purses of gold, and Rashnavad accepts.",
+      "order": 20,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-homa-s05"
+      ],
+      "spoilerLevel": 7,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-caesar-of-homay",
+          "role": "ruler who sues for peace",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-rashnavad",
+          "role": "commander who accepts the tribute",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-darab",
+          "role": "warrior of the pursuing army",
+          "presence": "involved_in_selected_scenes"
+        },
+        {
+          "entityId": "place-rum",
+          "role": "land laid waste",
+          "presence": "setting"
+        }
+      ],
+      "telling": "When the west darkened the face of the sun and the sky put on its musky brocade, the watch of the night passed, the guards spread over the plain and the cry of the sentries rose like an earthquake. When the sun lifted its golden shield, the warriors woke, the brave men of Iran girded themselves and rode after the Rumis, kindling fire with their sharp swords and burning city after city, so that the dust rose over Rum and its people and a cry of lament went up as they abandoned their beloved land.\n\nThe world grew narrow for the Caesar and the faces of his nobles lost their colour. An envoy came to Rashnavad: if the just man does not turn his head from justice, those who were warriors are now weary of war and the fortune of Rum has fallen; if you want tribute, we will obey and make a new treaty. The Caesar sent all kinds of goods, with slaves and many purses, and the commander accepted all that there was, the gold and the untouched gems.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "event-21",
+      "label": "The letter to Homay",
+      "summary": "On the way home, at the ruined arch, the washerman and his wife tell Rashnavad all they know. He writes to Homay and sends her the ruby; she weeps, knows that the young horseman she saw is her son, confesses her fault and gives treasure to the needy and the fire temples. On the tenth day Rashnavad comes to court with Darab.",
+      "order": 21,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-homa-s06"
+      ],
+      "spoilerLevel": 7,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-rashnavad",
+          "role": "commander who writes the letter",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-washerman",
+          "role": "witness who tells the story",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-washerman-wife",
+          "role": "witness who tells the story",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-homay",
+          "role": "mother who knows her son",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-darab",
+          "role": "son made known",
+          "presence": "involved_in_selected_scenes"
+        },
+        {
+          "entityId": "object-jewel",
+          "role": "ruby sent as proof",
+          "presence": "object_in_selected_scenes"
+        },
+        {
+          "entityId": "object-chest",
+          "role": "chest the witnesses describe",
+          "presence": "object_in_selected_scenes"
+        },
+        {
+          "entityId": "place-ruined-arch",
+          "role": "where the witnesses are met",
+          "presence": "setting"
+        },
+        {
+          "entityId": "place-euphrates",
+          "role": "river Homay remembers",
+          "presence": "setting"
+        }
+      ],
+      "telling": "From there they turned back glad, Darab well regarded by Rashnavad, and they came to the stage of the ruined arch where Darab had been found asleep. The washerman and his wife were there with the jewel, both troubled with fear of being shamed; when they were called before him they took refuge in God and came forward. Rashnavad questioned them and they told him everything as it was, the chest and the untouched gems, the hardship of raising the infant, the care and the turning of time. He told them to be victorious and glad for ever, for no one in the world had seen such a wonder or heard of it even from an old priest.\n\nAt once the pure-minded man wrote a letter to Homay, of Darab, of his sleep and his resting place, of his fighting on the battlefield, of how the arch fell when he set his foot in the stirrup, of the voice that came to his ears and how it had troubled him, and of all he had heard from the washerman about the chest, the little child and the wealth. He sent out a rider as swift as dust, gave him the red jewel and told him to be a companion of the wind. The messenger came running, brought the ruby to Homay, gave the letter to the queen and told her what he had heard from Rashnavad’s lips.\n\nWhen Homay read the letter and saw the ruby, tears ran from her lashes down her cheeks. She knew that the young man of glory she had seen pass before the army on the plain, fresh as spring and tall, was none other than her own pure son, her precious fruitful branch. Weeping, she told the messenger that the world had found a master: my mind was never empty of the thought, my kingship filled me with pain, and I was afraid of the Lord of the world, to whom I had been ungrateful. God gave me a son and I did not know him; I threw him into the water of the Euphrates and tied this one jewel on his arm, for a son is held cheap when his father dies; now God has given him back to me, through the good fortune of Rashnavad.\n\nShe poured out a treasure of gold mixed with wine, musk and gems and gave to everyone in need; the next week she opened a treasury of silver, and to the places where she knew there were fire temples, the Zand and Avesta and the feast of Sadeh, she gave another treasure, spreading wealth over every land. On the tenth day, early in the morning, the commander came to the queen with the nobles and Darab, and they told no one anything, little or much.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "event-22",
+      "label": "Darab crowned",
+      "summary": "Homay prepares a golden throne and a jewelled crown, receives Darab on an auspicious day, embraces him, seats him on the throne, sets the crown on his head and asks his forgiveness. Darab forgives her, saying that she is of the blood of champions.",
+      "order": 22,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-homa-s07"
+      ],
+      "spoilerLevel": 7,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-homay",
+          "role": "mother who crowns her son",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-darab",
+          "role": "son crowned king",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "place-iran",
+          "role": "kingdom handed over",
+          "presence": "setting"
+        }
+      ],
+      "telling": "The queen drew the curtain of the court and for a week let no one in. She had a golden throne made, with two seats of turquoise and lapis, a royal crown full of jewels, two bracelets and a jewelled torque, and royal robes woven with gold and many kinds of gems, while an astrologer sat before her and searched the stars for a day. On the day Bahman of the month Shahrivar, in the morning, she gave Darab audience, with one cup full of red rubies and another full of yellow.\n\nAs he came near the hall, Homay came from afar and bowed to him; she scattered the royal gems over him and wept tears of blood. She held her son tight in her arms, kissed him and stroked his face, brought him and seated him on the golden throne, and her eyes were dazzled at the sight of him. When Darab sat on the royal throne, Homay came with the royal crown in her hand, set it on his head and announced his diadem to the world.\n\nWhen the crown began to shine on Darab, Homay asked his forgiveness for what had been and told him all of it: know that all of it was wind to us; youth and treasure came, and a woman’s counsel, a dead father and a king without an adviser; if I did wrong, do not hold it against me, and may you never sit on anything but the throne. The young man answered his mother that she was of the blood of champions, and it was no wonder if her heart had boiled over; why cry out so much over one wrong? May the Creator be pleased with you and the hearts of your ill-wishers be full of smoke; let this word of mine be a memorial that never grows old in the book. Fortunate Homay blessed him and wished that he might stand as long as the world stands.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "event-23",
+      "label": "The heir of Bahman",
+      "summary": "Homay summons the chief priest, the wise and the warriors, has them hail Darab as king and tells them he is Bahman’s only heir. She hands over the kingship and the treasure she has held for thirty-two years. Darab rewards the washerman and his wife, and the washerman goes back to his trade.",
+      "order": 23,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-homa-s07"
+      ],
+      "spoilerLevel": 7,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-homay",
+          "role": "queen who hands over the kingdom",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-darab",
+          "role": "new king who rewards his foster parents",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-bahman",
+          "role": "king whose heir is proclaimed",
+          "presence": "deceased_subject"
+        },
+        {
+          "entityId": "character-washerman",
+          "role": "foster father rewarded",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-washerman-wife",
+          "role": "foster mother rewarded",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "place-iran",
+          "role": "kingdom handed over",
+          "presence": "setting"
+        }
+      ],
+      "telling": "She ordered the chief priest to summon the wise men of every land and the famous lions of the army, swordsmen of renown, and had them hail him as king of the land; when they had blessed the king’s crown they scattered gems over the throne. Then she told them what she had done in secret and how much she had grieved over it: know that King Bahman has left no memorial in the world but this one; you must all obey him, for he is like the shepherd and you are the flock; greatness, kingship and the army are his, and you must give him true support.\n\nA cry of joy rose from the palace, for they saw a new and fortunate branch; from every side they brought so many offerings that the king was hidden among them, and the world was full of gladness and justice, so that no one remembered toil. Then Homay said to the priests: you noble and famous wise men, what I held with toil for thirty-two years I have handed to him, the kingdom and the treasure; be glad and obey, and do not take a breath without his counsel.\n\nWhen Darab was at ease on the throne of the kings and wore the diadem in peace, the washerman and his wife came running and said: young king, may your royal seat be blessed and the heads of your ill-wishers be cut off. Darab ordered ten purses of gold, a precious cup full of gems and five pieces of every kind of cloth to be given to those who had toiled for him, and said to the washerman: keep your thoughts on your trade; perhaps you will find another chest in the water with a child like Darab in it. They went away with lips full of praise for the king, and the washerman’s star had passed: he went back to his shop and carried his soapwort to the plain.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "event-24",
+      "label": "Darabgerd",
+      "summary": "After praising the king of his own day, the poet tells how Darab ascends the throne and promises justice, and how Hindustan and Rum send gifts. Finding a vast water among the mountains, Darab has skilled men open channels to every land, builds the city of Darabgerd and kindles a fire on a mountain.",
+      "order": 24,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-darab-s01"
+      ],
+      "spoilerLevel": 8,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-darab",
+          "role": "king who builds the city",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-homay",
+          "role": "queen whose ways the dehqan told",
+          "presence": "mentioned_only"
+        },
+        {
+          "entityId": "character-goshtasp",
+          "role": "king named by the dehqan",
+          "presence": "mentioned_only"
+        },
+        {
+          "entityId": "character-bahman",
+          "role": "king named by the dehqan",
+          "presence": "deceased_subject"
+        },
+        {
+          "entityId": "place-hindustan",
+          "role": "land that sends gifts and skilled men",
+          "presence": "setting"
+        },
+        {
+          "entityId": "place-rum",
+          "role": "land that sends gifts and skilled men",
+          "presence": "setting"
+        },
+        {
+          "entityId": "place-darabgerd",
+          "role": "city founded",
+          "presence": "setting"
+        },
+        {
+          "entityId": "place-iran",
+          "role": "land adorned",
+          "presence": "setting"
+        }
+      ],
+      "telling": "The section opens with the poet’s praise of the king of his own day, and then turns to what the old dehqan told of Goshtasp and of Ardashir, of Darab and of the ways of Homay. When Darab sat on the throne of greatness he girded himself and opened his hand, and said to the priests, the nobles and the wakeful wise: I did not win the world with toil or by my own doing; God set the crown on my head, and no one has seen in the world a stranger fate than mine. We know no reward for this but justice, so that people may bless us after we are gone; let no one suffer from us through greed and the hoarding of treasure; may the age be prosperous through my justice and the hearts of our subjects glad.\n\nThen from Hindustan and Rum and every rich and prosperous land men came with gifts and offerings, seeking the king’s favour. One day he went out to see his herds of horses roaming free; he climbed from the lowland to a mountain and saw there a deep and boundless water. He ordered experienced men to be brought from Rum and from India to find a way out of that water and bring a river to every land; and when the skilled men had opened the dam on the water, he ordered a city to be built there, a city of great profit, and when its walls were raised round it, they named it Darabgerd.\n\nHe kindled a fire on the peak of the mountain, and a company of fire worshippers gathered there. He sent for workmen of every trade and adorned the land of Iran; he sent armies without number to every side and guarded the world from the enemy, so that the world was free of fear of the ill-wisher, and the hearts of the malevolent were split in two.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "event-25",
+      "label": "Shoaib",
+      "summary": "A hundred thousand Arab horsemen invade under Shoaib, of the line of Qotayb. Darab meets them, and after three days and nights of battle the Arabs flee on the fourth; Shoaib lies dead, and Darab shares the spoils and sends a marzban to collect tribute.",
+      "order": 25,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-darab-s02"
+      ],
+      "spoilerLevel": 8,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-darab",
+          "role": "king who defeats the Arabs",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-shoaib",
+          "role": "leader killed in battle",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "place-iran",
+          "role": "land invaded",
+          "presence": "setting"
+        }
+      ],
+      "telling": "A hundred thousand Arab horsemen, fierce spearmen, set out, and their leader was Shoaib, a famous man of the line of Qotayb. The king of Iran led out an army that, men said, could not be counted. The two armies met and the world grew dark with warriors; the earth could hardly bear the host and no one found room to move, and with the rain of javelins and arrows the ground became a pool of blood, with heaps of the slain on every side.\n\nFor three days and three nights the battle went on in this way, as if the world were too narrow for them. On the fourth the Arabs turned their faces and left the field by night; Shoaib was killed on that field, and the day turned against the Arabs. Many Arab horses with saddles of poplar wood, spears, swords and war coats were left there by those who had gone, and the son of Homay gave them all to his army. He chose from the army a marzban who could understand their speech and sent him to take tribute from the plain, for that year and for the years that had passed.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "event-26",
+      "label": "Filqus in Amuriyeh",
+      "summary": "Darab marches on Rum, whose king is Filqus. Twice in three days the Rumis are beaten, and on the fourth Filqus flees into the fortress of Amuriyeh, leaving women and children captive. From the fortress he sends an envoy with gifts and asks for peace.",
+      "order": 26,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-darab-s03"
+      ],
+      "spoilerLevel": 8,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-darab",
+          "role": "king who invades Rum",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-filqus",
+          "role": "king of Rum who flees and asks for peace",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-homay",
+          "role": "mother named in the report",
+          "presence": "mentioned_only"
+        },
+        {
+          "entityId": "place-rum",
+          "role": "land invaded",
+          "presence": "setting"
+        },
+        {
+          "entityId": "place-amuriyeh",
+          "role": "seat and fortress of Filqus",
+          "presence": "setting"
+        }
+      ],
+      "telling": "From the war with the spearmen Darab went on to Rum, seeking battle in that prosperous land. The king of Rum then was Filqus. They wrote to him that the son of Homay had brought an army without number, and when the lord of Rum heard it he remembered the old days. He gathered an army of famous men, ready for battle, from Amuriyeh; as Darab came the great men of Rum emptied all their lands, and Filqus marched out of Amuriyeh with his chiefs, his champions and his warriors.\n\nTwo heavy battles were fought in three days, and on the fourth, when the sun lit the world, Filqus fled with his army, not one of them with helmet or Rumi cap; women and children were taken captive, and many were killed with sword and arrow. Of the army that had gone out, two parts came back to the city; the rest had been killed or wounded before, with spears close behind them. They shut themselves in the fortress of Amuriyeh, and many of them asked for quarter.\n\nAn envoy came from Filqus, wise, wakeful and courteous, with slaves, purses and offerings and two chests full of royal gems. His message was: I ask the one God to be my guide, that we may end this war in a feast and never turn our hearts to war; let there be truth and humanity, for loss comes of crookedness and harm. Amuriyeh is my seat; if you come and try to take it, my heart will boil for my name and honour, and I will turn from the feast to war. Do what befits kings: your father was a king, and you, his son, are king.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "event-27",
+      "label": "Nahid",
+      "summary": "On his nobles’ counsel Darab asks Filqus for his beautiful daughter Nahid, together with a yearly tribute of a hundred thousand golden eggs, each set with a gem. Filqus gladly agrees, and Nahid is sent with a great train to Darab, who returns with her to Pars.",
+      "order": 27,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-darab-s03"
+      ],
+      "spoilerLevel": 8,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-darab",
+          "role": "king who asks for the bride",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-filqus",
+          "role": "father who gives his daughter",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-nahid",
+          "role": "bride sent to Darab",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "place-rum",
+          "role": "land that pays tribute",
+          "presence": "setting"
+        },
+        {
+          "entityId": "place-pars",
+          "role": "land Darab returns to",
+          "presence": "setting"
+        },
+        {
+          "entityId": "place-iran",
+          "role": "land the army returns to",
+          "presence": "setting"
+        }
+      ],
+      "telling": "Darab called the free men and told them the whole matter, asking what they thought of this talk, since Filqus was seeking to save his face. The great men all praised him: clear-sighted king of pure faith, the king of kings is above all the great and chooses what is fitting. But this famous man has a daughter tall as a cypress and with a face like spring; an idol so lovely is not seen even in Chin, she is like a shining gem among idols; if the king saw her she would please him, like a tall cypress in his garden.\n\nThe king called the envoy of Rum, told him what he had heard from his well-wishers and said: go and tell the Caesar, as Filqus is called, if you want to save your face, that behind your curtain there is a daughter who is the crown on the heads of ladies, a beauty whom you call Nahid and seat on a golden throne; give her to me and send her with the tribute of Rum, if you want your land to be free of harm. The envoy heard it and went like the wind, and Filqus and his army were glad that a king like Darab would be his son-in-law.\n\nThey spoke of tribute and taxes and agreed that each year the king would receive from the Caesar a hundred thousand eggs of cast gold, each of forty mithqals and each with a precious gem. Filqus gave gifts to the marzbans and nobles of Rum, had the road prepared, and the daughter set out with the great men, each with offerings: ten mules loaded with Rumi brocade, many figures of gems and gold, three hundred camel loads of carpets. The Rumi beauty rode in a litter, guided by bishop and monk, with sixty maidens behind her, each holding a golden cup of royal gems. The bishop handed the lovely one to Darab and counted the gems to his treasurer; Darab soon left the battlefield, led the army back to Iran and came to Pars glad, with the crown of greatness on his head.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "event-28",
+      "label": "The bride sent back",
+      "summary": "One night Darab is repelled by Nahid’s breath. A physician cures her with a burning herb called eskandar in Rum, but Darab’s love has cooled and he sends her back to Filqus; she is with child and tells no one.",
+      "order": 28,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-darab-s04"
+      ],
+      "spoilerLevel": 9,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-darab",
+          "role": "king whose love cools",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-nahid",
+          "role": "bride sent back with child",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-physician",
+          "role": "physician who cures her",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-filqus",
+          "role": "father she is sent back to",
+          "presence": "mentioned_only"
+        },
+        {
+          "entityId": "place-rum",
+          "role": "land of the herb",
+          "presence": "setting"
+        }
+      ],
+      "telling": "One night the moon-like bride lay with the king, full of jewels and scent, colour and adornment, and she breathed out a sharp breath; the king of kings was troubled by it, turned in his bedclothes and turned his head away, for he found an unpleasant smell in her breath. Troubled and thoughtful, his brows knitted, he had wise physicians called and seated near Nahid.\n\nOne clear-sighted man of good counsel searched until he found the remedy: a herb that burns the palate, which in Rum is called eskandar. The physician rubbed it on her palate, and tears fell from her lashes; the bad smell went and her palate burned, and her cheek glowed like brocade. But though the lovely one was now sweet as musk, love had gone cold in the king’s heart for the bride, and he sent her back to Filqus. The daughter was sad, and she carried a child in secret, and told no one in the world.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "event-29",
+      "label": "The birth of Sekandar",
+      "summary": "Nine months later Nahid bears a son, whom she names Sekandar after the herb that cured her. Filqus, ashamed to say that Darab had sent back his daughter, declares the boy his own son, and on the same night a mare bears a grey colt that he raises with the child. Sekandar grows up wise and skilled and becomes Filqus’s heir.",
+      "order": 29,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-darab-s04"
+      ],
+      "spoilerLevel": 9,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-nahid",
+          "role": "mother who names her son",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-eskandar",
+          "role": "newborn son raised in Rum",
+          "presence": "involved_in_selected_scenes"
+        },
+        {
+          "entityId": "character-filqus",
+          "role": "grandfather who claims the boy as his son",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-darab",
+          "role": "father whose name is kept silent",
+          "presence": "mentioned_only"
+        },
+        {
+          "entityId": "character-grey-colt",
+          "role": "colt born the same night",
+          "presence": "involved_in_selected_scenes"
+        },
+        {
+          "entityId": "place-rum",
+          "role": "land where the boy grows up",
+          "presence": "setting"
+        }
+      ],
+      "telling": "When nine months had passed over the lovely one, a child was born like the shining sun; for his stature, his splendour and the sweet scent of his breast his mother called him Sekandar, holding the name auspicious, since by it she had been freed from her ailment. The Caesar told every noble that a Caesar had come forth from his own seed; no one spoke the name of Darab: Sekandar was the son and the Caesar the father, for Filqus was ashamed to say to anyone that Darab had had enough of his child.\n\nIn the stable stood a tall mare, fit for war, a beautiful bay, and that same night she foaled a grey colt, with a chest like a lion’s and short legs. The Caesar held up his head at this birth and took it as a good omen; at dawn he would ask for the child, have the mare adorned and stroke the colt’s eyes and mane, for it was the same age as Sekandar.\n\nThe heavens turned for a while, and many years of every kind passed. Sekandar took on the heart of a king and the speech of a champion; the Caesar held him dearer than a son and adorned him with a champion’s breast. He gained some wisdom and grew able, thoughtful, weighty and learned; he became heir after Filqus, who loved the sight of him, and learned from his teacher every art that kings need, so that one would say he was fit only for justice, for a royal throne and for laying foundations.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "event-30",
+      "label": "The death of Darab",
+      "summary": "After Nahid has gone, Darab takes another wife, who bears a son younger than Nahid’s; he is named Dara. After twelve years Darab withers; he calls the nobles, names Dara as their guide and king, bids them be just and remember him, and dies.",
+      "order": 30,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-darab-s04"
+      ],
+      "spoilerLevel": 9,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-darab",
+          "role": "dying king who names his heir",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-dara",
+          "role": "son named king",
+          "presence": "involved_in_selected_scenes"
+        },
+        {
+          "entityId": "character-nahid",
+          "role": "wife who has gone back",
+          "presence": "mentioned_only"
+        },
+        {
+          "entityId": "character-eskandar",
+          "role": "elder son born to Nahid",
+          "presence": "mentioned_only"
+        },
+        {
+          "entityId": "character-homay",
+          "role": "mother of the dying king",
+          "presence": "mentioned_only"
+        }
+      ],
+      "telling": "After Nahid had gone back to her father, Darab took another wife, and she bore him a child of glory and stature, younger in years than Nahid’s son. On that same day they named him Dara, so that he might have more of his desire than his father. When ten years and two more had passed, decline came upon Darab’s years and fortune; the son of Homay withered, and they were calling him to the other world.\n\nHe called the great and the wise and spoke at length from the throne of greatness: Dara, son of Darab, will now be your guide in goodness; listen to him and obey, and find the peace of your souls in his command, for this royal throne does not stay long with anyone; it passes away easily and is soon called back. Strive to bring love and justice, and remember me with gladness. Having said this he drew a sigh from the depths of his heart, and his face, once like pomegranate blossom, turned pale as fenugreek.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    }
+  ],
+  "media": []
+}

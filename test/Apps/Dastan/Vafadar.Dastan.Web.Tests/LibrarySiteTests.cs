@@ -402,7 +402,8 @@ public sealed class LibrarySiteTests
         static string Stats(string page) => System.Text.RegularExpressions.Regex.Match(page, "<p class=\"collection-stats\">(.*?)</p>", System.Text.RegularExpressions.RegexOptions.Singleline).Groups[1].Value;
         Assert.NotEmpty(Stats(story));
         Assert.DoesNotContain(" CE", Stats(story), StringComparison.Ordinal);
-        Assert.Contains("642 CE", Stats(history), StringComparison.Ordinal);
+        // The history keeps a span in years; its end moves as the history is completed (D-106).
+        Assert.Matches(@"\d+ CE", Stats(history));
     }
 
     [Fact]

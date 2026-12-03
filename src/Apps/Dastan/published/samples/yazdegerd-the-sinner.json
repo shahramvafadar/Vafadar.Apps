@@ -1,0 +1,2450 @@
+{
+  "schemaVersion": "dastan-pilot-0.2",
+  "datasetId": "yazdegerd-the-sinner",
+  "worldId": "world-shahnameh",
+  "subjectId": "story-reign-yazdegerd-i",
+  "topic": "culture",
+  "documentVersion": "0.1",
+  "preparedAt": "2026-12-03",
+  "status": "source_backed_editorial_sample_complete_arc",
+  "editionContext": {
+    "id": "edition-ganjoor-bezehgar-2026-12-03",
+    "workId": "work-shahnameh",
+    "baseText": "Ganjoor online transcription of Ferdowsi’s Shahnameh: the reigns of Ardashir the Good, Shapur the Third and Bahram son of Shapur, one section each, and the reign of Yazdegerd the Sinner, its seventeen sections.",
+    "baseUrl": "https://ganjoor.net/ferdousi/shahname/bezehgar",
+    "criticalPrintEdition": "Not independently established for this online transcription.",
+    "scope": "The reigns after Shapur Zu’l-Aktaf as the poem tells them – Ardashir the Good, Shapur the Third, Bahram son of Shapur – and the reign of Yazdegerd the Sinner, from his accession to his death at the spring of Su, the nobles’ choice of Khosrow and Bahram’s taking of the crown from between the two lions. The reign of Bahram Gur that follows is told in its own collection.",
+    "evidencePolicy": "Use actual verse for narrative assertions. Site-generated summaries are not the selected base text.",
+    "calendarMapping": null,
+    "summaryLanguage": "English",
+    "translationPolicy": "Original English paraphrases prepared for this collection; not a quoted modern translation.",
+    "editorialReview": "A specialist edition and verse-locator check remains pending before release."
+  },
+  "spoilerPolicy": {
+    "kind": "minimum_reader_progress_level",
+    "levels": [
+      {
+        "level": 0,
+        "label": "The short reigns"
+      },
+      {
+        "level": 1,
+        "label": "Yazdegerd"
+      },
+      {
+        "level": 2,
+        "label": "Among the Arabs"
+      },
+      {
+        "level": 3,
+        "label": "At his father’s court"
+      },
+      {
+        "level": 4,
+        "label": "The prophecy"
+      },
+      {
+        "level": 5,
+        "label": "A throne without a king"
+      },
+      {
+        "level": 6,
+        "label": "The council"
+      },
+      {
+        "level": 7,
+        "label": "The two lions"
+      }
+    ],
+    "defaultLevel": 0,
+    "rule": "Show a record only when spoilerLevel is at or below the selected boundary and all other publication/access checks pass. Recompute graph layout, labels, counts, media and recommendations after filtering."
+  },
+  "publication": {
+    "state": "published_revision",
+    "localDemoAllowed": true,
+    "publicReleaseApproved": true,
+    "revision": {
+      "number": 1,
+      "publishedAt": "2026-12-03"
+    },
+    "history": [
+      {
+        "number": 1,
+        "publishedAt": "2026-12-03",
+        "note": "The first publication, on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement.",
+        "changes": []
+      }
+    ]
+  },
+  "inputContract": {
+    "rawDatasetPubliclyServable": false,
+    "reviewerFilesPubliclyServable": false
+  },
+  "sources": [
+    {
+      "id": "src-ganjoor-bezehgar-index",
+      "title": "Ganjoor: the reign of Yazdegerd the Sinner, its sections",
+      "url": "https://ganjoor.net/ferdousi/shahname/bezehgar",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-ganjoor-nekookar-s01",
+      "title": "Ganjoor: پادشاهی اردشیر نکوکار",
+      "url": "https://ganjoor.net/ferdousi/shahname/nekookar/sh1",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0,
+      "passageLocator": "پادشاهی اردشیر نکوکار"
+    },
+    {
+      "id": "src-ganjoor-shapoor3-s01",
+      "title": "Ganjoor: پادشاهی شاپور سوم",
+      "url": "https://ganjoor.net/ferdousi/shahname/shapoor3/sh1",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0,
+      "passageLocator": "پادشاهی شاپور سوم"
+    },
+    {
+      "id": "src-ganjoor-bahpoor-s01",
+      "title": "Ganjoor: پادشاهی بهرام شاپور",
+      "url": "https://ganjoor.net/ferdousi/shahname/bahpoor/sh1",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0,
+      "passageLocator": "پادشاهی بهرام شاپور"
+    },
+    {
+      "id": "src-ganjoor-bezehgar-s01",
+      "title": "Ganjoor: بخش ۱ - بر تخت نشستن یزدگرد، پیمان داد و سپس بیداد، و فریب دادخواهان به دست دستور",
+      "url": "https://ganjoor.net/ferdousi/shahname/bezehgar/sh1",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 1,
+      "passageLocator": "بخش ۱ - بر تخت نشستن یزدگرد، پیمان داد و سپس بیداد، و فریب دادخواهان به دست دستور"
+    },
+    {
+      "id": "src-ganjoor-bezehgar-s02",
+      "title": "Ganjoor: بخش ۲ - زادن بهرام، پیشگویی شهریاری هفت کشور و آمدن نعمان و منذر برای پرورش او",
+      "url": "https://ganjoor.net/ferdousi/shahname/bezehgar/sh2",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 1,
+      "passageLocator": "بخش ۲ - زادن بهرام، پیشگویی شهریاری هفت کشور و آمدن نعمان و منذر برای پرورش او"
+    },
+    {
+      "id": "src-ganjoor-bezehgar-s03",
+      "title": "Ganjoor: بخش ۳ - سپردن بهرام به منذر، پرورش و فرهنگ‌آموزی در یمن و گزینش دو اسپ و دو کنیز",
+      "url": "https://ganjoor.net/ferdousi/shahname/bezehgar/sh3",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 1,
+      "passageLocator": "بخش ۳ - سپردن بهرام به منذر، پرورش و فرهنگ‌آموزی در یمن و گزینش دو اسپ و دو کنیز"
+    },
+    {
+      "id": "src-ganjoor-bezehgar-s04",
+      "title": "Ganjoor: بخش ۴ - شکار بهرام گور با آزاده، چالش ناممکن تیر و کشتن چنگ‌زن",
+      "url": "https://ganjoor.net/ferdousi/shahname/bezehgar/sh4",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 2,
+      "passageLocator": "بخش ۴ - شکار بهرام گور با آزاده، چالش ناممکن تیر و کشتن چنگ‌زن"
+    },
+    {
+      "id": "src-ganjoor-bezehgar-s05",
+      "title": "Ganjoor: بخش ۵ - شکار بهرام‌گور: کشتن شیر و گور به یک تیر، نمودن زور به تازیان و فرستادن نگار به یزدگرد",
+      "url": "https://ganjoor.net/ferdousi/shahname/bezehgar/sh5",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 2,
+      "passageLocator": "بخش ۵ - شکار بهرام‌گور: کشتن شیر و گور به یک تیر، نمودن زور به تازیان و فرستادن نگار به یزدگرد"
+    },
+    {
+      "id": "src-ganjoor-bezehgar-s06",
+      "title": "Ganjoor: بخش ۶ - بازگشت بهرام به استخر، گلایهٔ پنهان از پدر و پند منذر به شکیبایی",
+      "url": "https://ganjoor.net/ferdousi/shahname/bezehgar/sh6",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 3,
+      "passageLocator": "بخش ۶ - بازگشت بهرام به استخر، گلایهٔ پنهان از پدر و پند منذر به شکیبایی"
+    },
+    {
+      "id": "src-ganjoor-bezehgar-s07",
+      "title": "Ganjoor: بخش ۷ - خواب بهرام در بزم پیش پدر، خشم و بند یک‌ساله، رهایی به پایمردی طینوش و پناه به منذر در یمن",
+      "url": "https://ganjoor.net/ferdousi/shahname/bezehgar/sh7",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 3,
+      "passageLocator": "بخش ۷ - خواب بهرام در بزم پیش پدر، خشم و بند یک‌ساله، رهایی به پایمردی طینوش و پناه به منذر در یمن"
+    },
+    {
+      "id": "src-ganjoor-bezehgar-s08",
+      "title": "Ganjoor: بخش ۸ - نگرانی یزدگرد از مرگ، پیشگویی اخترشناسان دربارهٔ چشمهٔ سو، سوگند پرهیز و خون‌ریزی بینی شاه",
+      "url": "https://ganjoor.net/ferdousi/shahname/bezehgar/sh8",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 4,
+      "passageLocator": "بخش ۸ - نگرانی یزدگرد از مرگ، پیشگویی اخترشناسان دربارهٔ چشمهٔ سو، سوگند پرهیز و خون‌ریزی بینی شاه"
+    },
+    {
+      "id": "src-ganjoor-bezehgar-s09",
+      "title": "Ganjoor: بخش ۹ - یزدگرد در چشمهٔ سو: ایستادن خون، گردنکشی شاه و مرگ به لگد اسب آبی",
+      "url": "https://ganjoor.net/ferdousi/shahname/bezehgar/sh9",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 4,
+      "passageLocator": "بخش ۹ - یزدگرد در چشمهٔ سو: ایستادن خون، گردنکشی شاه و مرگ به لگد اسب آبی"
+    },
+    {
+      "id": "src-ganjoor-bezehgar-s10",
+      "title": "Ganjoor: بخش ۱۰ - مرگ یزدگرد و سوگند مهان بر رد تخمه‌اش، آشوب تاج‌خواهان و شاهی خسرو پیر",
+      "url": "https://ganjoor.net/ferdousi/shahname/bezehgar/sh10",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 5,
+      "passageLocator": "بخش ۱۰ - مرگ یزدگرد و سوگند مهان بر رد تخمه‌اش، آشوب تاج‌خواهان و شاهی خسرو پیر"
+    },
+    {
+      "id": "src-ganjoor-bezehgar-s11",
+      "title": "Ganjoor: بخش ۱۱ - آگاهی بهرام گور از مرگ پدر و سوگند سپاه، یاری منذر و تاختن به ایرانِ بی‌شاه",
+      "url": "https://ganjoor.net/ferdousi/shahname/bezehgar/sh11",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 5,
+      "passageLocator": "بخش ۱۱ - آگاهی بهرام گور از مرگ پدر و سوگند سپاه، یاری منذر و تاختن به ایرانِ بی‌شاه"
+    },
+    {
+      "id": "src-ganjoor-bezehgar-s12",
+      "title": "Ganjoor: بخش ۱۲ - فرستادن جوانوی نزد منذر، خیرگی از دیدار بهرام گور و اندرز آشتی بی‌جنگ",
+      "url": "https://ganjoor.net/ferdousi/shahname/bezehgar/sh12",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 6,
+      "passageLocator": "بخش ۱۲ - فرستادن جوانوی نزد منذر، خیرگی از دیدار بهرام گور و اندرز آشتی بی‌جنگ"
+    },
+    {
+      "id": "src-ganjoor-bezehgar-s13",
+      "title": "Ganjoor: بخش ۱۳ - رایزنی بهرام و منذر، آمدن سپاه یمن به جهرم و پیشواز بزرگان ایران",
+      "url": "https://ganjoor.net/ferdousi/shahname/bezehgar/sh13",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 6,
+      "passageLocator": "بخش ۱۳ - رایزنی بهرام و منذر، آمدن سپاه یمن به جهرم و پیشواز بزرگان ایران"
+    },
+    {
+      "id": "src-ganjoor-bezehgar-s14",
+      "title": "Ganjoor: بخش ۱۴ - رد شاهی بهرام، گزینش ناموران از صد تا چهار و نمودن خستگان یزدگرد به منذر",
+      "url": "https://ganjoor.net/ferdousi/shahname/bezehgar/sh14",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 6,
+      "passageLocator": "بخش ۱۴ - رد شاهی بهرام، گزینش ناموران از صد تا چهار و نمودن خستگان یزدگرد به منذر"
+    },
+    {
+      "id": "src-ganjoor-bezehgar-s15",
+      "title": "Ganjoor: بخش ۱۵ - گفتار بهرام با مهتران: نکوهش پدر، پیمان تاج میان دو شیر و رأی موبدان",
+      "url": "https://ganjoor.net/ferdousi/shahname/bezehgar/sh15",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 7,
+      "passageLocator": "بخش ۱۵ - گفتار بهرام با مهتران: نکوهش پدر، پیمان تاج میان دو شیر و رأی موبدان"
+    },
+    {
+      "id": "src-ganjoor-bezehgar-s16",
+      "title": "Ganjoor: بخش ۱۶ - وعدهٔ داد و بخشش بهرام، پذیرش شاهی او و نهادن تاج میان دو شیر",
+      "url": "https://ganjoor.net/ferdousi/shahname/bezehgar/sh16",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 7,
+      "passageLocator": "بخش ۱۶ - وعدهٔ داد و بخشش بهرام، پذیرش شاهی او و نهادن تاج میان دو شیر"
+    },
+    {
+      "id": "src-ganjoor-bezehgar-s17",
+      "title": "Ganjoor: بخش ۱۷ - کناره‌گیری خسرو از آزمون تاج، کشتن دو شیر و تاجگذاری بهرام",
+      "url": "https://ganjoor.net/ferdousi/shahname/bezehgar/sh17",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 7,
+      "passageLocator": "بخش ۱۷ - کناره‌گیری خسرو از آزمون تاج، کشتن دو شیر و تاجگذاری بهرام"
+    },
+    {
+      "id": "src-iranica-ferdowsi-i",
+      "title": "Ferdowsi, Abu’l-Qasem i. Life – Encyclopaedia Iranica",
+      "url": "https://www.iranicaonline.org/articles/ferdowsi-i/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-23",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-golha-ferdowsi",
+      "title": "Firdawsi – Golha project, people/587",
+      "url": "https://www.golha.co.uk/en/people/587",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-23",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-agakhan-firdausi-court-poets",
+      "title": "Firdausi and the Three Poets of Ghazna, AKM156 – Aga Khan Museum",
+      "url": "https://collections.agakhanmuseum.org/collection/artifact/firdausi-and-the-three-poets-of-ghazna-akm156",
+      "kind": "museum_object_record",
+      "accessedAt": "2026-11-23",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-ganjoor-index",
+      "title": "Ganjoor, Ferdowsi’s Shahnameh: the table of contents",
+      "url": "https://ganjoor.net/ferdousi/shahname",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-23",
+      "spoilerLevel": 0
+    }
+  ],
+  "entities": [
+    {
+      "id": "work-shahnameh",
+      "type": "Work",
+      "kinds": [
+        "poem"
+      ],
+      "label": "The Shahnameh",
+      "summary": "The literary work in which the reign of Yazdegerd the Sinner is told.",
+      "sourceIds": [
+        "src-ganjoor-bezehgar-index",
+        "src-iranica-ferdowsi-i",
+        "src-agakhan-firdausi-court-poets",
+        "src-golha-ferdowsi",
+        "src-ganjoor-index"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "creator",
+          "entityId": "person-ferdowsi"
+        },
+        {
+          "fact": "created",
+          "time": {
+            "kind": "period",
+            "start": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "commonEra",
+                "year": 977,
+                "approximate": true
+              }
+            },
+            "end": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "commonEra",
+                "year": 1010
+              }
+            },
+            "continuity": "notAsserted"
+          }
+        }
+      ]
+    },
+    {
+      "id": "person-ferdowsi",
+      "type": "Person",
+      "kinds": [
+        "poet"
+      ],
+      "label": "Ferdowsi",
+      "summary": "The poet of the Shahnameh.",
+      "sourceIds": [
+        "src-ganjoor-index",
+        "src-iranica-ferdowsi-i",
+        "src-golha-ferdowsi",
+        "src-agakhan-firdausi-court-poets"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 939
+            },
+            "latest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 940
+            }
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1020
+            },
+            "latest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1025
+            }
+          }
+        },
+        {
+          "fact": "knownFor",
+          "text": "The poet of the Shahnameh."
+        }
+      ]
+    },
+    {
+      "id": "story-reign-yazdegerd-i",
+      "type": "NarrativeArc",
+      "kinds": [
+        "reignStory"
+      ],
+      "label": "The reign of Yazdegerd the Sinner",
+      "summary": "The short reigns that follow Shapur Zu’l-Aktaf, and the reign of Yazdegerd the Sinner, a king who turns harsh, and of the son he sends to be raised among the Arabs.",
+      "sourceIds": [
+        "src-ganjoor-bezehgar-index",
+        "src-ganjoor-nekookar-s01"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "partOf",
+          "entityId": "work-shahnameh"
+        }
+      ]
+    },
+    {
+      "id": "character-shapur-ii",
+      "type": "Character",
+      "kinds": [
+        "king"
+      ],
+      "label": "Shapur Zu’l-Aktaf",
+      "summary": "The king before Ardashir the Good, who left the world to his brother because his own son was still a child.",
+      "sourceIds": [
+        "src-ganjoor-nekookar-s01"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Former king of Iran"
+        }
+      ]
+    },
+    {
+      "id": "character-ardashir-ii",
+      "type": "Character",
+      "kinds": [
+        "king"
+      ],
+      "label": "Ardashir the Good",
+      "summary": "The brother of Shapur Zu’l-Aktaf, who keeps the throne for his young nephew, asks no tribute for ten years and hands the crown over when the boy is grown.",
+      "sourceIds": [
+        "src-ganjoor-nekookar-s01"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "King of Iran"
+        }
+      ]
+    },
+    {
+      "id": "character-shapur-iii",
+      "type": "Character",
+      "kinds": [
+        "king"
+      ],
+      "label": "Shapur the Third",
+      "summary": "The son of Shapur Zu’l-Aktaf, who takes his uncle’s place, speaks to the wise against lies and greed, and dies in his sleep on a hunt when a storm-wind brings a tent-pole down on his head.",
+      "sourceIds": [
+        "src-ganjoor-nekookar-s01",
+        "src-ganjoor-shapoor3-s01"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "King of Iran"
+        }
+      ]
+    },
+    {
+      "id": "character-bahram-iv",
+      "type": "Character",
+      "kinds": [
+        "king"
+      ],
+      "label": "Bahram son of Shapur",
+      "summary": "A wise king who mourns his father and speaks of giving rather than hoarding; after fourteen years he falls ill and, having five daughters and no son, leaves the throne to his younger brother.",
+      "sourceIds": [
+        "src-ganjoor-bahpoor-s01"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "King of Iran"
+        }
+      ]
+    },
+    {
+      "id": "character-yazdegerd-i",
+      "type": "Character",
+      "kinds": [
+        "king"
+      ],
+      "label": "Yazdegerd the Sinner",
+      "summary": "The younger brother of Bahram son of Shapur, to whom the dying king gives the treasury, the army, the royal seal and the crown.",
+      "sourceIds": [
+        "src-ganjoor-bahpoor-s01"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "King of Iran"
+        }
+      ]
+    },
+    {
+      "id": "place-iran",
+      "type": "NarrativeRegion",
+      "kinds": [
+        "land",
+        "state"
+      ],
+      "label": "Iran",
+      "summary": "The kingdom whose throne passes from Shapur Zu’l-Aktaf to his brother and his heirs.",
+      "sourceIds": [
+        "src-ganjoor-nekookar-s01"
+      ],
+      "spoilerLevel": 0
+    },
+    {
+      "id": "character-bahram-v",
+      "type": "Character",
+      "kinds": [
+        "king",
+        "hero"
+      ],
+      "label": "Bahram Gur",
+      "summary": "The son born to Yazdegerd in the eighth year of his reign, of whom the star-readers foretell that he will be king of the seven climes; the wise men of the court want him raised far from his father’s ways.",
+      "sourceIds": [
+        "src-ganjoor-bezehgar-s02"
+      ],
+      "spoilerLevel": 1,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Son of Yazdegerd"
+        }
+      ]
+    },
+    {
+      "id": "character-sorush-astrologer",
+      "type": "Character",
+      "kinds": [
+        "sage"
+      ],
+      "label": "Sorush",
+      "summary": "A learned and worthy star-reader, the chief of the Indians at the court, who reads the stars at Bahram’s birth.",
+      "sourceIds": [
+        "src-ganjoor-bezehgar-s02"
+      ],
+      "spoilerLevel": 1,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Star-reader of the court"
+        }
+      ]
+    },
+    {
+      "id": "character-hushyar-astrologer",
+      "type": "Character",
+      "kinds": [
+        "sage"
+      ],
+      "label": "Hushyar",
+      "summary": "A Persian star-reader who, with Sorush, reads the stars at Bahram’s birth.",
+      "sourceIds": [
+        "src-ganjoor-bezehgar-s02"
+      ],
+      "spoilerLevel": 1,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Star-reader of the court"
+        }
+      ]
+    },
+    {
+      "id": "character-monzer",
+      "type": "Character",
+      "kinds": [
+        "king"
+      ],
+      "label": "Monzer",
+      "summary": "A lord of the Arabs, horseman and star-reader, who comes to Yazdegerd’s court with Noman and offers to raise the young prince; Yazdegerd gives Bahram into his keeping.",
+      "sourceIds": [
+        "src-ganjoor-bezehgar-s02",
+        "src-ganjoor-bezehgar-s03"
+      ],
+      "spoilerLevel": 1,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Lord of the Arabs"
+        }
+      ]
+    },
+    {
+      "id": "character-noman",
+      "type": "Character",
+      "kinds": [
+        "noble"
+      ],
+      "label": "Noman",
+      "summary": "A lord of the Arabs who comes with Monzer to Yazdegerd’s court.",
+      "sourceIds": [
+        "src-ganjoor-bezehgar-s02"
+      ],
+      "spoilerLevel": 1,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Lord of the Arabs"
+        }
+      ]
+    },
+    {
+      "id": "place-pars",
+      "type": "NarrativeRegion",
+      "kinds": [
+        "land"
+      ],
+      "label": "Pars",
+      "summary": "The land of Yazdegerd’s court, where the learned men of many countries gather before him.",
+      "sourceIds": [
+        "src-ganjoor-bezehgar-s02"
+      ],
+      "spoilerLevel": 1
+    },
+    {
+      "id": "place-yemen",
+      "type": "NarrativeRegion",
+      "kinds": [
+        "land",
+        "state"
+      ],
+      "label": "Yemen",
+      "summary": "The land of Monzer, to which he takes the young Bahram.",
+      "sourceIds": [
+        "src-ganjoor-bezehgar-s03"
+      ],
+      "spoilerLevel": 1
+    },
+    {
+      "id": "character-azadeh",
+      "type": "Character",
+      "kinds": [
+        "musician"
+      ],
+      "label": "Azadeh",
+      "summary": "A Roman harp-player, Bahram’s favourite, who rides with him to the hunt on his camel.",
+      "sourceIds": [
+        "src-ganjoor-bezehgar-s04"
+      ],
+      "spoilerLevel": 2,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Harp-player"
+        }
+      ]
+    },
+    {
+      "id": "place-estakhr",
+      "type": "NarrativePlace",
+      "kinds": [
+        "capital"
+      ],
+      "label": "Estakhr",
+      "summary": "The city of Yazdegerd’s court, to which Bahram comes back from Yemen to see his father.",
+      "sourceIds": [
+        "src-ganjoor-bezehgar-s06"
+      ],
+      "spoilerLevel": 3
+    },
+    {
+      "id": "character-tinush",
+      "type": "Character",
+      "kinds": [
+        "noble"
+      ],
+      "label": "Tinush",
+      "summary": "A Roman envoy who brings the Caesar’s tribute to Yazdegerd and asks the king to free his son.",
+      "sourceIds": [
+        "src-ganjoor-bezehgar-s07"
+      ],
+      "spoilerLevel": 3,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Envoy of Rum"
+        }
+      ]
+    },
+    {
+      "id": "character-caesar-of-yazdegerd",
+      "type": "Character",
+      "kinds": [
+        "king"
+      ],
+      "label": "The Caesar",
+      "summary": "The ruler of Rum, who sends tribute to Yazdegerd by Tinush.",
+      "sourceIds": [
+        "src-ganjoor-bezehgar-s07"
+      ],
+      "spoilerLevel": 3,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Ruler of Rum"
+        }
+      ]
+    },
+    {
+      "id": "place-tus",
+      "type": "NarrativePlace",
+      "kinds": [
+        "city"
+      ],
+      "label": "Tus",
+      "summary": "The place toward which, the star-reader says, the king will go to his death.",
+      "sourceIds": [
+        "src-ganjoor-bezehgar-s08"
+      ],
+      "spoilerLevel": 4
+    },
+    {
+      "id": "place-spring-of-su",
+      "type": "NarrativePlace",
+      "kinds": [
+        "sea"
+      ],
+      "label": "The spring of Su",
+      "summary": "A water which, the star-reader foretells, will be the place of the king’s death.",
+      "sourceIds": [
+        "src-ganjoor-bezehgar-s08"
+      ],
+      "spoilerLevel": 4
+    },
+    {
+      "id": "character-water-horse",
+      "type": "AnimalCharacter",
+      "kinds": [
+        "creature"
+      ],
+      "label": "The horse from the water",
+      "summary": "A grey horse that comes up out of the water, wild and fierce, and lets the king bridle and saddle it.",
+      "sourceIds": [
+        "src-ganjoor-bezehgar-s09"
+      ],
+      "spoilerLevel": 4,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Horse of the sea"
+        }
+      ]
+    },
+    {
+      "id": "character-khosrow-elder",
+      "type": "Character",
+      "kinds": [
+        "king"
+      ],
+      "label": "Khosrow",
+      "summary": "An old man of a noble line, generous and clear-hearted, whom the nobles of Iran put on the throne after Yazdegerd.",
+      "sourceIds": [
+        "src-ganjoor-bezehgar-s10"
+      ],
+      "spoilerLevel": 5,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "King of Iran"
+        }
+      ]
+    },
+    {
+      "id": "character-gushasp-scribe",
+      "type": "Character",
+      "kinds": [
+        "noble"
+      ],
+      "label": "Gushasp the scribe",
+      "summary": "The scribe who speaks for the nobles at Yazdegerd’s tomb and asks that none of his seed sit on the throne.",
+      "sourceIds": [
+        "src-ganjoor-bezehgar-s10"
+      ],
+      "spoilerLevel": 5,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Scribe of the court"
+        }
+      ]
+    },
+    {
+      "id": "character-gostaham-of-yazdegerd",
+      "type": "Character",
+      "kinds": [
+        "hero"
+      ],
+      "label": "Gostaham",
+      "summary": "A warrior of Iran who could kill an elephant from horseback; he is among the nobles who gather at Yazdegerd’s tomb.",
+      "sourceIds": [
+        "src-ganjoor-bezehgar-s10"
+      ],
+      "spoilerLevel": 5,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Warrior of Iran"
+        }
+      ]
+    },
+    {
+      "id": "place-ctesiphon-of-the-poem",
+      "type": "NarrativePlace",
+      "kinds": [
+        "city"
+      ],
+      "label": "Ctesiphon",
+      "summary": "A city of Iran up to whose gates the Arab riders raid.",
+      "sourceIds": [
+        "src-ganjoor-bezehgar-s11"
+      ],
+      "spoilerLevel": 5
+    },
+    {
+      "id": "character-javanuy",
+      "type": "Character",
+      "kinds": [
+        "noble"
+      ],
+      "label": "Javanuy",
+      "summary": "A great scribe and a man of words whom the Iranians send to Monzer; at the sight of Bahram he forgets his message.",
+      "sourceIds": [
+        "src-ganjoor-bezehgar-s12"
+      ],
+      "spoilerLevel": 6,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Envoy of the Iranians"
+        }
+      ]
+    },
+    {
+      "id": "place-jahrom",
+      "type": "NarrativePlace",
+      "kinds": [
+        "landscape"
+      ],
+      "label": "Jahrom",
+      "summary": "A waterless plain where Monzer and Bahram camp with the army of Yemen and receive the nobles of Iran.",
+      "sourceIds": [
+        "src-ganjoor-bezehgar-s13"
+      ],
+      "spoilerLevel": 6
+    },
+    {
+      "id": "dynasty-sasaniyan",
+      "type": "Dynasty",
+      "kinds": [
+        "rulingHouse"
+      ],
+      "label": "The Sasanians",
+      "summary": "The line of kings, father after father, from Ardashir by way of Shapur and Bahram, from which Bahram says he descends.",
+      "sourceIds": [
+        "src-ganjoor-bezehgar-s15"
+      ],
+      "spoilerLevel": 7,
+      "facts": [
+        {
+          "fact": "founded",
+          "time": {
+            "kind": "inapplicable"
+          }
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "id": "relation-01",
+      "from": "story-reign-yazdegerd-i",
+      "to": "work-shahnameh",
+      "type": "partOf",
+      "directionality": "directed",
+      "label": "Part of",
+      "sourceIds": [
+        "src-ganjoor-bezehgar-index",
+        "src-ganjoor-index"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "work_structure",
+        "storyId": "story-reign-yazdegerd-i",
+        "eventIds": [],
+        "calendarPeriod": null
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-02",
+      "from": "person-ferdowsi",
+      "to": "work-shahnameh",
+      "type": "authorOf",
+      "directionality": "directed",
+      "label": "Poet",
+      "sourceIds": [
+        "src-iranica-ferdowsi-i",
+        "src-golha-ferdowsi"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-03",
+      "from": "character-ardashir-ii",
+      "to": "character-shapur-ii",
+      "type": "siblingOf",
+      "directionality": "symmetric",
+      "label": "Brothers",
+      "sourceIds": [
+        "src-ganjoor-nekookar-s01"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-yazdegerd-i",
+        "eventIds": [
+          "event-01"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-04",
+      "from": "character-shapur-ii",
+      "to": "character-shapur-iii",
+      "type": "parentOf",
+      "directionality": "directed",
+      "label": "Father of",
+      "sourceIds": [
+        "src-ganjoor-nekookar-s01"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-yazdegerd-i",
+        "eventIds": [
+          "event-01"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-05",
+      "from": "character-ardashir-ii",
+      "to": "place-iran",
+      "type": "leaderOf",
+      "directionality": "directed",
+      "label": "King of",
+      "sourceIds": [
+        "src-ganjoor-nekookar-s01"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-yazdegerd-i",
+        "eventIds": [
+          "event-01"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-06",
+      "from": "character-shapur-iii",
+      "to": "character-ardashir-ii",
+      "type": "successorOf",
+      "directionality": "directed",
+      "label": "Successor of",
+      "sourceIds": [
+        "src-ganjoor-nekookar-s01",
+        "src-ganjoor-shapoor3-s01"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-yazdegerd-i",
+        "eventIds": [
+          "event-02"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-07",
+      "from": "character-shapur-iii",
+      "to": "place-iran",
+      "type": "leaderOf",
+      "directionality": "directed",
+      "label": "King of",
+      "sourceIds": [
+        "src-ganjoor-shapoor3-s01"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-yazdegerd-i",
+        "eventIds": [
+          "event-02"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-08",
+      "from": "character-shapur-iii",
+      "to": "character-bahram-iv",
+      "type": "parentOf",
+      "directionality": "directed",
+      "label": "Father of",
+      "sourceIds": [
+        "src-ganjoor-bahpoor-s01"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-yazdegerd-i",
+        "eventIds": [
+          "event-03"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-09",
+      "from": "character-bahram-iv",
+      "to": "place-iran",
+      "type": "leaderOf",
+      "directionality": "directed",
+      "label": "King of",
+      "sourceIds": [
+        "src-ganjoor-bahpoor-s01"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-yazdegerd-i",
+        "eventIds": [
+          "event-03"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-10",
+      "from": "character-bahram-iv",
+      "to": "character-yazdegerd-i",
+      "type": "siblingOf",
+      "directionality": "symmetric",
+      "label": "Brothers",
+      "sourceIds": [
+        "src-ganjoor-bahpoor-s01"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-yazdegerd-i",
+        "eventIds": [
+          "event-03"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-11",
+      "from": "character-yazdegerd-i",
+      "to": "character-bahram-iv",
+      "type": "successorOf",
+      "directionality": "directed",
+      "label": "Successor of",
+      "sourceIds": [
+        "src-ganjoor-bahpoor-s01",
+        "src-ganjoor-bezehgar-s01"
+      ],
+      "spoilerLevel": 1,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-yazdegerd-i",
+        "eventIds": [
+          "event-04"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-12",
+      "from": "character-yazdegerd-i",
+      "to": "place-iran",
+      "type": "leaderOf",
+      "directionality": "directed",
+      "label": "King of",
+      "sourceIds": [
+        "src-ganjoor-bezehgar-s01"
+      ],
+      "spoilerLevel": 1,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-yazdegerd-i",
+        "eventIds": [
+          "event-04"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-13",
+      "from": "character-yazdegerd-i",
+      "to": "character-bahram-v",
+      "type": "parentOf",
+      "directionality": "directed",
+      "label": "Father of",
+      "sourceIds": [
+        "src-ganjoor-bezehgar-s02"
+      ],
+      "spoilerLevel": 1,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-yazdegerd-i",
+        "eventIds": [
+          "event-05"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-14",
+      "from": "character-monzer",
+      "to": "character-bahram-v",
+      "type": "adoptiveParentOf",
+      "directionality": "directed",
+      "label": "Raised",
+      "sourceIds": [
+        "src-ganjoor-bezehgar-s03"
+      ],
+      "spoilerLevel": 1,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-yazdegerd-i",
+        "eventIds": [
+          "event-05"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-15",
+      "from": "character-monzer",
+      "to": "place-yemen",
+      "type": "leaderOf",
+      "directionality": "directed",
+      "label": "King of",
+      "sourceIds": [
+        "src-ganjoor-bezehgar-s03"
+      ],
+      "spoilerLevel": 1,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-yazdegerd-i",
+        "eventIds": [
+          "event-05"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-16",
+      "from": "character-khosrow-elder",
+      "to": "place-iran",
+      "type": "leaderOf",
+      "directionality": "directed",
+      "label": "King of",
+      "sourceIds": [
+        "src-ganjoor-bezehgar-s10"
+      ],
+      "spoilerLevel": 5,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-yazdegerd-i",
+        "eventIds": [
+          "event-14"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-17",
+      "from": "character-bahram-v",
+      "to": "dynasty-sasaniyan",
+      "type": "memberOf",
+      "directionality": "directed",
+      "label": "Of the house",
+      "sourceIds": [
+        "src-ganjoor-bezehgar-s15"
+      ],
+      "spoilerLevel": 7,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-yazdegerd-i",
+        "eventIds": [
+          "event-19"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-18",
+      "from": "character-yazdegerd-i",
+      "to": "dynasty-sasaniyan",
+      "type": "memberOf",
+      "directionality": "directed",
+      "label": "Of the house",
+      "sourceIds": [
+        "src-ganjoor-bezehgar-s15"
+      ],
+      "spoilerLevel": 7,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-yazdegerd-i",
+        "eventIds": [
+          "event-19"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-19",
+      "from": "character-bahram-v",
+      "to": "place-iran",
+      "type": "leaderOf",
+      "directionality": "directed",
+      "label": "King of",
+      "sourceIds": [
+        "src-ganjoor-bezehgar-s17"
+      ],
+      "spoilerLevel": 7,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-yazdegerd-i",
+        "eventIds": [
+          "event-21"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    }
+  ],
+  "events": [
+    {
+      "id": "event-01",
+      "label": "Ardashir the Good",
+      "summary": "Ardashir sits on the throne of Shapur Zu’l-Aktaf and tells the Iranians that he holds it only for his brother’s young son. For ten years he asks no tribute or tax, and is called the Good; when the boy is grown, he hands him the crown as he had promised.",
+      "order": 1,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-nekookar-s01"
+      ],
+      "spoilerLevel": 0,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-ardashir-ii",
+          "role": "king who keeps the throne",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-shapur-ii",
+          "role": "brother who entrusted the world to him",
+          "presence": "mentioned_only"
+        },
+        {
+          "entityId": "character-shapur-iii",
+          "role": "young heir",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "place-iran",
+          "role": "kingdom",
+          "presence": "setting"
+        }
+      ],
+      "telling": "When Ardashir sat on the throne, he set the old seat of Shapur in order, girded himself and called the Iranians before the golden throne. He told them that he wished no one harm under the turning sky: if the world went his way, they would see both his sharpness and his calm, and if it did not, he would go the world’s way.\n\nHis brother, he said, had given the world into his keeping only because his own son was still a child. He blessed the soul of Shapur, who had washed the earth clean of evil-wishers, and promised that when the young Shapur son of Shapur grew tall, he would hand him the throne, the crown and the army, for that was the pact Shapur the king had made. Until then he was only the steward of this throne, a keepsake of the boy’s father. He asked the nobles to remember justice and to keep the old ways.\n\nFor ten years he kept the world in order, ate and gave as he wished, and asked no one for tribute, toll or tax; the throne and crown he held as if for nothing. They called him the Good because under him everyone lived at ease. And when young Shapur came of age for crown and throne, Ardashir gave him that blessed crown and did not turn from his word.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "event-02",
+      "label": "Shapur the Third and the wind",
+      "summary": "Shapur sits in his uncle’s place and speaks to his wise men against lies, idle talk and greed, and in praise of the middle way. After five years and four months he goes hunting; asleep in his tent after three cups of wine, he is killed when a great wind tears up a tent-pole and strikes it on his head.",
+      "order": 2,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-shapoor3-s01"
+      ],
+      "spoilerLevel": 0,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-shapur-iii",
+          "role": "king who dies on the hunt",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-ardashir-ii",
+          "role": "uncle whose place he takes",
+          "presence": "mentioned_only"
+        },
+        {
+          "entityId": "place-iran",
+          "role": "kingdom",
+          "presence": "setting"
+        }
+      ],
+      "telling": "When Shapur sat in his uncle’s place, some in Iran were glad and some downcast. He spoke to the wise and the mobads: whoever told lies would have no light from him, for greatness stands on good counsel, not on falsehood. He warned them against loving the base, against mocking others, against a loose tongue that loses a man his honour in company, and against greed, which fills the heart with pain; they should listen when a learned man speaks, for knowledge never grows old.\n\nHe told them that men are of four kinds: the generous who give with modesty, those who keep to the middle and are content with what God gives, the base, and the boasters who scatter their wealth for a name. The generous win both worlds, the boaster neither, and the one who keeps to the middle is praised. He wished them God’s help, and they rose and blessed him.\n\nWhen five years and four months had passed, the king went one day to the hunting ground, and the plain filled with cheetahs, hawks and hounds. They pitched his tent for sleep; he ate, drank three cups of royal wine and lay down, and the army scattered. While he slept, a wind rose from the plain such as no one remembers, tore out the tent-pole that had been driven in and struck it on the king’s head. So Shapur the warrior died, and the crown passed to another. The poet adds that it is not for us to search out the secret of the world: such is the turning sky, with young and old alike.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "event-03",
+      "label": "Bahram son of Shapur",
+      "summary": "Bahram mourns his father, then speaks from the throne of a king who should give from his treasury rather than hoard it, since a hoard only goes to the enemy. After fourteen years he falls ill; having five daughters and no son, he gives the treasury, the army, the seal and the crown to his younger brother, and dies.",
+      "order": 3,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-bahpoor-s01"
+      ],
+      "spoilerLevel": 0,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-bahram-iv",
+          "role": "king who leaves the throne to his brother",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-shapur-iii",
+          "role": "father he mourns",
+          "presence": "deceased_subject"
+        },
+        {
+          "entityId": "character-yazdegerd-i",
+          "role": "younger brother who receives the crown",
+          "presence": "involved_in_selected_scenes"
+        },
+        {
+          "entityId": "place-iran",
+          "role": "kingdom",
+          "presence": "setting"
+        }
+      ],
+      "telling": "Bahram, wise and worthy, kept mourning for his father for a time. When he sat in the seat of greatness, he spoke from the throne of the kings of kings: a king who fills his treasury by justice will give from it. All knowledge is God’s and we are his servants; he who is able to give and wise should not lock his treasury tight, least of all the lord of crown and throne, and the treasure of words should be scattered too, for knowledge has no bottom.\n\nHe told them to turn to God in good and bad, for whoever knows good and evil as coming from him wins paradise, while whoever chooses desire is left helpless in its grip. His hope, he said, was in God, that he would keep him victorious, and it was better to spread justice in the world than to hoard treasure by injustice: all our labour stays behind, and our treasure goes without doubt to the enemy. Of us only good and bad remain as a keepsake; sow no seed of evil.\n\nWhen the king’s years came to twice seven, the cypress in that garden lay down. He was ill for a long while, and the hearts of his people were full of care. He had no son, only five daughters, and a brother younger than he. To him he suddenly gave the treasury and the army, the royal seal, the throne and the crown, and the young king passed from the world. The poet, at sixty-three, then turns to his own age and asks how long he will speak of wind, and praises the king of his own day.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "event-04",
+      "label": "The harsh king",
+      "summary": "Yazdegerd puts on his brother’s crown and promises justice, warning that he will break whoever does evil. But once his rule is secure, his greatness grows and his kindness fades: the wise mean nothing to him, he punishes the smallest fault and listens to no one, and his minister turns away the envoys and the wronged at the door.",
+      "order": 4,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-bezehgar-s01"
+      ],
+      "spoilerLevel": 1,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-yazdegerd-i",
+          "role": "new king who grows harsh",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-bahram-iv",
+          "role": "brother whose crown he takes",
+          "presence": "deceased_subject"
+        },
+        {
+          "entityId": "place-iran",
+          "role": "kingdom",
+          "presence": "setting"
+        }
+      ],
+      "telling": "When Yazdegerd became king of the world, he gathered the army in from the plain and set his brother’s crown on his head, glad and not glad at that death. He told the great men of the city that whoever wanted a share of his justice should first give praise to God. He would not leave the wicked their wits, he said; whoever sought truth from him would rest from crookedness and want, and his rank would grow; he would take counsel only with the wise, and whoever oppressed the helpless or grew proud on the goods of the poor he would break. Whoever kept clear of his anger would pass quickly from his sight, but the other would find his bed in the dust and an Indian dagger at his neck. Everyone trembled like a willow, for mace and sword were their only hope.\n\nWhen his kingship over the world was settled, his greatness grew and his kindness waned. The wise were worthless to him and all the customs of kingship idle; marchlords, champions, chiefs and learned mobads were as wind to him. His dark soul turned to cruelty, love and justice were wiped from it, and he answered no request. No one had a place with him, and he punished every fault to its depth.\n\nThose who served at his door, who had added to his fortune and his crown, made a pact among themselves never to speak of what went on in that land; all were sick with fear of the king of kings. When envoys came from the road, or people under his rule came crying for justice, the minister hurried to meet them with warm words and a soft voice, and sent them on their way politely: the king, he said, was not at his business and there was no way for them to see him, but he had told the king what they asked, and by his command the matter had been set right.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "event-05",
+      "label": "The birth of Bahram",
+      "summary": "In the eighth year of the reign a son is born and named Bahram. The star-readers Sorush and Hushyar find that he will be king of the seven climes; the mobads, fearing he may take his father’s nature, urge that he be raised by worthy foster-parents. Learned men come from many lands, and Monzer offers the service of his Arab horsemen; Yazdegerd gives him the child, and Monzer takes him to Yemen.",
+      "order": 5,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-bezehgar-s02",
+        "src-ganjoor-bezehgar-s03"
+      ],
+      "spoilerLevel": 1,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-bahram-v",
+          "role": "newborn prince",
+          "presence": "involved_in_selected_scenes"
+        },
+        {
+          "entityId": "character-yazdegerd-i",
+          "role": "father who seeks a foster-father",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-sorush-astrologer",
+          "role": "star-reader",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-hushyar-astrologer",
+          "role": "star-reader",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-monzer",
+          "role": "lord who offers to raise the prince",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-noman",
+          "role": "lord who comes with Monzer",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "place-pars",
+          "role": "where the learned gather",
+          "presence": "setting"
+        },
+        {
+          "entityId": "place-yemen",
+          "role": "land to which the child is taken",
+          "presence": "setting"
+        }
+      ],
+      "telling": "Seven years of the reign had passed, and all the mobads were in pain and distress from the king. At the turn of the eighth year, in the month of Farvardin, on the day of Hormozd, a child was born to him under a fortunate star, and the father at once named him Bahram. There were star-readers at the door; one, rich in learning and grace, was the chief of the Indians, named Sorush, and another a Persian named Hushyar, who held the sky in check with his knowledge. They looked at the stars with the astrolabe and the Roman tables and found that the child would be a king in the world, ruler of the seven climes, glad of heart and pure. The king rejoiced and gave them royal jewels.\n\nWhen they had gone, the chiefs, the mobad and the king’s minister sat together and sought a way: if this child did not take his father’s nature, he would become a just king; if he did, he would turn the whole land upside down. They went to the king and told him that the child was high-minded and beyond reproach, that the world would be under his command, and that he should be sent where there was knowledge, to a worthy foster-parent whom the land would praise. Yazdegerd sent envoys to Rum, to India, to Chin and to every land, and one went to the Arabs, to find someone to raise Bahram. From every country came a learned, well-travelled mobad, and Noman and Monzer came by night with many great men of the Arabs.\n\nWhen they had gathered in Pars before the crowned king, each said he was his servant. Monzer said: we are riders and warriors who throw down horses, no one reads the stars as we do, and our hearts are full of love for the king; we are all servants of your son. Yazdegerd listened, weighed the end against the beginning and gave him the precious Bahram. He had a robe of honour made for him, called for the horse of the king of Yemen, and from the palace to the plain there passed camels, horses, litters and countless servants and nurses, with the market dressed for the road from the gate to the king’s door. When Monzer came to the city of Yemen, men and women went out to meet him.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "event-06",
+      "label": "Raised among the Arabs",
+      "summary": "Monzer chooses four noble nurses, two Arab and two Persian, who keep the child for four years. At seven Bahram demands teachers and out-argues Monzer, who sends to Shurestan for three mobads to teach him writing, hawks and cheetahs, polo, archery and the ways of the field. By eighteen he needs no teacher, and they are sent home with gifts.",
+      "order": 6,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-bezehgar-s03"
+      ],
+      "spoilerLevel": 2,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-bahram-v",
+          "role": "prince who demands to be taught",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-monzer",
+          "role": "foster-father",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "place-yemen",
+          "role": "where the prince grows up",
+          "presence": "setting"
+        }
+      ],
+      "telling": "When Monzer came to his dwelling, he looked first for women of good birth, landed and Arab, rich and of high standing, and chose four of them, two Arabs and two of Persian landed families of the seed of the Kayanians, to nurse the child. They kept him so for four years, until he had had his fill of milk and his shoulders filled out; with difficulty they weaned him, and they held him close and spoiled him.\n\nWhen he was seven, he said to Monzer: do not treat me as a babe at the breast; give me to learned teachers and do not leave me idle. Monzer answered that he did not yet need schooling; when the time came, he would turn to learning, and meanwhile he would not keep him in the palace from his games. Bahram replied: do not think me useless; I have knowledge if not years, though I have not a champion’s shoulders. You have years and less wisdom, and my nature is not as your thought. Whoever looks for the right time does first what must be done; all work done late bears no fruit. Teach me what befits a king, so that I may know what is fitting. Monzer stared at him in amazement and murmured the name of God.\n\nHe sent at once a guide on a camel to Shurestan and found three mobads seeking learning, men of honour there: one to teach him writing and light up his heart, another the keeping of hawks and cheetahs, and the third polo, bow and arrow, and how to wheel the horse left and right in the field against the enemy. Monzer gave the prince into their care, and the boy, who was learning himself, took every skill that reached his ear. When he was three times six, he had become a bold, sun-bright warrior who needed no mobad, no hawk-master and no riding-master, and he asked Monzer to send the teachers home; Monzer gave each of them many gifts, and they left his court glad.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "event-07",
+      "label": "Two horses and two slave-girls",
+      "summary": "Bahram asks for horses he can test at full gallop; from a hundred chargers that Noman brings, he chooses a sorrel and a bay, and Monzer pays for them. Then he asks for slave-girls, since a young man finds rest in a wife; from forty Roman girls he chooses two, a harp-player and a tulip-cheeked beauty.",
+      "order": 7,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-bezehgar-s03"
+      ],
+      "spoilerLevel": 2,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-bahram-v",
+          "role": "prince who chooses",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-monzer",
+          "role": "foster-father who pays",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-noman",
+          "role": "brings the horses",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "place-yemen",
+          "role": "where the prince lives",
+          "presence": "setting"
+        }
+      ],
+      "telling": "Then the prince told Monzer to send for the horses of his spearmen, have them wheeled before him with lance-points flashing, and set a price on those he liked, for he would pay. Monzer answered that his herdsman was at his service and he himself was the master of the herds; why should he buy from the Arabs? Bahram said he wanted a horse he could gallop downhill without looking at the reins, one he could make steady at speed; a horse not yet proven could not be pushed hard.\n\nMonzer told Noman to go and pick from the herds. Noman searched the whole plain and brought a hundred war-horses. Bahram rode out, turned them left and right, and every horse that was the wind’s equal grew wingless under him, until he chose a sorrel, wind-footed and broad-chested, and a bay of another brand, as though a sea-monster had come out of the water, striking fire from its shoes. Monzer paid their price, for their pasture was in the thickets of Kufa, and Bahram cherished the two like a fresh apple sheltered from the wind.\n\nOne day the young man said to Monzer that he kept him without a care, but no heart in the world is without a secret, sorrow turns a man’s face yellow and joy makes him strong; a young man, crowned or champion, finds rest in a woman, through whom faith stands too. Let five or six slave-girls be brought, and perhaps he would choose one or two and one day see a son. Monzer praised him and sent Sa’d the speaker to the dealer’s house; he brought forty Roman girls, and Bahram chose two, tall as cypresses, one a harp-player and the other with cheeks like a tulip, bright as Canopus of Yemen. Monzer paid, and Bahram laughed and gave thanks.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "event-08",
+      "label": "Azadeh and the deer",
+      "summary": "Bahram rides to the hunt on a camel with Azadeh, his Roman harp-player. She challenges him to turn a doe into a buck and a buck into a doe, and to pin a deer’s ear to its foot; he does all of it with his arrows. When she says only a demon could shoot so, he throws her from the camel and tramples her, and never takes a harp-player hunting again.",
+      "order": 8,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-bezehgar-s04"
+      ],
+      "spoilerLevel": 2,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-bahram-v",
+          "role": "hunter",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-azadeh",
+          "role": "harp-player who sets the challenge",
+          "presence": "acts_in_selected_scenes"
+        }
+      ],
+      "telling": "Polo and the field were all his business, now the blow of the stick, now the hunt. One day he went to the hunting ground alone, with his harp-player, a Roman whose name was Azadeh and whose cheeks were the colour of wine. She was his heart’s ease and his desire, and her name was always on his lips. On hunting days he rode a camel whose back was decked with brocade and from which hung four stirrups, two of gold and two of silver, set with jewels; under his quiver he carried a pellet-bow.\n\nTwo pairs of deer came before him, and the young man said, laughing, to Azadeh: my moon, when I string my bow, which deer would you have me bring down, the young doe or her old mate? She said that men of war do not fight deer: turn that doe into a buck with your arrow and the old buck into a doe; then drive the camel on, and when a deer runs from you, shoot a pellet at its ear so that it lifts its foot to scratch it, and pin head, foot and ear together with one arrowhead, if you would have me call you the light of the world.\n\nBahram strung his bow. With an arrow of two heads he shot off both horns of the running buck, so that it was bare-headed like a doe, and into the doe’s head where horns would grow he shot two arrows, so that she seemed to wear horns. Then he rode at the other pair, shot a pellet into a deer’s ear, and when it scratched with its foot he pinned head, ear and foot together with one arrow. Azadeh, pitying the deer, cried that this was the work of a demon, not of a man. Bahram struck her from the saddle head-first to the ground, drove the camel over her and stained her hands and harp with blood, saying: you brainless harp-player, why did you seek my shame? Had my shot failed, it would have dishonoured my birth. She was trampled under the camel, and after that he took no slave-girl to the hunt.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "event-09",
+      "label": "One arrow through lion and onager",
+      "summary": "A week later Bahram sees a lion tearing at an onager and pins the two together with one arrow. The next week, hunting with Monzer and Noman before the Arab nobles, he shoots four arrows at running ostriches, each striking the very same mark. Monzer has the feats painted on silk and sends the picture to Yazdegerd, whose nobles praise the prince.",
+      "order": 9,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-bezehgar-s05"
+      ],
+      "spoilerLevel": 2,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-bahram-v",
+          "role": "hunter",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-monzer",
+          "role": "foster-father who sends the picture",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-noman",
+          "role": "companion of the hunt",
+          "presence": "involved_in_selected_scenes"
+        },
+        {
+          "entityId": "character-yazdegerd-i",
+          "role": "father who receives the picture",
+          "presence": "involved_in_selected_scenes"
+        },
+        {
+          "entityId": "place-yemen",
+          "role": "where the painters are found",
+          "presence": "setting"
+        }
+      ],
+      "telling": "The next week he went to the hunting ground with a proud company, with cheetah and hawk, and saw before a mountain a lion tearing at the back of an onager. He strung his black bow, notched a three-feathered arrow and shot it through the lion’s back into the onager’s heart, so that the lion lay bleeding above and the onager below. Having killed both, he strode back to his hall with a sword in his fist.\n\nThe week after, Noman and Monzer rode with him to the hunt, and many Arab nobles with them, for Monzer wanted Bahram to show them his horsemanship and strength. They came on a flock of ostriches, each running like a loosed camel. Bahram flew at them like the wind, rubbed his bow laughing, stuck four poplar arrows in his belt and loosed them one by one, splitting the birds’ feathers; when they went to look, each wound was exactly where the others were, not a needle’s breadth apart. Monzer and the spearmen praised him, and Monzer said he rejoiced in him like a rose-bush in bloom.\n\nWhen Monzer reached his palace, he sought many painters in Yemen and had them paint the prince’s shot upon silk: a rider like Bahram, broad of shoulder, on a tall camel, with the pellet-bow, the lion, the deer and the onager, the ostriches on the plain and the arrows, drawn fresh in black pitch. He sent a rider with the picture to the king. When the envoy came to Yazdegerd, the whole army gathered round it; the nobles were astonished and praised Bahram, and from then on, whenever the prince showed his skill, riders hurried to bring the king word of it.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "event-10",
+      "label": "At the court in Estakhr",
+      "summary": "Bahram goes with Noman to see his father in Estakhr; Yazdegerd marvels at him and gives him a palace, and rewards Noman richly. But the prince, serving day and night, is treated neither as a son nor as a servant, and writes to Monzer in secret. Monzer answers that he must bear his father’s ways with patience, and sends him money and the slave-girl who was his comfort.",
+      "order": 10,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-bezehgar-s06"
+      ],
+      "spoilerLevel": 3,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-bahram-v",
+          "role": "son at his father’s court",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-yazdegerd-i",
+          "role": "cold father",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-noman",
+          "role": "companion and messenger",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-monzer",
+          "role": "foster-father who counsels patience",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "place-estakhr",
+          "role": "city of the court",
+          "presence": "setting"
+        },
+        {
+          "entityId": "place-yemen",
+          "role": "Monzer’s land",
+          "presence": "setting"
+        }
+      ],
+      "telling": "The father longed for Bahram, and Bahram told Monzer that however long he stayed with him, the wish to see his father rose in him. Monzer prepared gifts for the king from Yemen, Arab horses with golden harness, Yemeni cloaks and swords and jewels of Aden, and Bahram set out with Noman until they came to the city of Estakhr. When the king heard of his son’s coming, Bahram went to him and bowed before the throne; Yazdegerd marvelled at his grace, his stature and his learning, questioned him kindly and gave him a place near himself. He lodged Noman in the town and gave Bahram a palace fit for him, with servants to wait on him, and day and night Bahram stood in service before his father.\n\nAfter a month Noman wished to go home. The king called him by night and seated him by the throne, and said that Monzer had laboured much in raising the noble Bahram, that the reward was his to give, and that he liked the boy’s ways and the wisdom he saw in him. He gave Noman fifty thousand dinars, royal robes, ten horses with silver and golden bridles and many carpets and fine things, and wrote a fitting letter to Monzer, thanking him and saying he was proud of such a son.\n\nBahram too wrote a letter: things were bad and troubled for him here; this was not what he had hoped of the king; here he was neither a son, nor like a servant, nor like an underling glad at a door. He told Noman in secret all about the king’s crooked ways. Monzer read the king’s letter with joy, but when the scribe read him Bahram’s his face turned yellow, and he wrote back at once: do not turn from your father’s road; be content with him in good and ill, serve and be wise; the ills of the great pass with patience, and such is the will of the turning sky. He sent ten thousand dinars and the slave-girl who had been his heart’s comfort behind the curtain, with ten Arab riders, saying he could not part the king from that bad nature in secret; Bahram was glad, and from then on, by that counsel, served his father day and night.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "event-11",
+      "label": "Asleep before the king",
+      "summary": "At a feast Bahram, standing before his father through the night, nods off on his feet; Yazdegerd in a rage has him shut in his palace as a prison, and for a year he sees his father only at the great festivals. When Tinush comes from Rum with the Caesar’s tribute, Bahram asks him to plead for him; freed, he rides by night back to Yemen, where Monzer weeps to hear his story.",
+      "order": 11,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-bezehgar-s07"
+      ],
+      "spoilerLevel": 3,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-bahram-v",
+          "role": "son imprisoned for sleeping",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-yazdegerd-i",
+          "role": "angry father",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-tinush",
+          "role": "envoy who pleads for him",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-caesar-of-yazdegerd",
+          "role": "ruler who sends tribute",
+          "presence": "mentioned_only"
+        },
+        {
+          "entityId": "character-monzer",
+          "role": "foster-father who receives him",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-noman",
+          "role": "comes out to meet him",
+          "presence": "involved_in_selected_scenes"
+        },
+        {
+          "entityId": "place-yemen",
+          "role": "refuge",
+          "presence": "setting"
+        }
+      ],
+      "telling": "One night at a feast Bahram stood before the king, and as it grew dark sleep came over him on his feet, for he was weary of standing. When his father saw his eyes closed, he shouted in anger and told the executioner to take him away and shut him in his own house as a prison, saying that he should never again see belt or crown and was fit for neither throne nor battle. Bahram stayed in his palace with a wounded heart and did not see his father’s face that year, except at Mehregan, Nowruz and the feast of Sadeh, when he went forward among the ranks.\n\nThen Tinush the Roman came on the road as an envoy to the king with purses, slaves and the tribute of Rum that the Caesar had sent, and the king received him kindly and gave him a fitting place. Bahram sent him a message: the king has been offended by his servant over a small thing, and I am kept from him though guiltless; if you plead for me and he forgives me, perhaps my faded fortune will shine again, and he will send me back to my nurses, for Monzer is better to me than mother and father. Tinush heard and did what he asked; Bahram was freed from that worthless bond, gave much to the poor, called his followers together and rode off through the dark night like the wind, thanking God that they were gone and safe from fear.\n\nWhen he came near the city of Yemen, children, men and women went out to meet him, and Noman and Monzer came with their spearmen; they dismounted, and Bahram told them his sorrow. Monzer wept at his words and asked what the king’s star was. Bahram answered that he wished no one would ever remember that ill-starred man, for he feared that whoever does not walk the road of wisdom will be punished for his deeds. Monzer lodged him where he had been and added kindness to kindness, and Bahram had no work but feasting and the field, giving, and practice for war.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "event-12",
+      "label": "The prophecy of the spring",
+      "summary": "Yazdegerd asks his star-readers when and where he will die. One tells him that when his fortune is reaped he will go with drums and army to the spring of Su, toward Tus, and die there. The king swears never to set eyes on that spring; three months later his nose begins to bleed, and no physician can stop it for long.",
+      "order": 12,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-bezehgar-s08"
+      ],
+      "spoilerLevel": 4,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-yazdegerd-i",
+          "role": "king who asks of his death",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "place-spring-of-su",
+          "role": "foretold place of death",
+          "presence": "setting"
+        },
+        {
+          "entityId": "place-tus",
+          "role": "where the road leads",
+          "presence": "setting"
+        },
+        {
+          "entityId": "character-bahram-v",
+          "role": "son far away",
+          "presence": "mentioned_only"
+        }
+      ],
+      "telling": "After that, Yazdegerd’s grief and gladness passed over his son like a wind, and some time went by, the father in Iran and the son in the plain far away. Then Yazdegerd grew anxious about his kingship, gathered the mobads of every country and told the star-readers to look into the stars: when would his death come, where would his helmet grow dark, what would that time be like when the rose of the king withered?\n\nOne star-reader said: may it never be that the king of the world should think of death; but when his fortune is reaped, he will go from here to the spring of Su; he will bring out the army with trumpet and drum and go gladly, as if sightseeing, toward Tus, and there his life will end. If you seek to learn more of this knowledge, know that this secret is behind God’s veil.\n\nWhen the king heard it, he swore by Kharrad Barzin and the yellow sun that he would never see the spring of Su with his eyes, neither in a time of joy nor in a time of anger. Three months more the sky turned, and then the times began to boil with the king’s blood, for when the shepherd turns unjust to his flock, all evils come back on him. One day blood broke from his nose; physicians came from every side, and when one had stopped it with medicine for a week, the next week the blood came again like tears.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "event-13",
+      "label": "The horse from the water",
+      "summary": "A mobad tells the king to go in a litter to the spring of Su and humble himself before God. There the bleeding stops, and the king grows proud. A grey horse rises from the water, wild and fierce, and lets the king alone bridle and saddle it; but when he goes behind to tie its tail, it kicks him dead and vanishes into the water. His body is embalmed and carried to Pars.",
+      "order": 13,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-bezehgar-s09"
+      ],
+      "spoilerLevel": 4,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-yazdegerd-i",
+          "role": "king killed by the horse",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-water-horse",
+          "role": "horse that comes from the water",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "place-spring-of-su",
+          "role": "place of his death",
+          "presence": "setting"
+        },
+        {
+          "entityId": "place-tus",
+          "role": "where the army cries out",
+          "presence": "setting"
+        },
+        {
+          "entityId": "place-pars",
+          "role": "where his body is taken",
+          "presence": "setting"
+        }
+      ],
+      "telling": "A mobad said to him: king, you have turned from the way of the Lord; you said you would flee the clutch of death, but it comes as the autumn wind comes for the leaf. Your remedy is to go in a litter by the road of Shahd to the spring of Su, pray before pure God and roll in lament on that warm earth, saying: I am a weak servant who set a snare of oaths before my soul; now I have come to you, just judge, to learn where my time is. The king liked this, for it seemed to help his pain. He brought three hundred litters and travelled toward the sea of Shahd, staying day and night in his litter while now and then his nose bled.\n\nWhen he came near the spring of Su, he stepped out of the litter and saw the water. He poured a little of it on his head and remembered God the giver of good; for a while no blood came from his nose, and he ate and rested. Then he grew proud and said: this is how it is; why did I have to sit so long in one place? And as soon as the shepherd of the flock grew arrogant, seeing all good as coming from himself, a grey horse rose out of the water, round-rumped like an onager and short-legged, running and full of rage like a fierce lion, tall, with a sweeping tail, black hooves and raven eyes, foaming at the mouth.\n\nYazdegerd told his nobles to have the army catch it. The herdsman went with ten colt-breakers, a saddle and a long coiled lasso, but they could do nothing, and the king grew angry. He took the saddle and bridle himself and went up to the horse, and it stood so tame that it did not move a foot; it took the bridle from his hand and let him lay the saddle on it. When he had saddled it and drew the girth tight, it did not stir; but when he went behind it to tie up its tail, the stone-hooved horse roared and kicked him with both hooves in the chest, and his head and crown fell into the dust. From earth he came and earth became Yazdegerd. When he was dead, the water-horse went back like dust to that azure spring, its body vanished into the water, and no one in the world had seen such a wonder. A cry went up from the army: king, your time has brought you to Tus. They tore their clothes and poured dust on their heads; the mobad opened his body and filled it with camphor and musk, wrapped it in brocade, and in a golden coffin on a litter of teak the lord of the crown went to Pars.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "event-14",
+      "label": "The oath at the tomb",
+      "summary": "The nobles of Iran gather at Yazdegerd’s tomb in Pars. Gushasp the scribe says no king was ever so cruel, and they all swear that none of his seed, not even his son Bahram, shall sit on the throne. While rival claimants each call the crown theirs and the land falls into turmoil, they give the throne to an old man named Khosrow.",
+      "order": 14,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-bezehgar-s10"
+      ],
+      "spoilerLevel": 5,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-gushasp-scribe",
+          "role": "scribe who speaks for the nobles",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-gostaham-of-yazdegerd",
+          "role": "noble at the tomb",
+          "presence": "involved_in_selected_scenes"
+        },
+        {
+          "entityId": "character-khosrow-elder",
+          "role": "old man made king",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-yazdegerd-i",
+          "role": "dead king",
+          "presence": "deceased_subject"
+        },
+        {
+          "entityId": "character-bahram-v",
+          "role": "son excluded by the oath",
+          "presence": "mentioned_only"
+        },
+        {
+          "entityId": "character-monzer",
+          "role": "foster-father of the son",
+          "presence": "mentioned_only"
+        },
+        {
+          "entityId": "place-pars",
+          "role": "where the nobles gather",
+          "presence": "setting"
+        },
+        {
+          "entityId": "place-iran",
+          "role": "kingdom without a king",
+          "presence": "setting"
+        }
+      ],
+      "telling": "When the king of the world went into his tomb, the great men of Iran came weeping, marchlords, mobads and champions and the clear-minded minister, all gathering in Pars at the tomb of Yazdegerd: Gostaham, who killed elephants from horseback, Qaren son of Gushasp, Milad, the marchlord of Pars, Piruz the horse-thrower, and every other great man whom Yazdegerd had held in contempt.\n\nGushasp the scribe spoke: you nobles young and old, since the world was made no one has seen a king like this, who knew nothing but killing, contempt, pain and filling his treasury from the goods of the poor; no one has seen or heard of a fouler king. We want no one of this seed on the throne; we take refuge in God from his dust. Proud Bahram is his son, of his marrow, heart and mind, and he speaks only of Monzer; we want no unjust man on the throne. All the Iranians swore heavy oaths that they would never have anyone of that seed as king of kings, and they rose seeking another king.\n\nWhen news of the king’s death spread among the great, the lords of Alan and Pars, of Biverd and Shegnan in their golden helmets, each said the kingship was his, from earth to the sign of Pisces; the whole world fell into turmoil once the crowned head was lost from the throne. The chiefs, mobads and champions of Iran met in Pars and said: find a generous and just man who will gird himself on this golden throne and calm the times, for the world is a meadow without a lord. There was an old man named Khosrow, generous, clear-hearted and glad, of the seed of the proud and in need of nothing; the warriors gave him the crown and the throne, and the army gathered to him from every side.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "event-15",
+      "label": "Monzer rides on Iran",
+      "summary": "News reaches Bahram in Yemen of his father’s death and of the oath against his seed. After a month of mourning, Monzer tells him to sit and watch: Noman leads ten thousand riders of the Shiban and Qays, raiding from Shurestan to the gates of Ctesiphon, while Rum, Chin, the Turks, India and Makran also rise against the kingless land.",
+      "order": 15,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-bezehgar-s11"
+      ],
+      "spoilerLevel": 5,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-bahram-v",
+          "role": "son who hears of his father’s death",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-monzer",
+          "role": "lord who sends the raiders",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-noman",
+          "role": "leader of the raid",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-khosrow-elder",
+          "role": "man set on the throne",
+          "presence": "mentioned_only"
+        },
+        {
+          "entityId": "character-yazdegerd-i",
+          "role": "dead father",
+          "presence": "deceased_subject"
+        },
+        {
+          "entityId": "place-yemen",
+          "role": "where the news arrives",
+          "presence": "setting"
+        },
+        {
+          "entityId": "place-ctesiphon-of-the-poem",
+          "role": "city the raiders reach",
+          "presence": "setting"
+        },
+        {
+          "entityId": "place-iran",
+          "role": "land raided",
+          "presence": "setting"
+        }
+      ],
+      "telling": "Then word came to Bahram Gur that the sky had made the throne’s water bitter: your father, that proud king, is dead and has taken the name of kingship with him; they have set a man on the throne and call him Khosrow, and the army has sworn never to have a king of that seed, saying that Bahram his son is like him and took marrow and skin from his father. Bahram tore his cheeks in grief for his father, and for two weeks the city of Yemen rang with the cries of children, men and women.\n\nAfter a month of mourning he set his seat in order at the new moon. Noman and Monzer came with all the Arabs of Yemen, weeping with him, and said: we all came into the world for the dust; whoever is born of a mother must die. Bahram said to Monzer: now that our day has grown dark, if the name of king of kings is broken from this seed, its glory will be broken too, and the dust will rise from the plain of the riders and the Arabs will be in the pit; be thoughtful, help me, and mourn my father with me. Monzer answered boldly: this is my time, the day of my hunt on this plain. You sit on the throne and watch, with crown and armlet all year long.\n\nAll the great men agreed on what Noman and Monzer began, and rose to prepare a raid. Monzer told Noman to gather an army of young lions, ten thousand of the Shiban and the Qays, and said: I will show the Iranians who is king, with crown, treasure and army. Noman brought a heavy host of swordsmen and spearmen and sent them raiding across the land; from the road of Shurestan to the gate of Ctesiphon the earth was dazed under the horseshoes, women, children and men were carried off captive and the world was full of plunder and burning. Then word went to Rum, to Chin, to the Turks, to India and to the land of Makran that the throne of Iran was empty of a true king, and they too rose to raid; with no one left of the seed of the kings of kings, every man in Iran reached for power.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "event-16",
+      "label": "Javanuy’s embassy",
+      "summary": "The Iranians send the scribe Javanuy to rebuke Monzer for the plunder. Monzer sends him on to Bahram, and at the sight of the prince Javanuy is so dazzled that he forgets his message. Back with Monzer, he hears that the trouble began with the Iranians’ own wrong, and himself advises that Monzer bring Bahram to Iran without war, to hear the nobles out.",
+      "order": 16,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-bezehgar-s12"
+      ],
+      "spoilerLevel": 6,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-javanuy",
+          "role": "envoy of the Iranians",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-monzer",
+          "role": "lord who answers the envoy",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-bahram-v",
+          "role": "prince who dazzles the envoy",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "place-iran",
+          "role": "land the envoy comes from",
+          "presence": "setting"
+        }
+      ],
+      "telling": "When the Iranians learned of this, they sought a remedy, and weary of the suffering they sat together: this has gone beyond all measure, from Rum and India and the riders of the plain; we must find a way. They chose an envoy, a free man, eloquent and clear-sighted, named Javanuy, a great scribe, to go to Monzer and say: proud lord, you were the keeper of Iran and the non-Iranian lands and the support of the brave everywhere; we thought you would guard this border, and now the plunder and bloodshed are yours. You were not wicked before, and you feared curses and reproach; look whether this pleases you, and whether it will profit you in your old age; there is a judge above you higher than all thought.\n\nJavanuy came to the plain of the spearmen, gave Monzer the letter and spoke the words of the Iranians. The king of the Arabs heard him and did not open his lips to reply, but said: wise man, say this to the king of kings, Bahram; when you seek an answer, he will show you the way. He sent a noble with him, and when Javanuy saw Bahram he praised the Creator; at that stature, those shoulders, a face as if wine dripped from it and hair that smelled of musk, the speaker lost his grace and wits and forgot his whole message. Bahram saw that he was dazzled, questioned him kindly, seated him on the throne, and when he was at ease asked why he had taken the trouble of the road from Iran; then he sent him back to Monzer with a wise man to hear his message and answer the letter.\n\nJavanuy said his words, and Monzer’s face brightened. He told him: whoever does evil is punished; tell them that the evil began with whoever first sought this senseless strife. The king of kings Bahram Gur is here, with glory, strength and an army; you drew him like a snake from his hole, and he is dragging his skirt through blood. Had I been counsellor, no ruin would have come on the Iranians. Javanuy, who had seen the king of kings and heard him speak, weighed him for the throne and answered: proud lord, if the Iranians have lost their wits, many free men have been killed; I am an old seeker of a good name, and my counsel is that you go with the king of kings Bahram Gur into Iran without war and tumult, with cheetah and hawk as befits a proud king, hear what the Iranians say and answer as wisdom bids. Monzer gave him gifts and sent him home glad.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "event-17",
+      "label": "The camp at Jahrom",
+      "summary": "Monzer and Bahram come to Iran with thirty thousand Arab spearmen and camp on the waterless plain of Jahrom. Monzer counsels talk before war: let the nobles see the prince, and if they still refuse him, his riders will turn the plain into a sea. Next morning the Iranians come to the royal pavilion and greet Bahram on his ivory throne, with Monzer and Noman at his sides.",
+      "order": 17,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-bezehgar-s13"
+      ],
+      "spoilerLevel": 6,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-bahram-v",
+          "role": "prince on the ivory throne",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-monzer",
+          "role": "counsellor",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-noman",
+          "role": "stands at the prince’s side",
+          "presence": "involved_in_selected_scenes"
+        },
+        {
+          "entityId": "character-javanuy",
+          "role": "brings the news to Iran",
+          "presence": "involved_in_selected_scenes"
+        },
+        {
+          "entityId": "place-jahrom",
+          "role": "camp of the Arab army",
+          "presence": "setting"
+        },
+        {
+          "entityId": "place-yemen",
+          "role": "land the army comes from",
+          "presence": "setting"
+        }
+      ],
+      "telling": "Monzer and King Bahram sat with their counsellors apart from the company and agreed to march from Yemen to Iran. Monzer chose thirty thousand Arabs, spearmen and dagger-wielders, filled their purses with dinars and their leaders’ heads with pride. When news of this reached Iran with Javanuy, the great men grew grieved and went to the pure fire of Barzin, praying to God that the war might turn back into gladness and feasting.\n\nWhen Monzer came near Jahrom, he led his army onto that waterless plain, and Bahram pitched his pavilion with the army around it. Bahram asked: now that you have come from Yemen to Jahrom, shall we make war or talk? Monzer said: call the great men and lay a table for them when they come; speak and hear them out, and if someone grows hot, do not grow hot yourself. Let us learn what they hold in secret and whom they mean to call king. If it can be done easily, we hide our grudge; if they bring war and take on a leopard’s nature, I will make this plain of Jahrom a sea and raise the Pleiades from the shining sun. I believe that when they see your face, your stature and kindness, your wisdom, patience and learning, they will want no one but you on the throne; and if they have lost the way, I and these riders with sharp swords will raise a resurrection in the world. This kingship is your inheritance from father to father, and the just God is on our side. The king laughed and his heart blossomed.\n\nWhen the sun rose over the mountain, the chiefs and great men of Iran prepared to go out and meet him, a learned assembly. They had set an ivory throne for Bahram, and he sat on it with a precious crown on his head, in the manner of the kings of kings, with Monzer on one side and Noman on the other, sword in hand, and the great Arabs standing round the pavilion. The pure-minded Iranians came to the entrance; the curtain was raised and they were let in with a call. They praised the king of the world with tears of blood on their lashes, came near Bahram, saw a fair crown and throne, and cried out: may you be immortal and evil far from you. The king of kings questioned them kindly and gave each his due place.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "event-18",
+      "label": "The hundred names and the maimed",
+      "summary": "Bahram claims the throne by descent, but the Iranians refuse anyone of his father’s seed. The mobads write a hundred names and narrow them to fifty, thirty and four, Bahram first among them each time, yet the elders still reject him. Asked why, they bring before Monzer the men Yazdegerd maimed, without hands, feet, ears, tongue or eyes, and Bahram, grieved, reproaches his father’s dust.",
+      "order": 18,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-bezehgar-s14"
+      ],
+      "spoilerLevel": 6,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-bahram-v",
+          "role": "claimant to the throne",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-monzer",
+          "role": "asks the Iranians their reason",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-yazdegerd-i",
+          "role": "father whose cruelty is shown",
+          "presence": "deceased_subject"
+        },
+        {
+          "entityId": "place-jahrom",
+          "role": "plain of the council",
+          "presence": "setting"
+        }
+      ],
+      "telling": "Bahram said: elders and chiefs who have seen the world, the kingship is mine father after father; why is it now yours to give? The Iranians answered aloud: do not make us bear this loss; we do not want you as king, nor your army over our land and home, for this seed has left us branded and smoking with pain, writhing night and day. Bahram said: what you say is lawful, every man’s wish rules his heart; but if you do not want me, why seat someone in my place without my word? A mobad answered that by the way of justice neither the noble nor the lowly flees; be one of us, and choose a king whom all will praise.\n\nFor three days they sought a king for Iran. They wrote the names of a hundred famous men, worthy of crown and throne and belt, and Bahram’s name was among them. From the hundred they came down to fifty, and of the fifty Bahram was the first, whether he followed his father’s steps or not; from fifty they came to thirty, Iranian, Roman and Persian, and of the thirty Bahram led, crowned and a young lion; of the thirty the wise mobad made four, and of the four Bahram was the king. But when it came close to the kingship, the old men of Iran said they did not want Bahram, bold, light-headed and self-willed, and a clamour rose among the chiefs.\n\nMonzer said to the Iranians: I want to know, for good or ill, why you are so pained and dark-souled at this young king who has not yet tasted the years. The great men answered by calling many wounded Persians; all whom Yazdegerd had injured were gathered on that plain: one with both hands and both feet cut off, still alive; one without hands, ears and tongue, like a body without a soul; one whose shoulders had been cut away; one whose eyes had been torn out with nails. Monzer was amazed and angered at the sight, and Bahram grieved deeply and said to his father’s dust: you ill-starred man, if you sewed shut the eye of your own joy, why did you burn your soul in fire? Monzer told Bahram that this evil should not be hidden from them; he had heard their words, and must answer, for harshness does not become a king.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "event-19",
+      "label": "Bahram’s answer",
+      "summary": "Bahram agrees that his father deserves blame and says he has suffered from him too. He claims the throne by descent from Ardashir and by his own wisdom and strength, and makes a pact: the crown will be laid on an ivory throne between two chained lions, and whoever takes it from there shall be king. The mobads judge his words to come from divine glory and agree.",
+      "order": 19,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-bezehgar-s15"
+      ],
+      "spoilerLevel": 7,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-bahram-v",
+          "role": "prince who proposes the trial",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-yazdegerd-i",
+          "role": "father he blames",
+          "presence": "deceased_subject"
+        },
+        {
+          "entityId": "character-tinush",
+          "role": "envoy who once freed him",
+          "presence": "mentioned_only"
+        },
+        {
+          "entityId": "character-monzer",
+          "role": "refuge and ally",
+          "presence": "mentioned_only"
+        },
+        {
+          "entityId": "dynasty-sasaniyan",
+          "role": "his line of forefathers",
+          "presence": "mentioned_only"
+        },
+        {
+          "entityId": "place-jahrom",
+          "role": "plain of the council",
+          "presence": "setting"
+        }
+      ],
+      "telling": "Bahram said: chiefs who have seen the world, all you said is true, and worse; it is right that I blame my father. I have had a taste of it myself, and it darkened my thoughts: his palace was my prison, until God had mercy and Tinush freed me from his hand. That is why I took refuge with Monzer, for I never saw kindness from the king; may no man have such a nature. I thank God that I have wisdom, and I have prayed that he would guide me to wash the soul clean of the sins the king did to men. I will be a shepherd and the people my flock; I seek ease and justice for all; an unjust king has no virtue, and baseness and crookedness come from helplessness.\n\nThe kingship is mine father after father, from Shapur and Bahram back to Ardashir, all kings young and old, my forefathers in faith and wisdom; on my mother’s side I am the grandson of Shemiran. I have skill, wisdom and greatness, horsemanship, courage and strength of hand; there is no man my equal in battle or feast. I have hidden treasure and nobles loyal to the throne. I will make the world prosperous with justice, and every land laid waste by the injustice of the king of Iran I will rebuild.\n\nThen he made them a pact, pledging his tongue to God: we will bring the ivory throne of the kings of kings, lay the crown on it, bring two fierce lions from the thicket and chain them on either side. Whoever wishes to be king shall go and take the crown from the ivory throne and set it on his head, sitting as king between the two lions; him alone we will have as king, if he is just and pure. And if you turn from what I say, choose some proud man as my rival: where I lead, the riders’ spear-points are thorns, and Monzer and I with mace and sword, with Arabs who know no flight, will raise the dust from your king and your land. He rose and went into his tent, and the world was bewildered. The chiefs and mobads said: this is divine glory, not crookedness or folly; if the lions tear him, God will not ask us for his blood, since he set the rule himself; and if he takes the crown, he passes Fereydun in glory, and we will call no one else king.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "event-20",
+      "label": "The lions are brought",
+      "summary": "Next morning Bahram tells the mobads how he will rule: more giving, less injustice, gifts to the poor, warning before punishment, counsel with the wise, justice for all who ask; if he fails within a year, he will give up the crown. The Iranians repent, and since Khosrow too is under their oath, they accept the trial of the lions. Gostaham hands over two chained lions, which are tied to the legs of the ivory throne with the crown upon it.",
+      "order": 20,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-bezehgar-s16"
+      ],
+      "spoilerLevel": 7,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-bahram-v",
+          "role": "prince who makes his promises",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-khosrow-elder",
+          "role": "rival bound by the oath",
+          "presence": "mentioned_only"
+        },
+        {
+          "entityId": "character-gostaham-of-yazdegerd",
+          "role": "keeper of the lions",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-monzer",
+          "role": "ally behind the prince",
+          "presence": "mentioned_only"
+        },
+        {
+          "entityId": "place-jahrom",
+          "role": "plain of the trial",
+          "presence": "setting"
+        }
+      ],
+      "telling": "That night passed, and early in the morning Bahram sat on the royal seat, called the Iranians and spoke at length of the day before. The mobads asked aloud: you are wiser than the wise; what will you bring into the kingship, when you take height and power, what of justice and truth, so that crookedness and want may vanish? He answered: I will give more and lessen injustice; I will give the land rightly to those fit to rule it; I will keep the world with counsel and justice; I will give from the treasury to the poor; I will warn the guilty first and bind him only if he does it again; I will feed the army in good time; my heart and tongue shall be one; the wealth of a man who dies without kin I will give to the poor; I will take counsel with the able and ask the minister before beginning anything new; I will give justice to whoever seeks it and punish the wicked as kings should. God is my witness, and the mobad of mobads; if a year passes and I turn from my word, I renounce inheritance, crown and throne.\n\nWhen the wise heard this answer, they repented of what they had said and said to one another: no one is fitter for kingship, braver, better-spoken, wiser or nobler; God made him of justice. With the Arab army behind him and Monzer at his side, if he took the throne by force, who in the world could stand against him? They said to Bahram: you are the one our souls approve; but Khosrow, of the line of Pashin, has been hailed as king, and we are all under oath and bond to him. If Bahram became king of Iran after this, the whole border would be in the claws of lions; some would be glad of Bahram and some would remember Khosrow. Better the justice of your own pact: the lions are the only test, and after it no one will seek greatness. Bahram agreed, for it was his own proposal.\n\nThe custom of the just kings was that when a new king came, the mobad of mobads went to him with three clear-sighted wise men, set the king on the throne, praised the crown, laid it on his head in the name of the Kayanians and kissed his cheeks, and whatever was offered the king gave to those who asked. So they gave crown and throne to the mobad, and he went out from the city to the plain. Gostaham the warrior had two fierce lions on chains and handed them to the mobad; their keeper was half dead with fear as they dragged the fighting lions along. They tied them to the leg of the ivory throne and set the crown on its corner, and the world watched that crown and throne to see how it would go with the lucky man, ready to praise the king if he won.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "event-21",
+      "label": "The crown between the lions",
+      "summary": "On the plain, old Khosrow gives Bahram the first turn. The mobad begs him not to throw his life away for a crown, but Bahram, having purified his heart, walks forward with an ox-headed mace. One lion breaks its chain and springs at him; he strikes both lions down, sits on the ivory throne and puts on the crown. Khosrow bows to him as king, and the nobles scatter jewels.",
+      "order": 21,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-bezehgar-s17"
+      ],
+      "spoilerLevel": 7,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-bahram-v",
+          "role": "prince who takes the crown",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-khosrow-elder",
+          "role": "old king who yields",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "place-iran",
+          "role": "kingdom he wins",
+          "presence": "setting"
+        }
+      ],
+      "telling": "When Bahram and Khosrow came out onto the plain, they came before the lions with hearts full of blood. Khosrow saw the two fierce lions with the crown between them and said to the mobads: the crown belongs first to the one who sought the kingship; besides, I am old and he is young, and I am weak against a lion’s claws. He wanted Bahram to go first, in the strength of his youth. Bahram said: that is fair; we hide nothing; and he took up an ox-headed mace, while the world watched in wonder.\n\nThe mobad said to him: king, wise, learned and pure, who bids you fight lions? What will it add to you beyond the royal crown? Do not give your life for kingship, do not feed yourself to the fish for nothing; we are all guiltless, and this is your doing, and the world’s heart is set on you. Bahram answered: you are guiltless, priest, and so are the others; I am the match of these lions, I am the buyer of battle with the brave. The mobad said: take refuge in God, and since you are going, wash your heart of sin. Bahram did as he said; his heart grew pure and he repented of his sins.\n\nHe went forward with the ox-headed mace. When the fighting lions saw him, one quickly broke its chain and bond and sprang at the tall prince; Bahram the warrior struck it on the head with the mace and took the light from its eyes. He came to the other and struck it on the head, and blood poured from its eyes down its chest. Then the lord of the world sat on the ivory throne and set that heart-lighting crown on his head, taking refuge in God, who shows the way to those who have lost it. Khosrow came and bowed before him and said: proud king, may your seat on the throne be blessed and the champions of the world your servants; you are king and we your servants. The great men scattered jewels on him and praised the new crown, and a cry went up across the whole world. It was the month of Azar, on the day of Sorush. The poet then turns to his own winter, with snow on the ground, no salt meat, firewood or barley left, and the fear of the tax, and hopes for the help of Hossein son of Qotayb.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    }
+  ],
+  "media": []
+}

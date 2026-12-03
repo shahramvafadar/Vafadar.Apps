@@ -1,0 +1,1100 @@
+{
+  "schemaVersion": "dastan-pilot-0.2",
+  "datasetId": "golestan-of-saadi",
+  "worldId": "world-golestan",
+  "subjectId": "work-golestan",
+  "topic": "culture",
+  "language": "en",
+  "documentVersion": "0.1",
+  "preparedAt": "2026-12-03",
+  "status": "source_backed_editorial_sample",
+  "spoilerPolicy": {
+    "kind": "minimum_reader_progress_level",
+    "levels": [
+      {
+        "level": 0,
+        "label": "Everything"
+      }
+    ],
+    "defaultLevel": 0
+  },
+  "publication": {
+    "state": "editorial_sample",
+    "localDemoAllowed": true,
+    "publicReleaseApproved": false
+  },
+  "inputContract": {
+    "rawDatasetPubliclyServable": false,
+    "reviewerFilesPubliclyServable": false
+  },
+  "entities": [
+    {
+      "id": "work-golestan",
+      "type": "Work",
+      "kinds": [
+        "philosophy"
+      ],
+      "label": "The Golestan",
+      "summary": "Saadi’s book of moral tales and maxims in prose interspersed with verse, completed in 1258 and arranged after a preface in eight chapters; probably the most influential work of Persian prose.",
+      "sourceIds": [
+        "src-iranica-golestan",
+        "src-britannica-sadi",
+        "src-ganjoor-golestan"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "Golestān",
+          "language": "en",
+          "kind": "alternative"
+        },
+        {
+          "name": "Gulistan",
+          "language": "en",
+          "kind": "alternative"
+        },
+        {
+          "name": "The Rose Garden",
+          "language": "en",
+          "kind": "alternative"
+        },
+        {
+          "name": "گلستان",
+          "language": "fa",
+          "kind": "original_script"
+        }
+      ],
+      "facts": [
+        {
+          "fact": "creator",
+          "entityId": "person-saadi"
+        },
+        {
+          "fact": "created",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1258
+            }
+          }
+        }
+      ],
+      "dated": [
+        {
+          "key": "work-golestan-completed",
+          "label": "The Golestan completed",
+          "summary": "The year the sources give for the completion of the book; the preface gives the Hijri year 656.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1258
+            }
+          },
+          "sourceIds": [
+            "src-iranica-golestan",
+            "src-iranica-sadi",
+            "src-ganjoor-golestan-preface"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "reviewed",
+          "review": {
+            "by": "Shahram Vafadar",
+            "on": "2026-12-03",
+            "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+          }
+        }
+      ]
+    },
+    {
+      "id": "work-bustan",
+      "type": "Work",
+      "kinds": [
+        "poem"
+      ],
+      "label": "The Bustan",
+      "summary": "Saadi’s moralistic and anecdotal poem of some 4,100 couplets in ten chapters, completed in 1257, a few months before the Golestan.",
+      "sourceIds": [
+        "src-iranica-bustan",
+        "src-britannica-sadi"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "Būstān",
+          "language": "en",
+          "kind": "alternative"
+        },
+        {
+          "name": "The Orchard",
+          "language": "en",
+          "kind": "alternative"
+        },
+        {
+          "name": "Saʿdi-nama",
+          "language": "en",
+          "kind": "former"
+        },
+        {
+          "name": "بوستان",
+          "language": "fa",
+          "kind": "original_script"
+        }
+      ],
+      "facts": [
+        {
+          "fact": "creator",
+          "entityId": "person-saadi"
+        },
+        {
+          "fact": "created",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1257
+            }
+          }
+        }
+      ],
+      "dated": [
+        {
+          "key": "work-bustan-completed",
+          "label": "The Bustan completed",
+          "summary": "Saadi gives the year himself in the preamble.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1257
+            }
+          },
+          "sourceIds": [
+            "src-iranica-bustan",
+            "src-iranica-sadi"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "reviewed",
+          "review": {
+            "by": "Shahram Vafadar",
+            "on": "2026-12-03",
+            "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+          }
+        }
+      ]
+    },
+    {
+      "id": "work-golestan-chapter-1",
+      "type": "Work",
+      "kinds": [
+        "philosophy"
+      ],
+      "label": "On the Conduct of Kings",
+      "summary": "The first chapter of the Golestan, of 41 stories in the count of the source.",
+      "sourceIds": [
+        "src-iranica-golestan",
+        "src-ganjoor-golestan-chapter-1"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "creator",
+          "entityId": "person-saadi"
+        },
+        {
+          "fact": "partOf",
+          "entityId": "work-golestan"
+        }
+      ]
+    },
+    {
+      "id": "work-golestan-chapter-2",
+      "type": "Work",
+      "kinds": [
+        "philosophy"
+      ],
+      "label": "On the Morals of Dervishes",
+      "summary": "The second chapter of the Golestan, of 48 stories in the count of the source.",
+      "sourceIds": [
+        "src-iranica-golestan",
+        "src-ganjoor-golestan-chapter-2"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "creator",
+          "entityId": "person-saadi"
+        },
+        {
+          "fact": "partOf",
+          "entityId": "work-golestan"
+        }
+      ]
+    },
+    {
+      "id": "work-golestan-chapter-3",
+      "type": "Work",
+      "kinds": [
+        "philosophy"
+      ],
+      "label": "On the Excellence of Contentment",
+      "summary": "The third chapter of the Golestan, of 29 stories in the count of the source.",
+      "sourceIds": [
+        "src-iranica-golestan",
+        "src-ganjoor-golestan-chapter-3"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "creator",
+          "entityId": "person-saadi"
+        },
+        {
+          "fact": "partOf",
+          "entityId": "work-golestan"
+        }
+      ]
+    },
+    {
+      "id": "work-golestan-chapter-4",
+      "type": "Work",
+      "kinds": [
+        "philosophy"
+      ],
+      "label": "On the Benefits of Silence",
+      "summary": "The fourth chapter of the Golestan, of 14 stories in the count of the source.",
+      "sourceIds": [
+        "src-iranica-golestan",
+        "src-ganjoor-golestan-chapter-4"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "creator",
+          "entityId": "person-saadi"
+        },
+        {
+          "fact": "partOf",
+          "entityId": "work-golestan"
+        }
+      ]
+    },
+    {
+      "id": "work-golestan-chapter-5",
+      "type": "Work",
+      "kinds": [
+        "philosophy"
+      ],
+      "label": "On Love and Youth",
+      "summary": "The fifth chapter of the Golestan, of 21 stories in the count of the source.",
+      "sourceIds": [
+        "src-iranica-golestan",
+        "src-ganjoor-golestan-chapter-5"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "creator",
+          "entityId": "person-saadi"
+        },
+        {
+          "fact": "partOf",
+          "entityId": "work-golestan"
+        }
+      ]
+    },
+    {
+      "id": "work-golestan-chapter-6",
+      "type": "Work",
+      "kinds": [
+        "philosophy"
+      ],
+      "label": "On Frailty and Old Age",
+      "summary": "The sixth chapter of the Golestan, of 9 stories in the count of the source.",
+      "sourceIds": [
+        "src-iranica-golestan",
+        "src-ganjoor-golestan-chapter-6"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "creator",
+          "entityId": "person-saadi"
+        },
+        {
+          "fact": "partOf",
+          "entityId": "work-golestan"
+        }
+      ]
+    },
+    {
+      "id": "work-golestan-chapter-7",
+      "type": "Work",
+      "kinds": [
+        "philosophy"
+      ],
+      "label": "On the Effects of Education",
+      "summary": "The seventh chapter of the Golestan, of 20 stories in the count of the source.",
+      "sourceIds": [
+        "src-iranica-golestan",
+        "src-ganjoor-golestan-chapter-7"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "creator",
+          "entityId": "person-saadi"
+        },
+        {
+          "fact": "partOf",
+          "entityId": "work-golestan"
+        }
+      ]
+    },
+    {
+      "id": "work-golestan-chapter-8",
+      "type": "Work",
+      "kinds": [
+        "philosophy"
+      ],
+      "label": "On Manners",
+      "summary": "The eighth and last chapter of the Golestan, not of tales but of aphorisms and maxims.",
+      "sourceIds": [
+        "src-iranica-golestan",
+        "src-ganjoor-golestan-chapter-8"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "creator",
+          "entityId": "person-saadi"
+        },
+        {
+          "fact": "partOf",
+          "entityId": "work-golestan"
+        }
+      ]
+    },
+    {
+      "id": "person-saadi",
+      "type": "Person",
+      "kinds": [
+        "poet",
+        "literary"
+      ],
+      "label": "Saadi",
+      "summary": "Persian poet and prose writer of Shiraz, one of the greatest masters of classical Persian literature, author of the Bustan and the Golestan. He was born about 1210 by Iranica and about 1213 by Britannica, and died in 1291 or 1292; little of his life is certain.",
+      "sourceIds": [
+        "src-iranica-sadi",
+        "src-britannica-sadi"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "Saʿdi",
+          "language": "en",
+          "kind": "alternative"
+        },
+        {
+          "name": "Saʿdi Shirazi",
+          "language": "en",
+          "kind": "alternative"
+        },
+        {
+          "name": "Abu Mohammad Mosharref-al-Din Mosleh ibn Abd-Allah",
+          "language": "en",
+          "kind": "alternative",
+          "sourceIds": [
+            "src-iranica-sadi"
+          ]
+        },
+        {
+          "name": "Musharrif al-Din ibn Muslih al-Din",
+          "language": "en",
+          "kind": "alternative",
+          "sourceIds": [
+            "src-britannica-sadi"
+          ]
+        },
+        {
+          "name": "سعدی",
+          "language": "fa",
+          "kind": "original_script"
+        }
+      ],
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1210
+            },
+            "latest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1213
+            }
+          },
+          "sourceIds": [
+            "src-iranica-sadi",
+            "src-britannica-sadi"
+          ]
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1291
+            },
+            "latest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1292
+            }
+          },
+          "sourceIds": [
+            "src-iranica-sadi",
+            "src-britannica-sadi"
+          ]
+        },
+        {
+          "fact": "knownFor",
+          "text": "The poet and writer of the Bustan and the Golestan."
+        },
+        {
+          "fact": "birthPlace",
+          "entityId": "place-shiraz"
+        },
+        {
+          "fact": "deathPlace",
+          "entityId": "place-shiraz"
+        }
+      ],
+      "dated": [
+        {
+          "key": "person-saadi-studies-in-baghdad",
+          "label": "Leaves Shiraz to study in Baghdad",
+          "summary": "Still an adolescent, he probably left for Baghdad around 1223–1224.",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1223
+            },
+            "latest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1224
+            }
+          },
+          "sourceIds": [
+            "src-iranica-sadi"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "reviewed",
+          "review": {
+            "by": "Shahram Vafadar",
+            "on": "2026-12-03",
+            "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+          }
+        },
+        {
+          "key": "person-saadi-returns-to-shiraz",
+          "label": "Returns to Shiraz",
+          "summary": "After some thirty years of travel he returned about 1257, already a famous poet.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1257,
+              "approximate": true
+            }
+          },
+          "sourceIds": [
+            "src-iranica-sadi"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "reviewed",
+          "review": {
+            "by": "Shahram Vafadar",
+            "on": "2026-12-03",
+            "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+          }
+        }
+      ]
+    },
+    {
+      "id": "person-abu-bakr-ibn-sad",
+      "type": "Person",
+      "kinds": [
+        "ruler"
+      ],
+      "label": "Abu Bakr ibn Saʿd",
+      "summary": "Mozaffar-al-Din Abu Bakr ibn Saʿd ibn Zangi, Salghurid atabeg of Fars from 1226 to 1260 and Saadi’s patron, to whom the Bustan and the Golestan are dedicated; he died in 1260.",
+      "sourceIds": [
+        "src-iranica-bustan",
+        "src-iranica-golestan",
+        "src-iranica-sadi"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "Mozaffar-al-Din Abu Bakr ibn Saʿd ibn Zangi",
+          "language": "en",
+          "kind": "alternative",
+          "sourceIds": [
+            "src-iranica-golestan"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1260
+            }
+          },
+          "sourceIds": [
+            "src-iranica-sadi"
+          ]
+        },
+        {
+          "fact": "knownFor",
+          "text": "Salghurid atabeg of Fars and patron of Saadi."
+        }
+      ]
+    },
+    {
+      "id": "person-sad-ibn-abi-bakr",
+      "type": "Person",
+      "kinds": [
+        "royal"
+      ],
+      "label": "Saʿd ibn Abi Bakr",
+      "summary": "The eldest son of Abu Bakr ibn Saʿd, to whom the Golestan is also dedicated; he died in 1260, only twelve days after his father.",
+      "sourceIds": [
+        "src-iranica-golestan",
+        "src-iranica-sadi"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1260
+            }
+          },
+          "sourceIds": [
+            "src-iranica-sadi"
+          ]
+        },
+        {
+          "fact": "knownFor",
+          "text": "Son of the atabeg Abu Bakr and a dedicatee of the Golestan."
+        }
+      ]
+    },
+    {
+      "id": "office-atabeg-of-fars",
+      "type": "Office",
+      "kinds": [
+        "kingship"
+      ],
+      "label": "Atabeg of Fars",
+      "summary": "The rule of the Salghurid atabegs, who governed Fars and Shiraz for most of Saadi’s lifetime.",
+      "sourceIds": [
+        "src-iranica-bustan",
+        "src-iranica-sadi"
+      ],
+      "spoilerLevel": 0
+    },
+    {
+      "id": "place-shiraz",
+      "type": "Place",
+      "kinds": [
+        "city"
+      ],
+      "label": "Shiraz",
+      "summary": "The city of Fars where Saadi was born, to which he returned about 1257 and where he died; the position is that of the modern city.",
+      "sourceIds": [
+        "src-iranica-sadi",
+        "src-geonames-115019"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "شیراز",
+          "language": "fa",
+          "kind": "original_script"
+        }
+      ],
+      "identifiers": [
+        {
+          "issuer": "GeoNames",
+          "value": "115019",
+          "url": "https://www.geonames.org/115019/shiraz.html",
+          "match": "exact"
+        }
+      ],
+      "facts": [
+        {
+          "fact": "partOf",
+          "entityId": "region-fars"
+        }
+      ],
+      "position": {
+        "latitude": 29.61031,
+        "longitude": 52.53113,
+        "precision": "approximate"
+      }
+    },
+    {
+      "id": "region-fars",
+      "type": "Region",
+      "kinds": [
+        "land"
+      ],
+      "label": "Fars",
+      "summary": "The land in the south-west of Iran whose Salghurid atabegs were Saadi’s patrons.",
+      "sourceIds": [
+        "src-iranica-golestan",
+        "src-iranica-bustan"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "Fārs",
+          "language": "en",
+          "kind": "alternative"
+        },
+        {
+          "name": "فارس",
+          "language": "fa",
+          "kind": "original_script"
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "id": "relation-saadi-author-of-golestan",
+      "from": "person-saadi",
+      "to": "work-golestan",
+      "type": "authorOf",
+      "directionality": "directed",
+      "label": "Author",
+      "sourceIds": [
+        "src-iranica-golestan"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-saadi-author-of-bustan",
+      "from": "person-saadi",
+      "to": "work-bustan",
+      "type": "authorOf",
+      "directionality": "directed",
+      "label": "Poet",
+      "sourceIds": [
+        "src-iranica-bustan"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-golestan-dedicated-to-abu-bakr-ibn-sad",
+      "from": "work-golestan",
+      "to": "person-abu-bakr-ibn-sad",
+      "type": "dedicatedTo",
+      "directionality": "directed",
+      "label": "Dedicated to",
+      "sourceIds": [
+        "src-iranica-golestan",
+        "src-ganjoor-golestan-preface"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "note": "The preface praises the atabeg by name; Iranica also names his vizier Fakhr-al-Din Abu Bakr ibn Abi Nasr as a dedicatee.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-golestan-dedicated-to-sad-ibn-abi-bakr",
+      "from": "work-golestan",
+      "to": "person-sad-ibn-abi-bakr",
+      "type": "dedicatedTo",
+      "directionality": "directed",
+      "label": "Dedicated to",
+      "sourceIds": [
+        "src-iranica-golestan"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-bustan-dedicated-to-abu-bakr-ibn-sad",
+      "from": "work-bustan",
+      "to": "person-abu-bakr-ibn-sad",
+      "type": "dedicatedTo",
+      "directionality": "directed",
+      "label": "Dedicated to",
+      "sourceIds": [
+        "src-iranica-bustan"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-abu-bakr-ibn-sad-patron-of-saadi",
+      "from": "person-abu-bakr-ibn-sad",
+      "to": "person-saadi",
+      "type": "patronOf",
+      "directionality": "directed",
+      "label": "Patron of",
+      "sourceIds": [
+        "src-iranica-golestan",
+        "src-iranica-sadi"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-abu-bakr-ibn-sad-parent-of-sad-ibn-abi-bakr",
+      "from": "person-abu-bakr-ibn-sad",
+      "to": "person-sad-ibn-abi-bakr",
+      "type": "parentOf",
+      "directionality": "directed",
+      "label": "Father of",
+      "sourceIds": [
+        "src-iranica-sadi"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-abu-bakr-ibn-sad-holder-of-atabeg-of-fars",
+      "from": "person-abu-bakr-ibn-sad",
+      "to": "office-atabeg-of-fars",
+      "type": "holderOf",
+      "directionality": "directed",
+      "label": "Held the office of",
+      "sourceIds": [
+        "src-iranica-bustan"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "time": {
+        "kind": "period",
+        "start": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 1226
+          }
+        },
+        "end": {
+          "state": "known",
+          "at": {
+            "frame": "calendar",
+            "era": "commonEra",
+            "year": 1260
+          }
+        },
+        "continuity": "notAsserted"
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-saadi-born-in-shiraz",
+      "from": "person-saadi",
+      "to": "place-shiraz",
+      "type": "bornIn",
+      "directionality": "directed",
+      "label": "Born in",
+      "sourceIds": [
+        "src-iranica-sadi",
+        "src-britannica-sadi"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-saadi-died-in-shiraz",
+      "from": "person-saadi",
+      "to": "place-shiraz",
+      "type": "diedIn",
+      "directionality": "directed",
+      "label": "Died in",
+      "sourceIds": [
+        "src-iranica-sadi",
+        "src-britannica-sadi"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-iranica-sadi",
+      "title": "Saʿdi – Encyclopaedia Iranica",
+      "url": "https://www.iranicaonline.org/articles/sadi-sirazi/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0,
+      "authors": [
+        "Paul E. Losensky"
+      ]
+    },
+    {
+      "id": "src-iranica-golestan",
+      "title": "Golestān-e Saʿdi – Encyclopaedia Iranica",
+      "url": "https://www.iranicaonline.org/articles/golestan-e-sadi/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0,
+      "authors": [
+        "Franklin Lewis"
+      ]
+    },
+    {
+      "id": "src-iranica-bustan",
+      "title": "Būstān – Encyclopaedia Iranica",
+      "url": "https://www.iranicaonline.org/articles/bustan-sadi/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0,
+      "authors": [
+        "G. Michael Wickens"
+      ]
+    },
+    {
+      "id": "src-britannica-sadi",
+      "title": "Saʿdī – Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/biography/Sadi",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-geonames-115019",
+      "title": "GeoNames: Shiraz",
+      "url": "https://www.geonames.org/115019/shiraz.html",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-ganjoor-golestan",
+      "title": "Ganjoor: Saadi, the Golestan, its sections",
+      "url": "https://ganjoor.net/saadi/golestan",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-ganjoor-golestan-preface",
+      "title": "Ganjoor: گلستان، دیباچه",
+      "url": "https://ganjoor.net/saadi/golestan/dibache",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0,
+      "passageLocator": "دیباچه"
+    },
+    {
+      "id": "src-ganjoor-golestan-chapter-1",
+      "title": "Ganjoor: گلستان، باب اول در سیرت پادشاهان",
+      "url": "https://ganjoor.net/saadi/golestan/gbab1",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0,
+      "passageLocator": "باب اول در سیرت پادشاهان"
+    },
+    {
+      "id": "src-ganjoor-golestan-chapter-2",
+      "title": "Ganjoor: گلستان، باب دوم در اخلاق درویشان",
+      "url": "https://ganjoor.net/saadi/golestan/gbab2",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0,
+      "passageLocator": "باب دوم در اخلاق درویشان"
+    },
+    {
+      "id": "src-ganjoor-golestan-chapter-3",
+      "title": "Ganjoor: گلستان، باب سوم در فضیلت قناعت",
+      "url": "https://ganjoor.net/saadi/golestan/gbab3",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0,
+      "passageLocator": "باب سوم در فضیلت قناعت"
+    },
+    {
+      "id": "src-ganjoor-golestan-chapter-4",
+      "title": "Ganjoor: گلستان، باب چهارم در فواید خاموشی",
+      "url": "https://ganjoor.net/saadi/golestan/gbab4",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0,
+      "passageLocator": "باب چهارم در فواید خاموشی"
+    },
+    {
+      "id": "src-ganjoor-golestan-chapter-5",
+      "title": "Ganjoor: گلستان، باب پنجم در عشق و جوانی",
+      "url": "https://ganjoor.net/saadi/golestan/gbab5",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0,
+      "passageLocator": "باب پنجم در عشق و جوانی"
+    },
+    {
+      "id": "src-ganjoor-golestan-chapter-6",
+      "title": "Ganjoor: گلستان، باب ششم در ضعف و پیری",
+      "url": "https://ganjoor.net/saadi/golestan/gbab6",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0,
+      "passageLocator": "باب ششم در ضعف و پیری"
+    },
+    {
+      "id": "src-ganjoor-golestan-chapter-7",
+      "title": "Ganjoor: گلستان، باب هفتم در تأثیر تربیت",
+      "url": "https://ganjoor.net/saadi/golestan/gbab7",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0,
+      "passageLocator": "باب هفتم در تأثیر تربیت"
+    },
+    {
+      "id": "src-ganjoor-golestan-chapter-8",
+      "title": "Ganjoor: گلستان، باب هشتم در آداب صحبت",
+      "url": "https://ganjoor.net/saadi/golestan/gbab8",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0,
+      "passageLocator": "باب هشتم در آداب صحبت"
+    }
+  ],
+  "events": [],
+  "media": []
+}

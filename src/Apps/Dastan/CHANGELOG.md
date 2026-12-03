@@ -4,6 +4,8 @@ Changes a visitor or the owner can notice, newest first. Technical decisions are
 
 ## Unreleased
 
+- More of the Shahnameh, every step told in full: Goshtasp and Arjasp, Homay and Darab, the reign of Dara, Shapur
+  Zu'l-Aktaf, Bahram Chubineh and the end of the Sasanians; and Saadi's Golestan with twelve of its tales.
 - Barbad, the musician of Khosrow II: what history knows of him, the tradition of his melodies, and how the Shahnameh
   and Nezami tell of him.
 - Three more stories of the Shahnameh: Nowzar and Afrasiab, Kay Qobad with the choice of Rakhsh, and Yazdegerd the

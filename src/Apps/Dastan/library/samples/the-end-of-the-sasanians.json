@@ -1,0 +1,3882 @@
+{
+  "schemaVersion": "dastan-pilot-0.2",
+  "datasetId": "the-end-of-the-sasanians",
+  "worldId": "world-shahnameh",
+  "subjectId": "story-reign-yazdegerd-iii",
+  "topic": "culture",
+  "documentVersion": "0.1",
+  "preparedAt": "2026-12-03",
+  "status": "source_backed_editorial_sample_complete_arc",
+  "editionContext": {
+    "id": "edition-ganjoor-end-of-sasanians-2026-12-03",
+    "workId": "work-shahnameh",
+    "baseText": "Ganjoor online transcription of Ferdowsi’s Shahnameh: the reigns of Ardashir son of Shiruy (two sections), Farayin, Puran-dokht, Azarm-dokht and Farrokhzad (one section each), and the reign of Yazdegerd the Third, its seventeen sections.",
+    "baseUrl": "https://ganjoor.net/ferdousi/shahname/yazdgerd3",
+    "criticalPrintEdition": "Not independently established for this online transcription.",
+    "scope": "The reigns after Shiruy as the poem tells them – Ardashir son of Shiruy, Farayin, Puran-dokht, Azarm-dokht and Farrokhzad – and the reign of Yazdegerd the Third: the war with the Arabs, Rostam Farrokhzad’s letters and his fall at Qadesiyya, the king’s flight to Khorasan, Mahuy Suri’s betrayal, the king’s death at the mill, Mahuy’s end at the hands of Bizhan, and the poet’s closing words on finishing the book. The reigns of Khosrow Parviz and of Shiruy are told elsewhere.",
+    "evidencePolicy": "Use actual verse for narrative assertions. Site-generated summaries are not the selected base text.",
+    "calendarMapping": null,
+    "summaryLanguage": "English",
+    "translationPolicy": "Original English paraphrases prepared for this collection; not a quoted modern translation.",
+    "editorialReview": "A specialist edition and verse-locator check remains pending before release."
+  },
+  "spoilerPolicy": {
+    "kind": "minimum_reader_progress_level",
+    "levels": [
+      {
+        "level": 0,
+        "label": "The short reigns"
+      },
+      {
+        "level": 1,
+        "label": "Yazdegerd"
+      },
+      {
+        "level": 2,
+        "label": "The letters"
+      },
+      {
+        "level": 3,
+        "label": "Qadesiyya"
+      },
+      {
+        "level": 4,
+        "label": "The road to Khorasan"
+      },
+      {
+        "level": 5,
+        "label": "Mahuy"
+      },
+      {
+        "level": 6,
+        "label": "The mill"
+      },
+      {
+        "level": 7,
+        "label": "Mahuy’s command"
+      },
+      {
+        "level": 8,
+        "label": "The death of the king"
+      },
+      {
+        "level": 9,
+        "label": "The shepherd’s son"
+      },
+      {
+        "level": 10,
+        "label": "Vengeance"
+      },
+      {
+        "level": 11,
+        "label": "The end of the book"
+      }
+    ],
+    "defaultLevel": 0,
+    "rule": "Show a record only when spoilerLevel is at or below the selected boundary and all other publication/access checks pass. Recompute graph layout, labels, counts, media and recommendations after filtering."
+  },
+  "publication": {
+    "state": "editorial_sample",
+    "localDemoAllowed": true,
+    "publicReleaseApproved": false
+  },
+  "inputContract": {
+    "rawDatasetPubliclyServable": false,
+    "reviewerFilesPubliclyServable": false
+  },
+  "sources": [
+    {
+      "id": "src-ganjoor-yazdgerd3-index",
+      "title": "Ganjoor: the reign of Yazdegerd the Third, its sections",
+      "url": "https://ganjoor.net/ferdousi/shahname/yazdgerd3",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-ganjoor-ardeshiroo-s01",
+      "title": "Ganjoor: بخش ۱ - بر تخت نشستن اردشیر، خطبهٔ داد و دین و سپردن سپاه به پیروز خسرو",
+      "url": "https://ganjoor.net/ferdousi/shahname/ardeshiroo/sh1",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۱ - بر تخت نشستن اردشیر، خطبهٔ داد و دین و سپردن سپاه به پیروز خسرو"
+    },
+    {
+      "id": "src-ganjoor-ardeshiroo-s02",
+      "title": "Ganjoor: بخش ۲ - نامهٔ گراز به پیروز خسرو، کشتن اردشیر در شب مستی و تاختن سپاه روم به طیسفون",
+      "url": "https://ganjoor.net/ferdousi/shahname/ardeshiroo/sh2",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۲ - نامهٔ گراز به پیروز خسرو، کشتن اردشیر در شب مستی و تاختن سپاه روم به طیسفون"
+    },
+    {
+      "id": "src-ganjoor-farayeen-s01",
+      "title": "Ganjoor: پادشاهی فرایین",
+      "url": "https://ganjoor.net/ferdousi/shahname/farayeen/sh1",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0,
+      "passageLocator": "پادشاهی فرایین"
+    },
+    {
+      "id": "src-ganjoor-pooran-s01",
+      "title": "Ganjoor: پادشاهی پوران دخت",
+      "url": "https://ganjoor.net/ferdousi/shahname/pooran/sh1",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0,
+      "passageLocator": "پادشاهی پوران دخت"
+    },
+    {
+      "id": "src-ganjoor-azarmdokht-s01",
+      "title": "Ganjoor: پادشاهی آزرم دخت",
+      "url": "https://ganjoor.net/ferdousi/shahname/azarmdokht/sh1",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0,
+      "passageLocator": "پادشاهی آزرم دخت"
+    },
+    {
+      "id": "src-ganjoor-farrokh-s01",
+      "title": "Ganjoor: پادشاهی فرخ زاد",
+      "url": "https://ganjoor.net/ferdousi/shahname/farrokh/sh1",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0,
+      "passageLocator": "پادشاهی فرخ زاد"
+    },
+    {
+      "id": "src-ganjoor-yazdgerd3-s01",
+      "title": "Ganjoor: بخش ۱ - جلوس یزدگرد بر تخت، تأمل در تقدیر او و گذشتن شانزده سال پادشاهی",
+      "url": "https://ganjoor.net/ferdousi/shahname/yazdgerd3/sh1",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 1,
+      "passageLocator": "بخش ۱ - جلوس یزدگرد بر تخت، تأمل در تقدیر او و گذشتن شانزده سال پادشاهی"
+    },
+    {
+      "id": "src-ganjoor-yazdgerd3-s02",
+      "title": "Ganjoor: بخش ۲ - نامهٔ رستم فرخزاد به برادر: اخترشماریِ شکست در قادسی و پیشگویی زوال ساسانیان",
+      "url": "https://ganjoor.net/ferdousi/shahname/yazdgerd3/sh2",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 1,
+      "passageLocator": "بخش ۲ - نامهٔ رستم فرخزاد به برادر: اخترشماریِ شکست در قادسی و پیشگویی زوال ساسانیان"
+    },
+    {
+      "id": "src-ganjoor-yazdgerd3-s03",
+      "title": "Ganjoor: بخش ۳ - نامهٔ رستم فرخزاد به سعد وقاص: نکوهش آز عرب و پند پرهیز از جنگ",
+      "url": "https://ganjoor.net/ferdousi/shahname/yazdgerd3/sh3",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 2,
+      "passageLocator": "بخش ۳ - نامهٔ رستم فرخزاد به سعد وقاص: نکوهش آز عرب و پند پرهیز از جنگ"
+    },
+    {
+      "id": "src-ganjoor-yazdgerd3-s04",
+      "title": "Ganjoor: بخش ۴ - پاسخ سعد به نامهٔ رستم: دعوت به اسلام، آمدن شعبه و برگزیدن نبرد",
+      "url": "https://ganjoor.net/ferdousi/shahname/yazdgerd3/sh4",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 2,
+      "passageLocator": "بخش ۴ - پاسخ سعد به نامهٔ رستم: دعوت به اسلام، آمدن شعبه و برگزیدن نبرد"
+    },
+    {
+      "id": "src-ganjoor-yazdgerd3-s05",
+      "title": "Ganjoor: بخش ۵ - نبرد تن‌به‌تن رستم و سعد، کشته شدن رستم و هزیمت ایرانیان سوی یزدگرد",
+      "url": "https://ganjoor.net/ferdousi/shahname/yazdgerd3/sh5",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 3,
+      "passageLocator": "بخش ۵ - نبرد تن‌به‌تن رستم و سعد، کشته شدن رستم و هزیمت ایرانیان سوی یزدگرد"
+    },
+    {
+      "id": "src-ganjoor-yazdgerd3-s06",
+      "title": "Ganjoor: بخش ۶ - شکست ایرانیان بیرون بغداد، پند فرخ‌زاد به پناه نارون و عزم یزدگرد سوی خراسان",
+      "url": "https://ganjoor.net/ferdousi/shahname/yazdgerd3/sh6",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 4,
+      "passageLocator": "بخش ۶ - شکست ایرانیان بیرون بغداد، پند فرخ‌زاد به پناه نارون و عزم یزدگرد سوی خراسان"
+    },
+    {
+      "id": "src-ganjoor-yazdgerd3-s07",
+      "title": "Ganjoor: بخش ۷ - نامهٔ یزدگرد به ماهوی سوری: سوگ رستم، لشکر سعد تا طیسفون و فراخوان رزم در مرو",
+      "url": "https://ganjoor.net/ferdousi/shahname/yazdgerd3/sh7",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 4,
+      "passageLocator": "بخش ۷ - نامهٔ یزدگرد به ماهوی سوری: سوگ رستم، لشکر سعد تا طیسفون و فراخوان رزم در مرو"
+    },
+    {
+      "id": "src-ganjoor-yazdgerd3-s08",
+      "title": "Ganjoor: بخش ۸ - نامهٔ اندوهگین یزدگرد به مرزبانان: تعبیر خواب نوشین‌روان، تاخت تازیان و نهفتن گنج و ساز در دژها",
+      "url": "https://ganjoor.net/ferdousi/shahname/yazdgerd3/sh8",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 4,
+      "passageLocator": "بخش ۸ - نامهٔ اندوهگین یزدگرد به مرزبانان: تعبیر خواب نوشین‌روان، تاخت تازیان و نهفتن گنج و ساز در دژها"
+    },
+    {
+      "id": "src-ganjoor-yazdgerd3-s09",
+      "title": "Ganjoor: بخش ۹ - پیشواز ماهوی سوری در مرز طوس، سپردن شاه کیانی بدو و آرزوی تخت در دل شبان",
+      "url": "https://ganjoor.net/ferdousi/shahname/yazdgerd3/sh9",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 5,
+      "passageLocator": "بخش ۹ - پیشواز ماهوی سوری در مرز طوس، سپردن شاه کیانی بدو و آرزوی تخت در دل شبان"
+    },
+    {
+      "id": "src-ganjoor-yazdgerd3-s10",
+      "title": "Ganjoor: بخش ۱۰ - نامهٔ ماهوی به بیژن، هزیمت شاه جهان و نهان شدنش در آسیا نزد آسیابان",
+      "url": "https://ganjoor.net/ferdousi/shahname/yazdgerd3/sh10",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 6,
+      "passageLocator": "بخش ۱۰ - نامهٔ ماهوی به بیژن، هزیمت شاه جهان و نهان شدنش در آسیا نزد آسیابان"
+    },
+    {
+      "id": "src-ganjoor-yazdgerd3-s11",
+      "title": "Ganjoor: بخش ۱۱ - فرمان ماهوی به کشتن یزدگرد، پند موبدان و رای پسر بر نابودی شاه",
+      "url": "https://ganjoor.net/ferdousi/shahname/yazdgerd3/sh11",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 7,
+      "passageLocator": "بخش ۱۱ - فرمان ماهوی به کشتن یزدگرد، پند موبدان و رای پسر بر نابودی شاه"
+    },
+    {
+      "id": "src-ganjoor-yazdgerd3-s12",
+      "title": "Ganjoor: بخش ۱۲ - کشتن یزدگرد به فرمان ماهوی در آسیا، به آب افکندن تنش و ساختن دخمه به دست راهبان",
+      "url": "https://ganjoor.net/ferdousi/shahname/yazdgerd3/sh12",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 8,
+      "passageLocator": "بخش ۱۲ - کشتن یزدگرد به فرمان ماهوی در آسیا، به آب افکندن تنش و ساختن دخمه به دست راهبان"
+    },
+    {
+      "id": "src-ganjoor-yazdgerd3-s13",
+      "title": "Ganjoor: بخش ۱۳ - پرسش بی‌پاسخ داد و کین یزدگرد، شکایت از تگرگ و ناپایداری روزگار",
+      "url": "https://ganjoor.net/ferdousi/shahname/yazdgerd3/sh13",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 8,
+      "passageLocator": "بخش ۱۳ - پرسش بی‌پاسخ داد و کین یزدگرد، شکایت از تگرگ و ناپایداری روزگار"
+    },
+    {
+      "id": "src-ganjoor-yazdgerd3-s14",
+      "title": "Ganjoor: بخش ۱۴ - کشتن سازندگان دخمهٔ یزدگرد، فریب ماهوی و نشستن شبانزاده بر تخت",
+      "url": "https://ganjoor.net/ferdousi/shahname/yazdgerd3/sh14",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 9,
+      "passageLocator": "بخش ۱۴ - کشتن سازندگان دخمهٔ یزدگرد، فریب ماهوی و نشستن شبانزاده بر تخت"
+    },
+    {
+      "id": "src-ganjoor-yazdgerd3-s15",
+      "title": "Ganjoor: بخش ۱۵ - آگهی بیژن از تخت‌ستانی ماهوی، روایت قتل نهانی یزدگرد و صف‌آرایی سپاه در پیکند",
+      "url": "https://ganjoor.net/ferdousi/shahname/yazdgerd3/sh15",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 10,
+      "passageLocator": "بخش ۱۵ - آگهی بیژن از تخت‌ستانی ماهوی، روایت قتل نهانی یزدگرد و صف‌آرایی سپاه در پیکند"
+    },
+    {
+      "id": "src-ganjoor-yazdgerd3-s16",
+      "title": "Ganjoor: بخش ۱۶ - گرفتاری ماهوی به دست برسام، بریدن دست و پا و سوزاندن او با سه پسر",
+      "url": "https://ganjoor.net/ferdousi/shahname/yazdgerd3/sh16",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 10,
+      "passageLocator": "بخش ۱۶ - گرفتاری ماهوی به دست برسام، بریدن دست و پا و سوزاندن او با سه پسر"
+    },
+    {
+      "id": "src-ganjoor-yazdgerd3-s17",
+      "title": "Ganjoor: بخش ۱۷ - انجام شاهنامه: از رنج شصت‌وپنج تا هفتادویک، یاری دیلمی و قتیب، ستایش محمود و تخم سخن",
+      "url": "https://ganjoor.net/ferdousi/shahname/yazdgerd3/sh17",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 11,
+      "passageLocator": "بخش ۱۷ - انجام شاهنامه: از رنج شصت‌وپنج تا هفتادویک، یاری دیلمی و قتیب، ستایش محمود و تخم سخن"
+    },
+    {
+      "id": "src-iranica-ferdowsi-i",
+      "title": "Ferdowsi, Abu’l-Qasem i. Life – Encyclopaedia Iranica",
+      "url": "https://www.iranicaonline.org/articles/ferdowsi-i/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-23",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-golha-ferdowsi",
+      "title": "Firdawsi – Golha project, people/587",
+      "url": "https://www.golha.co.uk/en/people/587",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-23",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-agakhan-firdausi-court-poets",
+      "title": "Firdausi and the Three Poets of Ghazna, AKM156 – Aga Khan Museum",
+      "url": "https://collections.agakhanmuseum.org/collection/artifact/firdausi-and-the-three-poets-of-ghazna-akm156",
+      "kind": "museum_object_record",
+      "accessedAt": "2026-11-23",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-ganjoor-index",
+      "title": "Ganjoor, Ferdowsi’s Shahnameh: the table of contents",
+      "url": "https://ganjoor.net/ferdousi/shahname",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-23",
+      "spoilerLevel": 0
+    }
+  ],
+  "entities": [
+    {
+      "id": "work-shahnameh",
+      "type": "Work",
+      "kinds": [
+        "poem"
+      ],
+      "label": "The Shahnameh",
+      "summary": "The literary work in which the reign of Yazdegerd the Third is told.",
+      "sourceIds": [
+        "src-ganjoor-yazdgerd3-index",
+        "src-iranica-ferdowsi-i",
+        "src-agakhan-firdausi-court-poets",
+        "src-golha-ferdowsi",
+        "src-ganjoor-index"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "creator",
+          "entityId": "person-ferdowsi"
+        },
+        {
+          "fact": "created",
+          "time": {
+            "kind": "period",
+            "start": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "commonEra",
+                "year": 977,
+                "approximate": true
+              }
+            },
+            "end": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "commonEra",
+                "year": 1010
+              }
+            },
+            "continuity": "notAsserted"
+          }
+        }
+      ]
+    },
+    {
+      "id": "person-ferdowsi",
+      "type": "Person",
+      "kinds": [
+        "poet"
+      ],
+      "label": "Ferdowsi",
+      "summary": "The poet of the Shahnameh.",
+      "sourceIds": [
+        "src-ganjoor-index",
+        "src-iranica-ferdowsi-i",
+        "src-golha-ferdowsi",
+        "src-agakhan-firdausi-court-poets"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 939
+            },
+            "latest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 940
+            }
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1020
+            },
+            "latest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1025
+            }
+          }
+        },
+        {
+          "fact": "knownFor",
+          "text": "The poet of the Shahnameh."
+        }
+      ]
+    },
+    {
+      "id": "story-reign-yazdegerd-iii",
+      "type": "NarrativeArc",
+      "kinds": [
+        "reignStory"
+      ],
+      "label": "The reign of Yazdegerd the Third",
+      "summary": "The short reigns that follow Shiruy – Ardashir son of Shiruy, Farayin, Puran-dokht, Azarm-dokht and Farrokhzad – and the reign of Yazdegerd the Third, the last king of the Sasanians in the poem, with the poet’s closing words.",
+      "sourceIds": [
+        "src-ganjoor-yazdgerd3-index",
+        "src-ganjoor-ardeshiroo-s01"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "partOf",
+          "entityId": "work-shahnameh"
+        }
+      ]
+    },
+    {
+      "id": "character-shiruy",
+      "type": "Character",
+      "kinds": [
+        "royal"
+      ],
+      "label": "Shiruy",
+      "summary": "Ardashir’s father and the king before him, whose crown, Goraz hears, has gone into the dust; Goraz curses him.",
+      "sourceIds": [
+        "src-ganjoor-ardeshiroo-s02"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Former king of Iran"
+        }
+      ]
+    },
+    {
+      "id": "character-khosrow-parviz",
+      "type": "Character",
+      "kinds": [
+        "king"
+      ],
+      "label": "Khosrow Parviz",
+      "summary": "A king whom Goraz mourns as the eye and heart of the age; Goraz says he did not know that the king had been brought down by the words of evil men.",
+      "sourceIds": [
+        "src-ganjoor-ardeshiroo-s02"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Former king of Iran"
+        }
+      ]
+    },
+    {
+      "id": "character-ardashir-iii",
+      "type": "Character",
+      "kinds": [
+        "king"
+      ],
+      "label": "Ardashir son of Shiruy",
+      "summary": "A young king who promises justice and the ways of the kings before him and gives his army to Piruz Khosrow; on a night of wine Piruz Khosrow smothers him.",
+      "sourceIds": [
+        "src-ganjoor-ardeshiroo-s01",
+        "src-ganjoor-ardeshiroo-s02"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "King of Iran"
+        }
+      ]
+    },
+    {
+      "id": "character-piruz-khosrow",
+      "type": "Character",
+      "kinds": [
+        "noble"
+      ],
+      "label": "Piruz Khosrow",
+      "summary": "The commander to whom Ardashir son of Shiruy gives the army, and the king’s counsellor and treasurer; at Goraz’s urging he kills the king, and Puran-dokht later has him put to death.",
+      "sourceIds": [
+        "src-ganjoor-ardeshiroo-s01",
+        "src-ganjoor-ardeshiroo-s02",
+        "src-ganjoor-pooran-s01"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Commander of the army"
+        }
+      ]
+    },
+    {
+      "id": "character-goraz",
+      "type": "Character",
+      "kinds": [
+        "noble"
+      ],
+      "label": "Goraz",
+      "summary": "A commander in Rum who, hearing that Shiruy is dead, sends word that he will come with an army, secretly urges Piruz Khosrow to kill the young king, and then rides to Ctesiphon.",
+      "sourceIds": [
+        "src-ganjoor-ardeshiroo-s02"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Commander in Rum"
+        }
+      ]
+    },
+    {
+      "id": "character-farayin",
+      "type": "Character",
+      "kinds": [
+        "king"
+      ],
+      "label": "Farayin",
+      "summary": "A man who puts on the crown after Ardashir, empties the treasury in two weeks, sheds innocent blood and turns the army against him, until Shahran Goraz shoots him from his horse.",
+      "sourceIds": [
+        "src-ganjoor-farayeen-s01"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "King of Iran"
+        }
+      ]
+    },
+    {
+      "id": "character-shahran-goraz",
+      "type": "Character",
+      "kinds": [
+        "hero"
+      ],
+      "label": "Shahran Goraz",
+      "summary": "Hormozd Shahran Goraz, a chosen rider of the city of Estakhr, who with the word of the Iranians shoots Farayin from his horse.",
+      "sourceIds": [
+        "src-ganjoor-farayeen-s01"
+      ],
+      "spoilerLevel": 0,
+      "names": [
+        {
+          "name": "Hormozd Shahran Goraz",
+          "language": "en",
+          "kind": "alternative"
+        }
+      ],
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Rider of Estakhr"
+        }
+      ]
+    },
+    {
+      "id": "character-puran",
+      "type": "Character",
+      "kinds": [
+        "king"
+      ],
+      "label": "Puran-dokht",
+      "summary": "A daughter set on the throne, who promises to make the poor rich, has Piruz Khosrow dragged to death behind an unbroken colt, rules with kindness and dies after six months.",
+      "sourceIds": [
+        "src-ganjoor-pooran-s01"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Queen of Iran"
+        }
+      ]
+    },
+    {
+      "id": "character-azarmdokht",
+      "type": "Character",
+      "kinds": [
+        "king"
+      ],
+      "label": "Azarm-dokht",
+      "summary": "Another daughter who sits on the throne of the Kayanians, promises justice, threatens oath-breakers with the gallows and reigns four months.",
+      "sourceIds": [
+        "src-ganjoor-azarmdokht-s01"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Queen of Iran"
+        }
+      ]
+    },
+    {
+      "id": "character-farrokhzad",
+      "type": "Character",
+      "kinds": [
+        "king"
+      ],
+      "label": "Farrokhzad",
+      "summary": "A son of the kings of kings, called from Jahrom to the throne, who promises safety to the harmless and is poisoned by a slave after a month.",
+      "sourceIds": [
+        "src-ganjoor-farrokh-s01"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "King of Iran"
+        }
+      ]
+    },
+    {
+      "id": "place-iran",
+      "type": "NarrativeRegion",
+      "kinds": [
+        "land",
+        "state"
+      ],
+      "label": "Iran",
+      "summary": "The kingdom whose throne passes, after Shiruy, from one short reign to another.",
+      "sourceIds": [
+        "src-ganjoor-ardeshiroo-s01"
+      ],
+      "spoilerLevel": 0
+    },
+    {
+      "id": "place-ctesiphon-of-the-poem",
+      "type": "NarrativePlace",
+      "kinds": [
+        "capital"
+      ],
+      "label": "Ctesiphon",
+      "summary": "The city to which Goraz rides with a great army after the death of Ardashir.",
+      "sourceIds": [
+        "src-ganjoor-ardeshiroo-s02"
+      ],
+      "spoilerLevel": 0
+    },
+    {
+      "id": "place-estakhr",
+      "type": "NarrativePlace",
+      "kinds": [
+        "capital"
+      ],
+      "label": "Estakhr",
+      "summary": "The city of the rider Shahran Goraz.",
+      "sourceIds": [
+        "src-ganjoor-farayeen-s01"
+      ],
+      "spoilerLevel": 0
+    },
+    {
+      "id": "place-jahrom",
+      "type": "NarrativePlace",
+      "kinds": [
+        "landscape"
+      ],
+      "label": "Jahrom",
+      "summary": "The place from which Farrokhzad is called to the throne.",
+      "sourceIds": [
+        "src-ganjoor-farrokh-s01"
+      ],
+      "spoilerLevel": 0
+    },
+    {
+      "id": "dynasty-sasaniyan",
+      "type": "Dynasty",
+      "kinds": [
+        "rulingHouse"
+      ],
+      "label": "The Sasanians",
+      "summary": "The house whose throne, Goraz writes, has grown dark.",
+      "sourceIds": [
+        "src-ganjoor-ardeshiroo-s02"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "founded",
+          "time": {
+            "kind": "inapplicable"
+          }
+        }
+      ]
+    },
+    {
+      "id": "character-yazdegerd-iii",
+      "type": "Character",
+      "kinds": [
+        "king"
+      ],
+      "label": "Yazdegerd the Third",
+      "summary": "The king who takes the throne after Farrokhzad, calls himself the pure son of Kesra Anushirvan, promises to raise the humble and reigns sixteen years before Sa’d Vaqqas comes to make war on him.",
+      "sourceIds": [
+        "src-ganjoor-yazdgerd3-s01",
+        "src-ganjoor-yazdgerd3-s02"
+      ],
+      "spoilerLevel": 1,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "King of Iran"
+        }
+      ]
+    },
+    {
+      "id": "character-kesra-anushirvan",
+      "type": "Character",
+      "kinds": [
+        "king"
+      ],
+      "label": "Kesra Anushirvan",
+      "summary": "The king whose pure son Yazdegerd the Third calls himself.",
+      "sourceIds": [
+        "src-ganjoor-yazdgerd3-s01"
+      ],
+      "spoilerLevel": 1,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Former king of Iran"
+        }
+      ]
+    },
+    {
+      "id": "character-omar-of-the-poem",
+      "type": "Character",
+      "kinds": [
+        "king"
+      ],
+      "label": "Omar",
+      "summary": "The leader of the Arabs who sends Sa’d Vaqqas with an army to seek war with the king of Iran.",
+      "sourceIds": [
+        "src-ganjoor-yazdgerd3-s02"
+      ],
+      "spoilerLevel": 1,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Leader of the Arabs"
+        }
+      ]
+    },
+    {
+      "id": "character-saad",
+      "type": "Character",
+      "kinds": [
+        "hero"
+      ],
+      "label": "Sa’d Vaqqas",
+      "summary": "The commander whom Omar sends with an army against Yazdegerd, and whose army fights Rostam’s at Qadesiyya.",
+      "sourceIds": [
+        "src-ganjoor-yazdgerd3-s02"
+      ],
+      "spoilerLevel": 1,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Commander of the Arabs"
+        }
+      ]
+    },
+    {
+      "id": "character-rostam-farrokhzad",
+      "type": "Character",
+      "kinds": [
+        "hero",
+        "sage"
+      ],
+      "label": "Rostam Farrokhzad",
+      "summary": "The son of Hormozd, a watchful, wise and brave lord and a reader of the stars, whom Yazdegerd sends with the army against Sa’d; the stars tell him that the war at Qadesiyya cannot be won.",
+      "sourceIds": [
+        "src-ganjoor-yazdgerd3-s02"
+      ],
+      "spoilerLevel": 1,
+      "names": [
+        {
+          "name": "Rostam son of Hormozd",
+          "language": "en",
+          "kind": "alternative"
+        }
+      ],
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Champion of Iran"
+        }
+      ]
+    },
+    {
+      "id": "place-qadesiyya",
+      "type": "NarrativePlace",
+      "kinds": [
+        "battlefield"
+      ],
+      "label": "Qadesiyya",
+      "summary": "The place where the armies of Rostam and Sa’d fight for a long time without either turning back.",
+      "sourceIds": [
+        "src-ganjoor-yazdgerd3-s02"
+      ],
+      "spoilerLevel": 1
+    },
+    {
+      "id": "character-piruz-shapur",
+      "type": "Character",
+      "kinds": [
+        "noble"
+      ],
+      "label": "Piruz Shapur",
+      "summary": "A man of fortunate birth who carries Rostam’s letter to Sa’d with a company of Iranian nobles in gold and armour, and is received by Sa’d.",
+      "sourceIds": [
+        "src-ganjoor-yazdgerd3-s03",
+        "src-ganjoor-yazdgerd3-s04"
+      ],
+      "spoilerLevel": 2,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Envoy of Rostam"
+        }
+      ]
+    },
+    {
+      "id": "character-shobeh",
+      "type": "Character",
+      "kinds": [
+        "noble"
+      ],
+      "label": "Sho’beh",
+      "summary": "Sho’beh Moghireh, an old envoy of Sa’d with a thin sword and a torn shirt, who sits on the bare earth in Rostam’s pavilion and calls him to the new faith.",
+      "sourceIds": [
+        "src-ganjoor-yazdgerd3-s04"
+      ],
+      "spoilerLevel": 2,
+      "names": [
+        {
+          "name": "Sho’beh Moghireh",
+          "language": "en",
+          "kind": "alternative"
+        }
+      ],
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Envoy of Sa’d"
+        }
+      ]
+    },
+    {
+      "id": "place-baghdad-of-the-poem",
+      "type": "NarrativePlace",
+      "kinds": [
+        "city"
+      ],
+      "label": "Baghdad",
+      "summary": "The city where Yazdegerd is gathering an army when his defeated troops come to him.",
+      "sourceIds": [
+        "src-ganjoor-yazdgerd3-s05"
+      ],
+      "spoilerLevel": 3
+    },
+    {
+      "id": "character-farrokhzad-hormozd",
+      "type": "Character",
+      "kinds": [
+        "hero"
+      ],
+      "label": "Farrokhzad son of Hormozd",
+      "summary": "A champion of Iran who fights at the Arvand Rud and Karkh, counsels Yazdegerd to take refuge in the forest of Narvan, warns him against trusting a man of low birth and leads the army on the road to Khorasan.",
+      "sourceIds": [
+        "src-ganjoor-yazdgerd3-s06",
+        "src-ganjoor-yazdgerd3-s08"
+      ],
+      "spoilerLevel": 4,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Champion of Iran"
+        }
+      ]
+    },
+    {
+      "id": "place-arvand-rud",
+      "type": "NarrativePlace",
+      "kinds": [
+        "river"
+      ],
+      "label": "The Arvand Rud",
+      "summary": "The river where Farrokhzad son of Hormozd rides into battle.",
+      "sourceIds": [
+        "src-ganjoor-yazdgerd3-s06"
+      ],
+      "spoilerLevel": 4
+    },
+    {
+      "id": "place-narvan",
+      "type": "NarrativePlace",
+      "kinds": [
+        "landscape"
+      ],
+      "label": "The forest of Narvan",
+      "summary": "A forest to which Farrokhzad son of Hormozd urges the king to go, as Fereydun once did, to gather an army.",
+      "sourceIds": [
+        "src-ganjoor-yazdgerd3-s06"
+      ],
+      "spoilerLevel": 4
+    },
+    {
+      "id": "place-khorasan-of-the-poem",
+      "type": "NarrativeRegion",
+      "kinds": [
+        "land"
+      ],
+      "label": "Khorasan",
+      "summary": "The land to which Yazdegerd decides to go, hoping for its armies, the friendship of the Khaqan of Chin and the help of the margrave of Marv.",
+      "sourceIds": [
+        "src-ganjoor-yazdgerd3-s06"
+      ],
+      "spoilerLevel": 4
+    },
+    {
+      "id": "character-mahuy",
+      "type": "Character",
+      "kinds": [
+        "noble",
+        "rebel"
+      ],
+      "label": "Mahuy Suri",
+      "summary": "The margrave of Marv, whom Yazdegerd raised from a steward of his shepherds to lord of a march with an army and elephants; Farrokhzad son of Hormozd warns the king not to trust him.",
+      "sourceIds": [
+        "src-ganjoor-yazdgerd3-s06",
+        "src-ganjoor-yazdgerd3-s07"
+      ],
+      "spoilerLevel": 4,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Margrave of Marv"
+        }
+      ]
+    },
+    {
+      "id": "place-marv",
+      "type": "NarrativePlace",
+      "kinds": [
+        "city"
+      ],
+      "label": "Marv",
+      "summary": "The city of Mahuy Suri, margrave of the march, toward which Yazdegerd turns.",
+      "sourceIds": [
+        "src-ganjoor-yazdgerd3-s06",
+        "src-ganjoor-yazdgerd3-s07"
+      ],
+      "spoilerLevel": 4
+    },
+    {
+      "id": "place-rey",
+      "type": "NarrativePlace",
+      "kinds": [
+        "city"
+      ],
+      "label": "Rey",
+      "summary": "A city on the king’s road east, where he rests a while with harp and wine.",
+      "sourceIds": [
+        "src-ganjoor-yazdgerd3-s06"
+      ],
+      "spoilerLevel": 4
+    },
+    {
+      "id": "place-gorgan",
+      "type": "NarrativePlace",
+      "kinds": [
+        "city"
+      ],
+      "label": "Gorgan",
+      "summary": "A city on the king’s road from Rey toward Bost.",
+      "sourceIds": [
+        "src-ganjoor-yazdgerd3-s06"
+      ],
+      "spoilerLevel": 4
+    },
+    {
+      "id": "place-bost",
+      "type": "NarrativeRegion",
+      "kinds": [
+        "land"
+      ],
+      "label": "Bost",
+      "summary": "A land on the king’s road east, which he reaches from Gorgan with a heavy heart.",
+      "sourceIds": [
+        "src-ganjoor-yazdgerd3-s06"
+      ],
+      "spoilerLevel": 4
+    },
+    {
+      "id": "place-tus",
+      "type": "NarrativePlace",
+      "kinds": [
+        "city"
+      ],
+      "label": "Tus",
+      "summary": "The march toward which Yazdegerd writes to the margraves of the mountain fortresses.",
+      "sourceIds": [
+        "src-ganjoor-yazdgerd3-s08"
+      ],
+      "spoilerLevel": 4
+    },
+    {
+      "id": "character-shahriyar",
+      "type": "Character",
+      "kinds": [
+        "royal"
+      ],
+      "label": "Shahriyar",
+      "summary": "The renowned king whom Yazdegerd names as his father in his letter to the margraves.",
+      "sourceIds": [
+        "src-ganjoor-yazdgerd3-s08"
+      ],
+      "spoilerLevel": 4,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Father of Yazdegerd"
+        }
+      ]
+    },
+    {
+      "id": "place-nishapur-of-the-poem",
+      "type": "NarrativePlace",
+      "kinds": [
+        "city"
+      ],
+      "label": "Nishapur",
+      "summary": "A city on the king’s road from Bost to Tus.",
+      "sourceIds": [
+        "src-ganjoor-yazdgerd3-s09"
+      ],
+      "spoilerLevel": 5
+    },
+    {
+      "id": "character-bizhan-of-samarkand",
+      "type": "Character",
+      "kinds": [
+        "noble"
+      ],
+      "label": "Bizhan of Samarkand",
+      "summary": "A champion of wide power of the line of the Tarkhans, seated in Samarkand, to whom Mahuy writes offering the king’s crown and treasure; on his counsellor’s advice he sends Barsam instead of going himself.",
+      "sourceIds": [
+        "src-ganjoor-yazdgerd3-s10"
+      ],
+      "spoilerLevel": 6,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Lord of Samarkand"
+        }
+      ]
+    },
+    {
+      "id": "place-samarkand-of-the-poem",
+      "type": "NarrativePlace",
+      "kinds": [
+        "city"
+      ],
+      "label": "Samarkand",
+      "summary": "The city where Bizhan has his seat.",
+      "sourceIds": [
+        "src-ganjoor-yazdgerd3-s10"
+      ],
+      "spoilerLevel": 6
+    },
+    {
+      "id": "character-barsam",
+      "type": "Character",
+      "kinds": [
+        "hero"
+      ],
+      "label": "Barsam",
+      "summary": "A commander of Bizhan, sent with ten thousand riders from Bukhara to Marv.",
+      "sourceIds": [
+        "src-ganjoor-yazdgerd3-s10"
+      ],
+      "spoilerLevel": 6,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Commander of Bizhan"
+        }
+      ]
+    },
+    {
+      "id": "place-bukhara-of-the-poem",
+      "type": "NarrativePlace",
+      "kinds": [
+        "city"
+      ],
+      "label": "Bukhara",
+      "summary": "The city from which Barsam’s army comes to Marv in a week.",
+      "sourceIds": [
+        "src-ganjoor-yazdgerd3-s10"
+      ],
+      "spoilerLevel": 6
+    },
+    {
+      "id": "place-zarq",
+      "type": "NarrativePlace",
+      "kinds": [
+        "river"
+      ],
+      "label": "Zarq",
+      "summary": "A water near Marv on which a mill stands.",
+      "sourceIds": [
+        "src-ganjoor-yazdgerd3-s10"
+      ],
+      "spoilerLevel": 6
+    },
+    {
+      "id": "character-miller-khosrow",
+      "type": "Character",
+      "kinds": [
+        "commoner"
+      ],
+      "label": "Khosrow the miller",
+      "summary": "A poor miller named Khosrow, without throne or treasure, who lives from his mill on the Zarq and finds a crowned stranger hiding in it.",
+      "sourceIds": [
+        "src-ganjoor-yazdgerd3-s10"
+      ],
+      "spoilerLevel": 6,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Miller"
+        }
+      ]
+    },
+    {
+      "id": "character-headman-of-zarq",
+      "type": "Character",
+      "kinds": [
+        "noble"
+      ],
+      "label": "The headman of Zarq",
+      "summary": "The headman of Zarq, from whom the miller asks for a barsom, and who sends him to Mahuy.",
+      "sourceIds": [
+        "src-ganjoor-yazdgerd3-s10"
+      ],
+      "spoilerLevel": 6,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Headman of Zarq"
+        }
+      ]
+    },
+    {
+      "id": "character-radui",
+      "type": "Character",
+      "kinds": [
+        "sage"
+      ],
+      "label": "Radui",
+      "summary": "A priest who holds his soul and mind in rein and warns Mahuy that kingship and prophethood are two jewels in one ring.",
+      "sourceIds": [
+        "src-ganjoor-yazdgerd3-s11"
+      ],
+      "spoilerLevel": 7,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Priest"
+        }
+      ]
+    },
+    {
+      "id": "character-hormozd-kharrad",
+      "type": "Character",
+      "kinds": [
+        "sage"
+      ],
+      "label": "Hormozd Kharrad",
+      "summary": "A God-worshipping man of faith who never put his hand to evil, and who tells Mahuy that his seat will be in fire.",
+      "sourceIds": [
+        "src-ganjoor-yazdgerd3-s11"
+      ],
+      "spoilerLevel": 7,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Man of faith"
+        }
+      ]
+    },
+    {
+      "id": "character-shahruy",
+      "type": "Character",
+      "kinds": [
+        "noble"
+      ],
+      "label": "Shahruy",
+      "summary": "A man of Mahuy’s gathering who tells him not to shed the blood of kings, then sits down weeping.",
+      "sourceIds": [
+        "src-ganjoor-yazdgerd3-s11"
+      ],
+      "spoilerLevel": 7,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Counsellor"
+        }
+      ]
+    },
+    {
+      "id": "character-mehrnush",
+      "type": "Character",
+      "kinds": [
+        "noble"
+      ],
+      "label": "Mehrnush",
+      "summary": "A man of Mahuy’s gathering who reminds him of the vengeance that followed the killing of kings, and urges him to ask the king’s pardon.",
+      "sourceIds": [
+        "src-ganjoor-yazdgerd3-s11"
+      ],
+      "spoilerLevel": 7,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Counsellor"
+        }
+      ]
+    },
+    {
+      "id": "character-son-of-mahuy",
+      "type": "Character",
+      "kinds": [
+        "noble"
+      ],
+      "label": "Mahuy’s son",
+      "summary": "The son whom Mahuy asks for counsel at night.",
+      "sourceIds": [
+        "src-ganjoor-yazdgerd3-s11"
+      ],
+      "spoilerLevel": 7,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Son of Mahuy"
+        }
+      ]
+    },
+    {
+      "id": "character-monks-of-marv",
+      "type": "Character",
+      "kinds": [
+        "sage"
+      ],
+      "label": "The monks",
+      "summary": "Monks and priests of the land by Marv, with their bishop, who find the king’s body in the water, mourn him and build him a tomb in a garden.",
+      "sourceIds": [
+        "src-ganjoor-yazdgerd3-s12"
+      ],
+      "spoilerLevel": 8,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Mourners of the king"
+        }
+      ]
+    },
+    {
+      "id": "place-peykand",
+      "type": "NarrativePlace",
+      "kinds": [
+        "battlefield"
+      ],
+      "label": "Peykand",
+      "summary": "The place where Mahuy’s army makes ready for battle against Bizhan.",
+      "sourceIds": [
+        "src-ganjoor-yazdgerd3-s15"
+      ],
+      "spoilerLevel": 10
+    },
+    {
+      "id": "place-sands-of-ferab",
+      "type": "NarrativePlace",
+      "kinds": [
+        "landscape"
+      ],
+      "label": "The sands of Ferab",
+      "summary": "The sands where Barsam overtakes Mahuy.",
+      "sourceIds": [
+        "src-ganjoor-yazdgerd3-s16"
+      ],
+      "spoilerLevel": 10
+    }
+  ],
+  "relations": [
+    {
+      "id": "relation-01",
+      "from": "story-reign-yazdegerd-iii",
+      "to": "work-shahnameh",
+      "type": "partOf",
+      "directionality": "directed",
+      "label": "Part of",
+      "sourceIds": [
+        "src-ganjoor-yazdgerd3-index",
+        "src-ganjoor-index"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "work_structure",
+        "storyId": "story-reign-yazdegerd-iii",
+        "eventIds": [],
+        "calendarPeriod": null
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-02",
+      "from": "person-ferdowsi",
+      "to": "work-shahnameh",
+      "type": "authorOf",
+      "directionality": "directed",
+      "label": "Poet",
+      "sourceIds": [
+        "src-iranica-ferdowsi-i",
+        "src-golha-ferdowsi"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-03",
+      "from": "character-ardashir-iii",
+      "to": "character-shiruy",
+      "type": "successorOf",
+      "directionality": "directed",
+      "label": "Successor of",
+      "sourceIds": [
+        "src-ganjoor-ardeshiroo-s02"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-yazdegerd-iii",
+        "eventIds": [
+          "event-02"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-04",
+      "from": "character-ardashir-iii",
+      "to": "place-iran",
+      "type": "leaderOf",
+      "directionality": "directed",
+      "label": "Ruler of",
+      "sourceIds": [
+        "src-ganjoor-ardeshiroo-s01"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-yazdegerd-iii",
+        "eventIds": [
+          "event-01"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-05",
+      "from": "character-ardashir-iii",
+      "to": "dynasty-sasaniyan",
+      "type": "memberOf",
+      "directionality": "directed",
+      "label": "Of the house",
+      "sourceIds": [
+        "src-ganjoor-ardeshiroo-s02"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-yazdegerd-iii",
+        "eventIds": [
+          "event-02"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-06",
+      "from": "character-goraz",
+      "to": "character-piruz-khosrow",
+      "type": "alliedWith",
+      "directionality": "symmetric",
+      "label": "On the same side",
+      "sourceIds": [
+        "src-ganjoor-ardeshiroo-s02"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-yazdegerd-iii",
+        "eventIds": [
+          "event-03"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-07",
+      "from": "character-piruz-khosrow",
+      "to": "character-ardashir-iii",
+      "type": "opponentOf",
+      "directionality": "symmetric",
+      "label": "Enemies",
+      "sourceIds": [
+        "src-ganjoor-ardeshiroo-s02"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-yazdegerd-iii",
+        "eventIds": [
+          "event-03"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-08",
+      "from": "character-farayin",
+      "to": "character-ardashir-iii",
+      "type": "successorOf",
+      "directionality": "directed",
+      "label": "Successor of",
+      "sourceIds": [
+        "src-ganjoor-farayeen-s01"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-yazdegerd-iii",
+        "eventIds": [
+          "event-04"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-09",
+      "from": "character-farayin",
+      "to": "place-iran",
+      "type": "leaderOf",
+      "directionality": "directed",
+      "label": "Ruler of",
+      "sourceIds": [
+        "src-ganjoor-farayeen-s01"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-yazdegerd-iii",
+        "eventIds": [
+          "event-04"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-10",
+      "from": "character-shahran-goraz",
+      "to": "character-farayin",
+      "type": "opponentOf",
+      "directionality": "symmetric",
+      "label": "Enemies",
+      "sourceIds": [
+        "src-ganjoor-farayeen-s01"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-yazdegerd-iii",
+        "eventIds": [
+          "event-05"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-11",
+      "from": "character-shahran-goraz",
+      "to": "place-estakhr",
+      "type": "nativeOf",
+      "directionality": "directed",
+      "label": "From",
+      "sourceIds": [
+        "src-ganjoor-farayeen-s01"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-yazdegerd-iii",
+        "eventIds": [
+          "event-05"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-12",
+      "from": "character-puran",
+      "to": "character-farayin",
+      "type": "successorOf",
+      "directionality": "directed",
+      "label": "Successor of",
+      "sourceIds": [
+        "src-ganjoor-pooran-s01"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-yazdegerd-iii",
+        "eventIds": [
+          "event-06"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-13",
+      "from": "character-puran",
+      "to": "place-iran",
+      "type": "leaderOf",
+      "directionality": "directed",
+      "label": "Ruler of",
+      "sourceIds": [
+        "src-ganjoor-pooran-s01"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-yazdegerd-iii",
+        "eventIds": [
+          "event-06"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-14",
+      "from": "character-puran",
+      "to": "character-piruz-khosrow",
+      "type": "opponentOf",
+      "directionality": "symmetric",
+      "label": "Enemies",
+      "sourceIds": [
+        "src-ganjoor-pooran-s01"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-yazdegerd-iii",
+        "eventIds": [
+          "event-06"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-15",
+      "from": "character-azarmdokht",
+      "to": "character-puran",
+      "type": "successorOf",
+      "directionality": "directed",
+      "label": "Successor of",
+      "sourceIds": [
+        "src-ganjoor-azarmdokht-s01"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-yazdegerd-iii",
+        "eventIds": [
+          "event-07"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-16",
+      "from": "character-azarmdokht",
+      "to": "place-iran",
+      "type": "leaderOf",
+      "directionality": "directed",
+      "label": "Ruler of",
+      "sourceIds": [
+        "src-ganjoor-azarmdokht-s01"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-yazdegerd-iii",
+        "eventIds": [
+          "event-07"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-17",
+      "from": "character-farrokhzad",
+      "to": "character-azarmdokht",
+      "type": "successorOf",
+      "directionality": "directed",
+      "label": "Successor of",
+      "sourceIds": [
+        "src-ganjoor-farrokh-s01"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-yazdegerd-iii",
+        "eventIds": [
+          "event-08"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-18",
+      "from": "character-farrokhzad",
+      "to": "place-iran",
+      "type": "leaderOf",
+      "directionality": "directed",
+      "label": "Ruler of",
+      "sourceIds": [
+        "src-ganjoor-farrokh-s01"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-yazdegerd-iii",
+        "eventIds": [
+          "event-08"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-19",
+      "from": "character-yazdegerd-iii",
+      "to": "character-farrokhzad",
+      "type": "successorOf",
+      "directionality": "directed",
+      "label": "Successor of",
+      "sourceIds": [
+        "src-ganjoor-yazdgerd3-s01"
+      ],
+      "spoilerLevel": 1,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-yazdegerd-iii",
+        "eventIds": [
+          "event-09"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-20",
+      "from": "character-yazdegerd-iii",
+      "to": "place-iran",
+      "type": "leaderOf",
+      "directionality": "directed",
+      "label": "Ruler of",
+      "sourceIds": [
+        "src-ganjoor-yazdgerd3-s01"
+      ],
+      "spoilerLevel": 1,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-yazdegerd-iii",
+        "eventIds": [
+          "event-09"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-21",
+      "from": "character-saad",
+      "to": "character-yazdegerd-iii",
+      "type": "opponentOf",
+      "directionality": "symmetric",
+      "label": "Enemies",
+      "sourceIds": [
+        "src-ganjoor-yazdgerd3-s02"
+      ],
+      "spoilerLevel": 1,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-yazdegerd-iii",
+        "eventIds": [
+          "event-10"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-22",
+      "from": "character-rostam-farrokhzad",
+      "to": "character-saad",
+      "type": "opponentOf",
+      "directionality": "symmetric",
+      "label": "Enemies",
+      "sourceIds": [
+        "src-ganjoor-yazdgerd3-s02"
+      ],
+      "spoilerLevel": 1,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-yazdegerd-iii",
+        "eventIds": [
+          "event-10"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-23",
+      "from": "character-yazdegerd-iii",
+      "to": "dynasty-sasaniyan",
+      "type": "memberOf",
+      "directionality": "directed",
+      "label": "Of the house",
+      "sourceIds": [
+        "src-ganjoor-yazdgerd3-s02"
+      ],
+      "spoilerLevel": 2,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-yazdegerd-iii",
+        "eventIds": [
+          "event-11"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-24",
+      "from": "character-shahriyar",
+      "to": "character-yazdegerd-iii",
+      "type": "parentOf",
+      "directionality": "directed",
+      "label": "Father of",
+      "sourceIds": [
+        "src-ganjoor-yazdgerd3-s08"
+      ],
+      "spoilerLevel": 4,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-yazdegerd-iii",
+        "eventIds": [
+          "event-20"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-25",
+      "from": "character-mahuy",
+      "to": "place-marv",
+      "type": "leaderOf",
+      "directionality": "directed",
+      "label": "Margrave of",
+      "sourceIds": [
+        "src-ganjoor-yazdgerd3-s06"
+      ],
+      "spoilerLevel": 4,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-yazdegerd-iii",
+        "eventIds": [
+          "event-17"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-26",
+      "from": "character-yazdegerd-iii",
+      "to": "character-mahuy",
+      "type": "entrustedTo",
+      "directionality": "directed",
+      "label": "Entrusted to",
+      "sourceIds": [
+        "src-ganjoor-yazdgerd3-s09"
+      ],
+      "spoilerLevel": 5,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-yazdegerd-iii",
+        "eventIds": [
+          "event-21"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-27",
+      "from": "character-bizhan-of-samarkand",
+      "to": "place-samarkand-of-the-poem",
+      "type": "livedIn",
+      "directionality": "directed",
+      "label": "Lived in",
+      "sourceIds": [
+        "src-ganjoor-yazdgerd3-s10"
+      ],
+      "spoilerLevel": 6,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-yazdegerd-iii",
+        "eventIds": [
+          "event-22"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-28",
+      "from": "character-bizhan-of-samarkand",
+      "to": "character-mahuy",
+      "type": "alliedWith",
+      "directionality": "symmetric",
+      "label": "On the same side",
+      "sourceIds": [
+        "src-ganjoor-yazdgerd3-s10"
+      ],
+      "spoilerLevel": 6,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-yazdegerd-iii",
+        "eventIds": [
+          "event-22"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-29",
+      "from": "character-barsam",
+      "to": "character-bizhan-of-samarkand",
+      "type": "alliedWith",
+      "directionality": "symmetric",
+      "label": "On the same side",
+      "sourceIds": [
+        "src-ganjoor-yazdgerd3-s10"
+      ],
+      "spoilerLevel": 6,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-yazdegerd-iii",
+        "eventIds": [
+          "event-22"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-30",
+      "from": "character-mahuy",
+      "to": "character-yazdegerd-iii",
+      "type": "opponentOf",
+      "directionality": "symmetric",
+      "label": "Enemies",
+      "sourceIds": [
+        "src-ganjoor-yazdgerd3-s11"
+      ],
+      "spoilerLevel": 7,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-yazdegerd-iii",
+        "eventIds": [
+          "event-25"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-31",
+      "from": "character-mahuy",
+      "to": "character-son-of-mahuy",
+      "type": "parentOf",
+      "directionality": "directed",
+      "label": "Father of",
+      "sourceIds": [
+        "src-ganjoor-yazdgerd3-s11"
+      ],
+      "spoilerLevel": 7,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-yazdegerd-iii",
+        "eventIds": [
+          "event-26"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-32",
+      "from": "character-monks-of-marv",
+      "to": "character-yazdegerd-iii",
+      "type": "mourns",
+      "directionality": "directed",
+      "label": "Mourn",
+      "sourceIds": [
+        "src-ganjoor-yazdgerd3-s12"
+      ],
+      "spoilerLevel": 8,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-yazdegerd-iii",
+        "eventIds": [
+          "event-28"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-33",
+      "from": "character-mahuy",
+      "to": "place-khorasan-of-the-poem",
+      "type": "leaderOf",
+      "directionality": "directed",
+      "label": "Ruler of",
+      "sourceIds": [
+        "src-ganjoor-yazdgerd3-s14"
+      ],
+      "spoilerLevel": 9,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-yazdegerd-iii",
+        "eventIds": [
+          "event-30"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-34",
+      "from": "character-bizhan-of-samarkand",
+      "to": "character-mahuy",
+      "type": "opponentOf",
+      "directionality": "symmetric",
+      "label": "Enemies",
+      "sourceIds": [
+        "src-ganjoor-yazdgerd3-s15",
+        "src-ganjoor-yazdgerd3-s16"
+      ],
+      "spoilerLevel": 10,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-yazdegerd-iii",
+        "eventIds": [
+          "event-32"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-35",
+      "from": "character-barsam",
+      "to": "character-mahuy",
+      "type": "opponentOf",
+      "directionality": "symmetric",
+      "label": "Enemies",
+      "sourceIds": [
+        "src-ganjoor-yazdgerd3-s16"
+      ],
+      "spoilerLevel": 10,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-yazdegerd-iii",
+        "eventIds": [
+          "event-32"
+        ],
+        "calendarPeriod": null,
+        "interpretation": "The cited beat supports or reveals the claim; its ordinal is not the start date or duration of this relationship."
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    }
+  ],
+  "events": [
+    {
+      "id": "event-01",
+      "label": "Ardashir takes the throne",
+      "summary": "When Ardashir son of Shiruy sits on the throne, young and old of Iran come to hear him. He promises to follow the ways of the kings before him, to raise those who serve and to punish the unjust, and he gives the army to Piruz Khosrow.",
+      "order": 1,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-ardeshiroo-s01"
+      ],
+      "spoilerLevel": 0,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-ardashir-iii",
+          "role": "young king who speaks to the nobles",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-piruz-khosrow",
+          "role": "commander given the army",
+          "presence": "involved_in_selected_scenes"
+        },
+        {
+          "entityId": "place-iran",
+          "role": "kingdom",
+          "presence": "setting"
+        }
+      ],
+      "telling": "When Ardashir sat on the royal throne, the people of Iran, young and old, came before him, and many renowned men grown grey in service waited to hear how his first words would turn out.\n\nThe young king opened his lips and spoke to the seasoned warriors. Whoever sits on a royal seat, he said, should speak openly and worship God. He would walk in the ways of the kings before him, after their glory and their faith; may the giver of good be remembered, and may all their deeds be just. Those who served he would raise up, and the oppressors he would drown in their own blood. Many took comfort from his words, and each found in his calm what he had wished for.\n\nThen he told them that he had given the army into the hands of Piruz Khosrow, a man glad in justice and glad in his king. While Iran had such a champion, he said, they could live in joy and with bright hearts.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "event-02",
+      "label": "Goraz’s letters",
+      "summary": "Goraz, in Rum, hears that Shiruy’s crown has gone into the dust and that Ardashir is king. He sends word to the elders of Iran that he will come with an army, and secretly writes to Piruz Khosrow to rid the world of the young king.",
+      "order": 2,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-ardeshiroo-s02"
+      ],
+      "spoilerLevel": 0,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-goraz",
+          "role": "commander who writes from Rum",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-piruz-khosrow",
+          "role": "receiver of the secret letter",
+          "presence": "involved_in_selected_scenes"
+        },
+        {
+          "entityId": "character-shiruy",
+          "role": "dead king whom Goraz curses",
+          "presence": "deceased_subject"
+        },
+        {
+          "entityId": "character-khosrow-parviz",
+          "role": "king whom Goraz mourns",
+          "presence": "deceased_subject"
+        },
+        {
+          "entityId": "character-ardashir-iii",
+          "role": "young king Goraz wants removed",
+          "presence": "mentioned_only"
+        },
+        {
+          "entityId": "dynasty-sasaniyan",
+          "role": "house whose throne has grown dark",
+          "presence": "mentioned_only"
+        }
+      ],
+      "telling": "News came to Goraz that the crown of the ill-omened Shiruy had gone into the dust. From Rum he sent a speaker with his words: may Shiruy’s soul be caught in hell and his tomb be turned upside down. Who would have thought that a tall cypress in the garden would be harmed by grass? The age would never see another king like Khosrow, its eye and its heart; and Shiruy, given the kingship, had given all Iran over to shame. Now that he was gone, Ardashir had become the crowned king and young and old rejoiced in him; but Goraz wished him no share of the land.\n\nHe had not known, he said, that King Parviz had been destroyed by the words of evil men. Now he would come with a heavy army of Rum and chosen chiefs of Iran, see who this lord of the house was who liked such counsel, and tear him out by the roots, so that no one would speak of kingship after him. He sent a swift courier with this to the elders of the army of Iran.\n\nBut his real design was another. He wrote a letter to Piruz Khosrow: the throne of the Sasanians has grown dark, and a seeker of the world must gird himself. Perhaps you can find a way: gather many helpers, young and old, and rid the world of Ardashir; then you will have all you wish, safe and glad in your rest. If you let this secret out, you give blood to the dagger of vengeance, and I will bring so great an army from Rum that the world will grow black in your eyes. Weigh my words deeply, and do not hold my errand lightly.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "event-03",
+      "label": "The death of Ardashir",
+      "summary": "Piruz Khosrow, the king’s counsellor and treasurer, comes to him on a night of wine. When the others are drunk and sent away, he smothers the king; then Goraz rides with a vast army to Ctesiphon.",
+      "order": 3,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-ardeshiroo-s02"
+      ],
+      "spoilerLevel": 0,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-piruz-khosrow",
+          "role": "counsellor who smothers the king",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-ardashir-iii",
+          "role": "king smothered at his feast",
+          "presence": "involved_in_selected_scenes"
+        },
+        {
+          "entityId": "character-goraz",
+          "role": "commander who rides to Ctesiphon",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "place-ctesiphon-of-the-poem",
+          "role": "city reached by the army from Rum",
+          "presence": "setting"
+        }
+      ],
+      "telling": "When Piruz Khosrow read that letter, he saw in it the whole design of a self-willed man, and his bright heart darkened as he thought how to do harm to that king. Ardashir called him to his side at every hour, for he was a good speaker who remembered well; he was the king’s counsellor and his treasurer too.\n\nOne dark night he came and was admitted, and found clear wine and smooth talk. Ardashir sat in his hall with a few companions, young and old; he had the harps played until the hall was full of music and song. When half of the dark night had passed, the commander drank down a great cup, and the king’s companions grew drunk. No minstrel or singer was left, and the ill-wisher sent the others away until only the king and Piruz Khosrow remained.\n\nThen the faithless man sprang up from the end of the room, suddenly clapped his hand over the king’s mouth and held it until Ardashir was dead. The palace filled with swords and arrows, and all, new men and brave ones alike, went over to Piruz Khosrow. He sent a camel-rider to Goraz with a long letter; when the messenger reached him, his dark soul grew bright as the sun. He brought an army from that land so great that it closed the road to ant and gnat, and raced like the wind to Ctesiphon, his men’s hands washed in blood. No one in the army dared to breathe a word, and few people were left in that city.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "event-04",
+      "label": "Farayin",
+      "summary": "Farayin puts on the crown of the Kayanians, thinking it better to be king for a while than to serve sixty years. Against his elder son’s counsel he scatters the treasure in gifts and feasts, sheds innocent blood and turns the army against him.",
+      "order": 4,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-farayeen-s01"
+      ],
+      "spoilerLevel": 0,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-farayin",
+          "role": "king who squanders the treasure",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-ardashir-iii",
+          "role": "dead king whose treasure is spent",
+          "presence": "deceased_subject"
+        },
+        {
+          "entityId": "place-iran",
+          "role": "kingdom",
+          "presence": "setting"
+        }
+      ],
+      "telling": "When Farayin set the crown of the Kayanians on his head, he said whatever came to his mind: better to rule for a while and sit glad on this throne than to toil sixty years in service; after him his son would sit on the seat and wear the royal cap. His elder son told him in secret not to feel safe: now that he was crowned he should see to the treasure and settle his affairs, for when someone of the seed of the kings came, he would not stay there long. The younger son said that a kingdom needs an army and treasure: Fereydun, son of Abtin, held the world with men and gold, and no one is born a king of his mother.\n\nFarayin did not like such talk and told his elder son not to be foolish. He set the paymaster in the royal register and called the whole army to his gate; from dark night to day he handed out gold and gave many robes to the unworthy. In two weeks nothing was left of the treasure of King Ardashir, not even the price of an arrow’s feather.\n\nWhen he went to the garden with his wine, he would have only candles of ambergris for lamps, with bowls of gold and silver, the golden ones set with jewels, and eighty torch-bearers before him and eighty behind. He feasted all night and roamed in the dark through gardens and fields, until not one friend was left to him in Iran. He grew mean, unjust and without wisdom, sold the world for gold and shed the blood of the innocent, and then turned in anger on the army. Men’s lips filled with curses, and the whole world wished him dead.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "event-05",
+      "label": "The death of Farayin",
+      "summary": "One night Shahran Goraz, a chosen rider of Estakhr, asks the Iranians whether they will stand by him, and with their word he shoots Farayin from his horse. The army falls on itself in the dark and scatters, and no one of the royal line can be found to claim the crown.",
+      "order": 5,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-farayeen-s01"
+      ],
+      "spoilerLevel": 0,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-shahran-goraz",
+          "role": "rider who shoots the king",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-farayin",
+          "role": "king shot from his horse",
+          "presence": "involved_in_selected_scenes"
+        },
+        {
+          "entityId": "place-iran",
+          "role": "kingdom left without a king",
+          "presence": "setting"
+        }
+      ],
+      "telling": "One dark night Hormozd Shahran Goraz, a chosen rider of the city of Estakhr of whom the great men were proud, spoke at length in secret to the Iranians: Farayin’s rule had grown heavy, and he held the great men cheap; why had their minds and hearts become so weak? Every eye was full of tears and every liver full of blood; a physician was needed. The army answered that no one was left at the court whose envy would move him to rid his heart of this man of bad birth.\n\nShahran Goraz said that if they would not turn on him afterwards, but did what justice and courage asked, then by the strength of pure God he would bring Farayin down from his horse to the dust that very day. The Iranians promised that no harm would come to him: the whole army was his friend, and if harm came, they would be his fortress. He drew a steel-tipped arrow from his quiver, spurred his black horse while the army watched him, drew the bow and loosed the arrow suddenly into Farayin’s back. The whip fell from Farayin’s fist; the arrow went in to its feathers and its head came out at his navel, and he fell headlong from his horse, his blood running in a stream.\n\nThen the army drew their swords, and dust rose over the dark plain. All night they hurled daggers and could not tell one man from another; one took from this man and another from that, and some were cursed and some were praised. The great army scattered like timid sheep that see the wolf. Many were left without a king, and no one came forward to ask for the crown; they searched long for the sons of kings and found no one of that renowned line.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "event-06",
+      "label": "Puran-dokht",
+      "summary": "A daughter named Puran is set on the throne and promises to enrich the poor and drive out ill-wishers. She has Piruz Khosrow found and bound to an unbroken colt until he dies, rules the world with kindness, and after six months falls ill and dies.",
+      "order": 6,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-pooran-s01"
+      ],
+      "spoilerLevel": 0,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-puran",
+          "role": "queen who punishes the king’s killer",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-piruz-khosrow",
+          "role": "killer brought to punishment",
+          "presence": "involved_in_selected_scenes"
+        },
+        {
+          "entityId": "place-iran",
+          "role": "kingdom",
+          "presence": "setting"
+        }
+      ],
+      "telling": "There was a daughter named Puran; when a woman became king, the poet says, affairs grew unripe. The great men set her on the royal throne and scattered jewels over her. Puran said that she did not wish the gathering to fall apart: whoever was poor she would make rich from the treasure so that no one would be left in want, for the pain of any sufferer would hurt her too. She would drive the ill-wisher out of the land and keep the throne in the way of the kings.\n\nShe sought some trace of Piruz Khosrow, and suddenly a man brought word of him. When the news reached her, she chose many renowned men from the army, and they brought Piruz before her. She told him that he would now have the reward of what he had done, the punishment fitting for the unworthy, and that she would make a stream of blood run from his neck.\n\nShe called for a colt from the stable that had never yet been saddled, had him bound on it like a stone with a halter round his neck, and had the colt driven into the field, with riders sent along with lassos at their saddle-straps. The colt ran and threw itself to the ground again and again, until his skin was torn open and his blood ran slowly from his body, and at last he gave up his life in shame. The woman held the world with kindness; but when six months had passed, her compass suddenly turned crooked: she fell ill for a week and died, and took a good name with her.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "event-07",
+      "label": "Azarm-dokht",
+      "summary": "Another daughter, Azarm, sits on the throne of the Kayanians and promises justice, threatening any who break her covenant with the gallows. She reigns four months; in the fifth her rule is broken, and the throne is left without a king.",
+      "order": 7,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-azarmdokht-s01"
+      ],
+      "spoilerLevel": 0,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-azarmdokht",
+          "role": "queen of a short reign",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "place-iran",
+          "role": "kingdom left without a king",
+          "presence": "setting"
+        }
+      ],
+      "telling": "There was another daughter called Azarm, who came by the crown of the great to her wish. She sat on the throne of the Kayanians and took the world into her hand, and first she told the wise and the seasoned men that she would do everything by justice and custom, for after this they would all have a brick for a pillow.\n\nWhoever was her friend she would hold as dear as the Lord himself; whoever broke her covenant and turned from the path of reason she would hang in shame on the gallows, whether he were a landholder, an Arab or a Roman.\n\nShe sat on the throne four months, and in the fifth her rule was broken. The world, the poet says, grew without mercy toward Azarm, and the course of her star slackened. She too passed, and the throne was left without a king, as the ill-wisher wished. Such is the work of the turning wheel, he says: it is full of hate for what it has nursed.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "event-08",
+      "label": "Farrokhzad",
+      "summary": "Farrokhzad is called from Jahrom and set on the throne, and promises safety to all who seek the right. After a month a slave mixes poison into his wine; he lives a week longer and dies, and enemies appear on every side.",
+      "order": 8,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-farrokh-s01"
+      ],
+      "spoilerLevel": 0,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-farrokhzad",
+          "role": "king who is poisoned",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "place-jahrom",
+          "role": "place from which he is called",
+          "presence": "setting"
+        },
+        {
+          "entityId": "place-iran",
+          "role": "kingdom",
+          "presence": "setting"
+        }
+      ],
+      "telling": "They called Farrokhzad from Jahrom and set him on the royal throne. When he sat down and praised the giver of good who created the world, he said: “I am the son of the kings of kings, and I want nothing in the world but safety. While I am king, whoever seeks harm will not rise high; and whoever seeks the right in his heart and does no wrong in his work, I will hold as dear as a pure soul, and I will not harm the harmless.”\n\nWhen a month had passed with him on the throne, his head and his fortune came to the dust. That was all his share of days and of rest: a slave mixed poison into his wine; he drank it and lived a week longer, and everyone who heard of it wept for him. The kingship came to its end, and enemies appeared on every side.\n\nSuch is the work of the turning world, the poet says: eat what you have and do not wait for tomorrow, for tomorrow it may change its mind, take from you and give to another. Give away what is more than you need, and do not leave what you toiled for to your enemy; when your day has passed, all you laid by will be wind across the plain.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "event-09",
+      "label": "Yazdegerd becomes king",
+      "summary": "Yazdegerd becomes king on the day Ard of the month Esfand. The poet reflects on the turning sky, and the young king promises to raise the humble and not to hurt the great, calling himself the pure son of Nushin-Ravan. Sixteen years pass.",
+      "order": 9,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-yazdgerd3-s01"
+      ],
+      "spoilerLevel": 1,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-yazdegerd-iii",
+          "role": "new king",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-farrokhzad",
+          "role": "king before him",
+          "presence": "deceased_subject"
+        },
+        {
+          "entityId": "character-kesra-anushirvan",
+          "role": "forefather he claims",
+          "presence": "mentioned_only"
+        },
+        {
+          "entityId": "character-khosrow-parviz",
+          "role": "king the poet recalls",
+          "presence": "mentioned_only"
+        },
+        {
+          "entityId": "place-iran",
+          "role": "kingdom",
+          "presence": "setting"
+        }
+      ],
+      "telling": "When Farrokhzad had passed, Yazdegerd became king, on the day Ard of the month Esfand. The poet remembers the words of a bold speaker grown weary of the turning days: would that my mother had never borne me, so that the high sky had never turned above me. Between the narrow compass and the two spheres, what is there to say but silence? Neither the day of greatness nor the day of need lasts long for anyone.\n\nTime is not ours, he says, and no one has the means to argue with it; set the table and pour the cup, and do not speak of the world’s grief. If the turning wheel takes your saddle, your pillow in the end is dust. Do not be too sure of the high sky, which plays with elephant and lion only because it needs nothing. You are not greater than Afaridun, nor like Parviz with his throne and crown: look deeply at what these seven raised spheres did to Yazdegerd.\n\nWhen Yazdegerd sat glad on the royal seat and set the crown of greatness on his head, he said that by the turning of the heavens he was the pure son of Nushin-Ravan, king from father to father, and that the sun and the stars were his. He would give greatness to whoever was lowly and not trouble those who were great; he would seek neither greatness and wisdom alone, nor war, harshness and manhood, for neither strength nor fortune stays with anyone, nor treasure, diadem or throne: a lasting name is needed, not one’s desire. So it went on until the years came to twice eight, with the moon and the sun passing over his head.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "event-10",
+      "label": "War at Qadesiyya",
+      "summary": "Omar sends Sa’d Vaqqas with an army to make war on the king. Yazdegerd gathers troops and sends Rostam, son of Hormozd, a wise warrior and reader of the stars; the armies fight on at Qadesiyya, and Rostam reads in the sky that this war cannot be won.",
+      "order": 10,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-yazdgerd3-s02"
+      ],
+      "spoilerLevel": 1,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-omar-of-the-poem",
+          "role": "leader who sends the army",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-saad",
+          "role": "commander sent to make war",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-yazdegerd-iii",
+          "role": "king who sends Rostam",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-rostam-farrokhzad",
+          "role": "commander and reader of the stars",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "place-qadesiyya",
+          "role": "battlefield",
+          "presence": "setting"
+        }
+      ],
+      "telling": "Omar sent Sa’d Vaqqas with an army to seek war with the king. When Yazdegerd learned of it, he gathered troops from every side and ordered the son of Hormozd to take the road with the army. Rostam was his name: a watchful man, wise, brave and a lord of the world, a reader of the stars of great understanding, to whose words the priest lent both ears. He went, and took with him the worthy men, all who were watchful and brave.\n\nSo they fought on at Qadesiyya, month after month. Many were killed on both sides, and neither army turned its face from the other. Rostam, who knew the reckoning of the heavens and was just and kind, kept saying that this war had no way forward, that the water of kings did not run in this stream.\n\nHe brought out his astrolabe and took the stars, and at the day of calamity he saw there he struck his hand to his head.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "event-11",
+      "label": "Rostam’s letter to his brother",
+      "summary": "Seeing defeat in the stars, Rostam writes to his brother that the planets stand against them and that the throne of the Sasanians will pass to the Arabs. He tells him to take the household and the herds to Azarabadegan and to guard the king with his life, foretells the evils of the times to come and calls Qadesiyya his grave.",
+      "order": 11,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-yazdgerd3-s02"
+      ],
+      "spoilerLevel": 2,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-rostam-farrokhzad",
+          "role": "writer of the letter",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-yazdegerd-iii",
+          "role": "king his brother must guard",
+          "presence": "mentioned_only"
+        },
+        {
+          "entityId": "dynasty-sasaniyan",
+          "role": "house whose end he foresees",
+          "presence": "mentioned_only"
+        },
+        {
+          "entityId": "place-qadesiyya",
+          "role": "field he calls his grave",
+          "presence": "setting"
+        }
+      ],
+      "telling": "Rostam wrote a letter to his brother in grief and set everything down. First he praised the Creator, from whom he had seen the good and bad of the times; then he said that the turning of the heavens makes the searching man uneasy. “I am the most sinful man of this age, for I am caught by Ahriman: this house is empty of kingship, and it is no time of victory or glory. The sun looks on from the fourth heaven and warns that haste in this war will bring us harm; Mars and Venus wound us, Mercury and Saturn stand against us, and there is no passing beyond the high wheel. I see all that must be, and I choose silence. I weep for the Iranians and burn for the Sasanians: alas for this head and crown, this justice and throne, this greatness and glory, for from now on defeat will come from the Arabs, and four hundred years will pass in which the world counts no one of this seed.”\n\nHe told of the Arab envoy who had come to him and offered terms before the gathering: they would share the land with the king from Qadesiyya to the river’s edge, open a road to a market town to buy and sell, pay heavy tribute and give hostages, and seek no diadem. “So they speak, but their words are not deeds.” And the great men with him in the war – Miruy of Tabarestan, the Armenian, Golbuy Suri and the other chiefs with their maces – would not listen, but said that land and road, good and bad, must be taken with mace and sword.\n\n“When you read this letter,” he wrote, “gather all the wealth there is, the servants and the riding gear, and ride to Azarabadegan, the place of the great and the free; take all the herds of horses to the treasurer of Azargoshasp; and take in whoever comes from Zabulistan or from the army of Iran asking for quarter. Tell our mother all I have said; she will not see my face again. Pray to God, all of our house, be generous, and keep nothing back for tomorrow. Of this renowned seed none is left but the king; he alone is the memento of the Sasanians. Do not hold your life dear for him: if harm comes to him, go before him with your sword.”\n\nThen he foretold the days to come: when the pulpit is made equal to the throne, the unworthy will rise, men will turn from their covenants and crookedness will be prized; the warrior will go on foot and the boaster ride; father and son will plot against each other; a mixed race of Iranian, Turk and Arab will appear, and men will shed blood for wealth. “My heart is full of blood and my face yellow: since I became champion, the fortune of the Sasanians has darkened. My arrows and my sword that never tired on the necks of elephants and lions do not cut the skin of the Arabs. This Qadesiyya is my grave: my shroud is my armour and blood my helmet. Keep your eyes on the king of the world, and give your life for him in battle.” He sealed the letter and gave it to a messenger to carry to his brother.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "event-12",
+      "label": "Rostam’s letter to Sa’d",
+      "summary": "Rostam sends Piruz Shapur with a letter to Sa’d: who is your king, he asks, that a barefoot army seeks the throne of a king whose hounds and hawks eat more than all your desert? Let Sa’d send a speaker, and the king will grant what he asks; but let him not seek war with the grandson of Nushin-Ravan.",
+      "order": 12,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-yazdgerd3-s03"
+      ],
+      "spoilerLevel": 2,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-rostam-farrokhzad",
+          "role": "writer of the letter",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-saad",
+          "role": "receiver of the letter",
+          "presence": "involved_in_selected_scenes"
+        },
+        {
+          "entityId": "character-piruz-shapur",
+          "role": "envoy who carries the letter",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-yazdegerd-iii",
+          "role": "king whose greatness the letter praises",
+          "presence": "mentioned_only"
+        },
+        {
+          "entityId": "character-kesra-anushirvan",
+          "role": "the king’s grandfather",
+          "presence": "mentioned_only"
+        }
+      ],
+      "telling": "Rostam also sent a messenger, swift as lightning and thunder, to Sa’d. A scribe wrote on white silk, bright as the sun, a letter from the son of King Hormozd, the world-champion Rostam, to Sa’d Vaqqas, who sought war and had made the world dark and narrow for himself. It began with the pure Lord of the world, by whom the turning sky stands, and with blessings on the king who is worthy of crown, throne and seal, and who holds Ahriman in chains by his glory.\n\nThis unwelcome war, Rostam wrote, had come for nothing. “Tell me who your king is, what kind of man you are and what is your custom and your way. To whom do you look for power, with a barefoot commander and a barefoot army? You are full on a piece of bread and hungry too, with neither elephants nor throne nor baggage. A life in Iran would be enough for you; the crown and seal are for another – a king with elephants and treasure and glory, king from father to father, before whose face the moon is dim. When he laughs at a feast he gives away the price of the Arabs’ heads, and his treasure feels nothing of it. His hounds, cheetahs and hawks number twelve thousand, with bells, gold and earrings, and in a year all the spear-bearers of your desert would not find what they eat.”\n\n“Is there no shame in your eyes,” he went on, “that with such a face and birth and nature you long for such a crown and throne? Send me a man who can speak, seasoned, brave and handsome, to tell me what you want and who guides you to the throne of the Kayanians; we will send a rider to the king and ask him for whatever you ask. Do not seek war with such a king, a grandson of the world-lord Nushin-Ravan, for its end will come back on you. Without birth no one may seek the throne of the Kayanians.” When the letter was sealed, he gave it to Piruz Shapur of fortunate birth, who went to Sa’d with great men of Iran, all sunk in armour, silver and gold, with golden shields and golden belts.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "event-13",
+      "label": "Sa’d’s answer",
+      "summary": "Sa’d receives Piruz Shapur, spreads his cloak under him and tells him that men of war do not speak of brocade and gold. He writes his answer in Arabic: if the king accepts the new faith, both worlds will be his; whoever comes against Sa’d in war will find only hell and a narrow grave.",
+      "order": 13,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-yazdgerd3-s04"
+      ],
+      "spoilerLevel": 2,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-saad",
+          "role": "commander who answers",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-piruz-shapur",
+          "role": "envoy received by Sa’d",
+          "presence": "involved_in_selected_scenes"
+        },
+        {
+          "entityId": "character-rostam-farrokhzad",
+          "role": "writer of the letter answered",
+          "presence": "mentioned_only"
+        },
+        {
+          "entityId": "character-yazdegerd-iii",
+          "role": "king called to the faith",
+          "presence": "mentioned_only"
+        }
+      ],
+      "telling": "Sa’d, that worthy man, went out with an army like dust to meet Piruz, and at once they brought him down from his horse. Sa’d asked after the champion, after the king, his minister and his army, his watchful commander and his land. He spread his cloak beneath Piruz and said: “We have spear and sword for companions; real men do not speak of brocade, of gold and silver, of sleep and food.” The worthy Piruz gave him the letter and repeated Rostam’s words, and Sa’d read it and was astonished at what it said.\n\nHe wrote an answer in Arabic and showed in it the fair and the foul. He spoke of the jinn and of men, of the sayings of the Hashemite prophet, of the oneness of God and the Quran, of promise and threat, of the pitch, the fire and the freezing cold of hell, of paradise with its houris and streams of milk, its camphor and flowing water, its tree, its wine and its honey. If the king accepted this true faith, both worlds would be his in kingship and joy; he would keep his crown and earrings, and Muhammad would intercede for his sins.\n\n“Do not sow hatred in the garden of calamity,” he wrote, “for a deed whose reward is paradise. The body of Yazdegerd and the wide world, all those gardens, squares, halls and palaces, all those feasts and festivals, I would not buy for the sight of one hair of a houri. Your eyes are dazzled in this passing house by crown and treasure, and you have grown too sure of your ivory throne, your cheetahs and your hawks, in a world not worth a drink of cold water. Whoever comes against me in war will see nothing but hell and a narrow grave; if you believe, your place is paradise. See now what your counsel will be.” He set the seal of the Arabs on the paper and blessed Muhammad.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "event-14",
+      "label": "Sho’beh in Rostam’s pavilion",
+      "summary": "Sa’d sends Sho’beh Moghireh, an old man with a thin sword and a torn shirt. Rostam receives him in a pavilion of brocade among sixty nobles in gold, but Sho’beh will not tread on the carpets, sits on the bare earth and calls him to the faith; Rostam answers that to die in war with a name is better than to live while the enemy rejoices.",
+      "order": 14,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-yazdgerd3-s04"
+      ],
+      "spoilerLevel": 2,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-shobeh",
+          "role": "old envoy of Sa’d",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-rostam-farrokhzad",
+          "role": "champion who receives the envoy",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-saad",
+          "role": "commander whose answer is read",
+          "presence": "mentioned_only"
+        }
+      ],
+      "telling": "Sho’beh Moghireh was told to go to Rostam the champion. A man of name came in from the road to tell the commander of the army that an envoy had come, old and frail, with no horse, no arms and no sound eye, a thin sword hanging at his neck and his shirt torn open. When Rostam heard it, he had a pavilion of brocade set up, its ropes of Chinese gold cloth, and the army came in like ants and locusts.\n\nThey set a golden seat, and the commander of the army sat on it, with sixty men of Iran about him, riders and men of the day of battle, in purple robes woven with gold and with golden shoes on their feet, all wearing collars and earrings; the pavilion was adorned as for a king. When Sho’beh came to the pavilion, he would not set his foot on the carpets but walked on the bare earth, leaning on his sword as on a staff; he sat down on the dust, looked at no one and did not even glance toward the champion of the army.\n\nRostam said to him: “May your soul be glad, your spirit wise and your body well.” Sho’beh answered: “Man of good name, if you accept the faith, I shall be glad.” Rostam turned away at his words; his brows knotted and his face grew yellow. He took the letter from him and gave it to a reader, who read the words aloud.\n\nThen Rostam gave his answer: “Tell him that he is neither a king nor a seeker of the diadem; the head of his spear has never seen fortune, and yet his heart longs for the throne. If Sa’d had the crown of Sasan, fighting him would be easy for me; but know that your star is faithless, and what shall we say? Today is a day of calamity. Even if Muhammad leads you, I speak for the old faith against the new; this crooked, hunchbacked sky means to be harsh with us. Go back now in good cheer, for the day of battle is no place for talk; tell him that to die in war with a name is better than to live while the enemy rejoices.”",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "event-15",
+      "label": "The fall of Rostam",
+      "summary": "For three days the armies fight, until men and horses eat wet clay for thirst. Rostam and Sa’d meet alone under a cypress; Rostam cuts down Sa’d’s horse, but the dust hides his foe, Sa’d strikes him on the helmet, blood blinds him and Sa’d kills him. The Iranians flee to Yazdegerd at Baghdad.",
+      "order": 15,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-yazdgerd3-s05"
+      ],
+      "spoilerLevel": 3,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-rostam-farrokhzad",
+          "role": "champion who falls in single combat",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-saad",
+          "role": "commander who kills him",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-yazdegerd-iii",
+          "role": "king to whom the army flees",
+          "presence": "mentioned_only"
+        },
+        {
+          "entityId": "place-qadesiyya",
+          "role": "battlefield",
+          "presence": "setting"
+        },
+        {
+          "entityId": "place-baghdad-of-the-poem",
+          "role": "city where the king waits",
+          "presence": "setting"
+        }
+      ],
+      "telling": "Rostam had the trumpets sounded, and the army rose like a sea; a cloud went up, and the clamour deafened sharp ears. Diamond spearheads in the dark dust were like fire behind a curtain of lapis, and no watered helmet held against the spear. For three days they fought there, and the hooves of horses wore down men’s heads. Thirst lamed the warriors’ hands and the noble horses; Rostam’s lips grew dry as dust and his tongue was cracked, and, roasted and weeping from the fight, men and horses began to eat wet clay.\n\nA cry like thunder rose from Rostam on this side and from Sa’d on that, and both left the heart of their armies and went aside from the battlefield. When they were alone, away from their hosts, they came under a tall cypress and charged each other, both commanders full of hatred. Rostam roared like thunder and struck Sa’d’s horse on the head with his sword; the war-horse went down, and Sa’d fell from it. Rostam drew a sharp blade to cut his head from his body, but in the dust of the armies he could not see him.\n\nHe dismounted from his leopard saddle and tied the halter to his belt. The dust covered Rostam’s eyes, and Sa’d ran back to the place of combat and struck him on the helmet, so that blood ran down from his crown over his face. When Rostam’s sight was darkened with blood, the Arab got the better of him: he struck again at his chest and neck and threw the warrior’s body to the dust.\n\nNeither army knew what had happened, and no one could reach the champion. When his men searched for him and came to the front of the field, they saw him from afar in blood and dust, cut open from head to foot by the sword. The Iranians fled, and many renowned men were killed among them; many died of thirst in the saddle. The army rode night and day to the king of Iran, who was then in Baghdad, gathering an army.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "event-16",
+      "label": "Farrokhzad’s counsel",
+      "summary": "Farrokhzad son of Hormozd rides into battle at the Arvand Rud and Karkh, but the Iranians are broken outside Baghdad. He comes to the king and urges him to go to the forest of Narvan, gather an army there and return, as Fereydun once did.",
+      "order": 16,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-yazdgerd3-s06"
+      ],
+      "spoilerLevel": 4,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-farrokhzad-hormozd",
+          "role": "champion who counsels flight to Narvan",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-yazdegerd-iii",
+          "role": "king who hears the counsel",
+          "presence": "involved_in_selected_scenes"
+        },
+        {
+          "entityId": "place-arvand-rud",
+          "role": "river where he fights",
+          "presence": "setting"
+        },
+        {
+          "entityId": "place-baghdad-of-the-poem",
+          "role": "city outside which the Iranians are broken",
+          "presence": "setting"
+        },
+        {
+          "entityId": "place-narvan",
+          "role": "forest he proposes",
+          "presence": "setting"
+        }
+      ],
+      "telling": "Farrokhzad son of Hormozd, with tears in his eyes, went in anger to the Arvand Rud, and at Karkh he made a charge that left none of the spear-bearers standing. Then the Iranians went out of Baghdad onto the plain to seek battle; but when the dust of fighting rose between them, the Iranians were broken.\n\nFarrokhzad turned back and went to the king, covered with dust and still carrying the arms of the battlefield. He dismounted and bowed before him, his eyes full of blood and his heart burning, and said: “Why do you linger so long, and let the throne of the Kayanians be shaken? Of the seed of the Kayanians none is left but you who may be set on the throne with the crown. You are one man, and your enemies are a hundred thousand: how can you fight in the middle of the world? Go to the forest of Narvan, where a world will gather to you; and from there, like Fereydun, take up a new venture while you are young.”\n\nThe king of the world heard what Farrokhzad said, but another thought came to him.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "event-17",
+      "label": "The king’s council",
+      "summary": "Yazdegerd asks the wise what they remember of old times. The great men call flight to Narvan shameful, and the king decides to go to Khorasan, where he hopes for armies, the friendship of the Khaqan of Chin and the help of Mahuy Suri, the margrave of Marv whom he raised up. Farrokhzad warns him not to trust a man of bad stock.",
+      "order": 17,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-yazdgerd3-s06"
+      ],
+      "spoilerLevel": 4,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-yazdegerd-iii",
+          "role": "king who chooses Khorasan",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-farrokhzad-hormozd",
+          "role": "champion who warns the king",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-mahuy",
+          "role": "margrave the king trusts",
+          "presence": "mentioned_only"
+        },
+        {
+          "entityId": "place-khorasan-of-the-poem",
+          "role": "land the king chooses",
+          "presence": "setting"
+        },
+        {
+          "entityId": "place-marv",
+          "role": "city of the margrave",
+          "presence": "setting"
+        }
+      ],
+      "telling": "Next day the king sat on his seat with the crown of the Kayanians on his head and gathered the wise, the great men and the watchful priests. “What do you see in this,” he asked, “and what do you remember of the old days? Farrokhzad says I should go with my company to the forest of Narvan, since in Amol and Sari all are my servants, and come back when the army has grown large, for with men one can face shame and battle. Does this please you?” They answered with one voice that this was no way. The king said the answer was fitting, for he had another thought: to leave the great men of Iran, so many troops, the thriving land, the throne and crown, and run to save his own head would be neither greatness nor manhood; war with the enemy was better than shame, and a ruler should not leave his people in their trouble and go off to his treasure.\n\nThe nobles praised him, saying that this was the custom of the kings of the faith, and asked what he commanded and what pact he would make with them. The king answered that his heart was wasted with thinking, and that they would go to Khorasan, to rest from the enemy’s attacks: on that side he had many troops and valiant champions; the great men and the Turks of the Khaqan of Chin would come and praise him; he would make the friendship greater by taking a daughter of the Faghfur in marriage, and a heavy army of great men and Turkish warriors would come to his aid.\n\n“The margrave of Marv is Mahuy too,” he said, “with an army and elephants and every kind of thing. He was a steward of our shepherds, raised from our plain-keepers; I lifted him because he could speak and sought battle as well, and gave a man of no worth a name and worth, the march, elephants and men. Though he is of no substance, he is the creature of my court. I have heard a priest say from an old saying: beware of the one you have wronged, and put your hope in the one you raised to the sky by your kindness.”\n\nFarrokhzad struck his two hands together and said: “King who worships God, do not feel so safe with men of bad stock. There is a new saying for this: however you enchant a jewel and strive to wash its colour out of it, if its Maker made it so, you will not find the key to God’s lock; their colour and breed cannot be cut away. May you have nothing but greatness and kingship.” The king answered: “Raging lion, there is no harm in this trial.”",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "event-18",
+      "label": "Leaving Baghdad",
+      "summary": "At dawn the king takes the road from Baghdad to Khorasan. Landholders and the Khaqan’s people beg to come with him; he sends them home in tears, tells the merchants of Chin to stay away from Iran for a while, and goes on by Rey and Gorgan toward Bost.",
+      "order": 18,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-yazdgerd3-s06"
+      ],
+      "spoilerLevel": 4,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-yazdegerd-iii",
+          "role": "king who leaves for Khorasan",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-farrokhzad-hormozd",
+          "role": "commander who leads the army",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "place-baghdad-of-the-poem",
+          "role": "city the king leaves",
+          "presence": "setting"
+        },
+        {
+          "entityId": "place-khorasan-of-the-poem",
+          "role": "land he heads for",
+          "presence": "setting"
+        },
+        {
+          "entityId": "place-rey",
+          "role": "stage on the road",
+          "presence": "setting"
+        },
+        {
+          "entityId": "place-gorgan",
+          "role": "stage on the road",
+          "presence": "setting"
+        },
+        {
+          "entityId": "place-bost",
+          "role": "land he reaches",
+          "presence": "setting"
+        }
+      ],
+      "telling": "That night passed, and at dawn the worthy men took the road. From Baghdad the king took the road to Khorasan and made all hardships easy in his heart; the great men of Iran, full of grief, went with the free-hearted king and blessed him, wishing that time and earth might never be without him, and a cry of lament rose from the army at the king’s going.\n\nThe landholders among them, and the kin and allies of the Khaqan, came weeping before the king with eyes like streams: how could their hearts be glad in their land and homes without the king’s face? They would leave their thriving lands, their children and their treasure, and choose hardship with him. Those of the Khaqan’s people who were smooth of speech laid their faces on the black earth: they had left their thriving lands thinking the world safe under his protection, and must now go back to the Khaqan with branded hearts, from the Arabs to the land of the landholders.\n\nThe king’s lashes filled with tears, and he told them all to pray to God and praise him more; perhaps he would see them again, when the sharpness of the Arabs had eased a little. “You are all my nurslings, the memento of my father; I do not want harm to come to you. Do not stand by me to your own harm. Let us see on whom the turning sky now turns with kindness.” Then he told the merchants of Chin not to stay in Iran for a while, for because of the Arabs their search for profit would end in loss. They turned back with pain and grief, lamenting.\n\nFarrokhzad son of Hormozd led the army and called the seasoned men of Iran, and the king went on in grief, the commander before him with the troops. Stage by stage he came to Rey and rested there a while with harp and wine; from Rey he came like the wind to Gorgan and stayed some time, now sad and now glad; and from Gorgan he took the road to Bost, his face furrowed and his heart unsound.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "event-19",
+      "label": "The letter to Mahuy",
+      "summary": "Turning toward Marv, Yazdegerd writes to Mahuy Suri, its margrave, of Rostam’s death at the hand of Sa’d and of the army that has reached Ctesiphon, and tells him to make ready for war, for he is coming.",
+      "order": 19,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-yazdgerd3-s07"
+      ],
+      "spoilerLevel": 4,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-yazdegerd-iii",
+          "role": "king who writes the letter",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-mahuy",
+          "role": "margrave who receives it",
+          "presence": "involved_in_selected_scenes"
+        },
+        {
+          "entityId": "character-rostam-farrokhzad",
+          "role": "fallen champion",
+          "presence": "deceased_subject"
+        },
+        {
+          "entityId": "character-saad",
+          "role": "enemy commander",
+          "presence": "mentioned_only"
+        },
+        {
+          "entityId": "place-marv",
+          "role": "city the king turns toward",
+          "presence": "setting"
+        },
+        {
+          "entityId": "place-ctesiphon-of-the-poem",
+          "role": "city the enemy has reached",
+          "presence": "setting"
+        }
+      ],
+      "telling": "The king called a seasoned scribe and poured out all that filled his heart. Turning toward Marv, he wrote a letter in pain and anger to Mahuy Suri, the margrave of Marv, his heart full of longing and his eyes full of tears. First he praised the Creator, the wise Lord who nourishes all, lord of turning Mars and of the sun, of the elephant and of the ant, who makes something out of nothing when he wills and needs no teacher.\n\nThen he told what had come upon them, how the colour and scent had gone out of this kingdom: how Rostam had been killed on the day of battle and the world had grown narrow for them with grief, at the hand of one named Sa’d Vaqqas, a man with neither land nor birth, neither knowledge nor fortune. “Now the army reaches to the gate of Ctesiphon, with that piebald crow at its head. Make ready your army for war, and bring the troops to one voice for it. I am coming to you like the wind right after this letter, pure and noble man.” Then he chose another envoy from the gathering, clear-sighted and wise in counsel.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "event-20",
+      "label": "The letter to the margraves",
+      "summary": "Yazdegerd, son of Shahriyar, writes another letter toward Tus, to the margraves of the mountain fortresses: Nushin-Ravan’s dream of a hundred thousand Arab camels crossing the Arvand Rud has come true. He sends them his plan to store treasure, robes and provisions in the fortresses, and promises a reward and coins with his face to all who help.",
+      "order": 20,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-yazdgerd3-s08"
+      ],
+      "spoilerLevel": 4,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-yazdegerd-iii",
+          "role": "king who writes to the margraves",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-shahriyar",
+          "role": "father named in the letter",
+          "presence": "mentioned_only"
+        },
+        {
+          "entityId": "character-kesra-anushirvan",
+          "role": "king whose dream comes true",
+          "presence": "mentioned_only"
+        },
+        {
+          "entityId": "character-farrokhzad-hormozd",
+          "role": "champion facing the enemy",
+          "presence": "mentioned_only"
+        },
+        {
+          "entityId": "place-tus",
+          "role": "march the letter goes to",
+          "presence": "setting"
+        }
+      ],
+      "telling": "He wrote another letter toward Tus, his heart full of blood and his face yellow as sandarac. After praising the just God, lord of victory and of the diadem, whose command not even the gnat and the eagle, the elephant on land and the crocodile in the water may pass, it came from the great Yazdegerd, son of the renowned king Shahriyar, to the margraves who held treasure and seat in Shamiran, the Brazen Fortress, Rabeh-Kuh and Kalat. He reminded them that the kings’ hearts had always been full of kindness for warriors of good birth, and above all for their line; when Bahram Chubineh had risen against the diadem, they had turned from their wide cities, gardens and palaces and built their homes on these old meadows and high mountains for fear of harm.\n\n“You have surely heard what has come upon us from these snake-eating, Ahriman-faced men, without share of knowledge or shame, who have neither treasure nor name, throne nor birth, and would give the world to the wind. Much treasure has been scattered and many heads buried in the dust. Nushin-Ravan saw this in a dream: a hundred thousand drunken Arab camels with broken halters crossing the Arvand Rud, so that no warp or weft was left in this land; no sowing or reaping in Iran and Babylon, dark smoke rising to the sky of Saturn, the fire dying in the fire temples, Nowruz and Sadeh darkened, and the battlements of the king’s palace fallen into his square. Now the dream has found its answer: the worthy will be despised and the base will rise; evil will spread and good be hidden, and the dark night is coming.”\n\n“So, by the counsel of our guide and of all our pure-minded champions, we have turned our face toward Khorasan, to the margraves who seek the diadem. Farrokhzad is of one skin with us, and is now at Altuniyeh, turned toward the enemy; the son of Kashmagan came to our court and told us of these marches, their heights and depths, their caves and hiding places. Our great army cannot sit in these narrow fortresses, so after long counsel we have decided to send into the fortresses the crown and throne, the seal and ring, the robes of Rum, Kashmir and Chin, gold and uncut cloth, and every kind of provision: forty thousand ox-carts, twelve thousand loads of wheat, millet, pistachios and pomegranate seeds, salt, dates, sugar and honey, and three hundred camel-loads of the king’s gold brocade, all to be written down in two letters, one of them for our treasurer.”\n\n“For this toil,” he ended, “our counsellor will order our treasurer to give whoever bears it five Persian robes and a headband figured with gold, and in these dark days forty dirhams: on one face of the coin the name of God, on the other our crown and face, adorned for Nowruz and Mehregan, the two great feasts. Blessings on the man of little harm who remembers our diadem.” A high-starred, name-seeking rider came with the king’s letter in his hand.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "event-21",
+      "label": "Mahuy at the border of Tus",
+      "summary": "The king comes by Bost and Nishapur to Tus, and Mahuy Suri meets him with an army, dismounts and kisses the ground. Farrokhzad entrusts the king to him and goes to Rey; after a while Mahuy, a shepherd’s son, begins to long for the throne and feigns illness.",
+      "order": 21,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-yazdgerd3-s09"
+      ],
+      "spoilerLevel": 5,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-mahuy",
+          "role": "margrave who receives the king",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-farrokhzad-hormozd",
+          "role": "champion who entrusts the king",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-yazdegerd-iii",
+          "role": "king entrusted to Mahuy",
+          "presence": "involved_in_selected_scenes"
+        },
+        {
+          "entityId": "character-rostam-farrokhzad",
+          "role": "fallen champion mourned",
+          "presence": "deceased_subject"
+        },
+        {
+          "entityId": "place-tus",
+          "role": "border where they meet",
+          "presence": "setting"
+        },
+        {
+          "entityId": "place-bost",
+          "role": "land on the road",
+          "presence": "setting"
+        },
+        {
+          "entityId": "place-nishapur-of-the-poem",
+          "role": "city on the road",
+          "presence": "setting"
+        },
+        {
+          "entityId": "place-rey",
+          "role": "city Farrokhzad goes to",
+          "presence": "setting"
+        }
+      ],
+      "telling": "From there they beat the drums and went from Bost and Nishapur to Tus. Mahuy Suri learned that the king’s army had reached the border of Tus, and went out to meet him with a heavy army, all spear-bearers in armour. When the glory and throne of the king appeared, with the great banner and all that army, Mahuy quickly dismounted and showed every kind of humble service; he walked softly over the warm earth with his eyes full of tears of shame, kissed the ground and bowed, and stood before the king a long while.\n\nWhen Farrokhzad saw Mahuy and the army he had drawn up in rows, he was glad of him and gave him much advice: “I have entrusted to you this king of the seed of the Kayanians, so that you gird yourself for him; let no wind blow on him, even if he puts some favour upon you. I must go to Rey, and I do not know when I will see this crown of the Kayanians again; many like me have perished in battle with those spear-bearers. There was no rider in the world like Rostam, nor did a wise ear ever hear of one, and he was killed by a crow-headed man; so the day has turned against me. May God give him the place of the good, and the black crow the pain of the arrowhead.”\n\nMahuy said: “Champion, the king is my eye and my bright soul; I accept your trust: the sky is yours, and the king is yours.” Farrokhzad son of Hormozd went from there to Rey at the king’s command. Then time passed; kindness left the evil-thinker’s mind, and the shepherd began to long for the throne. His ways and nature changed: he made himself ill for a while, and found serving the king hard.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "event-22",
+      "label": "Mahuy’s letter to Bizhan",
+      "summary": "Mahuy writes to Bizhan of Samarkand, a lord of the line of the Tarkhans, offering him the king’s head, crown and treasure if he comes. On his counsellor’s advice Bizhan does not go himself but sends Barsam with ten thousand riders from Bukhara to Marv.",
+      "order": 22,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-yazdgerd3-s10"
+      ],
+      "spoilerLevel": 6,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-mahuy",
+          "role": "margrave who calls in the Turks",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-bizhan-of-samarkand",
+          "role": "lord who receives the letter",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-barsam",
+          "role": "commander sent with the riders",
+          "presence": "involved_in_selected_scenes"
+        },
+        {
+          "entityId": "character-yazdegerd-iii",
+          "role": "king offered as prey",
+          "presence": "mentioned_only"
+        },
+        {
+          "entityId": "place-samarkand-of-the-poem",
+          "role": "seat of Bizhan",
+          "presence": "setting"
+        },
+        {
+          "entityId": "place-bukhara-of-the-poem",
+          "role": "city the army comes from",
+          "presence": "setting"
+        },
+        {
+          "entityId": "place-marv",
+          "role": "city the army reaches",
+          "presence": "setting"
+        }
+      ],
+      "telling": "There was a champion of wide power named Bizhan, of the line of the Tarkhans, whose seat was in the city of Samarkand, with ties of kinship in that land. When the wretched Mahuy grew self-willed, a letter went from him to Bizhan: “Unharmed son of a champion, a profitable war lies before you: the king of the world is here with his army, his crown, his seat and his diadem. If you come, his head and crown and seat are yours, and his treasure and his black parasol too.”\n\nWhen Bizhan read the letter, he saw the world laid before self-willed Mahuy. He asked his counsellor what he remembered of such a tale: “If I lead my army to help Mahuy, my standing here will be ruined; the king of Chin will mock me and call me witless and a flatterer; and if I do not, he will say that I held back for fear of the day of shame and battle.” The counsellor answered: “Lion-hearted man, it would be shameful for you to go from here to help Mahuy and come back again. Order Barsam to go to that battlefield with an army; if you go to war at the word of Suri, the man of weight will call you light-headed.”\n\nBizhan said that this was the right counsel and that he himself should not stir. He ordered Barsam to take ten thousand sword-wielding riders and make war at Marv, if they might lay hands on the treasure of Iran. The army came from Bukhara like flying pheasants and reached Marv in a week; in the dark of night, at cock-crow, the sound of drums rose from that march.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "event-23",
+      "label": "The flight to the mill",
+      "summary": "Mahuy tells the unsuspecting king that the Turks have come. Yazdegerd puts on his armour and charges, but his men turn their backs and leave him among the enemy. He fights until he can do no more, then flees and hides in a mill on the Zarq, leaving his gold-trapped horse, mace and sword behind.",
+      "order": 23,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-yazdgerd3-s10"
+      ],
+      "spoilerLevel": 6,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-yazdegerd-iii",
+          "role": "king betrayed in battle",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-mahuy",
+          "role": "margrave whose men abandon the king",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "place-marv",
+          "role": "march of the battle",
+          "presence": "setting"
+        },
+        {
+          "entityId": "place-zarq",
+          "role": "water where the king hides",
+          "presence": "setting"
+        }
+      ],
+      "telling": "The king of the world knew nothing of this, nor that Mahuy Suri was his ill-wisher. At the first light of dawn a rider came running to the king: Mahuy says that an army of Turks has come, led by the commander of the Khan and the Faghfur of Chin, so many that the earth cannot bear them; what does the king command? The king flared up and put on his armour, and the world went black with dust. When he saw the force of the Turks’ attack, he drew his sword and came before his army like an elephant, and the ground became like the sea of the Nile.\n\nBut when he charged the army of the Turks, not one warrior was left behind him: all turned their backs on the crowned king and left him in the middle of the riders. When Mahuy turned back, the king understood his hidden trickery; for this had been Mahuy’s plan, that the king be left in the middle of the enemy’s army. The king grew restless in the fight, striking with his sword, his feet and his stirrups; he killed many of the renowned, and when he could do nothing more, he turned his back.\n\nMany Turks were behind him; he had a Kabuli sword in his fist and raced, seething like lightning from a cloud. There was a mill on the water of Zarq: the king of the world dismounted from his horse and hid from his enemies in the mill. The riders turned to the search, and all Zarq was full of talk of him; his horse with its golden trappings was left behind, and his mace and his sword in its golden sheath, and the Turks went shouting after that horse and its gear. Hidden in the house of the mill, he sat down on a little dry grass.\n\nSuch is the custom of this house of deceit, the poet says: its heights are high and its depths are deep. When his fortune was awake, the sky raised his throne to the heavens; now a mill was his share, and its poison far outweighed its honey. Why bind your heart to this house of mockery, where at any moment the drum may sound and a cry go up to pack your goods, and you see no throne but the tomb?",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "event-24",
+      "label": "The miller",
+      "summary": "At sunrise the poor miller Khosrow opens his mill and finds a man like a tall cypress in a crown and gold shoes. The king says he is an Iranian fleeing the army of Turan and asks for food and a barsom; when the miller goes to the headman of Zarq for one, he is brought before Mahuy and describes the stranger.",
+      "order": 24,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-yazdgerd3-s10"
+      ],
+      "spoilerLevel": 6,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-miller-khosrow",
+          "role": "miller who finds the king",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-yazdegerd-iii",
+          "role": "king hiding in the mill",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-headman-of-zarq",
+          "role": "headman who sends the miller on",
+          "presence": "involved_in_selected_scenes"
+        },
+        {
+          "entityId": "character-mahuy",
+          "role": "margrave who questions the miller",
+          "presence": "involved_in_selected_scenes"
+        },
+        {
+          "entityId": "place-zarq",
+          "role": "water of the mill",
+          "presence": "setting"
+        }
+      ],
+      "telling": "With his lips unfed and his eyes full of tears, the king waited until the sun rose. The miller opened the door of the mill with a load on his back and a little grass. He was a lowly man named Khosrow, with neither throne nor treasure, crown nor fortune, who made his living from that mill and did no other work. He saw a warrior like a tall cypress sitting sorrowfully on the stone, a royal crown on his head, his breast shining with Chinese brocade, golden shoes on his feet and sleeves of pearls and gold.\n\nKhosrow stared at him in amazement and called on the name of God. “King with the face of the sun,” he said, “how did you come to this mill? What a seat for you, a mill full of wheat and dust and a little grass! What man are you, with such glory and stature, such as the sky has never seen?” The king said: “I am of the Iranians; I fled from the army of Turan.” The miller answered in shame that he had nothing but poverty: “If barley bread will serve you, and the poor greens of the stream, I will bring them, and whatever else there is.” For three days the king had had no rest from battle for table or feast; he said: “Bring what you have; and for my meal a barsom will be needed too.”\n\nThe humble man quickly set down an old wooden tray with greens and barley bread on it, and hurried off for a barsom. He went to the headman of Zarq to ask him for one; meanwhile Mahuy had sent men to every side, seeking only the king. The headman asked whom the barsom was for, and Khosrow told him: a warrior was sitting in the mill on the grass, tall as a straight cypress, with the face of the sun and royal glory, bow-like brows and sad narcissus eyes, who wished to murmur the prayer over his food. The headman told him to go and say the same to Mahuy Suri, lest that base man find it out some other way, and at once gave him to a man who brought the seasoned miller before Mahuy.\n\nMahuy asked him whom he had wanted the barsom for, and the fearful man said: “I opened the door of the mill in anger, and know that I saw the sun with my own eyes: two eyes like a frightened deer’s, the mill bright as the sun from him, his food dry bread and his seat grass. Whoever has not seen the glory of God should hear it from this miller: his crown is full of unpierced pearls, his breast shines with Chinese brocade; he is like spring in the month of Ordibehesht, a cypress that no landholder ever planted.”",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "event-25",
+      "label": "Mahuy’s command",
+      "summary": "Mahuy knows that the stranger is Yazdegerd and orders the miller to cut off his head or lose his own. The priest Radui, the man of faith Hormozd Kharrad, Shahruy and Mehrnush warn him in turn that killing the king will bring a curse on him and his seed; but the shepherd’s son’s heart is set on the throne.",
+      "order": 25,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-yazdgerd3-s11"
+      ],
+      "spoilerLevel": 7,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-mahuy",
+          "role": "margrave who orders the killing",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-miller-khosrow",
+          "role": "miller given the order",
+          "presence": "involved_in_selected_scenes"
+        },
+        {
+          "entityId": "character-radui",
+          "role": "priest who warns him",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-hormozd-kharrad",
+          "role": "man of faith who warns him",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-shahruy",
+          "role": "nobleman who warns him",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-mehrnush",
+          "role": "nobleman who warns him",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-yazdegerd-iii",
+          "role": "king whose death is ordered",
+          "presence": "mentioned_only"
+        },
+        {
+          "entityId": "character-khosrow-parviz",
+          "role": "king recalled for his vengeance",
+          "presence": "mentioned_only"
+        },
+        {
+          "entityId": "dynasty-sasaniyan",
+          "role": "house of the king",
+          "presence": "mentioned_only"
+        }
+      ],
+      "telling": "When Mahuy had gathered his thoughts, he knew that this was none other than Yazdegerd. He said to the miller: “Hurry from this gathering and cut his head from his body at once, or I will cut off yours and leave no one of your stock alive.” The great men, the watchful nobles and the brave heard it, and the whole gathering was full of anger against him, their tongues full of words and their eyes full of tears.\n\nThere was a priest named Radui, who held his soul and mind in rein. He said to Mahuy: “Evil-thinking man, why has the demon darkened your eye? Kingship and prophethood are two jewels in one ring; if you break one of them, you throw soul and reason underfoot. Harm will come to you first: you will leave your son a field whose fruit is bitter and whose leaves are blood, and your son will surely reap what you sow.” Then a God-worshipping man of faith, Hormozd Kharrad, who had never put his hand to an evil deed, said: “Cruel man, do not turn from the path of pure God. I see your heart and mind dark and thorns in your bosom; your life will be unhappy, and when you go, your seat will be in fire.”\n\nHe sat down, and Shahruy rose and said to Mahuy: “Why this daring? The king came to the war, and the Khan and the Faghfur were his allies. Many have found men of this line without helpers and never hastened to kill them. If you are a servant, do not shed the blood of kings, for you will be cursed until the resurrection.” He sat down weeping, and Mehrnush rose, full of pain: “Base-born man, even a crocodile is ashamed of the blood of the Kayanians, and a leopard does not tear one it finds slain. Remember what came to Zahhak after he killed Jamshid, to Tur after he killed Iraj, to Afrasiab after Siavash, to Arjasp after Lohrasp, and how Parviz repaid Bandoy and Gostaham for King Hormozd. Go to the king and ask his pardon, gather the scattered army and fight the Turks: this Yazdegerd is a lion in war, the only memento of the Sasanians, father after father down from Ardashir. Fear God, and do not shame yourself for nothing.”\n\nBut the shepherd’s son’s heart was full of the throne, and the counsel of the priests weighed hard on him. They spoke with the seeker of vengeance until the world grew dark and the moon sat in the sun’s place, and not a hair of him turned. When night fell, he told them: “Go, wise men; tonight I will turn this over with my son and bring knowledge from every side.”",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "event-26",
+      "label": "The night council",
+      "summary": "With his confidants Mahuy fears that if Yazdegerd lives, armies will gather to him from every side. A wise man answers that both roads lead to grief; his son urges him to finish what he has begun before the king’s banner is raised against them.",
+      "order": 26,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-yazdgerd3-s11"
+      ],
+      "spoilerLevel": 7,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-mahuy",
+          "role": "margrave who weighs the killing",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-son-of-mahuy",
+          "role": "son who urges the killing",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-yazdegerd-iii",
+          "role": "king whose fate is weighed",
+          "presence": "mentioned_only"
+        }
+      ],
+      "telling": "The wise men left him, and a priest came from his army. When Mahuy sat with his trusted men, he asked: “What do you see in this? If Yazdegerd stays alive, armies will gather to him from every side. My secret has been laid bare to the world, high and low have all heard it; his ill will will cost me my life, and neither my body nor my land nor my fruit will remain.”\n\nThe wise man answered: “This should never have been begun. If the king of Iran becomes your enemy, harm will surely come to your body from him; and if you shed his blood with your own hand, God is his avenger in the world. Left and right there is toil and grief and pain; see now what you must do.”\n\nHis son said: “Fortunate father, once you make an enemy, clear him from your path. Armies will come to him from Chin and from beyond, and the face of the earth will grow narrow for us. Do not think this a small matter: once you have the upper hand, carry out the wish of men. If they make a banner from the hem of his robe, they will tear you and your army up by the roots.”",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "event-27",
+      "label": "The death of Yazdegerd",
+      "summary": "Mahuy sends the miller to kill the king, with riders behind him to take the crown, earrings, seal and robe before they are stained. Weeping and praying, the miller comes close as if to whisper and stabs the king in the side; the king falls with his barley bread before him, and the riders strip his body and curse Mahuy.",
+      "order": 27,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-yazdgerd3-s12"
+      ],
+      "spoilerLevel": 8,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-miller-khosrow",
+          "role": "miller who stabs the king",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-yazdegerd-iii",
+          "role": "king killed in the mill",
+          "presence": "involved_in_selected_scenes"
+        },
+        {
+          "entityId": "character-mahuy",
+          "role": "margrave who gives the order",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "place-zarq",
+          "role": "water of the mill",
+          "presence": "setting"
+        }
+      ],
+      "telling": "When unjust Mahuy heard what his son had said, he said to the miller: “Rise, take riders and shed the enemy’s blood.” The miller heard him and could see neither head nor foot to the matter. In the evening of the day Aniran of the month Khordad he went toward the mill, to the king, leaving Mahuy’s court with his eyes full of tears and his heart full of blood. Mahuy quickly sent riders after him like smoke, ordering that the crown, the earrings, the seal and the royal robe be taken from the body before they were all stained with blood.\n\nThe miller went with his eyes full of water and his cheeks yellow as the sun, saying: “Bright Creator, you are higher than the turning of the times; make him who gave this hateful command writhe in body and soul.” He came to the king with his heart full of shame and fear, his cheeks wet and his mouth dry as dust, and drew close, as one who whispers a secret in the ear; then he struck a dagger into the king’s side. A sigh left the king at the wound, and his head and his crown fell into the dust, with the barley bread before him.\n\nThis sevenfold sky, the poet says, grows weary of what it has nursed, and the innocent Yazdegerd is killed; so a crowned king died, and not one rider of his army bore him off. There is no reason in the turning sky; its anger cannot be told from its love, and better not to look at the world with one’s eyes, nor feel love or anger at what it does. Mahuy’s ill-starred riders saw that the royal tree had come to rest from throne and battlefield, and each went to look at his face. They undid the fastenings of his purple robe and took the crown, the collar and the golden shoes, leaving the body of the king of Iran on the ground, full of blood, his side torn by the blade; and as they rose from before him they cursed Mahuy, that his body too might lie so in blood upon the earth.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "event-28",
+      "label": "The tomb in the garden",
+      "summary": "Mahuy has the body thrown into the whirlpool of the Zarq. In the morning one of the monks sees it and brings word; monks and priests draw the king out of the water, lament him, build him a tall tomb in a garden and lay him in it, each speaking words of mourning.",
+      "order": 28,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-yazdgerd3-s12"
+      ],
+      "spoilerLevel": 8,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-monks-of-marv",
+          "role": "mourners who bury the king",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-yazdegerd-iii",
+          "role": "dead king",
+          "presence": "deceased_subject"
+        },
+        {
+          "entityId": "character-mahuy",
+          "role": "margrave who has the body thrown away",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-kesra-anushirvan",
+          "role": "forefather of the dead king",
+          "presence": "mentioned_only"
+        },
+        {
+          "entityId": "place-zarq",
+          "role": "water where the body is found",
+          "presence": "setting"
+        }
+      ],
+      "telling": "The riders went quickly to Mahuy with the bracelets and the unpierced jewels and told him that the king had passed from rest and from battle. He ordered that at the hour of sleep the king’s body be thrown from the mill into the water, and two ill-hearted servants dragged the bloody body of the king and, not knowing the worth of the dead, threw it into the whirlpool of the Zarq.\n\nWhen night turned to day and people came out, two worthy men came there; one of the god-fearing mourners came to the edge of the stream and saw the naked body in the water. He hurried in distress to the house of a monk and told the mourners what he had seen: the king of the age was drowned, naked in the whirlpool of the Zarq. Many of the mourners went, priests and monks from every door, and a cry of grief rose from the monk: “Crowned king, noble one! No one has ever seen, nor heard before the Messiah, that a slave of bad birth, a castaway, should strike a king. Alas for that head and crown and stature, that heart, knowledge and counsel; alas for the head of the seed of Ardashir, alas for this young and lion-like rider.”\n\nFour of the priests stripped and went into the stream, drew out the body of the young king, the grandson of the world-lord Nushin-Ravan, and brought it to dry land, and young and old wept long over it. They built a tomb in a garden and raised its top to the clouds; they dried the wound of the dagger with gum, pitch, camphor and musk, dressed him in yellow brocade with fine linen beneath and lapis-blue above, and the priests anointed his resting place with wine, musk, camphor and rose-water.\n\nThen each spoke over him. One said that a man may smile and still be one of the grieving; another, that the king who closed his lips no longer sees crown or throne; another, that he had planted a cypress in the garden of paradise and his soul would see the tree it planted; another, that God had taken his soul and given his body to the mourners, and that the king’s place was paradise while the ill-wisher’s soul went to hell. The bishop said: “We are your servants and pray for your pure soul; may this tomb be your garden of tulips.” They lifted the coffin and carried it from the plain to the tomb, and the king went unwillingly to that bed; his toil was ended, and his throne and crown.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "event-29",
+      "label": "The poet’s lament",
+      "summary": "The poet asks whether to call Yazdegerd’s death justice or the vengeance of the seven spheres, and no philosopher can answer him. He bids the reader enjoy what he has today, and complains that this year’s hail has fallen on him like death.",
+      "order": 29,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-yazdgerd3-s13"
+      ],
+      "spoilerLevel": 8,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "person-ferdowsi",
+          "role": "poet who laments",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-yazdegerd-iii",
+          "role": "king whose death he weighs",
+          "presence": "deceased_subject"
+        }
+      ],
+      "telling": "Shall we call this justice to Yazdegerd, the poet asks, or vengeance from these seven spheres? If the sky itself knows neither vengeance nor justice, no philosopher has given him an answer; and if a man of faith spoke, all he said was closed, and the answer stayed hidden.\n\nIf you have any treasure, good-hearted man, use it and do not let your heart wait for tomorrow, for the world passes over you and time counts our breaths. Be master of what you eat; if you remain, the one who gave will give again.\n\nIf his income and his spending were equal, he says, the times would be a brother to him. This year the hail came down like death, and death would have been better than the hail: the high wheel has shut his door to firewood, wheat and sheep. Bring wine, for little of our day is left; so it has always been, and it has stayed with no one.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "event-30",
+      "label": "The shepherd’s son on the throne",
+      "summary": "Mahuy has those who built the tomb killed and their land plundered. With the king’s crown and seal he longs for the throne, and his counsellor teaches him to say that the king gave them to him on the night the Turks came. The army knows it is a lie, but Mahuy sits on the throne, wins Khorasan by guile, gives Balkh and Herat to his eldest son and marches toward Bukhara to seek vengeance on Bizhan.",
+      "order": 30,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-yazdgerd3-s14"
+      ],
+      "spoilerLevel": 9,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-mahuy",
+          "role": "margrave who takes the throne",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-monks-of-marv",
+          "role": "mourners he has killed",
+          "presence": "involved_in_selected_scenes"
+        },
+        {
+          "entityId": "character-yazdegerd-iii",
+          "role": "dead king whose seal he uses",
+          "presence": "deceased_subject"
+        },
+        {
+          "entityId": "character-bizhan-of-samarkand",
+          "role": "lord he means to attack",
+          "presence": "mentioned_only"
+        },
+        {
+          "entityId": "place-khorasan-of-the-poem",
+          "role": "land he takes by guile",
+          "presence": "setting"
+        },
+        {
+          "entityId": "place-bukhara-of-the-poem",
+          "role": "city he marches toward",
+          "presence": "setting"
+        }
+      ],
+      "telling": "Someone came and told Mahuy Suri that the king of the world was now one with the dust: the priests, the elders and the monks of Rum, all the mourners of that land, had gone lamenting, young and old, carried the king’s body out of the water and built him a tomb in a garden, tall and great above the meadows. Wretched, ill-omened Mahuy said that Iran had never before been kin to Rum, and sent men to kill all who had built that tomb and all who had grieved over it, and to plunder the land.\n\nThen he looked around the world and saw no one of the seed of the great; the crown and the king’s seal were with him, and the shepherd’s son longed for the seat. He called all his confidants and said to his counsellor: “The day of shame and battle has come. I have neither treasure nor name nor birth; Yazdegerd’s name is on the ring, and men will not bend to me by the sword. No man of knowledge will call me king, and the army will not rest on my seal. Why did I shed the blood of the king of the world? All night I have been full of blood from thinking.” The counsellor said: “It is done, and the world is full of the noise of it. Gather the seasoned men and say with a sweet tongue that the king gave you this crown and ring for your greatness: when he knew the army of the Turks had come, he called you as the night grew dark and told you to keep this crown and ring for the day of vengeance, and not to give his seat to the enemy. Who will know whether it is true or false?”\n\nMahuy praised him and called all the chiefs of the army and spoke to them in this way. The army knew that it was not true, and that for his insolence his head deserved to be cut off; but one champion said: “This is your affair, whether the words are true or false.” When he heard it, he sat on the royal throne, and Khorasan came into his hand by guile. He gave away the land to the great men, saying that he held the seal of the king of the world; he gave Balkh and Herat to his eldest son and sent armies to every side, raising up the ill-minded and casting down the wise, until crookedness appeared on every side.\n\nWhen his army and wealth had grown, the heart of the man without substance swelled; he paid the troops and filled the heads of his family with wind. He went to the Amu with a new army of warriors, with a seasoned man named Gorastun at the head of the vanguard, and turned toward the city of Bukhara: “We must take Samarkand and Chach with this seal and crown, by the command of Yazdegerd, king of the world, who was lord of these seven climes, and seek vengeance with the sword from Bizhan, by whom the fortune of Iran was darkened.”",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "event-31",
+      "label": "Bizhan learns the truth",
+      "summary": "Word reaches Bizhan that Mahuy has taken the throne and is marching on the Jeyhun. Barsam tells him how Mahuy, after three days of war at Marv, bought him off with his lord’s treasure and then killed the king in secret. Bizhan asks whether any heir of the king remains; when Barsam says the line is ended, he gathers the Turks and faces Mahuy’s army at Peykand.",
+      "order": 31,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-yazdgerd3-s15"
+      ],
+      "spoilerLevel": 10,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-bizhan-of-samarkand",
+          "role": "lord who learns of the killing",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-barsam",
+          "role": "commander who tells the tale",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-mahuy",
+          "role": "usurper marching to war",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-yazdegerd-iii",
+          "role": "king killed in secret",
+          "presence": "deceased_subject"
+        },
+        {
+          "entityId": "place-marv",
+          "role": "city of the war",
+          "presence": "setting"
+        },
+        {
+          "entityId": "place-bukhara-of-the-poem",
+          "role": "city Bizhan reaches",
+          "presence": "setting"
+        },
+        {
+          "entityId": "place-peykand",
+          "role": "field where Mahuy’s army stands",
+          "presence": "setting"
+        }
+      ],
+      "telling": "At last the news reached Bizhan that Mahuy had taken the throne of greatness and sent his seal and ring to every side, that the land was bending to him and that he had now turned toward the Jeyhun with a fighting army. Bizhan asked who had given him the crown, and Barsam told him the tale: “King, when I brought so many riders from Chach and so much baggage to Marv, Yazdegerd slipped away alone from the midst of the army. You had been told that his golden throne, his jewelled bracelet, his treasure and his crown would be sent to you at Chach. I fought at Marv for three days; on the fourth, when the sun lit the world, I fought hard in anger, and faithless Mahuy turned his back.”\n\n“Then Mahuy brought his lord’s treasure and laid it before me without a struggle; and when the man of no substance was full of wealth, it was as if he had never seen me. The army stayed two months at Marv, and he showed us no kindness. He killed his lord in secret, so great a king of the world, a rider who in the midst of the army seemed to lift his head above the moon, before whose mace no Turk would go; and when the king was dead, he took the kingdom in this unholy way. Now the vanguard says that an army is coming, and we must not let them cut our road.”\n\nBizhan gathered the riders of the Turks; he came in haste from Qajqar Bashi without a pause on the way, and when he reached the city of Bukhara he spread his army over the plain of Nakhshab. He told his companions not to hurry until Mahuy brought his army across the water to fight, so that they might take vengeance for the king. Then he asked whether any child of the renowned king was left – the king had a brother, and if not a son, then perhaps a daughter – whom they might bring and help, and give mastery over Mahuy. Barsam said: “King, the time of this line is over; the Arabs hold those cities, where neither a king nor a worshipper of God remains.”\n\nWhen Bizhan heard this, he struck his hand to his head at the work of the world and set out. The vanguard came to say that an army was making ready for battle at Peykand; an army came over the water in boats, and the dust hid the sun. Bizhan came to the head of his army; and when Mahuy Suri saw it, so many coats of mail, helmets and golden shields, spears, maces and axes of Chach, his soul seemed to fly from his body, and in grief he drew up a line facing them.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "event-32",
+      "label": "The end of Mahuy",
+      "summary": "When Mahuy slips away from the heart of his army, Bizhan sends Barsam after him. Barsam catches him on the sands of Ferab and brings him bound. Bizhan cuts off his hands, feet, ears and nose, leaves him on the hot sand and burns him with his three sons; the poet says that the age of Omar follows.",
+      "order": 32,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-yazdgerd3-s16"
+      ],
+      "spoilerLevel": 10,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-bizhan-of-samarkand",
+          "role": "lord who punishes the king’s killer",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-barsam",
+          "role": "commander who captures Mahuy",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-mahuy",
+          "role": "king’s killer brought to his end",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-yazdegerd-iii",
+          "role": "king avenged",
+          "presence": "deceased_subject"
+        },
+        {
+          "entityId": "character-omar-of-the-poem",
+          "role": "leader whose age follows",
+          "presence": "mentioned_only"
+        },
+        {
+          "entityId": "place-sands-of-ferab",
+          "role": "sands where Mahuy is caught",
+          "presence": "setting"
+        }
+      ],
+      "telling": "When Bizhan had set his whole army in order, he meant to lay an ambush for the Iranians; Mahuy learned of it and went off, shouting, from the heart of his army. Bizhan saw his banner and knew that he meant to flee, and ordered Barsam to take his men aside from the centre: “Do not let Mahuy Suri slip away from the battle to the Jeyhun; keep your eyes on him, for we have another plan for him.” When Barsam of Chin saw his banner, he drew his men aside and raced after him to the sands of Ferab, his face furrowed and his lips full of curses, and there he caught him.\n\nHe weighed down his stirrups and pressed on; when he came level with Mahuy he did not use his dagger but showed his daring, seized him by the belt, lifted him from the saddle and easily threw him to the ground; then he dismounted, bound his hands, drove him on ahead and mounted again. His companions came up, and the whole plain was full of talk: they told Barsam not to take him along but to strike off his neck with an axe. He answered that this was not the way, for Bizhan did not yet know of this chase.\n\nWord came to Bizhan that the hidden slave had been taken – frenzied Mahuy, cruel, without faith, the killer of his lord – and he was glad and freed of his care. They pitched a canopy on the soft sand, and Mahuy was brought in like a hot wind. When the guilty man saw Bizhan’s face, reason left his head; from fear he became like a body without a soul and threw the running sand on his head. Bizhan said: “Base-born man, may no one have a servant like you! Why did you kill that just king, the lord of victory and of the throne, king from father to father, the memento of Nushin-Ravan in the world?” Mahuy answered that from an evildoer nothing comes but killing and reproach: “For this evil strike off my neck now, and throw me down before this gathering” – for he feared that Bizhan would flay him and drown his body in blood for that vengeance.\n\nThe brave man understood his secret and was slow to answer; then he said: “So I shall, to drive the vengeance out of my heart: with such manhood, knowledge, counsel and nature, you longed for a crown and throne!” He cut off his hand with his sword and said that this hand had no equal in evil; then he had his two feet cut off, and his ears and nose, and mounted his horse, ordering that he be left on the hot sand to sleep in his shame. A herald went round the army and cried at the door of every tent: “Servants who kill your lords, do not stir up madness for nothing; may whoever had no pity on the life of his king never see a throne.” Mahuy’s three young sons were with the army, all three with throne and crown; a fire was lit on that spot, and the father and all three sons were burned. No one of that seed was left in the world, and the great men curse that family. And from now on, the poet says, comes the age of Omar: when the faith arrives, the throne will be a pulpit.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "event-33",
+      "label": "The end of the book",
+      "summary": "The poet tells how, past sixty-five, he turned to the history of kings while others praised him and gave him nothing; of the help of Ali Deylami and the generosity of Hoseyn Qotayb; of his praise of Mahmud at seventy-one. He ends the tale of Yazdegerd on the day Ard of the month Esfand, and says that, having scattered the seed of words, he will not die.",
+      "order": 33,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-yazdgerd3-s17"
+      ],
+      "spoilerLevel": 11,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "person-ferdowsi",
+          "role": "poet who ends his book",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-yazdegerd-iii",
+          "role": "king whose tale is ended",
+          "presence": "mentioned_only"
+        }
+      ],
+      "telling": "When sixty-five years had passed over him, the poet says, his thoughts, pain and toil grew greater; he came to need the history of the kings and set himself before his slow-turning star. Great men and free men of knowledge copied it all for nothing, while he sat watching them from afar as if he were their hired man; he got nothing from them but “Well done!”, and his gall split at their praise. The tops of his old purses were tied shut, and that knot wounded his bright heart.\n\nOf the renowned men of the city, Ali Deylami had a share in it, whose affairs always went well among the great and bright-souled; and Hoseyn Qotayb, of the free men, who did not ask for his words for nothing: from him the poet had food and clothing, silver and gold, and from him he found movement, feet and wings. He knew nothing of the root and branch of taxes and lay rolling in his quilt; if the ruler of the world were not short of means, he says, he would have a seat at the head of the court.\n\nWhen his years came to seventy-one, he brought the sky beneath his verse. May Mahmud’s court flourish, his head be green and his heart glad; the poet praises him so that his words will be spoken in the world, openly and in secret, calling him the lamp of the Persians and the sun of the Arabs. Now the tale of Yazdegerd has come to its end, in the month Esfand, on the day Ard, when five times eighty years had passed since the Hegira, in the name of the Judge of the world.\n\nWhen this renowned book has come to its end, he says, the land will be full of his words; from then on he will not die, for he lives, having scattered the seed of words. Whoever has sense, judgment and faith will praise him after his death.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    }
+  ],
+  "media": []
+}

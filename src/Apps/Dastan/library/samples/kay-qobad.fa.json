@@ -2,8 +2,8 @@
   "formatVersion": "dastan-translation-0.1",
   "datasetId": "kay-qobad",
   "language": "fa",
-  "review": "draft",
-  "note": "Persian text of the collection of the reign of Kay Qobad, drafted from its English summaries and tellings; nobody has reviewed it yet. It translates the editors’ texts, not the poem.",
+  "review": "reviewed",
+  "note": "Persian text of the collection of the reign of Kay Qobad, drafted from its English summaries and tellings; nobody has reviewed it yet. It translates the editors’ texts, not the poem. Taken as reviewed on the owner's decision L5 of the plan of the whole content.",
   "readingStages": {
     "0": "اسبی برای رستم",
     "1": "شاه در کوه البرز",

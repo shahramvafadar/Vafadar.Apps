@@ -1,0 +1,1718 @@
+{
+  "schemaVersion": "dastan-pilot-0.2",
+  "datasetId": "the-first-kings",
+  "worldId": "world-shahnameh",
+  "subjectId": "story-reign-kayumars",
+  "topic": "culture",
+  "documentVersion": "0.1",
+  "preparedAt": "2026-12-02",
+  "status": "source_backed_editorial_sample_complete_arc",
+  "editionContext": {
+    "id": "edition-ganjoor-the-first-kings-2026-12-02",
+    "workId": "work-shahnameh",
+    "baseText": "Ganjoor online transcription of Ferdowsi’s Shahnameh: the reign of Kayumars, sections 1 and 2; the reign of Hushang, sections 1 to 3; the reign of Tahmuras, its one section.",
+    "baseUrl": "https://ganjoor.net/ferdousi/shahname/qmars",
+    "criticalPrintEdition": "Not independently established for this online transcription.",
+    "scope": "The first three reigns of the poem in its order, from Kayumars to the end of Tahmuras; the opening of the book before them and the reign of Jamshid after them are not part of it.",
+    "evidencePolicy": "Use actual verse for narrative assertions. Site-generated summaries are not the selected base text.",
+    "calendarMapping": null,
+    "summaryLanguage": "English",
+    "translationPolicy": "Original English paraphrases prepared for this collection; not a quoted modern translation.",
+    "editorialReview": "A specialist edition and verse-locator check remains pending before release."
+  },
+  "spoilerPolicy": {
+    "kind": "minimum_reader_progress_level",
+    "levels": [
+      {
+        "level": 0,
+        "label": "The first king"
+      },
+      {
+        "level": 1,
+        "label": "The death of Siamak"
+      },
+      {
+        "level": 2,
+        "label": "The revenge"
+      },
+      {
+        "level": 3,
+        "label": "Hushang and the fire"
+      },
+      {
+        "level": 4,
+        "label": "The binder of demons"
+      }
+    ],
+    "defaultLevel": 0,
+    "rule": "Show a record only when spoilerLevel is at or below the selected boundary and all other publication/access checks pass. Recompute graph layout, labels, counts, media and recommendations after filtering."
+  },
+  "publication": {
+    "state": "published_revision",
+    "localDemoAllowed": true,
+    "publicReleaseApproved": true,
+    "revision": {
+      "number": 1,
+      "publishedAt": "2026-12-03"
+    },
+    "history": [
+      {
+        "number": 1,
+        "publishedAt": "2026-12-03",
+        "note": "The first publication, on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement.",
+        "changes": []
+      }
+    ]
+  },
+  "inputContract": {
+    "rawDatasetPubliclyServable": false,
+    "reviewerFilesPubliclyServable": false
+  },
+  "sources": [
+    {
+      "id": "src-ganjoor-index",
+      "title": "Ganjoor, Ferdowsi’s Shahnameh: the table of contents",
+      "url": "https://ganjoor.net/ferdousi/shahname",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-11-23",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-ganjoor-qmars-s01",
+      "title": "Ganjoor: بخش ۱ - پادشاهی کیومرث سی سال بود",
+      "url": "https://ganjoor.net/ferdousi/shahname/qmars/sh1",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-02",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۱ - پادشاهی کیومرث سی سال بود"
+    },
+    {
+      "id": "src-ganjoor-qmars-s02",
+      "title": "Ganjoor: بخش ۲ - جنگ هوشنگ نوهٔ کیومرث با دیوان به کین‌خواهی پدرش سیامک",
+      "url": "https://ganjoor.net/ferdousi/shahname/qmars/sh2",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-02",
+      "spoilerLevel": 2,
+      "passageLocator": "بخش ۲ - جنگ هوشنگ نوهٔ کیومرث با دیوان به کین‌خواهی پدرش سیامک"
+    },
+    {
+      "id": "src-ganjoor-hushang-s01",
+      "title": "Ganjoor: بخش ۱ - پادشاهی هوشنگ چهل سال بود",
+      "url": "https://ganjoor.net/ferdousi/shahname/hushang/sh1",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-02",
+      "spoilerLevel": 3,
+      "passageLocator": "بخش ۱ - پادشاهی هوشنگ چهل سال بود"
+    },
+    {
+      "id": "src-ganjoor-hushang-s02",
+      "title": "Ganjoor: بخش ۲ - کشف شیوهٔ برافروختن آتش به دست هوشنگ و سابقهٔ جشن سده",
+      "url": "https://ganjoor.net/ferdousi/shahname/hushang/sh2",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-02",
+      "spoilerLevel": 3,
+      "passageLocator": "بخش ۲ - کشف شیوهٔ برافروختن آتش به دست هوشنگ و سابقهٔ جشن سده"
+    },
+    {
+      "id": "src-ganjoor-hushang-s03",
+      "title": "Ganjoor: بخش ۳ - بنیان کردن آهنگری و صنعت‌های دیگر به دست هوشنگ",
+      "url": "https://ganjoor.net/ferdousi/shahname/hushang/sh3",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-02",
+      "spoilerLevel": 3,
+      "passageLocator": "بخش ۳ - بنیان کردن آهنگری و صنعت‌های دیگر به دست هوشنگ"
+    },
+    {
+      "id": "src-ganjoor-tahmoores-s01",
+      "title": "Ganjoor: تَهمورِث(تَخمورِپ، تَخمه اورپه)",
+      "url": "https://ganjoor.net/ferdousi/shahname/tahmoores/sh1",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-02",
+      "spoilerLevel": 4,
+      "passageLocator": "تَهمورِث(تَخمورِپ، تَخمه اورپه)"
+    },
+    {
+      "id": "src-iranica-ferdowsi-i",
+      "title": "Ferdowsi, Abu’l-Qasem i. Life – Encyclopaedia Iranica",
+      "url": "https://www.iranicaonline.org/articles/ferdowsi-i/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-23",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-golha-ferdowsi",
+      "title": "Firdawsi – Golha project, people/587",
+      "url": "https://www.golha.co.uk/en/people/587",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-23",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-agakhan-firdausi-court-poets",
+      "title": "Firdausi and the Three Poets of Ghazna, AKM156 – Aga Khan Museum",
+      "url": "https://collections.agakhanmuseum.org/collection/artifact/firdausi-and-the-three-poets-of-ghazna-akm156",
+      "kind": "museum_object_record",
+      "accessedAt": "2026-11-23",
+      "spoilerLevel": 0
+    }
+  ],
+  "entities": [
+    {
+      "id": "work-shahnameh",
+      "type": "Work",
+      "kinds": [
+        "poem"
+      ],
+      "label": "The Shahnameh",
+      "summary": "The literary work in which the reigns of the first kings are told.",
+      "sourceIds": [
+        "src-ganjoor-index",
+        "src-iranica-ferdowsi-i",
+        "src-agakhan-firdausi-court-poets",
+        "src-golha-ferdowsi"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "creator",
+          "entityId": "person-ferdowsi"
+        },
+        {
+          "fact": "created",
+          "time": {
+            "kind": "period",
+            "start": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "commonEra",
+                "year": 977,
+                "approximate": true
+              }
+            },
+            "end": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "commonEra",
+                "year": 1010
+              }
+            },
+            "continuity": "notAsserted"
+          }
+        }
+      ]
+    },
+    {
+      "id": "person-ferdowsi",
+      "type": "Person",
+      "kinds": [
+        "poet"
+      ],
+      "label": "Ferdowsi",
+      "summary": "The poet of the Shahnameh.",
+      "sourceIds": [
+        "src-iranica-ferdowsi-i",
+        "src-golha-ferdowsi",
+        "src-agakhan-firdausi-court-poets"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 939
+            },
+            "latest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 940
+            }
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1020
+            },
+            "latest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1025
+            }
+          }
+        },
+        {
+          "fact": "knownFor",
+          "text": "The poet of the Shahnameh."
+        }
+      ]
+    },
+    {
+      "id": "story-reign-kayumars",
+      "type": "NarrativeArc",
+      "kinds": [
+        "reignStory"
+      ],
+      "label": "The first kings",
+      "summary": "The first three reigns of the poem, those of Kayumars, Hushang and Tahmuras, in which the first king brings the custom of throne and crown.",
+      "sourceIds": [
+        "src-ganjoor-qmars-s01",
+        "src-ganjoor-index"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "partOf",
+          "entityId": "work-shahnameh"
+        }
+      ]
+    },
+    {
+      "id": "character-kayumars",
+      "type": "Character",
+      "kinds": [
+        "king"
+      ],
+      "label": "Kayumars",
+      "summary": "The first king, who brings the custom of throne and crown, makes his home in the mountains and dresses his people in leopard skins; wild beasts grow calm before him.",
+      "sourceIds": [
+        "src-ganjoor-qmars-s01"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "The first king"
+        }
+      ]
+    },
+    {
+      "id": "character-siamak",
+      "type": "Character",
+      "kinds": [
+        "royal"
+      ],
+      "label": "Siamak",
+      "summary": "The handsome, gifted son of Kayumars, in whom his father’s heart lives.",
+      "sourceIds": [
+        "src-ganjoor-qmars-s01"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Son of Kayumars"
+        }
+      ]
+    },
+    {
+      "id": "character-ahriman",
+      "type": "Character",
+      "kinds": [
+        "demon"
+      ],
+      "label": "Ahriman",
+      "summary": "The evil-doer who is the only enemy of Kayumars and who, envying his fortune, broods and schemes against him.",
+      "sourceIds": [
+        "src-ganjoor-qmars-s01"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Enemy of Kayumars"
+        }
+      ]
+    },
+    {
+      "id": "character-black-demon",
+      "type": "Character",
+      "kinds": [
+        "demon"
+      ],
+      "label": "The Black Demon",
+      "summary": "The son of Ahriman, a whelp like a great wolf, who grows bold, gathers a great army and seeks the throne and crown of Kayumars.",
+      "sourceIds": [
+        "src-ganjoor-qmars-s01"
+      ],
+      "spoilerLevel": 0,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Son of Ahriman"
+        }
+      ],
+      "names": [
+        {
+          "name": "Kharuzan",
+          "language": "en",
+          "kind": "alternative"
+        }
+      ]
+    },
+    {
+      "id": "place-mountain-of-kayumars",
+      "type": "NarrativePlace",
+      "kinds": [
+        "mountain"
+      ],
+      "label": "The mountain",
+      "summary": "The mountains in which Kayumars first makes his dwelling and where his fortune and throne rise.",
+      "sourceIds": [
+        "src-ganjoor-qmars-s01"
+      ],
+      "spoilerLevel": 0
+    },
+    {
+      "id": "character-sorush",
+      "type": "Character",
+      "kinds": [
+        "divineBeing"
+      ],
+      "label": "Sorush",
+      "summary": "The blessed messenger who comes in the likeness of a peri dressed in leopard skin to warn of the enemy, and who later brings the command of the Creator.",
+      "sourceIds": [
+        "src-ganjoor-qmars-s01"
+      ],
+      "spoilerLevel": 1,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Messenger of God"
+        }
+      ]
+    },
+    {
+      "id": "character-hushang",
+      "type": "Character",
+      "kinds": [
+        "king"
+      ],
+      "label": "Hushang",
+      "summary": "The son of Siamak, all wisdom and learning, whom his grandfather Kayumars raises in place of a son and sets at the head of the army of vengeance.",
+      "sourceIds": [
+        "src-ganjoor-qmars-s02"
+      ],
+      "spoilerLevel": 2,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Grandson of Kayumars"
+        }
+      ]
+    },
+    {
+      "id": "place-seven-climes",
+      "type": "NarrativeRegion",
+      "kinds": [
+        "land"
+      ],
+      "label": "The seven climes",
+      "summary": "The seven lands of the world, over which Hushang declares himself king.",
+      "sourceIds": [
+        "src-ganjoor-hushang-s01"
+      ],
+      "spoilerLevel": 3
+    },
+    {
+      "id": "character-serpent-of-the-mountain",
+      "type": "AnimalCharacter",
+      "kinds": [
+        "creature"
+      ],
+      "label": "The serpent",
+      "summary": "A long, black, swift creature met on the mountain, with eyes like two springs of blood and breath whose smoke darkens the world.",
+      "sourceIds": [
+        "src-ganjoor-hushang-s02"
+      ],
+      "spoilerLevel": 3,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Serpent of the mountain"
+        }
+      ]
+    },
+    {
+      "id": "character-tahmuras",
+      "type": "Character",
+      "kinds": [
+        "king"
+      ],
+      "label": "Tahmuras",
+      "summary": "The wise son of Hushang, called the binder of demons, who takes his father’s throne and vows to cut short the hand of the demons.",
+      "sourceIds": [
+        "src-ganjoor-tahmoores-s01"
+      ],
+      "spoilerLevel": 4,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Son of Hushang"
+        }
+      ]
+    },
+    {
+      "id": "character-shahrasp",
+      "type": "Character",
+      "kinds": [
+        "sage"
+      ],
+      "label": "Shahrasp",
+      "summary": "The pure minister of Tahmuras, who fasts by day and prays by night and shows the king every road of good.",
+      "sourceIds": [
+        "src-ganjoor-tahmoores-s01"
+      ],
+      "spoilerLevel": 4,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Minister of Tahmuras"
+        }
+      ]
+    },
+    {
+      "id": "character-rebel-demons",
+      "type": "Character",
+      "kinds": [
+        "demon"
+      ],
+      "label": "The demons",
+      "summary": "The demons and sorcerers who rise against Tahmuras, are bound and beaten, and buy their lives by teaching him to write.",
+      "sourceIds": [
+        "src-ganjoor-tahmoores-s01"
+      ],
+      "spoilerLevel": 4,
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Rebels against Tahmuras"
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "id": "relation-01",
+      "from": "story-reign-kayumars",
+      "to": "work-shahnameh",
+      "type": "partOf",
+      "directionality": "directed",
+      "label": "Part of",
+      "sourceIds": [
+        "src-ganjoor-index"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "work_structure",
+        "storyId": "story-reign-kayumars",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-02",
+      "from": "person-ferdowsi",
+      "to": "work-shahnameh",
+      "type": "authorOf",
+      "directionality": "directed",
+      "label": "Poet",
+      "sourceIds": [
+        "src-iranica-ferdowsi-i"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-03",
+      "from": "character-kayumars",
+      "to": "character-siamak",
+      "type": "parentOf",
+      "directionality": "directed",
+      "label": "Father of",
+      "sourceIds": [
+        "src-ganjoor-qmars-s01"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-kayumars",
+        "eventIds": [
+          "event-02"
+        ]
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-04",
+      "from": "character-ahriman",
+      "to": "character-black-demon",
+      "type": "parentOf",
+      "directionality": "directed",
+      "label": "Father of",
+      "sourceIds": [
+        "src-ganjoor-qmars-s01"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-kayumars",
+        "eventIds": [
+          "event-03"
+        ]
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-05",
+      "from": "character-kayumars",
+      "to": "character-ahriman",
+      "type": "opponentOf",
+      "directionality": "symmetric",
+      "label": "Enemies",
+      "sourceIds": [
+        "src-ganjoor-qmars-s01"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-kayumars",
+        "eventIds": [
+          "event-03"
+        ]
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-06",
+      "from": "character-siamak",
+      "to": "character-black-demon",
+      "type": "opponentOf",
+      "directionality": "symmetric",
+      "label": "Opponents",
+      "sourceIds": [
+        "src-ganjoor-qmars-s01"
+      ],
+      "spoilerLevel": 1,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-kayumars",
+        "eventIds": [
+          "event-05"
+        ]
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-07",
+      "from": "character-kayumars",
+      "to": "character-siamak",
+      "type": "mourns",
+      "directionality": "directed",
+      "label": "Mourns",
+      "sourceIds": [
+        "src-ganjoor-qmars-s01"
+      ],
+      "spoilerLevel": 1,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-kayumars",
+        "eventIds": [
+          "event-06"
+        ]
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-08",
+      "from": "character-siamak",
+      "to": "character-hushang",
+      "type": "parentOf",
+      "directionality": "directed",
+      "label": "Father of",
+      "sourceIds": [
+        "src-ganjoor-qmars-s02"
+      ],
+      "spoilerLevel": 2,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-kayumars",
+        "eventIds": [
+          "event-07"
+        ]
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-09",
+      "from": "character-kayumars",
+      "to": "character-hushang",
+      "type": "adoptiveParentOf",
+      "directionality": "directed",
+      "label": "Raises",
+      "sourceIds": [
+        "src-ganjoor-qmars-s02"
+      ],
+      "spoilerLevel": 2,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-kayumars",
+        "eventIds": [
+          "event-07"
+        ]
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-10",
+      "from": "character-hushang",
+      "to": "character-black-demon",
+      "type": "opponentOf",
+      "directionality": "symmetric",
+      "label": "Opponents",
+      "sourceIds": [
+        "src-ganjoor-qmars-s02"
+      ],
+      "spoilerLevel": 2,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-kayumars",
+        "eventIds": [
+          "event-09"
+        ]
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-11",
+      "from": "character-hushang",
+      "to": "character-kayumars",
+      "type": "successorOf",
+      "directionality": "directed",
+      "label": "King after",
+      "sourceIds": [
+        "src-ganjoor-hushang-s01"
+      ],
+      "spoilerLevel": 3,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-kayumars",
+        "eventIds": [
+          "event-11"
+        ]
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-12",
+      "from": "character-hushang",
+      "to": "place-seven-climes",
+      "type": "leaderOf",
+      "directionality": "directed",
+      "label": "King of",
+      "sourceIds": [
+        "src-ganjoor-hushang-s01"
+      ],
+      "spoilerLevel": 3,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-kayumars",
+        "eventIds": [
+          "event-11"
+        ]
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-13",
+      "from": "character-hushang",
+      "to": "character-tahmuras",
+      "type": "parentOf",
+      "directionality": "directed",
+      "label": "Father of",
+      "sourceIds": [
+        "src-ganjoor-tahmoores-s01"
+      ],
+      "spoilerLevel": 4,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-kayumars",
+        "eventIds": [
+          "event-17"
+        ]
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-14",
+      "from": "character-tahmuras",
+      "to": "character-hushang",
+      "type": "successorOf",
+      "directionality": "directed",
+      "label": "King after",
+      "sourceIds": [
+        "src-ganjoor-tahmoores-s01"
+      ],
+      "spoilerLevel": 4,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-kayumars",
+        "eventIds": [
+          "event-17"
+        ]
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-15",
+      "from": "character-tahmuras",
+      "to": "character-ahriman",
+      "type": "rides",
+      "directionality": "directed",
+      "label": "Rides",
+      "sourceIds": [
+        "src-ganjoor-tahmoores-s01"
+      ],
+      "spoilerLevel": 4,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-kayumars",
+        "eventIds": [
+          "event-20"
+        ]
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-16",
+      "from": "character-tahmuras",
+      "to": "character-rebel-demons",
+      "type": "opponentOf",
+      "directionality": "symmetric",
+      "label": "Enemies",
+      "sourceIds": [
+        "src-ganjoor-tahmoores-s01"
+      ],
+      "spoilerLevel": 4,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-kayumars",
+        "eventIds": [
+          "event-21"
+        ]
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-17",
+      "from": "character-rebel-demons",
+      "to": "character-tahmuras",
+      "type": "teacherOf",
+      "directionality": "directed",
+      "label": "Teacher of",
+      "sourceIds": [
+        "src-ganjoor-tahmoores-s01"
+      ],
+      "spoilerLevel": 4,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "relationship_revealed_in_beat",
+        "storyId": "story-reign-kayumars",
+        "eventIds": [
+          "event-22"
+        ]
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    }
+  ],
+  "events": [
+    {
+      "id": "event-01",
+      "label": "The first king",
+      "summary": "The keeper of the old book says that the custom of throne and crown began with Kayumars. When the sun enters the Ram he becomes master of the world; he lives in the mountains, dresses his people in leopard skins and reigns for thirty years, and the wild beasts bow before him.",
+      "order": 1,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-qmars-s01"
+      ],
+      "spoilerLevel": 0,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-kayumars",
+          "role": "the first king",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "place-mountain-of-kayumars",
+          "role": "his first dwelling",
+          "presence": "setting"
+        }
+      ],
+      "telling": "The poet asks what the old teller of the land says first: who first sought greatness in the world and set a crown on his head? No one remembers those days, unless a son keeps them from his father and can tell them one by one. The searcher of the ancient book, who tells the stories of the champions, says that the custom of throne and crown was brought by Kayumars, and that he was the king.\n\nWhen the sun came into the sign of the Ram, the world took on glory, order and freshness, and shone so that the earth grew young again. Kayumars became master of the world. He made his first home in the mountains; his fortune and his throne rose up there, and he and his people dressed in leopard skins. From him came the first nurture of men, new clothing and new food.\n\nHe was king in the world for thirty years, shining on his seat like the sun, and the glory of kingship shone from him like the full moon over a tall cypress. Every wild beast and creature that saw him grew calm in his presence. They bowed down before his throne, came to him as if in prayer, and took their customs from him.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "event-02",
+      "label": "Siamak",
+      "summary": "Kayumars has a handsome, gifted son named Siamak, whom he loves so much that he weeps for fear of ever losing him.",
+      "order": 2,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-qmars-s01"
+      ],
+      "spoilerLevel": 0,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-siamak",
+          "role": "beloved son",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-kayumars",
+          "role": "loving father",
+          "presence": "acts_in_selected_scenes"
+        }
+      ],
+      "telling": "Kayumars had a son, handsome of face and rich in skills, eager for renown like his father. His name was Siamak, and he was blessed: the heart of Kayumars lived through him.\n\nThe king loved him so deeply that he wept over him out of tenderness and burned with fear of ever being parted from him. So a time passed in this way, and the fortune of the king grew bright.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "event-03",
+      "label": "The envy of Ahriman",
+      "summary": "Kayumars has no enemy but Ahriman, who envies him. Ahriman’s son, a whelp like a great wolf, gathers an army and seeks the throne, while Kayumars knows nothing of it.",
+      "order": 3,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-qmars-s01"
+      ],
+      "spoilerLevel": 0,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-ahriman",
+          "role": "envious enemy",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-black-demon",
+          "role": "son who raises an army",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-kayumars",
+          "role": "king who is unaware",
+          "presence": "involved_in_selected_scenes"
+        },
+        {
+          "entityId": "character-siamak",
+          "role": "prince whose fortune is envied",
+          "presence": "mentioned_only"
+        }
+      ],
+      "telling": "In all the world Kayumars had no enemy except the evil-doing, foul Ahriman. Envy gnawed at Ahriman, and he brooded and schemed until his wings had grown. He had a son like a great wolf, who had grown bold and led a large army.\n\nThe world turned black for that demon whelp at the sight of Siamak’s fortune and rank. He raised troops and looked for a road to the king, seeking the throne and crown of kings for himself; he told his plan to everyone, until the whole world rang with it. Kayumars knew nothing of this, nor that anyone besides him laid claim to the throne of greatness.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "event-04",
+      "label": "The warning of Sorush",
+      "summary": "The blessed Sorush comes in the likeness of a peri dressed in leopard skin and reveals what the enemy is preparing. Siamak, enraged, gathers an army and goes out to meet the demon, wearing only a leopard skin, for there is no armour yet.",
+      "order": 4,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-qmars-s01"
+      ],
+      "spoilerLevel": 1,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-sorush",
+          "role": "messenger who warns",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-siamak",
+          "role": "prince who rides out",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-black-demon",
+          "role": "enemy whose plan is revealed",
+          "presence": "subject_of_report"
+        },
+        {
+          "entityId": "character-kayumars",
+          "role": "father threatened",
+          "presence": "mentioned_only"
+        }
+      ],
+      "telling": "Suddenly the blessed Sorush came, in the likeness of a peri dressed in leopard skin, and told point by point what the enemy was preparing against the father.\n\nWhen the news reached Siamak’s ear, and he learned what the foul, ill-wishing demon was doing, the heart of the king’s son boiled over. He gathered an army and stood ready to hear more. He covered his body with a leopard’s hide, for there was no armour then and no custom of war, and went out eagerly to meet the demon.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "event-05",
+      "label": "The death of Siamak",
+      "summary": "When the armies meet, Siamak wrestles the black demon bare-bodied; the demon bends him double, throws him down and tears him open with his claws, and the prince’s company is left without a lord.",
+      "order": 5,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-qmars-s01"
+      ],
+      "spoilerLevel": 1,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-siamak",
+          "role": "prince who falls",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-black-demon",
+          "role": "slayer",
+          "presence": "acts_in_selected_scenes"
+        }
+      ],
+      "telling": "When the two armies came face to face, Siamak went forward bare-bodied and grappled with the son of Ahriman. The black demon struck with his crooked claws, bent the prince double and threw his body to the ground, then tore open his waist with his talons.\n\nSo Siamak perished at the hand of the demon Kharuzan, and his company was left without a lord.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "event-06",
+      "label": "A year of mourning",
+      "summary": "Kayumars comes down from his throne in grief; the army dresses in blue and the beasts go wailing to the mountain, and they mourn for a year. Then Sorush brings the Creator’s command to raise an army and destroy the demon, and the king sets out for vengeance.",
+      "order": 6,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-qmars-s01"
+      ],
+      "spoilerLevel": 1,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-kayumars",
+          "role": "mourning father",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-siamak",
+          "role": "son mourned",
+          "presence": "deceased_subject"
+        },
+        {
+          "entityId": "character-sorush",
+          "role": "bearer of the command",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-black-demon",
+          "role": "demon to be destroyed",
+          "presence": "mentioned_only"
+        }
+      ],
+      "telling": "When the king learned of his son’s death, the world went dark for him. He came down from his throne wailing, beating his head and tearing his hair and face, his cheeks bloody and his heart in mourning, his eyes wet like a cloud in spring. A cry rose from the army, and they stood in ranks at the king’s door, all in garments dyed turquoise, their eyes clouds of blood.\n\nThe wild beasts, the birds and the game gathered and went wailing toward the mountain in sorrow and pain, and dust rose from the court of the king. So they sat in mourning for a whole year.\n\nThen a message came from the just Creator. The blessed Sorush brought his greeting and said: lament no more and come back to your senses; raise an army at my command, stir up the dust of that host, clear the face of the earth of that evil demon, and empty your heart of vengeance. The famous king lifted his head to the sky, called evil down on the ill-wisher, spoke the highest name of God and wiped his eyes, and then hurried to avenge Siamak, finding no rest by day or by night.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "event-07",
+      "label": "The grandson",
+      "summary": "Siamak has left a son, Hushang, whom Kayumars raises in place of a son. Kayumars opens all his secrets to him and makes him leader of the army, saying that he himself must go and Hushang will be the new commander.",
+      "order": 7,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-qmars-s02"
+      ],
+      "spoilerLevel": 2,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-hushang",
+          "role": "grandson made commander",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-kayumars",
+          "role": "grandfather who raises him",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-siamak",
+          "role": "father he was left by",
+          "presence": "deceased_subject"
+        }
+      ],
+      "telling": "The blessed Siamak had left a son, who held the rank of a counsellor beside his grandfather. The noble youth was named Hushang, and he seemed all wisdom and learning. He was the keepsake of his father with his grandfather, who raised him at his side, kept him in place of a son and looked to no one else.\n\nWhen Kayumars set his heart on vengeance and war, he called the noble Hushang, told him all there was to tell and laid open every secret. He meant to raise an army and a great cry, he said, and Hushang must lead it, for he himself was going, and Hushang would be the new commander.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "event-08",
+      "label": "The army of beasts",
+      "summary": "Kayumars gathers an army of peris and wild creatures – leopards, lions, wolves, tigers and birds – and marches behind it while his grandson leads in front.",
+      "order": 8,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-qmars-s02"
+      ],
+      "spoilerLevel": 2,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-kayumars",
+          "role": "king at the rear",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-hushang",
+          "role": "leader in front",
+          "presence": "acts_in_selected_scenes"
+        }
+      ],
+      "telling": "The king gathered peris and leopards and lions, and from among the beasts of prey the wolf and the bold tiger: an army of wild creatures, beasts, birds and peris, with a commander full of vengeance and daring.\n\nKing Kayumars came behind the army, and his grandson rode in front at the head of the troops.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "event-09",
+      "label": "The Black Demon slain",
+      "summary": "The black demon comes in fear, and the roar of the beasts weakens him. Hushang seizes him like a lion, flays him, cuts off his head and tramples his body.",
+      "order": 9,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-qmars-s02"
+      ],
+      "spoilerLevel": 2,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-hushang",
+          "role": "avenger",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-black-demon",
+          "role": "demon who is killed",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-kayumars",
+          "role": "king whose army fights",
+          "presence": "involved_in_selected_scenes"
+        }
+      ],
+      "telling": "The black demon came, fearful and anxious, flinging dust toward the sky. At the roaring of the beasts of prey the demon’s claws grew weak before the anger of the lord of the world. The two hosts crashed together, and the demons were worn down by the wild creatures.\n\nHushang reached out his hand like a lion and pressed the tireless demon hard. He stripped him from head to foot, strap by strap, and the commander cut off that peerless head, threw the body down under his feet and trampled it in contempt, its hide torn open and its days ended.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "event-10",
+      "label": "The end of Kayumars",
+      "summary": "Once vengeance has been taken, the time of Kayumars comes to an end and he leaves the world as an inheritance; the poet calls the world a deceiver and a mere tale.",
+      "order": 10,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-qmars-s02"
+      ],
+      "spoilerLevel": 2,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-kayumars",
+          "role": "king whose time ends",
+          "presence": "acts_in_selected_scenes"
+        }
+      ],
+      "telling": "When the vengeance had been sought and taken, the days of Kayumars came to an end. He went, and the world was left behind him as an inheritance; see, says the poet, whom it honours now.\n\nThe deceitful world gathered him in: it showed him the road to profit and then consumed the capital itself. The whole world is nothing but a tale, and neither good nor evil stays with anyone.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "event-11",
+      "label": "Hushang on the throne",
+      "summary": "Hushang sets the crown on his head in his grandfather’s place and reigns for forty years. He declares himself king over the seven climes, fills the world with justice and, with fire, first draws iron out of stone.",
+      "order": 11,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-hushang-s01"
+      ],
+      "spoilerLevel": 3,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-hushang",
+          "role": "new king",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-kayumars",
+          "role": "grandfather whose place he takes",
+          "presence": "deceased_subject"
+        },
+        {
+          "entityId": "place-seven-climes",
+          "role": "his realm",
+          "presence": "setting"
+        }
+      ],
+      "telling": "Hushang, a ruler of judgement and justice, set the crown on his head in place of his grandfather, and the heavens turned over him for forty years, his mind full of wisdom and his heart full of counsel. When he sat in the seat of greatness, he declared from the royal throne that he was king over the seven climes, the victorious lord of the world and its ruler, and that by the command of God he had girded himself tightly for justice and giving.\n\nThen he made the whole world flourish and filled the face of the earth with justice. The first thing that came into his hands was a mineral: with fire he parted iron from stone, and he made the gleaming iron, drawn out of the hard rock, the beginning of his work.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "event-12",
+      "label": "The serpent and the spark",
+      "summary": "On the mountain Hushang meets a dark serpent with blood-red eyes and throws a stone at it. The stone misses and strikes a rock, and from the two stones a light leaps out: fire comes forth from stone.",
+      "order": 12,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-hushang-s02"
+      ],
+      "spoilerLevel": 3,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-hushang",
+          "role": "king who throws the stone",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-serpent-of-the-mountain",
+          "role": "serpent that escapes",
+          "presence": "acts_in_selected_scenes"
+        }
+      ],
+      "telling": "One day the king of the world passed toward the mountain with a few companions. From afar something long appeared, black in colour, dark of body and swift; its two eyes in its head were like two springs of blood, and the smoke from its mouth darkened the world.\n\nHushang looked at it with wisdom and steadiness, took up a stone and, quick of hand, let it fly with royal strength. The world-burning serpent leapt away from the world-seeking king. The small stone struck a great rock, and both of them shattered; a light sprang out of the two stones, and the heart of the stone turned bright as fire.\n\nThe serpent was not killed, but from this hidden nature of stone, fire came forth.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "event-13",
+      "label": "The feast of Sadeh",
+      "summary": "Hushang thanks God for the gift of this light and makes fire the direction of prayer. That night he lights a great fire, holds a feast with his companions and names it Sadeh, which remains as his keepsake.",
+      "order": 13,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-hushang-s02"
+      ],
+      "spoilerLevel": 3,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-hushang",
+          "role": "king who founds the feast",
+          "presence": "acts_in_selected_scenes"
+        }
+      ],
+      "telling": "The ruler of the world prayed before the Creator and blessed him for giving such a light as a gift, and he made that fire the direction of worship. This light is divine, he said; whoever is wise should honour it.\n\nWhen night came he kindled a fire as high as a mountain, and the king and his company gathered around it. That night he held a feast and drank wine, and he named that blessed feast Sadeh. Sadeh remains as a keepsake of Hushang; may there be many more kings like him, says the poet, who gladdened the world by making it flourish, and whom a whole world remembered for good.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "event-14",
+      "label": "Smiths, rivers and fields",
+      "summary": "Knowing iron, Hushang takes up the smith’s craft and makes the saw and the axe. He leads water from the seas into rivers and channels, so that pastures grow and people sow, reap and earn their own bread.",
+      "order": 14,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-hushang-s03"
+      ],
+      "spoilerLevel": 3,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-hushang",
+          "role": "king who teaches the crafts",
+          "presence": "acts_in_selected_scenes"
+        }
+      ],
+      "telling": "Once he knew iron he made smithing a trade, and from the smith’s craft he made the saw and the axe. When that was done he devised a way with water: he led rivers out from the seas, and with streams and channels he gave the waters their paths, and with good fortune he shortened men’s toil.\n\nThe pastures of the people grew by it. Then they scattered seed, sowed and reaped; each man laboured for his own bread, worked the land and came to know his own means.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "event-15",
+      "label": "Herds and furs",
+      "summary": "With the glory of kings Hushang sets apart the ox, the ass and the sheep from the wild beasts and puts them to work, and from the pelts of the fox, ermine, squirrel and sable he clothes his people.",
+      "order": 15,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-hushang-s03"
+      ],
+      "spoilerLevel": 3,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-hushang",
+          "role": "king who tames the herds",
+          "presence": "acts_in_selected_scenes"
+        }
+      ],
+      "telling": "With that divine rank and the glory of kings he set apart the ox, the ass and the sheep from the wild ass and the fierce stag, and put to use whatever was useful.\n\nOf the running beasts whose fur was fine he had them killed and stripped their pelts from their heads down: the fox and the ermine, the soft squirrel, and fourth the sable with its warm fur. So, from the hides of running beasts, he clothed the speaking ones.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "event-16",
+      "label": "The passing of Hushang",
+      "summary": "Hushang labours, gives and enjoys his days, and leaves with nothing but a good name; time grants him no delay, and the poet warns that the world shows no one its true face.",
+      "order": 16,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-hushang-s03"
+      ],
+      "spoilerLevel": 3,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-hushang",
+          "role": "king who passes away",
+          "presence": "acts_in_selected_scenes"
+        }
+      ],
+      "telling": "He laboured, spread his bounty, ate and gave, and when he went he took nothing with him but a good name. He bore much toil in that time, with spells and with countless thoughts, and when his better days had come, the throne of greatness was left behind him as an inheritance.\n\nTime gave him not a moment’s delay: Hushang, with his wisdom, his glory and his gravity, was gone. The world, warns the poet, will not bind itself to you in love, nor ever openly show you its face.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "event-17",
+      "label": "Tahmuras takes the throne",
+      "summary": "Hushang’s wise son Tahmuras, the binder of demons, sits on his father’s throne. Before the priests of the army he vows to wash the world of evil, cut short the hand of the demons and bring to light whatever is useful.",
+      "order": 17,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-tahmoores-s01"
+      ],
+      "spoilerLevel": 4,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-tahmuras",
+          "role": "new king",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-hushang",
+          "role": "father whose throne he takes",
+          "presence": "deceased_subject"
+        }
+      ],
+      "telling": "Hushang had a wise son, the noble Tahmuras, the binder of demons. He came and sat on his father’s throne and girded himself for kingship. He called all the priests of the army before him and spoke to them at length and with grace.\n\nToday, he said, the throne and crown, the treasure and the army become me. I shall wash the world of evils with good counsel, and then make my court the centre of the earth. I shall cut short the hand of the demons everywhere, for I mean to be lord of the world; and whatever in the world is useful, I shall bring to light and set free from its bonds.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "event-18",
+      "label": "Wool, hawks and cheetahs",
+      "summary": "Tahmuras has wool sheared and spun and woven, feeds the swift animals on grass and barley, tames the lynx and the cheetah, trains falcons and hawks and brings hens and cocks to men, and bids them thank God for power over the beasts.",
+      "order": 18,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-tahmoores-s01"
+      ],
+      "spoilerLevel": 4,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-tahmuras",
+          "role": "king who tames and teaches",
+          "presence": "acts_in_selected_scenes"
+        }
+      ],
+      "telling": "He sheared wool and hair from the backs of the sheep and the lambs, and people turned to spinning; with effort he made clothing of it, and he was their guide to carpets as well. He fed the swift-running animals on grass, straw and barley.\n\nHe looked over the shy wild beasts and chose the lynx and the cheetah from among them; by craft he brought them in from plain and mountain, and those of that kind came into bonds. Of the birds he took the swift ones, the falcon and the proud-necked hawk, and began to train them, so that the world wondered at him. When this was done he brought hens and cocks, which crow at the beat of the drum, and gave them all to men, choosing what was useful in them.\n\nHe commanded that they be cared for warmly and called only with soft voices. Praise this, he said, and pray to the Creator of the world, who gave us power over the wild beasts; praise be to Him who showed the way.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "event-19",
+      "label": "Shahrasp",
+      "summary": "Tahmuras has a pure minister, Shahrasp, who fasts by day and prays by night and shows the king every road of good, until the king is cleansed of evil and the divine glory shines from him.",
+      "order": 19,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-tahmoores-s01"
+      ],
+      "spoilerLevel": 4,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-shahrasp",
+          "role": "pure minister",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-tahmuras",
+          "role": "king who is guided",
+          "presence": "acts_in_selected_scenes"
+        }
+      ],
+      "telling": "He had a pure minister whose mind was far from evil deeds, renowned everywhere under the name Shahrasp, who never took a step except toward good. All day his lips were closed to food, and all night he stood before the Lord of the world; he was dear to every heart, and prayer by night and fasting were his custom.\n\nHe was the mainstay of the king’s good star and the bolt on the soul of the ill-wisher. He showed the king every road of goodness and sought only uprightness as his rank, until the king was so cleansed of evil that the divine glory shone from him.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "event-20",
+      "label": "Ahriman bridled",
+      "summary": "Tahmuras binds Ahriman by spells and rides him around the world like a swift horse. Seeing this, the demons turn from his command and gather to strip him of crown and glory.",
+      "order": 20,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-tahmoores-s01"
+      ],
+      "spoilerLevel": 4,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-tahmuras",
+          "role": "king who rides Ahriman",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-ahriman",
+          "role": "bound and ridden",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-rebel-demons",
+          "role": "demons who rebel",
+          "presence": "acts_in_selected_scenes"
+        }
+      ],
+      "telling": "Tahmuras went and bound Ahriman with spells, and mounted him as one mounts a swift steed. From time to time he saddled him and rode him all around the world.\n\nWhen the demons saw what he had done, they turned their necks away from his command. A great many of them gathered together, resolved that the crown and the glory should be emptied of him.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "event-21",
+      "label": "The war with the demons",
+      "summary": "Tahmuras rises against the demons and their sorcerers with a heavy mace; he binds two parts of them by spells and strikes down the rest.",
+      "order": 21,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-tahmoores-s01"
+      ],
+      "spoilerLevel": 4,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-tahmuras",
+          "role": "victor",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-rebel-demons",
+          "role": "defeated rebels",
+          "presence": "acts_in_selected_scenes"
+        }
+      ],
+      "telling": "When Tahmuras learned of what they were doing, he was enraged and broke their market. By the glory of the Lord of the world he girded himself and raised a heavy mace to his shoulder. All the fierce demons and the sorcerers came against him, a great army of magic, a raging black demon at their head, and their roar rose to the sky.\n\nThe blessed ruler Tahmuras came girded for war and vengeance, and arrayed himself against the demons one by one; their battle did not last long. Two parts of them he bound by spells, and the rest he struck down with the heavy mace.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "event-22",
+      "label": "The gift of writing",
+      "summary": "The bound demons beg for their lives and, spared, teach Tahmuras to write – not one script but nearly thirty. He brings arts to light for thirty years, then dies, and his labour remains as his memorial.",
+      "order": 22,
+      "orderBasis": "narrative",
+      "sourceIds": [
+        "src-ganjoor-tahmoores-s01"
+      ],
+      "spoilerLevel": 4,
+      "temporalExpression": {
+        "kind": "narrative_position",
+        "calendarMapping": null,
+        "duration": null
+      },
+      "reviewStatus": "reviewed",
+      "entityAssociations": [
+        {
+          "entityId": "character-rebel-demons",
+          "role": "teachers of writing",
+          "presence": "acts_in_selected_scenes"
+        },
+        {
+          "entityId": "character-tahmuras",
+          "role": "king who learns to write",
+          "presence": "acts_in_selected_scenes"
+        }
+      ],
+      "telling": "The demons were dragged off, wounded, bound and humbled, and begged for their lives: do not kill us, they said, and we will teach you a new art that will be of use to you. The famous king granted them quarter, so that they would bring to light what was hidden; and when they were freed from his bonds, they had no choice but to seek his favour.\n\nThey taught the king to write and lit his heart with knowledge – not one script but nearly thirty: Roman and Arabic and Persian, Sogdian and Chinese and Pahlavi, every kind one has ever heard of.\n\nFor thirty years the ruler of the world brought arts like these to light. Then he went, and his time came to its end, and all his labour remained as his memorial.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    }
+  ],
+  "media": []
+}

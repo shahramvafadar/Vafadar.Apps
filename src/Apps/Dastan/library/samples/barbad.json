@@ -231,7 +231,12 @@
             "src-iranica-music-history-pre-islamic"
           ],
           "spoilerLevel": 0,
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed",
+          "review": {
+            "by": "Shahram Vafadar",
+            "on": "2026-12-03",
+            "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+          }
         }
       ],
       "spoilerLevel": 0
@@ -309,7 +314,12 @@
             "src-iranica-barbad"
           ],
           "spoilerLevel": 0,
-          "reviewStatus": "proposed"
+          "reviewStatus": "reviewed",
+          "review": {
+            "by": "Shahram Vafadar",
+            "on": "2026-12-03",
+            "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+          }
         }
       ],
       "spoilerLevel": 0
@@ -759,12 +769,17 @@
         "src-iranica-barbad"
       ],
       "spoilerLevel": 0,
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
       "scope": {
         "kind": "outside_the_story",
         "eventIds": []
       },
-      "note": "Encyclopaedia Iranica calls Barbad the minstrel-poet of Khosrow II’s court; the stories of his influence with the king are legends told by later Arabic and Persian authors."
+      "note": "Encyclopaedia Iranica calls Barbad the minstrel-poet of Khosrow II’s court; the stories of his influence with the king are legends told by later Arabic and Persian authors.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
     },
     {
       "id": "relation-character-barbad-portrayal-of-barbad",
@@ -777,12 +792,17 @@
         "src-iranica-barbad"
       ],
       "spoilerLevel": 0,
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
       "scope": {
         "kind": "outside_the_story",
         "eventIds": []
       },
-      "note": "Encyclopaedia Iranica takes Ferdowsi’s account of Barbad’s first meeting with the king and of his lament as legend about the historical minstrel."
+      "note": "Encyclopaedia Iranica takes Ferdowsi’s account of Barbad’s first meeting with the king and of his lament as legend about the historical minstrel.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
     },
     {
       "id": "relation-character-barbad-of-nezami-portrayal-of-barbad",
@@ -796,12 +816,17 @@
         "src-iranica-music-history-pre-islamic"
       ],
       "spoilerLevel": 0,
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
       "scope": {
         "kind": "outside_the_story",
         "eventIds": []
       },
-      "note": "Encyclopaedia Iranica cites Nezami’s Khosrow and Shirin for the names of the thirty airs of Barbad and counts the poem among the literary sources of the tales of the Sasanian court musicians."
+      "note": "Encyclopaedia Iranica cites Nezami’s Khosrow and Shirin for the names of the thirty airs of Barbad and counts the poem among the literary sources of the tales of the Sasanian court musicians.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
     },
     {
       "id": "relation-character-khosrow-parviz-portrayal-of-khusrau-ii",
@@ -814,10 +839,15 @@
         "src-iranica-khosrow-ii"
       ],
       "spoilerLevel": 0,
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
       "scope": {
         "kind": "outside_the_story",
         "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
       }
     },
     {
@@ -831,10 +861,15 @@
         "src-iranica-kosrow-o-sirin"
       ],
       "spoilerLevel": 0,
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
       "scope": {
         "kind": "outside_the_story",
         "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
       }
     },
     {
@@ -848,10 +883,15 @@
         "src-iranica-ferdowsi-i"
       ],
       "spoilerLevel": 0,
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
       "scope": {
         "kind": "outside_the_story",
         "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
       }
     },
     {
@@ -865,10 +905,15 @@
         "src-iranica-kamsa-of-nezami"
       ],
       "spoilerLevel": 0,
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
       "scope": {
         "kind": "outside_the_story",
         "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
       }
     },
     {
@@ -883,12 +928,17 @@
         "src-iranica-music-history-pre-islamic"
       ],
       "spoilerLevel": 0,
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
       "scope": {
         "kind": "outside_the_story",
         "eventIds": []
       },
-      "note": "An attribution of later authors: Tha‘alebi, and Qotb-al-Din Shirazi in the early fourteenth century."
+      "note": "An attribution of later authors: Tha‘alebi, and Qotb-al-Din Shirazi in the early fourteenth century.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
     },
     {
       "id": "relation-barbad-author-of-thirty-lahn",
@@ -902,12 +952,17 @@
         "src-iranica-music-history-pre-islamic"
       ],
       "spoilerLevel": 0,
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
       "scope": {
         "kind": "outside_the_story",
         "eventIds": []
       },
-      "note": "A tradition: Nezami names the thirty airs as Barbad’s, and Qotb-al-Din Shirazi says he composed them."
+      "note": "A tradition: Nezami names the thirty airs as Barbad’s, and Qotb-al-Din Shirazi says he composed them.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
     },
     {
       "id": "relation-barbad-author-of-360-dastan",
@@ -921,12 +976,17 @@
         "src-iranica-music-history-pre-islamic"
       ],
       "spoilerLevel": 0,
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
       "scope": {
         "kind": "outside_the_story",
         "eventIds": []
       },
-      "note": "A tradition told by the Tarikh-e gozida and by Qotb-al-Din Shirazi."
+      "note": "A tradition told by the Tarikh-e gozida and by Qotb-al-Din Shirazi.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
     },
     {
       "id": "relation-barbad-author-of-bagh-e-nakhjiran",
@@ -939,12 +999,17 @@
         "src-iranica-barbad"
       ],
       "spoilerLevel": 0,
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
       "scope": {
         "kind": "outside_the_story",
         "eventIds": []
       },
-      "note": "Related by Ebn al-Faqih and Yaqut."
+      "note": "Related by Ebn al-Faqih and Yaqut.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
     },
     {
       "id": "relation-barbad-author-of-panegyric",
@@ -957,12 +1022,17 @@
         "src-iranica-barbad"
       ],
       "spoilerLevel": 0,
-      "reviewStatus": "source_backed_editorial_review_pending",
+      "reviewStatus": "reviewed",
       "scope": {
         "kind": "outside_the_story",
         "eventIds": []
       },
-      "note": "Quoted by Ebn Khordadbeh."
+      "note": "Quoted by Ebn Khordadbeh.",
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
     }
   ],
   "events": [],

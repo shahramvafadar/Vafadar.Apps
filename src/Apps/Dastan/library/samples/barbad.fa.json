@@ -2,8 +2,8 @@
   "formatVersion": "dastan-translation-0.1",
   "datasetId": "barbad",
   "language": "fa",
-  "review": "draft",
-  "note": "Persian text of the collection of Barbad, drafted from its English summaries; nobody has reviewed it yet.",
+  "review": "reviewed",
+  "note": "Persian text of the collection of Barbad, drafted from its English summaries; nobody has reviewed it yet. Taken as reviewed on the owner's decision L5 of the plan of the whole content.",
   "readingStages": {
     "0": "همه"
   },
