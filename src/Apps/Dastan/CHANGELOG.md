@@ -4,6 +4,8 @@ Changes a visitor or the owner can notice, newest first. Technical decisions are
 
 ## Unreleased
 
+- Barbad, the musician of Khosrow II: what history knows of him, the tradition of his melodies, and how the Shahnameh
+  and Nezami tell of him.
 - Three more stories of the Shahnameh: Nowzar and Afrasiab, Kay Qobad with the choice of Rakhsh, and Yazdegerd the
   Sinner with the young Bahram among the Arabs.
 - A new story of the Shahnameh, the first kings: Kayumars, Hushang who found fire, and Tahmuras who bound the demons,

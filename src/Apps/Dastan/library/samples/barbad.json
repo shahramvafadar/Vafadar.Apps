@@ -1,0 +1,970 @@
+{
+  "schemaVersion": "dastan-pilot-0.2",
+  "datasetId": "barbad",
+  "worldId": "world-barbad",
+  "subjectId": "person-barbad",
+  "topic": "culture",
+  "language": "en",
+  "documentVersion": "0.1",
+  "preparedAt": "2026-12-03",
+  "status": "source_backed_editorial_sample",
+  "spoilerPolicy": {
+    "kind": "minimum_reader_progress_level",
+    "levels": [
+      {
+        "level": 0,
+        "label": "Everything"
+      }
+    ],
+    "defaultLevel": 0
+  },
+  "publication": {
+    "state": "editorial_sample",
+    "localDemoAllowed": true,
+    "publicReleaseApproved": false
+  },
+  "inputContract": {
+    "rawDatasetPubliclyServable": false,
+    "reviewerFilesPubliclyServable": false
+  },
+  "sources": [
+    {
+      "id": "src-iranica-barbad",
+      "title": "Bārbad – Encyclopaedia Iranica",
+      "url": "https://www.iranicaonline.org/articles/barbad-minstrel/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0,
+      "authors": [
+        "Aḥmad Tafażżolī"
+      ],
+      "publishedAt": "1988-12-15",
+      "updatedAt": "2016-10-28"
+    },
+    {
+      "id": "src-iranica-music-history-pre-islamic",
+      "title": "Music history i. Pre-Islamic Iran – Encyclopaedia Iranica",
+      "url": "https://www.iranicaonline.org/articles/music-history/music-history-i-pre-islamic-iran/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0,
+      "authors": [
+        "Bo Lawergren"
+      ],
+      "publishedAt": "2009-02-20",
+      "updatedAt": "2018-05-14",
+      "passageLocator": "iv. First millennium C.E., (1) Sasanian music and (2) Sasanian instruments"
+    },
+    {
+      "id": "src-iranica-khosrow-ii",
+      "title": "Ḵosrow II – Encyclopaedia Iranica",
+      "url": "https://www.iranicaonline.org/articles/khosrow-ii/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-iranica-kosrow-o-sirin",
+      "title": "Ḵosrow o Širin and its imitations – Encyclopaedia Iranica",
+      "url": "https://www.iranicaonline.org/articles/kosrow-o-sirin/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-iranica-kamsa-of-nezami",
+      "title": "Ḵamsa of Neẓāmi – Encyclopaedia Iranica",
+      "url": "https://www.iranicaonline.org/articles/kamsa-of-nezami/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-iranica-ferdowsi-i",
+      "title": "Ferdowsi, Abu’l-Qasem i. Life – Encyclopaedia Iranica",
+      "url": "https://www.iranicaonline.org/articles/ferdowsi-i/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-23",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-livius-sasanians-sasanian-kings",
+      "title": "Sasanian Kings – Livius",
+      "url": "https://www.livius.org/articles/dynasty/sasanians/sasanian-kings/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-livius-dynasty-sasanians",
+      "title": "Sasanians – Livius",
+      "url": "https://www.livius.org/articles/dynasty/sasanians/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-11-28",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-ganjoor-parviz-sh70",
+      "title": "Ganjoor, Ferdowsi’s Shahnameh: parviz/sh70",
+      "url": "https://ganjoor.net/ferdousi/shahname/parviz/sh70",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0,
+      "passageLocator": "پادشاهی خسرو پرویز، بخش ۷۰ - راه بستن سرکش بر باربد"
+    },
+    {
+      "id": "src-ganjoor-shirooye-sh4",
+      "title": "Ganjoor, Ferdowsi’s Shahnameh: shirooye/sh4",
+      "url": "https://ganjoor.net/ferdousi/shahname/shirooye/sh4",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0,
+      "passageLocator": "پادشاهی شیرویه، بخش ۴ - شیون باربد بر مرگ خسرو"
+    },
+    {
+      "id": "src-ganjoor-nezami-ks-s50",
+      "title": "Ganjoor: بخش ۵۰ - (سی لحن باربد)",
+      "url": "https://ganjoor.net/nezami/5ganj/khosro-shirin/sh50",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۵۰ - (سی لحن باربد)"
+    },
+    {
+      "id": "src-ganjoor-nezami-ks-s79",
+      "title": "Ganjoor: بخش ۷۹ - پشیمان شدن شیرین از رفتن خسرو",
+      "url": "https://ganjoor.net/nezami/5ganj/khosro-shirin/sh79",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۷۹ - پشیمان شدن شیرین از رفتن خسرو"
+    },
+    {
+      "id": "src-ganjoor-nezami-ks-s81",
+      "title": "Ganjoor: بخش ۸۱ - سرود گفتن باربد از زبان خسرو",
+      "url": "https://ganjoor.net/nezami/5ganj/khosro-shirin/sh81",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۸۱ - سرود گفتن باربد از زبان خسرو"
+    },
+    {
+      "id": "src-ganjoor-nezami-ks-s113",
+      "title": "Ganjoor: بخش ۱۱۳ - جان دادن شیرین در دخمه خسرو",
+      "url": "https://ganjoor.net/nezami/5ganj/khosro-shirin/sh113",
+      "kind": "primary_literary_text_transcription",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0,
+      "passageLocator": "بخش ۱۱۳ - جان دادن شیرین در دخمه خسرو"
+    }
+  ],
+  "entities": [
+    {
+      "id": "person-barbad",
+      "type": "Person",
+      "kinds": [
+        "musician",
+        "poet"
+      ],
+      "label": "Barbad",
+      "summary": "Minstrel-poet of the court of the Sasanian king Khosrow II, praised in later Arabic and Persian sources as the finest singer and lutenist of his time. What they tell of him is scant and mostly legend; the older sources make him a native of Marv, later ones of Jahrom in Fars, and they disagree on how he died.",
+      "sourceIds": [
+        "src-iranica-barbad",
+        "src-iranica-music-history-pre-islamic"
+      ],
+      "names": [
+        {
+          "name": "Fahlabad",
+          "language": "en",
+          "kind": "alternative",
+          "sourceIds": [
+            "src-iranica-barbad"
+          ]
+        },
+        {
+          "name": "Pahlbad",
+          "language": "en",
+          "kind": "alternative",
+          "sourceIds": [
+            "src-iranica-barbad"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "knownFor",
+          "text": "Minstrel-poet of Khosrow II, sung to the barbat."
+        }
+      ],
+      "dated": [
+        {
+          "key": "person-barbad-at-the-court",
+          "label": "Minstrel at the court of Khosrow II",
+          "summary": "Within the reign of Khosrow II, which the two articles of Encyclopaedia Iranica give as 591–628 and as 590–628; the sources give no year of Barbad’s own.",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 590
+            },
+            "latest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 628
+            }
+          },
+          "sourceIds": [
+            "src-iranica-barbad",
+            "src-iranica-music-history-pre-islamic"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "proposed"
+        }
+      ],
+      "spoilerLevel": 0
+    },
+    {
+      "id": "person-khusrau-ii",
+      "type": "Person",
+      "kinds": [
+        "ruler"
+      ],
+      "label": "Khusrau II",
+      "summary": "Son of Hormizd IV, Sasanian king from 590 to 628, called \"the victorious\", whose reign Encyclopaedia Iranica calls a golden age of Iranian music; a relief at Taq-e Bostan shows him among musicians.",
+      "sourceIds": [
+        "src-livius-sasanians-sasanian-kings",
+        "src-livius-dynasty-sasanians",
+        "src-iranica-music-history-pre-islamic"
+      ],
+      "names": [
+        {
+          "name": "Khosrow II Parviz",
+          "language": "en",
+          "kind": "alternative"
+        }
+      ],
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 628
+            }
+          }
+        },
+        {
+          "fact": "knownFor",
+          "text": "The last great Sasanian king before the fall of the dynasty; patron of Barbad."
+        }
+      ],
+      "dated": [
+        {
+          "key": "person-khusrau-ii-reign",
+          "label": "Reign of Khosrow II",
+          "summary": "King of kings of the Sasanians from 590 to 628; the article on Barbad in Encyclopaedia Iranica counts his reign from 591.",
+          "time": {
+            "kind": "period",
+            "start": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "commonEra",
+                "year": 590
+              }
+            },
+            "end": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "commonEra",
+                "year": 628
+              }
+            },
+            "continuity": "notAsserted"
+          },
+          "sourceIds": [
+            "src-livius-sasanians-sasanian-kings",
+            "src-iranica-barbad"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "proposed"
+        }
+      ],
+      "spoilerLevel": 0
+    },
+    {
+      "id": "object-barbat",
+      "type": "Object",
+      "kinds": [
+        "instrument"
+      ],
+      "label": "Barbat",
+      "summary": "The short-necked lute of the Sasanians, with four or six strings, the instrument Barbad is said to have sung to. It is often rendered as the Greek barbitos, but that was a lyre no longer used after 400 BCE; the name itself may be of Greek origin, probably by way of Byzantium.",
+      "sourceIds": [
+        "src-iranica-music-history-pre-islamic",
+        "src-iranica-barbad"
+      ],
+      "spoilerLevel": 0
+    },
+    {
+      "id": "work-khosravani",
+      "type": "Work",
+      "kinds": [
+        "musicalWork"
+      ],
+      "label": "Khosravani",
+      "summary": "The royal modes. Tha‘alebi attributes them to Barbad, apparently the same as the seven royal modes Mas‘udi mentions; Qotb-al-Din Shirazi, who died in 1311, also says that Barbad composed seven royal modes.",
+      "sourceIds": [
+        "src-iranica-barbad",
+        "src-iranica-music-history-pre-islamic"
+      ],
+      "names": [
+        {
+          "name": "The royal modes",
+          "language": "en",
+          "kind": "alternative"
+        }
+      ],
+      "spoilerLevel": 0
+    },
+    {
+      "id": "work-thirty-lahn",
+      "type": "Work",
+      "kinds": [
+        "musicalWork"
+      ],
+      "label": "The thirty airs",
+      "summary": "Thirty airs, one for each day of the month, that tradition ascribes to Barbad. Nezami names them in Khosrow and Shirin, Persian dictionaries such as the Borhan-e qate‘ record the names with variations, and Qotb-al-Din Shirazi counts them as thirty derived modes.",
+      "sourceIds": [
+        "src-iranica-barbad",
+        "src-iranica-music-history-pre-islamic",
+        "src-ganjoor-nezami-ks-s50"
+      ],
+      "names": [
+        {
+          "name": "Si lahn",
+          "language": "en",
+          "kind": "alternative"
+        }
+      ],
+      "spoilerLevel": 0
+    },
+    {
+      "id": "work-360-dastan",
+      "type": "Work",
+      "kinds": [
+        "musicalWork"
+      ],
+      "label": "The 360 melodies",
+      "summary": "Melodies Barbad is said to have composed for the king’s banquet, one for each day: the Tarikh-e gozida tells of 360 sung one a day, and Qotb-al-Din Shirazi of 360 airs for the days of the Zoroastrian year, leaving out its five added days.",
+      "sourceIds": [
+        "src-iranica-barbad",
+        "src-iranica-music-history-pre-islamic"
+      ],
+      "names": [
+        {
+          "name": "The 360 dastan",
+          "language": "en",
+          "kind": "alternative"
+        }
+      ],
+      "spoilerLevel": 0
+    },
+    {
+      "id": "work-bagh-e-nakhjiran",
+      "type": "Work",
+      "kinds": [
+        "musicalWork"
+      ],
+      "label": "Garden of the Game",
+      "summary": "A melody Barbad is related to have composed at the request of the workmen when the great gardens at Qasr-e Shirin were finished, as Ebn al-Faqih and Yaqut tell.",
+      "sourceIds": [
+        "src-iranica-barbad"
+      ],
+      "names": [
+        {
+          "name": "Bagh-e nakhjiran",
+          "language": "en",
+          "kind": "alternative"
+        }
+      ],
+      "spoilerLevel": 0
+    },
+    {
+      "id": "work-barbad-panegyric",
+      "type": "Work",
+      "kinds": [
+        "poem"
+      ],
+      "label": "Barbad’s panegyric",
+      "summary": "A panegyric in three half-lines, the only piece of Barbad’s poetry that survives in Middle Persian, though written in Arabic script; Ebn Khordadbeh quotes it.",
+      "sourceIds": [
+        "src-iranica-barbad"
+      ],
+      "spoilerLevel": 0
+    },
+    {
+      "id": "work-shahnameh",
+      "type": "Work",
+      "kinds": [
+        "poem"
+      ],
+      "label": "The Shahnameh",
+      "summary": "Ferdowsi’s epic of the kings of Iran from the first king to the Arab conquest, begun about 977 and finished on 8 March 1010. It tells how Barbad came to Khosrow Parviz and how he mourned him.",
+      "sourceIds": [
+        "src-iranica-ferdowsi-i",
+        "src-iranica-barbad"
+      ],
+      "facts": [
+        {
+          "fact": "creator",
+          "entityId": "person-ferdowsi"
+        },
+        {
+          "fact": "created",
+          "time": {
+            "kind": "period",
+            "start": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "commonEra",
+                "year": 977,
+                "approximate": true
+              }
+            },
+            "end": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "commonEra",
+                "year": 1010
+              }
+            },
+            "continuity": "notAsserted"
+          }
+        }
+      ],
+      "spoilerLevel": 0
+    },
+    {
+      "id": "person-ferdowsi",
+      "type": "Person",
+      "kinds": [
+        "poet"
+      ],
+      "label": "Ferdowsi",
+      "summary": "Abu’l-Qasem Ferdowsi of Tus, who began the Shahnameh about 977, finished it on 8 March 1010 and died in 1020 or 1025.",
+      "sourceIds": [
+        "src-iranica-ferdowsi-i"
+      ],
+      "names": [
+        {
+          "name": "Abu’l-Qasem Ferdowsi",
+          "language": "en",
+          "kind": "alternative"
+        }
+      ],
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 939
+            },
+            "latest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 940
+            }
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1020
+            },
+            "latest": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1025
+            }
+          }
+        },
+        {
+          "fact": "knownFor",
+          "text": "The poet of the Shahnameh."
+        }
+      ],
+      "spoilerLevel": 0
+    },
+    {
+      "id": "work-khosrow-o-shirin-of-nezami",
+      "type": "Work",
+      "kinds": [
+        "poem"
+      ],
+      "label": "Khosrow and Shirin",
+      "summary": "Nezami’s epic romance of the Sasanian king Khosrow Parviz and the princess Shirin, in about 6,500 couplets, composed between 1175 or 1176 and 1191. It names the thirty airs of Barbad.",
+      "sourceIds": [
+        "src-iranica-kosrow-o-sirin",
+        "src-iranica-kamsa-of-nezami",
+        "src-iranica-barbad"
+      ],
+      "names": [
+        {
+          "name": "Khosrow o Shirin",
+          "language": "en",
+          "kind": "alternative"
+        }
+      ],
+      "facts": [
+        {
+          "fact": "creator",
+          "entityId": "person-nezami"
+        },
+        {
+          "fact": "created",
+          "time": {
+            "kind": "period",
+            "start": {
+              "state": "between",
+              "earliest": {
+                "frame": "calendar",
+                "era": "commonEra",
+                "year": 1175
+              },
+              "latest": {
+                "frame": "calendar",
+                "era": "commonEra",
+                "year": 1176
+              }
+            },
+            "end": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "commonEra",
+                "year": 1191
+              }
+            },
+            "continuity": "notAsserted"
+          }
+        }
+      ],
+      "spoilerLevel": 0
+    },
+    {
+      "id": "person-nezami",
+      "type": "Person",
+      "kinds": [
+        "poet"
+      ],
+      "label": "Nezami Ganjavi",
+      "summary": "The poet of Ganja, 1141 to 1209, acclaimed for the Khamsa, his quintet of narrative poems.",
+      "sourceIds": [
+        "src-iranica-kamsa-of-nezami"
+      ],
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1141
+            }
+          }
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1209
+            }
+          }
+        },
+        {
+          "fact": "knownFor",
+          "text": "The poet of the Khamsa."
+        }
+      ],
+      "spoilerLevel": 0
+    },
+    {
+      "id": "character-barbad",
+      "type": "Character",
+      "kinds": [
+        "musician"
+      ],
+      "label": "Barbad",
+      "summary": "The minstrel of the Shahnameh, kept from the court by Sarkash, who hides in a cypress in the king’s garden and sings three songs to his barbat – Dad-afarid, Peykar-e gord and Sabz dar sabz – until Khosrow Parviz makes him chief of his minstrels. When the king falls, he comes from Jahrom to Ctesiphon to lament him, cuts off four of his fingers and burns his instruments.",
+      "sourceIds": [
+        "src-ganjoor-parviz-sh70",
+        "src-ganjoor-shirooye-sh4",
+        "src-iranica-barbad"
+      ],
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Minstrel of Khosrow Parviz in the poem."
+        }
+      ],
+      "spoilerLevel": 0
+    },
+    {
+      "id": "character-sarkash",
+      "type": "Character",
+      "kinds": [
+        "musician"
+      ],
+      "label": "Sarkash",
+      "summary": "The chief minstrel of Khosrow Parviz in the Shahnameh, who fears the young Barbad and bribes the chamberlain to keep him from the king.",
+      "sourceIds": [
+        "src-ganjoor-parviz-sh70",
+        "src-iranica-barbad"
+      ],
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Chief minstrel of Khosrow Parviz in the poem."
+        }
+      ],
+      "spoilerLevel": 0
+    },
+    {
+      "id": "character-khosrow-parviz",
+      "type": "Character",
+      "kinds": [
+        "king"
+      ],
+      "label": "Khosrow Parviz",
+      "summary": "A king of Iran in the Shahnameh, the 43rd in its order of reigns, who takes Barbad into his service.",
+      "sourceIds": [
+        "src-ganjoor-parviz-sh70"
+      ],
+      "facts": [
+        {
+          "fact": "role",
+          "text": "King of Iran in the poem, the 43rd in its order."
+        }
+      ],
+      "spoilerLevel": 0
+    },
+    {
+      "id": "character-barbad-of-nezami",
+      "type": "Character",
+      "kinds": [
+        "musician"
+      ],
+      "label": "Barbad",
+      "summary": "The lutenist of Khosrow in Nezami’s poem, who chooses thirty airs out of a hundred melodies and plays them at the king’s feast; in the night of songs he sings for Khosrow while Nakisa answers for Shirin, and at the king’s funeral he walks beside the bier having cut off his own fingers.",
+      "sourceIds": [
+        "src-ganjoor-nezami-ks-s50",
+        "src-ganjoor-nezami-ks-s79",
+        "src-ganjoor-nezami-ks-s81",
+        "src-ganjoor-nezami-ks-s113"
+      ],
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Lutenist of Khosrow in the poem."
+        }
+      ],
+      "spoilerLevel": 0
+    },
+    {
+      "id": "character-nakisa-of-nezami",
+      "type": "Character",
+      "kinds": [
+        "musician"
+      ],
+      "label": "Nakisa",
+      "summary": "A harpist of Nezami’s poem, the only singer whom the poem counts Barbad’s equal; Shapur seats him by Shirin’s tent, where he sings her words to the king while Barbad sings Khosrow’s.",
+      "sourceIds": [
+        "src-ganjoor-nezami-ks-s79",
+        "src-ganjoor-nezami-ks-s81"
+      ],
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Harpist at the court in the poem."
+        }
+      ],
+      "spoilerLevel": 0
+    },
+    {
+      "id": "character-khosrow-of-nezami",
+      "type": "Character",
+      "kinds": [
+        "king"
+      ],
+      "label": "Khosrow",
+      "summary": "The prince and then king of Iran in Nezami’s poem, at whose feasts Barbad plays.",
+      "sourceIds": [
+        "src-ganjoor-nezami-ks-s50",
+        "src-ganjoor-nezami-ks-s79"
+      ],
+      "facts": [
+        {
+          "fact": "role",
+          "text": "Prince of Iran"
+        }
+      ],
+      "spoilerLevel": 0
+    }
+  ],
+  "relations": [
+    {
+      "id": "relation-khusrau-ii-patron-of-barbad",
+      "from": "person-khusrau-ii",
+      "to": "person-barbad",
+      "type": "patronOf",
+      "directionality": "directed",
+      "label": "Patron",
+      "sourceIds": [
+        "src-iranica-barbad"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "note": "Encyclopaedia Iranica calls Barbad the minstrel-poet of Khosrow II’s court; the stories of his influence with the king are legends told by later Arabic and Persian authors."
+    },
+    {
+      "id": "relation-character-barbad-portrayal-of-barbad",
+      "from": "character-barbad",
+      "to": "person-barbad",
+      "type": "portrayalOf",
+      "directionality": "directed",
+      "label": "Portrays the musician of history",
+      "sourceIds": [
+        "src-iranica-barbad"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "note": "Encyclopaedia Iranica takes Ferdowsi’s account of Barbad’s first meeting with the king and of his lament as legend about the historical minstrel."
+    },
+    {
+      "id": "relation-character-barbad-of-nezami-portrayal-of-barbad",
+      "from": "character-barbad-of-nezami",
+      "to": "person-barbad",
+      "type": "portrayalOf",
+      "directionality": "directed",
+      "label": "Portrays the musician of history",
+      "sourceIds": [
+        "src-iranica-barbad",
+        "src-iranica-music-history-pre-islamic"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "note": "Encyclopaedia Iranica cites Nezami’s Khosrow and Shirin for the names of the thirty airs of Barbad and counts the poem among the literary sources of the tales of the Sasanian court musicians."
+    },
+    {
+      "id": "relation-character-khosrow-parviz-portrayal-of-khusrau-ii",
+      "from": "character-khosrow-parviz",
+      "to": "person-khusrau-ii",
+      "type": "portrayalOf",
+      "directionality": "directed",
+      "label": "Portrays the king of history",
+      "sourceIds": [
+        "src-iranica-khosrow-ii"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-character-khosrow-of-nezami-portrayal-of-khusrau-ii",
+      "from": "character-khosrow-of-nezami",
+      "to": "person-khusrau-ii",
+      "type": "portrayalOf",
+      "directionality": "directed",
+      "label": "Portrays the king of history",
+      "sourceIds": [
+        "src-iranica-kosrow-o-sirin"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-ferdowsi-author-of-shahnameh",
+      "from": "person-ferdowsi",
+      "to": "work-shahnameh",
+      "type": "authorOf",
+      "directionality": "directed",
+      "label": "Poet",
+      "sourceIds": [
+        "src-iranica-ferdowsi-i"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-nezami-author-of-khosrow-o-shirin",
+      "from": "person-nezami",
+      "to": "work-khosrow-o-shirin-of-nezami",
+      "type": "authorOf",
+      "directionality": "directed",
+      "label": "Poet",
+      "sourceIds": [
+        "src-iranica-kamsa-of-nezami"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      }
+    },
+    {
+      "id": "relation-barbad-author-of-khosravani",
+      "from": "person-barbad",
+      "to": "work-khosravani",
+      "type": "authorOf",
+      "directionality": "directed",
+      "label": "Composer",
+      "sourceIds": [
+        "src-iranica-barbad",
+        "src-iranica-music-history-pre-islamic"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "note": "An attribution of later authors: Tha‘alebi, and Qotb-al-Din Shirazi in the early fourteenth century."
+    },
+    {
+      "id": "relation-barbad-author-of-thirty-lahn",
+      "from": "person-barbad",
+      "to": "work-thirty-lahn",
+      "type": "authorOf",
+      "directionality": "directed",
+      "label": "Composer",
+      "sourceIds": [
+        "src-iranica-barbad",
+        "src-iranica-music-history-pre-islamic"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "note": "A tradition: Nezami names the thirty airs as Barbad’s, and Qotb-al-Din Shirazi says he composed them."
+    },
+    {
+      "id": "relation-barbad-author-of-360-dastan",
+      "from": "person-barbad",
+      "to": "work-360-dastan",
+      "type": "authorOf",
+      "directionality": "directed",
+      "label": "Composer",
+      "sourceIds": [
+        "src-iranica-barbad",
+        "src-iranica-music-history-pre-islamic"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "note": "A tradition told by the Tarikh-e gozida and by Qotb-al-Din Shirazi."
+    },
+    {
+      "id": "relation-barbad-author-of-bagh-e-nakhjiran",
+      "from": "person-barbad",
+      "to": "work-bagh-e-nakhjiran",
+      "type": "authorOf",
+      "directionality": "directed",
+      "label": "Composer",
+      "sourceIds": [
+        "src-iranica-barbad"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "note": "Related by Ebn al-Faqih and Yaqut."
+    },
+    {
+      "id": "relation-barbad-author-of-panegyric",
+      "from": "person-barbad",
+      "to": "work-barbad-panegyric",
+      "type": "authorOf",
+      "directionality": "directed",
+      "label": "Poet",
+      "sourceIds": [
+        "src-iranica-barbad"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "source_backed_editorial_review_pending",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "note": "Quoted by Ebn Khordadbeh."
+    }
+  ],
+  "events": [],
+  "media": []
+}
