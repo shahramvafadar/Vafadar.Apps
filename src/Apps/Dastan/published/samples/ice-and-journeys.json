@@ -1,0 +1,3044 @@
+{
+  "schemaVersion": "dastan-pilot-0.2",
+  "datasetId": "ice-and-journeys",
+  "worldId": "world-ice-and-journeys",
+  "documentVersion": "0.1",
+  "preparedAt": "2026-12-03",
+  "status": "draft",
+  "subjectId": "subject-ice-and-journeys",
+  "topic": "life",
+  "language": "en",
+  "spoilerPolicy": {
+    "kind": "minimum_reader_progress_level",
+    "levels": [
+      {
+        "level": 0,
+        "label": "Everything"
+      }
+    ],
+    "defaultLevel": 0
+  },
+  "publication": {
+    "state": "published_revision",
+    "localDemoAllowed": true,
+    "publicReleaseApproved": true,
+    "revision": {
+      "number": 1,
+      "publishedAt": "2026-12-03"
+    },
+    "history": [
+      {
+        "number": 1,
+        "publishedAt": "2026-12-03",
+        "note": "The first publication, on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement.",
+        "changes": []
+      }
+    ]
+  },
+  "inputContract": {
+    "rawDatasetPubliclyServable": false,
+    "reviewerFilesPubliclyServable": false
+  },
+  "sources": [
+    {
+      "id": "src-usgs-last-glacial-maximum",
+      "title": "Clark et al., The Last Glacial Maximum, Science 325 (2009) – publication record and abstract, US Geological Survey",
+      "url": "https://www.usgs.gov/publications/last-glacial-maximum",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0,
+      "authors": [
+        "P.U. Clark",
+        "A.S. Dyke",
+        "J.D. Shakun",
+        "A.E. Carlson"
+      ],
+      "passageLocator": "The abstract; the full paper was not read."
+    },
+    {
+      "id": "src-nps-about-beringia",
+      "title": "About – Beringia, U.S. National Park Service",
+      "url": "https://www.nps.gov/subjects/beringia/about.htm",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0,
+      "updatedAt": "2025-04-03"
+    },
+    {
+      "id": "src-nps-beringia-nature",
+      "title": "Nature and Science – Beringia, U.S. National Park Service",
+      "url": "https://www.nps.gov/subjects/beringia/nature.htm",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-nsf-bering-land-bridge",
+      "title": "Bering Land Bridge formed surprisingly late during last ice age – U.S. National Science Foundation",
+      "url": "https://www.nsf.gov/news/bering-land-bridge-formed-surprisingly-late-during-last-ice",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-nhm-out-of-africa",
+      "title": "When and how did modern humans, Homo sapiens, spread out of Africa and around the world? – Natural History Museum, London",
+      "url": "https://www.nhm.ac.uk/discover/when-how-did-modern-humans-homo-sapiens-spread-out-of-africa.html",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-smithsonian-homo-sapiens",
+      "title": "Homo sapiens – The Smithsonian Institution’s Human Origins Program",
+      "url": "https://humanorigins.si.edu/evidence/human-fossils/species/homo-sapiens",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-smithsonian-art-music",
+      "title": "Art & Music – The Smithsonian Institution’s Human Origins Program",
+      "url": "https://humanorigins.si.edu/evidence/behavior/art-music",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-oconnell-2018-pnas",
+      "title": "O’Connell et al., When did Homo sapiens first reach Southeast Asia and Sahul?, PNAS 115 (2018) – PubMed Central",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6112744/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0,
+      "authors": [
+        "James F. O’Connell",
+        "Jim Allen",
+        "Martin A.J. Williams"
+      ],
+      "publishedAt": "2018-08-21"
+    },
+    {
+      "id": "src-uow-madjedbebe-2017",
+      "title": "Buried tools and pigments tell a new history of humans in Australia for 65,000 years – University of Wollongong (from The Conversation)",
+      "url": "https://www.uow.edu.au/media/2017/buried-tools-and-pigments-tell-a-new-history-of-humans-in-australia-for-65000-years.php",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0,
+      "authors": [
+        "Chris Clarkson",
+        "Ben Marwick",
+        "Lynley Wallis",
+        "Richard Fullagar",
+        "Zenobia Jacobs"
+      ]
+    },
+    {
+      "id": "src-nps-white-sands-footprints",
+      "title": "Fossilized Footprints – White Sands National Park, U.S. National Park Service",
+      "url": "https://www.nps.gov/whsa/learn/nature/fossilized-footprints.htm",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-griffith-leang-karampuang-2024",
+      "title": "Cave painting in Indonesia is the oldest known ‘picture story’ – Griffith News, Griffith University",
+      "url": "https://news.griffith.edu.au/2024/07/04/cave-painting-in-indonesia-is-the-oldest-known-picture-story/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0,
+      "publishedAt": "2024-07-04"
+    },
+    {
+      "id": "src-griffith-muna-2026",
+      "title": "World’s oldest rock art holds clues to early human migration to Australia – Griffith News, Griffith University",
+      "url": "https://news.griffith.edu.au/2026/01/22/worlds-oldest-rock-art-holds-clues-to-early-human-migration-to-australia/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0,
+      "publishedAt": "2026-01-22"
+    },
+    {
+      "id": "src-culture-chauvet-cave",
+      "title": "Chauvet cave – Archéologie, French Ministry of Culture",
+      "url": "https://archeologie.culture.gouv.fr/en/chauvet-cave",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-culture-chauvet-aurignacian",
+      "title": "Aurignacian cave art – The Chauvet-Pont d’Arc cave, French Ministry of Culture",
+      "url": "https://archeologie.culture.gouv.fr/chauvet/en/aurignacian-cave-art",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-culture-lascaux-discovery",
+      "title": "The discovery – Lascaux cave, French Ministry of Culture",
+      "url": "https://archeologie.culture.gouv.fr/lascaux/en/discovery",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-culture-lascaux-dating",
+      "title": "Dating the figures at Lascaux – Lascaux cave, French Ministry of Culture",
+      "url": "https://archeologie.culture.gouv.fr/lascaux/en/dating-figures-lascaux",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-tuebingen-geissenkloesterle",
+      "title": "Geißenklösterle – University of Tübingen",
+      "url": "https://uni-tuebingen.de/en/107751",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-phys-hohle-fels-flute",
+      "title": "Prehistoric flute in Germany is oldest known – Phys.org (University of Tübingen release), June 2009",
+      "url": "https://phys.org/news/2009-06-prehistoric-flute-germany-oldest.html",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0,
+      "publishedAt": "2009-06-24"
+    },
+    {
+      "id": "src-sciencenews-stone-age-flutes",
+      "title": "Stone Age flutes found in Germany – Science News",
+      "url": "https://www.sciencenews.org/article/stone-age-flutes-found-germany",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0,
+      "authors": [
+        "Bruce Bower"
+      ]
+    },
+    {
+      "id": "src-phys-geissenkloesterle-2012",
+      "title": "Earliest musical instruments in Europe 40,000 years ago – Phys.org (University of Oxford release), May 2012",
+      "url": "https://phys.org/news/2012-05-earliest-musical-instruments-europe-years.html",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0,
+      "passageLocator": "The release of the University of Oxford; its own page (ox.ac.uk/node/10620) answered with a bot check and was not read."
+    }
+  ],
+  "entities": [
+    {
+      "spoilerLevel": 0,
+      "id": "subject-ice-and-journeys",
+      "type": "Concept",
+      "kinds": [
+        "topic"
+      ],
+      "label": "Ice and journeys",
+      "summary": "The last ice age as the setting of the long journeys of our species out of Africa into Asia, Sahul, Europe and the Americas, and the first art and music those people left behind – each told by its own evidence: an ice margin, a footprint, a tool layer, a crust of calcite over a painting, a flute in a cave floor. A dated painting or instrument is the oldest one known, not the beginning of art, music or storytelling.",
+      "sourceIds": [
+        "src-usgs-last-glacial-maximum",
+        "src-nhm-out-of-africa",
+        "src-smithsonian-art-music"
+      ],
+      "facts": [
+        {
+          "fact": "field",
+          "text": "The last ice age, the dispersal of Homo sapiens and the earliest art and music"
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "period-last-glacial-maximum",
+      "type": "Period",
+      "kinds": [
+        "glaciation"
+      ],
+      "label": "The Last Glacial Maximum",
+      "summary": "The time at the peak of the last ice age when nearly all ice sheets stood at their greatest extent. One study of 5704 dates of ice and glacier margins puts this between 26.5 thousand years ago and 19 to 20 thousand years ago; the ice had grown to those positions over the seven thousand years before, and it did not melt back everywhere at once. It is a span defined by the extent of the ice, not one synchronous moment, and other studies sample it with other windows.",
+      "sourceIds": [
+        "src-usgs-last-glacial-maximum",
+        "src-nps-about-beringia"
+      ],
+      "names": [
+        {
+          "name": "LGM",
+          "language": "en",
+          "kind": "abbreviation",
+          "sourceIds": [
+            "src-usgs-last-glacial-maximum"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "fact": "began",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "age",
+              "value": 26.5,
+              "unit": "thousandYears"
+            },
+            "sourceText": "from 26.5 ka"
+          },
+          "sourceIds": [
+            "src-usgs-last-glacial-maximum"
+          ]
+        },
+        {
+          "fact": "ended",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "age",
+              "value": 20,
+              "unit": "thousandYears"
+            },
+            "latest": {
+              "frame": "age",
+              "value": 19,
+              "unit": "thousandYears"
+            },
+            "sourceText": "to 19 to 20 ka"
+          },
+          "sourceIds": [
+            "src-usgs-last-glacial-maximum"
+          ]
+        }
+      ],
+      "dated": [
+        {
+          "key": "dated-lgm-ice-growth",
+          "label": "Ice sheets grow to their maximum",
+          "summary": "The growth of the ice sheets to their greatest positions, in answer to less summer sunlight in the north, cooler tropical seas and less carbon dioxide in the air.",
+          "time": {
+            "kind": "period",
+            "start": {
+              "state": "known",
+              "at": {
+                "frame": "age",
+                "value": 33,
+                "unit": "thousandYears"
+              }
+            },
+            "end": {
+              "state": "known",
+              "at": {
+                "frame": "age",
+                "value": 26.5,
+                "unit": "thousandYears"
+              }
+            },
+            "continuity": "notAsserted",
+            "sourceText": "between 33.0 and 26.5 ka"
+          },
+          "sourceIds": [
+            "src-usgs-last-glacial-maximum"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "reviewed",
+          "review": {
+            "by": "Shahram Vafadar",
+            "on": "2026-12-03",
+            "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+          }
+        },
+        {
+          "key": "dated-lgm-lowest-sea-level",
+          "label": "Lowest sea level",
+          "summary": "Seas stood about 120 metres below today, low enough to lay bare the shelves of Sunda and Sahul.",
+          "quantity": {
+            "value": 120,
+            "unit": "metres"
+          },
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "age",
+              "value": 20,
+              "unit": "thousandYears"
+            },
+            "sourceText": "minus 120 m, at 20 ka"
+          },
+          "sourceIds": [
+            "src-oconnell-2018-pnas"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "reviewed",
+          "review": {
+            "by": "Shahram Vafadar",
+            "on": "2026-12-03",
+            "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+          }
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "region-beringia",
+      "type": "Region",
+      "kinds": [
+        "land"
+      ],
+      "label": "Beringia",
+      "summary": "The land and sea between the Lena River in Siberia and the Mackenzie River in Canada. In cold glacial times, when sea level fell, a broad tundra land of shrubs, grasses and flowering plants joined Asia and North America where the Bering Strait lies today; what is known of it is a reconstruction from sea-level records and sediment cores. Plants, animals and the first Americans crossed it.",
+      "sourceIds": [
+        "src-nps-about-beringia",
+        "src-nps-beringia-nature"
+      ],
+      "dated": [
+        {
+          "key": "dated-beringia-widest",
+          "label": "Beringia at its widest",
+          "summary": "The time at which scientists believe the land bridge was broadest; sea level was then up to about 300 feet lower than today.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "age",
+              "value": 21,
+              "unit": "thousandYears",
+              "approximate": true
+            },
+            "sourceText": "about 21,000 years ago"
+          },
+          "sourceIds": [
+            "src-nps-about-beringia"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "reviewed",
+          "review": {
+            "by": "Shahram Vafadar",
+            "on": "2026-12-03",
+            "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+          }
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "region-sahul",
+      "type": "Region",
+      "kinds": [
+        "land"
+      ],
+      "label": "Sahul",
+      "summary": "The landmass of the Pleistocene that joined Australia, New Guinea and Tasmania when the sea was low; it stayed joined until about 8,000 years ago. Its shape at any one time is a reconstruction. People reached it only by crossing the sea, and when they first did is disputed.",
+      "sourceIds": [
+        "src-nhm-out-of-africa",
+        "src-oconnell-2018-pnas",
+        "src-griffith-muna-2026"
+      ],
+      "dated": [
+        {
+          "key": "dated-sahul-joined-until",
+          "label": "Sahul divided by the sea",
+          "summary": "Until about this time New Guinea, Australia and Tasmania were one landmass.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "age",
+              "value": 8,
+              "unit": "thousandYears"
+            },
+            "sourceText": "until 8,000 years ago"
+          },
+          "sourceIds": [
+            "src-nhm-out-of-africa"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "reviewed",
+          "review": {
+            "by": "Shahram Vafadar",
+            "on": "2026-12-03",
+            "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+          }
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "region-sunda",
+      "type": "Region",
+      "kinds": [
+        "land"
+      ],
+      "label": "Sunda",
+      "summary": "The shelf of Southeast Asia that, when the sea fell some 40 metres or more, joined Sumatra, Borneo and Java to the mainland as a broad peninsula – a reconstruction of land that is now sea. Over it, early Homo sapiens could have walked as far as Java.",
+      "sourceIds": [
+        "src-oconnell-2018-pnas",
+        "src-nhm-out-of-africa"
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "region-wallacea",
+      "type": "Region",
+      "kinds": [
+        "land"
+      ],
+      "label": "Wallacea",
+      "summary": "The many islands between the Sunda and Sahul shelves, which stayed separated from both even when the sea was lowest. Some 1,000 to 1,500 km of island hopping, with at least one crossing of more than 70 km, lay between the two shelves.",
+      "sourceIds": [
+        "src-oconnell-2018-pnas"
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "region-australia",
+      "type": "Region",
+      "kinds": [
+        "land"
+      ],
+      "label": "Australia",
+      "summary": "The continent where Homo sapiens arrived after crossing the sea; its oldest sites and their dates are the heart of the dispute over when Sahul was first reached.",
+      "sourceIds": [
+        "src-uow-madjedbebe-2017",
+        "src-nhm-out-of-africa"
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "region-northern-territory",
+      "type": "Region",
+      "kinds": [
+        "land"
+      ],
+      "label": "The Northern Territory",
+      "summary": "The territory of northern Australia in which the Madjedbebe rockshelter lies, near Jabiru in Kakadu.",
+      "sourceIds": [
+        "src-uow-madjedbebe-2017"
+      ],
+      "facts": [
+        {
+          "fact": "partOf",
+          "entityId": "region-australia",
+          "sourceIds": [
+            "src-uow-madjedbebe-2017"
+          ]
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "region-indonesia",
+      "type": "Region",
+      "kinds": [
+        "land"
+      ],
+      "label": "Indonesia",
+      "summary": "The island country of Southeast Asia whose caves on Sulawesi and Sumatra hold some of the oldest evidence of Homo sapiens east of Africa and the oldest dated rock art.",
+      "sourceIds": [
+        "src-nhm-out-of-africa",
+        "src-griffith-muna-2026"
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "region-sulawesi",
+      "type": "Region",
+      "kinds": [
+        "land"
+      ],
+      "label": "Sulawesi",
+      "summary": "An island of Indonesia whose limestone caves hold the oldest reliably dated cave art known; it lies on the proposed northern route into Sahul.",
+      "sourceIds": [
+        "src-griffith-leang-karampuang-2024",
+        "src-griffith-muna-2026"
+      ],
+      "facts": [
+        {
+          "fact": "partOf",
+          "entityId": "region-indonesia",
+          "sourceIds": [
+            "src-griffith-leang-karampuang-2024"
+          ]
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "region-muna",
+      "type": "Region",
+      "kinds": [
+        "land"
+      ],
+      "label": "Muna",
+      "summary": "A satellite island of southeastern Sulawesi whose limestone caves hold the oldest dated hand stencil.",
+      "sourceIds": [
+        "src-griffith-muna-2026"
+      ],
+      "facts": [
+        {
+          "fact": "partOf",
+          "entityId": "region-indonesia",
+          "sourceIds": [
+            "src-griffith-muna-2026"
+          ]
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "region-china",
+      "type": "Region",
+      "kinds": [
+        "land"
+      ],
+      "label": "China",
+      "summary": "The land of East Asia whose caves hold teeth and bones of early Homo sapiens, some of them of disputed age.",
+      "sourceIds": [
+        "src-nhm-out-of-africa"
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "region-europe",
+      "type": "Region",
+      "kinds": [
+        "land"
+      ],
+      "label": "Europe",
+      "summary": "The continent into which Homo sapiens spread, more than once, from western Asia; Neanderthals lived there before them.",
+      "sourceIds": [
+        "src-nhm-out-of-africa"
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "region-france",
+      "type": "Region",
+      "kinds": [
+        "land"
+      ],
+      "label": "France",
+      "summary": "The country of western Europe whose caves – Chauvet, Lascaux, Grotte Mandrin – hold early evidence of Homo sapiens and their painted art.",
+      "sourceIds": [
+        "src-nhm-out-of-africa",
+        "src-culture-chauvet-cave"
+      ],
+      "facts": [
+        {
+          "fact": "partOf",
+          "entityId": "region-europe",
+          "sourceIds": [
+            "src-nhm-out-of-africa"
+          ]
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "region-swabian-jura",
+      "type": "Region",
+      "kinds": [
+        "mountain"
+      ],
+      "label": "The Swabian Jura",
+      "summary": "Limestone uplands of southwestern Germany, with the Ach and Lone valleys, whose caves yielded the oldest known figurative art and musical instruments; four of these caves are a UNESCO World Heritage site.",
+      "sourceIds": [
+        "src-tuebingen-geissenkloesterle",
+        "src-phys-hohle-fels-flute"
+      ],
+      "facts": [
+        {
+          "fact": "partOf",
+          "entityId": "region-europe",
+          "sourceIds": [
+            "src-tuebingen-geissenkloesterle"
+          ]
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "region-new-mexico",
+      "type": "Region",
+      "kinds": [
+        "land"
+      ],
+      "label": "New Mexico",
+      "summary": "The state of the southwestern United States in whose Tularosa Basin, at White Sands, the oldest known human footprints of the Americas were found.",
+      "sourceIds": [
+        "src-nhm-out-of-africa",
+        "src-nps-white-sands-footprints"
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "place-madjedbebe",
+      "type": "Place",
+      "kinds": [
+        "geologicFeature"
+      ],
+      "label": "Madjedbebe",
+      "summary": "A rockshelter in Kakadu, northern Australia, excavated with the Mirarr traditional owners, who kept control of the work. Sand grains dated by luminescence put its lowest layer of stone tools, grinding stones and ochre at about 65,000 years, which would make it the oldest sign of people in Sahul. Critics argue that termites, rain and creeping sand let younger tools sink into older sand, and that people arrived about 50,000 years ago; the dispute is open.",
+      "sourceIds": [
+        "src-uow-madjedbebe-2017",
+        "src-oconnell-2018-pnas",
+        "src-griffith-muna-2026"
+      ],
+      "facts": [
+        {
+          "fact": "partOf",
+          "entityId": "region-northern-territory",
+          "sourceIds": [
+            "src-uow-madjedbebe-2017"
+          ]
+        }
+      ],
+      "dated": [
+        {
+          "key": "dated-madjedbebe-oldest-layer",
+          "label": "Lowest occupation layer by its excavators",
+          "summary": "The age the excavators of 2012 and 2015 give the oldest layer of artefacts, from single sand grains dated by optically stimulated luminescence; it dates when the sand last saw sunlight, not the tools directly.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "age",
+              "value": 65,
+              "unit": "thousandYears"
+            },
+            "sourceText": "a convincing age for the settlement of Madjedbebe, and Australia, of 65,000 years ago"
+          },
+          "sourceIds": [
+            "src-uow-madjedbebe-2017"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "reviewed",
+          "review": {
+            "by": "Shahram Vafadar",
+            "on": "2026-12-03",
+            "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+          }
+        },
+        {
+          "key": "dated-madjedbebe-1989-proposal",
+          "label": "Occupation proposed after the 1989 excavation",
+          "summary": "A small excavation in 1989 had proposed human activity in this window; some archaeologists did not accept it.",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "age",
+              "value": 60,
+              "unit": "thousandYears"
+            },
+            "latest": {
+              "frame": "age",
+              "value": 50,
+              "unit": "thousandYears"
+            },
+            "sourceText": "60,000-50,000 years ago"
+          },
+          "sourceIds": [
+            "src-uow-madjedbebe-2017"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "reviewed",
+          "review": {
+            "by": "Shahram Vafadar",
+            "on": "2026-12-03",
+            "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+          }
+        },
+        {
+          "key": "dated-madjedbebe-phase-2-youngest",
+          "label": "Youngest age offered for the second phase",
+          "summary": "The youngest age range of the oldest occupation phase, which some read as overlapping the other early sites of Sahul; the critics of 2018 hold that even this is unlikely and put the first people in Sahul at about 48,000 to 50,000 years ago.",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "age",
+              "value": 55.1,
+              "unit": "thousandYears"
+            },
+            "latest": {
+              "frame": "age",
+              "value": 48.4,
+              "unit": "thousandYears"
+            },
+            "sourceText": "the youngest proffered age for Madjedbebe phase 2 (48.4–55.1 ka)"
+          },
+          "sourceIds": [
+            "src-oconnell-2018-pnas"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "reviewed",
+          "review": {
+            "by": "Shahram Vafadar",
+            "on": "2026-12-03",
+            "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+          }
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "place-lake-mungo",
+      "type": "Place",
+      "kinds": [
+        "landscape"
+      ],
+      "label": "Lake Mungo",
+      "summary": "A dry lake of the Willandra region in southeastern Australia where remains of Homo sapiens were found; they are the first confirmed early modern humans of Australia.",
+      "sourceIds": [
+        "src-nhm-out-of-africa",
+        "src-oconnell-2018-pnas"
+      ],
+      "facts": [
+        {
+          "fact": "partOf",
+          "entityId": "region-australia",
+          "sourceIds": [
+            "src-nhm-out-of-africa"
+          ]
+        }
+      ],
+      "dated": [
+        {
+          "key": "dated-lake-mungo-remains",
+          "label": "Age of the human remains",
+          "summary": "The age of the remains that are the first confirmed early modern humans in Australia.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "age",
+              "value": 42,
+              "unit": "thousandYears",
+              "approximate": true
+            },
+            "sourceText": "around 42,000 years ago"
+          },
+          "sourceIds": [
+            "src-nhm-out-of-africa"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "reviewed",
+          "review": {
+            "by": "Shahram Vafadar",
+            "on": "2026-12-03",
+            "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+          }
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "place-lida-ajer",
+      "type": "Place",
+      "kinds": [
+        "geologicFeature"
+      ],
+      "label": "Lida Ajer",
+      "summary": "A cave in Sumatra, Indonesia, whose evidence shows Homo sapiens in Southeast Asia at least 63,000 years ago – a minimum, not the date of arrival.",
+      "sourceIds": [
+        "src-nhm-out-of-africa"
+      ],
+      "facts": [
+        {
+          "fact": "partOf",
+          "entityId": "region-indonesia",
+          "sourceIds": [
+            "src-nhm-out-of-africa"
+          ]
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "place-fuyan-cave",
+      "type": "Place",
+      "kinds": [
+        "geologicFeature"
+      ],
+      "label": "Fuyan Cave",
+      "summary": "A cave in southern China whose teeth of Homo sapiens have been taken to suggest arrival between 120,000 and 80,000 years ago. Other scientists challenge these dates, among other reasons because the link between the teeth and the dated layers is uncertain.",
+      "sourceIds": [
+        "src-nhm-out-of-africa",
+        "src-oconnell-2018-pnas"
+      ],
+      "facts": [
+        {
+          "fact": "partOf",
+          "entityId": "region-china",
+          "sourceIds": [
+            "src-nhm-out-of-africa"
+          ]
+        }
+      ],
+      "dated": [
+        {
+          "key": "dated-fuyan-teeth",
+          "label": "Age proposed for the teeth",
+          "summary": "A window proposed for the presence of Homo sapiens at the cave, challenged by other scientists.",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "age",
+              "value": 120,
+              "unit": "thousandYears"
+            },
+            "latest": {
+              "frame": "age",
+              "value": 80,
+              "unit": "thousandYears"
+            },
+            "sourceText": "120,000–80,000 years ago"
+          },
+          "sourceIds": [
+            "src-nhm-out-of-africa"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "reviewed",
+          "review": {
+            "by": "Shahram Vafadar",
+            "on": "2026-12-03",
+            "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+          }
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "place-tianyuan-cave",
+      "type": "Place",
+      "kinds": [
+        "geologicFeature"
+      ],
+      "label": "Tianyuan Cave",
+      "summary": "A cave in China whose fossils come from an ancient relative of modern Asians that is closer to some ancient Europeans than to others – a sign that several groups of Homo sapiens crossed Asia.",
+      "sourceIds": [
+        "src-nhm-out-of-africa"
+      ],
+      "facts": [
+        {
+          "fact": "partOf",
+          "entityId": "region-china",
+          "sourceIds": [
+            "src-nhm-out-of-africa"
+          ]
+        }
+      ],
+      "dated": [
+        {
+          "key": "dated-tianyuan-fossils",
+          "label": "Age of the fossils",
+          "summary": "The age of the human fossils of the cave.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "age",
+              "value": 40,
+              "unit": "thousandYears"
+            },
+            "sourceText": "40,000 years old"
+          },
+          "sourceIds": [
+            "src-nhm-out-of-africa"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "reviewed",
+          "review": {
+            "by": "Shahram Vafadar",
+            "on": "2026-12-03",
+            "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+          }
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "place-grotte-mandrin",
+      "type": "Place",
+      "kinds": [
+        "geologicFeature"
+      ],
+      "label": "Grotte Mandrin",
+      "summary": "A cave in southern France where a tooth of Homo sapiens shows that our species had reached western Europe; Neanderthals replaced that population soon after, and Homo sapiens came back later.",
+      "sourceIds": [
+        "src-nhm-out-of-africa"
+      ],
+      "facts": [
+        {
+          "fact": "partOf",
+          "entityId": "region-france",
+          "sourceIds": [
+            "src-nhm-out-of-africa"
+          ]
+        }
+      ],
+      "dated": [
+        {
+          "key": "dated-grotte-mandrin-tooth",
+          "label": "Age of the tooth",
+          "summary": "The tooth shows Homo sapiens in western Europe by about this time.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "age",
+              "value": 54,
+              "unit": "thousandYears",
+              "approximate": true
+            },
+            "sourceText": "by around 54,000 years ago"
+          },
+          "sourceIds": [
+            "src-nhm-out-of-africa"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "reviewed",
+          "review": {
+            "by": "Shahram Vafadar",
+            "on": "2026-12-03",
+            "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+          }
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "place-white-sands",
+      "type": "Place",
+      "kinds": [
+        "landscape"
+      ],
+      "label": "White Sands",
+      "summary": "Gypsum dunes and lake beds in the Tularosa Basin, New Mexico, where in the ice age the great Lake Otero lay among grasslands that mammoths, camels and giant ground sloths visited. Its fossil footprints of people and of those animals make it the largest collection of fossilised human footprints.",
+      "sourceIds": [
+        "src-nps-white-sands-footprints"
+      ],
+      "facts": [
+        {
+          "fact": "partOf",
+          "entityId": "region-new-mexico",
+          "sourceIds": [
+            "src-nhm-out-of-africa"
+          ]
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "place-leang-karampuang",
+      "type": "Place",
+      "kinds": [
+        "geologicFeature"
+      ],
+      "label": "Leang Karampuang",
+      "summary": "A limestone cave in the Maros-Pangkep region of South Sulawesi with a painting of three human-like figures and a wild pig.",
+      "sourceIds": [
+        "src-griffith-leang-karampuang-2024"
+      ],
+      "facts": [
+        {
+          "fact": "partOf",
+          "entityId": "region-sulawesi",
+          "sourceIds": [
+            "src-griffith-leang-karampuang-2024"
+          ]
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "place-leang-bulu-sipong-4",
+      "type": "Place",
+      "kinds": [
+        "geologicFeature"
+      ],
+      "label": "Leang Bulu’ Sipong 4",
+      "summary": "A cave site in the Maros-Pangkep region of South Sulawesi with a painted hunting scene.",
+      "sourceIds": [
+        "src-griffith-leang-karampuang-2024"
+      ],
+      "facts": [
+        {
+          "fact": "partOf",
+          "entityId": "region-sulawesi",
+          "sourceIds": [
+            "src-griffith-leang-karampuang-2024"
+          ]
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "place-liang-metanduno",
+      "type": "Place",
+      "kinds": [
+        "geologicFeature"
+      ],
+      "label": "Liang Metanduno",
+      "summary": "A limestone cave on Muna where people painted for at least 35,000 years; its oldest dated work is a faint hand stencil among much younger paintings.",
+      "sourceIds": [
+        "src-griffith-muna-2026"
+      ],
+      "facts": [
+        {
+          "fact": "partOf",
+          "entityId": "region-muna",
+          "sourceIds": [
+            "src-griffith-muna-2026"
+          ]
+        }
+      ],
+      "dated": [
+        {
+          "key": "dated-liang-metanduno-last-paintings",
+          "label": "End of the painting",
+          "summary": "Paintings were made again and again in the cave for at least 35,000 years, until about this time.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "age",
+              "value": 20,
+              "unit": "thousandYears",
+              "approximate": true
+            },
+            "sourceText": "continuing until about 20,000 years ago"
+          },
+          "sourceIds": [
+            "src-griffith-muna-2026"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "reviewed",
+          "review": {
+            "by": "Shahram Vafadar",
+            "on": "2026-12-03",
+            "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+          }
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "place-chauvet-cave",
+      "type": "Place",
+      "kinds": [
+        "geologicFeature"
+      ],
+      "label": "Chauvet Cave",
+      "summary": "A cave at the Pont d’Arc whose walls hold hundreds of painted and engraved animals – mammoths, lions, rhinoceros and bears above all – and red hand prints; it holds the oldest Palaeolithic wall drawings in Europe and has never been opened to the public. 82 radiocarbon dates show two main times when people used it.",
+      "sourceIds": [
+        "src-culture-chauvet-cave",
+        "src-culture-chauvet-aurignacian"
+      ],
+      "facts": [
+        {
+          "fact": "partOf",
+          "entityId": "region-france",
+          "sourceIds": [
+            "src-culture-chauvet-cave"
+          ]
+        }
+      ],
+      "dated": [
+        {
+          "key": "dated-chauvet-earliest-use",
+          "label": "Earliest human use",
+          "summary": "The first of the two main times of use, in the Aurignacian.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "age",
+              "value": 36.5,
+              "unit": "thousandYears",
+              "approximate": true
+            },
+            "sourceText": "around 36,500 years ago"
+          },
+          "sourceIds": [
+            "src-culture-chauvet-aurignacian"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "reviewed",
+          "review": {
+            "by": "Shahram Vafadar",
+            "on": "2026-12-03",
+            "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+          }
+        },
+        {
+          "key": "dated-chauvet-latest-use",
+          "label": "Most recent use",
+          "summary": "The second main time of use, in the Gravettian.",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "age",
+              "value": 31,
+              "unit": "thousandYears"
+            },
+            "latest": {
+              "frame": "age",
+              "value": 30,
+              "unit": "thousandYears"
+            },
+            "sourceText": "between 30,000 and 31,000 years ago"
+          },
+          "sourceIds": [
+            "src-culture-chauvet-aurignacian"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "reviewed",
+          "review": {
+            "by": "Shahram Vafadar",
+            "on": "2026-12-03",
+            "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+          }
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "place-lascaux",
+      "type": "Place",
+      "kinds": [
+        "geologicFeature"
+      ],
+      "label": "Lascaux",
+      "summary": "A cave on a hill above Montignac in the Dordogne whose walls are covered with painted animals. Its age has been argued over since its discovery: its tools look Magdalenian, its painting style Solutrean, and dates from different materials disagree.",
+      "sourceIds": [
+        "src-culture-lascaux-discovery",
+        "src-culture-lascaux-dating"
+      ],
+      "facts": [
+        {
+          "fact": "partOf",
+          "entityId": "region-france",
+          "sourceIds": [
+            "src-culture-lascaux-discovery"
+          ]
+        }
+      ],
+      "dated": [
+        {
+          "key": "dated-lascaux-occupation-lasco",
+          "label": "Occupation by the newest radiocarbon dates",
+          "summary": "Dates on reindeer bone from the main parts of the cave place the remains left there in this window, between the Badegoulian and the Magdalenian. They date the people who used the cave, not each painting.",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "age",
+              "value": 21.5,
+              "unit": "thousandYears",
+              "reference": 1950
+            },
+            "latest": {
+              "frame": "age",
+              "value": 21,
+              "unit": "thousandYears",
+              "reference": 1950
+            },
+            "sourceText": "somewhere between 21,500 and 21,000 years before present"
+          },
+          "sourceIds": [
+            "src-culture-lascaux-dating"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "reviewed",
+          "review": {
+            "by": "Shahram Vafadar",
+            "on": "2026-12-03",
+            "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+          }
+        },
+        {
+          "key": "dated-lascaux-ams-1998-2002",
+          "label": "Earlier dates on reindeer antler",
+          "summary": "Two dates of 1998 and 2002 on antler, older than the estimates before them; some scholars used them to place the paintings in the Upper Solutrean.",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "age",
+              "value": 23.5,
+              "unit": "thousandYears",
+              "reference": 1950
+            },
+            "latest": {
+              "frame": "age",
+              "value": 22,
+              "unit": "thousandYears",
+              "reference": 1950
+            },
+            "sourceText": "between 23,500 and 22,000 years before present"
+          },
+          "sourceIds": [
+            "src-culture-lascaux-dating"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "reviewed",
+          "review": {
+            "by": "Shahram Vafadar",
+            "on": "2026-12-03",
+            "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+          }
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "place-hohle-fels",
+      "type": "Place",
+      "kinds": [
+        "geologicFeature"
+      ],
+      "label": "Hohle Fels",
+      "summary": "A cave in the Ach valley of the Swabian Jura, west of Ulm, whose lowest Aurignacian layers yielded a nearly complete bone flute, pieces of two ivory flutes and, about 70 cm from the flute, a female figurine of similar age.",
+      "sourceIds": [
+        "src-phys-hohle-fels-flute"
+      ],
+      "facts": [
+        {
+          "fact": "partOf",
+          "entityId": "region-swabian-jura",
+          "sourceIds": [
+            "src-tuebingen-geissenkloesterle"
+          ]
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "place-geissenkloesterle",
+      "type": "Place",
+      "kinds": [
+        "geologicFeature"
+      ],
+      "label": "Geißenklösterle",
+      "summary": "A cave in the Ach valley near Blaubeuren, 3 km from Hohle Fels, with a long sequence of layers from Neanderthal use at the base through the Aurignacian and Gravettian. It yielded ivory figurines of a mammoth, a bison and a bear, a half-relief of a human-like figure and the remains of three flutes.",
+      "sourceIds": [
+        "src-tuebingen-geissenkloesterle"
+      ],
+      "facts": [
+        {
+          "fact": "partOf",
+          "entityId": "region-swabian-jura",
+          "sourceIds": [
+            "src-tuebingen-geissenkloesterle"
+          ]
+        }
+      ],
+      "dated": [
+        {
+          "key": "dated-geissenkloesterle-aurignacian-start",
+          "label": "The Aurignacian begins at the cave",
+          "summary": "Radiocarbon dates of 2012 on cut-marked animal bones from the same layers as the flutes and figurines, 2,000 to 3,000 years older than thought before. They date the layers, not the instruments themselves.",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "age",
+              "value": 43,
+              "unit": "thousandYears"
+            },
+            "latest": {
+              "frame": "age",
+              "value": 42,
+              "unit": "thousandYears"
+            },
+            "sourceText": "began at the site between 42,000 and 43,000 years ago"
+          },
+          "sourceIds": [
+            "src-phys-geissenkloesterle-2012"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "reviewed",
+          "review": {
+            "by": "Shahram Vafadar",
+            "on": "2026-12-03",
+            "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+          }
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "object-muna-hand-stencil",
+      "type": "Object",
+      "kinds": [
+        "monument"
+      ],
+      "label": "The Muna hand stencil",
+      "summary": "A faint, fragmentary stencil of a hand on the wall of Liang Metanduno, the oldest reliably dated rock art known. After it was made its fingers were altered to look narrower, a variant known nowhere else; what that meant is speculation. Its makers were very likely of the people who later reached Sahul. The calcite over it gives only a minimum age: the stencil is at least 67,800 years old, and when exactly it was made is not known.",
+      "sourceIds": [
+        "src-griffith-muna-2026"
+      ],
+      "facts": [
+        {
+          "fact": "created",
+          "time": {
+            "kind": "unknown"
+          },
+          "sourceIds": [
+            "src-griffith-muna-2026"
+          ]
+        },
+        {
+          "fact": "keptAt",
+          "entityId": "place-liang-metanduno",
+          "sourceIds": [
+            "src-griffith-muna-2026"
+          ]
+        }
+      ],
+      "dated": [
+        {
+          "key": "dated-muna-stencil-calcite",
+          "label": "Age of the calcite over the stencil",
+          "summary": "Uranium-series dating of the mineral crust that grew over the stencil. The stencil is older than this crust: this is a minimum age of the art, not the time it was made.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "age",
+              "value": 67.8,
+              "unit": "thousandYears"
+            },
+            "sourceText": "at least 67,800 years ago"
+          },
+          "sourceIds": [
+            "src-griffith-muna-2026"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "reviewed",
+          "review": {
+            "by": "Shahram Vafadar",
+            "on": "2026-12-03",
+            "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+          }
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "object-leang-karampuang-painting",
+      "type": "Object",
+      "kinds": [
+        "monument"
+      ],
+      "label": "The Leang Karampuang painting",
+      "summary": "A painting of three human-like figures with a wild pig – a scene, and so the oldest known evidence of storytelling in art. Calcite layers over it date it to at least 51,200 years ago, a minimum, not the moment it was painted; people surely told stories long before.",
+      "sourceIds": [
+        "src-griffith-leang-karampuang-2024"
+      ],
+      "facts": [
+        {
+          "fact": "created",
+          "time": {
+            "kind": "unknown"
+          },
+          "sourceIds": [
+            "src-griffith-leang-karampuang-2024"
+          ]
+        },
+        {
+          "fact": "keptAt",
+          "entityId": "place-leang-karampuang",
+          "sourceIds": [
+            "src-griffith-leang-karampuang-2024"
+          ]
+        }
+      ],
+      "dated": [
+        {
+          "key": "dated-leang-karampuang-calcite",
+          "label": "Age of the calcite over the painting",
+          "summary": "Laser-ablation uranium-series dating of the oldest layers of calcium carbonate that formed on top of the art. The painting is older: this is a minimum age.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "age",
+              "value": 51.2,
+              "unit": "thousandYears"
+            },
+            "sourceText": "painted at least 51,200 years ago"
+          },
+          "sourceIds": [
+            "src-griffith-leang-karampuang-2024"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "reviewed",
+          "review": {
+            "by": "Shahram Vafadar",
+            "on": "2026-12-03",
+            "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+          }
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "object-leang-bulu-sipong-4-scene",
+      "type": "Object",
+      "kinds": [
+        "monument"
+      ],
+      "label": "The Leang Bulu’ Sipong 4 hunting scene",
+      "summary": "A painted scene of figures read as part-human, part-animal beings hunting warty pigs and dwarf buffalo. First dated to at least 44,000 years, it was re-dated in 2024 to a minimum of around 48,000 years; both are minimum ages.",
+      "sourceIds": [
+        "src-griffith-leang-karampuang-2024"
+      ],
+      "facts": [
+        {
+          "fact": "created",
+          "time": {
+            "kind": "unknown"
+          },
+          "sourceIds": [
+            "src-griffith-leang-karampuang-2024"
+          ]
+        },
+        {
+          "fact": "keptAt",
+          "entityId": "place-leang-bulu-sipong-4",
+          "sourceIds": [
+            "src-griffith-leang-karampuang-2024"
+          ]
+        }
+      ],
+      "dated": [
+        {
+          "key": "dated-bulu-sipong-calcite-2024",
+          "label": "Minimum age by the new method",
+          "summary": "The re-dated calcite over the scene: some 4,000 years older in minimum age than the first dating.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "age",
+              "value": 48,
+              "unit": "thousandYears",
+              "approximate": true
+            },
+            "sourceText": "in minimum age at around 48,000 years"
+          },
+          "sourceIds": [
+            "src-griffith-leang-karampuang-2024"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "reviewed",
+          "review": {
+            "by": "Shahram Vafadar",
+            "on": "2026-12-03",
+            "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+          }
+        },
+        {
+          "key": "dated-bulu-sipong-calcite-earlier",
+          "label": "Earlier minimum age",
+          "summary": "The minimum age the same team had first given the scene.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "age",
+              "value": 44,
+              "unit": "thousandYears"
+            },
+            "sourceText": "at least 44,000 years ago"
+          },
+          "sourceIds": [
+            "src-griffith-leang-karampuang-2024"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "reviewed",
+          "review": {
+            "by": "Shahram Vafadar",
+            "on": "2026-12-03",
+            "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+          }
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "object-chauvet-paintings",
+      "type": "Object",
+      "kinds": [
+        "monument"
+      ],
+      "label": "The Chauvet paintings",
+      "summary": "Some 435 animal images – mammoths, felines, rhinoceros and bears make up almost two thirds of those identified – with red hand prints, large dots made with the painted palm and the lower body of a woman, drawn with charcoal, red paint and engraving. They are dated through the times people used the cave, the earliest in the Aurignacian.",
+      "sourceIds": [
+        "src-culture-chauvet-aurignacian",
+        "src-culture-chauvet-cave"
+      ],
+      "facts": [
+        {
+          "fact": "created",
+          "time": {
+            "kind": "unknown"
+          },
+          "sourceIds": [
+            "src-culture-chauvet-aurignacian"
+          ]
+        },
+        {
+          "fact": "keptAt",
+          "entityId": "place-chauvet-cave",
+          "sourceIds": [
+            "src-culture-chauvet-aurignacian"
+          ]
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "object-lascaux-paintings",
+      "type": "Object",
+      "kinds": [
+        "monument"
+      ],
+      "label": "The Lascaux paintings",
+      "summary": "The painted and engraved animals of the Lascaux cave, among them the scene of a man facing a bison at the bottom of the Shaft. Their style recalls Solutrean works while the tools left in the cave look Magdalenian, so when they were painted is still uncertain.",
+      "sourceIds": [
+        "src-culture-lascaux-dating",
+        "src-culture-lascaux-discovery"
+      ],
+      "facts": [
+        {
+          "fact": "created",
+          "time": {
+            "kind": "unknown"
+          },
+          "sourceIds": [
+            "src-culture-lascaux-dating"
+          ]
+        },
+        {
+          "fact": "keptAt",
+          "entityId": "place-lascaux",
+          "sourceIds": [
+            "src-culture-lascaux-dating"
+          ]
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "object-hohle-fels-flute",
+      "type": "Object",
+      "kinds": [
+        "instrument"
+      ],
+      "label": "The Hohle Fels flute",
+      "summary": "A nearly complete flute carved from the wing bone (radius) of a griffon vulture, found in twelve pieces; the preserved part is 21.8 cm long with five finger holes and two V-shaped notches where it was blown. Radiocarbon dates of its layer lie between 31 and 40 thousand radiocarbon years, and its finders hold it to be older than 35,000 calendar years; some researchers think the layer no more than 32,000 years old. No human bones were in the layer: that Homo sapiens made it is an assumption.",
+      "sourceIds": [
+        "src-phys-hohle-fels-flute",
+        "src-sciencenews-stone-age-flutes"
+      ],
+      "facts": [
+        {
+          "fact": "created",
+          "time": {
+            "kind": "unknown"
+          },
+          "sourceIds": [
+            "src-phys-hohle-fels-flute"
+          ]
+        }
+      ],
+      "dated": [
+        {
+          "key": "dated-hohle-fels-layer-radiocarbon",
+          "label": "Radiocarbon dates of the flute’s layer",
+          "summary": "Ten radiocarbon dates of the lowest Aurignacian layers, in radiocarbon years before present; calibrated and checked by other methods, they put the flutes before 35,000 calendar years ago.",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "age",
+              "value": 40,
+              "unit": "thousandYears",
+              "reference": 1950,
+              "basis": "radiocarbonYears"
+            },
+            "latest": {
+              "frame": "age",
+              "value": 31,
+              "unit": "thousandYears",
+              "reference": 1950,
+              "basis": "radiocarbonYears"
+            },
+            "sourceText": "between 31 and 40 ka BP"
+          },
+          "sourceIds": [
+            "src-phys-hohle-fels-flute"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "reviewed",
+          "review": {
+            "by": "Shahram Vafadar",
+            "on": "2026-12-03",
+            "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+          }
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "object-geissenkloesterle-bird-bone-flutes",
+      "type": "Object",
+      "kinds": [
+        "instrument"
+      ],
+      "label": "The Geißenklösterle bird-bone flutes",
+      "summary": "The remains of two flutes made from bird bones, found at Geißenklösterle. They come from layers in which the Aurignacian began 42,000 to 43,000 years ago; that dates the layers, not each flute.",
+      "sourceIds": [
+        "src-tuebingen-geissenkloesterle",
+        "src-phys-geissenkloesterle-2012"
+      ],
+      "facts": [
+        {
+          "fact": "created",
+          "time": {
+            "kind": "unknown"
+          },
+          "sourceIds": [
+            "src-tuebingen-geissenkloesterle"
+          ]
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "object-geissenkloesterle-ivory-flute",
+      "type": "Object",
+      "kinds": [
+        "instrument"
+      ],
+      "label": "The Geißenklösterle ivory flute",
+      "summary": "A flute carved from mammoth ivory, found at Geißenklösterle. Such a flute is far harder to make than one of bird bone: the ivory is split along its length, hollowed out, holed and joined again with an airtight seal.",
+      "sourceIds": [
+        "src-tuebingen-geissenkloesterle",
+        "src-phys-hohle-fels-flute"
+      ],
+      "facts": [
+        {
+          "fact": "created",
+          "time": {
+            "kind": "unknown"
+          },
+          "sourceIds": [
+            "src-tuebingen-geissenkloesterle"
+          ]
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "object-white-sands-footprints",
+      "type": "Object",
+      "kinds": [
+        "rock"
+      ],
+      "label": "The White Sands footprints",
+      "summary": "Human footprints pressed into the mud of the shore of Lake Otero and turned to stone, among them a woman’s track of almost a mile with a small child she carried, and people following a giant ground sloth. Most were left by teenagers and children. Grass seeds above and below them give their age; they show people present, not the first arrival.",
+      "sourceIds": [
+        "src-nps-white-sands-footprints",
+        "src-nhm-out-of-africa"
+      ],
+      "facts": [
+        {
+          "fact": "created",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "age",
+              "value": 22.86,
+              "unit": "thousandYears"
+            },
+            "latest": {
+              "frame": "age",
+              "value": 21.13,
+              "unit": "thousandYears"
+            },
+            "sourceText": "calibrated dates were of 22,860 (∓320) and 21,130 (∓250) years ago"
+          },
+          "sourceIds": [
+            "src-nps-white-sands-footprints"
+          ]
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "period-aurignacian",
+      "type": "Period",
+      "kinds": [
+        "culture"
+      ],
+      "label": "The Aurignacian",
+      "summary": "The culture of the first Homo sapiens to settle in Europe, known by its stone and bone tools, ivory sculpture, cave painting and flutes. Its span differs by source: it began at Geißenklösterle 42,000 to 43,000 years ago, Science News gives about 40,000 to 29,000 years ago, and the Natural History Museum dates its new tools and art about 41,000 to 35,000 years ago.",
+      "sourceIds": [
+        "src-sciencenews-stone-age-flutes",
+        "src-phys-geissenkloesterle-2012",
+        "src-nhm-out-of-africa"
+      ],
+      "facts": [
+        {
+          "fact": "began",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "age",
+              "value": 43,
+              "unit": "thousandYears"
+            },
+            "latest": {
+              "frame": "age",
+              "value": 40,
+              "unit": "thousandYears",
+              "approximate": true
+            },
+            "sourceText": "began at the site between 42,000 and 43,000 years ago; existed from about 40,000"
+          },
+          "sourceIds": [
+            "src-phys-geissenkloesterle-2012",
+            "src-sciencenews-stone-age-flutes"
+          ]
+        },
+        {
+          "fact": "ended",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "age",
+              "value": 29,
+              "unit": "thousandYears",
+              "approximate": true
+            },
+            "sourceText": "to 29,000 years ago"
+          },
+          "sourceIds": [
+            "src-sciencenews-stone-age-flutes"
+          ]
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "event-bering-land-bridge-emerges",
+      "type": "Event",
+      "kinds": [
+        "naturalEvent"
+      ],
+      "label": "The Bering land bridge emerges",
+      "summary": "The fall of sea level that laid bare the land between Siberia and Alaska in the last ice age. Reconstructed from the chemistry of Arctic Ocean sediments, it came only about 35,700 years ago – not about 70,000 years ago as estimated before from global temperature and sea level – which narrows the time in which people could have crossed.",
+      "sourceIds": [
+        "src-nsf-bering-land-bridge"
+      ],
+      "facts": [
+        {
+          "fact": "happened",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "age",
+              "value": 35.7,
+              "unit": "thousandYears"
+            },
+            "sourceText": "only 35,700 years ago"
+          },
+          "sourceIds": [
+            "src-nsf-bering-land-bridge"
+          ]
+        }
+      ],
+      "dated": [
+        {
+          "key": "dated-bering-bridge-earlier-estimate",
+          "label": "The earlier estimate",
+          "summary": "The time the land bridge was thought to appear, from records of global temperature and sea level, before the new study.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "age",
+              "value": 70,
+              "unit": "thousandYears",
+              "approximate": true
+            },
+            "sourceText": "around 70,000 years ago"
+          },
+          "sourceIds": [
+            "src-nsf-bering-land-bridge"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "reviewed",
+          "review": {
+            "by": "Shahram Vafadar",
+            "on": "2026-12-03",
+            "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+          }
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "event-bering-land-bridge-floods",
+      "type": "Event",
+      "kinds": [
+        "naturalEvent"
+      ],
+      "label": "The Bering land bridge floods",
+      "summary": "As the climate warmed from about 18,000 years ago, the sea rose over Beringia; the land bridge was first flooded about 10,000 years ago. Only a few islands of its middle remain above the sea.",
+      "sourceIds": [
+        "src-nps-about-beringia"
+      ],
+      "facts": [
+        {
+          "fact": "happened",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "age",
+              "value": 10,
+              "unit": "thousandYears",
+              "approximate": true
+            },
+            "sourceText": "around 10,000 years ago"
+          },
+          "sourceIds": [
+            "src-nps-about-beringia"
+          ]
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "event-out-of-africa",
+      "type": "Event",
+      "kinds": [
+        "journey"
+      ],
+      "label": "Out of Africa",
+      "summary": "The main spread of Homo sapiens – the species that evolved in Africa about 300,000 years ago – out of Africa, from which all people living outside Africa descend. The Natural History Museum places it within the past 60,000 years; a 2018 review gives about 50,000 to 55,000 years ago. It was no single march: earlier groups had left many times over hundreds of thousands of years, one leaving a skull more than 200,000 years old at Apidima in Greece, but most died out without descendants alive today. The likely land route led through Sinai and Arabia; on the way, our species interbred with Neanderthals and Denisovans.",
+      "sourceIds": [
+        "src-nhm-out-of-africa",
+        "src-oconnell-2018-pnas",
+        "src-smithsonian-homo-sapiens"
+      ],
+      "facts": [
+        {
+          "fact": "happened",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "age",
+              "value": 60,
+              "unit": "thousandYears"
+            },
+            "latest": {
+              "frame": "age",
+              "value": 50,
+              "unit": "thousandYears"
+            },
+            "sourceText": "within the past 60,000 years; about 50,000–55,000 years ago"
+          },
+          "sourceIds": [
+            "src-nhm-out-of-africa"
+          ]
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "event-into-south-and-east-asia",
+      "type": "Event",
+      "kinds": [
+        "journey"
+      ],
+      "label": "Into southern and eastern Asia",
+      "summary": "The spread of Homo sapiens along southern Asia to the Sunda shelf and into China, in several waves. Some evidence – teeth at Fuyan, remains at Tam Pà Ling – has been read as much earlier presence but is challenged; Homo sapiens was in Southeast Asia by at least 63,000 years ago, and the main spread into Asia came within the past 45,000 years. When the sea was low, people could walk from the mainland as far as Java.",
+      "sourceIds": [
+        "src-nhm-out-of-africa",
+        "src-oconnell-2018-pnas"
+      ],
+      "facts": [
+        {
+          "fact": "happened",
+          "time": {
+            "kind": "unknown"
+          },
+          "sourceIds": [
+            "src-nhm-out-of-africa"
+          ]
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "event-settlement-of-sahul",
+      "type": "Event",
+      "kinds": [
+        "journey"
+      ],
+      "label": "The settlement of Sahul",
+      "summary": "The first crossing of people by sea from the islands of Wallacea to Sahul, the largest sea migration of its time, which needed rafts or boats and a founding group of hundreds rather than a few. When it happened is disputed: a long chronology, resting chiefly on Madjedbebe, puts it at least 65,000 years ago; a short chronology, from the other early sites and molecular clocks, about 50,000 or 48,000 to 50,000 years ago. Two routes are proposed: a northern one by Sulawesi to New Guinea and a southern one by Timor to Australia.",
+      "sourceIds": [
+        "src-griffith-muna-2026",
+        "src-oconnell-2018-pnas",
+        "src-uow-madjedbebe-2017",
+        "src-nhm-out-of-africa"
+      ],
+      "facts": [
+        {
+          "fact": "happened",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "age",
+              "value": 65,
+              "unit": "thousandYears"
+            },
+            "latest": {
+              "frame": "age",
+              "value": 48,
+              "unit": "thousandYears"
+            },
+            "sourceText": "at least 65,000 years ago (long chronology) or about 50,000 years ago (short chronology)"
+          },
+          "sourceIds": [
+            "src-griffith-muna-2026"
+          ]
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "event-into-europe",
+      "type": "Event",
+      "kinds": [
+        "journey"
+      ],
+      "label": "Into Europe",
+      "summary": "The spread of Homo sapiens into western and northern Europe, where Neanderthals lived. Earlier forays had reached the south and east of the continent; a tooth at Grotte Mandrin shows our species in the west by about 54,000 years ago, but that population was replaced by Neanderthals, and Homo sapiens came back about 45,000 years ago, reaching Britain by about 40,000 years ago.",
+      "sourceIds": [
+        "src-nhm-out-of-africa",
+        "src-uow-madjedbebe-2017"
+      ],
+      "facts": [
+        {
+          "fact": "happened",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "age",
+              "value": 54,
+              "unit": "thousandYears",
+              "approximate": true
+            },
+            "latest": {
+              "frame": "age",
+              "value": 45,
+              "unit": "thousandYears",
+              "approximate": true
+            },
+            "sourceText": "by around 54,000 years ago … returned again around 45,000 years ago"
+          },
+          "sourceIds": [
+            "src-nhm-out-of-africa"
+          ]
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "event-into-the-americas",
+      "type": "Event",
+      "kinds": [
+        "journey"
+      ],
+      "label": "Into the Americas",
+      "summary": "The arrival of Homo sapiens from Asia in the Americas, across or along Beringia – the last of the great journeys, and when it happened is still debated. The oldest known human fossils of the Americas are about 15,000 years old and the first sure evidence in Alaska and the Yukon about 14,000 years old, but the footprints of White Sands show people in North America by about 23,000 to 21,000 years ago, and some evidence points to as much as 10,000 years before 15,000. People are thought to have lived on Beringia, cut off from Siberia, for thousands of years before.",
+      "sourceIds": [
+        "src-nhm-out-of-africa",
+        "src-nps-white-sands-footprints",
+        "src-nps-about-beringia"
+      ],
+      "facts": [
+        {
+          "fact": "happened",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "age",
+              "value": 25,
+              "unit": "thousandYears",
+              "approximate": true
+            },
+            "latest": {
+              "frame": "age",
+              "value": 15,
+              "unit": "thousandYears",
+              "approximate": true
+            },
+            "sourceText": "around 23,000–21,000 years ago (footprints); around 15,000 years old (fossils); some 10,000 years before that"
+          },
+          "sourceIds": [
+            "src-nhm-out-of-africa"
+          ]
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "concept-northern-route-to-sahul",
+      "type": "Concept",
+      "kinds": [
+        "idea"
+      ],
+      "label": "The northern route to Sahul",
+      "summary": "A proposed way into Sahul by island hopping through Sulawesi and the Spice Islands to New Guinea. It is generally held the more likely, since it needs a shorter sea crossing; the old art of Sulawesi is the oldest direct evidence of people along it. A possible route is not proof that people took it.",
+      "sourceIds": [
+        "src-nhm-out-of-africa",
+        "src-griffith-muna-2026"
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "concept-southern-route-to-sahul",
+      "type": "Concept",
+      "kinds": [
+        "idea"
+      ],
+      "label": "The southern route to Sahul",
+      "summary": "A proposed way into Sahul by islands such as Timor and Flores – where Homo floresiensis lived – directly to the Australian mainland. It is held the less likely of the two.",
+      "sourceIds": [
+        "src-nhm-out-of-africa",
+        "src-griffith-muna-2026"
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "event-lascaux-discovered",
+      "type": "Event",
+      "kinds": [
+        "discovery"
+      ],
+      "label": "Lascaux discovered",
+      "summary": "Research, not deep time: on 12 September 1940 four boys of Montignac – Marcel Ravidat, Jacques Marsal, Georges Agnel and Simon Coencas – slipped down a hole on the hill and found the painted galleries; their teacher and then Henri Breuil came to see them within days.",
+      "sourceIds": [
+        "src-culture-lascaux-discovery"
+      ],
+      "facts": [
+        {
+          "fact": "happened",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1940
+            },
+            "sourceText": "on 12 September"
+          },
+          "sourceIds": [
+            "src-culture-lascaux-discovery"
+          ]
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "event-chauvet-discovered",
+      "type": "Event",
+      "kinds": [
+        "discovery"
+      ],
+      "label": "Chauvet Cave discovered",
+      "summary": "Research, not deep time: Jean-Marie Chauvet, Éliette Brunel and Christian Hillaire found the cave on 18 December 1994 during a private caving exploration.",
+      "sourceIds": [
+        "src-culture-chauvet-cave"
+      ],
+      "facts": [
+        {
+          "fact": "happened",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1994
+            },
+            "sourceText": "Discovered on Sunday 18 December 1994"
+          },
+          "sourceIds": [
+            "src-culture-chauvet-cave"
+          ]
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "event-hohle-fels-flute-found",
+      "type": "Event",
+      "kinds": [
+        "discovery"
+      ],
+      "label": "The Hohle Fels flute found",
+      "summary": "Research, not deep time: excavations led from the University of Tübingen in the summer of 2008 recovered the bone flute and two ivory flute fragments at Hohle Fels, and a further ivory fragment at Vogelherd; the finds were published in Nature in June 2009.",
+      "sourceIds": [
+        "src-phys-hohle-fels-flute"
+      ],
+      "facts": [
+        {
+          "fact": "happened",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 2008
+            },
+            "sourceText": "Excavations in the summer of 2008"
+          },
+          "sourceIds": [
+            "src-phys-hohle-fels-flute"
+          ]
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "event-madjedbebe-excavations",
+      "type": "Event",
+      "kinds": [
+        "discovery"
+      ],
+      "label": "Madjedbebe excavated",
+      "summary": "Research, not deep time: in 2012 and 2015 a team working under an agreement with the Gundjeihmi Aboriginal Corporation excavated 20 square metres, recorded the positions of more than 10,000 stone artefacts and took over 100 samples for dating; the results were published in Nature in 2017.",
+      "sourceIds": [
+        "src-uow-madjedbebe-2017"
+      ],
+      "facts": [
+        {
+          "fact": "happened",
+          "time": {
+            "kind": "period",
+            "start": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "commonEra",
+                "year": 2012
+              }
+            },
+            "end": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "commonEra",
+                "year": 2015
+              }
+            },
+            "continuity": "notAsserted",
+            "sourceText": "In 2012 and 2015"
+          },
+          "sourceIds": [
+            "src-uow-madjedbebe-2017"
+          ]
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "event-white-sands-footprints-excavated",
+      "type": "Event",
+      "kinds": [
+        "discovery"
+      ],
+      "label": "Human footprints found at White Sands",
+      "summary": "Research, not deep time: dark spots noticed on the lake bed in 2006 were dug up in 2009 and proved to be footprints of a giant ground sloth and of people; later work dated the seeds around them and in 2018 found the track of a woman carrying a child.",
+      "sourceIds": [
+        "src-nps-white-sands-footprints"
+      ],
+      "facts": [
+        {
+          "fact": "happened",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 2009
+            },
+            "sourceText": "dig up these dark spots in 2009"
+          },
+          "sourceIds": [
+            "src-nps-white-sands-footprints"
+          ]
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "event-leang-karampuang-dated",
+      "type": "Event",
+      "kinds": [
+        "discovery"
+      ],
+      "label": "The Leang Karampuang painting dated",
+      "summary": "Research, not deep time: a team led by Adhi Agus Oktaviana of Indonesia’s research agency BRIN, with Griffith and Southern Cross universities, published in Nature in July 2024 the minimum age of the painting, obtained with a new laser-ablation uranium-series method.",
+      "sourceIds": [
+        "src-griffith-leang-karampuang-2024"
+      ],
+      "facts": [
+        {
+          "fact": "happened",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 2024
+            },
+            "sourceText": "2024/07/04"
+          },
+          "sourceIds": [
+            "src-griffith-leang-karampuang-2024"
+          ]
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "event-muna-stencil-dated",
+      "type": "Event",
+      "kinds": [
+        "discovery"
+      ],
+      "label": "The Muna hand stencil dated",
+      "summary": "Research, not deep time: the same Indonesian and Australian team published in Nature in January 2026 the dating of the paintings of Liang Metanduno, with the hand stencil as the oldest.",
+      "sourceIds": [
+        "src-griffith-muna-2026"
+      ],
+      "facts": [
+        {
+          "fact": "happened",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 2026
+            },
+            "sourceText": "2026/01/22"
+          },
+          "sourceIds": [
+            "src-griffith-muna-2026"
+          ]
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "id": "relation-madjedbebe-located-in-northern-territory",
+      "from": "place-madjedbebe",
+      "to": "region-northern-territory",
+      "type": "locatedIn",
+      "directionality": "directed",
+      "label": "In",
+      "sourceIds": [
+        "src-uow-madjedbebe-2017"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-lake-mungo-located-in-australia",
+      "from": "place-lake-mungo",
+      "to": "region-australia",
+      "type": "locatedIn",
+      "directionality": "directed",
+      "label": "In",
+      "sourceIds": [
+        "src-nhm-out-of-africa"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-lida-ajer-located-in-indonesia",
+      "from": "place-lida-ajer",
+      "to": "region-indonesia",
+      "type": "locatedIn",
+      "directionality": "directed",
+      "label": "In",
+      "sourceIds": [
+        "src-nhm-out-of-africa"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-fuyan-cave-located-in-china",
+      "from": "place-fuyan-cave",
+      "to": "region-china",
+      "type": "locatedIn",
+      "directionality": "directed",
+      "label": "In",
+      "sourceIds": [
+        "src-nhm-out-of-africa"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-tianyuan-cave-located-in-china",
+      "from": "place-tianyuan-cave",
+      "to": "region-china",
+      "type": "locatedIn",
+      "directionality": "directed",
+      "label": "In",
+      "sourceIds": [
+        "src-nhm-out-of-africa"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-grotte-mandrin-located-in-france",
+      "from": "place-grotte-mandrin",
+      "to": "region-france",
+      "type": "locatedIn",
+      "directionality": "directed",
+      "label": "In",
+      "sourceIds": [
+        "src-nhm-out-of-africa"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-white-sands-located-in-new-mexico",
+      "from": "place-white-sands",
+      "to": "region-new-mexico",
+      "type": "locatedIn",
+      "directionality": "directed",
+      "label": "In",
+      "sourceIds": [
+        "src-nhm-out-of-africa"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-leang-karampuang-located-in-sulawesi",
+      "from": "place-leang-karampuang",
+      "to": "region-sulawesi",
+      "type": "locatedIn",
+      "directionality": "directed",
+      "label": "In",
+      "sourceIds": [
+        "src-griffith-leang-karampuang-2024"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-leang-bulu-sipong-4-located-in-sulawesi",
+      "from": "place-leang-bulu-sipong-4",
+      "to": "region-sulawesi",
+      "type": "locatedIn",
+      "directionality": "directed",
+      "label": "In",
+      "sourceIds": [
+        "src-griffith-leang-karampuang-2024"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-liang-metanduno-located-in-muna",
+      "from": "place-liang-metanduno",
+      "to": "region-muna",
+      "type": "locatedIn",
+      "directionality": "directed",
+      "label": "In",
+      "sourceIds": [
+        "src-griffith-muna-2026"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-hohle-fels-located-in-swabian-jura",
+      "from": "place-hohle-fels",
+      "to": "region-swabian-jura",
+      "type": "locatedIn",
+      "directionality": "directed",
+      "label": "In",
+      "sourceIds": [
+        "src-tuebingen-geissenkloesterle"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-geissenkloesterle-located-in-swabian-jura",
+      "from": "place-geissenkloesterle",
+      "to": "region-swabian-jura",
+      "type": "locatedIn",
+      "directionality": "directed",
+      "label": "In",
+      "sourceIds": [
+        "src-tuebingen-geissenkloesterle"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-northern-territory-located-in-australia",
+      "from": "region-northern-territory",
+      "to": "region-australia",
+      "type": "locatedIn",
+      "directionality": "directed",
+      "label": "In",
+      "sourceIds": [
+        "src-uow-madjedbebe-2017"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-australia-located-in-sahul",
+      "from": "region-australia",
+      "to": "region-sahul",
+      "type": "locatedIn",
+      "directionality": "directed",
+      "label": "Once part of",
+      "note": "Australia lay within Sahul only while the sea was low; since about 8,000 years ago it is separate from New Guinea.",
+      "sourceIds": [
+        "src-nhm-out-of-africa"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-muna-hand-stencil-kept-at-liang-metanduno",
+      "from": "object-muna-hand-stencil",
+      "to": "place-liang-metanduno",
+      "type": "keptAt",
+      "directionality": "directed",
+      "label": "On a wall of",
+      "sourceIds": [
+        "src-griffith-muna-2026"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-leang-karampuang-painting-kept-at-leang-karampuang",
+      "from": "object-leang-karampuang-painting",
+      "to": "place-leang-karampuang",
+      "type": "keptAt",
+      "directionality": "directed",
+      "label": "On a wall of",
+      "sourceIds": [
+        "src-griffith-leang-karampuang-2024"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-leang-bulu-sipong-4-scene-kept-at-leang-bulu-sipong-4",
+      "from": "object-leang-bulu-sipong-4-scene",
+      "to": "place-leang-bulu-sipong-4",
+      "type": "keptAt",
+      "directionality": "directed",
+      "label": "On a wall of",
+      "sourceIds": [
+        "src-griffith-leang-karampuang-2024"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-chauvet-paintings-kept-at-chauvet-cave",
+      "from": "object-chauvet-paintings",
+      "to": "place-chauvet-cave",
+      "type": "keptAt",
+      "directionality": "directed",
+      "label": "On a wall of",
+      "sourceIds": [
+        "src-culture-chauvet-cave"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-lascaux-paintings-kept-at-lascaux",
+      "from": "object-lascaux-paintings",
+      "to": "place-lascaux",
+      "type": "keptAt",
+      "directionality": "directed",
+      "label": "On a wall of",
+      "sourceIds": [
+        "src-culture-lascaux-discovery"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-lascaux-discovered-took-place-in-lascaux",
+      "from": "event-lascaux-discovered",
+      "to": "place-lascaux",
+      "type": "tookPlaceIn",
+      "directionality": "directed",
+      "label": "At",
+      "sourceIds": [
+        "src-culture-lascaux-discovery"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-chauvet-discovered-took-place-in-chauvet-cave",
+      "from": "event-chauvet-discovered",
+      "to": "place-chauvet-cave",
+      "type": "tookPlaceIn",
+      "directionality": "directed",
+      "label": "At",
+      "sourceIds": [
+        "src-culture-chauvet-cave"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-hohle-fels-flute-found-took-place-in-hohle-fels",
+      "from": "event-hohle-fels-flute-found",
+      "to": "place-hohle-fels",
+      "type": "tookPlaceIn",
+      "directionality": "directed",
+      "label": "At",
+      "sourceIds": [
+        "src-phys-hohle-fels-flute"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-madjedbebe-excavations-took-place-in-madjedbebe",
+      "from": "event-madjedbebe-excavations",
+      "to": "place-madjedbebe",
+      "type": "tookPlaceIn",
+      "directionality": "directed",
+      "label": "At",
+      "sourceIds": [
+        "src-uow-madjedbebe-2017"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-white-sands-footprints-excavated-took-place-in-white-sands",
+      "from": "event-white-sands-footprints-excavated",
+      "to": "place-white-sands",
+      "type": "tookPlaceIn",
+      "directionality": "directed",
+      "label": "At",
+      "sourceIds": [
+        "src-nps-white-sands-footprints"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-leang-karampuang-dated-took-place-in-leang-karampuang",
+      "from": "event-leang-karampuang-dated",
+      "to": "place-leang-karampuang",
+      "type": "tookPlaceIn",
+      "directionality": "directed",
+      "label": "About a painting at",
+      "sourceIds": [
+        "src-griffith-leang-karampuang-2024"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-muna-stencil-dated-took-place-in-liang-metanduno",
+      "from": "event-muna-stencil-dated",
+      "to": "place-liang-metanduno",
+      "type": "tookPlaceIn",
+      "directionality": "directed",
+      "label": "About paintings at",
+      "sourceIds": [
+        "src-griffith-muna-2026"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-settlement-of-sahul-took-place-in-sahul",
+      "from": "event-settlement-of-sahul",
+      "to": "region-sahul",
+      "type": "tookPlaceIn",
+      "directionality": "directed",
+      "label": "Into",
+      "sourceIds": [
+        "src-griffith-muna-2026"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-into-the-americas-took-place-in-beringia",
+      "from": "event-into-the-americas",
+      "to": "region-beringia",
+      "type": "tookPlaceIn",
+      "directionality": "directed",
+      "label": "Across",
+      "sourceIds": [
+        "src-nhm-out-of-africa"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-into-europe-took-place-in-europe",
+      "from": "event-into-europe",
+      "to": "region-europe",
+      "type": "tookPlaceIn",
+      "directionality": "directed",
+      "label": "Into",
+      "sourceIds": [
+        "src-nhm-out-of-africa"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-into-south-and-east-asia-took-place-in-sunda",
+      "from": "event-into-south-and-east-asia",
+      "to": "region-sunda",
+      "type": "tookPlaceIn",
+      "directionality": "directed",
+      "label": "Across",
+      "sourceIds": [
+        "src-nhm-out-of-africa"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-bering-land-bridge-emerges-took-place-in-beringia",
+      "from": "event-bering-land-bridge-emerges",
+      "to": "region-beringia",
+      "type": "tookPlaceIn",
+      "directionality": "directed",
+      "label": "In",
+      "sourceIds": [
+        "src-nsf-bering-land-bridge"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-bering-land-bridge-floods-took-place-in-beringia",
+      "from": "event-bering-land-bridge-floods",
+      "to": "region-beringia",
+      "type": "tookPlaceIn",
+      "directionality": "directed",
+      "label": "In",
+      "sourceIds": [
+        "src-nps-about-beringia"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    }
+  ],
+  "events": [],
+  "media": []
+}
