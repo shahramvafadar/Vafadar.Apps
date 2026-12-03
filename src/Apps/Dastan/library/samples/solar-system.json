@@ -1,0 +1,1422 @@
+{
+  "schemaVersion": "dastan-pilot-0.2",
+  "datasetId": "solar-system",
+  "worldId": "world-solar-system",
+  "documentVersion": "0.1",
+  "preparedAt": "2026-12-03",
+  "status": "draft",
+  "subjectId": "subject-solar-system",
+  "topic": "cosmos",
+  "language": "en",
+  "spoilerPolicy": {
+    "kind": "minimum_reader_progress_level",
+    "levels": [
+      {
+        "level": 0,
+        "label": "Everything"
+      }
+    ],
+    "defaultLevel": 0
+  },
+  "publication": {
+    "state": "editorial_sample",
+    "localDemoAllowed": true,
+    "publicReleaseApproved": false
+  },
+  "inputContract": {
+    "rawDatasetPubliclyServable": false,
+    "reviewerFilesPubliclyServable": false
+  },
+  "sources": [
+    {
+      "id": "src-nasa-solar-system-facts",
+      "title": "Solar System: Facts – NASA Science",
+      "url": "https://science.nasa.gov/solar-system/solar-system-facts/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0,
+      "passageLocator": "Sections \"Formation\" and \"Structure\"."
+    },
+    {
+      "id": "src-pmc-cai-2020",
+      "title": "Gregory et al., Primordial formation of major silicates in a protoplanetary disc with homogeneous 26Al/27Al, Science Advances 6 (2020) – PubMed Central",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7065882/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0,
+      "passageLocator": "Introduction, first paragraph: the age of the calcium-aluminium-rich inclusions.",
+      "authors": [
+        "Timothy Gregory",
+        "Tu-Han Luu",
+        "Christopher D. Coath",
+        "Sara S. Russell",
+        "Tim Elliott"
+      ],
+      "publishedAt": "2020-03-11"
+    },
+    {
+      "id": "src-usgs-age-of-earth",
+      "title": "Geologic Time: Age of the Earth – US Geological Survey",
+      "url": "https://pubs.usgs.gov/gip/geotime/age.html",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0,
+      "updatedAt": "2007-07-09"
+    },
+    {
+      "id": "src-smu-age-of-the-earth",
+      "title": "The Age of the Earth – Department of Physics, Southern Methodist University",
+      "url": "https://www.physics.smu.edu/pseudo/AgeOfTheEarth/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0,
+      "passageLocator": "The first paragraph, \"What is the Age of the Earth?\"."
+    },
+    {
+      "id": "src-nasa-sun-facts",
+      "title": "Sun: Facts – NASA Science",
+      "url": "https://science.nasa.gov/sun/facts/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-nasa-mercury-facts",
+      "title": "Mercury: Facts – NASA Science",
+      "url": "https://science.nasa.gov/mercury/facts/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-nasa-venus-facts",
+      "title": "Venus: Facts – NASA Science",
+      "url": "https://science.nasa.gov/venus/venus-facts/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-nasa-earth-facts",
+      "title": "Facts About Earth – NASA Science",
+      "url": "https://science.nasa.gov/earth/facts/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-nasa-mars-facts",
+      "title": "Mars: Facts – NASA Science",
+      "url": "https://science.nasa.gov/mars/facts/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-nasa-jupiter-facts",
+      "title": "Jupiter Facts – NASA Science",
+      "url": "https://science.nasa.gov/jupiter/jupiter-facts/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-nasa-saturn-facts",
+      "title": "Saturn: Facts – NASA Science",
+      "url": "https://science.nasa.gov/saturn/facts/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-nasa-uranus-facts",
+      "title": "Uranus: Facts – NASA Science",
+      "url": "https://science.nasa.gov/uranus/facts/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-nasa-neptune-facts",
+      "title": "Neptune: Facts – NASA Science",
+      "url": "https://science.nasa.gov/neptune/neptune-facts/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-nasa-pluto-facts",
+      "title": "Pluto: Facts – NASA Science",
+      "url": "https://science.nasa.gov/dwarf-planets/pluto/facts/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-nasa-new-horizons",
+      "title": "New Horizons – NASA Science",
+      "url": "https://science.nasa.gov/mission/new-horizons/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-nasa-moon-formation",
+      "title": "Moon Formation – NASA Science",
+      "url": "https://science.nasa.gov/moon/formation/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-nasa-apollo-11-overview",
+      "title": "Apollo 11 Mission Overview – NASA",
+      "url": "https://www.nasa.gov/history/apollo-11-mission-overview/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-nasa-apollo-17",
+      "title": "Apollo 17 – NASA",
+      "url": "https://www.nasa.gov/mission/apollo-17/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-nasa-lunar-curation",
+      "title": "Lunar Rocks and Soils from Apollo Missions – NASA Astromaterials Curation",
+      "url": "https://curator.jsc.nasa.gov/lunar/",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-caltech-getting-lead-out",
+      "title": "Getting the Lead Out – Caltech News",
+      "url": "https://www.caltech.edu/news/getting-lead-out-47935",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0
+    },
+    {
+      "id": "src-lindahall-patterson",
+      "title": "Scientist of the Day: Clair Patterson – Linda Hall Library",
+      "url": "https://www.lindahall.org/about/news/scientist-of-the-day/clair-patterson",
+      "kind": "scholarly_reference",
+      "accessedAt": "2026-12-03",
+      "spoilerLevel": 0,
+      "authors": [
+        "William B. Ashworth, Jr."
+      ],
+      "publishedAt": "2016-06-02"
+    }
+  ],
+  "entities": [
+    {
+      "spoilerLevel": 0,
+      "id": "subject-solar-system",
+      "type": "Concept",
+      "kinds": [
+        "topic"
+      ],
+      "label": "The Solar System",
+      "summary": "The Sun and everything its gravity holds: the eight planets, the dwarf planets such as Pluto, the moons, and the asteroids, comets and meteoroids left over from its making, out to the Kuiper Belt and the Oort Cloud beyond Neptune. This collection gathers its members and the evidence – meteorites and Moon rocks – from which its age is known.",
+      "sourceIds": [
+        "src-nasa-solar-system-facts",
+        "src-nasa-sun-facts"
+      ],
+      "facts": [
+        {
+          "fact": "field",
+          "text": "The Sun and the planets, moons and smaller bodies that go round it."
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "event-formation-of-the-solar-system",
+      "type": "Event",
+      "kinds": [
+        "naturalEvent"
+      ],
+      "label": "The formation of the Solar System",
+      "summary": "A cloud of interstellar gas and dust collapsed – possibly set off by the shock of a nearby supernova – into a spinning disk, the solar nebula. Its centre became the Sun; farther out, clumps grew into planets, dwarf planets and large moons, and what never came together remained as asteroids and comets. NASA dates it to about 4.6 billion years ago: a round figure for a process that lasted a long time, not one moment. The oldest dated solids mark its earliest stage.",
+      "sourceIds": [
+        "src-nasa-solar-system-facts",
+        "src-pmc-cai-2020"
+      ],
+      "facts": [
+        {
+          "fact": "happened",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "age",
+              "value": 4.6,
+              "unit": "billionYears",
+              "approximate": true
+            },
+            "sourceText": "about 4.6 billion years ago"
+          },
+          "sourceIds": [
+            "src-nasa-solar-system-facts"
+          ]
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "rock-calcium-aluminium-rich-inclusions",
+      "type": "NaturalSubject",
+      "kinds": [
+        "rock"
+      ],
+      "label": "Calcium–aluminium-rich inclusions",
+      "summary": "Small grains rich in calcium and aluminium found in primitive meteorites (unequilibrated chondrites), condensed at very high temperatures. They are the oldest dated objects of the Solar System; the weighted mean lead–lead age of 4567.30 ± 0.16 million years is commonly taken as \"time zero\" of its history – an age with its uncertainty, not a span.",
+      "sourceIds": [
+        "src-pmc-cai-2020"
+      ],
+      "names": [
+        {
+          "name": "CAIs",
+          "language": "en",
+          "kind": "abbreviation",
+          "sourceIds": [
+            "src-pmc-cai-2020"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "fact": "field",
+          "text": "The oldest dated solids of the Solar System, found inside meteorites."
+        }
+      ],
+      "dated": [
+        {
+          "key": "dated-cai-age",
+          "label": "Age of the oldest dated solids",
+          "summary": "The weighted mean of the ages of calcium–aluminium-rich inclusions, taken as the start of the history of the Solar System.",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "age",
+              "value": 4567.46,
+              "unit": "millionYears"
+            },
+            "latest": {
+              "frame": "age",
+              "value": 4567.14,
+              "unit": "millionYears"
+            },
+            "sourceText": "a weighted mean of 4567.30 ± 0.16 Ma"
+          },
+          "sourceIds": [
+            "src-pmc-cai-2020"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "reviewed",
+          "review": {
+            "by": "Shahram Vafadar",
+            "on": "2026-12-03",
+            "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+          }
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "smallbody-meteorites",
+      "type": "NaturalSubject",
+      "kinds": [
+        "smallBody",
+        "rock"
+      ],
+      "label": "Meteorites",
+      "summary": "Fragments of asteroids that fall to Earth; thousands have been recovered. Being primitive, they give the best ages for the formation of the Solar System: more than 70 meteorites of different types, dated by radioactive decay, formed between 4.53 and 4.58 billion years ago. Lunar meteorites, blasted off the Moon by impacts, add samples from all over the Moon.",
+      "sourceIds": [
+        "src-usgs-age-of-earth",
+        "src-nasa-moon-formation"
+      ],
+      "facts": [
+        {
+          "fact": "field",
+          "text": "Pieces of asteroids and other bodies that fall to Earth; evidence of the age of the Solar System."
+        }
+      ],
+      "dated": [
+        {
+          "key": "dated-meteorites-formation-ages",
+          "label": "Formation ages measured in meteorites",
+          "summary": "The range of the radiometric ages of more than 70 meteorites; the source takes it as the time the Solar System formed.",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "age",
+              "value": 4.58,
+              "unit": "billionYears"
+            },
+            "latest": {
+              "frame": "age",
+              "value": 4.53,
+              "unit": "billionYears"
+            },
+            "sourceText": "between 4.53 and 4.58 billion years ago"
+          },
+          "sourceIds": [
+            "src-usgs-age-of-earth"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "reviewed",
+          "review": {
+            "by": "Shahram Vafadar",
+            "on": "2026-12-03",
+            "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+          }
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "smallbody-canyon-diablo-meteorite",
+      "type": "NaturalSubject",
+      "kinds": [
+        "smallBody"
+      ],
+      "label": "The Canyon Diablo meteorite",
+      "summary": "The iron meteorite whose fall made Meteor Crater in Arizona; its fragments are collected near the crater. The lead in its troilite serves as the primordial lead from which the best age of the Earth is calculated, and Clair Patterson used it for his measurement of 1956.",
+      "sourceIds": [
+        "src-lindahall-patterson",
+        "src-caltech-getting-lead-out",
+        "src-usgs-age-of-earth"
+      ],
+      "facts": [
+        {
+          "fact": "field",
+          "text": "An iron meteorite; its lead is the reference for the age of the Earth."
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "place-meteor-crater",
+      "type": "Place",
+      "kinds": [
+        "geologicFeature"
+      ],
+      "label": "Meteor Crater",
+      "summary": "The impact crater in Arizona formed by the Canyon Diablo meteorite.",
+      "sourceIds": [
+        "src-lindahall-patterson",
+        "src-caltech-getting-lead-out"
+      ],
+      "facts": [
+        {
+          "fact": "partOf",
+          "entityId": "region-arizona",
+          "sourceIds": [
+            "src-caltech-getting-lead-out"
+          ]
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "region-arizona",
+      "type": "Region",
+      "kinds": [
+        "land"
+      ],
+      "label": "Arizona",
+      "summary": "The state of the United States in which Meteor Crater lies.",
+      "sourceIds": [
+        "src-caltech-getting-lead-out"
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "star-the-sun",
+      "type": "NaturalSubject",
+      "kinds": [
+        "star"
+      ],
+      "label": "The Sun",
+      "summary": "The only star of the Solar System: a yellow dwarf, a hot ball of hydrogen and helium at its centre, about 150 million km from Earth. Its gravity holds the system together, and the fusion of hydrogen in its core gives it its energy. NASA gives its age as 4.5 billion years.",
+      "sourceIds": [
+        "src-nasa-sun-facts",
+        "src-nasa-solar-system-facts"
+      ],
+      "facts": [
+        {
+          "fact": "field",
+          "text": "The star at the centre of the Solar System; a yellow dwarf."
+        }
+      ],
+      "dated": [
+        {
+          "key": "dated-sun-age",
+          "label": "Age of the Sun",
+          "summary": "As NASA gives it, a round figure.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "age",
+              "value": 4.5,
+              "unit": "billionYears",
+              "approximate": true
+            },
+            "sourceText": "4.5 billion-year-old"
+          },
+          "sourceIds": [
+            "src-nasa-sun-facts"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "reviewed",
+          "review": {
+            "by": "Shahram Vafadar",
+            "on": "2026-12-03",
+            "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+          }
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "planet-mercury",
+      "type": "NaturalSubject",
+      "kinds": [
+        "planet"
+      ],
+      "label": "Mercury",
+      "summary": "The smallest planet and the nearest to the Sun, only a little larger than the Moon, and the fastest, going round the Sun every 88 Earth days. It has no rings and almost no seasons, its axis being nearly upright.",
+      "sourceIds": [
+        "src-nasa-mercury-facts"
+      ],
+      "facts": [
+        {
+          "fact": "field",
+          "text": "The first planet from the Sun; the smallest planet."
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "planet-venus",
+      "type": "NaturalSubject",
+      "kinds": [
+        "planet"
+      ],
+      "label": "Venus",
+      "summary": "The second planet from the Sun and Earth's closest planetary neighbour, similar to it in size and structure. Its thick atmosphere traps heat in a runaway greenhouse effect and makes it the hottest planet, about 467 °C at the surface; it spins slowly in the opposite direction to most planets.",
+      "sourceIds": [
+        "src-nasa-venus-facts"
+      ],
+      "facts": [
+        {
+          "fact": "field",
+          "text": "The second planet from the Sun; the hottest planet."
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "planet-earth",
+      "type": "NaturalSubject",
+      "kinds": [
+        "planet"
+      ],
+      "label": "Earth",
+      "summary": "The third planet from the Sun and the fifth largest, the biggest of the four rocky planets. It is the only place known to hold life and the only planet with liquid water on its surface, and the only one with a single moon. Its age is estimated at 4.54 ± 0.05 billion years: the ± is the uncertainty of the estimate, not a time the forming took. Earth's own oldest rocks and crystals give only a minimum, since its first crust was recycled; the age comes from lead in meteorites and old ores, and the US Geological Survey says it marks the last time lead isotopes were uniform through the inner Solar System.",
+      "sourceIds": [
+        "src-nasa-earth-facts",
+        "src-smu-age-of-the-earth",
+        "src-usgs-age-of-earth"
+      ],
+      "facts": [
+        {
+          "fact": "field",
+          "text": "The third planet from the Sun; the only world known to hold life."
+        }
+      ],
+      "dated": [
+        {
+          "key": "dated-earth-age",
+          "label": "Age of the Earth",
+          "summary": "An estimate with its uncertainty, not the length of Earth's forming.",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "age",
+              "value": 4.59,
+              "unit": "billionYears"
+            },
+            "latest": {
+              "frame": "age",
+              "value": 4.49,
+              "unit": "billionYears"
+            },
+            "sourceText": "(4.54 +/- 0.05) billion years old"
+          },
+          "sourceIds": [
+            "src-smu-age-of-the-earth",
+            "src-usgs-age-of-earth"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "reviewed",
+          "review": {
+            "by": "Shahram Vafadar",
+            "on": "2026-12-03",
+            "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+          }
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "planet-mars",
+      "type": "NaturalSubject",
+      "kinds": [
+        "planet"
+      ],
+      "label": "Mars",
+      "summary": "The fourth planet from the Sun, about half the size of Earth: a cold, dusty desert world with a very thin atmosphere, seasons, polar ice caps, extinct volcanoes and the largest canyon of the Solar System. Missions have found much evidence that it was wetter and warmer billions of years ago.",
+      "sourceIds": [
+        "src-nasa-mars-facts"
+      ],
+      "facts": [
+        {
+          "fact": "field",
+          "text": "The fourth planet from the Sun; a cold desert world."
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "planet-jupiter",
+      "type": "NaturalSubject",
+      "kinds": [
+        "planet"
+      ],
+      "label": "Jupiter",
+      "summary": "The largest planet, a gas giant that took most of the mass left after the Sun formed – more than twice all the other bodies of the system together – and has the shortest day, about ten hours. NASA calls it the oldest planet. Its four largest moons were first seen by Galileo Galilei in 1610.",
+      "sourceIds": [
+        "src-nasa-jupiter-facts"
+      ],
+      "facts": [
+        {
+          "fact": "field",
+          "text": "The largest planet of the Solar System; a gas giant."
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "planet-saturn",
+      "type": "NaturalSubject",
+      "kinds": [
+        "planet"
+      ],
+      "label": "Saturn",
+      "summary": "The sixth planet from the Sun and the second largest, a gas giant made mostly of hydrogen and helium, with the most spectacular and complex rings – billions of pieces of ice and rock – and dozens of moons. It has been known since ancient times as the farthest planet seen with the unaided eye.",
+      "sourceIds": [
+        "src-nasa-saturn-facts"
+      ],
+      "facts": [
+        {
+          "fact": "field",
+          "text": "The sixth planet from the Sun; a gas giant with great rings."
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "planet-uranus",
+      "type": "NaturalSubject",
+      "kinds": [
+        "planet"
+      ],
+      "label": "Uranus",
+      "summary": "The seventh planet from the Sun, an ice giant with the third largest diameter. Its axis is tilted about 98 degrees, so that it seems to roll round the Sun on its side – perhaps the result of a collision long ago. It was the first planet found with a telescope.",
+      "sourceIds": [
+        "src-nasa-uranus-facts"
+      ],
+      "facts": [
+        {
+          "fact": "field",
+          "text": "The seventh planet from the Sun; an ice giant that spins on its side."
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "planet-neptune",
+      "type": "NaturalSubject",
+      "kinds": [
+        "planet"
+      ],
+      "label": "Neptune",
+      "summary": "The eighth and most distant planet, an ice giant about 30 times as far from the Sun as Earth, dark, cold and swept by supersonic winds; the only planet not visible to the naked eye. It was the first planet found by mathematical prediction rather than by watching the sky.",
+      "sourceIds": [
+        "src-nasa-neptune-facts"
+      ],
+      "facts": [
+        {
+          "fact": "field",
+          "text": "The eighth planet from the Sun; the most distant planet, an ice giant."
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "dwarf-planet-pluto",
+      "type": "NaturalSubject",
+      "kinds": [
+        "planet"
+      ],
+      "label": "Pluto",
+      "summary": "A dwarf planet of the Kuiper Belt beyond Neptune, smaller than our Moon, with five moons, the largest of them Charon. Discovered in 1930, it was long counted the ninth planet; in 2006 the International Astronomical Union classed it as a dwarf planet, a body round by its own gravity that has not cleared its orbit. Its oval orbit brings it inside Neptune's for twenty years in every 248.",
+      "sourceIds": [
+        "src-nasa-pluto-facts",
+        "src-nasa-solar-system-facts",
+        "src-nasa-neptune-facts"
+      ],
+      "facts": [
+        {
+          "fact": "field",
+          "text": "A dwarf planet of the Kuiper Belt; once counted the ninth planet."
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "moon-the-moon",
+      "type": "NaturalSubject",
+      "kinds": [
+        "moon"
+      ],
+      "label": "The Moon",
+      "summary": "Earth's only moon, on average about 384,400 km away and the brightest object of the night sky; it steadies Earth's wobble. Unlike Earth it has kept its old surface, so its rocks tell of the earliest times: the oldest dated Moon rocks are between 4.4 and 4.5 billion years old, a minimum age for its formation, not the date of it. Most likely it formed from a giant impact on the young Earth.",
+      "sourceIds": [
+        "src-nasa-earth-facts",
+        "src-nasa-moon-formation",
+        "src-usgs-age-of-earth"
+      ],
+      "facts": [
+        {
+          "fact": "field",
+          "text": "Earth's only natural moon."
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "event-moon-forming-impact",
+      "type": "Event",
+      "kinds": [
+        "impact"
+      ],
+      "label": "The Moon-forming impact",
+      "summary": "The leading hypothesis of the Moon's origin, not an observation: near the time the Solar System formed, something – perhaps a single body the size of Mars, named Theia, perhaps a series of bodies – struck the young Earth and threw out molten and vaporised debris that gathered into the Moon. The Apollo samples turned scientists from the older ideas of capture or of formation beside Earth; how the impact went, even whether it took hours, is still modelled.",
+      "sourceIds": [
+        "src-nasa-moon-formation",
+        "src-nasa-earth-facts"
+      ],
+      "names": [
+        {
+          "name": "Giant-impact hypothesis",
+          "language": "en",
+          "kind": "alternative",
+          "sourceIds": [
+            "src-nasa-moon-formation"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "fact": "happened",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "age",
+              "value": 4.5,
+              "unit": "billionYears",
+              "approximate": true
+            },
+            "sourceText": "about 4.5 billion years ago"
+          },
+          "sourceIds": [
+            "src-nasa-moon-formation"
+          ]
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "event-apollo-11-landing",
+      "type": "Event",
+      "kinds": [
+        "journey"
+      ],
+      "label": "Apollo 11",
+      "summary": "The first crewed landing on the Moon. Launched from Cape Kennedy in July 1969, Neil Armstrong and Edwin \"Buzz\" Aldrin landed the lunar module Eagle in the Sea of Tranquility while Michael Collins stayed aboard the command module Columbia; on the surface they set up experiments and gathered the first lunar samples.",
+      "sourceIds": [
+        "src-nasa-apollo-11-overview"
+      ],
+      "facts": [
+        {
+          "fact": "happened",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1969
+            }
+          },
+          "sourceIds": [
+            "src-nasa-apollo-11-overview"
+          ]
+        },
+        {
+          "fact": "where",
+          "entityId": "region-sea-of-tranquility",
+          "sourceIds": [
+            "src-nasa-apollo-11-overview"
+          ]
+        },
+        {
+          "fact": "participant",
+          "entityId": "object-apollo-11-eagle",
+          "sourceIds": [
+            "src-nasa-apollo-11-overview"
+          ]
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "object-apollo-11-eagle",
+      "type": "Object",
+      "kinds": [
+        "spacecraft"
+      ],
+      "label": "Eagle",
+      "summary": "The lunar module of Apollo 11, which separated from the command module Columbia, carried Armstrong and Aldrin down to the Sea of Tranquility and lifted them back to orbit.",
+      "sourceIds": [
+        "src-nasa-apollo-11-overview"
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "region-sea-of-tranquility",
+      "type": "Region",
+      "kinds": [
+        "landscape"
+      ],
+      "label": "Sea of Tranquility",
+      "summary": "A plain of the Moon near its equator, where the lunar module of Apollo 11 landed.",
+      "sourceIds": [
+        "src-nasa-apollo-11-overview"
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "event-apollo-17-landing",
+      "type": "Event",
+      "kinds": [
+        "journey"
+      ],
+      "label": "Apollo 17",
+      "summary": "The last landing of the Apollo programme and the first with a scientist-astronaut, the geologist Harrison Schmitt, beside Eugene Cernan. In December 1972 they explored the Taurus-Littrow valley, chosen because rocks both older and younger than those of earlier missions might be found there.",
+      "sourceIds": [
+        "src-nasa-apollo-17",
+        "src-nasa-moon-formation"
+      ],
+      "facts": [
+        {
+          "fact": "happened",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1972
+            }
+          },
+          "sourceIds": [
+            "src-nasa-apollo-17"
+          ]
+        },
+        {
+          "fact": "where",
+          "entityId": "region-taurus-littrow",
+          "sourceIds": [
+            "src-nasa-apollo-17"
+          ]
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "region-taurus-littrow",
+      "type": "Region",
+      "kinds": [
+        "landscape"
+      ],
+      "label": "Taurus-Littrow",
+      "summary": "A valley in the highlands of the Moon, the landing site of Apollo 17.",
+      "sourceIds": [
+        "src-nasa-apollo-17"
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "object-apollo-lunar-samples",
+      "type": "Object",
+      "kinds": [
+        "rock"
+      ],
+      "label": "The Apollo lunar samples",
+      "summary": "The 382 kg of rocks, core samples, pebbles, sand and dust – some 2,200 samples from six landing sites – that six Apollo missions brought back between 1969 and 1972. They are the chief evidence for the Moon's origin in a giant impact; since all the sites lie near the equator, mostly in volcanic regions, new samples from other parts of the Moon are sought.",
+      "sourceIds": [
+        "src-nasa-lunar-curation",
+        "src-nasa-moon-formation"
+      ],
+      "dated": [
+        {
+          "key": "dated-apollo-samples-collected",
+          "label": "Collected on the Moon",
+          "summary": "By the six landing missions from Apollo 11 to Apollo 17.",
+          "time": {
+            "kind": "period",
+            "start": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "commonEra",
+                "year": 1969
+              }
+            },
+            "end": {
+              "state": "known",
+              "at": {
+                "frame": "calendar",
+                "era": "commonEra",
+                "year": 1972
+              }
+            },
+            "continuity": "notAsserted",
+            "sourceText": "Between 1969 and 1972"
+          },
+          "sourceIds": [
+            "src-nasa-lunar-curation"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "reviewed",
+          "review": {
+            "by": "Shahram Vafadar",
+            "on": "2026-12-03",
+            "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+          }
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "object-lunar-sample-60639",
+      "type": "Object",
+      "kinds": [
+        "rock"
+      ],
+      "label": "Lunar sample 60639",
+      "summary": "A light-coloured Apollo sample of the kind thought to have floated to the top of the Moon's early magma ocean and formed its first crust, around 4.4 billion years ago. That is the age NASA gives for the crust it stands for, not a measured age of this piece.",
+      "sourceIds": [
+        "src-nasa-moon-formation"
+      ],
+      "dated": [
+        {
+          "key": "dated-lunar-first-crust",
+          "label": "First crust of the Moon",
+          "summary": "The time the floating minerals are thought to have formed the crust, as NASA states it.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "age",
+              "value": 4.4,
+              "unit": "billionYears",
+              "approximate": true
+            },
+            "sourceText": "around 4.4 billion years ago"
+          },
+          "sourceIds": [
+            "src-nasa-moon-formation"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "reviewed",
+          "review": {
+            "by": "Shahram Vafadar",
+            "on": "2026-12-03",
+            "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+          }
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "organisation-nasa-johnson-space-center",
+      "type": "Organisation",
+      "kinds": [
+        "research"
+      ],
+      "label": "Johnson Space Center",
+      "summary": "The NASA centre whose lunar sample building is the chief repository of the Apollo samples; its laboratory prepares pristine samples for scientists and educators.",
+      "sourceIds": [
+        "src-nasa-lunar-curation"
+      ],
+      "facts": [
+        {
+          "fact": "field",
+          "text": "The keeping and preparing of the Apollo lunar samples."
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "event-discovery-of-uranus",
+      "type": "Event",
+      "kinds": [
+        "discovery"
+      ],
+      "label": "The discovery of Uranus",
+      "summary": "Research, not the planet's age: William Herschel found Uranus with a telescope, the first planet so found, though he first took it for a comet or a star; it was accepted as a planet two years later.",
+      "sourceIds": [
+        "src-nasa-uranus-facts"
+      ],
+      "facts": [
+        {
+          "fact": "happened",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1781
+            }
+          },
+          "sourceIds": [
+            "src-nasa-uranus-facts"
+          ]
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "event-discovery-of-neptune",
+      "type": "Event",
+      "kinds": [
+        "discovery"
+      ],
+      "label": "The discovery of Neptune",
+      "summary": "From the irregular motion of Uranus, Urbain Le Verrier predicted the place of an unknown planet; Johann Gottfried Galle at the Berlin Observatory found Neptune on his first night of searching. Galileo had recorded it as a fixed star in 1612 and 1613.",
+      "sourceIds": [
+        "src-nasa-neptune-facts"
+      ],
+      "facts": [
+        {
+          "fact": "happened",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1846
+            }
+          },
+          "sourceIds": [
+            "src-nasa-neptune-facts"
+          ]
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "event-discovery-of-pluto",
+      "type": "Event",
+      "kinds": [
+        "discovery"
+      ],
+      "label": "The discovery of Pluto",
+      "summary": "The finding of what was then called the ninth planet, announced in March 1930; the name Pluto, proposed by Venetia Burney of Oxford, was chosen by the Lowell Observatory.",
+      "sourceIds": [
+        "src-nasa-pluto-facts"
+      ],
+      "facts": [
+        {
+          "fact": "happened",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1930
+            }
+          },
+          "sourceIds": [
+            "src-nasa-pluto-facts"
+          ]
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "event-pluto-reclassified",
+      "type": "Event",
+      "kinds": [
+        "discovery"
+      ],
+      "label": "Pluto reclassified as a dwarf planet",
+      "summary": "After similar worlds were found deeper in the Kuiper Belt, the International Astronomical Union adopted a definition of a dwarf planet and placed Pluto in it, since other objects may cross its orbit. A change of class, not of the body.",
+      "sourceIds": [
+        "src-nasa-pluto-facts"
+      ],
+      "facts": [
+        {
+          "fact": "happened",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 2006
+            }
+          },
+          "sourceIds": [
+            "src-nasa-pluto-facts"
+          ]
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "object-new-horizons",
+      "type": "Object",
+      "kinds": [
+        "spacecraft"
+      ],
+      "label": "New Horizons",
+      "summary": "The NASA spacecraft that was the first to explore Pluto up close; after Pluto it passed the Kuiper Belt object Arrokoth in 2019, the most distant object explored up close.",
+      "sourceIds": [
+        "src-nasa-new-horizons"
+      ],
+      "dated": [
+        {
+          "key": "dated-new-horizons-launch",
+          "label": "Launch",
+          "summary": "From Cape Canaveral, Florida, on an Atlas V rocket.",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 2006
+            }
+          },
+          "sourceIds": [
+            "src-nasa-new-horizons"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "reviewed",
+          "review": {
+            "by": "Shahram Vafadar",
+            "on": "2026-12-03",
+            "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+          }
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "event-new-horizons-pluto-flyby",
+      "type": "Event",
+      "kinds": [
+        "observation"
+      ],
+      "label": "The New Horizons flyby of Pluto",
+      "summary": "New Horizons flew past Pluto and its moons, the first and so far only spacecraft to see the dwarf planet up close.",
+      "sourceIds": [
+        "src-nasa-new-horizons",
+        "src-nasa-pluto-facts"
+      ],
+      "facts": [
+        {
+          "fact": "happened",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 2015
+            }
+          },
+          "sourceIds": [
+            "src-nasa-new-horizons"
+          ]
+        },
+        {
+          "fact": "participant",
+          "entityId": "object-new-horizons",
+          "sourceIds": [
+            "src-nasa-new-horizons"
+          ]
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "event-patterson-age-of-the-earth",
+      "type": "Event",
+      "kinds": [
+        "discovery"
+      ],
+      "label": "Patterson dates the Earth",
+      "summary": "Research, not deep time: presuming that the rocky planets and the meteorites had formed together, Clair Patterson counted lead atoms in a sample of the Canyon Diablo meteorite and, in a paper of 1956, gave the Earth an age of 4.55 billion years with an error of about 70 million years. He had announced his findings at a conference in 1955.",
+      "sourceIds": [
+        "src-caltech-getting-lead-out",
+        "src-lindahall-patterson"
+      ],
+      "facts": [
+        {
+          "fact": "happened",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1956
+            }
+          },
+          "sourceIds": [
+            "src-caltech-getting-lead-out"
+          ]
+        }
+      ],
+      "dated": [
+        {
+          "key": "dated-patterson-earth-age",
+          "label": "Age of the Earth Patterson obtained",
+          "summary": "His measured value with its error, a result of research of 1956 rather than the estimate of today.",
+          "time": {
+            "kind": "occurrenceWindow",
+            "earliest": {
+              "frame": "age",
+              "value": 4.62,
+              "unit": "billionYears"
+            },
+            "latest": {
+              "frame": "age",
+              "value": 4.48,
+              "unit": "billionYears"
+            },
+            "sourceText": "4.550 billion years, with an error of +/- 70 million years"
+          },
+          "sourceIds": [
+            "src-lindahall-patterson"
+          ],
+          "spoilerLevel": 0,
+          "reviewStatus": "reviewed",
+          "review": {
+            "by": "Shahram Vafadar",
+            "on": "2026-12-03",
+            "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+          }
+        }
+      ]
+    },
+    {
+      "spoilerLevel": 0,
+      "id": "person-clair-patterson",
+      "type": "Person",
+      "kinds": [
+        "scientific"
+      ],
+      "label": "Clair Patterson",
+      "summary": "American geochemist at Caltech, a specialist in dating the Earth, who measured its age from meteoritic lead; his work on lead contamination later helped to remove lead from gasoline.",
+      "sourceIds": [
+        "src-lindahall-patterson",
+        "src-caltech-getting-lead-out"
+      ],
+      "facts": [
+        {
+          "fact": "born",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1922
+            }
+          },
+          "sourceIds": [
+            "src-lindahall-patterson"
+          ]
+        },
+        {
+          "fact": "died",
+          "time": {
+            "kind": "occurrence",
+            "at": {
+              "frame": "calendar",
+              "era": "commonEra",
+              "year": 1995
+            }
+          },
+          "sourceIds": [
+            "src-caltech-getting-lead-out"
+          ]
+        },
+        {
+          "fact": "knownFor",
+          "text": "The age of the Earth from the lead of meteorites."
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "id": "relation-apollo-11-landing-took-place-in-sea-of-tranquility",
+      "from": "event-apollo-11-landing",
+      "to": "region-sea-of-tranquility",
+      "type": "tookPlaceIn",
+      "directionality": "directed",
+      "label": "Landed in",
+      "sourceIds": [
+        "src-nasa-apollo-11-overview"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-apollo-17-landing-took-place-in-taurus-littrow",
+      "from": "event-apollo-17-landing",
+      "to": "region-taurus-littrow",
+      "type": "tookPlaceIn",
+      "directionality": "directed",
+      "label": "Landed in",
+      "sourceIds": [
+        "src-nasa-apollo-17"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-apollo-lunar-samples-kept-at-johnson-space-center",
+      "from": "object-apollo-lunar-samples",
+      "to": "organisation-nasa-johnson-space-center",
+      "type": "keptAt",
+      "directionality": "directed",
+      "label": "Kept at",
+      "sourceIds": [
+        "src-nasa-lunar-curation"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-canyon-diablo-meteorite-found-in-meteor-crater",
+      "from": "smallbody-canyon-diablo-meteorite",
+      "to": "place-meteor-crater",
+      "type": "foundIn",
+      "directionality": "directed",
+      "label": "Recovered near",
+      "sourceIds": [
+        "src-caltech-getting-lead-out"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-meteor-crater-located-in-arizona",
+      "from": "place-meteor-crater",
+      "to": "region-arizona",
+      "type": "locatedIn",
+      "directionality": "directed",
+      "label": "Lies in",
+      "sourceIds": [
+        "src-caltech-getting-lead-out"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    },
+    {
+      "id": "relation-clair-patterson-participant-in-age-of-the-earth",
+      "from": "person-clair-patterson",
+      "to": "event-patterson-age-of-the-earth",
+      "type": "participantIn",
+      "directionality": "directed",
+      "label": "Carried out",
+      "sourceIds": [
+        "src-caltech-getting-lead-out"
+      ],
+      "spoilerLevel": 0,
+      "reviewStatus": "reviewed",
+      "scope": {
+        "kind": "outside_the_story",
+        "eventIds": []
+      },
+      "review": {
+        "by": "Shahram Vafadar",
+        "on": "2026-12-03",
+        "note": "Released on the owner's decision L5 of the plan of the whole content; not read against its sources statement by statement."
+      }
+    }
+  ],
+  "events": [],
+  "media": []
+}
